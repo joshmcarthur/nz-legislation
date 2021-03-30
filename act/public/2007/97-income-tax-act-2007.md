@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 February 2021
+**Version as at:** 30 March 2021
 
 **Assent:** 1 November 2007
 
@@ -347,9 +347,9 @@ amount, basic tax rate, filing taxpayer, income tax liability, schedular income,
 
 **Special rule for natural person investors in multi-rate PIEs**
 
-(5) The schedular income tax liability of a natural person investor in a multi-rate PIE who derives income under [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs) is calculated under [section HM 36B](#LMS340822) (Calculating PIE schedular income adjustments for natural person investors) to provide an adjustment to the amount of the person’s income tax liability referred to in subsection (1)(b).
+(5) The schedular income tax liability of a natural person investor in a multi-rate PIE, when the rate of tax applied for the year is not equal to the investor’s prescribed investor rate for the year, is calculated under [section HM 36B](#LMS340822) (Calculating PIE schedular income adjustments for natural person investors) to provide an adjustment to the amount of the person’s income tax liability referred to in subsection (1)(b).
 
-amount, income, income tax liability, multi-rate PIE, schedular income, schedular income tax liability, tax year
+amount, income, income tax liability, multi-rate PIE, prescribed investor rate, schedular income, schedular income tax liability, tax year
 
 2004 No 35 s [BC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -363,7 +363,9 @@ amount, income, income tax liability, multi-rate PIE, schedular income, schedula
 - Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7(5) heading: inserted, on 1 April 2020, by [section 83(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS271382) (and see [section 83(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS271382) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section BC 7(5): inserted, on 1 April 2020, by [section 83(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS271382) (and see [section 83(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS271382) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section BC 7(5): amended (with effect on 1 April 2020), on 30 March 2021, by [section 5(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431036) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section BC 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 4(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7 list of defined terms **prescribed investor rate**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 5(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431036) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Flowchart B4: amended, on 1 April 2019, by [section 5](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110244) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
@@ -855,11 +857,11 @@ amount, business, income, personal property
 
 <a id="DLM6662300"></a>
 
-#### CB 6A Disposal within 5 years: bright-line test for residential land
+#### CB 6A Disposal within 10 years: bright-line test for residential land
 
-**Disposal within 5 years**
+**Disposal within 10 years**
 
-(1) An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 5 years of—
+(1) Subject to subsection (6), an amount that a person derives from disposing of residential land is income of the person if the bright-line date for the residential land is within 10 years of—
 
 - (a) the date on which the instrument to transfer the land to the person was registered—
   - (i) under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
@@ -868,7 +870,7 @@ amount, business, income, personal property
 
 **Subdivision**
 
-(2) Despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the **undivided land**) is income of the person if the bright-line date for the residential land is within 5 years of—
+(2) Subject to subsection (6), and despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the **undivided land**) is income of the person if the bright-line date for the residential land is within 10 years of—
 
 - (a) the date on which the instrument to transfer the undivided land to the person was registered—
   - (i) under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
@@ -877,72 +879,69 @@ amount, business, income, personal property
 
 **Leases with perpetual right of renewal**
 
-(3) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 5 years of the grant of the leasehold estate.
+(3) Subject to subsection (6), and despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 10 years of the grant of the leasehold estate.
 
 **Estate or interest acquired upon completion of land development or subdivision**
 
-(4) Despite subsection (1), an amount that a person derives from disposing of an estate or interest in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the estate or interest is within 5 years of the person entering into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+(4) Subject to subsection (6), and despite subsection (1), an amount that a person derives from disposing of an estate or interest in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the estate or interest is within 10 years of the person entering into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
 
-**Start of 5-year period for transfers by registration if trustees change**
+**Beginning of 10-year period for transfers by registration if trustees change**
 
-(4B) If the person referred to in subsection (1)(a) or (2)(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on—
+(5) If the person referred to in subsection (1)(a) or (2)(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on,—
 
-- (a) for subsection (1)(a)—
-  - (i) the earliest date (**first date**) on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+- (a) for subsection (1)(a),—
+  - (i) the earliest date (the **first date**) on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
   - (ii) the first date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee:
-- (b) for subsection (2)(a)—
+- (b) for subsection (2)(a),—
   - (i) the earliest date (the **undivided date**) on which an instrument to transfer the undivided land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
   - (ii) the undivided date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
 
+**Quantification**
+
+(6) Despite subsections (1), (2), (3), and (4), if the person has excluded days in the bright-line period for the residential land, the amount of income that the person derives from disposing of an estate or interest in the land is equal to the amount described in whichever is the relevant subsection *reduced by* the excluded adjustment amount calculated using the formula in subsection (7).
+
+**Excluded adjustment formula**
+
+(7) The excluded adjustment amount for the purposes of subsection (6) is calculated using the formula—
+
+adjustment days ÷ total days × unadjusted amount.
+
+**Definition of items in formula**
+
+(8) The items in the formula in subsection (7) are defined in subsections (9) to (11).
+
+**Adjustment days**
+
+(9) **Adjustment days** is the total number of excluded days in the bright-line period.
+
+**Total days**
+
+(10) **Total days** is the total number of days in the bright-line period.
+
+**Unadjusted amount**
+
+(11) **Unadjusted amount** is the amount described in whichever of subsection (1), (2), (3), or (4) is the relevant subsection for the person.
+
 **Exception: disposal of land by executor, administrator, or beneficiary**
 
-(5) This section does not apply to an amount that an executor or administrator described in [section FC 1(1)(a)](#DLM1516374) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)(b), derives from disposing of residential land that was transferred to them on the death of a person.
+(12) This section does not apply to an amount that an executor or administrator described in [section FC 1(1)(a)](#DLM1516374) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)(b), derives from disposing of residential land that was transferred to them on the death of a person.
 
 **Relationship with subject matter**
 
-(6) This section applies if none of [sections CB 6 to CB 12](#DLM1512414) apply.
+(13) This section applies if none of [sections CB 6 to CB 12](#DLM1512414) apply.
 
 **Some definitions**
 
-(7) In this section and [section CB 16A](#DLM6663109),—
+(14) In this section,—
 
-**bright-line date** means, for a disposal of residential land,—
+- (a) **date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land; and
+- (b) **excluded day** means a day in a period for which the criteria in [section CB 16A(2)](#DLM6663109) are met, including a day that is counted under section CB 16A(6).
 
-- (a) the earliest of—
-  - (i) the date that the person enters into an agreement for the disposal:
-  - (ii) the date on which the person makes a gift of the residential land:
-  - (iii) the date on which the person’s residential land is compulsorily acquired under any Act by the Crown, a local authority, or a public authority:
-  - (iv) if there is a mortgage secured on the residential land, the date on which the land is disposed of by or for the mortgagee as a result of the mortgagor’s defaulting; or
-- (b) if none of paragraph (a)(i) to (iv) apply, the date on which the estate or interest in the residential land is disposed of
-
-**date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land.
-
-amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, trustee, year
+amount, bright-line date, bright-line period, date of acquisition, dispose, excluded day, estate, income, interest, land, mortgage, person, residential land, trustee, year
 
 <details><summary>Amendment history</summary>
 
-- Section CB 6A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 4(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567212) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section CB 6A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(1) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(1): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(1)(a)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section CB 6A(1)(a)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section CB 6A(2): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(2)(a)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section CB 6A(2)(a)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section CB 6A(3): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(e)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section CB 6A(4) heading: replaced (with effect on 1 October 2015), on 18 March 2019, by [section 115(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145085) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CB 6A(4): amended (with effect on 1 October 2015), on 18 March 2019, by [section 115(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145085) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CB 6A(4): amended (with effect on 1 October 2015), on 18 March 2019, by [section 115(c)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145085) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CB 6A(4): amended (with effect on 1 October 2015), on 18 March 2019, by [section 115(d)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145085) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CB 6A(4): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(f)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section CB 6A(4B) heading: inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section CB 6A(4B) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(g)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 6A(4B): inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section CB 6A(5): amended (with effect on 1 April 2008), on 30 March 2017, by [section 7](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832323) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CB 6A list of defined terms **trustee**: inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A: replaced (with effect on 27 March 2021), on 30 March 2021, by [section 6(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468151) (and see [section 6(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468151) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -1166,7 +1165,7 @@ amount, business, dispose, income, land, year
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300) and [CB 14](#DLM1512437); and
+- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300), [CB 14](#DLM1512437), and [CZ 39](#LMS478297) (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018); and
 - (b) the amount is derived in the following circumstances:
   - (i) an undertaking or scheme, which is not necessarily in the nature of a business, is carried on; and
   - (ii) the undertaking or scheme involves the development of the land or the division of the land into lots; and
@@ -1187,6 +1186,7 @@ amount, business, deduction, dispose, income, land
 
 <details><summary>Amendment history</summary>
 
+- Section CB 13(1)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 7](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468152) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 13(1)(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 5(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6595002) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 13(2) heading: substituted, on 1 April 2008, by [section 309](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172358) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CB 13(2): substituted, on 1 April 2008, by [section 309](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172358) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1201,7 +1201,7 @@ amount, business, deduction, dispose, income, land
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300); and
+- (a) the amount is not income under any of [sections CB 6A](#DLM6662300) to [CB 12](#DLM1512433) and [CZ 39](#LMS478297) (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018); and
 - (b) the person disposed of the land within 10 years of acquiring it; and
 - (c) the total amount that they derive from its disposal is more than the cost of the land; and
 - (d) at least 20% of the excess arises from a factor, or more than 1 factor, that—
@@ -1236,6 +1236,7 @@ amount, dispose, income, land, year
 
 <details><summary>Amendment history</summary>
 
+- Section CB 14(1)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 8](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468153) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 14(1)(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 6(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6595001) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
@@ -1281,7 +1282,7 @@ amount, associated person, dispose, income, land
 
 **General rule**
 
-(1) For the purposes of this subpart except [section CB 6A](#DLM6662300), a person acquires an estate, interest, or option that is land (the **land**) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
+(1) For the purposes of this subpart except [sections CB 6A](#DLM6662300) and [CZ 39](#LMS478297) (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018), a person acquires an estate, interest, or option that is land (the **land**) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
 
 **First exception: acquisition of land by company to be formed**
 
@@ -1300,6 +1301,7 @@ company, estate, interest, land
 <details><summary>Amendment history</summary>
 
 - Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by [section 7(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047301) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CB 15B(1): amended (with effect on 27 March 2021), on 30 March 2021, by [section 9](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468154) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 15B(1): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 7(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567219) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 21 February 2017, by [section 63](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034421) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CB 15B(3): replaced (with effect on 22 November 2013), on 21 February 2017, by [section 63](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034421) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1381,37 +1383,58 @@ amount, company, consolidated group, income, Kāinga Ora–Homes and Communities
 
 <a id="DLM6663109"></a>
 
-#### CB 16A Main home exclusion for disposal within 5 years
+#### CB 16A Main home exclusion for disposal within 10 years
 
 **Main home exclusion**
 
-(1) [Section CB 6A](#DLM6662300) does not apply to a person who disposes of residential land, if, for most of the period starting with the relevant date described in [section CB 6A(1) to (4B)](#DLM6662300) and ending with the bright-line date for the residential land, the land has been used predominantly for a dwelling that was the main home for—
+(1) [Section CB 6A](#DLM6662300) does not apply to a person (**person A**) who disposes of residential land if, for all of the days in the bright-line period, the land meets the criteria in subsection (2).
 
-- (a) the person; or
-- (b) a beneficiary of a trust, if the person is a trustee of the trust and—
+**Criteria**
+
+(2) For the purposes of subsection (1) and subsection (6), the criteria are that the land has been used for the relevant period predominantly for a dwelling that was the main home for 1 or more of the following people:
+
+- (a) person A:
+- (b) a beneficiary of a trust, if person A is a trustee of the trust and—
   - (i) a principal settlor of the trust does not have a main home; or
-  - (ii) if a principal settlor of the trust does have a main home, it is that main home which the person is disposing of.
+  - (ii) if a principal settlor of the trust does have a main home, it is that main home which person A is disposing of.
 
 **When this section does not apply**
 
-(2) The exclusion in subsection (1) does not apply to a person who disposes of residential land if—
+(3) The exclusion in subsection (1) does not apply to person A if—
 
-- (a) the exclusion has been used by the person 2 or more times within the 2 years immediately preceding the bright-line date for the residential land:
-- (b) the person has engaged in a regular pattern of acquiring and disposing of residential land described in subsection (1).
+- (a) the exclusion has been used by person A 2 or more times within the 2 years immediately preceding the bright-line date for the residential land:
+- (b) person A has engaged in a regular pattern of acquiring and disposing of residential land described in subsection (2).
+
+**Regular patterns undertaken by groups of persons**
+
+(4) For the purposes of subsection (3)(b), in relation to residential land described in subsection (2), person A includes a group of persons if the requirements of subsection (5) are met.
+
+**Meaning of group of persons**
+
+(5) For the purposes of subsection (4), a **group of persons**—
+
+- (a) means 2 or more persons when together all of the persons occupy, or have occupied, residential land described in subsection (2); and
+- (b) includes a person other than a natural person (the **non-natural person**), if another person referred to in paragraph (a) has significant involvement in, or control of, the activities of the non-natural person. For the avoidance of doubt, if the other person is able to direct, alone or as part of a group, the activities of the non-natural person, they have significant involvement in, or control of, the activities of the non-natural person.
+
+**Special rule: counted days**
+
+(6) For the purposes of subsection (1) and the definition of **excluded day** in [section CB 6A(14)(b)](#DLM6662300), a day that is in the bright-line period is treated as meeting the criteria under subsection (2) (the **criteria**) if—
+
+- (a) the residential land meets the criteria at some time in the bright-line period; and
+- (b) there is a continuous period within the bright-line period for which the criteria are not otherwise met (a **continuous period**); and
+- (c) the beginning or the end of the continuous period adjoins a period within the bright-line period that meets the criteria; and
+- (d) the whole of the continuous period is 365 days or less; and
+- (e) the day is in that continuous period, within the bright-line period.
 
 **A definition**
 
-(3) In this section and [section EL 9](#LMS223680) (Main home exclusion), **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
+(7) In this section, and in [sections CZ 40](#LMS478299) and [EL 9](#LMS223680) (which relate to the main home exclusion), **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
 
-beneficiary, bright-line date, dispose, dwelling, land, main home, person, principal settlor, residential land, settlement, settlor, trustee, year
+beneficiary, bright-line date, bright-line period, dispose, dwelling, land, main home, person, principal settlor, residential land, settlement, settlor, trustee, year
 
 <details><summary>Amendment history</summary>
 
-- Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 8(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567220) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 7(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21167) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CB 16A(1): amended, on 23 March 2020, by [section 84](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217795) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section CB 16A(2)(b): amended (with effect on 1 October 2015), on 18 March 2019, by [section 122(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55467) (and see [section 122(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55467) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CB 16A(3): amended (with effect on 1 April 2019), on 26 June 2019, by [section 44](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136930) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section CB 16A: replaced (with effect on 27 March 2021), on 30 March 2021, by [section 10(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468158) (and see [section 10(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468158) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -1423,13 +1446,13 @@ beneficiary, bright-line date, dispose, dwelling, land, main home, person, princ
 
 (1) [Sections CB 6 to CB 11](#DLM1512414) do not apply if—
 
-- (a) the person—
+- (a) the person (**person A**)—
   - (i) acquired the land with a dwellinghouse on it; or
   - (ii) acquired the land and erected a dwellinghouse on it; and
 - (b) the dwellinghouse was occupied mainly as a residence by,—
-  - (i) the person:
-  - (ii) if members of the person’s family live with them, the person and members of the person’s family living with them:
-  - (iii) if the person is a trustee, 1 or more beneficiaries of the trust.
+  - (i) person A:
+  - (ii) if members of person A’s family live with them, person A and members of person A’s family living with them:
+  - (iii) if person A is a trustee, 1 or more beneficiaries of the trust.
 
 **What exclusion applies to**
 
@@ -1438,18 +1461,43 @@ beneficiary, bright-line date, dispose, dwelling, land, main home, person, princ
 - (a) 4,500 square metres or less; or
 - (b) more than 4,500 square metres, if the larger area is required for the reasonable occupation and enjoyment of the dwellinghouse.
 
-**Who exclusion does not apply to**
+**Exception**
 
-(3) The exclusion does not apply to a person who has engaged in a regular pattern of acquiring and disposing, or erecting and disposing, of dwellinghouses described in subsection (1).
+(3) The exclusion does not apply when—
 
-dispose, land, trustee
+- (a) [section CB 6(1)](#DLM1512414) applies to the disposal; and
+- (b) person A has engaged in a regular pattern of acquiring and disposing of land described in subsection (1).
+
+**Regular patterns undertaken by groups of persons**
+
+(4) For the purposes of subsection (3), in relation to land described in subsection (1), person A includes a group of persons if the requirements of subsection (5) are met.
+
+**Meaning of group of persons**
+
+(5) For the purposes of subsection (4), a **group of persons**—
+
+- (a) means 2 or more persons when together all of the persons occupy, or have occupied, land described in subsection (1); and
+- (b) includes a person other than a natural person (the **non-natural person**), if another person referred to in paragraph (a) has significant involvement in, or control of, the activities of the non-natural person. For the avoidance of doubt, if the other person is able to direct, alone or as part of a group, the activities of the non-natural person, they have significant involvement in, or control of, the activities of the non-natural person.
+
+dispose, group of persons, land, trustee
 
 2004 No 35 s [CB 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CB 16(1)(a): amended, on 30 March 2021, by [section 11(1)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 16(1)(b): replaced (with effect on 1 April 2008), on 18 March 2019, by [section 123(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55468) (and see [section 123(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55468) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CB 16(3): amended (with effect on 1 April 2008), on 18 March 2019, by [section 123(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55468) (and see [section 123(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55468) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 16(1)(b)(i): amended, on 30 March 2021, by [section 11(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(1)(b)(ii): amended, on 30 March 2021, by [section 11(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(1)(b)(ii): amended, on 30 March 2021, by [section 11(1)(c)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(1)(b)(iii): amended, on 30 March 2021, by [section 11(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(3) heading: replaced, on 30 March 2021, by [section 11(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(3): replaced, on 30 March 2021, by [section 11(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(4) heading: inserted, on 30 March 2021, by [section 11(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(4): inserted, on 30 March 2021, by [section 11(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(5) heading: inserted, on 30 March 2021, by [section 11(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16(5): inserted, on 30 March 2021, by [section 11(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 16 list of defined terms **group of persons**: inserted, on 30 March 2021, by [section 11(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352588) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -1529,14 +1577,28 @@ dispose, land, residential purposes
 
 **Exclusion**
 
-(1) [Sections CB 6 to CB 11](#DLM1512414) do not apply to a disposal of land if—
+(1) [Sections CB 6 to CB 11](#DLM1512414) do not apply to a disposal of land by a person (**person A**) if—
 
 - (a) the land is the premises of a business; and
-- (b) the person acquired and occupied, or erected and occupied, the premises mainly to carry on a substantial business from them.
+- (b) person A acquired and occupied, or erected and occupied, the premises mainly to carry on a substantial business from them.
 
-**Who exclusion does not apply to**
+**Exception**
 
-(2) The exclusion does not apply to a person who has engaged in a regular pattern of acquiring and disposing, or erecting and disposing, of premises for businesses.
+(2) The exclusion does not apply when—
+
+- (a) [section CB 6(1)](#DLM1512414) applies to the disposal; and
+- (b) person A has engaged in a regular pattern of acquiring and disposing of land described in subsection (1).
+
+**When regular patterns undertaken by groups of persons**
+
+(2B) For the purposes of subsection (2), person A includes a group of persons if the requirements of subsection (2C) are met.
+
+**Meaning of group of persons**
+
+(2C) For the purposes of subsection (2B), a **group of persons** means 2 or more persons if—
+
+- (a) the persons occupy premises mainly to carry on a substantial business from them as described in subsection (1)(b), irrespective of the nature of any business carried on from the premises; and
+- (b) a person, whether or not they occupy premises as described in subsection (1)(b), has significant involvement in, or control of, the activities of all persons referred to in paragraph (a) (the **occupiers**). For the avoidance of doubt, if the person is able to direct, alone or as part of a group, the activities of the occupiers, they have significant involvement in, or control of, the activities of the occupiers.
 
 **Meaning of land**
 
@@ -1545,9 +1607,23 @@ dispose, land, residential purposes
 - (a) is reserved, with the premises, for the use of the business; and
 - (b) is of an area no greater than that required for the reasonable occupation of the premises and the carrying on of the business.
 
-business, dispose, land
+business, dispose, group of persons, land
 
 2004 No 35 s [CB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CB 19(1): amended, on 30 March 2021, by [section 12(1)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(1)(b): amended, on 30 March 2021, by [section 12(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(2) heading: replaced, on 30 March 2021, by [section 12(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(2): replaced, on 30 March 2021, by [section 12(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(2B) heading: inserted, on 30 March 2021, by [section 12(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(2B): inserted, on 30 March 2021, by [section 12(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(2C) heading: inserted, on 30 March 2021, by [section 12(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19(2C): inserted, on 30 March 2021, by [section 12(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 19 list of defined terms **group of persons**: inserted, on 30 March 2021, by [section 12(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352590) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1512455"></a>
 
@@ -1644,7 +1720,7 @@ income, land
 
 #### CB 23B Land partially disposed of or disposed of with other land
 
-[Sections CB 6A to CB 23](#DLM6662300) apply to an amount derived from the disposal of land if the land is—
+[Sections CB 6A](#DLM6662300) to [CB 23](#DLM1512465), [CZ 39](#LMS478297), and [CZ 40](#LMS478299) (which relate to the bright-line test for residential land) apply to an amount derived from the disposal of land if the land is—
 
 - (a) part of the land to which the relevant section applies:
 - (b) the whole of the land to which the relevant section applies:
@@ -1658,6 +1734,7 @@ amount, dispose, land
 
 - Section CB 23B: inserted, on 1 April 2008, by [section 313](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172362) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CB 23B heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CB 23B: amended (with effect on 27 March 2021), on 30 March 2021, by [section 13](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468159) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 23B: amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 9(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567224) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
@@ -2777,6 +2854,34 @@ amount, hire purchase agreement, income, income year, pay
 
 2004 No 35 s [FC 10(5)(d)–(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+### IFRS leases
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 14(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352594) (and see [section 14(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352594) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS484600"></a>
+
+#### CC 14 NZ IFRS 16 leases
+
+**When this section applies**
+
+(1) This section applies when a person has, under [section EJ 10B](#LMS480780) (IFRS leases), an amount of income for their IFRS lease.
+
+**Amount, and timing, of income**
+
+(2) The person has income quantified and allocated under [section EJ 10B](#LMS480780).
+
+amount, income, person
+
+<details><summary>Amendment history</summary>
+
+- Section CC 14: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 14(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352594) (and see [section 14(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352594) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM1512538"></a>
 
 ### Subpart CD Income from equity
@@ -2787,11 +2892,27 @@ amount, hire purchase agreement, income, income year, pay
 
 #### CD 1 Dividend
 
-A dividend derived by a person is income of the person.
+**Income**
 
-dividend, income
+(1) A dividend derived by a person is income of the person.
+
+**Timing of income: dividends other than non-cash dividends**
+
+(2) The income is allocated to the income year in which the person receives the dividend if the dividend is a dividend other than a non-cash dividend.
+
+dividend, income, income year, non-cash dividend
 
 2004 No 35 s [CD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 1(1) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 15(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) (and see [section 15(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CD 1(2) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 15(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) (and see [section 15(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CD 1(2): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 15(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) (and see [section 15(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CD 1 list of defined terms **income year**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 15(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CD 1 list of defined terms **non-cash dividend**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 15(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352595) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1512542"></a>
 
@@ -4388,7 +4509,7 @@ amount, company, dividend, pay
 - (a) **1 July 1994 balance** is,—
   - (i) if the company existed before 1 July 1994, the amount calculated under subsection (3); and
   - (ii) in any other case, zero:
-- (b) **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring [section HB 1](#DLM3676672) (Look-through companies are transparent):
+- (b) **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring [section HB 1](#DLM3676672) (Look-through companies are transparent), and including consideration for the issue of shares by the company as a result of the application of [section CE 6](#DLM1512795) (Trusts are nominees):
 - (c) **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of [section CD 22](#DLM1512596), [CD 23B](#DLM4880803), or [CD 24](#DLM1512626) or a corresponding provision of an earlier Act:
 - (d) **look-through company returns** is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring [section HB 1](#DLM3676672).
 
@@ -4652,6 +4773,7 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 <details><summary>Amendment history</summary>
 
 - Section CD 43(1) formula: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)(b): amended, on 30 March 2021, by [section 16](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438716) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CD 43(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)(c): amended (with effect on 1 October 2012), on 2 November 2012, by [section 10(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985827) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(2)(c): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -5585,16 +5707,18 @@ additional transport costs, amount, contribution, employee, employer, employer�
 
 #### CE 6 Trusts are nominees
 
-A trustee is treated as the nominee of a company (**company A**) to the extent to which the trustee’s activities relate to an employee share scheme and—
+A trustee is treated as the nominee of a company (**company A**) to the extent to which the trustee’s activities relate to an employee share scheme or an exempt ESS and—
 
 - (a) shares or related rights in company A are issued or transferred under the scheme:
 - (b) shares or related rights are issued or transferred to company A’s employees, shareholder-employees, or associates of them, under the scheme.
 
-associated person, company, employee, employee share scheme, share, shareholder-employee, trustee
+associated person, company, employee, employee share scheme, exempt ESS, share, shareholder-employee, trustee
 
 <details><summary>Amendment history</summary>
 
 - Section CE 6: replaced, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 6: amended, on 30 March 2021, by [section 17(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352596) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CE 6 list of defined terms **exempt ESS**: inserted, on 30 March 2021, by [section 17(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352596) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -5856,7 +5980,7 @@ amount, corresponding income year, income, income year, personal service rehabil
 
 - (a) an accident compensation payment:
 - (b) an education grant:
-- (c) an income-tested benefit:
+- (c) a payment of a main benefit:
 - (d) *\[Repealed\]*
 - (e) a New Zealand superannuation payment:
 - (f) a parental leave payment or preterm baby payment paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
@@ -5896,12 +6020,13 @@ amount, corresponding income year, income, income year, personal service rehabil
 - (a) includes a gratuitous payment made to a person in return for services that the person, or their parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant, provided to the payer when the payment would not have been made if the services had not been provided; and
 - (b) does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
 
-accident compensation payment, amount, chief executive of the administering department, education grant, income, income-tested benefit, New Zealand superannuation, pay, pension, personal service rehabilitation payment, veteran’s pension, year
+accident compensation payment, amount, chief executive of the administering department, education grant, income, main benefit, New Zealand superannuation, pay, pension, personal service rehabilitation payment, veteran’s pension, year
 
 2004 No 35 s [CF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CF 1(1)(c): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1(1)(f): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section CF 1(1)(fb): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
@@ -5920,7 +6045,9 @@ accident compensation payment, amount, chief executive of the administering depa
 - Section CF 1(2) **accident compensation payment** paragraph (h): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) **accident compensation payment** paragraph (i): repealed, on 31 March 2015, by [section 11(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(2) **education grant**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section CF 1 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CF 1 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 320(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -7036,6 +7163,41 @@ amount, assessable income
 <details><summary>Amendment history</summary>
 
 - Section CH 12: inserted, on 1 July 2018, by [section 6(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505817) (and see [section 6(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505817) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+### Feasibility expenditure clawback
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 18(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352600) (and see [section 18(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352600) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS484602"></a>
+
+#### CH 13 Feasibility expenditure clawback
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) has deducted an amount under [section DB 66(3)](#LMS478731) (Feasibility expenditure: spread deduction) for property in relation to which they abandoned further progress, with the result that the property was not completed, created, or acquired; and
+- (b) subsequently completes or creates the property, or acquires the property or similar property.
+
+**When this section does not apply**
+
+(2) Despite subsection (1), this section does not apply for an income year that is more than 7 years after the last income year for which a person has deducted an amount under [section DB 66(3)](#LMS478731).
+
+**Income**
+
+(3) The person has, in the income year in which they subsequently complete, create, or acquire the property or similar property, income equal to the amount of the total deductions under [section DB 66(3)](#LMS478731) for the property.
+
+amount, deduction, income, income year, person
+
+<details><summary>Amendment history</summary>
+
+- Section CH 13: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 18(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352600) (and see [section 18(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352600) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -10438,7 +10600,7 @@ amount, exempt ESS, exempt income
 
 - (a) if the employee has not acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is the shorter of—
   - (i) a period of 3 years starting on the date the employee acquired the shares, or the period of repayment of a loan made to them under the scheme for this purpose, whichever is longer; and
-  - (ii) a period starting on the date the employer acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
+  - (ii) a period starting on the date the employee acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
 - (b) if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is no longer than the shorter of—
   - (i) the shortest period in paragraph (a)(i) and (ii); and
   - (ii) any period of restriction provided by the arrangement, if that period finishes on or after the date on which the employee has no further repayment obligations for a loan made to them under the scheme.
@@ -10478,6 +10640,7 @@ amount, arrangement, Commissioner, company, employee, employer, employment, exem
 - Section CW 26C(3B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by [section 95(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(3B): inserted (with effect on 29 March 2018), on 23 March 2020, by [section 95(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(7)(a): amended (with effect on 29 March 2018), on 23 March 2020, by [section 95(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(7)(a)(ii): amended (with effect on 29 March 2018), on 30 March 2021, by [section 19](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS437317) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 26C(7)(b): amended (with effect on 29 March 2018), on 23 March 2020, by [section 95(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(8) heading: replaced (with effect on 29 March 2018), on 23 March 2020, by [section 95(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(8): replaced (with effect on 29 March 2018), on 23 March 2020, by [section 95(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217806) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -10756,7 +10919,7 @@ exempt income, pay
 (1) The following are exempt income:
 
 - (a) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), except any of the following kinds:
-  - (i) an income-tested benefit:
+  - (i) a payment of a main benefit:
   - (ii) a payment of New Zealand superannuation equivalent assistance:
   - (iii) a payment of veteran’s pension equivalent assistance:
 - (b) a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of the Accident Compensation Act 2001, of any of the following kinds:
@@ -10775,16 +10938,19 @@ exempt income, pay
 
 (2) In this section, **disabled workshop payment** means a payment to a disabled person for undertaking therapeutic activities in a sheltered workshop, as defined in the Disabled Persons Employment Promotion Act 1960, or in a similar workshop, if the average amount paid in a tax year is $50 or less per week.
 
-amount, disabled workshop payment, exempt income, income, income-tested benefit, New Zealand superannuation equivalent assistance, pay, tax year, trustee, veteran’s pension equivalent assistance
+amount, disabled workshop payment, exempt income, income, main benefit, New Zealand superannuation equivalent assistance, pay, tax year, trustee, veteran’s pension equivalent assistance
 
 2004 No 35 s [CW 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CW 33(1)(a): replaced (with effect on 20 April 2020), on 30 April 2020, by [section 4(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section CW 33(1)(a)(i): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 33(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CW 33(1)(ba): replaced, on 1 July 2019, by [section 47](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175794) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 33(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section CW 33 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CW 33 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 33 list of defined terms **New Zealand superannuation equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 4(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section CW 33 list of defined terms **veteran’s pension equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 4(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
@@ -11699,17 +11865,20 @@ attributing interest, comparative value method, deduction, exempt income, FIF, f
   - (i) a PAYE income payment from which the person's employer is required to withhold tax under the PAYE rules:
   - (ii) resident passive income:
   - (iii) non-resident passive income:
+  - (iiib) beneficiary income:
   - (iv) excluded income:
   - (v) exempt income under another provision; and
 - (b) the person derives in the tax year a total amount of income meeting the requirements of paragraph (a) that is less than $2,340.
 
-absentee, employer, excluded income, exempt income, income, non-resident passive income, PAYE income payment, PAYE rules, resident passive income, tax, tax year
+absentee, beneficiary income, employer, excluded income, exempt income, income, non-resident passive income, PAYE income payment, PAYE rules, resident passive income, tax, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 4(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section CW 55BB(1)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section CW 55BB(2)(a)(i): replaced (with effect on 29 May 2012 and applying for the 2012–13 and later tax years), on 17 July 2013, by [section 17(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 55BB(2)(a)(iiib): inserted (with effect on 29 May 2012), on 30 March 2021, by [section 20(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352601) (and see [section 20(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352601) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CW 55BB list of defined terms **beneficiary income**: inserted (with effect on 29 May 2012), on 30 March 2021, by [section 20(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352601) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 55BB list of defined terms **employer**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms **PAYE rules**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms **tax**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -11828,14 +11997,21 @@ amount, exempt income, exploration and development activities, exploratory well,
 
 #### CW 58 Disposal of companies’ own shares
 
-An amount of income derived by a company from disposing of shares in the company is exempt income if—
+An amount of income derived by a company from disposing of shares in the company, including if the company disposes of the shares as the result of the application of [section CE 6](#DLM1512795) (Trusts are nominees), is exempt income if—
 
-- (a) the company acquired the shares; and
+- (a) the company acquired the shares, including if the company acquired the shares as the result of the application of [section CE 6](#DLM1512795); and
 - (b) the acquisition was treated under [section 67A(1)](../1993/105-companies-act-1993.md#DLM320401) of the Companies Act 1993 as not resulting in the cancellation of the shares.
 
 amount, cancellation, company, exempt income, income, share
 
 2004 No 35 s [CW 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 58: amended, on 30 March 2021, by [section 21(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352602) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CW 58(a): amended, on 30 March 2021, by [section 21(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352602) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1513314"></a>
 
@@ -13608,7 +13784,7 @@ amount, excluded income, financial arrangement, foreign PIE equivalent, income y
 
 **When this section applies**
 
-(1) This section applies when an investor in a multi-rate PIE, other than an investor who is a natural person, derives income attributed under [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs) in an income year, and—
+(1) This section applies when an investor in a multi-rate PIE derives income attributed under [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs) in an income year, and—
 
 - (a) the prescribed investor rate for the investor in the relevant calculation period is more than zero; and
 - (b) that rate is not more than the notified investor rate in relation to the investor when the PIE calculates—
@@ -13634,8 +13810,17 @@ amount, excluded income, financial arrangement, foreign PIE equivalent, income y
 
 - (a) the PIE calculates its income tax liability using the quarterly calculation option under [section HM 43](#DLM2888803) (Quarterly calculation option) and the amount is attributed to an investor who is treated under [section HM 61](#DLM2888845) (Certain exiting investors zero-rated) as zero-rated:
 - (b) an amount of attributed PIE income is derived by a trustee who has chosen a prescribed investor rate referred to in [schedule 6](#DLM2918738), table 1, row 5 or 7, as applicable:
-- (c) a person to whom [section HM 57B](#DLM4385302) (Prescribed investor rates for new residents) applies chooses not to apply the section to determine their prescribed investor rate for a resident year:
-- (d) an amount of PIE schedular income is derived by a natural person who is an investor in the PIE.
+- (c) a person to whom [section HM 57B](#DLM4385302) (Prescribed investor rates for new residents) applies chooses not to apply the section to determine their prescribed investor rate for a resident year.
+- (d) *\[Repealed\]*
+
+**When this section also does not apply**
+
+(2B) This section also does not apply for the purposes of an adjustment under [section HM 36B](#LMS340822) (Calculating PIE schedular adjustments for natural person investors) when a natural person who is resident in New Zealand—
+
+- (a) is an investor in a multi-rate PIE; and
+- (b) derives attributed PIE income from the PIE for an income year; and
+- (c) has a rate of tax applied to their attributed PIE income that is not equal to their prescribed investor rate for the income year; and
+- (d) has an amount of PIE schedular income for the income year.
 
 **Excluded income**
 
@@ -13646,6 +13831,7 @@ amount, attribution period, calculation period, excluded income, foreign investm
 <details><summary>Amendment history</summary>
 
 - Section CX 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 65(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400224) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 56(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 22(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431037) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CX 56(1): amended, on 1 April 2020, by [section 103(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649) (and see [section 103(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56(1)(b): amended, on 1 October 2010, by [section 5(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981018) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section CX 56(1B) heading: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 9(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819603) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -13656,7 +13842,9 @@ amount, attribution period, calculation period, excluded income, foreign investm
 - Section CX 56(2)(b): amended, on 29 August 2011, by [section 9(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819603) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(2)(b): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by [section 8(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516216) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CX 56(2)(c): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by [section 9(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819603) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section CX 56(2)(d): inserted, on 1 April 2020, by [section 103(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649) (and see [section 103(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CX 56(2)(d): repealed (with effect on 1 April 2020), on 30 March 2021, by [section 22(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431037) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CX 56(2B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 22(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431037) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CX 56(2B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 22(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431037) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CX 56 list of defined terms **foreign investment PIE**: inserted, on 29 August 2011, by [section 9(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819603) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms **natural person**: inserted, on 1 April 2020, by [section 103(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267649) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56 list of defined terms **notified foreign investor**: inserted, on 29 August 2011, by [section 9(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819603) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -13802,15 +13990,15 @@ amount, exempt income, income year, non-complying trust, taxable distribution
 
 **When this section applies**
 
-(1) This section applies when a company that is part of a consolidated group derives an amount referred to in [section FM 8(3)](#DLM1516642) (Transactions between group companies: income) from a transaction or arrangement with another company that is part of the same group and the amount would not be income if the group were 1 company.
+(1) This section applies when a company that is part of a consolidated group derives an amount referred to in [section FM 8](#DLM1516642) (Transactions between group companies: income) from a transaction or arrangement with another company that is part of the same group and the amount would not be income if the group were 1 company.
 
 **Excluded income**
 
-(1B) An amount that is referred to in [section FM 8(2)](#DLM1516642) and not in section FM 8(3) is excluded income.
+(1B) *\[Repealed\]*
 
 **Excluded income**
 
-(2) The amount, except to the extent to which it is described in [section FM 8(3)](#DLM1516642) (Transactions between group companies: income), is excluded income of the company.
+(2) The amount, except to the extent to which it is described in [section FM 8(3)](#DLM1516642), is excluded income of the company.
 
 amount, company, consolidated group, excluded income, income
 
@@ -13819,9 +14007,11 @@ amount, company, consolidated group, excluded income, income
 <details><summary>Amendment history</summary>
 
 - Section CX 60(1): replaced, on 1 April 2019, by [section 41(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) (and see [section 41(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CX 60(1B) heading: inserted, on 1 April 2019, by [section 146(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) (and see [section 146(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CX 60(1B): inserted, on 1 April 2019, by [section 146(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) (and see [section 146(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 60(1): amended (with effect on 1 April 2019), on 30 March 2021, by [section 23(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) (and see [section 23(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CX 60(1B) heading: repealed (with effect on 1 April 2019), on 30 March 2021, pursuant to [section 23(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) (and see [section 23(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CX 60(1B): repealed (with effect on 1 April 2019), on 30 March 2021, by [section 23(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) (and see [section 23(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CX 60(2): replaced (with effect on 1 April 2019), on 26 June 2019, by [section 52(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136937) (and see [section 52(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136937) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section CX 60(2): amended (with effect on 1 April 2019), on 30 March 2021, by [section 23(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) (and see [section 23(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431677) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -15079,6 +15269,154 @@ amount, Commissioner, exempt income, income year, pay, personal service rehabili
 
 </details>
 
+<a id="LMS478224"></a>
+
+#### CZ 37 Income equalisation schemes
+
+**Income**
+
+(1) A refund made to a person under [section EZ 80](#LMS179935) (Refund of excess deposit in main income equalisation account as consequence of election under [section EZ 4B](#LMS481604)) or [EZ 81](#LMS484614) (Refund of excess deposit in adverse event income equalisation account as consequence of election under [section EZ 4B](#LMS481604)) is, to the extent to which the refund is interest payable under [section EH 6](#DLM1514831) (Interest on deposits in main income equalisation account) or [EH 40](#DLM1514927) (Interest on deposits in adverse event income equalisation account), income of the person and is allocated to the income year in which the person receives the refund.
+
+**Excluded income**
+
+(2) A refund under [section EZ 80](#LMS484606) or [EZ 81](#LMS484614) is, to the extent to which the refund is not interest payable under [section EH 6](#DLM1514831) or [EH 40](#DLM1514927), excluded income.
+
+excluded income, income, income year, interest, pay
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 37: inserted (with effect on 1 April 2017), on 30 March 2021, by [section 24(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468162) (and see [section 24(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468162) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS478268"></a>
+
+#### CZ 38 Disposals of trading stock to non-associates without business purpose
+
+An amount that a person is treated as deriving in an income year under [section GZ 5](#LMS483812) (Disposals of trading stock to non-associates) is income of the person for the income year.
+
+amount, income, income year
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 38: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 25](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468165) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS478297"></a>
+
+#### CZ 39 Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018
+
+**When this section applies**
+
+(1) This section applies to a person’s disposal of residential land, if the person first acquires an estate or interest in the residential land on or after 29 March 2018 and [section CB 6A](#DLM6662300) (Disposal within 10 years: bright-line test for residential land) does not apply. However, this section does not apply to—
+
+- (a) a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018:
+- (b) a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+**Disposal within 5 years**
+
+(2) An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 5 years of—
+
+- (a) the date on which the instrument to transfer the land to the person was registered—
+  - (i) under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
+  - (ii) under foreign laws of a similar nature to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), if the land is outside New Zealand; or
+- (b) their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
+
+**Subdivision**
+
+(3) Despite subsection (2), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the **undivided land**) is income of the person if the bright-line date for the residential land is within 5 years of—
+
+- (a) the date on which the instrument to transfer the undivided land to the person was registered—
+  - (i) under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
+  - (ii) under foreign laws of a similar nature to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), if the land is outside New Zealand; or
+- (b) their date of acquisition of the undivided land, if the land is not registered as described in paragraph (a) at the bright-line date.
+
+**Leases with perpetual right of renewal**
+
+(4) Despite subsection (2), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 5 years of the grant of the leasehold estate.
+
+**Estate or interest acquired upon completion of land development or subdivision**
+
+(5) Despite subsection (2), an amount that a person derives from disposing of an estate or interest in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the estate or interest is within 5 years of the person entering into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+**Beginning of 5-year period for transfers by registration if trustees change**
+
+(6) If the person referred to in subsection (2)(a) or (3)(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on,—
+
+- (a) for subsection (2)(a),—
+  - (i) the earliest date (the **first date**) on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+  - (ii) the first date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee:
+- (b) for subsection (3)(a),—
+  - (i) the earliest date (the **undivided date**) on which an instrument to transfer the undivided land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+  - (ii) the undivided date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
+
+**Exception: disposal of land by executor, administrator, or beneficiary**
+
+(7) This section does not apply to an amount that an executor or administrator described in [section FC 1(1)(a)](#DLM1516374) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)(b), derives from disposing of residential land that was transferred to them on the death of a person.
+
+**Relationship with subject matter**
+
+(8) This section applies if none of [sections CB 6 to CB 12](#DLM1512414) apply.
+
+**A definition**
+
+(9) In this section, **date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land.
+
+amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, trustee, year
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 39: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 26](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468172) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS478299"></a>
+
+#### CZ 40 Main home exclusion for bright-line: acquisition on or after 29 March 2018
+
+**When this section applies**
+
+(1) This section applies to a person’s disposal of residential land, if the person first acquires an estate or interest in the residential land on or after 29 March 2018 and [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 10 years) does not apply. However, this section does not apply to—
+
+- (a) a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018:
+- (b) a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+**Main home exclusion**
+
+(2) [Section CZ 39](#LMS478297) does not apply to a person (**person A**) who disposes of residential land, if, for most of the bright-line period, the land has been used predominantly for a dwelling that was the bright-line grandparented home for—
+
+- (a) person A:
+- (b) a beneficiary of a trust, if person A is a trustee of the trust and—
+  - (i) a principal settlor of the trust does not have a main home; or
+  - (ii) if a principal settlor of the trust does have a main home, it is that main home which person A is disposing of.
+
+**When this section does not apply**
+
+(3) The exclusion in subsection (2) does not apply to person A if—
+
+- (a) the exclusion has been used by person A 2 or more times within the 2 years immediately preceding the bright-line date for the residential land:
+- (b) person A has engaged in a regular pattern of acquiring and disposing of residential land described in subsection (2).
+
+**Person may include group of persons**
+
+(4) For the purposes of subsection (3)(b), in relation to residential land described in subsection (2), person A includes a group of persons if the requirements of subsection (5) are met.
+
+**Meaning of group of persons**
+
+(5) For the purposes of subsection (4), a group of persons—
+
+- (a) means 2 or more persons when together all of the persons occupy, or have occupied, residential land described in subsection (2); and
+- (b) includes a person other than a natural person (the **non-natural person**), if another person referred to in paragraph (a) has significant involvement in, or control of, the activities of the non-natural person. For the avoidance of doubt, if the other person is able to direct, alone or as part of a group, the activities of the non-natural person, they have significant involvement in, or control of, the activities of the non-natural person.
+
+beneficiary, bright-line date, bright-line grandparented home, bright-line period, dispose, dwelling, land, person, principal settlor, residential land, settlement, settlor, trustee, year
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 40: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 26](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468172) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM1513553"></a>
 
 ## Part D Deductions
@@ -16237,9 +16575,9 @@ commercial fit-out
 
 **Link with subpart DA**
 
-(3) Subsection (1) overrides the capital limitation but the general permission must still be satisfied. Subsection (2) overrides the general permission. The other general limitations still apply.
+(3) Subsection (1) supplements the general permission and overrides the capital limitation and the private limitation. Subsection (2) overrides the general permission. The other general limitations still apply.
 
-associated mining operations, capital limitation, deduction, general limitation, general permission, land, life insurer, mineral miner, mining operations, policyholder base allowable deduction, revenue account property
+associated mining operations, capital limitation, deduction, general limitation, general permission, land, life insurer, mineral miner, mining operations, policyholder base allowable deduction, private limitation, revenue account property
 
 2004 No 35 s [DB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -16252,6 +16590,7 @@ associated mining operations, capital limitation, deduction, general limitation,
 - Section DB 23(2)(c): inserted (with effect on 1 July 2010 and applying for income years that include 1 July 2010 and later income years), on 30 March 2017, by [section 49(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030418) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 23(2B) heading: inserted, on 1 April 2014, by [section 32(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23(2B): inserted, on 1 April 2014, by [section 32(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23(3): replaced (with effect on 1 April 2008), on 30 March 2021, by [section 27(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352603) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section DB 23 list of defined terms **associated mining operations**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms **land**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms **life insurer**: inserted (with effect on 1 July 2010), on 30 March 2017, by [section 49(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030418) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -16259,6 +16598,7 @@ associated mining operations, capital limitation, deduction, general limitation,
 - Section DB 23 list of defined terms **mining operations**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms **policyholder base allowable deduction**: inserted (with effect on 1 July 2010), on 30 March 2017, by [section 49(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030418) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 23 list of defined terms **portfolio investment entity**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 23 list of defined terms **private limitation**: inserted (with effect on 1 April 2008), on 30 March 2021, by [section 27(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352603) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -16293,6 +16633,44 @@ amalgamation, amount, arrangement, cancellation, company, consolidated group, de
 <details><summary>Amendment history</summary>
 
 - Section DB 23B: inserted, on 29 March 2018 (with effect on 1 April 2016 and applying for the 2016–17 and later income years), by [section 47(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175284) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS478428"></a>
+
+#### DB 23C Revenue account property: cost of some residential land reduced
+
+**Cost reduced**
+
+(1) For the purposes of [section DB 23](#DLM1513625), the cost of residential land for which income is derived under [section CB 6A(6)](#DLM6662300) (Disposal within 10 years: bright-line test for residential land) is *reduced by* the excluded adjustment amount calculated using the formula in subsection (2).
+
+**Excluded adjustment formula**
+
+(2) The excluded adjustment amount for the purposes of subsection (1) is calculated using the formula—
+
+adjustment days ÷ total days × cost.
+
+**Definition of items in formula**
+
+(3) The items in the formula in subsection (2) are defined in subsections (4) to (6).
+
+**Adjustment days**
+
+(4) **Adjustment days** has the same meaning as in [section CB 6A(9)](#DLM6662300).
+
+**Total days**
+
+(5) **Total days** has the same meaning as in [section CB 6A(10)](#DLM6662300).
+
+**Cost**
+
+(6) **Cost** is the cost of the land.
+
+amount, income, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section DB 23C: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 28(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468176) (and see [section 28(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468176) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -16468,7 +16846,7 @@ amount, deduction, general limitation, general permission, income, land, profit,
 
 #### DB 29 Apportionment when land acquired with other property
 
-If a person derives income under [sections CB 6A to CB 14](#DLM6662300) (which relate to the disposal of land) from the disposal of land, and the land is acquired together with other property, the cost of acquisition must be apportioned between the land and the other property.
+If a person derives income under any of [sections CB 6A to CB 14](#DLM6662300) and [CZ 39](#LMS478297) (which relate to the disposal of land) from the disposal of land, and the land is acquired together with other property, the cost of acquisition must be apportioned between the land and the other property.
 
 income, land, property
 
@@ -16476,7 +16854,7 @@ income, land, property
 
 <details><summary>Amendment history</summary>
 
-- Section DB 29: amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 11(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567231) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section DB 29: amended (with effect on 27 March 2021), on 30 March 2021, by [section 29](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468177) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -17530,6 +17908,34 @@ deduction, finance lease, general limitation, general permission, income year, l
 
 </details>
 
+### IFRS leases
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 30(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352607) (and see [section 30(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352607) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS484604"></a>
+
+#### DB 51C NZ IFRS 16 leases
+
+**When this section applies**
+
+(1) This section applies when a person has, under [section EJ 10B](#LMS480780) (IFRS leases), an amount of a deduction for their IFRS lease.
+
+**Amount and timing of deduction**
+
+(2) The person is allowed a deduction of the amount of the deduction quantified and allocated under [section EJ 10B](#LMS480780).
+
+amount, deduction, person
+
+<details><summary>Amendment history</summary>
+
+- Section DB 51C: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 30(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352607) (and see [section 30(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352607) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 ### Change to accounting practice
 
 <a id="DLM1513733"></a>
@@ -17563,25 +17969,40 @@ amount, deduction, general limitation, general permission, supplement
 (1) This section applies to an investor in a multi-rate PIE when—
 
 - (a) an amount of attributed PIE loss is attributed under [section HM 36](#DLM2888787) (Calculating amounts attributed to investors) to an investor for an attribution period in a tax year; and
-- (b) either the investor is—
-  - (i) a zero-rated investor; or
-  - (ii) treated under [section HM 61](#DLM2888845) (Certain exiting investors zero-rated) as zero-rated.
+- (b) the investor is—
+  - (i) resident in New Zealand:
+  - (ii) a trustee who has chosen a prescribed investor rate referred to in [schedule 6](#DLM2918738), table 1, row 5 or 7.
 
 **Deduction**
 
 (2) The investor is allowed a deduction for the amount allocated to the investor's income year in which the PIE's tax year ends.
 
+**When this section also applies**
+
+(2B) This section also applies for the purposes of an adjustment under [section HM 36B](#LMS340822) (Calculating PIE schedular adjustments for natural person investors) when a natural person who is resident in New Zealand—
+
+- (a) is an investor in a multi-rate PIE; and
+- (b) in relation to an amount attributed to them by the PIE, has a rate of tax applied that is not equal to their prescribed investor rate for the income year; and
+- (c) has an amount of attributed PIE loss for the income year.
+
 **Link with subpart DA**
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount, attributed PIE loss, attribution period, deduction, exit period, general limitation, general permission, income tax liability, income year, investor, multi-rate PIE, PIE, quarter, tax year, zero-rated portfolio investor
+amount, attributed PIE loss, attribution period, deduction, exit period, general limitation, general permission, income tax liability, income year, investor, multi-rate PIE, natural person, PIE, prescribed investor rate, quarter, resident in New Zealand, tax year
 
 2007 No 97 [s DB 53](#DLM1513736)
 
 <details><summary>Amendment history</summary>
 
 - Section DB 53: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 77(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400239) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 53(1)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 31(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53(2B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 31(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53(2B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 31(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms **natural person**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 31(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms **prescribed investor rate**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 31(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms **resident in New Zealand**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 31(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms **zero-rated portfolio investor**: repealed (with effect on 1 April 2020), on 30 March 2021, by [section 31(3)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431038) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -18078,6 +18499,89 @@ adjusted tax value, amount, capital contribution, capital contribution property,
 </details>
 
 *\[Repealed\]*
+
+### Feasibility expenditure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 32(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352613) (and see [section 32(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352613) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS478731"></a>
+
+#### DB 66 Feasibility expenditure: spread deduction
+
+**When this section applies**
+
+(1) This section applies for expenditure to the extent to which a person has—
+
+- (a) incurred expenditure for an income year after the 2019–20 income year in relation to making progress towards completing, creating, or acquiring property that, if it were to be completed, created, or acquired, would be—
+  - (i) depreciable property for which the depreciation rate is more than 0%:
+  - (ii) revenue account property; and
+- (b) abandoned further progress in relation to the property, with the result that it is not completed, created, or acquired; and
+- (c) no deduction in relation to the expenditure under any other provision.
+
+**When this section does not apply**
+
+(2) Despite subsection (1) this section does not apply to the extent to which expenditure is in relation to property on the following list:
+
+- (a) land, unless it is fixed life intangible property:
+- (b) an excepted financial arrangement:
+- (c) intangible property or intellectual property, unless it is fixed life intangible property.
+
+**Deduction: spread forward**
+
+(3) The person is allowed a deduction for the expenditure described in subsection (1), in equal proportions over a period of 5 income years starting in the income year in which they abandon further progress. However, a person is not allowed any remaining deduction portions for the income year in which they complete or create the relevant property, or acquire the relevant property or similar property, or for later years.
+
+**Link with subpart DA**
+
+(4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount, business, capital limitation, deduction, depreciable property, excepted financial arrangement, financial arrangement, fixed life intangible property, general limitation, general permission, income year, intellectual property, land, person
+
+<details><summary>Amendment history</summary>
+
+- Section DB 66: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 32(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352613) (and see [section 32(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352613) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS478742"></a>
+
+#### DB 67 Feasibility expenditure: immediate deduction
+
+**When this section applies**
+
+(1) This section applies for expenditure to the extent to which a person has—
+
+- (a) incurred expenditure for an income year after the 2019–20 income year in relation to making progress towards completing, creating, or acquiring property that, if it were to be completed, created, or acquired, would be—
+  - (i) depreciable property for which the depreciation rate is more than 0%:
+  - (ii) revenue account property; and
+- (b) no deduction for the expenditure under any other provision.
+
+**When this section does not apply**
+
+(2) Despite subsection (1) this section does not apply to expenditure that is in relation to property on the following list:
+
+- (a) land, but excluding fixed life intangible property:
+- (b) an excepted financial arrangement:
+- (c) intangible property or intellectual property, but excluding fixed life intangible property.
+
+**Deduction: immediate**
+
+(3) The person is allowed a deduction for the expenditure described in subsection (1), if their total expenditure described in subsection (1) in relation to all property is $10,000 or less for the income year.
+
+**Link with subpart DA**
+
+(4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount, business, capital limitation, deduction, depreciable property, excepted financial arrangement, financial arrangement, fixed life intangible property, general permission, general limitation, income year, intellectual property, land, person
+
+<details><summary>Amendment history</summary>
+
+- Section DB 67: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 32(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352613) (and see [section 32(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352613) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1513757"></a>
 
@@ -22498,13 +23002,14 @@ amount, arrangement, associated person, deduction, film income, film reimburseme
 
 **Restriction on reinstating excess allocations**
 
-(4) Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if [sections IA 5](#DLM1517695) and [IP 3](#DLM1517785) (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the current year.
+(4) Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if [sections IA 5](#DLM1517695), [IB 3](#LMS486061), and [IP 3](#DLM1517785) (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the current year.
 
 deduction, income year, loss balance, New Zealand, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operation, residual expenditure, tax loss component
 
 <details><summary>Amendment history</summary>
 
 - Section DT 1A: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 97(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400266) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 1A(4): amended (with effect on 1 April 2020), on 30 March 2021, by [section 33](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468178) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -28762,7 +29267,7 @@ amount, ASX-listed Australian company, available subscribed capital, company, di
 
 **Part-year calculations for transfers: description**
 
-(3) For calculating their income tax liability for the tax year that corresponds to the income year, the transferor and transferee treat references, in [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) and in the new life insurance rules, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the **part-years**) within that tax year.
+(3) For calculating their income tax liability for the tax year that corresponds to the income year, the transferor and transferee treat references, in [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) and in the rules for life insurers, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the **part-years**) within that tax year.
 
 **Part-year calculations for transfers: effect**
 
@@ -28778,6 +29283,7 @@ amount, deduction, general insurance, IFRS 4, income, income tax liability, inco
 - Section ED 3(1B): inserted, on 1 April 2014, by [section 47(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ED 3(2): amended, on 1 April 2014, by [section 47(3)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ED 3(2): amended, on 1 April 2014, by [section 47(3)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(3): amended (with effect on 2 November 2012), on 30 March 2021, by [section 34](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352615) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -30532,9 +31038,13 @@ adjusted tax value, amount, assessable income, associated person, building, busi
 - (a) when person A uses the same depreciation method for the item as that used by the associated person for it, the annual rate must be no more than the annual rate that the associated person applied to it:
 - (b) when person A uses a depreciation method for the item that is different from the method the associated person used for it, the annual rate must be no more than a rate equivalent to the rate that the associated person applied to it, as determined by [schedule 10](#DLM1523340) (Straight-line equivalents of diminishing value rates of depreciation).
 
+**Statutory change: exception**
+
+(9B) Subsection (9) does not apply when person A may, due to a change of annual rate by a statute, apply an annual rate that is more than the annual rate that the associated person applied.
+
 **Fixed life intangible property**
 
-(10) Subsection (6) does not apply to an item of fixed life intangible property whose rate is set in [section EE 33](#DLM1514611).
+(10) Subsection (9) does not apply to an item of fixed life intangible property whose rate is set in [section EE 33](#DLM1514611).
 
 **Relationship with section EE 41 and subpart FC**
 
@@ -30546,6 +31056,14 @@ adjusted tax value, amount, assessable income, associated person, building, busi
 acquire, amount, annual rate, assessable income, associated person, business, Commissioner, deduction, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, income year, property, settlement of relationship property
 
 2004 No 35 s [EE 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 40(9B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 35(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352616) (and see [section 35(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352616) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EE 40(9B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 35(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352616) (and see [section 35(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352616) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EE 40(10): amended (with effect on 1 April 2008), on 30 March 2021, by [section 35(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352616) (and see [section 35(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352616) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1514641"></a>
 
@@ -32144,7 +32662,7 @@ accrual accounting method, amount, cash accounting method, deduction, generally 
 
 (2) The 2 income equalisation schemes are—
 
-- (a) the **main income equalisation scheme**, described in [sections EH 3 to EH 36](#DLM1514819):
+- (a) the **main income equalisation scheme**, described in [sections EH 3 to EH 36](#DLM1514819) and [EZ 80](#LMS484606):
 - (b) *\[Repealed\]*
 - (c) the **thinning operations income equalisation scheme**, described in [sections EH 63 to EH 79](#DLM1514998).
 
@@ -32164,6 +32682,7 @@ adverse event income equalisation scheme, Commissioner, corresponding income yea
 
 - Section EH 1(2) heading: amended, on 18 March 2019, by [section 166(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EH 1(2): amended (with effect on 18 March 2019), on 26 June 2019, by [section 61](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS192037) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EH 1(2)(a): amended (with effect on 1 April 2017), on 30 March 2021, by [section 36(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468179) (and see [section 36(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468179) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 1(2)(b): repealed, on 18 March 2019, by [section 166(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) (and see [section 166(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EH 1(3): amended, on 18 March 2019, by [section 166(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EH 1(3)(b): repealed, on 18 March 2019, by [section 166(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) (and see [section 166(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -32298,11 +32817,17 @@ accounting year, business, Commissioner, deposit, farmer, fisher, fishing busine
 
 **Amounts available only for refunds**
 
-(5) The only payments that may be made from a person’s main income equalisation account are refunds under any of [sections EH 8](#DLM1514837), [EH 10](#DLM1514841), [EH 13](#DLM1514848), [EH 15](#DLM1514852), [EH 17](#DLM1514856), [EH 19](#DLM1514860), [EH 23](#DLM1514868), and [EH 25](#DLM1514872).
+(5) The only payments that may be made from a person’s main income equalisation account are refunds under any of [sections EH 8](#DLM1514837), [EH 10](#DLM1514841), [EH 13](#DLM1514848), [EH 15](#DLM1514852), [EH 17](#DLM1514856), [EH 19](#DLM1514860), [EH 23](#DLM1514868), [EH 25](#DLM1514872), [EZ 80](#LMS484606), and [EZ 81](#LMS484614).
 
 amount, Commissioner, deposit, interest, liquidation, main income equalisation account, pay, person
 
 2004 No 35 s [EH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 5(5): amended, on 30 March 2021, by [section 37](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468356) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Interest
 
@@ -32460,7 +32985,7 @@ amount, apply, Commissioner, liquidation, main income equalisation account, pers
 
 **When this section applies**
 
-(1) This section applies when a person wants a refund of some or all of the amount in their main income equalisation account, and none of [sections EH 8](#DLM1514837), [EH 10](#DLM1514841), [EH 15](#DLM1514852), [EH 17](#DLM1514856), [EH 19](#DLM1514860), [EH 23](#DLM1514868), and [EH 25](#DLM1514872) applies.
+(1) This section applies when a person wants a refund of some or all of the amount in their main income equalisation account, and none of [sections EH 8](#DLM1514837), [EH 10](#DLM1514841), [EH 15](#DLM1514852), [EH 17](#DLM1514856), [EH 19](#DLM1514860), [EH 23](#DLM1514868), [EH 25](#DLM1514872), [EZ 80](#LMS484606), and [EZ 81](#LMS484614) applies.
 
 **Refund**
 
@@ -32473,6 +32998,7 @@ amount, apply, Commissioner, date the deposit ends, deposit, main income equalis
 <details><summary>Amendment history</summary>
 
 - Section EH 13 heading: amended, on 2 June 2016, by [section 18(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516027) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 13(1): amended, on 30 March 2021, by [section 38](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468357) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 13 list of defined terms **apply**: inserted, on 2 June 2016, by [section 18(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516027) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -32940,7 +33466,7 @@ income, income from forestry, New Zealand, own, permanent forestry income, perso
 
 (2) In subsections (3) to (5), **amount** means an amount calculated without applying—
 
-- (a) any provision allocating income derived or expenditure incurred to an income year other than the corresponding income year in which the income was in fact derived or the expenditure was in fact incurred; or
+- (a) any provision, other than [section EZ 4B](#LMS481604) (Cattle destroyed because of *Mycoplasma bovis*: spreading), allocating income derived or expenditure incurred to an income year other than the corresponding income year in which the income was in fact derived or the expenditure was in fact incurred; or
 - (b) any provision of any of the income equalisation schemes referred to in [section EH 1(2)](#DLM1514810).
 
 **Maximum deposit of farmer**
@@ -32973,6 +33499,7 @@ accounting year, amount, business, corresponding income year, deposit, farmer, f
 
 <details><summary>Amendment history</summary>
 
+- Section EH 35(2)(a): amended (with effect on 1 April 2017), on 30 March 2021, by [section 39(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468358) (and see [section 39(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468358) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 35(3)(b)(ii): repealed, on 18 March 2019, by [section 168(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55496) (and see [section 168(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55496) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -32996,7 +33523,7 @@ In the main income equalisation scheme,—
 **deposit**—
 
 - (a) means a main deposit; and
-- (b) includes, for the purposes of [sections EH 6(2) to (4)](#DLM1514831) and [EH 10 to EH 33](#DLM1514841), interest that is added to a main deposit under [section EH 6(5)](#DLM1514831)
+- (b) includes, for the purposes of [sections EH 6(2) to (4)](#DLM1514831), [EH 10 to EH 33](#DLM1514841), and [EZ 80(3) and (7)(b)](#LMS484606), interest that is added to a main deposit under [section EH 6(5)](#DLM1514831)
 
 **fishing business** includes a business of—
 
@@ -33019,6 +33546,7 @@ accounting year, apply, business, Commissioner, date the deposit ends, deposit, 
 
 <details><summary>Amendment history</summary>
 
+- Section EH 36 **deposit** paragraph (b): amended, on 30 March 2021, by [section 40](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468360) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 36 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -33398,6 +33926,7 @@ accounting year, apply, business, Commissioner, date the deposit ends, deposit, 
 <details><summary>Amendment history</summary>
 
 - Section EH 61: repealed, on 18 March 2019, by [section 169(10)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55497) (and see [section 169(11)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55497) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EH 61(3): amended (with effect on 1 April 2017), on 30 March 2021, by [section 41](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468361) (and see [section 41(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468361) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -34386,26 +34915,43 @@ amount, business, deduction, fishing boat, fishing business, income year, New Ze
 - (a) the part is to be deducted in the income year in which the person ceases to carry on the business; or
 - (b) the part is to be allocated equally to the income year in which they incurred the expenditure and the following income years in which the person carried on the business.
 
-**Notice**
+**How elections made**
 
-(5) The following provisions apply to an allocation for the purposes of subsections (2) and (4):
+(5) An election under this section is made as follows:
 
-- (a) for subsection (2), the person must give the Commissioner notice of the allocation within the time within which the person is required to file a return of income for the income year to which they allocated the expenditure:
-- (b) for subsection (4), the person must give the Commissioner notice of the allocation within the time within which the person is required to file a return of income for the income year in which the person ceases to carry on the business:
-- (c) for subsection (2) or (4), the Commissioner may allow a longer time in any case or class of cases:
-- (d) for subsection (2), the person must not revoke the allocation.
+- (a) a person makes an election under subsection (2) by taking a tax position on that basis in their return of income for the income year to which they choose to allocate some or all of the expenditure:
+- (b) a person makes an election under subsection (4),—
+  - (i) paragraph (a), by taking a tax position on that basis in their return of income for the income year in which the person ceases to carry on the business:
+  - (ii) paragraph (b), by notifying the Commissioner of the allocation within the time within which the person is required to file a return of income for the income year in which the person ceases to carry on the business.
+
+**Extension of time: elections under subsection (4)(b)**
+
+(5B) The Commissioner may extend the time limit imposed under subsection (5)(b)(ii) in any case or class of cases.
 
 **Personal representative**
 
 (6) An election under subsection (4) may be made by a deceased’s personal representative.
 
-business, Commissioner, deduction, income year, New Zealand, notice, return of income
+**Elections under subsection (2) irrevocable**
+
+(7) An election made under subsection (2) cannot be revoked.
+
+business, Commissioner, deduction, income year, New Zealand, notify, return of income, tax position
 
 2004 No 35 s [EJ 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 3(1)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EJ 3(5) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 42(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) (and see [section 42(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(5): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 42(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) (and see [section 42(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(5B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 42(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) (and see [section 42(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(5B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 42(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) (and see [section 42(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(7) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 42(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) (and see [section 42(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(7): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 42(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) (and see [section 42(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3 list of defined terms **notice**: repealed (with effect on 1 April 2020), on 30 March 2021, by [section 42(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3 list of defined terms **notify**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 42(3)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3 list of defined terms **tax position**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 42(3)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352618) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -34660,7 +35206,8 @@ deduction, film production expenditure, film right, pay
 
 - (a) is of a personal property lease asset; and
 - (b) is not a finance lease; and
-- (c) is not a specified lease.
+- (c) is not a specified lease; and
+- (d) is not an operating lease to which [section EJ 10B](#LMS480780) applies.
 
 **Payments**
 
@@ -34680,9 +35227,95 @@ deduction, film production expenditure, film right, pay
 - (b) **term of the lease** has the meaning given in [section YA 1](#DLM1520575) (Definitions):
 - (c) **total of payments** is the total amount of the personal property lease payments.
 
-finance lease, income year, lease, lessee, pay, personal property lease asset, personal property lease payment, specified lease, term of the lease
+finance lease, income year, lease, lessee, operating lease, pay, personal property lease asset, personal property lease payment, specified lease, term of the lease
 
 2004 No 35 s [EJ 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 10(1)(d): inserted (with effect on 1 January 2019), on 30 March 2021, by [section 43(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352619) (and see [section 43(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352619) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 10 list of defined terms **operating lease**: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 43(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352619) (and see [section 43(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352619) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS480780"></a>
+
+#### EJ 10B IFRS leases
+
+**When this section applies**
+
+(1) This section applies in relation to an operating lease of a personal property lease asset (the **IFRS lease**), if—
+
+- (a) the person, as lessee, uses NZ IFRS 16 in their financial statements for the IFRS lease; and
+- (b) the lessor for the IFRS lease is not associated with the person; and
+- (c) the person does not sublease the personal property lease asset to another person; and
+- (d) the person irrevocably chooses to use this section for the IFRS lease, as evidenced by a return of income made in accordance with this section.
+
+**Deduction: de minimis**
+
+(2) If the initial right of use asset under NZ IFRS 16 is $100,000 or less and the remaining term of the IFRS lease under NZ IFRS 16 is 4 years or less initially and immediately after any extension starts, then the person, as lessee for the IFRS lease, is allowed, for an income year, a deduction for a positive amount, and has income for a negative amount, for the total amount recognised by the person through their profit and loss account for the IFRS lease for the income year, if the amount is in accordance with NZ IFRS 16.
+
+**Deduction: formula**
+
+(3) If subsection (2) does not apply, then the person, as lessee for the IFRS lease, is allowed, for an income year, a deduction for a positive amount, and has income for a negative amount, for amounts calculated using the formula—
+
+accounting amount − add-back adjustment + impairment and revaluation adjustment − make-good and direct costs adjustment.
+
+**Definition of items in formula**
+
+(4) In the formula in subsection (3),—
+
+- (a) **accounting amount** is the total amount recognised by the person through their profit and loss account for the IFRS lease for the income year, if the amount is in accordance with NZ IFRS 16:
+- (b) **add-back adjustment** is the total amount of the accounting measures in subparagraphs (i) and (ii), used by the person in accordance with IFRS through their profit and loss account for the income year—
+  - (i) impairment of the lease asset described in paragraph 33 of NZ IFRS 16 arising in the income year:
+  - (ii) revaluation or impairment of the lease asset described in paragraph 35 of NZ IFRS 16 arising in the income year:
+- (c) **impairment and revaluation adjustment** is the total amount of the add-back adjustment for any income year under paragraph (b) spread proportionally on a daily basis over the remaining income years of the lease term:
+- (d) **make-good and direct costs adjustment** is the total amount of the accounting measures in subparagraphs (i) and (ii), spread proportionally on a daily basis over the remaining income years of the lease term—
+  - (i) make-good costs for the lease described in paragraph 24(d) of NZ IFRS 16:
+  - (ii) direct costs for the lease described in paragraph 24(c) of NZ IFRS 16, if the person chooses to apply this subparagraph, as evidenced by a return of income made in accordance with this subparagraph.
+
+**Deduction: incurred**
+
+(5) The person, as lessee, is allowed a deduction for the IFRS lease for—
+
+- (a) make-good costs, described in subsection (4)(d)(i), for the income year that they incur the costs:
+- (b) direct costs, described in subsection (4)(d)(ii), for the income year that they incur the costs, if they have chosen to apply subsection (4)(d)(ii).
+
+**Wash-up: income or deduction**
+
+(6) The person, as lessee, has a deduction for a positive amount, and has income for a negative amount, for the income year in which the IFRS lease ends or does not meet a requirement in subsection (1)(a), (b), or (c), calculated using the formula—
+
+IFRS deductions − IFRS income − expenditure.
+
+**Definition of items in formula**
+
+(7) In the formula in subsection (6),—
+
+- (a) **IFRS deductions** is the total amount deducted for the IFRS lease for all income years, including when the person has not applied this section:
+- (b) **IFRS income** is the total amount of income for the IFRS lease for all income years, including when the person has not applied this section:
+- (c) **expenditure** is the amount of expenditure for the IFRS lease for all income years, ignoring this section.
+
+**Transitional deduction: retrospective treatment spread forward**
+
+(8) If the person has applied NZ IFRS 16 retrospectively for the IFRS lease or has not applied this section for the IFRS lease while they have applied NZ IFRS 16 for it, then the person is allowed a deduction for a positive amount and has income for a negative amount, spread in equal proportions over the income year and the following 4 income years, calculated using the formula—
+
+retrospective accounting expenditure − retrospective tax adjustments − previous tax deductions.
+
+**Definition of items in formula**
+
+(9) In the formula in subsection (8),—
+
+- (a) **retrospective accounting expenditure** is the total amount of expenditure or loss recognised under NZ IFRS 16 for the IFRS lease for the income years that the person has applied NZ IFRS 16 retrospectively for the IFRS lease or has not applied this section for the IFRS lease while they have applied NZ IFRS 16 for it, if the amount is in accordance with NZ IFRS 16:
+- (b) **retrospective tax adjustments** is the total amount of adjustments and deductions in subsections (4)(b), (c), and (d) and (5) for the income years that the person has applied NZ IFRS 16 retrospectively for the IFRS lease or has not applied this section for the IFRS lease while they have applied NZ IFRS 16 for it, treating subsections (4)(b), (c), and (d) and (5) as applying for those income years:
+- (c) **previous tax deductions** is the total amount of deductions not in accordance with NZ IFRS 16 and not provided by this section, for the income years that the person has applied NZ IFRS 16 retrospectively for the IFRS lease or has not applied this section for the IFRS lease while they have applied NZ IFRS 16 for it.
+
+amount, deduction, income, income year, NZ IFRS 16, operating lease, person, personal property lease asset
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 10B: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 44(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352625) (and see [section 44(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352625) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1515125"></a>
 
@@ -36257,7 +36890,7 @@ amount, deduction, dispose, income, income year, residential land, residential r
 
 **Exclusions**
 
-(5) The following sections set out the properties that are excluded from the definition of **residential rental property**:
+(5) The following sections set out the properties to which the deduction allocation rule in [section EL 4](#LMS223669) does not apply:
 
 - (a) [section EL 9](#LMS223680): the person’s main home:
 - (b) [section EL 10](#LMS223682): property held by the person on revenue account:
@@ -36282,6 +36915,7 @@ amount, associated person, company, deduction, employee, income year, interest, 
 <details><summary>Amendment history</summary>
 
 - Section EL 2: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 2(5): amended (with effect on 1 April 2019), on 30 March 2021, by [section 45(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352626) (and see [section 45(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352626) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -36291,7 +36925,7 @@ amount, associated person, company, deduction, employee, income year, interest, 
 
 In this subpart,—
 
-**land sales provisions** means [sections CB 6A to CB 15](#DLM6662300) (which relate to amounts derived from disposals of land)
+**land sales provisions** means [sections CB 6A to CB 15](#DLM6662300)  and [CZ 39](#LMS478297) (which relate to amounts derived from disposals of land)
 
 **residential income** means the following amounts that a person derives for an income year in relation to residential land:
 
@@ -36316,15 +36950,18 @@ In this subpart,—
 **residential rental property**—
 
 - (a) means residential land for which a person who owns the land is allowed a deduction relating to the use or disposal of the land; and
-- (b) includes land that, for a time in an income year, is residential land.
+- (b) includes land that, for a time in an income year, is residential land; and
+- (c) does not include properties that are excluded from the application of [section EL 4](#LMS223669) by [sections EL 9](#LMS223680), [EL 10](#LMS223682), [EL 11](#LMS223684), [EL 12](#LMS223686), and [EL 13](#LMS223688).
 
 acquire, amount, close company, deduction, depreciation recovery income, dispose, income, income year, land sales provisions, look-through company, net income, own, partnership, residential income, residential land, residential land-rich entity, residential portfolio, residential rental property, tax year, trustee
 
 <details><summary>Amendment history</summary>
 
 - Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section EL 3 **land sales provisions**: amended (with effect on 1 April 2019), on 23 March 2020, by [section 106(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258341) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 3 **land sales provisions**: amended (with effect on 27 March 2021), on 30 March 2021, by [section 46(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EL 3 **residential income** paragraph (d): amended (with effect on 1 April 2019), on 23 March 2020, by [section 106(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258341) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 3 **residential rental property** paragraph (b): amended (with effect on 1 April 2019), on 30 March 2021, by [section 46(2)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) (and see [section 46(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EL 3 **residential rental property** paragraph (c): inserted (with effect on 1 April 2019), on 30 March 2021, by [section 46(2)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) (and see [section 46(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -36666,13 +37303,14 @@ associated person, business, employee, employment, residential land
 
 #### EL 14 Continuity rules for companies
 
-Despite [sections EL 4](#LMS223669),[EL 5](#LMS223671), [EL 7](#LMS223675), and [EL 16](#LMS223696), a company may not allocate an unused excess amount to a later income year if [sections IA 5](#DLM1517695) and [IP 3](#DLM1517785) (which relate to tax losses carried forward) would apply to restrict the carrying forward of the amount to the later income year, treating the amount as if it were an unused tax loss component.
+Despite [sections EL 4](#LMS223669),[EL 5](#LMS223671), [EL 7](#LMS223675), and [EL 16](#LMS223696), a company may not allocate an unused excess amount to a later income year if [sections IA 5](#DLM1517695), [IB 3](#LMS486061), and [IP 3](#DLM1517785) (which relate to tax losses carried forward) would apply to restrict the carrying forward of the amount to the later income year, treating the amount as if it were an unused tax loss component.
 
 amount, company, income year, tax loss component
 
 <details><summary>Amendment history</summary>
 
 - Section EL 14: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 14: amended (with effect on 1 April 2020), on 30 March 2021, by [section 47](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468180) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -36846,7 +37484,7 @@ adjusted tax value, amount, associated person, income year, land, leasehold esta
 
 (1) This section applies for an income year when a person—
 
-- (a) derives income under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land); and
+- (a) derives income under section [CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (which relate to the bright-line test for residential land); and
 - (b) is allowed a deduction under [section DB 23](#DLM1513625) (Cost of revenue account property) in relation to the land.
 
 **Limited allocation**
@@ -36859,7 +37497,7 @@ bright-line income + net income from land.
 
 (3) In the formula,—
 
-- (a) **bright-line income** is the amount of income that the person derives for the income year under [section CB 6A](#DLM6662300):
+- (a) **bright-line income** is the amount of income that the person derives for the income year under section [CB 6A](#DLM6662300) or [CZ 39](#LMS478297):
 - (b) **net income from land** is the amount of net income that the person would have for the corresponding tax year if their only income were income under [sections CB 6 to CB 14](#DLM1512414) (which relate to amounts derived from the disposals of land).
 
 **Excess amounts carried forward**
@@ -36889,6 +37527,8 @@ amount, associated person, deduction, dispose, income, income year, net income, 
 <details><summary>Amendment history</summary>
 
 - Section EL 20: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 20(1)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 48(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468362) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EL 20(3)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 48(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468362) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -38239,7 +38879,7 @@ amount, financial arrangement, financial arrangements rules, income year
 - (b) the financial arrangement—
   - (i) includes in part an excepted financial arrangement; or
   - (ii) is treated by the person or its issuer, all or in part, as an equity instrument under IFRSs; or
-  - (iib) is, under NZIAS 17 and in the person's financial statements, classified as an operating lease; or
+  - (iib) is, under NZ IFRS 16 and in the person's financial statements, classified as an operating lease; or
   - (iii) is a foreign ASAP that is life financial reinsurance; or
   - (iv) is an agreement for the sale and purchase of property or services that is not a foreign ASAP.
 
@@ -38259,7 +38899,7 @@ amount, financial arrangement, financial arrangements rules, income year
 
 (3) For the purposes of this section, **equity instrument** has the same meaning as in NZIAS 32.
 
-agreement for the sale and purchase of property or services, amount, binding ruling, Commissioner, equity instrument, excepted financial arrangement, financial arrangement, financial arrangements rules, foreign ASAP, IFRS, income year, issue, life financial reinsurance, NZIAS 17, NZIAS 32
+agreement for the sale and purchase of property or services, amount, binding ruling, Commissioner, equity instrument, excepted financial arrangement, financial arrangement, financial arrangements rules, foreign ASAP, IFRS, income year, issue, life financial reinsurance, NZ IFRS 16, NZIAS 32
 
 2004 No 35 [s EW 15B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -38267,13 +38907,15 @@ agreement for the sale and purchase of property or services, amount, binding rul
 
 - Section EW 15I: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15I(1)(b)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 140(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400319) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15I(1)(b)(iib): amended (with effect on 1 January 2019), on 30 March 2021, by [section 49(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352629) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EW 15I(1)(b)(iii): replaced (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15I(1)(b)(iv): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15I(2)(c): replaced, on 18 March 2019, by [section 178(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55506) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 15I list of defined terms **binding ruling**: inserted, on 18 March 2019, by [section 178(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55506) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 15I list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15I list of defined terms **life financial reinsurance**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EW 15I list of defined terms **NZIAS 17**: added (with effect on 1 April 2008), on 6 October 2009, by [section 140(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400319) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15I list of defined terms **NZ IFRS 16**: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 49(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352629) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EW 15I list of defined terms **NZIAS 17**: repealed (with effect on 1 January 2019), on 30 March 2021, by [section 49(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352629) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EW 15I list of defined terms **NZIAS 32**: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -39770,7 +40412,8 @@ dispose, financial arrangement, owner’s interests, partner, partner’s intere
 
 - (a) [section GB 21](#DLM1516953) (Dealing that defeats intention of financial arrangements rules); or
 - (b) [section GC 7](#DLM1517093) (Excess amount payable by person); or
-- (c) [section GC 8](#DLM1517096) (Insufficient amount receivable by person).
+- (c) [section GC 8](#DLM1517096) (Insufficient amount receivable by person); or
+- (d) sections GC 20 and GC 21 (which relate to purchase price allocation).
 
 **Consideration**
 
@@ -39779,6 +40422,13 @@ dispose, financial arrangement, owner’s interests, partner, partner’s intere
 amount, consideration, pay
 
 2004 No 35 s [EW 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 48(1)(c): amended, on 30 March 2021, by [section 50(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352630) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EW 48(1)(d): inserted, on 30 March 2021, by [section 50(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352630) (and see [section 50(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352630) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Income and deduction provisions specifically related to financial arrangements
 
@@ -41870,7 +42520,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 - (g) [sections EW 9](#DLM1515252) (Persons to whom financial arrangements rules apply) and [EW 11(b)](#DLM1515256) (What financial arrangements rules do not apply to):
 - (h) [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation):
 - (i) [section GB 5](#DLM1516884) (Arrangements involving trust beneficiaries):
-- (j) [sections IA 2 to IA 9](#DLM1517687), [subpart IC](#DLM1517715), and [sections IP 3 to IP 7](#DLM1517785), [IZ 4](#DLM1517883), and [IZ 5](#DLM1517885) (which relate to the use of tax losses).
+- (j) [sections IA 2 to IA 9](#DLM1517687), [subparts IB](#LMS486067) and [IC](#DLM1517715), and [sections IP 3 to IP 7](#DLM1517785), [IZ 4](#DLM1517883), and [IZ 5](#DLM1517885) (which relate to the use of tax losses).
 
 **Business treated as if carried on in New Zealand**
 
@@ -41940,7 +42590,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 **Policyholders**
 
-(26) If the test in subsection (25) is met, the life insurance rules do not apply and the net attributable CFC income or loss of the CFC is the amount actuarially determined to be the part of the CFC’s net attributable CFC income or loss to which shareholders, and not policyholders in either the CFC or the parent company, are entitled.
+(26) If the test in subsection (25) is met, the net attributable CFC income or loss of the CFC is the amount actuarially determined to be the part of the CFC’s net attributable CFC income or loss to which shareholders, and not policyholders in either the CFC or the parent company, are entitled.
 
 **When subsection (26) does not apply**
 
@@ -41989,7 +42639,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 (35) *\[Repealed\]*
 
-absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributable FIF income method, attributed CFC income, attributed CFC loss, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, request, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument
+absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributable FIF income method, attributed CFC income, attributed CFC loss, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, request, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument
 
 2004 No 35 s [EX 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42008,6 +42658,7 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by [section 51(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166020) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by [section 51(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166020) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(13)(j): amended (with effect on 1 April 2020), on 30 March 2021, by [section 51(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352631) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EX 21(14)(a): amended, on 1 April 2018, by [section 83(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) (and see [section 83(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 161(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by [section 161(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -42016,9 +42667,10 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21(17) heading: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(24)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(26): amended (with effect on 2 November 2012), on 30 March 2021, by [section 51(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352631) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by [section 26(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226532) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(11)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by [section 26(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226532) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(28): amended, on 1 April 2014, by [section 52](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198248) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EX 21(29): amended, on 1 April 2018, by [section 83(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) (and see [section 83(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(31): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 23(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708508) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -42034,6 +42686,7 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 23(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708508) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21 list of defined terms **attributed repatriation**: repealed, on 24 February 2016, by [section 139(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391713) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 21 list of defined terms **branch equivalent income**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms **life insurance rules**: repealed (with effect on 2 November 2012), on 30 March 2021, by [section 51(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352631) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EX 21 list of defined terms **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -42787,12 +43440,19 @@ A **foreign investment fund**, or **FIF**, is any of the following
 
 - (a) a foreign company:
 - (b) a foreign superannuation scheme:
-- (c) an insurer under a life insurance policy, but not if the policy is offered or entered into in New Zealand (in which case the insurer must comply with the life insurance rules in relation to the policy):
+- (c) an insurer under a life insurance policy, but not if the policy is offered or entered into in New Zealand (in which case the insurer must comply with the rules for life insurers in relation to the policy):
 - (d) an entity described in schedule 25, [part A](#DLM1523381) (Foreign investment funds).
 
-FIF, foreign company, foreign investment fund, foreign superannuation scheme, life insurance policy, life insurance rules, offered or entered into in New Zealand
+FIF, foreign company, foreign investment fund, foreign superannuation scheme, life insurance policy, offered or entered into in New Zealand
 
 2004 No 35 s [EX 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EX 28(c): amended (with effect on 2 November 2012), on 30 March 2021, by [section 52(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352632) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EX 28 list of defined terms **life insurance rules**: repealed (with effect on 2 November 2012), on 30 March 2021, by [section 52(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352632) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Attributing interests in FIFs
 
@@ -45938,7 +46598,7 @@ actuarially determined, amount, class of policies, income, life insurer, policyh
 
 **First year part-year calculations: description**
 
-(2) For calculating their income tax liability for the tax year that corresponds to the income year that includes 1 July 2010, where 1 July 2010 is not the first day of the income year, the life insurer treats references, in the new life insurance rules and in the rules they replace, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the **part-years**) within that first tax year, divided by 1 July 2010 (for example: a rule to calculate an amount of policyholder income for an income year under the replaced rules means the calculation is done for the relevant part-year before 1 July 2010. A rule to calculate an opening reserve amount under [sections EY 23 to EY 27](#DLM1515849) at the beginning of an income year under the new rules means the calculation is done on 1 July 2010, at the beginning of the relevant part-year).
+(2) For calculating their income tax liability for the tax year that corresponds to the income year that includes 1 July 2010, where 1 July 2010 is not the first day of the income year, the life insurer treats references, in the rules for life insurers, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the **part-years**) within that first tax year, divided by 1 July 2010 (for example: a rule to calculate an amount of policyholder income for an income year under the replaced rules means the calculation is done for the relevant part-year before 1 July 2010. A rule to calculate an opening reserve amount under [sections EY 23 to EY 27](#DLM1515849) at the beginning of an income year under the new rules means the calculation is done on 1 July 2010, at the beginning of the relevant part-year).
 
 **Part-year calculations: effect**
 
@@ -45980,6 +46640,7 @@ amount, class of policies, deduction, early life regime application day, income,
 <details><summary>Amendment history</summary>
 
 - Section EY 5: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 5(2): amended (with effect on 1 July 2010), on 30 March 2021, by [section 53](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352633) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by [section 45(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(3B) heading: inserted, on 1 April 2014, by [section 57(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(3B): inserted, on 1 April 2014, by [section 57(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -46017,9 +46678,9 @@ actuarially determined, actuary, Commissioner
 
 #### EY 7 Meaning of claim
 
-**Meaning in life insurance rules**
+**Meaning in rules for life insurers**
 
-(1) In the life insurance rules, **claim**—
+(1) In the rules for life insurers, **claim**—
 
 - (a) means the amount that a life insurer is liable to pay under a life insurance policy because the contingency against which the life insured is covered under the policy has occurred; subsections (2) to (5) expand on “the amount that a life insurer is liable to pay”:
 - (b) excludes a payment made by a life insurer on the transfer of some or all of its life insurance business:
@@ -46055,13 +46716,16 @@ actuarially determined, actuary, Commissioner
 
 (5) For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay may be zero.
 
-actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, premium
+actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insured, life insurer, pay, premium
 
 2004 No 35 s [EY 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EY 7(1) heading: amended (with effect on 1 July 2010), on 30 March 2021, by [section 54(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352634) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EY 7(1): amended (with effect on 1 July 2010), on 30 March 2021, by [section 54(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352634) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 7(1)(b): amended, on 1 July 2010, by [section 187(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2145206) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 7 list of defined terms **life insurance rules**: repealed (with effect on 1 July 2010), on 30 March 2021, by [section 54(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352634) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -46208,7 +46872,7 @@ business, full reinsurance, income year, life insurance, life insurance policy, 
 
 **No avoidance effect**
 
-(8) The fund must not have been established, and must not be being used at any time in the income year, in a way that has the effect of defeating the intent and application of the life insurance rules.
+(8) The fund must not have been established, and must not be being used at any time in the income year, in a way that has the effect of defeating the intent and application of the rules for life insurers.
 
 **FMA approval required**
 
@@ -46245,7 +46909,7 @@ business, full reinsurance, income year, life insurance, life insurance policy, 
 - (a) a former employee, in the case of deferred benefits relating to prior employment:
 - (b) a relative or dependent of an employee, in the case of benefits arising from the employee’s or former employee’s membership in the fund.
 
-apply, associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee
+apply, associated, company, employee, employer, income year, life insurance, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee
 
 2004 No 35 s [GD 8(1), (3)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -46256,6 +46920,7 @@ apply, associated, company, employee, employer, income year, life insurance, lif
 - Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(8): amended (with effect on 2 November 2012), on 30 March 2021, by [section 55(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352635) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 11(9) heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(9): amended, on 2 June 2016, by [section 39(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516048) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 11(9): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -46268,6 +46933,7 @@ apply, associated, company, employee, employer, income year, life insurance, lif
 - Section EY 11(13): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(13A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 39(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516048) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EY 11 list of defined terms **life insurance rules**: repealed (with effect on 2 November 2012), on 30 March 2021, by [section 55(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352635) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 11 list of defined terms **superannuation contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 188(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -47878,6 +48544,125 @@ amount, commercial production, controlled foreign company, deduction, dispose, i
 class, income year, lease, national average market value, rolling average value, specified livestock
 
 2004 No 35 s [EZ 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="LMS481604"></a>
+
+#### EZ 4B Cattle destroyed because of *Mycoplasma bovis*: spreading
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person who owns or carries on a business has mixed-age cows on hand at the start of an income year (the **cull year**) before the 2028–29 income year that they—
+  - (i) use for breeding in the ordinary course of carrying on the business; and
+  - (ii) valued under the national standard cost scheme or the cost price method in the previous income year; and
+- (b) in the cull year, some or all of the person’s cattle (the **destroyed cattle**) are destroyed, because of *Mycoplasma bovis*, pursuant to—
+  - (i) a power exercised under [section 121](../1993/95-biosecurity-act-1993.md#DLM316321) of the Biosecurity Act 1993:
+  - (ii) a direction given under [section 122](../1993/95-biosecurity-act-1993.md#DLM316331) of that Act; and
+- (c) either,—
+  - (i) if the cull year is before the 2019–20 income year, the number of mixed-age cows valued under the national standard cost scheme or the cost price method that the person has on hand at the end of the income year following the cull year is at least 75% of the number of mixed-age cows valued under the national standard cost scheme or the cost price method that the person had on hand at the start of the cull year; or
+  - (ii) in any other case, the number of mixed-age cows valued under the national standard cost scheme or the cost price method that the person expects to have on hand at the end of the income year following the cull year is at least 75% of the number of mixed-age cows valued under the national standard cost scheme or the cost price method that the person had on hand at the start of the cull year.
+
+**Timing of income**
+
+(2) The person may choose to allocate the amount of income calculated using the formula in subsection (5) equally between the 6 income years following the cull year.
+
+**Timing of deduction**
+
+(3) When a person makes an election under subsection (2), part of any deduction that the person is allowed for the value that their livestock valued under [subpart EC](#DLM1514340) (Valuation of livestock) had at the end of the income year before the cull year, as calculated under [section EC 2](#DLM1514344) (Valuation of livestock), is allocated equally between the 6 income years following the cull year. The part must reflect the value, as calculated under that section at the end of the income year before the cull year using whichever of the national standard cost scheme or the cost price method the person used in the income year before the cull year, of the same number of each class of livestock to which the amount of income allocated under subsection (2) relates.
+
+**Business ceasing**
+
+(4) If the person stops owning or carrying on the business in an income year (the **cessation year**) before the seventh income year following the cull year, to the extent to which it has not been allocated to income years before the cessation year,—
+
+- (a) the amount of income calculated using the formula in subsection (5) is allocated to the cessation year; and
+- (b) the part of any deduction allocated under subsection (3) is allocated to the cessation year.
+
+**First formula**
+
+(5) The formula referred to in subsections (2) and (4) is—
+
+Σ(number × (sale proceeds + compensation) ÷ culled stock).
+
+**Definition of items in formula**
+
+(6) The items in the formula in subsection (5) are defined in subsections (7) to (11).
+
+**Σ**
+
+(7) **Σ** is the symbol for the summation of the amounts calculated using the formula in the brackets that follow that symbol for each of the following classes of each of the beef cattle and dairy cattle types of livestock:
+
+- (a) rising 1 year heifers:
+- (b) rising 2 year heifers:
+- (c) mixed-age cows:
+- (d) breeding bulls.
+
+**Number**
+
+(8) **Number**, for a class of livestock, is the number that is the lesser of the following 2 numbers, or the first number if they are the same:
+
+- (a) the number that is the greater of zero and the number calculated using the formula in subsection (12):
+- (b) the number of livestock of that class that—
+  - (i) were breeding stock or stock that the person expected to be capable of, and intended to be used for, breeding upon reaching maturity; and
+  - (ii) the person valued under the national standard cost scheme or the cost price method in the income year before the cull year.
+
+**Sale proceeds**
+
+(9) **Sale proceeds**, for a class of livestock, is the amount of income the person derives as consideration for the disposal of livestock of that class, including their carcasses, that are part of the destroyed cattle.
+
+**Compensation**
+
+(10) **Compensation**, for a class of livestock, is the amount of income the person derives that is compensation to which the person is entitled under [section 162A](../1993/95-biosecurity-act-1993.md#DLM316743) of the Biosecurity Act 1993 and that the person receives by the end of the income year following the cull year, but only to the extent to which that compensation is for—
+
+- (a) any excess of the value of the destroyed cattle that belong to that class used in the calculation of that compensation over the amount of income described in subsection (9) for that class; and
+- (b) any excess of the cost of replacement cattle of the same class that the person acquires and intends to be used for breeding over the amount of income that would, in the absence of this paragraph, be described in this subsection.
+
+**Culled stock**
+
+(11) **Culled stock**, for a class of livestock, is the number of livestock of that class that are part of the destroyed cattle.
+
+**Second formula**
+
+(12) The formula referred to in subsection (8) is—
+
+valuation method breeding stock + culled stock – opening stock.
+
+**Definition of items in second formula**
+
+(13) In the formula in subsection (12), for a class of livestock,—
+
+- (a) **valuation method breeding stock** is the number of livestock of that class that—
+  - (i) were breeding stock or stock that the person expected to be capable of, and intended be used for, breeding upon reaching maturity; and
+  - (ii) the person valued under the national standard cost scheme or the cost price method in the income year before the cull year:
+- (b) **culled stock** is the number of livestock of that class that are part of the destroyed cattle:
+- (c) **opening stock** is the number of livestock of that class that the person had on hand at the start of the cull year.
+
+**How elections made**
+
+(14) A person makes an election under subsection (2) by notifying the Commissioner,—
+
+- (a) if the cull year is the 2020–21 income year or an earlier income year, by the date of filing their return of income for the 2020–21 income year; or
+- (b) in any other case, by the date of filing their return of income for the cull year.
+
+**Elections irrevocable**
+
+(15) An election made under subsection (2) cannot be revoked.
+
+**When election treated as never having been made**
+
+(16) A person who makes an election under subsection (2) is treated as never having made the election if the number of mixed-age cows valued under the national standard cost scheme or the cost price method that the person has on hand at the end of the income year following the cull year is less than 75% of the number of mixed-age cows valued under the national standard cost scheme or the cost price method that the person had on hand at the start of the cull year.
+
+**Relationship with sections CG 6 and DB 49**
+
+(17) This section overrides [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock) and [DB 49](#DLM1513726) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+
+amount, business, class, Commissioner, cost price, deduction, income, income year, national standard cost scheme, notify, return of income
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 4B: inserted (with effect on 1 April 2017), on 30 March 2021, by [section 56(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352640) (and see [section 56(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352640) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1515990"></a>
 
@@ -51510,17 +52295,162 @@ amount, deduction, depreciable property, depreciation loss, depreciation recover
 
 </details>
 
+### Income equalisation schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2017), on 30 March 2021, by [section 57(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468192) (and see [section 57(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468192) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS484606"></a>
+
+#### EZ 80 Refund of excess deposit in main income equalisation account as consequence of election under section EZ 4B
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person makes an election under [section EZ 4B(2)](#LMS481604) (Cattle destroyed because of *Mycoplasma bovis*: spreading); and
+- (b) as a consequence of the election, the person’s deposits for an accounting year, less the amount of any refund made to the person for the accounting year under [section EH 8](#DLM1514837) (Refund of excess deposit), are more than their main maximum deposit for the accounting year.
+
+**Refund**
+
+(2) The Commissioner must refund the excess to the person from deposits the person made for the accounting year—
+
+- (a) to the extent to which, at the time the election is made, the person has sufficient deposits made for the accounting year in their main income equalisation account to enable the Commissioner to do so; and
+- (b) as soon as practicable after the election is made.
+
+**Treatment of interest**
+
+(3) The amount of the refund must include any interest payable under [section EH 6](#DLM1514831) (Interest on deposits in main income equalisation account) on a deposit from which the excess must be refunded.
+
+**When subsection (5) applies**
+
+(4) Subsection (5) applies when the Commissioner is unable to refund the full amount of the excess to the person from deposits the person made for the accounting year because some or all of those deposits (the **refunded deposits**) have already been refunded to the person under [section EH 13](#DLM1514848) or [EH 15](#DLM1514852) (which relate to refunds from main income equalisation accounts).
+
+**Treatment of certain deposits**
+
+(5) The earliest of the refunded deposits to have been refunded, to the extent necessary to make up the shortfall, are treated as—
+
+- (a) not having been refunded under [section EH 13](#DLM1514848) or [EH 15](#DLM1514852), as applicable; and
+- (b) having been refunded under this section.
+
+**Income when refund given**
+
+(6) A refund under this section is,—
+
+- (a) to the extent to which the refund is interest payable under [section EH 6](#DLM1514831), income under [section CZ 37(1)](#LMS478224) (Income equalisation schemes); and
+- (b) to the extent to which the refund is not interest payable under [section EH 6](#DLM1514831), excluded income under [section CZ 37(2)](#LMS478224).
+
+**Modified application of section EH 6**
+
+(7) [Section EH 6](#DLM1514831) applies to a deposit that forms all or part of the excess, other than a deposit that has been refunded before the election is made, with the following modifications:
+
+- (a) interest is computed with daily rests from the date of acknowledgment of the receipt of the deposit until the date the election is made:
+- (b) interest on the deposit accrues until the earlier of—
+  - (i) 31 March in each year; and
+  - (ii) the date the election is made.
+
+**Relationship with section EH 8**
+
+(8) This section overrides [section EH 8](#DLM1514837).
+
+accounting year, amount, Commissioner, deposit, excluded income, income, interest, main income equalisation account, main maximum deposit, pay, year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 80: inserted (with effect on 1 April 2017), on 30 March 2021, by [section 57(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468192) (and see [section 57(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468192) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS484614"></a>
+
+#### EZ 81 Refund of excess deposit in adverse event income equalisation account as consequence of election under section EZ 4B
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person makes an election under [section EZ 4B(2)](#LMS481604) (Cattle destroyed because of *Mycoplasma bovis*: spreading); and
+- (b) as a consequence of the election, the person’s adverse event deposits for an accounting year ignoring [section EH 60](#DLM1514972) (Transfer of deposit), less the amount of any refund made to the person for the accounting year under [section EH 42](#DLM1514933) (Refund of excess deposit), are more than their adverse event maximum deposit for the accounting year.
+
+**Refund**
+
+(2) The Commissioner must refund the excess to the person from deposits the person made for the accounting year—
+
+- (a) to the extent to which, at the time the election is made, the person has sufficient deposits made for the accounting year in their main income equalisation account to enable the Commissioner to do so; and
+- (b) as soon as practicable after the election is made.
+
+**Treatment of interest**
+
+(3) The amount of the refund must include any interest payable under [sections EH 6](#DLM1514831) and [EH 40](#DLM1514927) (which relate to interest on deposits in income equalisation accounts) on a deposit from which the excess must be refunded.
+
+**When subsection (5) applies**
+
+(4) Subsection (5) applies when the Commissioner is unable to refund the full amount of the excess to the person from deposits the person made for the accounting year because some or all of those deposits (the **refunded deposits**) have already been refunded to the person under [section EH 13](#DLM1514848), [EH 15](#DLM1514852), or [EH 45](#DLM1514940) (which relate to refunds from income equalisation accounts).
+
+**Treatment of certain deposits**
+
+(5) The earliest of the refunded deposits to have been refunded, to the extent necessary to make up the shortfall, are treated as—
+
+- (a) not having been refunded under [section EH 13](#DLM1514848), [EH 15](#DLM1514852), or [EH 45](#DLM1514940), as applicable; and
+- (b) having been refunded under this section.
+
+**Income when refund given**
+
+(6) A refund under this section is,—
+
+- (a) to the extent to which the refund is interest payable under [section EH 6](#DLM1514831) or [EH 40](#DLM1514927), income under [section CZ 37(1)](#LMS478224) (Income equalisation schemes); and
+- (b) to the extent to which the refund is not interest payable under [section EH 6](#DLM1514831) or [EH 40](#DLM1514927), excluded income under [section CZ 37(2)](#LMS478224).
+
+**Modified application of section EH 6**
+
+(7) [Section EH 6](#DLM1514831) applies to a deposit that forms all or part of the excess, other than a deposit that has been refunded before the election is made, with the following modifications:
+
+- (a) interest is computed with daily rests from the date on which the deposit was transferred to the main income equalisation account until the date the election is made:
+- (b) interest on the deposit accrues until the earlier of—
+  - (i) 31 March in each year; and
+  - (ii) the date the election is made.
+
+**Relationship with section EH 42**
+
+(8) This section overrides [section EH 42](#DLM1514933).
+
+**Some definitions**
+
+(9) In this section,—
+
+**adverse event deposit** has the meaning given in [section EH 62](#DLM1514984) (Other definitions)
+
+**deposit**—
+
+- (a) means an adverse event deposit; and
+- (b) includes an adverse event deposit that has been transferred to a main income equalisation account under [section EH 60](#DLM1514972) or [EZ 82](#LMS179935); and
+- (c) includes, for the purposes of subsections (3) and (7)(a) and (b), interest that is added to a deposit, as defined in paragraphs (a) and (b), under [section EH 6(5)](#DLM1514831) or [EH 40(4)](#DLM1514927)
+
+**main income equalisation account** has the meaning given in [section EH 36](#DLM1514902) (Other definitions).
+
+accounting year, adverse event deposit, adverse event maximum deposit, amount, Commissioner, deposit, excluded income, income, interest, main income equalisation account, pay, year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 81: inserted (with effect on 1 April 2017), on 30 March 2021, by [section 57(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468192) (and see [section 57(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468192) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EZ 81(9) **deposit** paragraph (b): amended (with effect on 18 March 2019), on 30 March 2021, by [section 60](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468365) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 ### Adverse event income equalisation accounts
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 March 2019, by [section 191](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55516) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Heading: repealed (with effect on 18 March 2019), on 30 March 2021, by [section 58](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468193) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
 <a id="LMS179935"></a>
 
-#### EZ 80 Transfers of deposits when adverse event income equalisation accounts abolished
+#### EZ 82 Transfers of deposits when adverse event income equalisation accounts abolished
 
 **When this section applies**
 
@@ -51542,7 +52472,8 @@ adverse event income equalisation account, Commissioner, deduction, income year,
 
 <details><summary>Amendment history</summary>
 
-- Section EZ 80: inserted, on 18 March 2019, by [section 191](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55516) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 82: inserted, as section EZ 80, on 18 March 2019, by [section 191](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55516) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 82: renumbered (with effect on 18 March 2019), on 30 March 2021, by [section 59](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468363) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -52390,7 +53321,7 @@ amount, business, settlement of relationship property
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land), and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
+(1) This section applies for the purposes of [sections CB 6A](#DLM6662300), [CB 16A](#DLM6663109), [CZ 39](#LMS478297), and [CZ 40](#LMS478299) (which relate to the bright-line test for residential land), and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
 
 **Transfer at cost**
 
@@ -52398,15 +53329,16 @@ amount, business, settlement of relationship property
 
 **Date of acquisition**
 
-(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [section CB 6A(1) to (4B)](#DLM6662300).
+(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [sections CB 6A(1) to (5)](#DLM6662300) and [CZ 39(2) to (6)](#LMS478297).
 
 date of transfer, dispose, residential land, settlement of relationship property
 
 <details><summary>Amendment history</summary>
 
 - Section FB 3A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 12(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567232) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FB 3A(1): amended (with effect on 27 March 2021), on 30 March 2021, by [section 61(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468366) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FB 3A(1): amended, on 23 March 2020, by [section 115(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS237696) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section FB 3A(3): amended (with effect on 1 October 2015), on 23 March 2020, by [section 115(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS237696) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FB 3A(3): amended (with effect on 27 March 2021), on 30 March 2021, by [section 61(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468366) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -53188,7 +54120,7 @@ cash basis person, financial arrangement, property, trustee
 
 **Residential land**
 
-(2) [Section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) does not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
+(2) Section [CB 6A](#DLM6662300) and [CZ 39](#LMS478297) (which relate to the bright-line test for residential land) do not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
 
 **Cost of residential land**
 
@@ -53202,7 +54134,7 @@ deduction, dispose, income, land, person, residential land
 <details><summary>Amendment history</summary>
 
 - Section FC 9: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 15(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567235) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FC 9(2): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 95(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21148) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 9(2): amended (with effect on 27 March 2021), on 30 March 2021, by [section 62](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468367) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -53343,8 +54275,9 @@ attributable FIF income method, CFC, FIF, income, income interest, interest, New
 - (cc) a company that is resident in New Zealand if a trustee who meets the requirements of paragraph (d) or (db)—
   - (i) holds total ownership interests in the company of 50% or more:
   - (ii) has control of the company by any other means:
+- (cd) the trustee of a trust on which a non-resident makes a settlement in or before the income year and for which 50% or more of the value of settlements made on the trust in or before the income year is from settlements made by the non-resident or by a person who is associated with the non-resident in the income year:
 - (d) the trustee of a trust if 50% or more of the value of settlements made on the trust is from settlements made by—
-  - (i) a non-resident or an associated person of a non-resident:
+  - (i) *\[Repealed\]*
   - (ii) a person who is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
   - (iii) a group of persons who act in concert, each of whom is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
 - (db) the trustee of a trust if a person described in paragraphs (a) to (cc), or would be described by this paragraph or paragraph (d) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored, has the power to appoint or remove a trustee of the trust other than for the purpose of protecting a security interest:
@@ -53377,12 +54310,12 @@ attributable FIF income method, CFC, FIF, income, income interest, interest, New
 
 (3) For the purposes of this section, a company resident in New Zealand is treated as being a non-resident company if it is treated under a double tax agreement as not being resident in New Zealand.
 
-**Associated persons**
+**Association between person and non-resident relative for subsection (1)**
 
 (4) A resident of New Zealand and a relative who is a non-resident are not associated persons—
 
-- (a) in relation to a company for the purposes of subsection (1)(b)(ii), if the non-resident does not have a direct or indirect ownership interest in the company:
-- (b) in relation to a trust for the purposes of subsection (1)(d)(i), if the non-resident has not made a settlement on the trust.
+- (a) in relation to a company for the purposes of subsection (1)(b)(ii), if the non-resident does not have a direct or indirect ownership interest in the company.
+- (b) *\[Repealed\]*
 
 **New Zealand banking group of Crown-owned registered bank**
 
@@ -53397,7 +54330,9 @@ associated person, attributable FIF income method, CFC, company, double tax agre
 - Section FE 2(1)(cb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 106(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736104) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)(cb)(i): replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 171(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569731) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 2(1)(cc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 106(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736104) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)(cd): inserted (with effect on 1 April 2015), on 30 March 2021, by [section 63(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352641) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(1)(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 106(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736104) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)(d)(i): repealed (with effect on 1 April 2015), on 30 March 2021, by [section 63(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352641) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(1)(db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 106(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736104) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 51(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1)(f): added (with effect on 30 June 2009), on 6 October 2009, by [section 207(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400534) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -53407,7 +54342,9 @@ associated person, attributable FIF income method, CFC, company, double tax agre
 - Section FE 2(1B) heading: inserted, on 30 March 2017, by [section 101(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B): inserted, on 30 March 2017, by [section 101(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B)(a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 97](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12310) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FE 2(4) heading: replaced (with effect on 1 April 2015), on 30 March 2021, by [section 63(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352641) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(4): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 106(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736104) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(4)(b): repealed (with effect on 1 April 2015), on 30 March 2021, by [section 63(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352641) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 51(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 51(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 51(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -53750,15 +54687,15 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 
 (1) This section applies to an excess debt entity or a natural person if [section FE 5](#DLM1516413) requires the entity or person to apportion their interest expenditure for an income year under this section. A natural person is treated as an excess debt entity for the purposes of this section other than in the item **threshold amount**.
 
-**Formula**
+**General formula**
 
-(2) The excess debt entity is treated under [section CH 9](#DLM1512867) (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
+(2) An excess debt entity having a worldwide group that is not given by [section FE 31D](#DLM6441801) is treated under [section CH 9](#DLM1512867) (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
 
-(total deduction − mismatch + FRD − adjust) × (total debt − concession) ÷ total debt<br>× (group debt percentage − threshold amount) ÷ group debt percentage.
+(total deduction − mismatch + FRD − adjust) × (total debt − concession) ÷ total debt<br>× group debt factor.
 
 **Items in formula**
 
-(3) In the formula,—
+(3) In the formula in subsection (2),—
 
 - (a) **total deduction** is the whole amount of the excess debt entity’s deduction for interest that would be allowed, in the absence of [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements), under any of [sections DB 6 to DB 8](#DLM1513584) (which relate to deductions for interest expenditure) less—
   - (i) the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under [sections FE 3](#DLM1516402) and [FE 28](#DLM1516517), but this does not include an amount referred to in subparagraph (ii); and
@@ -53774,23 +54711,63 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
   - (iv) zero, if the group finance cost is $2,000,000 or more and subparagraph (i) does not apply:
 - (b) **total debt** is the total amount of the debt of the excess debt entity’s New Zealand group for the income year as calculated under [section FE 15](#DLM1516452), before allowing for a reduction under [section FE 13](#DLM1516446):
 - (c) **concession** is any reduction allowed under [section FE 13](#DLM1516446) in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when [section FE 8(1)(a) or (b)](#DLM1516435) applies:
+- (cb) **group debt factor** is—
+  - (i) 1, if the excess debt entity’s New Zealand group has a debt percentage for the income year equal to zero; or
+  - (ii) the amount calculated by subtracting from 1 the amount calculated by dividing the threshold amount in paragraph (e) for the excess debt entity by the group debt percentage in paragraph (d) for the excess debt entity:
 - (d) **group debt percentage** is the debt percentage of the excess debt entity’s New Zealand group for the income year:
 - (e) **threshold amount** is, as applicable,—
   - (i) if the excess debt entity is none of an excess debt outbound company, an excess debt entity with a worldwide group given by [section FE 31D](#DLM6441801), and a trustee who is described in [section FE 2(1)(g)](#DLM1516400), the greater of 60% and 110% of the debt percentage of their worldwide group:
   - (ii) if the person is a natural person who is not described in [section FE 2(1)(g)](#DLM1516400), 60%:
   - (iii) if the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), the greater of 75% and 110% of the debt percentage of their worldwide group:
-  - (iiib) if the excess debt entity has a worldwide group given by [section FE 31D](#DLM6441801), the greater of 60% and 100% of the debt percentage of their worldwide group:
+  - (iiib) *\[Repealed\]*
   - (iv) if the person is a natural person who is described in [section FE 2(1)(g)](#DLM1516400), 75%.
+
+**Formula for excess debt entities with worldwide group given by section FE 31D**
+
+(3B) An excess debt entity having a worldwide group that is given by [section FE 31D](#DLM6441801) is treated under [section CH 9](#DLM1512867) as deriving in the income year an amount of income that is the greater of zero and the amount calculated for the income year using the formula—
+
+(related interest – mismatch + FRD2) × (total debt – concession) ÷ total debt × group debt comparison factor.
+
+**Definition of items in formula**
+
+(3C) In the formula in subsection (3B),—
+
+- (a) **related interest** is the whole amount of the excess debt entity’s interest, incurred under financial arrangements meeting the requirements of [section FE 18(3B)](#DLM1516461) for removal of a financial arrangement from the measurement of total group debt for the entity’s worldwide group, that would be allowed, in the absence of [subpart FH](#LMS65879), as a deduction under any of [sections DB 6 to DB 8](#DLM1513584) less—
+  - (i) the total amount of deductions allowed for interest payable to a company that is a member of the entity’s New Zealand group under [sections FE 3](#DLM1516402) and [FE 28](#DLM1516517) and not included in the amount given by subparagraph (ii); and
+  - (ii) the total amount of deductions allowed for interest payable under a financial arrangement excluded from the total group debt for the entity’s New Zealand group under [section FE 15](#DLM1516452):
+- (b) **mismatch** is the total of amounts denied as deductions in the income year under [section FH 3](#LMS65823) as unrecognised amounts under section FH 3(2) and as interest under [sections FH 7](#LMS65831) and [FH 11](#LMS65839):
+- (c) **FRD2** is the total amount of dividends paid by the excess debt entity for fixed-rate foreign equity or fixed-rate shares that—
+  - (i) are issued by the entity; and
+  - (ii) are held by a person resident in New Zealand who is not a company that is a member of the entity’s New Zealand group; and
+  - (iii) would be removed under [section FE 18(3B)](#DLM1516461) from the measurement of total group debt of the entity’s worldwide group if that provision applied to fixed-rate foreign equity and fixed-rate shares:
+- (d) **total debt** is the total amount of the debt of the excess debt entity’s New Zealand group for the income year as calculated under [section FE 15](#DLM1516452), before allowing for a reduction under [section FE 13](#DLM1516446):
+- (e) **concession** is any reduction allowed under [section FE 13](#DLM1516446) in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when [section FE 8(1)(a) or (b)](#DLM1516435) applies:
+- (f) **group debt comparison factor** is—
+  - (i) 1, if the excess debt entity’s New Zealand group or the excess debt entity’s worldwide group has a debt percentage under [section FE 12(3)](#DLM1516444) equal to zero for the income year; or
+  - (ii) the amount calculated using the formula in subsection (3D), if subparagraph (i) does not apply.
+
+**Formula for group debt comparison factor**
+
+(3D) The group debt comparison factor under subsection (3C)(f)(ii) for an excess debt entity and an income year is the amount calculated using the formula—
+
+(New Zealand group debt percentage – threshold amount) ÷ (New Zealand group debt percentage – worldwide group debt percentage).
+
+**Definition of item in formula**
+
+(3E) In the formula in subsection (3D), **threshold amount** is the amount that is the greater of 60% and the debt percentage of the excess debt entity’s worldwide group for the income year.
 
 **Alternative calculation**
 
-(4) If a company that is in the same wholly-owned group of companies as the excess debt entity has a deduction for interest under any of [sections DB 6 to DB 8](#DLM1513584), the company may choose to be treated as deriving the income that the excess debt entity would otherwise, under subsection (2), be treated as deriving for the income year. The amount of income is not calculated using the formula in subsection (2) but is limited as set out in subsection (5).
+(4) If a company that is in the same wholly-owned group of companies as the excess debt entity has a deduction for interest under any of [sections DB 6 to DB 8](#DLM1513584), the company may choose to be treated as deriving the income that the excess debt entity would otherwise, under subsection (2) or (3B), be treated as deriving for the income year. The amount of income is not calculated using the formula in subsection (2) or (3B) but is limited as set out in subsection (5).
 
 **Limitation on election amount**
 
-(5) The amount of income for which the company may make the election under subsection (4) must not be more than the total amount of deductions that the company has for interest for the income year, having taken into account any other income that the company chooses to treat itself as deriving under subsection (4).
+(5) The amount of income for which the company may make the election under subsection (4), when added to any other income that the company chooses to treat itself as deriving under subsection (4), must not exceed—
 
-amount, company, deduction, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, total group debt, trustee, wholly owned group of companies
+- (a) the total amount of deductions that the company has for interest in the income year, except if paragraph (b) applies; or
+- (b) the total amount of the company’s interest, incurred under financial arrangements meeting the requirements of [section FE 18(3B)](#DLM1516461), if the excess debt entity has a worldwide group given by [section FE 31D](#DLM6441801).
+
+amount, company, deduction, dividend, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, resident in New Zealand, total group debt, total worldwide debt, trustee, wholly owned group of companies
 
 2004 No 35 s [FG 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -53798,8 +54775,12 @@ amount, company, deduction, excess debt entity, excess debt outbound company, fi
 
 - Section FE 6(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 211(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 211(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(2) heading: replaced, on 30 March 2021, by [section 64(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(2): amended, on 30 March 2021, by [section 64(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(2) formula: amended (with effect on 1 July 2018), on 30 March 2021, by [section 64(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(2) formula: amended, on 1 July 2018, by [section 21(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(2) formula: amended (with effect on 30 June 2009), on 6 October 2009, by [section 211(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3): amended, on 30 March 2021, by [section 64(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(3)(a): amended, on 1 July 2018, by [section 21(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 211(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by [section 45(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -53811,19 +54792,32 @@ amount, company, deduction, excess debt entity, excess debt outbound company, fi
 - Section FE 6(3)(ac)(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(ac)(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(ac)(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)(cb): inserted (with effect on 1 July 2018), on 30 March 2021, by [section 64(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(3)(e): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 88(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981168) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 6(3)(e)(i): replaced, on 1 July 2018, by [section 21(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section FE 6(3)(e)(iiib): inserted, on 1 July 2018, by [section 21(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 6(3)(e)(iiib): repealed, on 30 March 2021, by [section 64(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3B) heading: inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3B): inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3C) heading: inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3C): inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3D) heading: inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3D): inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3E) heading: inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6(3E): inserted, on 30 March 2021, by [section 64(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(4) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(4): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(4): amended, on 30 March 2021, by [section 64(8)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section FE 6(5): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(5): replaced, on 30 March 2021, by [section 64(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6 list of defined terms **dividend**: inserted, on 30 March 2021, by [section 64(10)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6 list of defined terms **excess debt outbound company**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 88(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981168) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 6 list of defined terms **fixed establishment**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 119(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6 list of defined terms **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6 list of defined terms **fixed-rate share**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6 list of defined terms **New Zealand resident**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 119(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6 list of defined terms **related-party debt**: inserted (with effect on 1 July 2018), on 23 March 2020, by [section 119(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217821) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 6 list of defined terms **resident in New Zealand**: inserted, on 30 March 2021, by [section 64(10)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FE 6 list of defined terms **total worldwide debt**: inserted, on 30 March 2021, by [section 64(10)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6 list of defined terms **wholly owned group of companies**: added (with effect on 1 April 2008), on 29 August 2011 by [section 45(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -54100,13 +55094,13 @@ income year
 
 **Requirement for worldwide group**
 
-(2) If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in [section FE 5(1)(a)](#DLM1516413), or more than 75% as described in section FE 5(1)(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in [sections FE 17](#DLM1516459) and [FE 18](#DLM1516461).
+(2) If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in [section FE 5(1)(a) or (ab)](#DLM1516413), or more than 75% as described in section FE 5(1)(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in [sections FE 17](#DLM1516459) and [FE 18](#DLM1516461).
 
 **Debt percentage of group**
 
-(3) A debt percentage of a group is the amount calculated, on a consolidated basis and for an income year or accounting year as applicable, using the formula—
+(3) A group has a debt percentage equal to zero, except if the amount of the item group assets given by subsection (3B)(b) exceeds the amount of the item non-debt liabilities given by subsection (3B)(c), when the group has a debt percentage calculated, on a consolidated basis for an income year or accounting year as applicable, using the formula—
 
-group debt ÷ (group assets − non-debt liabilities).
+group debt ÷ (group assets – non-debt liabilities).
 
 **Definition of items in formula**
 
@@ -54143,10 +55137,11 @@ accounting year, amount, company, excess debt entity, excess debt outbound compa
 
 - Section FE 12(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 46(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388827) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 12(1): amended (with effect on 30 June 2009), on 6 October 2009, by [section 212(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12(2): amended (with effect on 1 July 2018), on 30 March 2021, by [section 65(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352644) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 12(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 89(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981170) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by [section 212(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(3) heading: replaced, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section FE 12(3): replaced, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 65(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352644) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 12(3B) heading: inserted, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 12(3B): inserted, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 12(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 212(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -54864,7 +55859,7 @@ amount, associated person, business, company, comparative value method, cost met
   - (ii) income derived before 1 July 2005.
 - (b) **threshold** is—
   - (i) the amount set by the Governor-General by Order in Council as the threshold amount for the purposes of this subsection; or
-  - (ii) $416,667 multiplied by the number of months beginning on or after 1 July 2005 in the income year that includes that date, if no threshold is set under subparagraph (i):
+  - (ii) $416,667 multiplied by the number of months beginning on or after 1 July 2005 in the income year that includes that date, if no threshold is set under subparagraph (i); or:
   - (iii) $5,000,000 if no threshold amount is set under subparagraph (i) or (ii):
 - (c) **tax rate** is the rate of tax for companies set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year corresponding to the income year referred to in subsection (1):
 - (d) **interest rate of return** is—
@@ -54878,6 +55873,7 @@ amount, attributed CFC income, corresponding income year, FIF income, income, in
 
 <details><summary>Amendment history</summary>
 
+- Section FE 22(3)(b)(ii): amended (with effect on 1 April 2008), on 30 March 2021, by [section 66](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352645) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 22(3)(c): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -56175,8 +57171,8 @@ amount, loss
 
 (2) The tax treatment of a payment under the payment instrument meets the requirements of this subsection if—
 
-- (a) no country or territory outside New Zealand recognises an amount of the payment (the **unrecognised amount**) as giving rise to ordinary income of the payee under subsection (9); and
-- (b) the unrecognised amount would be recognised by the tax law of the payee jurisdiction as giving rise to ordinary income of the payee under subsection (9) if the classification of the payment or payment instrument were varied and the payee had the usual tax status for a person or entity of the payee’s class.
+- (a) no country or territory recognises an amount of the payment (the **unrecognised amount**) as giving rise to ordinary income of the payee under subsection (9); and
+- (b) the unrecognised amount would be recognised by the taxation law of the payee jurisdiction as giving rise to ordinary income of the payee under subsection (9) if the classification of the payment or payment instrument were varied and the payee had the usual tax status for a person or entity of the payee’s class.
 
 **Delayed recognition of amount**
 
@@ -56229,6 +57225,8 @@ accounting period, amount, CFC, deduction, excluded income, financial instrument
 <details><summary>Amendment history</summary>
 
 - Section FH 3: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2) and (3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 3(2)(a): amended (with effect on 1 July 2018), on 30 March 2021, by [section 67(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431678) (and see [section 67(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431678) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 3(2)(b): amended (with effect on 1 July 2018), on 30 March 2021, by [section 67(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431678) (and see [section 67(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431678) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FH 3(5)(b)(i): amended (with effect on 1 July 2018), on 18 March 2019, by [section 195(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145143) (and see [section 195(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145143) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -56457,13 +57455,13 @@ amount, arrangement, assessable income, company, control group, deducting branch
 
 - (a) the incurred amount would be allowed as a deduction for the payer in the absence of this section and [sections FH 8 to FH 11](#LMS65833); and
 - (b) under the taxation law of the payee jurisdiction, the amount is treated as being—
-  - (i) received in a country or territory outside the payee jurisdiction:
-  - (ii) income of a person who is in the same control group as the payer; and
+  - (i) received by the payee in a country or territory outside the payee jurisdiction:
+  - (ii) income of a person who is not the payee; and
+- (bb) if the amount does not meet the requirements of paragraph (b)(i) and meets the requirements of paragraph (b)(ii) by being treated as the income of a person who is not the payee, the person is in the same control group as the payer or the amount is a payment under a structured arrangement; and
 - (c) the payment is made under a structured arrangement or the payer is in the same control group as the payee when the expenditure is incurred; and
 - (d) under the taxation law of New Zealand and of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
-- (e) an equivalent payment by the payer would have been subject to taxation—
-  - (i) as income of the payee, under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the payee in the payee jurisdiction:
-  - (ii) as income of a person who is in the same control group as the payer, under the taxation law of a country or territory, outside New Zealand and the payee jurisdiction, if the equivalent payment were treated as being received by the person in that country or territory.
+- (e) if the amount meets the requirements of paragraph (b)(i), an equivalent payment by the payer would have been subject to taxation as income of the payee under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the payee in the payee jurisdiction; and
+- (f) if the amount meets the requirements of paragraphs (b)(ii) and (bb), an equivalent payment by the payer would have been subject to taxation as income of the person who is treated as deriving the income under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the person in the country or territory where that person is resident.
 
 **Amount of deduction denied**
 
@@ -56474,7 +57472,11 @@ amount, CFC, control group, deduction, financial instrument, income, New Zealand
 <details><summary>Amendment history</summary>
 
 - Section FH 7: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 7(1)(b): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 68(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) (and see [section 68(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 7(1)(bb): inserted (with effect on 1 July 2018), on 30 March 2021, by [section 68(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) (and see [section 68(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FH 7(1)(d): amended (with effect on 1 July 2018), on 23 March 2020, by [section 124(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321741) (and see [section 124(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321741) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FH 7(1)(e): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 68(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) (and see [section 68(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 7(1)(f): inserted (with effect on 1 July 2018), on 30 March 2021, by [section 68(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) (and see [section 68(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431783) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -56644,7 +57646,7 @@ amount, control group, deducting branch, deduction, hybrid mismatch, hybrid mism
 
 (3) The person has an amount of surplus assessable income, for the mismatch situation and the income year, equal to the greater of zero and the amount calculated using the formula—
 
-earlier + assessable + exempt − unrecognised − protected − deductions + status.
+earlier + assessable + deductionless − unrecognised − protected − deductions + status.
 
 **Definition of items in formula**
 
@@ -56652,8 +57654,8 @@ earlier + assessable + exempt − unrecognised − protected − deductions + st
 
 - (a) **earlier** is the amount of surplus assessable income for the person from the mismatch situation carried forward to the tax year corresponding to the income year from earlier tax years:
 - (b) **assessable** is the amount of assessable income derived from the mismatch situation by the person in the income year:
-- (c) **exempt** is zero, except for a person that is a hybrid entity resident in New Zealand and owned by a non-resident, for which it is the amount of income of the hybrid entity that—
-  - (i) is exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group); and
+- (c) **deductionless** is zero, except for a person that is a hybrid entity resident in New Zealand and owned by a non-resident, for which it is the amount of income of the hybrid entity that—
+  - (i) is exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group) or excluded income under [section CX 60](#DLM1513487) (Intra-group transactions); and
   - (ii) for an owner of the hybrid entity, is income subject to tax under the taxation law of another country or territory without a credit for tax, other than a withholding tax on the dividend, paid by the person paying the dividend:
 - (d) **unrecognised** is the amount of the assessable income of the person from the mismatch situation for the income year that is not subject to tax under the taxation law of the foreign jurisdiction because of the residence of another person, who is not another owner, or because of the source of the income or the tax status of the payer:
 - (e) **protected** is the amount of taxable income for which the income tax liability of the person would equal foreign tax credits under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax) allowed for the assessable income from the mismatch situation for the income year:
@@ -56688,7 +57690,7 @@ earlier + assessable + exempt − unrecognised − protected − deductions + st
 
 **Offset of mismatch amount against surplus assessable income of group company**
 
-(10) A company (the **offset company**) resident in New Zealand may set off in an income year a mismatch amount from a mismatch situation against surplus assessable income of another company (the **group company**) resident in New Zealand from another mismatch situation (the **income situation**) if—
+(10) A company (the **offset company**) may set off in an income year a mismatch amount from a mismatch situation against surplus assessable income of another company (the **group company**) from another mismatch situation (the **income situation**) if—
 
 - (a) the companies are in the same wholly-owned group when the mismatch amount and the surplus assessable income arise; and
 - (b) the mismatch amount and the surplus assessable income are available after each of the companies has all offsets permitted for the income year of amounts arising from the mismatch situation in which the company is involved; and
@@ -56699,7 +57701,11 @@ amount, assessable income, deducting branch, deductions, exempt income, foreign 
 <details><summary>Amendment history</summary>
 
 - Section FH 12: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 12(3) formula: amended (with effect on 1 July 2018), on 30 March 2021, by [section 69(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) (and see [section 69(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 12(4)(c): amended (with effect on 1 July 2018), on 30 March 2021, by [section 69(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) (and see [section 69(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 12(4)(c)(i): amended (with effect on 1 July 2018), on 30 March 2021, by [section 69(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) (and see [section 69(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FH 12(4)(d): amended (with effect on 1 July 2018), on 18 March 2019, by [section 199(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145147) (and see [section 199(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145147) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 12(10): amended (with effect on 1 July 2018), on 30 March 2021, by [section 69(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) (and see [section 69(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431793) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -57535,7 +58541,7 @@ Commissioner, company, consolidated group, income year, nominated company, notif
 
 - (a) company A and company B are in the same consolidated group for the whole of the income year; and
 - (b) the method of calculating income and expenditure from the financial arrangement does not change after the transfer, and the consolidated group’s return of income is made on that basis; and
-- (c) neither company A nor company B is entitled to use under [sections IA 4](#DLM1517693) and [IA 5](#DLM1517695) (which relate to the use of loss balances by companies) a loss balance carried forward unless [subpart ID](#DLM1517748) (Use of tax losses by consolidated groups) applies.
+- (c) neither company A nor company B is entitled to use under [sections IA 4](#DLM1517693), [IA 5](#DLM1517695), and [IB 3](#LMS486061) (which relate to the use of loss balances by companies) a loss balance carried forward unless [subpart ID](#DLM1517748) (Use of tax losses by consolidated groups) applies.
 
 **Treatment of companies**
 
@@ -57551,6 +58557,12 @@ Commissioner, company, consolidated group, income year, nominated company, notif
 company, consolidated group, financial arrangement, financial arrangements rules, income, income year, loss balance, return of income
 
 2004 No 35 s [FD 10(4), (4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 18(1)(c): amended (with effect on 1 April 2020), on 30 March 2021, by [section 70(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468299) (and see [section 70(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468299) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1516673"></a>
 
@@ -58747,7 +59759,7 @@ amalgamated company, amalgamating company, amalgamation, amount, income year, pr
 
 **Revenue account property**
 
-(6) If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation. But this subsection does not apply to land that is revenue account property merely because of the 5-year bright-line test or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437) (which relate to the disposal of land), in which case [section FO 17(3)](#DLM1516815) may apply.
+(6) If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation. But this subsection does not apply to land that is revenue account property merely because of the 5-year bright-line test, the 10-year bright-line test, or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), [CB 14](#DLM1512437), and [CZ 39](#LMS478297) (which relate to the disposal of land), in which case [section FO 17(3)](#DLM1516815) may apply.
 
 **Depreciation loss**
 
@@ -58760,7 +59772,7 @@ amalgamated company, amalgamating company, amortising property, amount, deductio
 <details><summary>Amendment history</summary>
 
 - Section FO 10(4)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section FO 10(6): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 107(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21149) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FO 10(6): amended (with effect on 27 March 2021), on 30 March 2021, by [section 71](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FO 10(6): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 16(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567238) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
@@ -58795,7 +59807,7 @@ amalgamated company, amalgamating company, amalgamation, amount, market value, r
 - (a) the financial arrangements rules apply to the financial arrangement; and
 - (b) for the whole of the income year before the amalgamation, the amalgamating company and the amalgamated company were part of the same wholly-owned group of companies; and
 - (c) the method of calculating income and expenditure from the financial arrangement does not change after the amalgamation, and the amalgamated company’s return of income for the corresponding tax year is made on this basis; and
-- (d) [sections IA 3 to IA 6](#DLM1517691) and [subpart ID](#DLM1517748) (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except if [section IE 2](#DLM1517767) (Treatment of tax losses by amalgamating company) allows all tax losses included in the loss balance, and arising from earlier tax years, to be attributed to the amalgamated company as a tax loss.
+- (d) [sections IA 3 to IA 6](#DLM1517691) and [subparts IB](#LMS486067) and [ID](#DLM1517748) (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except if [section IE 2](#DLM1517767) (Treatment of tax losses by amalgamating company) allows all tax losses included in the loss balance, and arising from earlier tax years, to be attributed to the amalgamated company as a tax loss.
 
 **Amalgamated company’s election**
 
@@ -58821,6 +59833,7 @@ amalgamated company, amalgamating company, consideration, corresponding income y
 
 <details><summary>Amendment history</summary>
 
+- Section FO 12(1)(d): amended (with effect on 1 April 2020), on 30 March 2021, by [section 72(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468369) (and see [section 72(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468369) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FO 12(1)(d): amended (with effect on 1 April 2008 and applying for the 2008–09 and later tax years), on 30 March 2017, by [section 114(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832463) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FO 12 list of defined terms **consolidated group**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -58959,12 +59972,12 @@ acquire, adjusted tax value, amalgamated company, amalgamating company, amortisi
 
 (2) The amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation if—
 
-- (a) the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections [CB 6A to CB 14](#DLM6662300) (which relate to the disposal of land):
-- (b) the land is revenue account property of the amalgamating company but not merely because of the 5-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the land is, or may be, revenue account property of the amalgamated company because of the 5-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14.
+- (a) the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections [CB 6A to CB 14](#DLM6662300), and [CZ 39](#LMS478297) (which relate to the disposal of land):
+- (b) the land is revenue account property of the amalgamating company but not merely because of the 5-year bright-line test, the 10-year bright-line test, or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), [CB 14](#DLM1512437), and [CZ 39](#LMS478297), and the land is, or may be, revenue account property of the amalgamated company because of the 5-year bright-line test, the 10-year bright-line test, or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), [CB 14](#DLM1512437), and [CZ 39](#LMS478297).
 
 **Disposal of land within 5-year bright-line test or 10-year rule**
 
-(3) If the land is, or may be, revenue account property of the amalgamating company because of the 5-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the amalgamated company disposes of the land within the relevant 5-year or 10-year period after the amalgamating company acquired it, an amount derived from the disposal is income of the amalgamated company under whichever is applicable of sections CB 6A to CB 14.
+(3) If the land is, or may be, revenue account property of the amalgamating company because of the 5-year bright-line test, the 10-year bright-line test, or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), [CB 14](#DLM1512437), and [CZ 39](#LMS478297), and the amalgamated company disposes of the land within the relevant 5-year or 10-year period after the amalgamating company acquired it, an amount derived from the disposal is income of the amalgamated company under whichever is applicable of [sections CB 6A to CB 14](#DLM6662300), and [CZ 39](#LMS478297).
 
 amalgamated company, amalgamating company, amount, income, land, resident’s restricted amalgamation, revenue account property
 
@@ -58974,10 +59987,13 @@ amalgamated company, amalgamating company, amount, income, land, resident’s re
 
 - Section FO 17(2) heading: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FO 17(2): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FO 17(2)(b): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 108(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21169) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FO 17(2)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 73(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468370) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FO 17(2)(b): amended (with effect on 27 March 2021), on 30 March 2021, by [section 73(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468370) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FO 17(3) heading: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FO 17(3) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 108(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21169) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FO 17(3): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(3): amended (with effect on 27 March 2021), on 30 March 2021, by [section 73(3)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468370) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FO 17(3): amended (with effect on 27 March 2021), on 30 March 2021, by [section 73(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468370) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FO 17(3): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 108(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21169) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -59454,6 +60470,36 @@ company, excess debt entity, income year, return of income
 
 </details>
 
+### Trading stock
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 74](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468374) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS484618"></a>
+
+#### FZ 9 Transfers of trading stock to non-associates, donee organisations, or public authorities
+
+[Section FC 2(1)](#DLM1516380) (Transfer at market value) does not apply to a transfer of property if—
+
+- (a) the property is trading stock of the transferor; and
+- (b) the transferee—
+  - (i) is not associated with the transferor; or
+  - (ii) is associated with the transferor, but is a donee organisation or a public authority; and
+- (c) the transfer is made in—
+  - (i) the period that begins on 17 March 2020 and ends on 16 March 2022; or
+  - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
+
+associated, donee organisation, property, public authority, trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section FZ 9: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 74](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468374) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM1516862"></a>
 
 ## Part G Avoidance and non-market transactions
@@ -59628,23 +60674,123 @@ arrangement, associated person, non-resident
 
 <a id="DLM1516877"></a>
 
-#### GB 3 Arrangements for carrying forward loss balances: companies
+#### GB 3 Arrangements for carrying forward loss balances: companies’ ownership
 
 **When this section applies**
 
 (1) This section applies when—
 
 - (a) a share in a company (the **loss company**) or another company has been subject to an arrangement, including an arrangement directly or indirectly altering rights attached to the shares; and
-- (b) the arrangement allows the loss company to meet the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
+- (b) the arrangement allows the loss company to meet the requirements of [section IA 5(2) and (3)](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership); and
 - (c) a purpose of the arrangement is to defeat the intent and application of [sections IA 5](#DLM1517695) and [IP 3](#DLM1517785) (Continuity breach: tax loss components of companies carried forward).
 
 **Company treated as not meeting requirements**
 
-(2) The loss company is treated as not meeting the requirements of [section IA 5](#DLM1517695) in relation to the share.
+(2) The loss company is treated as not meeting the requirements of [section IA 5(2) and (3)](#DLM1517695) in relation to the share.
 
 arrangement, company, loss balance, share
 
 2004 No 35 s [GC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 3 heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 75(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468375) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GB 3(1)(b): amended (with effect on 1 April 2020), on 30 March 2021, by [section 75(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468375) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GB 3(2): amended (with effect on 1 April 2020), on 30 March 2021, by [section 75(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468375) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS482911"></a>
+
+#### GB 3BA Arrangements for carrying forward loss balances: companies’ business activities
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a share in a company (the **loss company**) or another company has been subject to an arrangement, including an arrangement—
+  - (i) directly or indirectly altering rights attached to the shares:
+  - (ii) to change the nature of business activities carried on by the loss company; and
+- (b) the arrangement is entered into within the 2 years immediately preceding a breach of the requirements for continuity of ownership of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) that, if they had been met, would have enabled a tax loss component of the loss company to be carried forward to a tax year in a loss balance; and
+- (c) the arrangement allows the loss company to meet the requirements of [section IB 3(2)](#LMS486061) (When tax loss components of companies carried forward despite ownership continuity breach) for the carrying forward of the tax loss component to the tax year; and
+- (d) a purpose of the arrangement is to defeat the intent and application of [section IB 3](#LMS486061).
+
+**Company treated as not meeting requirements**
+
+(2) The loss company is treated as not meeting the requirements of [section IB 3(2)](#LMS486061) in relation to the tax loss component.
+
+arrangement, business, company, loss balance, share, tax loss component, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section GB 3BA: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 76(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468382) (and see [section 76(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468382) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS482913"></a>
+
+#### GB 3BAB Arrangements to inject income into companies carrying forward loss balances
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person (**person A**) enters into an arrangement with another person (**person B**); and
+- (b) person A and person B are associated persons at the time they enter into the arrangement; and
+- (c) an effect of the arrangement is that a company derives an amount of assessable income for an income year that, but for the arrangement, a person other than the company—
+  - (i) would have derived; or
+  - (ii) would in all likelihood have derived; or
+  - (iii) might be expected to have derived; and
+- (d) tax loss components of the company are carried forward under [section IB 3(2)](#LMS486061) (When tax loss components of companies carried forward despite ownership continuity breach) to the tax year corresponding to the income year; and
+- (e) the arrangement has tax avoidance as its sole or main purpose.
+
+**Treatment of injected income**
+
+(2) The amount is schedular income of the company for the tax year corresponding to the income year.
+
+amount, arrangement, assessable income, associated person, company, income year, schedular income, tax avoidance, tax loss component, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section GB 3BAB: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 76(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468382) (and see [section 76(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468382) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS483091"></a>
+
+#### GB 3BAC Arrangements to shift expenditure from companies carrying forward loss balances
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) tax loss components of a company are carried forward under [section IB 3(2)](#LMS486061) (When tax loss components of companies carried forward despite ownership continuity breach) to a tax year; and
+- (b) a person (**person A**) enters into an arrangement with another person (**person B**); and
+- (c) person A and person B are associated persons at the time they enter into the arrangement; and
+- (d) an effect of the arrangement is that, in the absence of this section, a person other than the company is allowed a deduction for an amount of expenditure or loss the person incurs that, but for the arrangement, the company—
+  - (i) would have incurred in the income year corresponding to the tax year; or
+  - (ii) would in all likelihood have incurred in the income year corresponding to the tax year; or
+  - (iii) might be expected to have incurred in the income year corresponding to the tax year; and
+- (e) the arrangement has tax avoidance as its sole or main purpose.
+
+**Treatment of company**
+
+(2) The company is treated as having incurred the amount of expenditure or loss—
+
+- (a) in the course of carrying on a business for the purpose of deriving assessable income; and
+- (b) in the income year corresponding to the tax year.
+
+**Treatment of other person**
+
+(3) The person referred to in subsection (1)(d) that is not the company is treated as not having incurred the amount of expenditure or loss.
+
+amount, arrangement, assessable income, associated person, business, company, deduction, income year, loss, tax avoidance, tax loss component, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section GB 3BAC: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 76(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468382) (and see [section 76(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468382) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="LMS346668"></a>
 
@@ -60193,7 +61339,7 @@ film, film production expenditure
 
 - (a) an arrangement includes—
   - (i) the disposal of a petroleum mining asset or a mineral mining asset (the **mining asset**); or
-  - (ii) the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in [section DU 8](#DLM1514118) (Classes of mineral mining expenditure) (the **mining expenditure**):
+  - (ii) the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in [section DU 8](#DLM1514118) (Classes of mineral mining expenditure) (the **mining expenditure**); or
   - (iii) a farm-out arrangement; and
 - (b) the arrangement has a purpose or effect of tax avoidance.
 
@@ -60254,6 +61400,7 @@ arrangement, associated person, CFC, deduction, dispose, farm-in expenditure, fa
 <details><summary>Amendment history</summary>
 
 - Section GB 20: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 78(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198274) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 20(1)(a)(ii): amended (with effect on 1 April 2014), on 30 March 2021, by [section 77](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352646) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -61584,9 +62731,9 @@ arrangement, income year
 
 (1) This section applies when—
 
-- (a) a company owns residential land directly or indirectly for which the relevant date in [section CB 6A(1)(a) or (b)](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) is within 5 years of a disposal of shares that paragraph (c) of this section applies to (**company residential land**); and
+- (a) a company owns residential land directly or indirectly for which the relevant date in [section CB 6A(1)(a) or (b)](#DLM6662300), or [CZ 39(2)(a) or (b)](#LMS478297) (which relate to the bright-line test for residential land) is within 10 years or 5 years, as applicable, of a disposal of shares that paragraph (c) of this section applies to (**company residential land**); and
 - (b) residential land owned directly or indirectly by the company makes up 50% or more, by market value, of the assets of the company; and
-- (c) 50% or more of the shares in the company, by market value, are disposed of within a 12-month period, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300).
+- (c) 50% or more of the shares in the company, by market value, are disposed of within a 12-month period, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018).
 
 **Disposal at cost, reacquisition at market**
 
@@ -61601,7 +62748,10 @@ company, dispose, residential land, share, shareholder
 <details><summary>Amendment history</summary>
 
 - Section GB 52: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section GB 52(1)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 78(1)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468300) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GB 52(1)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 78(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468300) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GB 52(1)(a): amended, on 29 March 2018 (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 110(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21150) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section GB 52(1)(c): amended (with effect on 27 March 2021), on 30 March 2021, by [section 78(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468300) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -61615,7 +62765,7 @@ company, dispose, residential land, share, shareholder
 
 - (a) the trustees of a trust own residential land directly or indirectly (**trust residential land**); and
 - (b) trust residential land makes up 50% or more, by market value, of the assets of the trust; and
-- (c) the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land).
+- (c) the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (which relate to the bright-line test for residential land).
 
 **Market value disposal**
 
@@ -61626,7 +62776,7 @@ amount, arrangement, dispose, land, residential land, trustee
 <details><summary>Amendment history</summary>
 
 - Section GB 53: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section GB 53(1)(c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 111(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21151) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section GB 53(1)(c): amended (with effect on 27 March 2021), on 30 March 2021, by [section 79](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468383) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -62105,8 +63255,10 @@ amount, arrangement, income tax liability, tax year, taxpayer, transfer pricing 
 
 (2) This section does not apply when—
 
-- (a) the taxpayer is neither resident in New Zealand nor entering into the arrangement for the purposes of a business carried on in New Zealand through a fixed establishment in New Zealand; and
-- (b) the amount receivable is a deduction of the other party or, in the case of an interest-free loan, would be a deduction but for the application of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) if an arm’s length amount of interest were substituted; and
+- (a) the taxpayer is neither resident in New Zealand nor entering into the transfer pricing arrangement for the purposes of a business carried on in New Zealand through a fixed establishment in New Zealand; and
+- (b) the increase under subsection (1) in the amount receivable by the taxpayer—
+  - (i) produces an increase in the amount that is a deduction of the other party, or would be a deduction of the other party in the absence of [sections FH 5](#LMS65827), [FH 8](#LMS65833), and [FH 9](#LMS65835) (which deny deductions arising from some mismatch situations); or
+  - (ii) if the transfer pricing arrangement is an interest-free loan, would produce an increase in the income of the borrower under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) or an increase in the amount that would be a deduction of the borrower in the absence of [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements); and
 - (c) the amount receivable is interest, royalties, or an insurance premium to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies.
 
 **Non-resident’s exemption: fixed-rate share dividend**
@@ -62123,6 +63275,8 @@ amount, arrangement, deduction, dividend, fixed establishment, fixed-rate share,
 <details><summary>Amendment history</summary>
 
 - Section GC 8(1)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 246(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400588) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 8(2)(a): amended (with effect on 1 July 2018), on 30 March 2021, by [section 80(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431797) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 8(2)(b): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 80(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431797) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -62413,7 +63567,7 @@ associated person, cross-border related borrowing, financial arrangement, non-re
 
 - (a) on the most recent calculation date given for the loan by subsection (6) (the **latest calculation date**), the co-ordinated group does not include a person who has an ownership interest in the borrower, determined under [sections FE 38 to FE 41](#DLM1516544) (which give the measurement of ownership interests in companies), of 50% or more; and
 - (b) the borrower has debt under cross-border related borrowings including the loan, of $10 million or more; and
-- (c) the borrower’s New Zealand group under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) has a debt percentage under [section FE 12(3)](#DLM1516444) (Calculation of debt percentages) of 40% or more, or, for each lender on the latest calculation date,—
+- (c) the borrower’s New Zealand group under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) has a debt percentage under [section FE 12(3)](#DLM1516444) (Calculation of debt percentages) of 40% or more or has a debt percentage equal to zero, or, for each lender on the latest calculation date,—
   - (i) there is no ultimate owner having an ownership interest in the lender, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more that is resident in the same country or territory as the lender; and
   - (ii) under the tax law of the country or territory in which the lender is resident, income from the borrower’s cross-border related borrowings is, and would be for a company having the usual tax status of a company, subject to taxation at a rate of less than 15%; and
 - (d) the borrower does not elect to use the optional credit rating given by subsection (11) for the loan, in the first return of income that includes the loan.
@@ -62423,7 +63577,7 @@ associated person, cross-border related borrowing, financial arrangement, non-re
 (4) A borrower has the group credit rating given by subsection (10) if the borrower is not controlled by a co-ordinated group referred to in subsection (3) or, on the most recent calculation date given for the loan by subsection (6) (the **latest calculation date**), is controlled by a co-ordinated group that includes a person who has an ownership interest in the borrower, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more, and—
 
 - (a) the borrower has debt under cross-border related borrowings including the loan, of $10 million or more; and
-- (b) the borrower’s New Zealand group under [subpart FE](#DLM1516396) has a debt percentage under [section FE 12(3)](#DLM1516444) that is 40% or more and the borrower does not show that the debt percentage is less than 110% of the debt percentage of the borrower’s worldwide group under [subpart FE](#DLM1516396), or, for each lender on the latest calculation date,—
+- (b) the borrower’s New Zealand group under [subpart FE](#DLM1516396) has a debt percentage under [section FE 12(3)](#DLM1516444) that is 40% or more, or has a debt percentage equal to zero, and the borrower does not show that the debt percentage is less than 110% of the debt percentage of the borrower’s worldwide group under [subpart FE](#DLM1516396), or, for each lender on the latest calculation date,—
   - (i) there is no ultimate owner having an ownership interest in the lender, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more that is resident in the same country or territory as the lender; and
   - (ii) under the tax law of the country or territory in which the lender is resident, income from the borrower’s cross-border related borrowings is, and would be for a company having the usual tax status of a company, subject to taxation at a rate of less than 15%; and
 - (c) the borrower does not elect to use the optional credit rating given by subsection (11), for the loan, in the first return of income that includes the loan.
@@ -62463,7 +63617,9 @@ associated person, cross-border related borrowing, financial arrangement, non-re
 - (a) the credit rating, for debt that is long-term senior unsecured debt and not related-party debt or between associated non-residents, of the member, of the borrower’s worldwide group under [subpart FE](#DLM1516396), that has the most such debt, reduced by,—
   - (i) if the member has a credit rating lower than BBB+, the division (the **notch**) that is the smallest division within the credit rating category or is the division between credit rating categories:
   - (ii) if the member has a credit rating of BBB+ or higher, 2 notches:
-- (ab) if no member of the borrower’s worldwide group under [subpart FE](#DLM1516396) has long-term senior unsecured debt, the credit rating of the member of the borrower’s worldwide group with the highest credit rating, which may be determined without considering the credit ratings of members that are reasonably considered to be unlikely to have the highest credit rating:
+- (ab) if no member of the borrower’s worldwide group under [subpart FE](#DLM1516396) has long-term senior unsecured debt, the credit rating of the member of the borrower’s worldwide group with the highest credit rating, which may be determined without considering the credit ratings of members that are reasonably considered to be unlikely to have the highest credit rating, reduced by,—
+  - (i) if the member has a credit rating lower than BBB+, 1 notch:
+  - (ii) if the member has a credit rating of BBB+ or higher, 2 notches:
 - (b) the credit rating for long-term senior unsecured debt that the borrower would have under [section GC 13](#DLM1517112) in the absence of this section and [section GC 15](#LMS66324).
 
 **Optional credit rating**
@@ -62478,9 +63634,11 @@ cross-border related borrowing, financial arrangement, generally accepted accoun
 <details><summary>Amendment history</summary>
 
 - Section GC 16: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 16(3)(c): amended (with effect on 1 July 2018), on 30 March 2021, by [section 81(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438863) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 16(4)(b): amended (with effect on 1 July 2018), on 30 March 2021, by [section 81(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438863) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GC 16(5): amended (with effect on 1 July 2018), on 23 March 2020, by [section 130(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261735) (and see [section 130(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261735) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GC 16(10)(a): amended (with effect on 1 July 2018), on 18 March 2019, by [section 206(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section GC 16(10)(ab): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 206(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GC 16(10)(ab): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 81(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438863) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GC 16(11)(a): amended (with effect on 1 July 2018), on 18 March 2019, by [section 206(3)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GC 16(11)(b): amended (with effect on 1 July 2018), on 18 March 2019, by [section 206(3)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145152) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -62539,18 +63697,23 @@ cross-border related borrowing, loan
 
 **Term of loan**
 
-(4) A term of more than 5 years for a cross-border related borrowing may be adjusted under subsection (8) if the exception in subsection (10) does not apply.
+(4) A term of more than 5 years for a cross-border related borrowing (the **borrowing**) may be adjusted under subsection (8) if—
+
+- (a) the borrower is referred to as an insuring or lending person in [section GC 15(2)(a), (b), or (c)](#LMS66324), or is associated with such a person, and the exception in subsection (10) does not apply:
+- (b) the borrower is not referred to as an insuring or lending person in [section GC 15(2)(a), (b), or (c)](#LMS66324), and is not associated with such a person and, for the borrowing, either or both—
+  - (i) the term of the borrowing is more than the period that is the weighted average of the terms of the financial arrangements included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation):
+  - (ii) the amount of the borrowing is more than the amount that is 4 times the total value of the financial arrangements included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396).
 
 **Quantities affecting adjustment to term**
 
 (5) Whether an adjustment is required under subsection (8), and the amount of a required adjustment, is found for the date (the **calculation date**) on which the loan is entered or renewed or extended using—
 
 - (a) the figure (the **threshold term**) calculated using the formula in subsection (6) for financial arrangements having a term of more than 5 years—
-  - (i) included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation); or
-  - (ii) between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and persons other than associated persons:
+  - (i) included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396); or
+  - (ii) between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and persons other than associated persons excluding cross-border related borrowing:
 - (b) the value of the financial arrangements used in calculating the threshold term, expressed as a fraction (the **threshold fraction**) of—
   - (i) the total group debt of the borrower’s worldwide group, if the threshold term is calculated under paragraph (a)(i); or
-  - (ii) the total value of loans to members of the borrower’s New Zealand group by persons other than associated persons, if the threshold term is calculated under paragraph (a)(ii).
+  - (ii) the total value of loans to members of the borrower’s New Zealand group by persons other than associated persons excluding cross-border related borrowing, if the threshold term is calculated under paragraph (a)(ii).
 
 **Threshold term**
 
@@ -62566,7 +63729,7 @@ term × term debt ÷ long-term debt.
 - (b) **term debt** is the total value on the calculation date of the principal amounts of loans with the loan term:
 - (c) **long-term debt** is—
   - (i) the total group debt having a term of more than 5 years of the borrower’s worldwide group, if the threshold term is calculated for financial arrangements described in subsection (5)(a)(i); or
-  - (ii) the total value of loans having a term of more than 5 years to members of the borrower’s New Zealand group by persons other than associated persons, if the threshold term is calculated for financial arrangements described in subsection (5)(a)(ii).
+  - (ii) the total value of loans having a term of more than 5 years to members of the borrower’s New Zealand group by persons other than associated persons excluding cross-border related borrowing, if the threshold term is calculated for financial arrangements described in subsection (5)(a)(ii).
 
 **Term of loan: adjustment**
 
@@ -62574,11 +63737,11 @@ term × term debt ÷ long-term debt.
 
 - (a) the threshold term under subsection (5)(a), if—
   - (i) the term of the loan exceeds the threshold term; and
-  - (ii) the total value of loans to members of the borrower’s New Zealand group by associated persons and having a term of more than 5 years, expressed as a proportion of the total value of loans to members of the borrower’s New Zealand group by associated persons, does not exceed the threshold fraction under subsection (5)(b); or
-- (b) 5 years, if when the loan is included, the total value of loans to members of the borrower’s New Zealand group by associated persons and having a term of more than 5 years,—
-  - (i) expressed as a proportion of the total value of loans to members of the borrower’s New Zealand group by associated persons, exceeds the threshold fraction under subsection (5)(b):
+  - (ii) the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, and having a term of more than 5 years, expressed as a proportion of the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, does not exceed the threshold fraction under subsection (5)(b); or
+- (b) 5 years, if when the loan is included, the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, and having a term of more than 5 years,—
+  - (i) expressed as a proportion of the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, exceeds the threshold fraction under subsection (5)(b):
   - (ii) is more than 4 times the total value of financial arrangements with the feature that are included in total group debt of the borrower’s worldwide group, when the threshold fraction is determined under subsection (5)(b)(i):
-  - (iii) is more than 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons, when the threshold fraction is determined under subsection (5)(b)(ii).
+  - (iii) is more than 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons excluding cross-border related borrowing, when the threshold fraction is determined under subsection (5)(b)(ii).
 
 **Exceptions for features reflecting other borrowing**
 
@@ -62586,11 +63749,11 @@ term × term debt ÷ long-term debt.
 
 - (a) the feature corresponds to a feature of financial arrangements with a total value that is a fraction (the **feature fraction**) of the total value of financial arrangements—
   - (i) included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396); or
-  - (ii) between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and persons other than associated persons; and
-- (b) the feature is included in financial arrangements, between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and associated persons, having a total value when the loan is included that,—
+  - (ii) between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and persons other than associated persons excluding cross-border related borrowing; and
+- (b) the feature is included in financial arrangements, between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and associated persons or that are cross-border related borrowing, having a total value when the loan is included that,—
   - (i) as a fraction of the total value of financial arrangements between the members of the borrower’s New Zealand group and associated persons, is less than or equal to the feature fraction; and
   - (ii) if the feature fraction is determined under paragraph (a)(i), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in total group debt of the borrower’s worldwide group; and
-  - (iii) if the feature fraction is determined under paragraph (a)(ii), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons.
+  - (iii) if the feature fraction is determined under paragraph (a)(ii), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons excluding cross-border related borrowing.
 
 **Exceptions for borrowing required for some insuring or lending persons**
 
@@ -62617,6 +63780,20 @@ associated, associated person, cross-border related borrowing, financial arrange
 <details><summary>Amendment history</summary>
 
 - Section GC 18: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 18(4): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 82(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(5)(a)(i): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(5)(a)(ii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(5)(b)(ii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(7)(c)(ii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)(a)(ii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)(a)(ii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)(b): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(8)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)(b): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)(b)(i): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(10)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)(b)(iii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(9)(a)(ii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(12)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(9)(b): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(13)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(9)(b)(iii): amended (with effect on 1 July 2018), on 30 March 2021, by [section 82(14)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) (and see [section 82(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352647) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -62690,6 +63867,80 @@ associated person, trading stock
 <details><summary>Amendment history</summary>
 
 - Section GZ 3: added (with effect on 4 September 2010), on 24 May 2011, by [section 5](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691718) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
+
+<a id="LMS483809"></a>
+
+#### GZ 4 Disposals of trading stock to donee organisations or public authorities
+
+[Section GC 1](#DLM1517069) (Disposals of trading stock at below market value) does not apply to a disposal of trading stock by a person—
+
+- (a) to a donee organisation or a public authority; and
+- (b) in—
+  - (i) the period that begins on 17 March 2020 and ends on 16 March 2022; or
+  - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
+
+donee organisation, public authority, trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section GZ 4: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 84](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468307) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS483812"></a>
+
+#### GZ 5 Disposals of trading stock to non-associates
+
+**When this section applies**
+
+(1) This section applies when a person (**person A**) disposes of trading stock—
+
+- (a) to another person (**person B**) that—
+  - (i) is not associated with person A; and
+  - (ii) is not a donee organisation or a public authority; and
+- (b) in—
+  - (i) the period that begins on 17 March 2020 and ends on 16 March 2022; or
+  - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
+
+**Exclusion from section GC 1**
+
+(2) [Section GC 1](#DLM1517069) (Disposals of trading stock at below market value) does not apply to the disposal.
+
+**When subsection (4) applies**
+
+(3) Subsection (4) applies if—
+
+- (a) person A does not have a business purpose for the disposal; and
+- (b) the disposal is for no consideration, or an amount that is less than,—
+  - (i) for trading stock held by person A at the beginning of the income year of person A in which the disposal occurs, the value of the trading stock under [section EB 3](#DLM1514289) (Valuation of trading stock) at the end of the previous income year; or
+  - (ii) otherwise, the cost of the trading stock to person A.
+
+**Income**
+
+(4) Person A is treated as deriving, in the income year of person A in which the disposal occurs, an amount calculated using the formula in subsection (5).
+
+**Formula**
+
+(5) The formula is—
+
+value – consideration received.
+
+**Definition of items in formula**
+
+(6) In the formula,—
+
+- (a) **value** is,—
+  - (i) for trading stock held by person A at the beginning of the income year of person A in which the disposal occurs, the value of the trading stock under [section EB 3](#DLM1514289) at the end of the previous income year; or
+  - (ii) otherwise, the cost of the trading stock to person A:
+- (b) **consideration received** is the amount of consideration paid or payable to person A in relation to the disposal.
+
+amount, associated, donee organisation, income year, pay, public authority, trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section GZ 5: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 84](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468307) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -64799,6 +66050,7 @@ amount, beneficiary income, income, income year, trustee, trustee income
 (2) Beneficiary income does not include—
 
 - (a) an amount of income derived by a trustee of a trust in an income year in which the trust is a superannuation fund; or
+- (ab) an amount of income derived by a trustee of a trust in an income year in which the trust is an approved unit trust referred to in [clause 2](../../../secondary-legislation/pco-drafted/1990/254-income-tax-act-exempt-unit-trusts-order-1990.md#DLM141657) of the Income Tax Act (Exempt Unit Trusts) Order 1990; or
 - (b) an amount of income derived by a trustee that is income to which [sections CC 3(2)](#DLM1512512) (Financial arrangements) and [EW 50](#DLM1515359) (Income when debt forgiven to trustee) apply; or
 - (c) an amount by which a tax credit of a beneficiary for resident withholding tax is reduced under [section LB 3(6)](#DLM1517919) (Tax credits for resident withholding tax); or
 - (d) an amount of a tax credit of a beneficiary allocated under [section LB 3(5)](#DLM1517919).
@@ -64821,6 +66073,7 @@ amount, beneficiary income, income, income year, pay, return of income, superann
 - Section HC 6(1B) heading: inserted (with effect on 1 April 2009), on 7 December 2009, by [section 43(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1B): inserted (with effect on 1 April 2009), on 7 December 2009, by [section 43(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1C): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 114(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 6(2)(ab): inserted, on 30 March 2021, by [section 85(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS455492) (and see [section 85(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS455492) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 6(2)(b): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 114(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 6(2)(c): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 114(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 6(2)(d): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 114(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -64909,6 +66162,7 @@ complying trust, distribution, foreign trust, non-complying trust
 - (ab) the requirements of paragraph (a) are not met and—
   - (i) a person makes an election meeting the requirements of [section HC 30(2)](#DLM1517338) and the requirements of subsection (2) are met; or
   - (ii) a person makes an election meeting the requirements of [section HC 33(1)](#DLM1517356) and for all income years beginning on or after the date on which the election applies to the trust and before the time of distribution, the trustee’s tax obligations relating to the trustee’s income tax liability for the trustee income, determined consistently with section HC 33(1C), are satisfied; or
+  - (ac) the requirements of paragraph (a) are not met and the distribution meets the requirements of [section HC 30(4)(ab)](#DLM1517338); or
 - (b) it is a superannuation fund.
 
 **Foreign trust choosing to become complying trust**
@@ -64935,6 +66189,7 @@ amount, complying trust, distribution, exempt income, foreign-sourced amount, fo
 <details><summary>Amendment history</summary>
 
 - Section HC 10(1)(ab): replaced, on 23 March 2020, by [section 135(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217831) (and see [section 135(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217831) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 10(1)(ac): inserted (with effect on 23 March 2020), on 30 March 2021, by [section 86(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352654) (and see [section 86(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352654) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 10(2)(a)(ii): replaced, on 18 March 2019, by [section 208](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55525) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 10(3): amended, on 23 March 2020, by [section 135(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217831) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 10(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 185(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391775) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -65384,7 +66639,7 @@ amount, beneficiary income, foreign trust, income, non-complying trust, resident
 
 (5) [Sections CX 40](#DLM1513427), and [DV 1 to DV 4](#DLM1514133) (which relate to superannuation funds) override this section.
 
-beneficiary income, cash basis person, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income
+beneficiary income, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income
 
 2004 No 35 ss [DV 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 4(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -65392,6 +66647,7 @@ beneficiary income, cash basis person, deduction, income tax liability, minor, t
 
 - Section HC 24(2) heading: replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by [section 83(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505131) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HC 24(2): replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by [section 83(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505131) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HC 24 list of defined terms **cash basis person**: repealed (with effect on 1 April 2009), on 30 March 2021, by [section 87](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352655) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -65551,6 +66807,7 @@ beneficiary income, Commissioner, exempt income, foreign-sourced amount, foreign
   - (iii) on terms of the trust:
 - (ab) provides, for less than market value, services to the trust or for the benefit of the trust that are more than incidental to the operation of the trust:
 - (b) provides financial assistance to the trust or for the benefit of the trust with an obligation to pay on demand, and the right to demand is not exercised or is deferred:
+- (bb) is a beneficiary of the trust who is owed money by the trustee and does not meet the requirements of subsection (6):
 - (c) is treated as a settlor under [section HC 28](#DLM1517331).
 
 **Trusts for retirement benefits for employees**
@@ -65583,12 +66840,19 @@ beneficiary income, Commissioner, exempt income, foreign-sourced amount, foreign
 
 (5) The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-**Amounts owing to beneficiaries**
+**Beneficiaries owed money by trustee**
 
 (6) When a trustee of a trust owes an amount to a beneficiary of the trust, the beneficiary does not become a settlor of the trust under subsection (2) solely as a result of being owed the amount if—
 
-- (a) the amount owing at the end of the income year is not more than $25,000, after adjustments to include the effect of transactions that are made after the end of the income year and by the date given for the income year by [section HC 6(1B)](#DLM1517263) and are included in the financial statements of the trust for the income year:
-- (b) the trustee pays to the beneficiary, for each income year in which the amount is owing and by the date given for the income year by [section HC 6(1B)](#DLM1517263), interest on the amount at a rate equal to the prescribed rate of interest or the market rate.
+- (a) the amount owing at the end of the income year is not more than $25,000:
+- (b) the amount owing at the end of the income year is more than $25,000 and the trustee pays to the beneficiary, for each income year in which the amount is owing and by the date given for the income year by [section HC 6(1B)](#DLM1517263), interest on the amount at a rate equal to the prescribed rate of interest or the market rate.
+
+**Determining amount owed to beneficiary**
+
+(7) For the purposes of subsection (6), the amount of money owing to a beneficiary at the end of an income year is the amount of the debt at that time, adjusted to include the effect of transactions that are—
+
+- (a) made after the end of the income year and by the date given for the income year by [section HC 6(1B)](#DLM1517263); and
+- (b) included in the financial statements of the trust for the income year.
 
 amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, income year, interest, non-resident, pay, prescribed rate of interest, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee
 
@@ -65600,6 +66864,7 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 - Section HC 27(1): repealed (with effect on 1 April 2014), on 24 February 2016, by [section 186(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391776) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27(2)(ab): inserted (with effect on 1 April 2008), on 18 March 2019, by [section 211(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) (and see [section 211(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(2)(ab): amended, on 18 March 2019, by [section 211(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27(2)(bb): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 88(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352656) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 264(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: repealed, on 29 September 2018, pursuant to [section 115(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27(3B): repealed, on 29 September 2018, by [section 115(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -65608,11 +66873,14 @@ amount, assessable income, Commissioner, distribution, employee, employer, forei
 - Section HC 27(3D) heading: inserted, on 18 March 2019, by [section 211(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) (and see [section 211(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(3D): inserted, on 18 March 2019, by [section 211(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) (and see [section 211(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55528) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(4): replaced, on 23 March 2020, by [section 141(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section HC 27(6) heading: replaced, on 1 April 2020 (after being inserted on this date by [section 67(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136986) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33)), by [section 141(2)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 27(6) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 88(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352656) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27(6): inserted, on 1 April 2020, by [section 67(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136986) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section HC 27(6): amended, on 1 April 2020, by [section 141(2)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section HC 27(6)(a): replaced, on 1 April 2020, by [section 141(2)(c)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 27(6)(a): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 88(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352656) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27(6)(b): replaced, on 1 April 2020, by [section 141(2)(c)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217835) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 27(6)(b): amended (with effect on 1 April 2020), on 30 March 2021, by [section 88(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352656) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 27(7) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 88(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352656) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 27(7): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 88(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352656) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **assessable income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -65771,9 +67039,16 @@ agent, amount, charitable trust, Commissioner, complying trust, financial arrang
 (4) If an election under subsection (2) is not made, the trust is treated as follows:
 
 - (a) as a foreign trust to the extent to which the distribution consists of an amount that is derived by the trustee before the election expiry date and does not give rise on or after the transition date to an income tax liability:
-- (b) as a non-complying trust to the extent to which the distribution consists of an amount that is derived by the trustee—
-  - (i) before the election expiry date and gives rise on or after the transition date to an income tax liability; or
-  - (ii) on or after the election expiry date:
+- (ab) as a complying trust to the extent to which the distribution consists of an amount derived by the trustee that gives rise on or after the transition date to an income tax liability meeting the requirements of subsection (4B) or [section HC 10(1)(ab)](#DLM1517274):
+- (b) as a non-complying trust to the extent to which the distribution consists of an amount derived by the trustee that gives rise on or after the transition date to an income tax liability that is not satisfied before the distribution is made.
+
+**Tax shortfall voluntarily disclosed**
+
+(4B) An income tax liability meets the requirements of this subsection if—
+
+- (a) the income tax liability is satisfied before the distribution is made, other than for the trust as a complying trust under an election under [section HC 33](#DLM1517356); and
+- (b) the income tax liability gives rise to a tax shortfall for the trustee for an income year ending before the distribution is made; and
+- (c) where a shortfall penalty arises for the tax shortfall, the shortfall penalty is satisfied before the distribution is made.
 
 **Election expiry date**
 
@@ -65798,7 +67073,11 @@ amount, complying trust, distribution, election expiry date, foreign trust, inco
 - Section HC 30(3)(b): replaced, on 18 March 2019, by [section 212(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55529) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 30(3)(c): replaced, on 18 March 2019, by [section 212(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55529) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 30(4)(a): replaced, on 18 March 2019, by [section 212(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55529) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section HC 30(4)(b): replaced, on 18 March 2019, by [section 212(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55529) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 30(4)(ab): inserted (with effect on 23 March 2020), on 30 March 2021, by [section 89(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) (and see [section 89(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4)(ab): amended (with effect on 23 March 2020), on 30 March 2021, by [section 89(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) (and see [section 89(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4)(b): replaced (with effect on 23 March 2020), on 30 March 2021, by [section 89(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) (and see [section 89(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4B) heading: inserted (with effect on 23 March 2020), on 30 March 2021, by [section 89(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) (and see [section 89(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4B): inserted (with effect on 23 March 2020), on 30 March 2021, by [section 89(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) (and see [section 89(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352657) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -66000,13 +67279,13 @@ agent, amount, beneficiary income, community trust, income tax liability, income
 (5) For a trust (the **distributing trust**) and an election for which the tax treatment of the trust is not given by [section HC 30(3)](#DLM1517338),—
 
 - (a) a distribution made before the beginning of the electing year has the taxation consequences that it would have in the absence of the election:
-- (b) a distribution made after the beginning of the electing year from income derived by the trustee before the effective date is treated as being a distribution by a trust having the status, of foreign trust or non-complying trust or complying trust, that the distributing trust has when the income is derived:
-- (c) a distribution made after the beginning of the electing year from income derived on or after the effective date is treated as being made by the trustee as trustee of—
+- (b) a distribution made after the beginning of the electing year from an amount derived by the trustee before the effective date is treated as being a distribution by a trust having the status, of foreign trust or non-complying trust or complying trust, that the distributing trust has when the amount is derived:
+- (c) a distribution made after the beginning of the electing year from an amount derived on or after the effective date is treated as being made by the trustee as trustee of—
   - (i) a complying trust, if the requirements of [section HC 10(1)(ab)](#DLM1517274) are met for the trustee income derived on or after the effective date:
   - (ii) a non-complying trust, if subparagraph (i) does not apply:
 - (d) for the purposes of paragraphs (b) and (c), the amount derived before the effective date by the trustee in an income year that includes, but does not begin with, the effective date is—
   - (i) the amount derived before the effective date in the income year, if the person making the election does not choose to rely on subparagraph (ii); or
-  - (ii) a proportion of the income derived in the income year equal to the proportion of the days in the income year that are before the effective date.
+  - (ii) a proportion of the amount derived in the income year equal to the proportion of the days in the income year that are before the effective date.
 
 **No liability for penalties from increased assessments in some circumstances**
 
@@ -66042,6 +67321,10 @@ agent, Commissioner, complying trust, distribution, election expiry date, foreig
 - Section HC 33(4): amended, on 23 March 2020, by [section 144(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(5) heading: inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(5): inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(5)(b): amended (with effect on 23 March 2020), on 30 March 2021, by [section 90(1)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS453213) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 33(5)(b): amended (with effect on 23 March 2020), on 30 March 2021, by [section 90(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS453213) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 33(5)(c): amended (with effect on 23 March 2020), on 30 March 2021, by [section 90(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS453213) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 33(5)(d)(ii): amended (with effect on 23 March 2020), on 30 March 2021, by [section 90(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS453213) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 33(6) heading: inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(6): inserted, on 23 March 2020, by [section 144(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33 list of defined terms **complying trust**: inserted (with effect on 1 April 2008), on 24 February 2016, by [section 188(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -70082,30 +71365,45 @@ amount, attributed PIE income, attributed PIE loss, attribution period, income, 
 
 **When this section applies**
 
-(1) This section applies for the purposes of calculating the income tax liability under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income) of a natural person who is an investor in a multi-rate PIE to determine whether an adjustment must be made to the person’s terminal tax for an amount of PIE schedular income derived for a tax year.
+(1) This section applies for the purposes of calculating the income tax liability under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income) of a natural person who is resident in New Zealand and is an investor in a multi-rate PIE to determine whether an adjustment must be made to the person’s income tax liability for a tax year for an amount of PIE schedular income.
 
-**Calculating adjustments**
+**When this section does not apply**
 
-(2) The adjustment for the amount of PIE schedular income referred to in the definition of **schedular income**, paragraph (dc), is equal to the amount calculated using the formula—
+(1B) Despite subsection (1), this section does not apply to a natural person who derives PIE schedular income in the form of beneficiary income from a trust that is not a PIE.
 
-(amount of PIE income × investor’s PIR) − (credits used + amount of tax credit).
+**Making PIE schedular tax adjustments**
 
-**Definition of items in formula**
+(2) An adjustment must be made to the person’s income tax liability for the tax year for a tax credit or tax liability of the person that arises under [section HM 47](#DLM2888811) when—
 
-(3) In the formula,—
+- (a) the person’s prescribed investor rate for the tax year has not been applied to some or all of the person’s PIE schedular income for the tax year; and
+- (b) the Commissioner has information described in subsection (3) that relates to the person and is available for the tax year.
 
-- (a) **amount of PIE income** is the amount of the investor’s attributed PIE income for the tax year:
-- (b) **investor’s PIR** is the investor’s prescribed investor rate applying for the tax year under [schedule 6](#DLM2918738), clause 1 (Prescribed rates: PIE investments and retirement scheme contributions):
-- (c) **credits used** is the amount of any tax credits used by the PIE to satisfy the investor’s income tax liability for the amount of attributed PIE income referred to in paragraph (a):
-- (d) **amount of tax credit** is the amount of the investor’s tax credit determined for the tax year under [section LS 2](#DLM1518354) (Tax credits for investors in multi-rate PIEs).
+**What must be taken into account in making adjustments**
+
+(3) The PIE schedular tax adjustment must take into account—
+
+- (a) an amount of a tax credit used by the PIE to satisfy the person’s income tax liability for the tax year:
+- (b) another attributed tax credit that the person has for the tax year, including an unused tax credit under [section HM 52](#DLM2888825) or [HM 54](#DLM2888829), or a tax credit under [section LS 4](#DLM1518358) (Tax credits for certain exiting investors):
+- (c) an amount that has not been taken into account by the PIE in the calculation for the tax year, whether it is an amount of an adjustment for a tax credit for the person for the tax year or another identified adjustment for the person under [sections HM 51 to HM 55](#DLM2888823) and [subpart LS](#DLM1518351) (Tax credits for multi-rate PIEs and investors), as applicable:
+- (d) whether—
+  - (i) the person has an attributed PIE loss in relation to which the person’s prescribed investor rate for the tax year has not been applied:
+  - (ii) an adjustment has been made for the tax year under [section HM 48](#DLM2888815) to the person’s investor interest, or a distribution paid to them, or a payment required from them:
+  - (iii) the PIE has a tax credit for the tax year under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) in relation to the amount of loss attributed to the investor:
+  - (iv) a rate under [section HM 60(6)](#DLM2888843) applies for the investor for the tax year:
+  - (v) the person holds their investment in the PIE jointly with another person:
+- (e) any other circumstance of which the Commissioner is aware that affects the application of the person’s prescribed investor rate to their attributed PIE income for the tax year.
+
+**Adjustment items counted only once**
+
+(3B) For the purposes of this section, if a component of an item described in subsection (3) is a component of 1 or more other adjustment items, the value of the component is counted only once.
 
 **Positive adjustment**
 
-(4) If the result of the calculation in subsection (3) is positive, the amount of the adjustment is included in the investor’s schedular income tax liability for the tax year under [section BC 7(5)](#DLM1512351).
+(4) If the adjustment is positive, the amount of the adjustment is included in the investor’s schedular income tax liability for the tax year under [section BC 7(5)](#DLM1512351).
 
 **Negative adjustment**
 
-(5) If the result of the calculation in subsection (3) is negative,—
+(5) If the adjustment is negative,—
 
 - (a) the amount of the adjustment is first applied to reduce the terminal tax payable by the person for the tax year:
 - (b) any amount of adjustment remaining is refundable under [sections RB 4](#DLM1519796), [RM 2 to RM 8](#DLM1520416), and [RM 10](#DLM1520433) (which relate to refunds and their use), as applicable:
@@ -70113,13 +71411,34 @@ amount, attributed PIE income, attributed PIE loss, attribution period, income, 
 
 **Meaning of PIE schedular income**
 
-(6) For the purposes of this section, and [sections CX 56](#DLM1513477) and [HM 6](#DLM2888715), and the definition of **residual income tax**, **PIE schedular income** means an amount of attributed PIE income that a natural person who is an investor in a multi-rate PIE derives under [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs) to which the prescribed rates of tax set out in [schedule 6](#DLM2918738), clause 1 (Prescribed rates: PIE investments and retirement scheme contributions) apply.
+(6) For the purposes of this section, and [sections CX 56](#DLM1513477), [DB 53](#DLM1513736), and [LA 6](#DLM1517903), **PIE schedular income**—
 
-amount, attributed PIE income, income tax liability, investor, multi-rate PIE, natural person, PIE schedular income, prescribed investor rate, residual income tax, schedular income tax liability, tax credit, tax year, terminal tax
+- (a) means an amount of attributed PIE income that a natural person who is resident in New Zealand and is an investor in a multi-rate PIE derives under [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs) to which the prescribed rates of tax set out in [schedule 6](#DLM2918738), clause 1 (Prescribed rates: PIE investments and retirement scheme contributions) apply; and
+- (b) includes an amount of attributed PIE loss of the person under [section DB 53](#DLM1513736) (Attributed PIE losses of certain investors).
+
+amount, attributed PIE income, attributed PIE loss, Commissioner, income tax liability, investor, investor interest, multi-rate PIE, natural person, pay, PIE schedular income, prescribed investor rate, schedular income tax liability, tax credit, tax year, terminal tax
 
 <details><summary>Amendment history</summary>
 
 - Section HM 36B: inserted, on 1 April 2020, by [section 148(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268382) (and see [section 148(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268382) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HM 36B(1) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(1): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(1B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(1B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(2) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(2): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(3) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(3): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(3B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(3B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(4): amended (with effect on 1 April 2020), on 30 March 2021, by [section 91(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(5): amended (with effect on 1 April 2020), on 30 March 2021, by [section 91(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B(6): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 91(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B list of defined terms **attributed PIE loss**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(5)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B list of defined terms **Commissioner**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(5)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B list of defined terms **investor interest**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(5)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B list of defined terms **pay**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 91(5)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 36B list of defined terms **residual income tax**: repealed (with effect on 1 April 2020), on 30 March 2021, by [section 91(5)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431039) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -70875,6 +72194,13 @@ amount, calculation period, foreign investment PIE, income tax liability, invest
 
 (2) The investor may use the tax credit under [section LS 3](#DLM1518356) or [LS 4](#DLM1518358) (which relate to the use of tax credits) to satisfy their income tax liability for the tax year. The amount of the credit is determined under subsection (3) or (4).
 
+**PIE schedular tax adjustments for natural person investors**
+
+(2B) Subsection (2) does not apply to an investor who is a natural person resident in New Zealand. In this case,—
+
+- (a) the amount of the investor’s tax credit calculated under this section may only be used in making a PIE schedular tax adjustment under [section HM 36B](#LMS340822); and
+- (b) the total amount of the tax credit that may be used is limited to the extent of the investor’s tax liability on their PIE schedular income.
+
 **Amount**
 
 (3) The total amount of the credits able to be used is the lesser of—
@@ -70891,16 +72217,19 @@ amount, calculation period, foreign investment PIE, income tax liability, invest
 - (a) a multi-rate PIE; or
 - (b) a proxy for an investor in a multi-rate PIE.
 
-amount, attributed PIE income, attribution period, exit period, income tax liability, investor, multi-rate PIE, notified investor rate, notify, PIE, tax credit, tax year, zero-rated investor
+amount, attributed PIE income, attribution period, exit period, income tax liability, investor, multi-rate PIE, notified investor rate, notify, PIE, PIE schedular income, tax credit, tax year, zero-rated investor
 
 2007 No 97 s HL 29(7), (8)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 52: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 52(2B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 92(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431041) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 52(2B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 92(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431041) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HM 52(3)(b): amended, on 1 October 2010, by [section 7(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981020) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 52(3)(b)(i): amended, on 1 October 2010, by [section 7(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981020) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 52 list of defined terms **foreign tax**: repealed, on 30 March 2017, by [section 142](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832497) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HM 52 list of defined terms **PIE schedular income**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 92(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431041) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -73345,7 +74674,7 @@ amount, tax loss
 
 **Meaning of tax loss component**
 
-(7) For the purposes of this subpart, a **tax loss component**, for a tax year,—
+(7) A **tax loss component**, for a tax year,—
 
 - (a) means an amount included in a tax loss for the tax year under subsection (3) or (4):
 - (b) includes—
@@ -73371,6 +74700,7 @@ amount, annual gross income, attributed CFC net loss, Australian ICA company, co
 - Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to [section 54(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by [section 54(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 54(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(7): amended (with effect on 1 April 2008), on 30 March 2021, by [section 94(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468308) (and see [section 94(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468308) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 2 list of defined terms **corresponding income year**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms **schedular income**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms **schedular income tax liability**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -73408,6 +74738,10 @@ amount, annual gross income, attributed CFC net loss, Australian ICA company, co
 
 (5) [Sections IA 3B](#DLM7220537), [IA 5](#DLM1517695), [IA 8](#DLM1517708), and [IA 10](#DLM1517713) override this section.
 
+**Relationship with section IB 3**
+
+(6) [Section IB 3](#LMS486061) (When tax loss components of companies carried forward despite ownership continuity breach) modifies the application of this section when the person is a company.
+
 amount, company, corresponding income year, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution
 
 2004 No 35 ss [BC 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 1(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 5(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -73420,6 +74754,8 @@ amount, company, corresponding income year, loss balance, net income, non-comply
 - Section IA 3(5) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 55(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226549) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 3(5): amended, on 30 March 2017, by [section 147(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5): amended (with effect on 1 April 2008), on 7 December 2009, by [section 55(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226549) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 3(6) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 95](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468384) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IA 3(6): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 95](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468384) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 3 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 147(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3 list of defined terms **foreign dividend**: repealed, on 1 April 2017, by [section 147(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -73491,7 +74827,7 @@ company, loss balance, net income, tax loss, tax year
 
 <a id="DLM1517695"></a>
 
-#### IA 5 Restrictions on companies’ loss balances carried forward
+#### IA 5 Restrictions on companies’ loss balances carried forward: continuity of ownership
 
 **General statement**
 
@@ -73507,11 +74843,11 @@ company, loss balance, net income, tax loss, tax year
 
 **Breach of continuity of ownership in period**
 
-(4) If a tax loss component cannot be carried forward because the requirements of subsections (2) and (3) are not met, the company may apply [section IP 3](#DLM1517785) (Continuity breach: tax loss components of companies carried forward) to determine whether some or all of the tax loss component is carried forward in a loss balance.
+(4) If a tax loss component cannot be carried forward because the requirements of subsections (2) and (3) are not met, the company may apply [section IB 3](#LMS486061) or [IP 3](#DLM1517785) (which relate to the carrying forward of tax losses for companies) to determine whether some or all of the tax loss component is carried forward in a loss balance.
 
 **Avoidance arrangements**
 
-(5) [Section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies) may apply to treat a company as not meeting the requirements of subsection (2) or (3).
+(5) [Section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies’ ownership) may apply to treat a company as not meeting the requirements of subsection (2) or (3).
 
 **Some definitions**
 
@@ -73529,8 +74865,11 @@ company, continuity period, corresponding income year, group of persons, income 
 
 <details><summary>Amendment history</summary>
 
+- Section IA 5 heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 96(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468385) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 5(1): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 57(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226551) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 5(4): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 57(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226551) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 5(4): amended (with effect on 1 April 2020), on 30 March 2021, by [section 96(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468385) (and see [section 96(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468385) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IA 5(5): amended (with effect on 1 April 2020), on 30 March 2021, by [section 96(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468385) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 5(6) **minimum market value interest**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 57(3)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226551) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 5(6) **minimum voting interest**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 57(3)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226551) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -73572,7 +74911,7 @@ company, consolidated group, group of companies, tax loss
 
 **Treatment as tax loss component**
 
-(1B) For the purposes of the application of [sections IA 5](#DLM1517695), [IA 6](#DLM1517703), [IA 9](#DLM1517711), and [IA 10](#DLM1517713), a ring-fenced tax loss under this section is treated as if it were a tax loss component.
+(1B) For the purposes of the application of [sections IA 5](#DLM1517695), [IA 6](#DLM1517703), [IA 9](#DLM1517711), and [IA 10](#DLM1517713), and [subpart IB](#LMS486067) (Carrying forward companies’ loss balances: continuity of business activities), a ring-fenced tax loss under this section is treated as if it were a tax loss component.
 
 **Tax losses of LAQCs**
 
@@ -73621,6 +74960,7 @@ amount, associated person, attributed CFC net loss, FIF net loss, loss balance, 
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7(1B): amended (with effect on 1 April 2020), on 30 March 2021, by [section 97(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468386) (and see [section 97(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468386) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8)
 - Section IA 7(2) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7(2): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -73672,7 +75012,8 @@ amount, associated person, attributed CFC net loss, FIF net loss, loss balance, 
 - (b) paragraph (f), for non-resident passive income described in [section RB 3](#DLM1519791) (Schedular income tax liability for filing taxpayers for non-resident passive income); or
 - (c) paragraph (g), which relates to non-resident shippers; or
 - (d) *\[Repealed\]*
-- (e) paragraph (i), which relates to non-resident general insurers.
+- (e) paragraph (i), which relates to non-resident general insurers; or
+- (f) paragraph (k), which relates to companies carrying forward loss balances.
 
 **Grouping tax losses**
 
@@ -73682,7 +75023,7 @@ amount, associated person, attributed CFC net loss, FIF net loss, loss balance, 
 
 (3) This section overrides [sections IA 3 to IA 7](#DLM1517691).
 
-company, general insurance, group of companies, income, insurer, non-resident, non-resident passive income, schedular income, schedular income tax liability, schedular policyholder base income, tax loss, tax year
+company, general insurance, group of companies, income, insurer, loss balance, non-resident, non-resident passive income, schedular income, schedular income tax liability, schedular policyholder base income, tax loss, tax year
 
 2004 No 35 s [ID 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -73691,6 +75032,9 @@ company, general insurance, group of companies, income, insurer, non-resident, n
 - Section IA 8(1)(aa): inserted, on 1 July 2010, by [section 297(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 8(1)(a): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 297(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 8(1)(d): repealed, on 2 November 2012, by [section 113](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985888) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section IA 8(1)(e): amended (with effect on 1 April 2020), on 30 March 2021, by [section 98(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468387) (and see [section 98(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468387) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IA 8(1)(f): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 98(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468387) (and see [section 98(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468387) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IA 8 list of defined terms **loss balance**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 98(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468387) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 8 list of defined terms **non-resident entertainer**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 144](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175395) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 8 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 297(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -73746,6 +75090,163 @@ amalgamated company, amalgamation, amount, Commissioner, company, consolidated g
 
 amount, assessment, Commissioner, loss balance, ring-fenced tax loss, tax loss component, tax year
 
+<a id="LMS486067"></a>
+
+### Subpart IB Carrying forward companies’ loss balances: continuity of business activities
+
+<details><summary>Amendment history</summary>
+
+- Subpart IB: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 99(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) (and see [section 99(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS486055"></a>
+
+#### IB 1 Purpose
+
+The purpose of this subpart and [sections GB 3BA to GB 3BAC](#LMS482911) (which relate to arrangements involving tax losses) is—
+
+- (a) to enable companies to carry forward tax loss components in loss balances despite not meeting the requirements for continuity of ownership of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership), in order to reduce impediments to—
+  - (i) innovation and economic growth:
+  - (ii) corporate reorganisations:
+  - (iii) changes in the direct or indirect ownership of companies:
+  - (iv) companies accessing new sources of share capital:
+  - (v) companies adapting their business activities in order to grow or be resilient; but
+- (b) not to encourage tax avoidance arrangements involving the acquisition of ownership interests in companies.
+
+business, company, loss balance, ownership interest, tax avoidance arrangement, tax loss component
+
+<details><summary>Amendment history</summary>
+
+- Section IB 1: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 99(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) (and see [section 99(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS486058"></a>
+
+#### IB 2 Meaning of ownership continuity breach
+
+In this subpart, an **ownership continuity breach**, for a company, means a breach of the requirements for continuity of ownership of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) that, if met, enable a tax loss component of the company to be carried forward in a loss balance.
+
+company, loss balance, ownership continuity breach, tax loss component, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section IB 2: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 99(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) (and see [section 99(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS486061"></a>
+
+#### IB 3 When tax loss components of companies carried forward despite ownership continuity breach
+
+**When this section applies**
+
+(1) This section applies when an ownership continuity breach occurs for a company.
+
+**Tax loss components for earlier income years carried forward**
+
+(2) Despite the ownership continuity breach, a tax loss component arising in an earlier income year is carried forward to a tax year in a loss balance under [section IA 3(4)](#DLM1517691) (Using tax losses in tax year) if—
+
+- (a) the earlier income year is the 2013–14 income year or a later income year; and
+- (b) the company does not cease to carry on business activities during the relevant period described in [section IB 4](#LMS486064) (the **business continuity period**); and
+- (c) no major change in the nature of the business activities carried on by the company occurs during the business continuity period, other than 1 or more major changes that are permitted under subsection (5); and
+- (d) subsection (3) does not apply to prevent the tax loss component being carried forward to the tax year.
+
+**Tax loss components for earlier income years not carried forward**
+
+(3) The tax loss component is not carried forward to the tax year if—
+
+- (a) before the beginning of the business continuity period,—
+  - (i) the business activities carried on by the company have ceased; and
+  - (ii) the business activities have not been revived:
+- (b) the earlier income year is the 2020–21 income year or a later income year and the company has had another ownership continuity breach—
+  - (i) since the beginning of the earlier income year; and
+  - (ii) in relation to which the requirements of subsection (2)(b) and (c) for the carrying forward to the tax year of the tax loss component are not met:
+- (c) the earlier income year is before the 2020–21 income year and an ownership continuity breach occurred for the company in the period—
+  - (i) beginning on the first day of the earlier income year; and
+  - (ii) ending on the last day of the 2019–20 income year.
+
+**Major change: factor that must be taken into account**
+
+(4) For the purposes of subsection (2), without limiting the factors that may be taken into account in determining whether a major change in the nature of the business activities carried on by the company has occurred during the business continuity period, the extent to which the assets used in deriving the company’s assessable income have remained the same or similar over the business continuity period must be taken into account.
+
+**Permitted major changes**
+
+(5) A major change in the nature of the business activities carried on by the company during the business continuity period does not breach the requirement set out in subsection (2)(c) if the major change is—
+
+- (a) made to increase the efficiency of a business activity carried on by the company:
+- (b) made to keep up to date with advances in technology:
+- (c) caused by an increase in the scale of a business activity carried on by the company, including as a result of the company entering a new market for a product or service that it produces or provides:
+- (d) caused by a change in the type of products or services the company produces or provides that involves the company starting to produce or provide a product or service using the same, or mainly the same, assets as, or that is otherwise closely connected with, a product or service that the company produced or provided immediately before the beginning of the business continuity period.
+
+**Avoidance arrangements**
+
+(6) [Section GB 3BA](#LMS482911) (Arrangements for carrying forward loss balances: companies’ business activities) may apply to treat a company as not meeting the requirements of subsection (2).
+
+**A definition**
+
+(7) In subsection (5), **asset** does not include land other than buildings and fixtures.
+
+assessable income, asset, business, company, income year, land, loss balance, ownership continuity breach, tax loss component, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section IB 3: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 99(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) (and see [section 99(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS486064"></a>
+
+#### IB 4 Business continuity period
+
+**Period**
+
+(1) The period referred to in [section IB 3(2)(b)](#LMS486061), for an ownership continuity breach and a tax loss component of a company, is the period beginning immediately before the ownership continuity breach occurs and ending on,—
+
+- (a) for a company for which the amount calculated using the formula in subsection (2) is 0.50 or greater, the last day of the income year that corresponds to the tax year in which the company uses the tax loss component; or
+- (b) in any other case, the earlier of—
+  - (i) the last day of the income year that corresponds to the tax year in which the company uses the tax loss component; and
+  - (ii) the last day of the income year in which the fifth anniversary of the ownership continuity breach falls.
+
+**Formula**
+
+(2) The formula is—
+
+(bad debt deductions – bad debt repayment income) ÷ (total deductions – bad debt repayment income).
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **bad debt deductions** is the total amount of deductions that the company has been allowed under [section DB 31(3)](#DLM1513650) (Bad debts) for income years between the 2013–14 income year and the income year corresponding to the tax year immediately preceding the ownership continuity breach, both income years inclusive, in which a tax loss component included in the company’s tax loss for that tax year arose:
+- (b) **bad debt repayment income** is the total amount of income that the company has under [section CG 3](#DLM1512834) (Bad debt repayment)—
+  - (i) for income years between the earliest and the latest of the income years described in paragraph (a), both income years inclusive; and
+  - (ii) that relates to deductions that the company has been allowed under [section DB 31(3)](#DLM1513650):
+- (c) **total deductions** is the total amount of deductions that the company has been allowed for the income years described in paragraph (a).
+
+amount, company, deduction, income, income year, ownership continuity breach, tax loss, tax loss component, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section IB 4: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 99(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) (and see [section 99(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS486066"></a>
+
+#### IB 5 When group companies treated as single company
+
+Companies that are part of the same group of companies immediately before and immediately after an ownership continuity breach occurs for each of the companies are treated as a single company for the purposes of this subpart and [sections GB 3BA to GB 3BAC](#LMS482911) (which relate to arrangements involving tax losses).
+
+company, group of companies, ownership continuity breach
+
+<details><summary>Amendment history</summary>
+
+- Section IB 5: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 99(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) (and see [section 99(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468402) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM1517715"></a>
 
 ### Subpart IC Grouping tax losses
@@ -73787,9 +75288,9 @@ amount, company, group of companies, net income, non-standard accounting year, t
 
 #### IC 2 Threshold levels for grouping tax losses in tax year
 
-**Company A: continuity of ownership**
+**Company A: continuity of ownership or business activities**
 
-(1) Company A may group a tax loss in a tax year under [section IC 5](#DLM1517730) only if the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) are met.
+(1) Company A may group a tax loss in a tax year under [section IC 5](#DLM1517730) only if the requirements of [section IA 5(2) and (3)](#DLM1517695) or [IB 3(2)](#LMS486061) (which relate to the carrying forward of tax losses for companies) are met.
 
 **Company A and company B: common ownership**
 
@@ -73805,6 +75306,13 @@ amount, company, group of companies, net income, non-standard accounting year, t
 commonality period, company, tax loss, tax year
 
 2004 No 35 ss [IG 1(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 2(1), (2)(c), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IC 2(1) heading: amended (with effect on 1 April 2020), on 30 March 2021, by [section 100(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468309) (and see [section 100(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468309) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IC 2(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 100(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468309) (and see [section 100(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468309) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1517723"></a>
 
@@ -73927,7 +75435,7 @@ common market value interest, common voting interest, company, employee, group o
 
 - (a) company A and company B have minimum common ownership for the relevant period as set out in [sections IC 2(2)](#DLM1517721) and [IC 6](#DLM1517732); and
 - (b) company A meets the residence requirements of [section IC 7](#DLM1517735); and
-- (c) company A has the required continuity of ownership under [section IC 2(1)](#DLM1517721) and, if it applies, [section IC 10(2)(a)](#DLM1517742); and
+- (c) company A has the required continuity of ownership or business activities under [section IC 2(1)](#DLM1517721) and, if it applies, [section IC 10(2)(a)](#DLM1517742); and
 - (d) the amount falls within the limits set by [section IC 8(1) and (2)](#DLM1517737); and
 - (e) the payment and notification requirements of [section IC 9](#DLM1517739) are met.
 
@@ -73966,6 +75474,12 @@ common market value interest, common voting interest, company, employee, group o
 amount, Commissioner, company, dividend, net income, notify, pay, tax loss, tax loss component, tax year
 
 2004 No 35 s [IG 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IC 5(1)(c): amended (with effect on 1 April 2020), on 30 March 2021, by [section 101(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468403) (and see [section 101(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468403) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1517732"></a>
 
@@ -74087,7 +75601,7 @@ amount, Commissioner, company, extended return date, group of companies, net los
 
 (2) If company B’s income year ends after the last day of company A’s income year, for [section IC 5](#DLM1517730) to apply to a tax loss in a corresponding tax year,—
 
-- (a) continuity of ownership in company A under [section IC 2(1)](#DLM1517721) must extend to the end of company B’s income year; and
+- (a) continuity of ownership in company A, or continuity of company A’s business activities, under [section IC 2(1)](#DLM1517721) must extend to the end of company B’s income year; and
 - (b) common ownership of company A and company B under [section IC 3](#DLM1517723) or [IC 4](#DLM1517726) must extend to the end of company B’s income year.
 
 **Part-year tax losses**
@@ -74097,6 +75611,12 @@ amount, Commissioner, company, extended return date, group of companies, net los
 company, income year, tax loss, tax year
 
 2004 No 35 s [IG 2(2)(c), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IC 10(2)(a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 102(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468404) (and see [section 102(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468404) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1517744"></a>
 
@@ -74150,7 +75670,7 @@ amount, Commissioner, company, dividend, group of companies, notify, tax loss, t
 
 **Limitation on loss grouping**
 
-(2) The amount of company A's tax loss cannot be made available to another company in the group to use except to the extent to which the amount of the tax loss is more than the total amount of the deductions referred to in subsection (1)(a). To that extent, company A may choose to make the excess amount available to a group company to use under [section IA 3(2)](#DLM1517691) and [IA 5](#DLM1517695) (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
+(2) The amount of company A's tax loss cannot be made available to another company in the group to use except to the extent to which the amount of the tax loss is more than the total amount of the deductions referred to in subsection (1)(a). To that extent, company A may choose to make the excess amount available to a group company to use under [sections IA 3(2)](#DLM1517691), [IA 5](#DLM1517695), and [IB 3](#LMS486061) (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
 
 **Determining decline in value of shares**
 
@@ -74168,6 +75688,7 @@ amount, company, deduction, group of companies, loan, loss balance, pay, share, 
 - Section IC 12(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 83(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 12(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 83(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 12(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 83(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 12(2): amended (with effect on 1 April 2020), on 30 March 2021, by [section 103(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468405) (and see [section 103(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468405) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IC 12 list of defined terms **loan**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 83(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -74215,7 +75736,7 @@ business, commonality period, company, group of companies, income
 
 **Consolidated group’s net losses**
 
-(1) A tax loss of a consolidated group of companies is treated as the consolidated group’s tax loss, not the tax loss of a company that is part of the consolidated group. [Subparts IA](#DLM1517684) and [IC](#DLM1517715) (which relate to the general use and grouping of tax losses) and [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year), as modified by this subpart, apply as if the consolidated group were 1 company.
+(1) A tax loss of a consolidated group of companies is treated as the consolidated group’s tax loss, not the tax loss of a company that is part of the consolidated group. [Subparts IA to IC](#DLM1517684) (which relate to the general use and grouping of tax losses) and [section IZ 8](#LMS346687) (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year), as modified by this subpart, apply as if the consolidated group were 1 company.
 
 **Ring-fenced tax losses**
 
@@ -74227,6 +75748,7 @@ company, consolidated group, mineral miner, mining company, tax loss
 
 <details><summary>Amendment history</summary>
 
+- Section ID 1(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 104(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468406) (and see [section 104(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468406) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section ID 1(1): amended (with effect on 15 April 2020), on 30 April 2020, by [section 10](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340901) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section ID 1(2): amended, on 1 April 2014, by [section 95(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198294) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ID 1 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 95(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198294) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -74239,7 +75761,7 @@ company, consolidated group, mineral miner, mining company, tax loss
 
 **When this section applies**
 
-(1) This section applies in a tax year when a company that meets the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) and is part of a consolidated group has a pre-consolidation loss balance carried forward to the tax year.
+(1) This section applies in a tax year when a company that meets the requirements of [section IA 5(2) and (3)](#DLM1517695) or [IB 3(2)](#LMS486061) (which relate to the carrying forward of tax losses for companies) and is part of a consolidated group has a pre-consolidation loss balance carried forward to the tax year.
 
 **First use**
 
@@ -74264,6 +75786,12 @@ company, consolidated group, mineral miner, mining company, tax loss
 amount, company, consolidated group, net income, loss balance, tax year
 
 2004 No 35 s [IG 6(4), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section ID 2(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 105(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468407) (and see [section 105(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468407) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1517753"></a>
 
@@ -74396,7 +75924,7 @@ amalgamated company, amalgamating company, amalgamation, group of companies, net
 
 **When this section applies**
 
-(1) This section applies if an amalgamating company that meets the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) ends its existence on a resident’s restricted amalgamation, and has a tax loss for a tax year that—
+(1) This section applies if an amalgamating company that meets the requirements of [section IA 5(2) and (3)](#DLM1517695) or [IB 3(2)](#LMS486061) (which relate to the carrying forward of tax losses for companies) ends its existence on a resident’s restricted amalgamation, and has a tax loss for a tax year that—
 
 - (a) has not, before the date of amalgamation, been used by the company; and
 - (b) could be made available and subtracted from the amalgamated company’s net income for the part of the tax year that ends with the date of amalgamation.
@@ -74407,7 +75935,7 @@ amalgamated company, amalgamating company, amalgamation, group of companies, net
 
 **Other amalgamating companies**
 
-(3) In subsection (1)(b), the amalgamated company includes a company that has amalgamated with the amalgamating company before or during the tax year in which the amount is used. The tax year referred to in that subsection means the tax year of the relevant company.
+(3) In subsection (1)(b), the amalgamated company includes a company that has amalgamated with the amalgamated company before or during the tax year in which the amount is used. The tax year referred to in that subsection means the tax year of the relevant company.
 
 **New companies**
 
@@ -74416,6 +75944,13 @@ amalgamated company, amalgamating company, amalgamation, group of companies, net
 amalgamated company, amalgamating company, amount, company, net income, resident’s restricted amalgamation, tax loss, tax year
 
 2004 No 35 s [IF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IE 2(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 106(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468408) (and see [section 106(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468408) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IE 2(3): amended (with effect on 1 April 2008), on 30 March 2021, by [section 106(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468408) (and see [section 106(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468408) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1517769"></a>
 
@@ -74426,17 +75961,17 @@ amalgamated company, amalgamating company, amount, company, net income, resident
 (1) This section applies for an amalgamated company, and the tax year (the **amalgamation tax year**) corresponding to the income year in which the amalgamation takes place, when the amalgamated company has, for the part of the amalgamation tax year (the **pre-amalgamation part year**) that corresponds to the part of the income year ending with the date of the amalgamation, tax loss components (the **pre-amalgamation loss**) that—
 
 - (a) arise from the pre-amalgamation part year:
-- (b) meet the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for being carried forward from the tax year before the amalgamation tax year to the pre-amalgamation part year.
+- (b) meet the requirements of [section IA 5(2) and (3)](#DLM1517695) or [IB 3(2)](#LMS486061) (which relate to the carrying forward of tax losses for companies) for being carried forward from the tax year before the amalgamation tax year to the pre-amalgamation part year.
 
 **Requirements for tax loss components to be used or made available before amalgamation**
 
-(2) A tax loss component included in the pre-amalgamation loss may be used or made available by the amalgamated company for subtraction from net income calculated for the pre-amalgamation part year, if the requirements of [sections IA 5](#DLM1517695), [IC 2](#DLM1517721), and [IC 5](#DLM1517730) (which relate to the use and grouping of tax losses) for the use or availability are met.
+(2) A tax loss component included in the pre-amalgamation loss may be used or made available by the amalgamated company for subtraction from net income calculated for the pre-amalgamation part year, if the requirements of [sections IA 5](#DLM1517695), [IB 3](#LMS486061), [IC 2](#DLM1517721), and [IC 5](#DLM1517730) (which relate to the use and grouping of tax losses) for the use or availability are met.
 
 **Requirements for amounts to be used or made available after amalgamation**
 
 (3) A tax loss component included in the pre-amalgamation loss may be used or made available by the amalgamated company for subtraction from net income calculated for the part of the amalgamation tax year (the **post-amalgamation part year**) that corresponds to the part of the income year beginning from the date of amalgamation, if—
 
-- (a) [section IA 5](#DLM1517695) allows the tax loss component to be carried forward from the pre-amalgamation part year to the post-amalgamation part year; and
+- (a) [section IA 5](#DLM1517695) or [IB 3](#LMS486061) allows the tax loss component to be carried forward from the pre-amalgamation part year to the post-amalgamation part year; and
 - (b) [sections IC 2](#DLM1517721) and [IC 5](#DLM1517730) would have allowed the tax loss component to be made available to an amalgamating company for subtraction from net income calculated for the pre-amalgamation part year; and
 - (c) for a tax loss component that is an attributed CFC net loss or a FIF net loss and is made available by the amalgamated company, the tax loss component is made available to a wholly-owned group of companies.
 
@@ -74444,15 +75979,23 @@ amalgamated company, amalgamating company, amount, company, net income, resident
 
 (4) The pre-amalgamation part year and the post-amalgamation part year are treated as separate tax years for the purposes of applying this section.
 
-**Relationship with sections IA 3, IA 4, and IA 5**
+**Relationship with sections IA 3, IA 4, IA 5, and IB 3**
 
-(5) This section overrides [sections IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the general use of tax losses) and [IA 5](#DLM1517695).
+(5) This section overrides—
+
+- (a) [sections IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the general use of tax losses); and
+- (b) [sections IA 5](#DLM1517695) and [IB 3](#LMS486061) (which relate to the carrying forward of tax losses for companies).
 
 amalgamated company, amalgamating company, amalgamation, attributed CFC net loss, FIF net loss, income year, net income, tax loss component, tax year, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
 - Section IE 3: replaced (with effect on 1 April 2008), on 30 March 2017, by [section 151(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832508) (and see [section 151(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832508)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IE 3(1)(b): amended (with effect on 1 April 2020), on 30 March 2021, by [section 107(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) (and see [section 107(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IE 3(2): amended (with effect on 1 April 2020), on 30 March 2021, by [section 107(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) (and see [section 107(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IE 3(3)(a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 107(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) (and see [section 107(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IE 3(5) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 107(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) (and see [section 107(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IE 3(5): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 107(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) (and see [section 107(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468310) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -74464,7 +76007,7 @@ amalgamated company, amalgamating company, amalgamation, attributed CFC net loss
 
 (1) This section applies on an amalgamation if a company that is part of a group of companies—
 
-- (a) meets the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
+- (a) meets the requirements of [section IA 5(2) and (3)](#DLM1517695) or [IB 3(2)](#LMS486061) (which relate to the carrying forward of tax losses for companies); and
 - (b) has a tax loss for part of a tax year before the date of amalgamation; and
 - (c) may use the tax loss under [section IC 5](#DLM1517730), [IQ 4](#DLM1517807), or [IQ 5](#DLM1517811) (which relate to a company’s use of another company’s loss, including foreign losses).
 
@@ -74475,6 +76018,12 @@ amalgamated company, amalgamating company, amalgamation, attributed CFC net loss
 amalgamated company, amalgamation, amount, company, group of companies, net income, tax loss, tax year
 
 2004 No 35 s [IG 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IE 4(1)(a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 108(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468409) (and see [section 108(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468409) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1517773"></a>
 
@@ -74505,7 +76054,7 @@ amalgamated company, amalgamating company, amalgamation, company, loss balance, 
 (1) This subpart applies if either or both the following breaches occur:
 
 - (a) when commonality of ownership required by [section IC 5(1)(a)](#DLM1517730) (Company B using company A's tax loss) is not met during a tax year (a **commonality breach**):
-- (b) when continuity of ownership required by [section IA 5(1)](#DLM1517695) (Restrictions on companies' loss balances carried forward) is broken during a tax year, or when a new or existing company joins a group of companies during a tax year (a **continuity breach**).
+- (b) when continuity of ownership required by [section IA 5(1)](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) is broken during a tax year, or when a new or existing company joins a group of companies during a tax year (a **continuity breach**).
 
 **Relationship with subparts IA, IC, and ID: part-year calculations**
 
@@ -74523,6 +76072,7 @@ common span, net income, tax loss, tax year
 
 - Section IP 1(1)(a): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 301(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IP 1(1)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 301(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IP 1(1)(b): amended (with effect on 1 April 2020), on 30 March 2021, by [section 109](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468410) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -74554,7 +76104,7 @@ amount, common span, company, income year, net income, tax loss, tax loss compon
 
 **When this section applies**
 
-(1) This section applies for the purposes of [section IA 4](#DLM1517693) (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
+(1) This section applies for the purposes of [section IA 4](#DLM1517693) (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
 
 **Tax loss components for earlier income years**
 
@@ -74586,6 +76136,12 @@ amount, common span, company, income year, net income, tax loss, tax loss compon
 amount, Commissioner, company, continuity period, corresponding income year, income year, loss balance, net income, net loss, tax loss component, tax year
 
 2004 No 35 s [IF 1(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IP 3(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 110](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468411) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Grouping part-year tax losses
 
@@ -74748,7 +76304,7 @@ attributable FIF income method, attributed CFC income, attributed CFC net loss, 
 
 (1) For an amount of a person's attributed CFC net loss or FIF net loss to be carried forward to a tax year,—
 
-- (a) the person, if a company, must meet the requirements of [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
+- (a) the person, if a company, must meet the requirements of [section IA 5(2) and (3)](#DLM1517695) or [IB 3(2)](#LMS486061) (which relate to the carrying forward of tax losses for companies); and
 - (b) the amount must be used in the order required by [section IA 9](#DLM1517711) (Ordering rules); and
 - (c) the amount must be adjusted when required by [section IA 10](#DLM1517713) (Amended assessments).
 
@@ -74771,6 +76327,7 @@ amalgamation, amount, attributed CFC net loss, company, consolidated group, FIF 
 <details><summary>Amendment history</summary>
 
 - Section IQ 1(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 93(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819702) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 1(1)(a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 111(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468412) (and see [section 111(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468412) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -74778,13 +76335,14 @@ amalgamation, amount, attributed CFC net loss, company, consolidated group, FIF 
 
 #### IQ 1B Losses carried forward to tax year
 
-An attributed CFC net loss or a FIF net loss or both may be carried forward to a tax year. [Section IA 5](#DLM1517695) (Restrictions on companies' loss balances carried forward) applies for the purposes of this subpart as if the net loss were a tax loss component.
+An attributed CFC net loss or a FIF net loss or both may be carried forward to a tax year. [Section IA 5](#DLM1517695) and [subpart IB](#LMS486067) (which relate to the carrying forward of tax losses for companies) apply for the purposes of this subpart as if the net loss were a tax loss component.
 
 attributed CFC net loss, FIF net loss, tax loss component, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section IQ 1B: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 61(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226557) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 1B: amended (with effect on 1 April 2020), on 30 March 2021, by [section 112(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468413) (and see [section 112(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468413) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -75357,7 +76915,7 @@ company, consolidated group, group of companies, mineral miner, net mining loss,
 
 **Using loss balances**
 
-(2) The company may subtract the amount of the net mining loss from its net income for the later tax year, even though the continuity of ownership required under [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) is broken or is treated as absent under [section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies), but only to the extent set out in subsection (3).
+(2) The company may subtract the amount of the net mining loss from its net income for the later tax year, even though the continuity of ownership required under [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) is broken or is treated as absent under [section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies’ ownership), but only to the extent set out in subsection (3).
 
 **Limit on amount**
 
@@ -75369,7 +76927,7 @@ company, consolidated group, group of companies, mineral miner, net mining loss,
 
 **Use against other income**
 
-(5) The company may subtract the amount of the net mining loss from its net income that is not attributable to the mining permit area but only after meeting for the whole of the continuity period the requirements set out in [sections GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies) and [IA 5](#DLM1517695) (Restrictions on companies' loss balances carried forward). For the purposes of applying section IA 5, the net mining loss is treated as if it were a tax loss component.
+(5) The company may subtract the amount of the net mining loss from its net income that is not attributable to the mining permit area but only after meeting for the whole of the continuity period the requirements set out in [sections GB 3](#DLM1516877) and [IA 5(2) and (3)](#DLM1517695). For the purposes of applying section IA 5, the net mining loss is treated as if it were a tax loss component.
 
 amount, assessable income, company, mineral miner, mining development expenditure, mining exploration expenditure, mining permit area, net income, net mining loss, operational expenditure, tax loss component, tax year
 
@@ -75384,11 +76942,14 @@ amount, assessable income, company, mineral miner, mining development expenditur
 - Section IS 2(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(1B) heading: inserted, on 1 April 2014, by [section 98(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(1B): inserted, on 1 April 2014, by [section 98(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2(2): amended (with effect on 1 April 2020), on 30 March 2021, by [section 113(1)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468414) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IS 2(2): amended (with effect on 1 April 2020), on 30 March 2021, by [section 113(1)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468414) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IS 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(3): amended, on 1 April 2014, by [section 98(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(4): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 69(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(5): added (with effect on 1 April 2008), on 7 December 2009, by [section 69(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2(5): amended (with effect on 1 April 2020), on 30 March 2021, by [section 113(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468414) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IS 2 list of defined terms **loss balance**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 98(5)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 98(5)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -75719,7 +77280,7 @@ balance date, business, company, double tax agreement, fixed establishment, grou
 
 **Terms used in this section**
 
-(1) This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being an available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
+(1) This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year, or is in a group of companies with a person who has taxable income in 1 of those years, and has a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being an available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
 
 - (a) the **offset years**, which refers to the period of 2 years that is affected by the election and begins with either the 2018–19 or the 2019–20 income year:
 - (b) the **taxable income year**, which refers to the first of the offset years:
@@ -75733,19 +77294,19 @@ balance date, business, company, double tax agreement, fixed establishment, grou
 
 **Who may make election under this section: general rule**
 
-(2) A person, other than a person who is a member of a wholly-owned group of companies during the offset ownership period, may make an election under this section for the period consisting of 2 income years beginning with the 2018–19 or the 2019–2020 income year if,—
+(2) A person, other than a person who is a member of a group of companies during the offset ownership period, may make an election under this section for the period consisting of 2 income years beginning with the 2018–19 or the 2019–2020 income year if,—
 
 - (a) in the absence of an election under this section, the person would have an amount of taxable income remaining in the taxable income year after subtracting the total amount of charitable donations for which the person has a tax credit for the taxable year under [subpart LD](#DLM1518015) (Tax credits for gifts and donations); and
 - (b) in the absence of an election under this section, the person would have a net loss in the net loss year; and
 - (c) the person is not a qualifying individual, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, in the net loss year and is not a multi-rate PIE in the offset years; and
 - (d) when the person is a company, the person meets the requirements relating to continuity of ownership given by [section IA 5](#DLM1517695) or [IP 3](#DLM1517785) (which give the requirements for companies to carry forward loss balances) during the offset ownership period.
 
-**Who may make election under this section: rule for member of wholly-owned group**
+**Who may make election under this section: rule for member of group of companies**
 
-(3) A person who is a member of a wholly-owned group of companies during the offset ownership period may make an election under this section for the offset years if,—
+(3) A person who is a member of a group of companies during the offset ownership period may make an election under this section for the offset years if,—
 
 - (a) in the absence of an election under this section, the person would have a net loss in the net loss year; and
-- (b) in the absence of an election under this section, an excess of net loss would remain for the loss ownership period if the total amount of the net loss of the person and the other group members were reduced by the total amount of the net income of the person and the other group members for which the other group members have not used non-refundable tax credits to meet income tax liabilities; and
+- (b) for a person who is a member of a wholly-owned group, in the absence of an election under this section, an excess of net loss would remain for the loss ownership period if the total amount of the net loss of the person and the other members of the wholly-owned group were reduced by the total amount of the net income of the person and the other members of the wholly-owned group for which the other members of the wholly-owned group have not used non-refundable tax credits to meet income tax liabilities; and
 - (c) the person meets the requirements relating to continuity of ownership given by [section IA 5](#DLM1517695) or [IP 3](#DLM1517785) during the offset ownership period.
 
 **Making election**
@@ -75820,8 +77381,14 @@ assessment, available tax loss, Commissioner, company, continuity period, deduct
 <details><summary>Amendment history</summary>
 
 - Section IZ 8: inserted (with effect on 15 April 2020), on 30 April 2020, by [section 11(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340904) (and see [section 11(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340904) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IZ 8(1): amended (with effect on 15 April 2020), on 30 March 2021, by [section 114(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(1): amended (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(2): amended (with effect on 15 April 2020), on 30 March 2021, by [section 114(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(2)(c): amended (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(3) heading: amended (with effect on 15 April 2020), on 30 March 2021, by [section 114(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IZ 8(3): amended (with effect on 15 April 2020), on 30 March 2021, by [section 114(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IZ 8(3)(b): amended (with effect on 15 April 2020), on 30 March 2021, by [section 114(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IZ 8(3)(b): amended (with effect on 15 April 2020), on 30 March 2021, by [section 114(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438368) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(8)(c): amended (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section IZ 8 list of defined terms **qualifying individual**: repealed (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
@@ -76009,7 +77576,9 @@ approved research provider, Commissioner, eligible research and development expe
   - (i) has the tax credit as a beneficiary of a trust:
   - (ii) uses the tax credit in the calculation of their PIE schedular income under [section HM 36B](#LMS340822) (Calculating PIE schedular income adjustments for natural person investors):
 - (h) [section LS 3](#DLM1518356) (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
-- (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+- (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors) and the person is not a natural person, or is a natural person who—
+  - (i) has the tax credit as a beneficiary of the trust:
+  - (ii) uses the tax credit in the calculation of their PIE schedular income under [section HM 36B](#LMS340822):
 - (ib) [subpart LT](#LMS43924) (Tax credits for petroleum miners):
 - (j) [section LU 1](#DLM6037628) (Tax credits for mineral miners).
 
@@ -76043,7 +77612,7 @@ assessment, Commissioner, income tax liability, PAYE, PIE schedular income, prov
 - Section LA 6(1)(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 308(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)(g): replaced, on 1 April 2020, by [section 156(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321746) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LA 6(1)(h): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LA 6(1)(i): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)(i): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 115](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431043) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LA 6(1)(ib): inserted, on 1 April 2018, by [section 152(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) (and see [section 152(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6(1)(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 102(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198303) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LA 6(2)(d): amended, on 29 March 2018 (with effect on 1 April 2017), by [section 152(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -76755,7 +78324,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 (1) This section applies for a natural person, for a period (the **credit period**) in a tax year when the person—
 
-- (a) is not receiving an income-tested benefit; and
+- (a) is not receiving a main benefit; and
 - (b) is not receiving a veteran's pension; and
 - (c) is not receiving New Zealand superannuation; and
 - (d) is not entitled to a WFF tax credit; and
@@ -76790,11 +78359,14 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 (6) **Credit period months** is the number of whole months in the credit period.
 
-amount, civil union partner, de facto partner, income-tested benefit, net income, New Zealand superannuation, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
+amount, civil union partner, de facto partner, main benefit, net income, New Zealand superannuation, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section LC 13: added, on 1 April 2009, by [section 31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LC 13(1)(a): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -78416,7 +79988,7 @@ amount, tax credit, tax year
 
 **Company carrying credit forward**
 
-(1) A tax credit carried forward under [section LK 4](#DLM1518147) may be carried forward to a later tax year only if, by treating the credit as a tax loss component to which [sections IA 2 to IA 10](#DLM1517687) (which relate to the treatment of tax losses) apply, those sections would allow the amount to be carried forward.
+(1) A tax credit carried forward under [section LK 4](#DLM1518147) may be carried forward to a later tax year only if, by treating the credit as a tax loss component to which [sections IA 2 to IA 10](#DLM1517687) (which relate to the treatment of tax losses) and [subpart IB](#LMS486067) (Carrying forward companies’ loss balances: continuity of business activities) apply, those sections would allow the amount to be carried forward.
 
 **Timing**
 
@@ -78425,6 +79997,12 @@ amount, tax credit, tax year
 amount, company, corresponding income year, tax credit, tax loss component, tax year
 
 2004 No 35 s [LC 4(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LK 5(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 116](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468311) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM2580659"></a>
 
@@ -79200,6 +80778,10 @@ amount, Commissioner, company, corresponding income year, income year, notify, r
 - (a) minimum voting interests in the company that add up to 49% or more; and
 - (b) when a market value circumstance exists for the company in the continuity period, minimum market value interests in the company that add up to 49% or more.
 
+**Carry forward of credits despite continuity breach**
+
+(2B) Despite a breach of continuity under subsection (2), the amount is available for use under [section LP 3(4)](#DLM1518289) if the amount could be carried forward to the tax year following the current year under [subpart IB](#LMS486067) (Carrying forward companies’ loss balances: continuity of business activities), treating the amount as a tax loss component arising on the last day of the income year corresponding to the tax year in which the tax credit first arose.
+
 **Some definitions**
 
 (3) In this section,—
@@ -79210,14 +80792,17 @@ amount, Commissioner, company, corresponding income year, income year, notify, r
 
 **minimum voting interest** means the lowest voting interest that a person has in the company for the continuity period.
 
-amount, company, continuity period, corresponding income year, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, tax credit, tax year, voting interest
+amount, company, continuity period, corresponding income year, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, tax credit, tax loss component, tax year, voting interest
 
 2004 No 35 s [LE 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section LP 4(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 345(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LP 4(2B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 117(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468415) (and see [section 117(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468415) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LP 4(2B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 117(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468415) (and see [section 117(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468415) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LP 4 list of defined terms **market value circumstance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 345(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LP 4 list of defined terms **tax loss component**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 117(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468415) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -79537,7 +81122,7 @@ amount, attributed PIE income, excluded income, income, income year, investor, m
 
 **Credit for PIE's foreign tax**
 
-(3) A zero-rated investor also has a tax credit for the tax year for the amount determined under [section HM 52](#DLM2888825) (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
+(3) A zero-rated investor also has a tax credit for the tax year for the amount determined under [section HM 52](#DLM2888825) (Use of foreign tax credits by zero-rated investors) for foreign income tax paid by the PIE.
 
 **Credit for PIE's other tax credits**
 
@@ -79555,6 +81140,7 @@ amount, attributed PIE income, income tax, income tax liability, income year, mu
 
 - Section LS 3: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 3(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 93(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955164) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LS 3(3): amended (with effect on 1 April 2020), on 30 March 2021, by [section 118](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431044) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -79572,17 +81158,21 @@ amount, attributed PIE income, income tax, income tax liability, income year, mu
 
 **Credit for PIE's foreign tax**
 
-(3) An exiting investor also has a tax credit for the tax year for the amount determined under [section HM 52](#DLM2888825) (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
+(3) *\[Repealed\]*
 
 **Credit for PIE's other tax credits**
 
 (4) An exiting investor also has a tax credit for the tax year for the amount determined under [section HM 54](#DLM2888829) (Use of tax credits other than foreign tax credits by investors) for tax paid or withheld.
 
+**Treatment of credits for individual investors**
+
+(4B) Despite subsections (2) and (4), when an exiting investor who is a natural person resident in New Zealand has an available tax credit, the amount must be taken into account in an adjustment under [section HM 36B](#LMS340822) (Calculating PIE schedular income adjustments for natural person investors) for the purposes of calculating the income tax liability of the person.
+
 **Timing**
 
 (5) The investor has the tax credit for the tax year corresponding to the income year in which the PIE's tax year ends.
 
-attributed PIE income, exit period, foreign income tax, income tax liability, income year, investor, investor interest, multi-rate PIE, pay, PIE, tax credit, tax year
+attributed PIE income, exit period, income tax liability, income year, investor, investor interest, multi-rate PIE, natural person, pay, PIE, resident in New Zealand, tax credit, tax year
 
 2007 No 97 [s LS 4](#DLM1518358)
 
@@ -79590,6 +81180,13 @@ attributed PIE income, exit period, foreign income tax, income tax liability, in
 
 - Section LS 4: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 4(2): amended (with effect on 1 April 2010), on 21 December 2010, by [section 110](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123531) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section LS 4(3) heading: repealed (with effect on 1 April 2020), on 30 March 2021, pursuant to [section 119(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LS 4(3): repealed (with effect on 1 April 2020), on 30 March 2021, by [section 119(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LS 4(4B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 119(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LS 4(4B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 119(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LS 4 list of defined terms **foreign income tax**: repealed (with effect on 1 April 2020), on 30 March 2021, by [section 119(3)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LS 4 list of defined terms **natural person**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 119(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LS 4 list of defined terms **resident in New Zealand**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 119(3)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431045) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -79994,7 +81591,10 @@ amount, approved research and development cap, approved research provider, eligi
 
 (1) For the purposes of this subpart, **eligible research and development expenditure**—
 
-- (a) means expenditure or loss, described in schedule 21B, [part A](#LMS199578), to the extent to which the expenditure or loss is incurred on a research and development activity for the income year; but
+- (a) means expenditure or loss, described in schedule 21B, [part A](#LMS199578), if, for the income year, the expenditure or loss—
+  - (i) directly relates to a research and development activity; and
+  - (ii) is required for a research and development activity; and
+  - (iii) is integral to a research and development activity; but
 - (b) does not include expenditure or loss, to the extent to which the expenditure or loss is described in schedule 21B, [part B](#LMS199579):
 - (c) does not include expenditure or loss that would have been incurred in the absence of the research and development activity, if—
   - (i) the research and development activity is performed in the course of commercial production; and
@@ -80016,6 +81616,7 @@ amount, eligible research and development expenditure, income year, loss, New Ze
 <details><summary>Amendment history</summary>
 
 - Section LY 5: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 5(1)(a): replaced (with effect on 1 April 2019), on 30 March 2021, by [section 120(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352658) (and see [section 120(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352658) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -80113,7 +81714,7 @@ amount, core research and development activity, eligible research and developmen
 
 **Carry forward: exception**
 
-(2) Despite subsection (1), if the person is a company, the remaining tax credit is extinguished and must not be carried forward and credited, unless the continuity rules in subsection (3) are met.
+(2) Despite subsection (1), if the person is a company, the remaining tax credit is extinguished and must not be carried forward and credited, unless the continuity rules in subsection (3) are met. This subsection is subject to subsections (4B) to (6).
 
 **Carry forward: another exception**
 
@@ -80136,28 +81737,44 @@ amount, core research and development activity, eligible research and developmen
 
 **minimum voting interest** means the lowest voting interest that a person has in the company for the continuity period.
 
+**Breach of continuity**
+
+(4B) If a company’s remaining tax credit cannot be carried forward and credited because the requirements of subsection (3) are not met, the company may apply subsection (4C), or subsections (5) and (6), to determine whether some or all of its remaining tax credit is carried forward and credited.
+
+**Carry forward of credits despite continuity breach**
+
+(4C) Despite a breach of continuity under subsection (3), a company may carry forward a remaining research and development tax credit arising in a tax year to a later tax year and credit it under [section LY 1(3)(b)](#LMS199229) for that later tax year, if the remaining tax credit could be carried forward to that later tax year under [subpart IB](#LMS486067) (Carrying forward companies’ loss balances: continuity of business activities), treating the remaining tax credit as a tax loss component arising on the last day of the income year corresponding to the tax year in which the credit first arose.
+
 **Credits for earlier income years**
 
-(5) Despite a breach of continuity under subsection (3), a person’s remaining research and development tax credit for an earlier tax year is carried forward to a tax year (**year A**) and credited under [section LY 1(3)(b)](#LMS199229) to the extent to which—
+(5) Despite a breach of continuity under subsection (3), a person’s remaining research and development tax credit for an earlier tax year may be carried forward to a tax year (**year A**) and credited under [section LY 1(3)(b)](#LMS199229) to the extent to which—
 
 - (a) the requirements for continuity of ownership would be met if the continuity period included only part of the income year of the company that corresponds to year A; and
 - (b) the company provides the Commissioner with adequate financial statements relating to the continuity period, calculating the amount of the person’s income tax liability for the relevant part of the corresponding income year.
 
 **Credits for year of breach**
 
-(6) Despite a breach of continuity under subsection (3), a person’s remaining research and development tax credit is carried forward to the tax year (**year B**) from year A and credited under [section LY 1(3)(b)](#LMS199229) to the extent to which—
+(6) Despite a breach of continuity under subsection (3), a person’s remaining research and development tax credit may be carried forward to the tax year (**year B**) from year A and credited under [section LY 1(3)(b)](#LMS199229) to the extent to which—
 
 - (a) the requirements for continuity of ownership would be met if the continuity period included only part of the income year of the company that corresponds to year A; and
 - (b) the company provides the Commissioner with adequate financial statements relating to the continuity period, calculating the amount of the person’s research and development tax credit for the relevant part of the corresponding income year.
 
-company, continuity period, corresponding income year, exempt income, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax year, voting interest
+company, continuity period, corresponding income year, exempt income, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax loss component, tax year, voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section LY 8: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 8(2): amended (with effect on 1 April 2020), on 30 March 2021, by [section 121(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LY 8(2B) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 164(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) (and see [section 164(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LY 8(2B): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 164(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) (and see [section 164(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 8(4B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 121(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LY 8(4B): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 121(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LY 8(4C) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 121(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LY 8(4C): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 121(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LY 8(5): amended (with effect on 1 April 2020), on 30 March 2021, by [section 121(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LY 8(6): amended (with effect on 1 April 2020), on 30 March 2021, by [section 121(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) (and see [section 121(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LY 8 list of defined terms **exempt income**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 164(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217852) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 8 list of defined terms **tax loss component**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 121(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468312) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -80697,7 +82314,7 @@ In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 
 **social assistance payment** means—
 
-- (a) an income-tested benefit; or
+- (a) a main benefit; or
 - (b) a veteran’s pension; or
 - (c) New Zealand superannuation; or
 - (d) a basic grant or an independent circumstances grant, made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020, or a substituted provision; or
@@ -80711,7 +82328,7 @@ In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 - (b) [section ME 1](#DLM1518564) (Minimum family tax credit):
 - (c) [section MG 1](#LMS63782) (Best Start tax credit entitlement)
 
-abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, family tax credit, income-tested benefit, in-work payment, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
+abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, family tax credit, in-work payment, main benefit, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
 
 I've gone for family support credit repealed by 455(1)(f), and family tax credit substituted by 455(1)(g).
 
@@ -80736,11 +82353,14 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 - Section MA 8 **net family scheme income**: repealed, on 1 April 2008, by [section 455(1)(j)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **New Zealand resident**: substituted, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section MA 8 **parental tax credit**: amended, on 1 April 2008, by [section 455(1)(k)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **social assistance payment** paragraph (a): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MA 8 **social assistance payment** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section MA 8 **WFF tax credit**: replaced, on 1 July 2018, by [section 10(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 455(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms **entitlement period**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MA 8 list of defined terms **full-time earner**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 350](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178653) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 8 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MA 8 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MA 8 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 455(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms **WFF tax credit**: inserted, on 1 April 2008, by [section 455(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 455(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -80760,7 +82380,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 (1) The calculation of an entitlement and tax credit under the family scheme is based on a person's family scheme income. A person's family scheme income is an amount based on their net income, and is adjusted as provided by this subpart. The following paragraphs apply in relation to assessable income derived by the person in a relationship period in an income year:
 
 - (a) to the extent to which the income is derived from employment during all or part of the income year, it is treated as derived at a uniform daily rate during the period of the employment; and
-- (b) to the extent to which the income is derived as an income-tested benefit, it is treated as derived at a uniform daily rate during the period in the income year for which the benefit is paid to the person; and
+- (b) to the extent to which the income is derived as a main benefit, it is treated as derived at a uniform daily rate during the period in the income year for which the benefit is paid to the person; and
 - (c) despite [section 38(1)](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994,—
   - (i) to the extent to which the income is derived otherwise than under paragraph (a) or (b), it is treated as derived at a uniform daily rate during the income year; and
   - (ii) any expenditure incurred in deriving the income referred to in subparagraph (i) that is allowed as a deduction is treated as incurred at a uniform daily rate during the income year.
@@ -80816,7 +82436,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 (7) The amounts described in [section MZ 2](#DLM1518624) (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income-tested benefit, income year, listed PIE, main income equalisation account, main income equalisation deposit, main income equalisation refund, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year
+amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income year, listed PIE, main benefit, main income equalisation account, main income equalisation deposit, main income equalisation refund, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year
 
 2004 No 35 s [KD 1(1)(a), (b), (e)(vii), (i), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -80824,6 +82444,7 @@ amount, assessable income, business, Commissioner, deduction, depreciation loss,
 
 - Section MB 1(1) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 108(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198320) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 1(1): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 108(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198320) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 1(1)(b): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MB 1(2): substituted, on 1 April 2011, by [section 111(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(2)(a): amended, on 17 July 2013, by [section 75](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166025) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(4) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -80845,10 +82466,12 @@ amount, assessable income, business, Commissioner, deduction, depreciation loss,
 - Section MB 1(6): repealed, on 1 April 2011, by [section 111(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms **business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms **depreciation loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section MB 1 list of defined terms **income tax**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms **income statement**: repealed, on 2 November 2012, by [section 121](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985892) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 1 list of defined terms **income tax**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MB 1 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1 list of defined terms **listed PIE**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MB 1 list of defined terms **main income equalisation account**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms **main income equalisation deposit**: inserted (with effect on 1 April 2011), on 24 February 2016, by [section 206(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569732) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 1 list of defined terms **main income equalisation refund**: inserted (with effect on 1 April 2011), on 24 February 2016, by [section 206(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569732) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -81577,7 +83200,7 @@ Despite [sections MC 3 to MC 5](#DLM1518479), a person does not qualify for—
 
 - (a) an abating WFF tax credit or a Best Start tax credit if, during the relationship period, they receive a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act:
 - (b) an in-work tax credit, parental tax credit, or minimum family tax credit if, during the relationship period, they receive—
-  - (i) an income-tested benefit; or
+  - (i) a main benefit; or
   - (ii) *\[Repealed\]*
   - (iii) a parent’s allowance or a children's pension:
 - (c) a Best Start tax credit for a dependent child in relation to a period, if they receive—
@@ -81585,7 +83208,7 @@ Despite [sections MC 3 to MC 5](#DLM1518479), a person does not qualify for—
   - (ii) a parental tax credit, in relation to the dependent child:
   - (iii) a parent’s allowance or a children’s pension, in relation to the dependent child.
 
-abating WFF tax credit, Best Start tax credit, dependent child, income-tested benefit, in-work tax credit, minimum family tax credit, parental tax credit, relationship period
+abating WFF tax credit, Best Start tax credit, dependent child, in-work tax credit, main benefit, minimum family tax credit, parental tax credit, relationship period
 
 2004 No 35 [s KD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), “qualifying person”
 
@@ -81594,6 +83217,7 @@ abating WFF tax credit, Best Start tax credit, dependent child, income-tested be
 - Section MC 6(a): amended, on 1 July 2018, by [section 14(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512339) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 6(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MC 6(b): amended, on 1 April 2008, by [section 460(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6(b)(i): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MC 6(b)(ii): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 355(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178657) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 6(b)(iii): amended, on 1 July 2018, by [section 14(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512339) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 6(b)(iii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
@@ -81603,7 +83227,9 @@ abating WFF tax credit, Best Start tax credit, dependent child, income-tested be
 - Section MC 6 list of defined terms **dependent child**: inserted (with effect on 1 July 2018), on 18 March 2019, by [section 233(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55564) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MC 6 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 460(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 460(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MC 6 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 460(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MC 6 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 460(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **parental tax credit**: inserted, on 1 April 2008, by [section 460(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **veteran's pension**: repealed, on 27 February 2014, by [section 113](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198334) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -82123,21 +83749,24 @@ child, civil union partner, de facto partner, entitlement period, in-work tax cr
 
 The fourth requirement for an entitlement to an in-work tax credit is that the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, do not receive—
 
-- (a) an income-tested benefit; or
+- (a) a main benefit; or
 - (b) a basic grant and an independent circumstances grant made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 or an enactment substituted for that section; or
 - (c) a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act.
 
-civil union partner, de facto partner, income-tested benefit, in-work tax credit, spouse
+civil union partner, de facto partner, in-work tax credit, main benefit, spouse
 
 2004 No 35 s [KD 2AAA(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section MD 8: amended, on 1 April 2008, by [section 473(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 8(a): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 8(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section MD 8(c): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section MD 8 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 8 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 473(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 8 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 473(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 8 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -82288,7 +83917,7 @@ amount, child, civil union partner, de facto partner, earner, entitlement period
 
 - (a) a person qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?) in relation to a dependent child; and
 - (ab) the dependent child is born before 1 July 2018, and, if the expected due date for the dependent child is on or after 1 July 2018, the person has elected in writing to apply this section; and
-- (b) a person or their spouse, civil union partner, or de facto partner does not receive or have, for 1 or more days during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**), a social assistance payment or a suspended entitlement to an income-tested benefit; and
+- (b) a person or their spouse, civil union partner, or de facto partner does not receive or have, for 1 or more days during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**), a social assistance payment or a suspended entitlement to a main benefit; and
 - (c) a person or their spouse, civil union partner, or de facto partner does not receive, at any time in the parental entitlement period, a parental leave payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987.
 
 **Entitlement**
@@ -82320,9 +83949,9 @@ amount, child, civil union partner, de facto partner, earner, entitlement period
 - (a) in a lump sum payment, as a tax credit in an end-of-year assessment for the tax year of the birth; or
 - (b) in instalment payments, in the 70 days after the date on which an application is made if—
   - (i) the person applies to receive the parental tax credit by instalment under [section MF 1](#DLM1518577) (Application for payment of tax credit by instalment); and
-  - (ii) at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
+  - (ii) at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to a main benefit.
 
-apply, assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit, tax year
+apply, assessment, civil union partner, de facto partner, dependent child, main benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit, tax year
 
 2004 No 35 ss [KD 2AA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KD 2AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -82331,14 +83960,18 @@ apply, assessment, civil union partner, de facto partner, dependent child, incom
 - Section MD 11(1)(ab): inserted, on 1 July 2018, by [section 17](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512342) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MD 11(1)(b): replaced (with effect on 1 April 2015), on 18 March 2019, by [section 236](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55567) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 11(1)(b): replaced (with effect on 1 April 2008), on 18 March 2019, by [section 235](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55566) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 11(1)(b): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 11(1)(c): replaced (with effect on 1 April 2016), on 18 March 2019, by [section 237](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55568) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 11(1)(c): inserted (with effect on 1 April 2008), on 18 March 2019, by [section 235](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55566) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 11(5)(b): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(6)(a): replaced, on 30 March 2017, by [section 170(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832533) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 11(6)(b): amended, on 30 March 2017, by [section 170(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832533) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 11(6)(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(2)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(6)(b)(ii): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 11(6)(b)(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(3)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section MD 11 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MD 11 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 11 list of defined terms **tax year**: inserted, on 30 March 2017, by [section 170(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832533) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -82370,7 +84003,7 @@ prescribed amount × days ÷ 70.
 
 **Order in Council increasing amount**
 
-(4) In subsection (3)(a), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under [section MF 7](#DLM1518597) (Orders in Council).
+(4) *\[Repealed\]*
 
 **Modification where 70-day period crosses 2 tax years and credit paid in lump sum**
 
@@ -82391,6 +84024,8 @@ amount, dependent child, entitlement period, parental entitlement period, parent
 - Section MD 12(2) formula: amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 7(1)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111213) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 12(3)(a): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by [section 7(2)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111213) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 12(3)(b): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 171(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832534) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section MD 12(4) heading: repealed, on 30 March 2021, pursuant to [section 122](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352659) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MD 12(4): repealed, on 30 March 2021, by [section 122](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352659) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 12(5) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 171(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832534) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 12(5) heading: amended (with effect on 1 April 2015 and applying for dependent children born on or after that date), on 30 March 2017, by [section 171(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832534) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 12(5): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 171(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832534) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -82528,14 +84163,14 @@ amount, civil union partner, de facto partner, entitlement period, family credit
 
 (1) For the purposes of [section MD 13(3)(b)](#DLM1518553), a person who receives protected family tax credit for a calendar month in an entitlement period, is a person who, in the calendar month,—
 
-- (a) has no spouse, civil union partner, or de facto partner, receives an income-tested benefit, and derives family scheme income that is less than the amount set out in [section MD 13(3)(a)(i)](#DLM1518553):
-- (b) has a spouse, civil union partner, or de facto partner, receives an income-tested benefit, and derives family scheme income that together with the family scheme income of their spouse is less in total than the amount set out in [section MD 13(3)(a)(ii)](#DLM1518553).
+- (a) has no spouse, civil union partner, or de facto partner, receives a main benefit, and derives family scheme income that is less than the amount set out in [section MD 13(3)(a)(i)](#DLM1518553):
+- (b) has a spouse, civil union partner, or de facto partner, receives a main benefit, and derives family scheme income that together with the family scheme income of their spouse is less in total than the amount set out in [section MD 13(3)(a)(ii)](#DLM1518553).
 
 **Annualised equivalent**
 
 (2) [Section MB 2](#DLM1518457) (Adjustment for period that is less or more than 1 year) applies to adjust the amount of family scheme income to provide an annualised equivalent.
 
-amount, civil union partner, de facto partner, entitlement period, family scheme income, income-tested benefit, protected family tax credit, spouse
+amount, civil union partner, de facto partner, entitlement period, family scheme income, main benefit, protected family tax credit, spouse
 
 2004 No 35 s [KD 2(6B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -82543,6 +84178,10 @@ amount, civil union partner, de facto partner, entitlement period, family scheme
 
 - Section MD 14 heading: amended, on 1 April 2008, by [section 477(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172790) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 14(1): amended, on 1 April 2008, by [section 477(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172790) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 14(1)(a): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MD 14(1)(b): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MD 14 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MD 14 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 14 list of defined terms **protected family support**: repealed, on 1 April 2008, by [section 477(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172790) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 14 list of defined terms **protected family tax credit**: inserted, on 1 April 2008, by [section 477(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172790) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -82817,8 +84456,8 @@ ask, Commissioner, pay, principal caregiver, relationship period, selected perio
 (1) This section applies when—
 
 - (a) a person—
-  - (i) expects that in a relationship period they will be entitled to receive an income-tested benefit; or
-  - (ii) applies under [section 80KP](../1994/166-tax-administration-act-1994.md#DLM1259624) of the Tax Administration Act 1994 to the chief executive for payment of a tax credit for a period after an income-tested benefit has ended; and
+  - (i) expects that in a relationship period they will be entitled to receive a main benefit; or
+  - (ii) applies under [section 80KP](../1994/166-tax-administration-act-1994.md#DLM1259624) of the Tax Administration Act 1994 to the chief executive for payment of a tax credit for a period after a main benefit has ended; and
 - (b) the chief executive is authorised by [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) of that Act to pay to the person—
   - (i) an abating WFF tax credit:
   - (ii) a Best Start tax credit; and
@@ -82829,12 +84468,14 @@ ask, Commissioner, pay, principal caregiver, relationship period, selected perio
 
 (2) The person is not entitled to apply under [section MF 1](#DLM1518577) for the payment of the tax credit by instalment for the relationship period.
 
-abating WFF tax credit, apply, ask, Best Start tax credit, chief executive, Commissioner, income-tested benefit, notice of entitlement, pay, relationship period, tax credit, WFF tax credit
+abating WFF tax credit, apply, ask, Best Start tax credit, chief executive, Commissioner, main benefit, notice of entitlement, pay, relationship period, tax credit, WFF tax credit
 
 2004 No 35 s [KD 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section MF 2(1)(a)(i): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MF 2(1)(a)(ii): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 2(1)(b): replaced, on 1 July 2018, by [section 19(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512344) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 2(1)(bb): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 239(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145163) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 2(1)(c): inserted, on 1 July 2018, by [section 19(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512344) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -82844,6 +84485,8 @@ abating WFF tax credit, apply, ask, Best Start tax credit, chief executive, Comm
 - Section MF 2 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section MF 2 list of defined terms **Best Start tax credit**: inserted, on 1 July 2018, by [section 19(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512344) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 2 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 484(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 2 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MF 2 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 2 list of defined terms **WFF tax credit**: inserted (with effect on 1 July 2018), on 18 March 2019, by [section 239(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145163) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -83223,7 +84866,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
   - (ii) are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (ab) *\[Repealed\]*
 - (b) increase the amounts appearing as items in the formula for the in-work tax credit set out in [section MD 10(3)](#DLM1518534) (Calculation of in-work tax credit):
-- (c) increase the amount appearing as an item in the formula for the parental tax credit set out in [section MD 12(3)](#DLM1518546) (Calculation of parental tax credit):
+- (c) *\[Repealed\]*
 - (cb) increase the amounts appearing as the amount of the threshold set out in [section MD 13(3)](#DLM1518553):
 - (d) increase the amount appearing as an item in the formula for the minimum family tax credit in [section ME 1(3)](#DLM1518564) (Minimum family tax credit):
 - (db) change the amounts in [section MG 2(2)(a)](#LMS63785) (Best Start tax credit) by an amount that—
@@ -83262,9 +84905,9 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 
 (3) An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
 
-**Review of in-work tax credit and parental tax credit**
+**Review of in-work tax credit**
 
-(4) The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), must cause a review to be undertaken of the amounts of the in-work tax credit and the parental tax credit allowable under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621).
+(4) The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), must cause a review to be undertaken of the amounts of the in-work tax credit allowable under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621).
 
 **Timing of review**
 
@@ -83273,7 +84916,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (a) in the case of the first review, not later than 30 June 2008; and
 - (b) in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
-amount, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit
+amount, family tax credit, in-work tax credit, minimum family tax credit
 
 2004 No 35 s [KD 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -83286,6 +84929,7 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, parent
 - Section MF 7(1)(a)(i): replaced, on 1 April 2018, by [section 56(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(1)(ab): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(c): repealed, on 30 March 2021, by [section 123(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(db): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -83300,13 +84944,16 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, parent
 - Section MF 7(2B): amended, on 1 July 2018, by [section 21(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 7(4) heading: amended, on 30 March 2021, by [section 123(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(4): amended, on 30 March 2021, by [section 123(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MF 7(4): amended, on 1 April 2008, by [section 489(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **family support**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7 list of defined terms **parental tax credit**: repealed, on 30 March 2021, by [section 123(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -83422,11 +85069,12 @@ full-year abatement × days ÷ 365.
 
 (3) The amounts in subsection (2)(a) may be changed as prescribed by the Governor-General by Order in Council under [section MF 7](#DLM1518597) (Orders in Council).
 
-amount, Best Start credit abatement, Best Start tax credit, civil union partner, de facto partner, dependent child, entitlement period, family scheme income, income-tested benefit, protected Best Start tax credit, relationship period, spouse
+amount, Best Start credit abatement, Best Start tax credit, civil union partner, de facto partner, dependent child, entitlement period, family scheme income, protected Best Start tax credit, relationship period, spouse
 
 <details><summary>Amendment history</summary>
 
 - Section MG 3: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MG 3 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -83438,18 +85086,22 @@ amount, Best Start credit abatement, Best Start tax credit, civil union partner,
 
 (1) For the purposes of [section MG 3(2)(b)(ii)](#LMS63788), a person who receives protected Best Start tax credit for a calendar month in an entitlement period, is a person who, in the calendar month,—
 
-- (a) has no spouse, civil union partner, or de facto partner, receives an income-tested benefit, and derives family scheme income that is less than the amount set out in [section MG 3(2)(a)(i)](#LMS63788):
-- (b) has a spouse, civil union partner, or de facto partner, receives an income-tested benefit, and derives family scheme income that together with the family scheme income of their spouse, civil union partner, or de facto partner is less than the amount set out in [section MG 3(2)(a)(ii)](#LMS63788).
+- (a) has no spouse, civil union partner, or de facto partner, receives a main benefit, and derives family scheme income that is less than the amount set out in [section MG 3(2)(a)(i)](#LMS63788):
+- (b) has a spouse, civil union partner, or de facto partner, receives a main benefit, and derives family scheme income that together with the family scheme income of their spouse, civil union partner, or de facto partner is less than the amount set out in [section MG 3(2)(a)(ii)](#LMS63788).
 
 **Annualised equivalent**
 
 (2) [Section MB 2](#DLM1518457) (Adjustment for period that is less or more than 1 year) applies to adjust the amount of family scheme income to provide an annualised equivalent.
 
-amount, Best Start tax credit, civil union partner, de facto partner, entitlement period, family scheme income, income-tested benefit, protected Best Start tax credit, spouse
+amount, Best Start tax credit, civil union partner, de facto partner, entitlement period, family scheme income, main benefit, protected Best Start tax credit, spouse
 
 <details><summary>Amendment history</summary>
 
 - Section MG 4: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MG 4(1)(a): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MG 4(1)(b): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MG 4 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MG 4 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -84207,11 +85859,19 @@ $780 × dependent children × days in entitlement period ÷ 365.
 (3) In the formula,—
 
 - (a) **dependent children** is the number of dependent children for whom the person is a principal caregiver during the entitlement period:
-- (b) **days in entitlement period** is the number of days in the entitlement period for which the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
+- (b) **days in entitlement period** is the number of days in the entitlement period for which the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to a main benefit.
 
-amount, child tax credit, civil union partner, de facto partner, dependent child, entitlement period, income-tested benefit, principal caregiver, social assistance payment, spouse
+amount, child tax credit, civil union partner, de facto partner, dependent child, entitlement period, main benefit, principal caregiver, social assistance payment, spouse
 
 2004 No 35 s [KD 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section MZ 2(3)(b): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MZ 2 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MZ 2 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM2582849"></a>
 
@@ -86689,30 +88349,31 @@ amount, credit transfer notice, dividend, ICA company, imputation credit, imputa
 
 <a id="DLM1518835"></a>
 
-#### OB 52 ICA imputation credit of consolidated imputation group
+#### OB 52 ICA transfer to consolidated imputation group
 
 **When this section applies**
 
-(1) This section applies when—
-
-- (a) an ICA company that is part of a consolidated imputation group has a credit in its imputation credit account; and
-- (b) a debit arises in the imputation credit account of the consolidated imputation group that is not cancelled by a credit in the imputation credit account arising before or on the same date as the company’s credit.
+(1) This section applies when the nominated company of a consolidated imputation group makes an election under [section OP 22(2)](#DLM1519455) (Consolidated ICA transfer from group company’s ICA) for a group company.
 
 **Debit**
 
-(2) The ICA company has an imputation debit for the amount of the imputation credit that is transferred to the imputation credit account of the consolidated imputation group.
+(2) The group company has an imputation debit for the amount of the credit balance that is transferred to the imputation credit account of the consolidated imputation group.
 
 **Table reference**
 
-(3) The imputation debit in subsection (2) is referred to in table O2: imputation debits, row 25 (credit of consolidated imputation group).
+(3) The imputation debit in subsection (2) is referred to in table O2: imputation debits, row 25 (transfer to consolidated imputation group’s ICA).
 
 **Debit date**
 
-(4) The debit date is the day on which the imputation credit is recorded in the imputation credit account of the consolidated imputation group.
+(4) The debit date is the same as the credit date for the credit to the imputation credit account of the consolidated imputation group for the amount of the credit balance transferred.
 
-amount, consolidated imputation group, ICA company, imputation credit, imputation credit account, imputation debit
+amount, consolidated imputation group, imputation credit, imputation credit account, imputation debit, nominated company
 
-2004 No 35 s [ME 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section OB 52: replaced (with effect on 1 April 2008), on 30 March 2021, by [section 124(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352663) (and see [section 124(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352663) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM1518837"></a>
 
@@ -88249,7 +89910,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 22 | Credit attached to replacement payment paid by company under share-lending arrangement | day of payment | [section OB 49](#DLM1518829) |
 | 23 | Credit attached to dividend paid to company shown in returning share transfer | day of payment | [section OB 50](#DLM1518831) |
 | 24 | Credit attached to dividend paid to company shown in credit transfer notice | day of payment | [section OB 51](#DLM1518833) |
-| 25 | Credit that is also credit to imputation credit account of consolidated imputation group | credit date for imputation credit | [section OB 52](#DLM1518835) |
+| 25 | Amount of credit balance transferred to consolidated imputation group’s ICA | credit date for group’s imputation credit | [section OB 52](#DLM1518835) |
 | 26 | Imputation debit or policyholder debit in account of amalgamating company | debit date in account of amalgamating company | [section OB 53](#DLM1518837) |
 | 27 | Debit for tax advantage arrangement | last day of tax year in which arrangement began | [section OB 54](#DLM1518839) |
 | 28 | Retrospective attachment of imputation credit to non-cash dividend | day of payment of dividend | [section OB 55](#DLM1518841) |
@@ -88271,6 +89932,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 - Table O2 row 19B: inserted (with effect on 1 October 2016 and applying for the 2017–18 and later income years), on 30 March 2017, by [section 215(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O2 row 20: substituted, on 1 July 2010, by [section 400(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 20B: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 216(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391832) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Table O2 row 25: replaced (with effect on 1 April 2008), on 30 March 2021, by [section 125(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352665) (and see [section 125(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352665) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Table O2 row 26: amended, on 1 April 2017, by [section 215(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -91668,54 +93330,52 @@ company, consolidated imputation group, dividend, imputation credit, interest, p
 
 <a id="DLM1519455"></a>
 
-#### OP 22 Consolidated ICA group company’s credit
+#### OP 22 Consolidated ICA transfer from group company’s ICA
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) the imputation credit account of a consolidated imputation group has an imputation debit described in a row of table O20: imputation debits of consolidated imputation groups; and
+- (b) the imputation credit account of a group company has a credit balance; and
+- (c) the credit balance referred to in paragraph (b) existed before the debit referred to in paragraph (a) arose in the imputation credit account of the group.
+
+**Election**
+
+(2) The nominated company of the consolidated imputation group may choose to transfer some or all of the credit balance in the imputation credit account of the group company to the imputation credit account of the group.
+
+**Restrictions**
+
+(3) The following restrictions apply to a transfer under subsection (2):
+
+- (a) the consolidated imputation group and the group company must meet the requirements of [section OA 8](#DLM1518664) (Shareholder continuity requirements for memorandum accounts) for the carrying forward of imputation credits until the end of the day on which the debit referred to in subsection (1)(a) arises in the imputation credit account of the group:
+- (b) credits in the imputation credit accounts of the group and all group companies must be used to reduce the debit referred to in subsection (1)(a) in the order in which the credits arose:
+- (c) the total amount of the credit balances in the imputation credit accounts of companies in the group referred to in subsection (1)(a) that may be transferred to the imputation credit account of the group is limited to the amount of the imputation debit referred to in that paragraph.
+
+**How elections made**
+
+(4) The nominated company makes an election under subsection (2) by recording the amount of the credit balance that it chooses to transfer as—
+
+- (a) a debit in the group company’s imputation credit account; and
+- (b) a credit in the group’s imputation credit account.
 
 **Credit**
 
-(1) A consolidated imputation group has an imputation credit for the amount of a credit that arises when—
-
-- (a) an imputation credit described in a row of table O1: imputation credits, arises in the imputation credit account of a group company; and
-- (b) an imputation debit described in a row of table O20: imputation debits of consolidated imputation groups, arises in the imputation credit account of the group; and
-- (c) the debit is not offset by a credit arising in the group account before or on the same date on which the credit arose in the group company’s account; and
-- (d) to the extent to which a debit referred to in paragraph (b) is not offset under paragraph (c), a debit balance immediately arises in the imputation credit account of the group.
-
-**Limit**
-
-(1B) The amount of the credit referred to in subsection (1) that is transferred to the imputation credit account of the group is limited to the lesser of—
-
-- (a) the amount of the debit balance in the imputation credit account of the group referred to in subsection (1)(d); and
-- (b) the amount of the credit balance of the imputation credit account of the group company referred to in subsection (1)(a), determined at the time of the debit to the imputation credit account of the group referred to in subsection (1)(b).
+(5) When the nominated company makes an election under subsection (2) for a group company, the consolidated imputation group has an imputation credit for the amount of the credit balance transferred.
 
 **Table reference**
 
-(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 17 (group company’s credit).
-
-**Offsetting debits**
-
-(3) For the purposes of subsection (1)(c), to determine whether a debit has been offset by a credit in the group account,—
-
-- (a) credits are treated as reducing debits in the order in which the credits arise; and
-- (b) a credit, whether some or all, is counted only once in determining whether a debit has been offset; and
-- (c) credits in the accounts of more than 1 group company become a credit to the group account—
-  - (i) in the order of their credit date; and
-  - (ii) as chosen by the group, if credits arise on the same credit date; and
-  - (iii) on a pro rata basis, if no election is made under subparagraph (ii).
+(6) The imputation credit in subsection (5) is referred to in table O19: imputation credits of consolidated imputation groups, row 17 (transfer from group company’s ICA).
 
 **Credit date**
 
-(4) The credit date is the same as the debit date for the debit to the group account.
+(7) The credit date is the same as the debit date for the debit referred to in subsection (1)(a).
 
-amount, company, consolidated imputation group, imputation credit, imputation credit account, imputation debit
-
-2004 No 35 s [ME 13(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount, company, consolidated imputation group, imputation credit, imputation credit account, imputation debit, nominated company
 
 <details><summary>Amendment history</summary>
 
-- Section OP 22(1)(c): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 174(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175425) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section OP 22(1)(d): replaced (with effect on 29 March 2018), on 18 March 2019, by [section 244(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55572) (and see [section 244(3) and (4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55572) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section OP 22(1B) heading: replaced (with effect on 29 March 2018), on 18 March 2019, by [section 244(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55572) (and see [section 244(3) and (4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55572) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section OP 22(1B): replaced (with effect on 29 March 2018), on 18 March 2019, by [section 244(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55572) (and see [section 244(3) and (4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55572) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section OP 22(2): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OP 22: replaced (with effect on 1 April 2008), on 30 March 2021, by [section 126(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352668) (and see [section 126(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352668) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -92563,7 +94223,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 | 14 | *\[Repealed\]* |  |  |
 | 15 | *\[Repealed\]* |  |  |
 | 16 | *\[Repealed\]* |  |  |
-| 17 | Group company's credit | set out in section OP 22 | [section OP 22](#DLM1519455) |
+| 17 | Amount of credit balance transferred from group company’s ICA | set out in section OP 22 | [section OP 22](#DLM1519455) |
 | 18 | Debit for loss of shareholder continuity that cancels credit for tax pooling account deposit that is refunded | day of refund | [section OP 23](#DLM1519457) |
 | 19 | Reversal of debit for tax advantage arrangement | debit date for debit | [section OP 24](#DLM1519459) |
 | 20 | NRWT on non-resident passive income derived by group company that is Australian ICA company | day on which amount is withheld | [section OP 25](#DLM1519461) |
@@ -92581,6 +94241,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 - Table O19 row 14: repealed, on 1 April 2017, by [section 239(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 15: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O19 row 16: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O19 row 17: amended (with effect on 1 April 2008), on 30 March 2021, by [section 127(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352669) (and see [section 127(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352669) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Table O19 row 20: amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 176(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12336) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O19 row 22: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 219(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391836) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -94277,7 +95938,8 @@ This Part provides the rules to require a person to pay to the Commissioner inte
 - (e) the payment of resident withholding tax (RWT), *see* [subpart RE](#DLM1520189); and
 - (f) the payment of non-resident withholding tax (NRWT), *see* [subpart RF](#DLM1520307); and
 - (g) *\[Repealed\]*
-- (gb) the payment of retirement scheme contribution tax (RSCT), *see* subpart RH; and
+- (gb) the payment of retirement scheme contribution tax (RSCT), *see* [subpart RH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172927); and
+- (gc) the payment of residential land withholding tax (RWLT), *see* [subpart RL](#DLM6890112); and
 - (h) the treatment of refunds by the Commissioner, *see* [subpart RM](#DLM1520411); and
 - (i) the use of intermediaries in the tax system, *see* [subpart RP](#DLM1520497).
 
@@ -94287,6 +95949,7 @@ amount, Commissioner, employer’s superannuation contribution, ESCT, FBT, fring
 
 - Section RA 1(g): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 488(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 1(gb): inserted, on 1 April 2008, by [section 521(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172896) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 1(gc): inserted (with effect on 1 July 2016), on 30 March 2021, by [section 128](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352670) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RA 1 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 488(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 1 list of defined terms **retirement scheme contribution**: inserted, on 1 April 2008, by [section 521(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172896) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 1 list of defined terms **RSCT**: inserted, on 1 April 2008, by [section 521(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172896) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -95329,9 +96992,9 @@ corresponding income year, final instalment, instalment date, pay, provisional t
 
 **Life insurance business**
 
-(8) A person who carries on a business of providing life insurance and who is liable for income tax under the life insurance rules, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability. In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
+(8) A person who carries on a business of providing life insurance and who is liable for income tax under the rules for life insurers, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability. In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
 
-AIM-capable accounting system, amount, annual gross income, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, large business AIM-capable system, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, shortfall penalty, tax year, taxpayer, transitional year
+AIM-capable accounting system, amount, annual gross income, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, large business AIM-capable system, life insurance, notify, pay, policyholder base, provisional tax, residual income tax, return of income, shortfall penalty, tax year, taxpayer, transitional year
 
 2004 No 35 s [MB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -95348,9 +97011,11 @@ AIM-capable accounting system, amount, annual gross income, business, Commission
 - Section RC 5(5B)(a): replaced, on 1 April 2019, by [section 248(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55576) (and see [section 248(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55576) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 5(5C) heading: inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5C): inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(8): amended (with effect on 2 November 2012), on 30 March 2021, by [section 129(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352671) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RC 5 list of defined terms **AIM-capable accounting system**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms **annual gross income**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms **large business AIM-capable system**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms **life insurance rules**: repealed (with effect on 2 November 2012), on 30 March 2021, by [section 129(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352671) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RC 5 list of defined terms **shortfall penalty**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms **taxpayer**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms **transitional year**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
@@ -97246,7 +98911,7 @@ amount, amount of tax, business, Commissioner, company, employee, employer, gros
 (6) A payment of the following benefits or grants is included in salary or wages
 
 - (a) a gratuitous payment as described in paragraph (a) of the definition of **pension** in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants):
-- (b) an income-tested benefit:
+- (b) a main benefit:
 - (bb) a veteran's pension, other than a veteran's pension paid under [section 182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014:
 - (bc) New Zealand superannuation, other than New Zealand superannuation paid under [section 26(2)(b)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (bd) a retirement lump sum paid under Part 5, [subpart 7](../2014/56-veterans-support-act-2014.md#DLM6209607) of the Veterans’ Support Act 2014:
@@ -97272,7 +98937,7 @@ amount, amount of tax, business, Commissioner, company, employee, employer, gros
 
 (10) An unrepaid PAYE income overpayment that is treated as salary or wages under [section RD 8B(2)(a)](#LMS192761) is included in salary or wages.
 
-accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, unrepaid PAYE income overpayment, veteran’s pension
+accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, main benefit, New Zealand superannuation, pay, salary or wages, schedular payment, unrepaid PAYE income overpayment, veteran’s pension
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “salary or wages”
 
@@ -97293,7 +98958,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5(5B) heading: inserted (with effect on 1 April 2013), on 27 February 2014, by [section 123(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198346) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5(5B): inserted, on 23 November 2010, by [section 24(3)](../2010/122-governor-general-act-2010.md#DLM2999147) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 5(6)(b): substituted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(b): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(6)(bc): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -97316,7 +98981,9 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 504(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms **employee**: inserted (with effect on 1 April 2008), on 27 February 2014, by [section 123(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198346) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 504(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 5 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section RD 5 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 5 list of defined terms **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 252(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -97762,11 +99429,11 @@ amount of tax, pay, PAYE income payment
 
 (2) If the amount of tax for a PAYE income payment cannot be determined under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments) or under regulations made under this Act because of the size of the PAYE income payment, or the number of the employee’s dependants, or for any other reason, the amount of tax for the payment must be determined by the Commissioner, taking into account the factors considered in fixing the amount of tax for other similar payments.
 
-**Income-tested benefits, New Zealand superannuation, and veteran’s pension**
+**Main benefits, New Zealand superannuation, and veteran’s pension**
 
 (3) Despite [section RD 10(1)](#DLM1519961), the amount of tax for a PAYE income payment that is a payment of any of the following benefits must be determined by the Commissioner in consultation with the chief executive of the administering department:
 
-- (a) an income-tested benefit:
+- (a) a main benefit:
 - (b) New Zealand superannuation:
 - (c) a veteran’s pension.
 
@@ -97778,7 +99445,7 @@ amount of tax, pay, PAYE income payment
 
 (4) If the Commissioner makes a determination under [section RD 8(3)](#DLM1519955) in relation to the amount or proportion of expenditure that a person incurs in deriving a schedular payment, the basis for calculating the amount of tax for the schedular payment is the reduced amount found after subtracting the amount or proportion of expenditure determined by the Commissioner from the amount of the payment. This subsection overrides [section RD 10(3)](#DLM1519961).
 
-amount, amount of tax, chief executive of the administering department, Commissioner, employee, income-tested benefit, PAYE income payment, PAYE rules, schedular payment
+amount, amount of tax, chief executive of the administering department, Commissioner, employee, main benefit, PAYE income payment, PAYE rules, schedular payment
 
 2004 No 35 ss [NC 6(1C), (1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md)
 
@@ -97786,12 +99453,16 @@ amount, amount of tax, chief executive of the administering department, Commissi
 
 - Section RD 11 heading: replaced, on 9 November 2020, by [section 45(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section RD 11(3) heading: replaced, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3) heading: amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 11(3): replaced, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3)(a): replaced, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 11(3B) heading: inserted, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section RD 11(3B): inserted, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section RD 11(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 507(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11(4): added (with effect on 1 April 2008), on 6 October 2009, by [section 507(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 507(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 11 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RD 11 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 11 list of defined terms **schedular payment**: added (with effect on 1 April 2008), on 6 October 2009, by [section 507(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 507(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -98228,7 +99899,7 @@ amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, e
 
 (1) This section applies when—
 
-- (a) a non-resident contractor derives an amount from a contract activity or service that is not income, whether because of a double tax agreement or for another reason; or
+- (a) a non-resident contractor derives an amount from a contract activity or service that is not assessable income, whether because of a double tax agreement or for another reason; or
 - (b) the contractor provides a bond or other security for the payment of any income tax payable on an amount derived by them from a contract activity or service; or
 - (c) the contractor has in the period of 24 months before the date of the application referred to in subsection (2) paid all income tax payable by them and complied with their obligations under the Inland Revenue Acts, and the Commissioner is satisfied that the contractor will continue to do this.
 
@@ -98236,17 +99907,20 @@ amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, e
 
 (2) The non-resident contractor may apply to the Commissioner to provide them with an exemption under [section 24H](../1994/166-tax-administration-act-1994.md#DLM1252607) of the Tax Administration Act 1994 for a contract payment made to them or another person acting on their behalf in relation to a contract activity or service set out in the certificate for which no amount of tax is to be withheld.
 
-amount, amount of tax, apply, Commissioner, contract activity or service, contract payment, double tax agreement, income, income tax, Inland Revenue Acts, non-resident contractor, pay
+amount, amount of tax, apply, assessable income, Commissioner, contract activity or service, contract payment, double tax agreement, income tax, Inland Revenue Acts, non-resident contractor, pay
 
 2004 No 35 s [NC 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, regulation 5(3)
 
 <details><summary>Amendment history</summary>
 
 - Section RD 24 heading: amended, on 1 April 2019, by [section 210(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 24(1)(a): amended, on 30 March 2021, by [section 130(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352672) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 24(2) heading: replaced, on 1 April 2019, by [section 210(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24(2): amended, on 1 April 2019, by [section 210(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 24 list of defined terms **assessable income**: inserted, on 30 March 2021, by [section 130(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352672) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 24 list of defined terms **exemption certificate**: repealed, on 1 April 2019, by [section 210(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 24 list of defined terms **income**: repealed, on 30 March 2021, by [section 130(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352672) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -100014,7 +101688,7 @@ amount of tax, employer, employer's superannuation cash contribution, ESCT rules
 
 - (a) this subpart; and
 - (b) [sections LA 4](#DLM1517899), [LA 6](#DLM1517903), and [LB 3](#DLM1517919) (which relate to tax credits for RWT); and
-- (c) [subpart 3E](../1994/166-tax-administration-act-1994.md#LMS195342), [sections 26B](../1994/166-tax-administration-act-1994.md#DLM2878422), 26C, [27](../1994/166-tax-administration-act-1994.md#DLM350763), [28](../1994/166-tax-administration-act-1994.md#DLM350767), [28B](../1994/166-tax-administration-act-1994.md#DLM1261636), [54B to 54E](../1994/166-tax-administration-act-1994.md#DLM6890193), [55](../1994/166-tax-administration-act-1994.md#DLM351587), [55B](../1994/166-tax-administration-act-1994.md#LMS32636), [78D](../1994/166-tax-administration-act-1994.md#DLM1264654), [99](../1994/166-tax-administration-act-1994.md#DLM354603), and [124ZF](../1994/166-tax-administration-act-1994.md#DLM1253866), [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110), [sections 170 to 172](../1994/166-tax-administration-act-1994.md#DLM357913), and [185](../1994/166-tax-administration-act-1994.md#DLM358798) of the Tax Administration Act 1994.
+- (c) [subpart 3E](../1994/166-tax-administration-act-1994.md#LMS195342), [sections 26B](../1994/166-tax-administration-act-1994.md#DLM2878422), [26C](../1994/166-tax-administration-act-1994.md#DLM350728), [27](../1994/166-tax-administration-act-1994.md#DLM350763), [28](../1994/166-tax-administration-act-1994.md#DLM350767), [28B](../1994/166-tax-administration-act-1994.md#DLM1261636), [54B to 54E](../1994/166-tax-administration-act-1994.md#DLM6890193), [55](../1994/166-tax-administration-act-1994.md#DLM351587), [55B](../1994/166-tax-administration-act-1994.md#LMS32636), [78D](../1994/166-tax-administration-act-1994.md#DLM1264654), [99](../1994/166-tax-administration-act-1994.md#DLM354603), and [124ZF](../1994/166-tax-administration-act-1994.md#DLM1253866), [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110), [sections 170 to 172](../1994/166-tax-administration-act-1994.md#DLM357913), and [185](../1994/166-tax-administration-act-1994.md#DLM358798) of the Tax Administration Act 1994.
 
 **Application**
 
@@ -100077,11 +101751,11 @@ amount, pay, resident passive income, RWT rules
 
 - (a) a dividend that is exempt income—
   - (i) through the application of either of [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from equity); or
-  - (ii) under [section CW 27](#DLM1513226) (Certain income derived by transitional resident); or
+  - (ii) under [section CW 27](#DLM1513226) (Certain income derived by transitional resident):
   - (iii) *\[Repealed\]*
-- (b) an amount treated as a dividend under—
-  - (i) [section CB 34(5)(a)](#DLM1512503) (Amounts derived by members from mutual associations); or
-  - (ii) [sections GB 23 to GB 25](#DLM1516959) (which relate to excessive remuneration):
+- (b) an amount—
+  - (i) of an association rebate that is excluded from being a dividend by [section CB 34(5)(a)](#DLM1512503) (Amounts derived by members from mutual associations); or
+  - (ii) that is payable to a person by a company and is treated as being a dividend by [sections GB 23 to GB 25](#DLM1516959) (which relate to excessive remuneration):
 - (bb) a dividend from a portfolio investment entity:
 - (c) *\[Repealed\]*
 - (d) a dividend derived by a person who has RWT-exempt status under [section RE 27](#DLM1520294):
@@ -100108,7 +101782,7 @@ amount, pay, resident passive income, RWT rules
 
 (8) The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income. There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT-exempt status, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share
+amount, association rebate, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT-exempt status, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share
 
 2004 No 35 s [NF 1(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -100122,6 +101796,7 @@ amount, beneficiary, beneficiary income, building society, Commissioner, company
 - Section RE 2(3)(i): inserted, on 30 June 2014, by [section 140(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2(5)(a)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 127(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324148) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RE 2(5)(a)(iii): repealed, on 1 April 2020, by [section 218(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 2(5)(b): replaced (with effect on 1 April 2008), on 30 March 2021, by [section 131(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352673) (and see [section 131(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352673) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 44(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2(5)(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 146(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691368) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 2(5)(d): amended, on 1 April 2020, by [section 218(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -100137,6 +101812,7 @@ amount, beneficiary, beneficiary income, building society, Commissioner, company
 - Section RE 2(7): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 124(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2(8) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 124(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2(8): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 124(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RE 2 list of defined terms **association rebate**: inserted (with effect on 1 April 2008), on 30 March 2021, by [section 131(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352673) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 2 list of defined terms **attributed repatriation**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RE 2 list of defined terms **beneficiary**: inserted (with effect on 1 April 2008), on 29 August 2011, by [section 124(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 265(4)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -100531,7 +102207,7 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 
 **Obligation to withhold**
 
-(3) At the time the payment or transfer is made and to the extent to which the amount of tax has not already been withheld, the custodial institution that makes the payment to the end investor must withhold RWT for the payment and pay it to the Commissioner.
+(3) At the time the payment or transfer is made and to the extent to which the amount of tax has not already been withheld, the custodial institution that makes the payment to the end investor must withhold the amount of tax for the payment and pay it to the Commissioner.
 
 **Agreements to transfer withholding obligations: outsourcing withholding**
 
@@ -100546,9 +102222,7 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 (6) For the purposes of this section and [sections RE 4](#DLM1520200) and [RF 4](#DLM1520318), a **custodial institution** means an entity—
 
 - (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
-- (b) whose activities,—
-  - (i) for a resident entity, are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
-  - (ii) for a non-resident entity, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand, are supervised or regulated under corresponding legislation in the relevant jurisdiction, or legislation that is substantially similar.
+- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 **Meaning of end investor**
 
@@ -100576,6 +102250,8 @@ amount, amount of tax, attributed PIE income, business, Commissioner, custodial 
 <details><summary>Amendment history</summary>
 
 - Section RE 10C: inserted, on 1 April 2020, by [section 181](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268096) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 10C(3): amended (with effect on 1 April 2020), on 30 March 2021, by [section 132(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352674) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RE 10C(6)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 132(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352674) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -101655,7 +103331,7 @@ accumulated payments ÷ (accumulated accruals − hybrid deductions).
 
 (6) For the purposes of the calculation in subsection (4), the result of the formula is treated as more than 90% if—
 
-- (a) the item **accumulated accruals** is zero:
+- (a) the item **accumulated accruals** is equal to the item **hybrid deductions**:
 - (b) the date in subsection (5)(b)(ii) occurs before the date in subsection (5)(b)(i).
 
 **NRFAI due date**
@@ -101683,6 +103359,7 @@ amount, amount of tax, arrangement, associated person, company, financial arrang
 - Section RF 2C: inserted, on 30 March 2017, by [section 274](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832663) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2C(4) formula: amended, on 1 July 2018, by [section 46(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) (and see [section 46(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C(5)(c): inserted, on 1 July 2018, by [section 46(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) (and see [section 46(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C(6)(a): replaced (with effect on 1 July 2018), on 30 March 2021, by [section 133(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352675) (and see [section 133(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352675) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RF 2C list of defined terms **approved issuer**: repealed, on 18 March 2019, by [section 262](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55595) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RF 2C list of defined terms **arrangement**: inserted, on 1 July 2018, by [section 46(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C list of defined terms **ring-fenced tax loss**: inserted, on 1 July 2018, by [section 46(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -102897,7 +104574,7 @@ amount, amount of tax, retirement savings scheme, retirement scheme contribution
 
 (2) This subpart applies for a residential land purchase amount in relation to a disposal of residential land located in New Zealand by a person (the **vendor**) to another person (the **purchaser**) if—
 
-- (a) the relevant residential land purchase amount would be income of the vendor under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land), ignoring sections CB 6A(6) and [CB 16A](#DLM6663109) (which relate to the bright-line test); and
+- (a) the relevant residential land purchase amount would be income of the vendor under section [CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (which relate to the bright-line test for residential land) ignoring [sections CB 6A(13)](#DLM6662300), [CB 16A](#DLM6663109), [CZ 39(8)](#LMS478297), and [CZ 40](#LMS478299) (which relate to the bright-line test); and
 - (b) the vendor is an offshore RLWT person.
 
 **How this subpart applies to joint owners**
@@ -102931,7 +104608,7 @@ dispose, land, offshore RLWT person, residential land, residential land purchase
 <details><summary>Amendment history</summary>
 
 - Section RL 1: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section RL 1(2)(a): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 231(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21152) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RL 1(2)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 134](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468313) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RL 1(4B) heading: inserted, (with effect on 1 July 2016), on 21 February 2017, by [section 95](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RL 1(4B): inserted, (with effect on 1 July 2016), on 21 February 2017, by [section 95](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
@@ -105509,7 +107186,7 @@ In this Act, unless the context requires otherwise,—
 - (m) NRWT
 - (n) *\[Repealed\]*
 
-**annual branch equivalent tax account return** means the return to be filed with the Commissioner by a company under [sections 77](../1994/166-tax-administration-act-1994.md#DLM352106) and [78](../1994/166-tax-administration-act-1994.md#DLM352108) of the Tax Administration Act 1994
+**annual branch equivalent tax account return** means the return to be filed with the Commissioner under [section 78](../1994/166-tax-administration-act-1994.md#DLM352108) of the Tax Administration Act 1994
 
 **annual FDPA return**
 
@@ -105571,7 +107248,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM5490851) (which relate to the treatment of certain income):
 - (b) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure):
-- (c) is defined in [section HR 12(6)](#DLM6200551) (Non-exempt charities: treatment of tax exempt accumulations) for the purposes of that section
+- (c) is defined in [section HR 12(6)](#DLM6200551) (Non-exempt charities: treatment of tax exempt accumulations) for the purposes of that section:
+- (d) is defined in [section IB 3(7)](#LMS486061) (When tax loss components of companies carried forward despite ownership continuity breach) for the purposes of section IB 3(5)
 
 **asset base**, for a class of life insurance policy, means a segregated or identifiable group, or proportion of a group, of assets attributable to the class
 
@@ -105746,7 +107424,24 @@ In this Act, unless the context requires otherwise,—
 
 **bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
-**bright-line date** is defined in [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
+**bright-line date** means, for a disposal of residential land,—
+
+- (a) the earliest of—
+  - (i) the date that the person enters into an agreement for the disposal:
+  - (ii) the date on which the person makes a gift of the residential land:
+  - (iii) the date on which the person’s residential land is compulsorily acquired under any Act by the Crown, a local authority, or a public authority:
+  - (iv) if there is a mortgage secured on the residential land, the date on which the land is disposed of by or for the mortgagee as a result of the mortgagor’s defaulting; or
+- (b) if none of paragraph (a)(i) to (iv) apply, the date on which the estate or interest in the residential land is disposed of
+
+**bright-line grandparented home** means, for a person, the 1 dwelling—
+
+- (a) that is mainly used as a residence by the person (a **home**); and
+- (b) with which the person has the greatest connection, if they have more than 1 home
+
+**bright-line period** means, for a person and residential land, the period beginning with the relevant date described in, as applicable—
+
+- (a) [section CB 6A(1) to (5)](#DLM6662300) (Disposal within 10 years: bright-line test for residential land), and ending with the bright-line date for the residential land:
+- (b) [section CZ 39(2) to (6)](#LMS478297) (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018), and ending with the bright-line date for the residential land
 
 **broodmare** means a broodmare that is bloodstock
 
@@ -105764,7 +107459,7 @@ In this Act, unless the context requires otherwise,—
 
 **business contacts** is defined in [section DD 11](#DLM1513831) (Some definitions) for the purposes of [subpart DD](#DLM1513808) (Entertainment expenditure)
 
-**business premises** is defined in [section DD 11](#DLM1513831) (Some definitions) for the purposes of [subpart DD](#DLM1513808) (Entertainment expenditure)
+**business premises** is defined in [section DD 11](#DLM1513831) (Some definitions) for the purposes of [subpart DD](#DLM1513808) (Entertainment expenditure) and the land sales provisions
 
 **business tool** means an item that is used by an employee in the performance of their work duties and in the absence of [section CX 21](#DLM1513376) (Business tools) would give rise to an unclassified benefit
 
@@ -105871,14 +107566,14 @@ In this Act, unless the context requires otherwise,—
 
 **civil union partner**, in [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) and in [section LC 13](#DLM1949201) (Tax credits for independent earners) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
-**claim**, in the life insurance rules, is defined in [section EY 7](#DLM1515780) (Meaning of claim)
+**claim**, in the rules for life insurers, is defined in [section EY 7](#DLM1515780) (Meaning of claim)
 
 **claim of right** means a belief that an act is lawful, although the belief may be based on ignorance, or mistake, of—
 
 - (a) fact; or
 - (b) any matter of law other than the enactment against which the offence is alleged to have been committed
 
-**class**, in [subpart EC](#DLM1514340) (Valuation of livestock), and in the definition of **national average market value**,—
+**class**, in [subpart EC](#DLM1514340) (Valuation of livestock), and in [sections EZ 4](#DLM1515987) and [EZ 4B](#LMS481604) (which are terminating provisions relating to livestock), and in the definition of **national average market value**,—
 
 - (a) means a category of livestock listed in [schedule 17](#DLM1523350), column 2 (Types and classes of livestock); and
 - (b) when used of a particular type of livestock, means any of the categories listed for that particular type
@@ -106066,17 +107761,17 @@ In this Act, unless the context requires otherwise,—
 
 **continuity period**—
 
-- (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of that section:
+- (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) for the purposes of that section:
 - (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section:
 - (c) is defined in [section LY 8(4)](#LMS199257) (Carry forward for remaining research and development tax credits) for the purposes of that section
 
 **continuity provisions** means—
 
-- (a) [section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies); and
+- (a) [section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies’ ownership); and
 - (b) [section GB 4](#DLM1516880) (Arrangements for grouping tax losses: companies); and
 - (bb) [section HA 6](#DLM1517141) (Corporate requirements); and
 - (c) [sections IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the use of tax losses); and
-- (d) [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
+- (d) [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership); and
 - (e) [section IC 1](#DLM1517717) (Company A making tax loss available to company B); and
 - (f) [section LP 3(4)](#DLM1518289) (Use of remaining credits); and
 - (fba) [section LY 8](#LMS199257) (Carry forward for remaining research and development tax credits); and
@@ -106101,6 +107796,8 @@ In this Act, unless the context requires otherwise,—
 - (a) a royalty; or
 - (b) a payment made to the non-resident contractor by or on behalf of a person who is not associated with the contractor to reimburse costs incurred by the contractor; or
 - (c) a payment referred to in schedule 4, [part E](#DLM1523279) (Standard rates of tax for schedular payments)
+
+**contractor labour** means, for the purposes of [schedule 21B](#LMS199580), expenditure by a person’s contractor on the salary and wages of the contractor’s employees
 
 **contractor R&D consideration** is defined in [section MX 3(5)](#DLM6767139) (Wage intensity criteria)
 
@@ -106210,7 +107907,7 @@ In this Act, unless the context requires otherwise,—
 
 **cost price**,—
 
-- (a) in [subpart EC](#DLM1514340) (Valuation of livestock), does not include any amount of input tax in relation to the supply of livestock or trading stock to a person; and
+- (a) in [subpart EC](#DLM1514340) (Valuation of livestock), and in [sections EZ 4B](#LMS481604), [EZ 5](#DLM1515990), [EZ 6](#DLM1515999), [FB 17](#DLM1516361), [HB 10](#DLM3676681), and [HG 10](#DLM1185089) (which relate to livestock), does not include any amount of input tax in relation to the supply of livestock or trading stock to a person; and
 - (b) in [section FZ 2](#DLM1516841) (Effect of specified lease on lessor and lessee), and in the definition of **specified lease**, and for a personal property lease asset, means the amount of expenditure of a capital nature that is incurred, in acquiring and installing the asset,—
   - (i) by the lessor; or
   - (ii) if the lessor under a lease acquires the asset as lessee under any other lease, by the person who is the lessor in the other lease; and
@@ -106398,7 +108095,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is defined in [section EH 36](#DLM1514902) (Other definitions) for the purposes of the main income equalisation scheme:
 - (b) *\[Repealed\]*
-- (c) is defined in [section EH 79](#DLM1515040) (Other definitions) for the purposes of the thinning operations income equalisation scheme
+- (c) is defined in [section EH 79](#DLM1515040) (Other definitions) for the purposes of the thinning operations income equalisation scheme:
+- (d) is defined in [section EZ 81](#LMS484614) (Refund of excess deposit in adverse event income equalisation account as consequence of election under [section EZ 4B](#LMS481604)) for the purposes of that section
 
 **depreciable intangible property** is defined in [section EE 62](#DLM1514724) (Meaning of depreciable intangible property)
 
@@ -106487,7 +108185,7 @@ In this Act, unless the context requires otherwise,—
 
 **dispose**,—
 
-- (a) in [sections CB 6A to CB 16](#DLM6662300), [CB 18](#DLM1512448), [CB 19](#DLM1512452), [CB 21](#DLM1512458), [CB 22](#DLM1512460), and [subpart EL](#LMS223628) (which relate to the disposal of land), for land, includes—
+- (a) in [sections CB 6A to CB 16](#DLM6662300), [CB 18](#DLM1512448), [CB 19](#DLM1512452), [CB 21](#DLM1512458), [CB 22](#DLM1512460), [CZ 39](#LMS478297), and [subpart EL](#LMS223628) (which relate to the disposal of land), for land, includes—
   - (i) compulsory acquisition under any Act by the Crown, a local authority, or a public authority:
   - (ii) if there is a mortgage secured on the land, a disposal by or for the mortgagee as a result of the mortgagor’s defaulting under the mortgage:
 - (b) in [sections CB 24](#DLM1512468) (Disposal of timber or right to take timber), [CB 25](#DLM1512470) (Disposal of land with standing timber), [DP 10](#DLM1513997) (Cost of acquiring timber or right to take timber: other cases), [DP 11](#DLM1514001) (Cost of timber), and GC 2 (Disposals of timber rights or standing timber), includes—
@@ -106544,7 +108242,7 @@ In this Act, unless the context requires otherwise,—
   - (i) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) and [CD 44](#DLM1512703); and
   - (ii) does not include any non-cash dividend; and
   - (iii) does not include any dividend derived by a life insurer from a company treated as resident in New Zealand because of the Commissioner granting an application under [section EY 49](#DLM1515970) (Non-resident life insurer becoming resident):
-- (e) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under [section CB 34(5)](#DLM1512503), [GB 23](#DLM1516959), or [GB 25](#DLM1516963) (which relate to mutual associations, family-owned businesses, and close companies):
+- (e) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount excluded from being a dividend under [section CB 34(5)](#DLM1512503) (Amounts derived by members from mutual associations) or treated as a dividend under section [GB 23](#DLM1516959), or [GB 25](#DLM1516963) (which relate to family-owned businesses and close companies):
 - (f) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include an amount treated as a dividend under [section GB 1(3)](#DLM1516871) (Arrangements involving dividend stripping)
 
 **dividend treated as interest** means a dividend that is paid in relation to a share issued by a company that is at the time of payment—
@@ -106560,7 +108258,8 @@ In this Act, unless the context requires otherwise,—
 
 **dwelling**—
 
-- (a) means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
+- (a) means any place configured as a residence or abode, whether or not it is used as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
+- (ab) despite paragraph (a), for the purposes of subpart EE and the definitions of commercial building, commercial fit-out, and residential building, means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
 - (b) does not include any of the following, in whole or part:
   - (i) a hospital:
   - (ii) a hotel, motel, inn, hostel, or boardinghouse:
@@ -106574,7 +108273,7 @@ In this Act, unless the context requires otherwise,—
 
 **early balance date** has the meaning given in [section YE 1(6)](#DLM1523164) (References to balance dates and years)
 
-**early life regime application day** means, for a life insurer that chooses to apply the new life insurance rules, as provided in the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100), for an income year that includes 1 July 2010, the first day of that income year
+**early life regime application day** means, for a life insurer that chooses to apply the amendments to the rules for life insurers made by the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100), for an income year that includes 1 July 2010, the first day of that income year
 
 **early-payment discount** is defined in [section RC 40](#DLM1519926) (Some definitions) for the purposes of [sections RC 37 to RC 39](#DLM1519920) (which relate to discounts of income tax)
 
@@ -106805,6 +108504,8 @@ In this Act, unless the context requires otherwise,—
 - (c) qualifying company election tax
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
+
+**excluded day** is defined in [section CB 6A](#DLM6662300) (Disposal within 10 years: bright-line test for residential land) for the purposes of that section
 
 **excluded depreciable property** is defined in [section EE 64](#DLM1514731) (Meaning of excluded depreciable property)
 
@@ -107490,7 +109191,12 @@ In this Act, unless the context requires otherwise,—
 
 **group of companies** is defined in [section IC 3](#DLM1517723) (Common ownership: group of companies)
 
-**group of persons** includes 1 person
+**group of persons**—
+
+- (a) includes 1 person:
+- (b) is defined in [section CB 16A(5)](#DLM6663109) (Main home exclusion for disposal within 5 years) for the purposes of that section:
+- (c) is defined in [section CB 16(5)](#DLM1512444) (Residential exclusion from [sections CB 6 to CB 11](#DLM1512414)) for the purposes of that section:
+- (d) is defined in [section CB 19(2C)](#DLM1512452) (Business exclusion from [sections CB 6 to CB 11](#DLM1512414)) for the purposes of that section
 
 **GST** means goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
@@ -107693,15 +109399,7 @@ In this Act, unless the context requires otherwise,—
 - (a) for a person who has elected, under [section 38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994 and with the Commissioner’s consent, to have a period not ending on 31 March, the elected period (which may be less than a year in some cases):
 - (b) for any other person, the tax year
 
-**income-tested benefit** means any of the following benefits paid or payable under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
-
-- (a) jobseeker support:
-- (b) sole parent support:
-- (c) supported living payment:
-- (d) youth payment:
-- (e) young parent payment:
-- (f) emergency benefit:
-- (g) main benefit equivalent assistance
+**income-tested benefit**
 
 **increase in savings**
 
@@ -107751,6 +109449,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) they have residual income tax of $60,000 or more in the tax year; and
 - (b) for a person who is a natural person, a provisional tax liability for a tax year when—
   - (i) they did not have residual income tax of more than $5,000 in any of the 4 previous tax years; and
+  - (ib) if 1 or more of the income years 2016–17, 2017–18, 2018–19, and 2019–20 (the **transitional years**) are included in the 4 previous tax years, they did not have residual income tax of more than $2,500 in the included transitional years; and
   - (ii) they have residual income tax of $60,000 or more in the tax year; and
   - (iii) in the tax year, they stopped deriving income from employment and then started to derive income from a taxable activity
 
@@ -107989,7 +109688,7 @@ In this Act, unless the context requires otherwise,—
   - (i) means a disposition by which a leasehold estate is created; and
   - (ii) includes a licence:
 - (c) for the purposes of [subpart EE](#DLM1514489) (Depreciation), includes a licence to occupy:
-- (d) in [sections EJ 10](#DLM1515118) (Personal property lease payments), [EX 21(30) and (31)](#DLM1515470) (Attributable CFC amount and net attributable CFC income or loss: calculation rules), [FA 6 to FA 11](#DLM1516278) (which relate to finance leases), [FZ 2 to FZ 4](#DLM1516841) (which relate to specified leases) and in the definitions of **cost price** (paragraphs (b) to (e)), **finance lease**, **guaranteed residual value**, **initial period**, **instalment**, **lessee** (paragraph (b)), **lessor** (paragraph (b)), **operating lease**, **outstanding balance**, **personal property lease asset**, **specified lease**, and **term of the lease**,—
+- (d) in sections [EJ 10](#DLM1515118) (Personal property lease payments), [EJ 10B](#LMS480780) (IFRS leases), [EX 21(30) and (31)](#DLM1515470) (Attributable CFC amount and net attributable CFC income or loss: calculation rules), [FA 6 to FA 11](#DLM1516278) (which relate to finance leases), [FZ 2 to FZ 4](#DLM1516841) (which relate to specified leases) and in the definitions of **cost price** (paragraphs (b) to (e)), **finance lease**, **guaranteed residual value**, **initial period**, **instalment**, **lessee** (paragraph (b)), **lessor** (paragraph (b)), **operating lease**, **outstanding balance**, **personal property lease asset**, **specified lease**, and **term of the lease**,—
   - (i) means an agreement under which a lessor transfers to a lessee for the term of the lease a personal property lease asset or the right to possess a personal property lease asset in consideration for a personal property lease payment; and
   - (ii) includes a sublease; and
   - (iii) includes a licence to use intangible property; and
@@ -108267,7 +109966,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means the sum of all tax loss components—
   - (i) arising in the tax year and included in the tax loss for the tax year under [section IA 2(3) and (4)](#DLM1517687) (Tax losses), to the extent not used under [section IA 3(1) to (3)](#DLM1517691) or [IA 4(1)(a)](#DLM1517693) (which relate to the first use and to particular losses):
   - (ii) arising in an earlier tax year and carried forward under [section IA 3(4)](#DLM1517691) to the tax year, to the extent not used under section IA 3(1) to (3) or [IA 4(1)(a)](#DLM1517693):
-- (b) does not include a tax loss component included in a company's loss balance at the end of the tax year if the requirements of [section IA 5](#DLM1517695) (Restrictions on companies' loss balances carried forward), as modified by [sections IZ 4 to IZ 6](#DLM1517883) (which relate to tax losses for tax years before 1992), have not been met
+- (b) does not include a tax loss component included in a company's loss balance at the end of the tax year if the requirements of [section IA 5(2) and (3)](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership), as modified by [sections IZ 4 to IZ 6](#DLM1517883) (which relate to tax losses for tax years before 1992), or [IB 3(2)](#LMS486061) (When tax loss components of companies carried forward despite ownership continuity breach), have not been met
 
 **loss period** is defined in [section IQ 7(4)](#DLM1517816) (When group membership lacking in loss period) for the purposes of that section
 
@@ -108277,16 +109976,21 @@ In this Act, unless the context requires otherwise,—
 
 **MACA** means **Maori authority credit account**
 
+**main benefit** means any of the following:
+
+- (a) a main benefit, as defined in paragraph (a) of the definition of **main benefit** in [schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) main benefit equivalent assistance
+
 **main benefit equivalent assistance** means special assistance granted under—
 
-- (a) clause 9 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a main benefit, as defined in [schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; or
+- (a) clause 9 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a main benefit, as defined in paragraph (a) of the definition of **main benefit** in [schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; or
 - (b) clause 11 of that programme
 
 **main deposit** is defined in [section EH 36](#DLM1514902) (Other definitions)
 
 **main home** means, for a person, the 1 dwelling—
 
-- (a) that is mainly used as a residence by the person (a **home**); and
+- (a) that is used as a residence by the person (a **home**); and
 - (b) with which the person has the greatest connection, if they have more than 1 home
 
 **main income equalisation account** is defined in [section EH 36](#DLM1514902) (Other definitions)
@@ -108467,7 +110171,7 @@ In this Act, unless the context requires otherwise,—
 
 **minimum market value interest**—
 
-- (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
+- (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
 - (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section:
 - (c) is defined in [section LY 8(4)](#LMS199257) (Carry forward for remaining research and development tax credits) for the purposes of that section
 
@@ -108475,7 +110179,7 @@ In this Act, unless the context requires otherwise,—
 
 **minimum voting interest**—
 
-- (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
+- (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward: continuity of ownership) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
 - (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section:
 - (c) is defined in [section LY 8(4)](#LMS199257) (Carry forward for remaining research and development tax credits) for the purposes of that section
 
@@ -108764,7 +110468,7 @@ In this Act, unless the context requires otherwise,—
 - (d) *\[Repealed\]*
 - (e) a tax credit under [subpart LR](#DLM1518348) (Tax credits for policyholder income):
 - (f) an amount in a person’s branch equivalent tax account that the person chooses, under [Part O](#DLM1518630) (Memorandum accounts), to credit in payment of income tax:
-- (fb) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors), if the person having the tax credit is a natural person not having the tax credit as a beneficiary of a trust:
+- (fb) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors), if the person having the tax credit is a natural person not having the tax credit as a beneficiary of a trust, but this paragraph does not apply to the extent to which the tax credit is taken into account in an adjustment under [section HM 36B(2)](#LMS340822) (Calculating PIE schedular income adjustments for natural person investors):
 - (g) a tax credit under [sections LS 3(3) and (4)](#DLM1518356) and [LS 4(3) and (4)](#DLM1518358) and under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 51](#DLM2888823) (Use of foreign tax credits by PIEs)
 
 **non-resident** means a person who is not a New Zealand resident
@@ -108866,11 +110570,13 @@ In this Act, unless the context requires otherwise,—
 
 **NRWT rules** means the provisions listed in [section RF 1](#DLM1520309) (NRWT rules and their application)
 
+**NZ IFRS 16** means New Zealand Equivalent to International Financial Reporting Standard 16, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
+
 **NZIAS 2** means New Zealand Equivalent to International Accounting Standard 2, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
 **NZIAS 8** means New Zealand Equivalent to International Accounting Standard 8, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 17** means New Zealand Equivalent to International Accounting Standard 17, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 17**
 
 **NZIAS 23** means New Zealand Equivalent to International Accounting Standard 23, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
@@ -109005,6 +110711,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) for land, means to have an estate or interest in the land, alone or jointly or in common with any other person:
 - (b) for the ownership of depreciable property, is defined in [sections EE 2 to EE 5](#DLM1514496) (which relate to depreciation)
+
+**ownership continuity breach** is defined in [section IB 2](#LMS486058) (Meaning of ownership continuity breach) for the purposes of [subpart IB](#LMS486067) (Carrying forward companies’ loss balances: continuity of business activities)
 
 **ownership interest**, in a company,—
 
@@ -109449,7 +111157,7 @@ In this Act, unless the context requires otherwise,—
 
 **principal caregiver** is defined in [section MC 10](#DLM1518492) (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
-**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years) for the purposes of that section and [section EL 9](#LMS223680) (Main home exclusion)
+**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years) for the purposes of that section and [sections CZ 40](#LMS478299) and [EL 9](#LMS223680) (which relate to the main home exclusion)
 
 **private domestic worker** means a person employed by any other person if—
 
@@ -109886,15 +111594,13 @@ In this Act, unless the context requires otherwise,—
 
 **residential income** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure)
 
-**residential land**,—
+**residential land**—
 
 - (a) means—
-  - (i) land that has a dwelling on it:
-  - (ii) land for which the owner has an arrangement that relates to erecting a dwelling:
-  - (iii) bare land that may be used for erecting a dwelling under rules in the relevant operative district plan; but
-- (b) does not include land that is—
-  - (i) used predominantly as business premises:
-  - (ii) farmland
+  - (i) land that has a dwelling on it, unless the land is farmland, or is used predominantly as business premises:
+  - (ii) land for which the owner has an arrangement that relates to erecting a dwelling, unless the land is farmland or is used predominantly as business premises:
+  - (iii) bare land that may used for erecting a dwelling under rules in the relevant operative district plan, unless the bare land is farmland or is used predominantly as business premises; and
+- (b) includes land that has a dwelling on it, if it is used by a person predominantly as business premises for a business of supplying accommodation and the dwelling is not a main home for the person or 1 or more other persons referred to in [section CB 16A(2)](#DLM6663109) (Main home exclusion for disposal within 10 years)
 
 **residential land purchase amount** means, in relation to residential land located in New Zealand, an amount paid or payable for the disposal of the land, but excludes a deposit or part payment (the **part-amount**) if deposits and part payments, including the part-amount, total, in aggregate, less than 50% of the purchase price for the land
 
@@ -109943,7 +111649,7 @@ In this Act, unless the context requires otherwise,—
 - (c) the amount of any credit allowed against the income tax liability arising under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends), other than through [section LP 3(3)](#DLM1518289) (Use of remaining credits)
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
-- (f) the amount of an adjustment under [section HM 36B](#LMS340822) (Calculating PIE schedular income adjustments for natural person investors) in relation to the PIE schedular income of a natural person who is an investor in a multi-rate PIE arising from income attributed to them by the PIE
+- (f) *\[Repealed\]*
 
 **resource consent** means a resource consent as defined in [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -110061,7 +111767,8 @@ In this Act, unless the context requires otherwise,—
 - (g) income to which [section YD 6](#DLM1523147) (Apportionment of income from sea transport) applies:
 - (h) *\[Repealed\]*
 - (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies:
-- (j) income under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums)
+- (j) income under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums):
+- (k) income to which [section GB 3BAB](#LMS482913) (Arrangements to inject income into companies carrying forward loss balances) applies
 
 **schedular income tax liability** means the amount determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
 
@@ -110380,15 +112087,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means an animal of a type specified in [schedule 17](#DLM1523350), column 1 (Types and classes of livestock); and
 - (b) does not include an animal that is high-priced livestock, except as provided in [section EC 37](#DLM1514445) (Bailment)
 
-**specified living allowance** means—
-
-- (a) an income-tested benefit; or
-- (b) a veteran’s pension; or
-- (c) New Zealand superannuation; or
-- (d) a basic grant or an independent circumstances grant, made under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 or an enactment substituted for that section; or
-- (e) compensation described in [section RD 5(1)(b)(iii)](#DLM1519947) (Salary or wages) if the compensation relates to a day forming part of a continuous period of eligibility for such compensation and the day falls after the earlier of—
-  - (i) the day having the same date as the first day of the continuous period of eligibility for compensation and occurring in the third calendar month after that first day; and
-  - (ii) the last day of the third calendar month after the first day of the continuous period of eligibility for compensation
+**specified living allowance**
 
 **specified mineral**
 
@@ -110753,7 +112452,7 @@ In this Act, unless the context requires otherwise,—
 
 **trading stock**—
 
-- (a) is defined in [section EB 2](#DLM1514284) (Meaning of trading stock) except for the provisions to which paragraphs (ab), (b), and (d) apply:
+- (a) is defined in [section EB 2](#DLM1514284) (Meaning of trading stock) except for the provisions to which paragraphs (ab), (b), (bb), (bc), and (d) apply:
 - (ab) in [sections CB 2](#DLM1512401), [FE 16](#DLM1516455), and [FO 10](#DLM1516801) (which apply to livestock), means property that is—
   - (i) trading stock under [section EB 2](#DLM1514284):
   - (ii) livestock:
@@ -110762,9 +112461,15 @@ In this Act, unless the context requires otherwise,—
   - (ii) includes anything acquired for the purposes of manufacture or disposal:
   - (iii) includes livestock:
   - (iv) includes timber or a right to take timber:
-  - (v) includes land whose disposal would produce income under any of [sections CB 6A to CB 15](#DLM6662300) (which relate to income from land):
+  - (v) includes land whose disposal would produce income under any of [sections CB 6A to CB 15](#DLM6662300) and [CZ 39](#LMS478297) (which relate to income from land):
   - (vi) includes any thing for which expenditure is incurred and which would be trading stock if possession of it were taken:
   - (vii) does not include a financial arrangement to which the financial arrangements rules or the old financial arrangements rules apply:
+- (bb) in [section FZ 9](#LMS484618) (Transfers of trading stock to non-associates, donee organisations, or public authorities), means property that is trading stock under [section EB 2](#DLM1514284) except that it includes—
+  - (i) livestock not used in a dealing business:
+  - (ii) consumable aids to be used in the process of producing trading stock:
+- (bc) in [sections GZ 4](#LMS483809) and [GZ 5](#LMS483812) (which relate to the disposal of trading stock to non-associates, donee organisations, or public authorities), has the meaning given in paragraph (b) except that it does not include—
+  - (i) timber or a right to take timber:
+  - (ii) land whose disposal would produce income under any of [sections CB 6A to CB 15](#DLM6662300):
 - (c) for the purposes of [section GC 1](#DLM1517069) (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
 - (d) in the old financial arrangements rules, is defined in [section EZ 48](#DLM1516137) (Definitions)
 
@@ -111070,6 +112775,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kc): inserted, on 1 July 2016, by [section 50(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **ancillary tax** paragraph (n): repealed, on 2 June 2016, by [section 71(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **annual branch equivalent tax account return**: amended (with effect on 1 July 2012), on 30 March 2021, by [section 135(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **annual FDPA return**: repealed, on 1 April 2017, by [section 288(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **annual PCA return**: repealed, on 30 March 2017, by [section 288(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -111081,6 +112787,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **ask**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **asset**: replaced, on 1 April 2014, by [section 127(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **asset** paragraph (c): inserted, on 29 March 2018 (with effect on 14 April 2014), by [section 243(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **asset** paragraph (d): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 135(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **asset base**: replaced (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 288(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **asset value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **associated, associated person, person associated**: substituted, on 1 April 2010, by [section 557(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -111124,10 +112831,11 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **branch mismatch report**: inserted, on 1 July 2018, by [section 49(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **bribe**: amended, on 7 November 2015, by [section 5(2)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
-- Section YA 1 **bright-line date**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section YA 1 **bright-line date**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 **bright-line date**: amended, on 1 July 2016, by [section 50(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **bright-line date**: replaced (with effect on 27 March 2021), on 30 March 2021, by [section 135(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **bright-line grandparented home**: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 135(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **bright-line period**: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 135(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **building**: repealed, on 1 April 2020, by [section 29(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section YA 1 **business premises**: amended, on 30 March 2021, by [section 135(8)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -111156,6 +112864,9 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **civil union partner**: amended, on 1 July 2018, by [section 23(8)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **civil union partner**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **claim**: amended (with effect on 2 November 2012), on 30 March 2021, by [section 135(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **class**: amended (with effect on 1 April 2008), on 30 March 2021, by [section 135(10)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **class**: amended (with effect on 1 April 2017), on 30 March 2021, by [section 135(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(11)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **close company** paragraph (a)(i): replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -111191,14 +112902,18 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated FDP group**: repealed, on 1 April 2017, by [section 288(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **continuity period** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(12)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **continuity period** paragraph (c): inserted, on 1 April 2019, by [section 21(4)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 **continuity provisions** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(13)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **continuity provisions** paragraph (bb): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 243(9)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **continuity provisions** paragraph (d): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(13)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **continuity provisions** paragraph (fba): inserted, on 1 April 2019, by [section 21(5)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **continuity provisions** paragraph (fb): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **continuity provisions** paragraph (h): repealed, on 1 April 2017, by [section 288(16)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **continuity provisions** paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(13)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **contract of employment**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(8)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **contract payment** paragraph (c): amended, on 1 April 2017, by [section 98(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **contractor labour**: inserted (with effect on 1 April 2019), on 30 March 2021, by [section 135(14)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **contractor R&D consideration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **control group**: inserted, on 1 July 2018, by [section 49(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -111213,6 +112928,9 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **cost** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **cost of timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **cost of timber** paragraph (c)(ii): amended (with effect on 1 April 2018), on 18 March 2019, by [section 278(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) (and see [section 278(42)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **cost price** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2021, by [section 135(15)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **cost price** paragraph (a): amended (with effect on 1 April 2011), on 30 March 2021, by [section 135(16)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **cost price** paragraph (a): amended (with effect on 1 April 2017), on 30 March 2021, by [section 135(17)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 2 December 2011, by [section 14(1)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **country-by-country report**: inserted, on 1 July 2018, by [section 49(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -111266,6 +112984,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dependent child** paragraph (c)(iii): amended, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (d): inserted, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **deposit** paragraph (b): repealed, on 18 March 2019, by [section 278(10)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **deposit** paragraph (d): inserted (with effect on 1 April 2017), on 30 March 2021, by [section 135(18)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **derivative instrument**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(41)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **derived from New Zealand**: repealed, on 21 December 2010, by [section 132(10)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **descendant**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(13)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -111277,6 +112996,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development investments**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(15)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dispose** paragraph (a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(20)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dispose** paragraph (a): amended (with effect on 1 April 2019), on 26 June 2019, by [section 79(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **dispose** paragraph (a): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(4)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dispose** paragraph (c): amended, on 1 April 2014, by [section 127(7)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -111299,16 +113019,20 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dividend** paragraph (c)(ii): substituted, on 1 April 2010, by [section 557(44)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (d)(i): substituted, on 1 April 2010, by [section 557(44)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (e): replaced, on 1 April 2017, by [section 288(24)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **dividend** paragraph (e): amended (with effect on 1 April 2008), on 30 March 2021, by [section 135(21)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(45)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **dividend** paragraph (e): amended (with effect on 1 April 2008), on 30 March 2021, by [section 135(21)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(45)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dividend** paragraph (f): replaced, on 1 April 2017, by [section 288(26)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **dividend treated as interest** paragraph (d): replaced, on 1 April 2017, by [section 288(27)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dwelling**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(11)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section YA 1 **dwelling** paragraph (a): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 243(16)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **dwelling** paragraph (a): replaced (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **dwelling** paragraph (ab): inserted (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dwelling** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dwelling** paragraph (b)(vi): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 243(16)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **dwelling** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dwelling** paragraph (c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(16)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **early life regime application day**: inserted, on 1 July 2010, by [section 557(46)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **early life regime application day**: amended (with effect on 1 July 2010), on 30 March 2021, by [section 135(23)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **earner**: inserted, on 1 July 2020, by [section 29(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **effective look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(12)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **election commencement year**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -111381,6 +113105,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **excluded ancillary tax** paragraph (b): repealed, on 1 April 2017, by [section 288(29)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **excluded ancillary tax** paragraph (d): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(62)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded ancillary tax** paragraph (e): repealed, on 2 June 2016, by [section 71(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **excluded day**: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 135(24)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **excluded fixed rate security**: amended, on 1 April 2015 (not applying, for an income year, to a debenture that a person is party to, if the debenture is issued under an arrangement entered into before 22 November 2013; and a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **Act**); and for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture), by [section 144(13)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **excluded fixed rate security**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(63)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -111526,6 +113251,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **grey list dividend**: repealed (with effect on 30 June 2008), on 6 October 2009, by [section 557(89)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group life master policy**: inserted, on 1 July 2010, by [section 557(90)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **group of persons**: replaced, on 30 March 2021, by [section 135(25)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **guarantor**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(20)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **guarantor**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(19)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **hedge** and **hedging**: inserted, on 17 July 2013, by [section 98(19)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -111566,8 +113292,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income statement**: repealed, on 1 April 2019, by [section 278(15)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **income-tested benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section YA 1 **income-tested benefit** paragraph (g): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(6)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **increase in savings**: repealed, on 2 June 2016, by [section 71(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **indirect attributing interest**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 235(23)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -111581,6 +113306,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **initial provisional tax liability** paragraph (a): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **initial provisional tax liability** paragraph (b): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(i): amended, on 1 April 2020, by [section 29(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section YA 1 **initial provisional tax liability** paragraph (b)(ib): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 135(26)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(46)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2017, by [section 98(6)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **input tax** paragraph (b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -111642,6 +113368,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **large business AIM-capable system**: inserted, on 1 April 2018, by [section 46(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **large business AIM-capable system**: amended, on 18 March 2019, by [section 278(17)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **large multinational group**: inserted, on 27 June 2018, by [section 49(15)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **lease** paragraph (d): amended (with effect on 1 January 2019), on 30 March 2021, by [section 135(27)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **lease** paragraph (d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(23)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **lease** paragraph (d)(v): replaced, on 1 April 2015, by [section 144(25)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **lease** paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -111704,8 +113431,13 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **loss** paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(24)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **loss-attributing qualifying company**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(28)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **loss balance** paragraph (b): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(28)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(46)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **loss balance** paragraph (b): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(28)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(46)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **main benefit equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(7)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 **main benefit equivalent assistance** paragraph (a): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **main home**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(9)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **main home** paragraph (a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(29)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **main income equalisation deposit**: inserted (with effect on 1 April 2011), on 24 February 2016, by [section 235(29)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **main income equalisation refund**: inserted (with effect on 1 April 2011), on 24 February 2016, by [section 235(30)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **major shareholder** paragraph (c): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(19)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -111734,8 +113466,10 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **mineral mining asset**: inserted, on 1 April 2014, by [section 127(20)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **minimum family tax credit**: amended, on 1 July 2018, by [section 23(17)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **minimum market value interest** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(30)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **minimum market value interest** paragraph (c): inserted, on 1 April 2019, by [section 21(12)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **minimum QC interest**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(67)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **minimum voting interest** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(31)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **minimum voting interest** paragraph (c): inserted, on 1 April 2019, by [section 21(13)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **mining company**: repealed, on 1 April 2014, by [section 127(21)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining development expenditure**: amended, on 1 April 2014, by [section 127(22)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -111815,6 +113549,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **non-refundable tax credit** paragraph (d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(28)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (f): amended, on 30 March 2017, by [section 288(71)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **non-refundable tax credit** paragraph (fb): inserted, on 17 July 2013, by [section 98(29)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **non-refundable tax credit** paragraph (fb): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(32)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **non-refundable tax credit** paragraph (g): substituted, on 1 April 2010, by [section 557(133)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (g): amended, on 17 July 2013, by [section 98(30)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -111832,12 +113567,12 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **notify**: replaced, on 2 June 2016, by [section 71(9)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **novelty**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(74)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **NRFAI due date**: inserted, on 30 March 2017, by [section 288(75)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **NZ IFRS 16**: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 135(34)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **NZIAS 2**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 2**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 8**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 8**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section YA 1 **NZIAS 17**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 17**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **NZIAS 17**: repealed (with effect on 1 January 2019), on 30 March 2021, by [section 135(33)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **NZIAS 23**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(137)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **NZIAS 23**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 28**: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(29)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -111878,6 +113613,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **overseas eligible expenditure**: repealed, on 1 October 2009, by [section 20(5)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **overtime**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(142)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **overtime**: amended (with effect on 1 April 2008), on 18 March 2019, by [section 278(23)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **ownership continuity breach**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 135(35)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **ownership interest**: replaced, on 1 April 2015, by [section 144(34)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **owner's associate**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(27)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **owner's interests**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(33)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -112011,6 +113747,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **principal settlor**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(10)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **principal settlor**: amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(36)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **principal settlor**: amended (with effect on 1 April 2019), on 26 June 2019, by [section 79(5)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **principal settlor**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(59)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **private use**: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(33)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -112119,7 +113856,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **resident mining operator**: repealed, on 1 April 2014, by [section 127(47)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residential building**: inserted, on 1 April 2020, by [section 29(7)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **residential income**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(6)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section YA 1 **residential land**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(11)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **residential land**: replaced (with effect on 27 March 2021), on 30 March 2021, by [section 135(37)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(47)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **residential land purchase amount**: inserted, on 1 July 2016, by [section 50(9)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **residential land-rich entity**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(7)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **residential mortgage backed security**: repealed, on 18 March 2019, by [section 278(34)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) (and see [section 278(43)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -112134,7 +113871,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **residual income tax** paragraph (b)(x): inserted, on 1 April 2019, by [section 21(18)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **residual income tax** paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(31)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **residual income tax** paragraph (e): repealed, on 30 March 2017, by [section 288(100)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **residual income tax** paragraph (f): inserted, on 1 April 2020, by [section 185(19)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) (and see [section 185(33)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **residual income tax** paragraph (f): repealed (with effect on 1 April 2020), on 30 March 2021, by [section 135(38)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **retained earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(185)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **retirement savings scheme**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contribution**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -112172,6 +113909,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (h): repealed, on 2 November 2012, by [section 154(36)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **schedular income** paragraph (j): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(69)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **schedular income** paragraph (k): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 135(39)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(46)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scheduled overhaul period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(101)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **scientific or technological uncertainty**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(102)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -112231,7 +113969,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **specified activity**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified activity net income**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified activity net loss**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 **specified living allowance** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section YA 1 **specified living allowance**: repealed, on 30 March 2021, by [section 135(40)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **specified period** paragraph (b): repealed, on 18 March 2019, by [section 278(36)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **spouse**: amended, on 1 July 2018, by [section 23(25)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -112296,12 +114034,16 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 49(28)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **tracking account**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(212)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tracking associate**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(213)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **trading stock** paragraph (a): amended (with effect on 17 March 2020), on 30 March 2021, by [section 135(41)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by [section 288(113)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (ab): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 288(114)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (ab): amended (with effect on 1 July 2009 and applying for income years beginning on or after 1 July 2009), on 30 March 2017, by [section 288(115)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(44)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(14)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **trading stock** paragraph (bb): inserted (with effect on 17 March 2020), on 30 March 2021, by [section 135(43)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **trading stock** paragraph (bc): inserted (with effect on 17 March 2020), on 30 March 2021, by [section 135(43)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(214)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **trading stock** paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trading transaction**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -117296,7 +119038,7 @@ expenditure related to the acquisition of land
 - 2 Routine de-bugging of existing computer software.
 - 3 Supporting or making minor improvements to existing computer software using known methods.
 - 4 Routine software and computer maintenance.
-- 5 Prospecting for, exploring for, or drilling for, minerals, petroleum, natural gas, or geothermal energy.
+- 5 *\[Repealed\]*
 - 6 Market research, market testing, market development, or sales promotion, including consumer surveys.
 - 7 Commercial, legal, or administrative aspects of patenting, licensing, or other similar activities.
 - 8 Activities involved in complying with statutory requirements or standards.
@@ -117317,6 +119059,12 @@ expenditure related to the acquisition of land
 - 23 Carrying out routine operations on data, including presentation of data.
 - 24 If [section 68CB](../1994/166-tax-administration-act-1994.md#LMS200910) of the Tax Administration Act 1994 applies for the person, activities that are not approved under that section.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 21 Part A clause 5: repealed (with effect on 1 April 2019), on 30 March 2021, by [section 136(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS448531) (and see [section 136(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS448531) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="LMS199576"></a>
 
 ## Part B Activities that are excluded from the definition of *supporting research and development activity*
@@ -117331,7 +119079,7 @@ expenditure related to the acquisition of land
 - 2 Routine de-bugging of existing computer software.
 - 3 Supporting or making minor improvements to existing computer software using known methods.
 - 4 Routine software and computer maintenance.
-- 5 Prospecting for, exploring for, or drilling for, minerals, petroleum, natural gas, or geothermal energy.
+- 5 *\[Repealed\]*
 - 6 Market research, market testing, market development, or sales promotion, including consumer surveys.
 - 7 Commercial, legal, or administrative aspects of patenting, licensing, or other similar activities.
 - 8 Activities involved in complying with statutory requirements or standards for pre-existing processes, services, or goods.
@@ -117342,7 +119090,8 @@ expenditure related to the acquisition of land
 
 <details><summary>Amendment history</summary>
 
-- Schedule 21 Part B item 12: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 187(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252527) (and see [section 187(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252527) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 21 Part B clause 5: repealed (with effect on 1 April 2019), on 30 March 2021, by [section 136(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS448531) (and see [section 136(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS448531) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21 Part B clause 12: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 187(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252527) (and see [section 187(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252527) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -117397,18 +119146,24 @@ expenditure related to the acquisition of land
 </details>
 
 - 1 Amounts that, but for this clause, are eligible research and development expenditure under [section LY 5](#LMS199242), to the extent to which the amounts, together with associated persons’ eligible research and development expenditure returned by them in their research and development supplementary return, are greater than $120 million or their approved research and development cap, as the case may be.
-- 2 Expenditure or loss incurred in acquiring depreciable property.
-- 3 Expenditure or loss to the extent to which it contributes to the cost of depreciable tangible property, if the depreciable tangible property is not used solely in performing a research and development activity.
+- 2 Expenditure or loss incurred in acquiring property that is depreciable property or that would be depreciable in the absence of an election under [section EE 8](#DLM1514515), but ignoring expenditure or loss incurred in making the property.
+- 3 Expenditure or loss, other than amounts for employees or contractor labour in relation to core research and development activities, to the extent to which the expenditure or loss contributes to the cost of tangible depreciable property, or tangible property that would be depreciable in the absence of an election under [section EE 8](#DLM1514515), but ignoring expenditure or loss for property if the property is used solely in performing a research and development activity, is intended to be used in the future solely in performing a research and development activity, and the expenditure or loss is for a core research and development activity.
+- 3B Expenditure or loss, other than amounts for employees or contractor labour in relation to core research and development activities, incurred by—
+  - (a) a petroleum miner:
+  - (b) a mineral miner:
+  - (c) a person that would be a mineral miner if geothermal energy and all minerals were included on the list of listed industrial minerals in [section CU 8](#DLM1512994).
+- Expenditure or loss is ignored for the purposes of this clause to the extent to which the expenditure or loss contributes to the cost of tangible depreciable property, if the property is used solely in performing a research and development activity, is intended to be used in the future solely in performing a research and development activity, and the expenditure or loss is for a core research and development activity.
 - 4 Depreciation loss for an item of depreciable property to the extent to which the item’s cost is eligible research and development expenditure under [section LY 5](#LMS199242).
 - 5 Depreciation loss for an item of depreciable property, if the item is in a pool of depreciable property and an item in the pool is not used solely in performing a research and development activity.
 - 6 Depreciation loss for an item of depreciable property under [sections EE 11(2) to (6)](#DLM1514523), and [EE 39](#DLM1514635).
 - 7 Depreciation loss for an item of depreciable property acquired from an associated person, if the associate has used the item for a research and development activity, to the extent to which the depreciation loss relates to consideration paid or payable to the associated person for the acquisition of the item in excess of the associate’s adjusted tax value for the property at the time of acquisition.
 - 8 Amounts for goods or services, other than a right to use property, acquired directly or indirectly from an associated person to the extent to which the consideration paid or payable to the associated person for the goods or services is more than the lowest cost of the goods and services to an associate.
 - 9 Amount for a right to use property acquired from an associate, to the extent to which the consideration paid or payable to the associate for the goods or services that relate to the right is more than the market value of the right.
-- 10 Expenditure to purchase land.
+- 10 Expenditure or loss to acquire land.
 - 11 Expenditure under a financial arrangement.
 - 12 A deduction under [sections DB 5 to DB 15](#DLM1513582) (which relate to financing and financial arrangement adjustments).
-- 13 Professional fees incurred in determining a person’s entitlement or lack of entitlement to a research and development tax credit.
+- 13 Expenditure or loss incurred in determining a person’s entitlement or lack of entitlement to a research and development tax credit.
+- 13B Expenditure or loss incurred in performing corporate governance activities.
 - 14 Expenditure or loss to purchase, lease, or otherwise acquire an interest in intangible property other than software.
 - 15 Expenditure or loss to purchase, lease, or otherwise acquire software that is bespoke or customised, or is not widely commercially available.
 - 16 Amounts that, but for this clause, are both eligible research and development expenditure under [section LY 5](#LMS199242) and internal software development expenditure, to the extent to which the amounts, together with associated persons’ amounts that are both eligible research and development expenditure and internal software development expenditure, returned by them in their research and development supplementary return, are greater than $25 million. For the purposes of this clause only, [sections HB 1](#DLM3676672) and [HG 2](#DLM1185059) (which relate to entity transparency) are ignored and the person’s partnership or look-through company is substituted as the relevant person.
@@ -117416,13 +119171,25 @@ expenditure related to the acquisition of land
 - 18 Gifts.
 - 19 Expenditure or loss that is ineligible technology expenditure.
 - 20 Expenditure or loss for plant, machinery, or materials to commercialise research and development activities’ results, including preproduction expenditure or loss.
-- 21 Expenditure or loss that is a precondition to, subject to the terms of, required by, or otherwise related to a grant made by the Crown or a local authority. However, this expenditure does not include an amount funded through a loan made under the research and development loan scheme.
+- 20B Expenditure or loss incurred in decommissioning.
+- 20C Expenditure or loss incurred in remediating land.
+- 21 Expenditure or loss that is a precondition to, subject to the terms of, or required by, a grant made by the Crown or a local authority. However, this expenditure does not include an amount funded through a loan made under the research and development loan scheme. Nor does it include an amount related to a Callaghan Innovation project grant, to the extent to which the amount exceeds the estimated cost of the project specified in the contract for the Callaghan Innovation project grant.
 - 22 Expenditure or loss incurred in acquiring or producing goods, including expenditure or loss for energy (**inputs**), to the extent to which the expenditure or loss does not exceed the market value of goods that result from the total inputs being used in, or subject to, a process or transformation.
 - 23 Expenditure or loss to the extent to which a country or territory outside New Zealand allows a credit of tax (a **foreign credit**) of a similar nature to the research and development tax credit for the expenditure or loss, and the person receives the foreign credit for the expenditure or loss.
 - 24 Expenditure or loss that is not for an approved research provider performing a research and development activity on behalf of the person, if [section LY 4(1)(b)](#LMS199239) applies, and [section LY 4(1)(a)](#LMS199239) does not apply.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 21B Part B clause 2: replaced (with effect on 1 April 2019), on 30 March 2021, by [section 137(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 3: replaced (with effect on 1 April 2019), on 30 March 2021, by [section 137(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 3B: inserted (with effect on 1 April 2019), on 30 March 2021, by [section 137(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 10: replaced (with effect on 1 April 2019), on 30 March 2021, by [section 137(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 13: amended (with effect on 1 April 2019), on 30 March 2021, by [section 137(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 13B: inserted (with effect on 1 April 2019), on 30 March 2021, by [section 137(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 20B: inserted (with effect on 1 April 2019), on 30 March 2021, by [section 137(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 20C: inserted (with effect on 1 April 2019), on 30 March 2021, by [section 137(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 21: amended (with effect on 1 April 2019), on 30 March 2021, by [section 137(8)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 21B Part B clause 21: amended (with effect on 1 April 2019), on 30 March 2021, by [section 137(8)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) (and see [section 137(9)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352691) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 21B Part B clause 21: amended (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
@@ -117755,12 +119522,14 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 - (5) The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
 - (6) The Earthquake Commission.
 - (7) A local authority.
-- (7B) A company in which a local authority holds—
-  - (a) a voting interest of 100%; and
-  - (b) if a market value circumstance exists for the company, a market value interest of 100%.
+- (7B) *\[Repealed\]*
 - (8) A boutique investor class, treating interests combined under [section HM 16](#DLM2888737) as held by 1 person.
 - (9) A community trust.
 - (10) *\[Repealed\]*
+- (11) A lines trust.
+- (12) A company in which a local authority or a lines trust holds—
+  - (a) a voting interest of 100%; and
+  - (b) if a market value circumstance exists for the company, a market value interest of 100%.
 
 <details><summary>Amendment history</summary>
 
@@ -117770,9 +119539,11 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 - Schedule 29 part A item 4BB: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 29 part A item 4C: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Schedule 29 part A item 7: replaced, on 18 March 2019, by [section 290(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55634) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Schedule 29 part A item 7B: inserted, on 18 March 2019, by [section 290(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55634) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 29 part A item 7B: repealed, on 30 March 2021, by [section 138(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352692) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 29 part A item 9: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 123(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186452) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 29 part A item 10: repealed, on 18 March 2019, by [section 290(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55634) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 29 part A item 11: inserted, on 30 March 2021, by [section 138(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352692) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 29 part A item 12: inserted, on 30 March 2021, by [section 138(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352692) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -117874,6 +119645,8 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 ## Schedule 32 Recipients of charitable or other public benefit gifts
 
 [ss DB 41](#DLM1513686), [DV 12](#DLM1514166), [LD 3](#DLM1518022), [YA 1](#DLM1520575)
+
+Active Hearts Foundation
 
 ADC Incorporated (Aotearoa Development Cooperative)
 
@@ -118003,6 +119776,8 @@ Kailakuri Health Care Project – New Zealand Link
 
 Karunai Illam Trust
 
+Kiwilink
+
 Kyrgyzstan New Zealand Rural Trust
 
 L Women of Africa Fund
@@ -118086,6 +119861,8 @@ Save the Children New Zealand (and its branches)
 School Aid: Global Partnerships Through Schools
 
 ShelterBox New Zealand Charitable Trust
+
+Shimshal Trust
 
 Siphala Foundation
 
@@ -118185,6 +119962,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 <details><summary>Amendment history</summary>
 
+- Schedule 32 **Active Hearts Foundation**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 139(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) (and see [section 139(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 32 **ADC Incorporated (Aotearoa Development Cooperative)**: inserted (with effect on 20 June 2014), on 24 February 2016, by [section 240(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Adullam Humanitarian Aid Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Against Malaria Foundation (New Zealand)**: inserted, on 29 March 2018 (with effect on 3 July 2008), by [section 256(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -118231,6 +120009,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **International Needs Humanitarian Aid Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Jasmine Charitable Trust No 2**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Kailakuri Health Care Project – New Zealand Link**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 32 **Kiwilink**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 139(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) (and see [section 139(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 32 **Kyrgyzstan New Zealand Rural Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **L Women of Africa Fund**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **LIFT International**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -118264,6 +120043,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Rwenzori Special Needs Foundation (NZ)**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 32 **School Aid: Global Partnerships Through Schools**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **ShelterBox New Zealand Charitable Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 32 **Shimshal Trust**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 139(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) (and see [section 139(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 32 **Siphala Foundation**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Sir Ray Avery Foundation**: inserted (with effect on 28 May 2018), on 23 March 2020, by [section 189(1)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Solomon Outreach Society**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -118494,6 +120274,8 @@ Electricity Corporation of New Zealand Limited
 
 Government Property Services Limited
 
+Housing New Zealand Build Limited
+
 Housing New Zealand Limited
 
 Kāinga Ora–Homes and Communities
@@ -118525,6 +120307,7 @@ Works and Development Services Corporation (NZ)
 - Schedule 36 Part A Animal Control Products Limited: inserted, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 36 Part A Crown Forestry Management Limited: repealed, on 1 December 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 36 Part A Genesis Energy Limited: repealed, on 7 March 2014, by [section 10(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A Housing New Zealand Build Limited: inserted (with effect on 23 May 2018), on 30 March 2021, by [section 140](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352694) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 36 Part A Housing New Zealand Corporation: repealed (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 36 Part A Kāinga Ora–Homes and Communities: inserted (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 36 Part A KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
@@ -135022,6 +136805,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [Part 2](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352697)
 
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1): [Part 2](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452956)
 
