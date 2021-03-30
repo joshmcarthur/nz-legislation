@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 30 March 2021
 
 **Assent:** 6 September 2006
 
@@ -187,7 +187,7 @@ This Act is the KiwiSaver Act 2006.
 - (a) whether or not they are a member of an existing KiwiSaver scheme or are choosing to opt in to a scheme:
 - (b) if they are an existing member,—
   - (i) their deduction rate:
-  - (ii) whether they are on a contribution holiday:
+  - (ii) whether they are on a savings suspension:
   - (iii) whether they wish to cease deductions under [section 112B(1)](#DLM4869313) of the KiwiSaver Act 2006:
   - (iv) whether they have chosen to opt out of a scheme:
 - (c) if they are a new member, the information as required by the Commissioner, including the nomination of a contribution rate
@@ -359,6 +359,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **KiwiSaver scheme rules**: amended, on 1 December 2014, by [section 75(9)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **KiwiSaver schemes register**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **KiwiSaver status**: inserted, on 1 April 2019, by [section 374(1)(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 4(1) **KiwiSaver status** paragraph (b)(ii): amended (with effect on 1 April 2019), on 30 March 2021, by [section 192(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352737) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4(1) **managed investment scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **member's accumulation**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -2358,7 +2359,7 @@ If the Commissioner can not process an amount held in the holding account in acc
 
 (1) This section applies to any money—
 
-- (a) that has been in the Commissioner’s possession under this Act for a period of no less than 6 years; and
+- (a) that has been in the Commissioner’s possession under this Act for a period of no less than 5 years; and
 - (b) about which the Commissioner has insufficient information in order to process that money in accordance with this Act.
 
 (2) No interest is payable on that money under this subpart in respect of the period that this section applies.
@@ -2366,11 +2367,20 @@ If the Commissioner can not process an amount held in the holding account in acc
 (3) The [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), and not [sections 70](../1989/44-public-finance-act-1989.md#DLM162987) and [74](../1989/44-public-finance-act-1989.md#DLM163141) of the Public Finance Act 1989, applies to that money—
 
 - (a) as if the Commissioner is the holder of the money for the purposes of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422); and
+- (ab) for money relating to an employer deduction or employer contribution to which subsection (1)(b) applies, as if the date on which the Commissioner becomes the holder is the last day of the month to which the employment income information for the money relates; and
 - (b) as if the money must be processed in accordance with this Act, and not paid to the owner, if a valid claim is made to the money; and
-- (c) as if the money would not cease to be unclaimed money under subparagraph (i) of the proviso to [section 4(1)](../1971/28-unclaimed-money-act-1971.md#DLM398446) of the Unclaimed Money Act 1971 (which sets a $100 cap); and
+- (c) as if the money would not cease to be unclaimed money under [section 4(2)(e)](../1971/28-unclaimed-money-act-1971.md#DLM398446) of the Unclaimed Money Act 1971 (which sets a $100 cap); and
 - (d) with other necessary modifications.
 
 (4) If the Commissioner enters into a special arrangement under [section 9](../1971/28-unclaimed-money-act-1971.md#DLM398460) of that Act, the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) must carry out, after consultation with the Minister of Finance, the responsibilities that would otherwise have been carried out by the Commissioner under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(1)(a): amended, on 30 March 2021, by [section 193(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 83(3)(ab): inserted, on 30 March 2021, by [section 193(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 83(3)(c): amended, on 30 March 2021, by [section 193(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Interest on contributions
 
@@ -7296,6 +7306,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 192](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352737), [193](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
