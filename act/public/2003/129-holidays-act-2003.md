@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2021-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 31 March 2021
 
 **Assent:** 17 December 2003
 
@@ -1769,7 +1769,13 @@ An employee is not entitled to be paid for any sick leave that has not been take
   - (v) grandparent:
   - (vi) grandchild:
   - (vii) spouse’s or partner’s parent; or
-- (b) on the death of any other person if the employer accepts, having regard to relevant factors such as those set out in subsection (3), that the employee has suffered a bereavement as a result of the death.
+- (b) on the death of any other person if the employer accepts, having regard to relevant factors such as those set out in subsection (3), that the employee has suffered a bereavement as a result of the death; or
+- (c) on the end of an employee’s pregnancy by way of a miscarriage or still-birth; or
+- (d) on the end of another person’s pregnancy, by way of a miscarriage or still-birth, if the employee—
+  - (i) is the person’s spouse or partner; or
+  - (ii) is the person’s former spouse or partner and would have been a biological parent of a child born as a result of the pregnancy; or
+  - (iii) had undertaken to be the primary carer (as described in [section 7(1)(c)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120458) of the Parental Leave and Employment Protection Act 1987) of a child born as a result of the pregnancy; or
+  - (iv) is the spouse or partner of a person who had undertaken to be the primary carer of a child born as a result of the pregnancy.
 
 (3) For the purposes of subsection (2)(b), relevant factors include—
 
@@ -1777,12 +1783,22 @@ An employee is not entitled to be paid for any sick leave that has not been take
 - (b) whether the employee has to take significant responsibility for all or any of the arrangements for the ceremonies relating to the death:
 - (c) any cultural responsibilities of the employee in relation to the death.
 
+(4) In this section,—
+
+**miscarriage** means the end of a pregnancy in the first 20 weeks of pregnancy other than as a result of abortion services provided in accordance with the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679)
+
+**still-birth** means a still-birth within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) other than as a result of abortion services provided in accordance with the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679).
+
 1981 No 15 s 30A(7)
 
 <details><summary>Amendment history</summary>
 
 - Section 69(2)(a)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 69(2)(a)(vii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 69(2)(b): amended, on 31 March 2021, by [section 4(1)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
+- Section 69(2)(c): inserted, on 31 March 2021, by [section 4(2)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
+- Section 69(2)(d): inserted, on 31 March 2021, by [section 4(2)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
+- Section 69(4): inserted, on 31 March 2021, by [section 4(3)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
 
 </details>
 
@@ -1792,10 +1808,16 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 (1) An employer must allow an employee to take—
 
-- (a) 3 days’ bereavement leave for each type of bereavement described in [section 69(2)(a)](#DLM237171); and
+- (a) 3 days’ bereavement leave for each type of bereavement described in [section 69(2)(a), (c), and (d)](#DLM237171); and
 - (b) 1 day’s bereavement leave for a bereavement described in [section 69(2)(b)](#DLM237171).
 
 (2) If an employee suffers more than 1 bereavement at the same time, he or she may take the amount of bereavement leave specified in subsection (1) in respect of each bereavement.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1)(a): replaced, on 31 March 2021, by [section 5](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220717) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
+
+</details>
 
 ### Payment for sick leave and bereavement leave
 
@@ -2816,6 +2838,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220703) (2021 No 10)
 
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): [Part 2](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83692)
 
