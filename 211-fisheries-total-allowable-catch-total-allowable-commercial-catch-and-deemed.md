@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2021-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 31 March 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -282,8 +282,8 @@ See cl 9(2)
 | **Rock lobster—spiny (red)** |  |  |  |  |  |
 | CRA1 | 203 | 110 | 99.00 | 110.00 | Standard |
 | CRA2 | 173 | 80 | 99.00 | 110.00 | Standard |
-| CRA3 | 351.9 | 222.9 | 99.00 | 110.00 | Standard |
-| CRA4 | 513.8 | 318.8 | 99.00 | 110.00 | Standard |
+| CRA3 | 302 | 195 | 99.00 | 110.00 | Standard |
+| CRA4 | 388 | 280 | 99.00 | 110.00 | Standard |
 | CRA5 | 514 | 350 | 99.00 | 110.00 | Standard |
 | CRA6 | 370 | 360 | 99.00 | 110.00 | Standard |
 | CRA7 | 126.2 | 106.2 | 99.00 | 110.00 | Standard |
@@ -364,9 +364,9 @@ See cl 9(2)
 | GMU10 |  | 10 | 1.09 | 1.21 | Standard |
 | **Giant spider crab** |  |  |  |  |  |
 | GSC1 | 1 | 1 | 0.09 | 0.10 | Standard |
-| GSC3 | 15 | 14 | 0.09 | 0.10 | Standard |
-| GSC5 | 20 | 19 | 0.09 | 0.10 | Standard |
-| GSC6A | 165 | 148 | 0.09 | 0.10 | Standard |
+| GSC3 | 21 | 19 | 0.09 | 0.10 | Standard |
+| GSC5 | 96 | 86 | 0.09 | 0.10 | Standard |
+| GSC6A | 187 | 170 | 0.09 | 0.10 | Standard |
 | GSC6B | 250 | 237 | 0.09 | 0.10 | Standard |
 | GSC10 | 0 | 0 | 0.09 | 0.10 | Standard |
 | **Ghost shark** |  |  |  |  |  |
@@ -600,7 +600,7 @@ See cl 9(2)
 | PDO8 | 296 | 262 | 1.30 | 1.44 | Special |
 | PDO9 | 53 | 1 | 1.30 | 1.44 | Special |
 | **Rock lobster—packhorse** |  |  |  |  |  |
-| PHC1 |  | 27 | 99.00 | 110.00 | Standard |
+| PHC1 | 79.3 | 49.3 | 99.00 | 110.00 | Standard |
 | **Pilchard** |  |  |  |  |  |
 | PIL1 | 2,030 | 2,000 | 0.54 | 0.60 | Standard |
 | PIL2 | 215 | 200 | 0.54 | 0.60 | Standard |
@@ -935,6 +935,12 @@ See cl 9(2)
 | **Yellowfin tuna** |  |  |  |  |  |
 | YFN1 | 358 | 263 | 6.07 | 6.74 | Standard |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 31 March 2021 (and see [clause 3](../2021/50-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS465452) for application), by [clause 5](../2021/50-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS465456) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2021 (LI 2021/50).
+
+</details>
+
 <a id="DLM6581961"></a>
 
 ## Schedule 2 Differential DVR for certain stocks
@@ -1212,6 +1218,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2021](../2021/50-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS465447) (LI 2021/50)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2020](../2020/247-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS400934) (LI 2020/247)
 
