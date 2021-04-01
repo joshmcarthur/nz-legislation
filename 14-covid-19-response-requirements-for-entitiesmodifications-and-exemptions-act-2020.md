@@ -9,11 +9,19 @@ assent: "2020-05-15"
 
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2020-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2021
 
 **Assent:** 15 May 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -267,39 +275,13 @@ Each of [sections 10](#LMS344931) and [13](#LMS344936) applies in relation to an
 
 #### 10 When electronic means permitted despite constitution or rules
 
-(1) In the relevant period, this section applies in relation to an entity—
+<details><summary>Amendment history</summary>
 
-- (a) if,—
-  - (i) because of a restriction or requirement in the entity’s constitution or rules, a matter in subsection (2) may not be done by electronic means, or a majority of the entity’s governing officers, in good faith, believe that there is uncertainty as to whether the matter may be done by electronic means; or
-  - (ii) the entity’s constitution or rules are silent about whether a matter in subsection (2) may be done by electronic means; and
-- (b) if a majority of the entity’s governing officers believe, in good faith, that because of the outbreak of COVID-19 it is not reasonably practicable to do the matter by non-electronic means.
+- Section 10: repealed, on 1 April 2021, by [section 43(1)](#LMS344977).
 
-(2) The matters are—
+</details>
 
-- (a) having or recording information in writing:
-- (b) calling or holding meetings, including for the purpose of establishing a quorum:
-- (c) voting:
-- (d) giving or receiving information:
-- (e) making or keeping new records:
-- (f) providing access to records or information held by or on behalf of the entity:
-- (g) signing any instrument:
-- (h) retaining any information.
-
-(3) If this section applies,—
-
-- (a) the matter may be done, wholly or partly, by electronic means; and
-- (b) if done by electronic means, the matter has legal effect to the same extent as if it had been done by non-electronic means in accordance with the constitution or rules.
-
-(4) However, subsection (3)—
-
-- (a) is subject to the conditions in [section 12](#LMS344934) being, or having been, complied with as required by that section; and
-- (b) in the case of voting, is subject also to [section 11](#LMS344932).
-
-(5) In order to do the matter by electronic means, it is not necessary to comply with a paper-based format requirement within the meaning of [section 225](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844472) of the Contract and Commercial Law Act 2017.
-
-(6) This section does not affect any legal requirement to the extent that the requirement relates to the content of information.
-
-(7) Nothing in this section prevents [section 13](#LMS344936) from being used to make modifications to allow things to be done by electronic means.
+*\[Repealed\]*
 
 <a id="LMS344932"></a>
 
@@ -358,37 +340,13 @@ Each of [sections 10](#LMS344931) and [13](#LMS344936) applies in relation to an
 
 #### 13 Process for modifying certain requirements or restrictions in constitution or rules
 
-(1) In the relevant period, this section applies to an entity if—
+<details><summary>Amendment history</summary>
 
-- (a) the entity’s constitution or rules contain a provision that (directly or indirectly)—
-  - (i) requires a person to comply with a requirement; or
-  - (ii) restricts the manner or form in which a person may exercise a power or right, or perform a function, that the person wishes to exercise or perform; and
-- (b) in the case of paragraph (a)(i), the time for complying with the requirement ends during the period that starts on 21 March 2020 and ends when the relevant period ends; and
-- (c) in the case of paragraph (a)(ii), the time at which the person wishes to exercise or perform the power, right, or function is during the period that starts on 21 March 2020 and ends when the relevant period ends.
+- Section 13: repealed, on 1 April 2021, by [section 43(1)](#LMS344977).
 
-(2) The entity may, by a notice in writing that is signed by the majority of its governing officers (or signed by its governing officer if it has only 1), modify the requirement or restriction if—
+</details>
 
-- (a) the modification relates to a matter in [section 14](#LMS344937) and does not relate to a matter in [section 15](#LMS344938); and
-- (b) the modification is not inconsistent with any enactment or rule of law or equity; and
-- (c) a majority of the entity’s governing officers believe, on reasonable grounds, that—
-  - (i) because of the outbreak of COVID-19, it is not, or is not likely to be, reasonably practicable for the person referred to in subsection (1) to comply (or comply fully) with the requirement or restriction; and
-  - (ii) the modification goes no further than is, or is likely to be, reasonably necessary in the circumstances; and
-- (d) the modification—
-  - (i) complies with [section 17](#LMS344940) (which relates to expiry); and
-  - (ii) if it relates to dispute resolution or disciplinary proceedings, complies with the principles of natural justice; and
-- (e) the majority of the entity’s governing officers believe, on reasonable grounds, that the modification is not oppressive, unfairly discriminatory, or unfairly prejudicial to any member, creditor, or other person; and
-- (f) if the modification relates to a method or form of voting, the majority of the entity’s governing officers believe, on reasonable grounds, that the requirements or restrictions in the entity’s constitution or rules that relate to the integrity of the voting process are substantively maintained or enhanced (and [section 11(2)](#LMS344932) applies to the forming of this belief with all necessary modifications); and
-- (g) the entity complies with the conditions in [section 18](#LMS344941).
-
-(3) A modification made by an entity in accordance with this section has legal effect to the same extent as if it were made in accordance with the constitution or rules (and the procedures for amending the constitution or rules in any enactment).
-
-(4) A modification does not actually amend the text of the constitution or rules (but has legal effect under subsection (3) as if the text were amended).
-
-(5) To the extent that the modification is inconsistent with any enactment or rule of law or equity, the modification is of no effect.
-
-(6) *See* [section 16](#LMS344939) in relation to retrospective modifications.
-
-(7) For the purposes of subsections (2)(b) and (5), provisions in other enactments (and any rules of law or equity) that relate to amending, or require compliance with, constitutions or rules are disregarded.
+*\[Repealed\]*
 
 <a id="LMS344937"></a>
 
@@ -585,13 +543,13 @@ Every power to grant exemptions under [section 26](#LMS344953), and the power un
 
 #### 26 Responsible Registrar or Minister may grant class exemptions
 
-(1) A responsible Registrar or Minister in relation to a specified Act may exempt classes of persons from compliance with any provision of the specified Act, or of a specified enactment made under the specified Act, that relates to any matter described in [section 29(1)](#LMS344956).
+<details><summary>Amendment history</summary>
 
-(2) An exemption may be granted on the terms and conditions (if any) that the responsible Registrar or Minister thinks fit.
+- Section 26: repealed, on 1 April 2021, by [section 43(1)](#LMS344977).
 
-(3) An exemption must state the provision or provisions of the specified enactment to which the exemption applies.
+</details>
 
-(4) To avoid doubt, an exemption may extend to exempt from compliance with any provision that is implied into a deed or an agreement by or under any provision referred to in subsection (1).
+*\[Repealed\]*
 
 <a id="LMS344954"></a>
 
@@ -663,22 +621,13 @@ Every power to grant exemptions under [section 26](#LMS344953), and the power un
 
 #### 30 Chief Judge of Māori Land Court may grant relief without application
 
-(1) The Chief Judge of the Māori Land Court may, with or without an application being made, grant relief for any person or classes of persons from compliance with any of the following that relate to any matter described in [section 29(1)](#LMS344956):
+<details><summary>Amendment history</summary>
 
-- (a) the terms of a trust set out by order under [section 219](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291894) of Te Ture Whenua Maori Act 1993 (relating to a Māori land trust):
-- (b) the terms of an order under [Part 13](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292146) of that Act incorporating a Māori incorporation:
-- (c) the terms of a trust set out by order under [section 338(7) and (8)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of that Act (or the corresponding provisions of any former Act) (relating to a Māori reservation).
+- Section 30: repealed, on 1 April 2021, by [section 43(1)](#LMS344977).
 
-(2) Before granting relief, the Chief Judge must be satisfied that—
+</details>
 
-- (a) the relief is necessary or desirable for the purpose of this Part as set out in [section 24](#LMS344950); and
-- (b) the extent of the relief is not broader than is reasonably necessary to address the matters that gave rise to the relief.
-
-(3) Relief may be granted on the terms and conditions (if any) that the Chief Judge thinks fit.
-
-(4) [Sections 29](#LMS344956), [31 to 34](#LMS344959), and [40](#LMS344972) apply, with all necessary modifications, to relief granted under this section (as if the relief were an exemption).
-
-(5) This section does not limit any powers of the court.
+*\[Repealed\]*
 
 ### Time frames relevant to exemptions and relief
 
@@ -806,73 +755,25 @@ A responsible Registrar or Minister’s reasons for granting an exemption under 
 
 #### 41 Regulations may change Part 2 or Part 3 matters
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the joint Ministers, make regulations that do all or any of the following:
+<details><summary>Amendment history</summary>
 
-- (a) prescribe, for the purposes of [section 13](#LMS344936),—
-  - (i) matters additional to those listed in [section 14(1)](#LMS344937) (matters that may be modified):
-  - (ii) matters additional to those listed in [section 15](#LMS344938) (matters that may not be modified):
-  - (iii) matters listed in [section 14(1)](#LMS344937) that may no longer be modified (in whole or in part):
-- (b) prescribe, for the purposes of [section 26](#LMS344953) or [30](#LMS344957), or both,—
-  - (i) matters additional to those listed in [section 29(1)](#LMS344956) (matters in respect of which exemptions or relief may be granted):
-  - (ii) matters listed in [section 29(1)](#LMS344956) in respect of which exemptions or relief may no longer be granted (in whole or in part):
-- (c) prescribe any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+- Section 41: repealed, on 1 April 2021, by [section 43(1)](#LMS344977).
 
-(2) Regulations under this section may—
+</details>
 
-- (a) relate to 1 or more classes of persons:
-- (b) relate to 1 or more specified Acts (and specified enactments made under them):
-- (c) make different provision for different cases on any differential basis.
-
-(3) Before making a recommendation for regulations under subsection (1)(a)(i), the joint Ministers must be satisfied that the regulations will not be inconsistent with the matters listed in [section 15(a) to (j)](#LMS344938).
-
-(4) Before making a recommendation for regulations under subsection (1)(b), the joint Ministers must be satisfied that the regulations are necessary or desirable for the purpose of [Part 3](#LMS344973) set out in [section 24](#LMS344950).
+*\[Repealed\]*
 
 <a id="LMS344976"></a>
 
 #### 42 Order in Council may prescribe further period
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the joint Ministers, extend all or any of the following for a further period prescribed by the order:
+<details><summary>Amendment history</summary>
 
-- (a) the application of [section 10](#LMS344931):
-- (b) the application of [section 13](#LMS344936):
-- (c) any or all powers to grant exemptions under [section 26](#LMS344953):
-- (d) the power to grant relief under [section 30](#LMS344957).
+- Section 42: repealed, on 1 April 2021, by [section 43(1)](#LMS344977).
 
-(2) Every further period must—
+</details>
 
-- (a) start on 1 December 2020; and
-- (b) end no later than the close of 31 March 2021.
-
-(3) An order under subsection (1) may—
-
-- (a) relate to 1 or more classes of persons:
-- (b) relate to 1 or more specified Acts (and specified enactments made under them):
-- (c) make different provision (including prescribe different periods) for different cases on any differential basis.
-
-(4) The power to make an order under subsection (1) may be exercised once only in respect of each section listed in that subsection.
-
-(5) However, the Governor-General may, by Order in Council made on the recommendation of the joint Ministers,—
-
-- (a) revoke an order made under subsection (1) (in whole or in part):
-- (b) amend an order made under subsection (1) to reduce any period.
-
-(6) The joint Ministers may make a recommendation for an order under subsection (1) only if they are satisfied that—
-
-- (a) the order is necessary and desirable to address the effects of COVID-19; and
-- (b) the period of the extension or each extension recommended for that order is no longer than is reasonably necessary to address the matters that gave rise to it.
-
-(7) Subsection (8) applies to the extent that a proposed recommendation does any of the following in relation to a specified Act for which a joint Minister is not the responsible Minister:
-
-- (a) extends the application of [section 10](#LMS344931) or [13](#LMS344936) to a type of entity that is registered, incorporated, or regulated under the specified Act:
-- (b) extends a power to grant exemptions or relief in relation to the specified Act.
-
-(8) Before making the recommendation, the joint Ministers must consult the responsible Minister for the specified Act.
-
-(9) The joint Ministers’ reasons for making the recommendation (including why the order is necessary or desirable) must be published together with the order.
-
-(10) An order made under subsection (1) must be made at least 7 days before the conclusion of the initial period.
-
-(11) In this section, **responsible Minister**, in relation to a specified Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the specified Act.
+*\[Repealed\]*
 
 <a id="LMS344977"></a>
 
@@ -890,10 +791,20 @@ A responsible Registrar or Minister’s reasons for granting an exemption under 
 
 [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020](#LMS344838)
 
-**Legislative history**
+**Reprints notes**
 
-2020-05-13 Divided from COVID-19 Response (Further Management Measures) Legislation Bill (Bill 244–1), third reading
+### 1 General
 
-2020-05-15 Royal assent
+This is a reprint of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 (2020 No 14): [section 43(1)](#LMS344977)
