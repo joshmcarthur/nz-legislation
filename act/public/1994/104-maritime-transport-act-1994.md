@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 17 November 1994
 
@@ -153,6 +153,15 @@ An Act—
 **load lines** means the marks indicating several maximum depths to which a ship is permitted to be loaded in various circumstances prescribed by maritime rules or regulations made under this Act
 
 **marine protection rules** means marine protection rules made by the Minister under [Part 27](#DLM338332); and includes emergency marine protection rules made by the Director under [section 391](#DLM338339)
+
+**maritime Act** means—
+
+- (a) the [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098); and
+- (b) the [Maritime Transport Act 1994](#DLM334659) (this Act); and
+- (c) the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682); and
+- (d) the [Shipping Act 1987](../1987/183-shipping-act-1987.md#DLM124896); and
+- (e) the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
+- (f) the [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802)
 
 **maritime document**—
 
@@ -308,6 +317,8 @@ and includes a consular officer of New Zealand in any other country
 
 **tonnage measurement** means measurement of a ship in accordance with the requirements of maritime rules
 
+**transport instrument** means an instrument made under [section 452B](#LMS482571)
+
 **unit of account** means 1 special drawing right as defined by the International Monetary Fund, the calculation of which, in New Zealand currency, is in accordance with [section 88](#DLM336210)
 
 **voyage** means a journey by water from one port—
@@ -340,6 +351,7 @@ and includes a consular officer of New Zealand in any other country
 - Section 2(1) **harbour**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **harbourmaster**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **internal waters of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) **maritime Act**: inserted, on 1 April 2021, by [section 31](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290363) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) **Minister**: substituted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **Ministry**: substituted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **navigation bylaws**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -353,6 +365,7 @@ and includes a consular officer of New Zealand in any other country
 - Section 2(1) **serious harm**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **significant hazard**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **territorial sea of New Zealand** or **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) **transport instrument**: inserted, on 1 April 2021, by [section 31](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290363) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -1025,10 +1038,11 @@ In this Part, unless the context otherwise requires,—
 
 **region** has the meaning given to it in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**regional council**—
+**regional council** means—
 
-- (a) means a regional council within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
-- (b) includes any unitary authority within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act
+- (a) a regional council within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
+- (b) a unitary authority within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act; and
+- (c) the Chatham Islands Council
 
 **territorial authority** has the meaning given to it in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -1041,6 +1055,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 33B: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33B **regional council**: replaced, on 1 April 2021, by [section 32](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290367) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -2032,6 +2047,104 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 #### 40 Further provisions relating to rules
 
 The provisions of [sections 446 to 452](#DLM338864) apply in relation to rules made under this Part.
+
+### Granting of exemptions from maritime rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2021, by [section 33](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424124) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482366"></a>
+
+#### 40AA Director may grant exemptions from maritime rules
+
+(1) The Director may, if the Director thinks it appropriate,—
+
+- (a) exempt 1 or more named or specified persons, ships, maritime products, or other things from 1 or more specified requirements in a maritime rule; or
+- (b) exempt any class of person, ship, maritime product, or other thing from 1 or more specified requirements in a maritime rule.
+
+(2) The Director must not grant an exemption unless satisfied that—
+
+- (a) granting the exemption will not breach New Zealand’s obligations under any convention; and
+- (b) one of the following applies:
+  - (i) the requirement has been substantially complied with and further compliance is unnecessary:
+  - (ii) the manner in which the requirement has been, or is sought to be, fulfilled is as effective as or more effective than actual compliance with the requirement:
+  - (iii) the requirement is clearly unreasonable or inappropriate in this particular case:
+  - (iv) events have occurred that make the requirement unnecessary or inappropriate in this particular case; and
+- (c) the risk of harm to the marine environment will not be significantly increased by granting the exemption; and
+- (d) the risk to safety will not be significantly increased by granting the exemption.
+
+(3) The power under subsection (1) must not be used to provide an exemption from a requirement of a rule if the relevant rule specifically provides that no exemptions from the requirement may be granted.
+
+(4) This section does not limit or affect any other power of exemption conferred on any person under this Act or any other maritime Act.
+
+(5) The Director must notify the number and nature of exemptions granted under subsection (1)(a) in the *Gazette* at intervals not longer than 3 months.
+
+(6) A class exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) The Director’s reasons for granting a class exemption must be published with the exemption.
+
+(8) In this section and [section 40AB](#LMS482367), **class exemption** means an exemption granted under subsection (1)(b).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* (and include the text of the exemption) |  |
+|  | • publish it on the Agency’s Internet site |  |
+|  | • comply with subsection (7) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 40AA: inserted, on 1 April 2021, by [section 33](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424124) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482367"></a>
+
+#### 40AB General provisions relating to exemptions
+
+(1) This section applies to exemptions under [section 40AA](#LMS482366).
+
+(2) The Director may—
+
+- (a) grant an exemption on any terms and conditions that the Director thinks fit:
+- (b) amend or revoke an exemption:
+- (c) grant an exemption for an indefinite or limited period:
+- (d) replace an exemption either before or when it expires.
+
+(3) An exemption takes effect from the date specified in the exemption (which, for a class exemption, must not be a date earlier than the date on which the exemption is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)).
+
+(4) An exemption granted for a limited period expires (unless it is sooner replaced or revoked) on the date specified in the exemption.
+
+(5) If the term of an exemption is not specified in the exemption, it has effect for an indefinite period (or until it is replaced or revoked).
+
+(6) The breach of a term or condition of an exemption is a breach of the relevant provision in the rule to which the exemption relates (unless the terms of the exemption provide otherwise).
+
+<details><summary>Amendment history</summary>
+
+- Section 40AB: inserted, on 1 April 2021, by [section 33](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424124) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482569"></a>
+
+#### 40AC Appeal against decision on exemption under section 40AA(1)(a)
+
+A person in respect of whom any decision is taken to grant (or not to grant), to amend, or to revoke an exemption under [section 40AA(1)(a)](#LMS482366) may appeal against that decision to the District Court under [section 424](#DLM338389).
+
+<details><summary>Amendment history</summary>
+
+- Section 40AC: inserted, on 1 April 2021, by [section 33](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424124) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM5691757"></a>
 
@@ -3109,30 +3222,13 @@ if he or she considers such action necessary in the interests of maritime safety
 
 #### 47 Exemption
 
-(1) The Director may, if he or she considers it appropriate and upon such conditions as he or she considers appropriate, exempt any person, ship, or maritime product from any specified requirement in any maritime rule.
-
-(2) The Director shall not grant an exemption under subsection (1) unless he or she is satisfied in the circumstances of each case that—
-
-- (a) the granting of the exemption will not breach New Zealand’s obligations under any convention; and
-- (b) either—
-  - (i) the requirement has been substantially complied with and that further compliance is unnecessary; or
-  - (ii) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
-  - (iii) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
-  - (iv) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
-- (ba) the risk of harm to the marine environment will not be significantly increased by the granting of the exemption; and
-- (c) the risk to safety will not be significantly increased by the granting of the exemption.
-
-(3) The number and nature of any exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
-
-(4) Nothing in this section shall apply in any case where any maritime rule specifically provides that no exemptions are to be granted.
-
-1990 No 98 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 47(2)(ba): inserted, on 23 October 2013, by [section 14](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698810) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 47: repealed, on 1 April 2021, by [section 34](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424127) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM335715"></a>
 
@@ -3819,7 +3915,7 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 #### 67B Other offences
 
-(1) Subject to an exemption given under [section 47](#DLM335714), every person commits an offence who—
+(1) Subject to an exemption given under [section 40AA](#LMS482366), every person commits an offence who—
 
 - (a) operates a ship without the prescribed number of seafarers or qualified personnel:
 - (b) operates a ship outside its prescribed operating limits:
@@ -3834,6 +3930,7 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 23 October 2013, by [section 20](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698818) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 67B(1): amended, on 1 April 2021, by [section 35](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS456545) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -5941,7 +6038,8 @@ the means required by the Authority, its employees, the Director, or their respe
   - (ii) distress and safety radio services:
   - (iii) marine safety information:
   - (iv) other services related to the safety of shipping:
-- (b) any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, or the Crown in the performance or exercise of functions, duties, or powers under this Act.
+- (b) any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, or the Crown in the performance or exercise of functions, duties, or powers under this Act:
+- (c) the facilitation of, or support for, seafarer welfare services.
 
 (3) Any such regulations may—
 
@@ -5964,6 +6062,7 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 - Section 191(1): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(2): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(2)(b): amended, on 14 November 2018, by [section 157](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374416) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 191(2)(c): inserted, on 1 April 2021, by [section 36](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS464121) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 191(3)(a): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(b): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(c): amended, on 23 October 2013, by [section 35(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -6406,8 +6505,8 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 - (a) prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute offences against this Act:
 - (b) prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute infringement offences against this Act:
 - (c) prescribing the penalty for each offence prescribed under paragraph (a) which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $5,000:
-  - (ii) in the case of a body corporate, shall be a fine not exceeding $30,000:
+  - (i) in the case of an individual, shall be a fine not exceeding $10,000:
+  - (ii) in the case of a body corporate, shall be a fine not exceeding $50,000:
 - (d) prescribing the infringement fee for each offence prescribed under paragraph (b) and for infringement offences against [section 200B](#DLM336908), which,—
   - (i) in the case of an individual, must not exceed $2,000:
   - (ii) in the case of a body corporate, must not exceed $12,000:
@@ -6421,6 +6520,8 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 
 - Section 201(1)(a): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)(b): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 201(1)(c)(i): amended, on 1 April 2021, by [section 37(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290371) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 201(1)(c)(ii): amended, on 1 April 2021, by [section 37(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290371) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 201(1)(d): amended, on 19 December 1998, by [section 3](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18078) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 - Section 201(1)(d)(i): amended, on 16 December 2017, by [section 35(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 201(1)(d)(ii): amended, on 16 December 2017, by [section 35(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
@@ -6487,13 +6588,13 @@ The enactments specified in [Schedule 4](#DLM339555) are hereby amended in the m
 
 #### 206 Dispensing powers of Director
 
-The Director may, if he or she thinks fit, and subject to such conditions as he or she thinks fit to impose, exempt any ship or class of ship from any specified requirement contained in [Part 10](#DLM336434) or [Part 11](#DLM336498) or [Part 12](#DLM336721) or in any regulation, order, or notice continued in force by [section 204](#DLM336921), or dispense with the observance of any such requirement in the case of any ship or class of ship, if he or she is satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) the requirement has been substantially complied with in the case of that ship or ships of that class; or
-- (b) compliance with the requirement is unnecessary in the circumstances of the case; or
-- (c) the action taken or provision made in relation to the subject matter of the requirement in the case of the ship or ships of that class is as effective as or more effective than actual compliance with the requirement.
+- Section 206: repealed, on 1 April 2021, by [section 38](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS358417) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
-1952 No 49 s 505; 1987 No 184 s 27
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM336926"></a>
 
@@ -11026,52 +11127,89 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 - (d) prescribing those breaches of marine protection rules that constitute offences against this Act:
 - (e) prescribing those breaches of marine protection rules that constitute infringement offences against this Act:
 - (f) prescribing the penalty for each offence prescribed under paragraph (d) which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $5,000; or
-  - (ii) in the case of any other person, shall be a fine not exceeding $30,000:
+  - (i) in the case of an individual, shall be a fine not exceeding $10,000; or
+  - (ii) in the case of any other person, shall be a fine not exceeding $50,000:
 - (g) prescribing the infringement fee for each offence prescribed under paragraph (e) which,—
   - (i) in the case of an individual, shall be a fine not exceeding $2,000; or
   - (ii) in the case of any other person, shall be a fine not exceeding $12,000:
 - (h) prescribing offences for breaches of any regulations made under this section and, except where some other penalty is prescribed by this Act, prescribing the penalty for each such offence which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $5,000; or
-  - (ii) in the case of any other person, shall be a fine not exceeding $30,000:
+  - (i) in the case of an individual, shall be a fine not exceeding $10,000; or
+  - (ii) in the case of any other person, shall be a fine not exceeding $50,000:
 - (i) such other matters as are contemplated by or necessary for giving full effect to the provisions of [Parts 18 to 27](#DLM336953) and for their due administration.
 
 (2) Regulations made under subsection (1) may, in addition to any other penalty imposed under this section, where the offence is a continuing one, impose further fines not exceeding $1,000 for each day or part of a day on which the offence is continued.
 
 (3) Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, offshore installations, pipelines, marine protection products, or other property or with respect to the same class of person, ship, offshore installation, pipeline, marine protection product, or other property in different circumstances.
 
+<details><summary>Amendment history</summary>
+
+- Section 394(1)(f)(i): amended, on 1 April 2021, by [section 39(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)(f)(ii): amended, on 1 April 2021, by [section 39(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)(h)(i): amended, on 1 April 2021, by [section 39(3)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)(h)(ii): amended, on 1 April 2021, by [section 39(4)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
 ### General powers of Director in relation to protection of marine environment
 
 <a id="DLM338348"></a>
 
-#### 395 Exemptions
+#### 395 Director may grant exemptions from marine protection rules
 
-(1) The Director may, if he or she considers it appropriate, and upon such conditions as he or she considers appropriate, exempt any person, ship, marine protection product, offshore installation, pipeline, reception facility, or any real or personal property, from any specified requirement in any marine protection rule.
+(1) The Director may, if the Director thinks it appropriate,—
 
-(2) The Director shall not grant an exemption under subsection (1) unless he or she is satisfied in the circumstances of each case that—
+- (a) exempt 1 or more named or specified persons, ships, marine protection products, offshore installations, pipelines, reception facilities, items of real or personal property, or other things from 1 or more specified requirements in a marine protection rule; or
+- (b) exempt any class of person, ship, marine protection product, offshore installation, pipeline, reception facility, real or personal property, or other thing from 1 or more specified requirements in a marine protection rule.
 
-- (a) the granting of the exemption will not breach New Zealand’s obligations under any convention; and
-- (b) either—
-  - (i) the requirement has been substantially complied with and that further compliance is unnecessary; or
-  - (ii) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
-  - (iii) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
-  - (iv) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
-- (ba) the risk to safety will not be significantly increased by the granting of the exemption; and
-- (c) the granting of the exemption will not significantly increase the risk of harm,—
+(2) The Director must not grant an exemption unless satisfied that—
+
+- (a) granting the exemption will not breach New Zealand’s obligations under any convention; and
+- (b) one of the following applies:
+  - (i) the requirement has been substantially complied with and further compliance is unnecessary:
+  - (ii) the manner in which the requirement has been, or is sought to be, fulfilled is as effective as or more effective than actual compliance with the requirement:
+  - (iii) the requirement is clearly unreasonable or inappropriate in this particular case:
+  - (iv) events have occurred that make the requirement unnecessary or inappropriate in this particular case; and
+- (c) the risk to safety will not be significantly increased by granting the exemption; and
+- (d) the granting of the exemption will not significantly increase the risk of harm,—
   - (i) for a marine protection rule on ballast water, to the environment, human health, property, or resources; or
   - (ii) for any other marine protection rule, to the marine environment.
 
-(3) The number and nature of exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
+(3) The power under subsection (1) must not be used to provide an exemption from a requirement of a rule if the relevant rule specifically provides that no exemptions from the requirement may be granted.
 
-(4) Nothing in this section shall apply in any case where any marine protection rule specifically provides that no exemptions are to be granted.
+(4) This section does not limit or affect any other power of exemption conferred on any person under this Act or any other maritime Act.
 
-1990 No 98 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+(5) [Sections 40AA(5), (7), and (8)](#LMS482366) and [40AB](#LMS482367) apply with any necessary modifications to exemptions granted under subsection (1), but, to avoid doubt, the definition of class exemption in section 40AA(8) must be read as referring to a class exemption granted under subsection (1)(b).
+
+(6) An exemption granted under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* (and include the text of the exemption) |  |
+|  | • publish it on the Agency’s Internet site |  |
+|  | • comply with [section 40AA(7)](#LMS482366) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 395(2)(a): amended, on 23 October 2013, by [section 67(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698944) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 395(2)(ba): inserted, on 23 October 2013, by [section 67(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698944) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 395(2)(c): replaced, on 8 September 2017, by [section 86(11)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 395: replaced, on 1 April 2021, by [section 40](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290374) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482399"></a>
+
+#### 395A Appeal against decision on exemption under section 395(1)(a)
+
+A person in respect of whom any decision is taken to grant (or not to grant), to amend, or to revoke an exemption under [section 395(1)(a)](#DLM338348) may appeal against that decision to the District Court under [section 424](#DLM338389).
+
+<details><summary>Amendment history</summary>
+
+- Section 395A: inserted, on 1 April 2021, by [section 40](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290374) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -11770,7 +11908,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 #### 429A Membership of Authority
 
-(1) The Authority must have 5 members appointed under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+(1) The Authority must have at least 5, but no more than 7, members appointed under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
 (2) Members of the Authority are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
@@ -11790,6 +11928,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 <details><summary>Amendment history</summary>
 
 - Section 429A: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 429A(1): amended, on 1 April 2021, by [section 41](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290375) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -12089,7 +12228,8 @@ whether the direction has been given or the appointment has been made before the
 (4) Notwithstanding subsection (1), the Director shall not delegate—
 
 - (a) *\[Repealed\]*
-- (b) the power under [section 44](#DLM335710) or [section 273](#DLM337604) to revoke a maritime document or a marine protection document.
+- (b) the power under [section 44](#DLM335710) or [section 273](#DLM337604) to revoke a maritime document or a marine protection document:
+- (c) the power under [section 452B](#LMS482571) to make, amend, or revoke a transport instrument (as prohibited by subsection (2) of that section).
 
 (5) The provisions of [sections 73(4)](../2004/115-crown-entities-act-2004.md#DLM330308) and [74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the Crown Entities Act 2004 apply as if references to the board were references to the Director, with all necessary modifications.
 
@@ -12103,6 +12243,7 @@ whether the direction has been given or the appointment has been made before the
 
 - Section 443(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 443(4)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 443(4)(c): inserted, on 1 April 2021, by [section 42](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290376) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 443(5): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 443(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 443(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -12121,7 +12262,8 @@ whether the direction has been given or the appointment has been made before the
 - (b) the power under [section 46](#DLM335713) or [section 274](#DLM337605) to suspend or revoke maritime documents or marine protection documents; or
 - (c) the power under [section 52](#DLM335730) to suspend seafarers; or
 - (d) the power under [section 55](#DLM335734) or [section 197](#DLM336782) or [section 397](#DLM338350) to detain ships or maritime products or marine protection products; or
-- (e) the power under [section 423](#DLM338386) to issue infringement notices.
+- (e) the power under [section 423](#DLM338386) to issue infringement notices; or
+- (f) the power under [section 452B](#LMS482571) to make, amend, or revoke a transport instrument (as prohibited by subsection (2) of that section).
 
 (3) Every delegation under this section shall be in writing.
 
@@ -12149,6 +12291,7 @@ whether the direction has been given or the appointment has been made before the
 
 - Section 444 heading: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 444(2)(f): inserted, on 1 April 2021, by [section 43](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290377) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 444(5): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(6): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(9): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -12331,7 +12474,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 (4) A rule made under this Act may—
 
 - (a) require or provide for a matter to be determined, undertaken, or approved by the Authority, the Director, or any other person; and
-- (b) empower the Agency, the Director, or any other person to impose requirements or conditions as to the performance of an activity or activities.
+- (b) empower the Authority, the Director, or any other person to impose requirements or conditions as to the performance of an activity or activities.
 
 (5) No breach of any rule made under this Act shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act or is expressly specified by this Act to be an offence against this Act.
 
@@ -12354,6 +12497,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - Section 451(2): replaced, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(2A): inserted, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(4): replaced, on 23 October 2013, by [section 81(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(4)(b): amended, on 1 April 2021, by [section 44](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290378) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 451(5): amended, on 9 June 1999, by [section 36(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5A): repealed, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 451(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
@@ -12413,6 +12557,114 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - Section 452(1)(c)(iii): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 452(5): amended, on 16 December 2017, by [section 38](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028330) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 452(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
+
+### Transport instruments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2021, by [section 45](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290385) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482557"></a>
+
+#### 452A Regulations or rules may provide for transport instruments
+
+(1) A regulation or rule made under a maritime Act may provide for any matter that could be included in that regulation or rule to be dealt with in a transport instrument.
+
+(2) A regulation or rule providing under subsection (1) for a matter to be dealt with in a transport instrument may be made only if,—
+
+- (a) in the case of a regulation or rule to be made by the Governor-General, the Minister recommends it after being satisfied that the subject matter is appropriate to be in a transport instrument rather than in the regulation or rule itself; or
+- (b) in the case of a rule to be made by the Minister, the Minister is satisfied that the subject matter is appropriate to be in a transport instrument rather than in the rule itself; or
+- (c) in the case of a rule to be made by the Director, the Director is satisfied that the subject matter is appropriate to be in a transport instrument rather than in the rule itself.
+
+(3) A regulation or rule that provides for a transport instrument must specify which of the persons listed in [section 452B(3)](#LMS482571) may make the instrument.
+
+(4) A regulation or rule that provides for a transport instrument may—
+
+- (a) provide for a particular transport instrument as amended or replaced from time to time:
+- (b) provide for any transport instrument that may be made for the purposes of that regulation or rule (even if the instrument has not been made at the time the regulation or rule is made):
+- (c) provide for any requirements in relation to the instrument or its creation.
+
+(5) A transport instrument provided for in a regulation or rule is part of that regulation or rule.
+
+(6) To avoid doubt,—
+
+- (a) a transport instrument has effect only to the extent that a regulation or rule made under a maritime Act refers to it; and
+- (b) a breach of a transport instrument is a breach of the regulation or rule that provides for the instrument.
+
+(7) If a regulation or rule provides for a transport instrument,—
+
+- (a) a transport instrument made under the regulation or rule is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulation or rule must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)(a)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 452A: inserted, on 1 April 2021, by [section 45](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290385) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482571"></a>
+
+#### 452B Specified person may make transport instruments
+
+(1) For the purposes of a maritime Act, a specified person may make a transport instrument.
+
+(2) A specified person must not delegate the power to make, amend, or revoke a transport instrument.
+
+(3) In this section and [section 452C](#LMS482572), **specified person** means 1 or more of the following:
+
+- (a) the Authority:
+- (b) the Director:
+- (c) the Secretary:
+- (d) the Crown entity appointed as the Designated Authority under [section 7](../2004/16-maritime-security-act-2004.md#DLM241698) of the Maritime Security Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 452B: inserted, on 1 April 2021, by [section 45](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290385) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482572"></a>
+
+#### 452C Procedures relating to transport instruments
+
+(1) The specified person must not make, amend, or revoke a transport instrument unless satisfied that all persons and organisations that the specified person thinks appropriate have been consulted, having regard to the subject matter of the proposed instrument, amendment, or revocation.
+
+(2) The specified person may approve an amendment to a transport instrument without complying with subsection (1) if satisfied that the amendment is to correct an error, for example, a grammatical or spelling error, or an error in numbering or cross-referencing.
+
+<details><summary>Amendment history</summary>
+
+- Section 452C: inserted, on 1 April 2021, by [section 45](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290385) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482573"></a>
+
+#### 452D Incorporation of material in transport instruments
+
+(1) [Section 452](#DLM338874) (which provides for the incorporation of material by reference) applies to transport instruments as if—
+
+- (a) transport instruments were rules; and
+- (b) references in that section to the person making the rule were references to the person making the transport instrument.
+
+(2) To avoid doubt, any material incorporated by reference in a transport instrument is to be treated for all purposes as part of the regulation or rule that provides for the instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 452D: inserted, on 1 April 2021, by [section 45](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290385) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -13079,6 +13331,136 @@ Every reference in any enactment or document to the Maritime Transport (Fund Con
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 1 January 2020, by [section 7](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212434) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
+
+</details>
+
+<a id="LMS482633"></a>
+
+## Part 3 Provisions relating to Regulatory Systems (Transport) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482627"></a>
+
+### Subpart 1 Pre-existing exemptions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482625"></a>
+
+#### 6 Interpretation
+
+In this subpart, **amendment Act** means the [Regulatory Systems (Transport) Amendment Act 2021](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290305).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482626"></a>
+
+#### 7 Pre-existing exemptions from regulations made under sections 47 and 395
+
+(1) Any exemption granted under [section 47](#DLM335714) before [section 34](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424127) of the amendment Act comes into force continues to have effect as if that section had not come into force.
+
+(2) Any exemption granted under [section 395](#DLM338348) before [section 40](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290374) of the amendment Act comes into force continues to have effect as if that section had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482632"></a>
+
+### Subpart 2 Provisions relating to Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482628"></a>
+
+#### 8 Application of subpart
+
+This subpart applies until the main commencement date (as defined in [clause 2](../2019/58-legislation-act-2019.md#DLM7298528) of Schedule 1 of the Legislation Act 2019).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482629"></a>
+
+#### 9 Bylaws for Crown harbours and facilities
+
+If a responsible Minister makes bylaws under [section 33W](#DLM5691746), the bylaws must be—
+
+- (a) notified in the *Gazette*; and
+- (b) published on an Internet site maintained by or on behalf of,—
+  - (i) if they are made by the Minister of Conservation, the Department of Conservation; or
+  - (ii) if they are made by the Minister of Defence, the New Zealand Defence Force; or
+  - (iii) if they are made by the Minister of Local Government, the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482630"></a>
+
+#### 10 Exemptions granted under section 40AA or 395
+
+**Class exemptions**
+
+(1) An exemption granted under [section 40AA(1)(b)](#LMS482366) or [395(1)(b)](#DLM338348) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(2) As soon as practicable after granting a class exemption, the Director must—
+
+- (a) notify the exemption in the *Gazette* (and include the text of the exemption); and
+- (b) publish the exemption on the Authority’s Internet site.
+
+(3) The reference in [section 40AB(3)](#LMS482367) to the date on which the exemption is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) is to be read as a reference to the date on which the exemption is notified under subclause (2)(a).
+
+**Other exemptions**
+
+(4) An exemption granted under [section 40AA(1)(a)](#LMS482366) or [395(1)(a)](#DLM338348) is not a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS482631"></a>
+
+#### 11 Transport instruments
+
+(1) A transport instrument is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(2) A specified person who makes, amends, or revokes a transport instrument must, as soon as practicable after doing so,—
+
+- (a) notify the instrument, amendment, or revocation in the *Gazette* (but need not incorporate the text of the instrument, amendment, or revocation); and
+- (b) ensure that a copy of the instrument, amendment, or revocation is—
+  - (i) published on the Authority’s Internet site; and
+  - (ii) available for purchase in hard copy at a reasonable charge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -15658,6 +16040,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 3](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290387)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
