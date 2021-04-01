@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 February 2021
+**Version as at:** 1 April 2021
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -188,6 +188,26 @@ Title
 #### 3 Act to bind the Crown
 
 This Act shall bind the Crown.
+
+<a id="LMS482102"></a>
+
+#### 3A Act is land transport Act
+
+(1) This Act is a land transport Act under [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+(2) This has the effect that—
+
+- (a) transport instruments may be made for the purposes of this Act under [section 168G](../1998/110-land-transport-act-1998.md#LMS481883) of that Act; and
+- (b) enforceable undertakings may be given for the purposes of this Act in accordance with [section 112A](../1998/110-land-transport-act-1998.md#LMS411520) of that Act; and
+- (c) a land transport record may be required to be created for the purposes of this Act in accordance with [section 200B](../1998/110-land-transport-act-1998.md#LMS411536) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a land transport Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 1 April 2021, by [section 56(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290401) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM174432"></a>
 
@@ -3410,6 +3430,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 56](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290401)
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [sections 88–93](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309)
 
