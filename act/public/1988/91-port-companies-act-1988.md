@@ -9,9 +9,9 @@ assent: "1988-04-29"
 
 # Port Companies Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 April 2021
 
 **Assent:** 29 April 1988
 
@@ -143,6 +143,22 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 #### 3 Act to bind Crown
 
 This Act shall bind the Crown.
+
+<a id="LMS482688"></a>
+
+#### 3A Act is maritime Act
+
+(1) This Act is a maritime Act under [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+
+(2) This has the effect that transport instruments may be made for the purposes of this Act under [section 452B](../1994/104-maritime-transport-act-1994.md#LMS482571) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a maritime Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 1 April 2021, by [section 58(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290403) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM132136"></a>
 
@@ -1074,6 +1090,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 58](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290403)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
