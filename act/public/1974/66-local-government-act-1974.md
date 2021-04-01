@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 February 2021
+**Version as at:** 1 April 2021
 
 **Assent:** 8 November 1974
 
@@ -10885,9 +10885,9 @@ provided that where no building or land appurtenant thereto fronts upon any road
 
 (1) The council may, in such manner as it thinks fit, form or upgrade footpaths on one side or both sides of any road, and may construct those footpaths of such dimensions and of such materials and in such manner as it thinks fit, and may impose a charge not exceeding half the cost of those works upon the owners of lands and buildings fronting the road. The amount so imposed shall be payable to the council and until paid shall be in every case a charge on the land.
 
-(2) In forming or reforming any road or part thereof (not being a road in a rural area), the council shall ensure that reasonable and adequate provision is made for the kerb and channel of any footpath or part thereof to be formed or reformed so as to permit safe and easy passage from kerb to kerb of any mechanical conveyance normally and lawfully used by a disabled person:
+(2) In forming or reforming any road or part thereof (not being a road in a rural area), the council shall ensure that reasonable and adequate provision is made for the kerb and channel of any footpath or part thereof to be formed or reformed so as to permit safe and easy passage from kerb to kerb of any mechanical conveyance normally and lawfully used by a disabled person.
 
-provided that the New Zealand Transport Agency may at any time exempt in whole or in part the forming or reforming of any road or part thereof from any requirements of this subsection, if, having regard to all the circumstances, the New Zealand Transport Agency considers that it is reasonable to grant the exemption.
+(3) However, the Director of Land Transport (appointed under [section 104A](../2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003) may exempt or partially exempt any road or part of a road from the requirement in subsection (2) if the Director considers it is reasonable to do so in the circumstances.
 
 1954 No 76 s 178; 1956 No 64 s 198(1), (3); 1972 No 132 s 3; 1975 No 122 [s 24](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437096)
 
@@ -10896,8 +10896,8 @@ provided that the New Zealand Transport Agency may at any time exempt in whole o
 - Section 331: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 331(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 331(1): amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 331(2) proviso: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 331(2) proviso: amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 331(2) proviso: repealed, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 331(3): inserted, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -23645,6 +23645,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 97](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297)
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
+
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [sections 42](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246173), [43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 3](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49049)
@@ -23698,8 +23700,6 @@ Public Records Act 2005 (2005 No 40): [section 66(b)](../2005/40-public-records-
 Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md#DLM343101)
 
 Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
-
-Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
 
 Building Act 2004 (2004 No 72): [sections 414](../2004/72-building-act-2004.md#DLM309090), [415(1)](../2004/72-building-act-2004.md#DLM309091)
 
