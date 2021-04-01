@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 April 2021
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -29,7 +29,7 @@ This Act is administered by Oranga Tamariki—Ministry for Children.
 
 <details><summary>Amendment history</summary>
 
-- Act name: replaced, on 14 July 2017, by [section 5](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287302) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31)
+- Act name: replaced, on 14 July 2017, by [section 5](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287302) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1500,7 +1500,7 @@ Where, pursuant to this Part, a care and protection co-ordinator is authorised o
 - (h) any barrister or solicitor or lay advocate representing the child or young person:
 - (i) any person whose attendance at that conference is in accordance with the wishes of the family, whanau, or family group of the child or young person as expressed under [section 21](#DLM149479).
 
-(2) No person to whom paragraph (c) or paragraph (d) or paragraph (e) or paragraph (f) or paragraph (h) of subsection (1) applies is entitled to be present at any family group conference during any discussions or deliberations held among the members of the family, whanau, or family group of the child or young person in respect of whom the conference is held, unless those members request any such person to be present.
+(2) No person to whom subsection (1)(c), (d), (e), (f), or (h) applies is entitled to be present at any family group conference during any discussions or deliberations held among the members of the family, whanau, or family group of the child or young person in respect of whom the conference is held, unless those members request any such person to be present.
 
 (3) If a family group conference is reconvened to review a decision, recommendation, or plan, every person who, at the time of the reconvened conference, is a person to whom subsection (1) applies is entitled to attend the conference.
 
@@ -2093,7 +2093,7 @@ the person who placed the child or young person in that custody shall, as soon a
   - (i) the child or young person does not wish to be returned to a parent or guardian or other person having the care of the child or young person; or
   - (ii) no parent or guardian or other such person is willing or able to have custody of the child or young person,—
 
-place the child or young person in the custody of the the chief executive (acting through the chief executive’s delegate) by delivering the child or young person to a social worker.
+place the child or young person in the custody of the chief executive by delivering the child or young person to the chief executive (acting through the chief executive’s delegate).
 
 (2) Placement of a child or young person in the custody of the chief executive shall be sufficient authority for the detention of the child or young person by the delegate or in a residence under this Act until—
 
@@ -8381,7 +8381,7 @@ Every family group conference convened under this Part must, in complying with [
 
 (1) Subject to [section 259(2)](#DLM153400), a family group conference convened under this Part may make such decisions and recommendations and formulate such plans as it considers necessary or desirable in relation to the child or young person in respect of whom the conference was convened.
 
-(2) Except as provided in [section 258(a)(ii)](#DLM152998), in making such decisions and recommendations and formulating such plans, the conference shall have regard to the principles set out in [section 208](#DLM152193).
+(2) Except as provided in [section 258(1)(a)(ii)](#DLM152998), in making such decisions and recommendations and formulating such plans, the conference shall have regard to the principles set out in [section 208](#DLM152193).
 
 (3) Without limiting the generality of subsection (1), a family group conference may—
 
@@ -9646,7 +9646,7 @@ then the Youth Court may make such order (being an order of any of the kinds ref
 Where—
 
 - (a) a charge against a young person is proved before the Youth Court; and
-- (b) the offence is such that, if the offender were convicted in the District Court, the New Zealand Transport Agency would be obliged under [section 88](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 to record demerit points in respect of the offender,—
+- (b) the offence is such that, if the offender were convicted in the District Court, the Director of Land Transport would be obliged under [section 88](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 to record demerit points in respect of the offender,—
 
 the young person is, unless the charge is discharged under [section 282](#DLM153435), deemed, for the purposes of [sections 88 to 91](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 and of any regulations made under [section 167(1)(g)](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.
 
@@ -9655,8 +9655,8 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 - Section 294: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 294: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 294(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 294(b): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 294(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 294(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -15739,6 +15739,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
+
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
@@ -15818,8 +15820,6 @@ Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2
 [Children, Young Persons, and Their Families Amendment Act 2008](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301902) (2008 No 76)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Children, Young Persons, and Their Families Amendment Act 2007](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120) (2007 No 46)
 
