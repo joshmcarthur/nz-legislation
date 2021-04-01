@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Land Transport (Alcohol Interlock) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/202/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/202/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 April 2021
 
 Jerry Mateparae, Governor-General
 
@@ -100,15 +100,17 @@ These regulations come into force on 10 September 2012.
 
 <a id="DLM4629320"></a>
 
-#### 5 Circumstances in which Agency may authorise removal of alcohol interlock devices
+#### 5 Circumstances in which Director of Land Transport may authorise removal of alcohol interlock devices
 
 (1) In this regulation,—
+
+**Director** means the Director of Land Transport appointed under [section 104A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
 
 **driver** means a person to whom an alcohol interlock licence has been issued
 
 **vehicle** means a vehicle that a driver drives in which a device is installed.
 
-(2) The Agency may authorise the removal of a device from a vehicle if the Agency is satisfied that—
+(2) The Director may authorise the removal of a device from a vehicle if the Director is satisfied that—
 
 - (a) the vehicle—
   - (i) has been written off; or
@@ -130,6 +132,9 @@ These regulations come into force on 10 September 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 5(1) **Director**: inserted, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 5(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 5(2)(b)(x): inserted, on 1 July 2018, by [section 110(4)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
@@ -175,5 +180,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(4)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
