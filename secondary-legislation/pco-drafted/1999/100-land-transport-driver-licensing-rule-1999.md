@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2020
+**Version as at:** 1 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -48,7 +48,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 - (a) a diplomatic representative at a high commission, embassy, or consulate; or
 - (b) the overseas issuing authority; or
-- (c) a translation service acceptable to the Agency
+- (c) a translation service acceptable to the Director
 
 **Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
@@ -103,9 +103,9 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **approved motorcycle** means the make and model of any motorcycle that—
 
-- (a) has an engine capacity of 250 cc or less, unless the Agency has prohibited the use of that make and model of motorcycle by notice published on the Agency's Internet site; or
-- (b) has an engine capacity of more than 250 cc but not more than 660 cc and a power-to-weight ratio of not more than 150 kilowatts per tonne and is approved for use by the Agency by notice published on the Agency's Internet site; or
-- (c) is powered by motive power wholly derived from an external source of electricity and is approved for use by the Agency by notice published on the Agency’s Internet site
+- (a) has an engine capacity of 250 cc or less, unless the Director has prohibited the use of that make and model of motorcycle by notice published on the Agency's Internet site; or
+- (b) has an engine capacity of more than 250 cc but not more than 660 cc and a power-to-weight ratio of not more than 150 kilowatts per tonne and is approved for use by the Director by notice published on the Agency's Internet site; or
+- (c) is powered by motive power wholly derived from an external source of electricity and is approved for use by the Director by notice published on the Agency’s Internet site
 
 **articulated bus** means a bus consisting of 2 or more rigid sections that—
 
@@ -137,6 +137,8 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - (b) a relative of the licence holder (other than a child to whom paragraph (a) applies or the spouse or partner of the licence holder) by blood, marriage, civil union, or adoption who ordinarily resides with the licence holder, and who receives a social security benefit under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102); or
 - (c) any other person not covered by paragraphs (a) or (b) for whom the licence holder is the primary caregiver
 
+**Director** means the Director of Land Transport appointed under [section 104A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
+
 **driver identification card** means a card issued under the regulations or the rules made under the Act
 
 **endorsement** means an endorsement specified in [Schedule 4](#DLM282250)
@@ -166,7 +168,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **learner licence** means a learner driver licence issued under [Part 4](#DLM281340)
 
-**licensing agent** means the Agency or a person to whom the Agency has delegated functions and powers under [section 73(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 in relation to the issuing, renewal, and replacement of driver licences
+**licensing agent** means the Director or a person to whom the Director has delegated functions and powers under [section 73(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 in relation to the issuing, renewal, and replacement of driver licences
 
 **light trailer** means a trailer whose gross laden weight does not exceed 3 500 kg
 
@@ -196,7 +198,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 **motorcycle**—
 
 - (a) means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
-- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
+- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Director; but
 - (c) does not include a moped
 
 **national register of driver licences** means the register maintained by the Authority under [section 199](../../../act/public/1998/110-land-transport-act-1998.md#DLM435603) of the Act
@@ -286,7 +288,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
   - (i) the towing or carrying is not carried out directly or indirectly for reward; and
   - (ii) the towing or carrying vehicle is not designed or adapted for the purpose of towing or carrying motor vehicles; or
 - (c) the towing or carrying of a vehicle by a person who owns the vehicle; or
-- (d) any service where the Agency has, in writing, notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
+- (d) any service where the Director has, in writing, notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
 - (e) any service specified as an exempt service in the Act or in the regulations or rules made under the Act
 
 **vehicle recovery service vehicle** means a vehicle used in a vehicle recovery service for towing or carrying on a road any motor vehicle; but does not include a vehicle that is not designed or adapted for the purpose of towing or carrying motor vehicles.
@@ -298,6 +300,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 <details><summary>Amendment history</summary>
 
 - Clause 2(1) **accurate English translation**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 2(1) **accurate English translation** paragraph (c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **agricultural motor vehicle**: inserted, on 1 June 2013, by [clause 6(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
 - Clause 2(1) **agricultural purpose**: inserted, on 1 June 2013, by [clause 6(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
@@ -306,7 +309,10 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **all-terrain vehicle**: amended, on 1 June 2013, by [clause 6(2)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
 - Clause 2(1) **ambulance**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **approved motorcycle**: inserted, on 1 October 2012, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 2(1) **approved motorcycle** paragraph (a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 2(1) **approved motorcycle** paragraph (b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **approved motorcycle** paragraph (c): inserted, on 1 June 2019, by [clause 6(1)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
+- Clause 2(1) **approved motorcycle** paragraph (c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **Authority**: substituted, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Clause 2(1) **Authority**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **combination vehicle**: amended, on 4 October 1999, by [clause 2(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
@@ -318,13 +324,13 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **dependant** paragraph (a)(iv): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Clause 2(1) **dependant** paragraph (b): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Clause 2(1) **dependant** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Clause 2(1) **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 2(1) **Director**: inserted, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **driver identification card**: substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **guardian**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **highest class**: amended, on 1 June 2006, by [clause 3(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **large passenger service vehicle**: replaced, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Clause 2(1) **licensing agent**: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **licensing agent**: amended, on 1 October 2011, by [clause 6(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 2(1) **licensing agent**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **light trailer**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **medical practitioner**: revoked, on 1 June 2019, by [clause 6(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 2(1) **mobility device**: inserted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -337,6 +343,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **motor vehicle** paragraph (c)(vii): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **motor vehicle** paragraph (c)(viii): added, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motorcycle**: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 2(1) **motorcycle** paragraph (b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **occupational therapist**: revoked, on 1 June 2019, by [clause 6(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 2(1) **older driver test**: revoked, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 2(1) **on-road safety test**: inserted, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
@@ -360,7 +367,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **trade vehicle** paragraph (b)(vi): added, on 1 June 2006, by [clause 3(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **tradesperson's vehicle**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **vehicle** paragraph (c)(iv): revoked, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Clause 2(1) **vehicle recovery service** paragraph (d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 2(1) **vehicle recovery service** paragraph (d): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **vehicle recovery service** paragraph (e): substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(3): added, on 1 October 2011, by [clause 6(4)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -385,7 +392,7 @@ The statement of the extent of the consultation that has been carried out in rel
 (1) The provisions of this rule set out in subclause (2) do not apply to a member of the New Zealand Defence Force who applies to be issued with a driver licence if that person—
 
 - (a) is required to drive motor vehicles covered by that class of licence as part of that person's military duties; and
-- (b) has successfully completed a course provided by the New Zealand Defence Force for that purpose and which is approved by the Agency; and
+- (b) has successfully completed a course provided by the New Zealand Defence Force for that purpose and which is approved by the Director; and
 - (c) includes, with the person's application, a letter from the person's commanding officer detailing compliance with paragraphs (a) and (b).
 
 (2) The provisions referred to in subclause (1) are—
@@ -403,7 +410,7 @@ The statement of the extent of the consultation that has been carried out in rel
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 5(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 5(2)(aa): inserted, on 1 June 2006, by [clause 6](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375691) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 5(3): amended, on 16 June 2008, by [clause 6(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317909) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 5(4): amended, on 16 June 2008, by [clause 6(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317909) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
@@ -470,13 +477,15 @@ The types of endorsements that may be issued are set out in [Schedule 4](#DLM282
 
 (1) An application to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card must be lodged with a licensing agent.
 
-(2) An application under [clause 86(2)](#DLM281961) must be made to the Agency.
+(2) An application under [clause 86(2)](#DLM281961) must be made to the Director.
 
-(3) If the Agency provides a system for the lodging online of an application, the application may be lodged in that manner.
+(3) If the Director provides a system for the lodging online of an application, the application may be lodged in that manner.
 
 <details><summary>Amendment history</summary>
 
 - Clause 9: replaced, on 1 December 2014, by [clause 7](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216912) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 9(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 9(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -521,14 +530,14 @@ A person who applies to obtain, renew, replace, or reinstate a driver licence, a
 - (b) a current and valid New Zealand passport; or
 - (c) an original and current document specified in [Part 1](#DLM6358120) of Schedule 9 and an original and current document specified in [Part 2](#DLM6358122) of Schedule 9.
 
-(4) Despite subclauses (2) and (3), the Agency may accept the following documents for up to 2 years after their expiry date:
+(4) Despite subclauses (2) and (3), the Director may accept the following documents for up to 2 years after their expiry date:
 
 - (a) a New Zealand passport, if accompanied by an original and current document specified in [Part 2](#DLM6358122) of Schedule 9:
 - (b) a New Zealand photographic driver licence:
 - (c) a passport issued by or on behalf of the government of a country other than New Zealand:
 - (d) a firearms licence issued under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) that contains a photograph.
 
-(5) If an applicant provides a document from [Part 1](#DLM6358120) or [2](#DLM6358122) of Schedule 9 that does not contain a photographic image of the applicant, the applicant must also provide the Agency with—
+(5) If an applicant provides a document from [Part 1](#DLM6358120) or [2](#DLM6358122) of Schedule 9 that does not contain a photographic image of the applicant, the applicant must also provide the Director with—
 
 - (a) a photographic image of the applicant that has been taken within the previous 6 months, and that complies with the requirements of [clause 12(4) and (5)](#DLM281337); and
 - (b) a verification statement in relation to that photographic image that has been signed by an identity referee.
@@ -540,10 +549,10 @@ A person who applies to obtain, renew, replace, or reinstate a driver licence, a
 
 (7) Despite anything in subclauses (2) to (6),—
 
-- (a) if the Agency considers that the information contained in driver licences, passports, or other documents issued by or on behalf of the government of a country other than New Zealand may not be reliable, the Agency may issue a direction to all licensing agents prohibiting the acceptance of all or any specified class of documents issued by or on behalf of the government of that country as evidence of the identity of the applicant; and
+- (a) if the Director considers that the information contained in driver licences, passports, or other documents issued by or on behalf of the government of a country other than New Zealand may not be reliable, the Director may issue a direction to all licensing agents prohibiting the acceptance of all or any specified class of documents issued by or on behalf of the government of that country as evidence of the identity of the applicant; and
 - (b) no document to which a direction under paragraph (a) applies may be accepted by a licensing agent as evidence of the identity of the applicant while that direction remains in force.
 
-(8) The Agency may accept any document in substitution for a document of a kind specified in [Schedule 9](#DLM6358119) if the Agency is satisfied that—
+(8) The Director may accept any document in substitution for a document of a kind specified in [Schedule 9](#DLM6358119) if the Director is satisfied that—
 
 - (a) the applicant is unable to provide the document of the kind specified in [Schedule 9](#DLM6358119); and
 - (b) the alternative document is of equivalent authenticity and effect.
@@ -560,6 +569,10 @@ A person who applies to obtain, renew, replace, or reinstate a driver licence, a
 <details><summary>Amendment history</summary>
 
 - Clause 11: replaced, on 1 December 2014, by [clause 7](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216912) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 11(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11(7)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11(8): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -590,22 +603,27 @@ If an application is lodged online, the applicant must, instead of complying wit
 (3) The applicant must,—
 
 - (a) if applying in person, allow the licensing agent to take a photographic image of the applicant; or
-- (b) if applying online, provide a photographic image of the applicant that complies with the specified requirements of the Agency in relation to electronic format, file size, and any other matter.
+- (b) if applying online, provide a photographic image of the applicant that complies with the specified requirements of the Director in relation to electronic format, file size, and any other matter.
 
 (4) In the photographic image, the applicant must not be wearing sunglasses, a hat, any head coverings, or anything else that obscures the applicant's face or prevents the photographic image from being a good likeness of the applicant.
 
-(5) Despite subclause (4), the Agency may permit an applicant to wear an item on or near the applicant's face if—
+(5) Despite subclause (4), the Director may permit an applicant to wear an item on or near the applicant's face if—
 
-- (a) the Agency is satisfied that the applicant is required to wear the item for religious or medical reasons; and
-- (b) the applicant provides the Agency with a signed statement to that effect; and
+- (a) the Director is satisfied that the applicant is required to wear the item for religious or medical reasons; and
+- (b) the applicant provides the Director with a signed statement to that effect; and
 - (c) the applicant's facial features from the bottom of the chin to the top of the forehead and both edges of the face are clearly shown; and
-- (d) the Agency is satisfied that the item does not prevent the photographic image from being a good likeness of the applicant.
+- (d) the Director is satisfied that the item does not prevent the photographic image from being a good likeness of the applicant.
 
 (6) An applicant for the renewal of a driver licence who is 80 years of age or over is required to comply with subclause (3) only if renewing a licence at 86 years of age or any birthday that is 10 years or a multiple of 10 years after the person's 86th birthday.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12: replaced, on 1 December 2014, by [clause 7](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216912) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 12(3)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 12(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 12(5)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 12(5)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 12(5)(d): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -839,13 +857,14 @@ In this Part,—
 
 **application** means an application to take part in the accelerated licensing process under this Part
 
-**approved employer** means a transport service operator approved by the Agency under [clause 19D](#DLM4786448)
+**approved employer** means a transport service operator approved by the Director under [clause 19D](#DLM4786448)
 
 **hours of darkness** has the same meaning as in [clause 1.6](../2004/427-land-transport-road-user-rule-2004.md#DLM302197) of the Land Transport (Road User) Rule 2004.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19A: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19A **approved employer**: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -853,23 +872,26 @@ In this Part,—
 
 #### 19B Accelerated licensing process: who may apply
 
-(1) A person may apply to the Agency under this Part to take part as a driver in the accelerated licensing process to obtain a Class 4 licence or a Class 5 licence (as the case may be), if the person—
+(1) A person may apply to the Director under this Part to take part as a driver in the accelerated licensing process to obtain a Class 4 licence or a Class 5 licence (as the case may be), if the person—
 
 - (a) holds, and has held a Class 1 licence for—
   - (i) at least 2 years, if under 25 years of age; or
   - (ii) at least 12 months, if 25 years of age or over; and
 - (b) holds a Class 2 licence.
 
-(2) A transport service operator may apply to the Agency under this Part to take part as an approved employer in the accelerated licensing process if the operator has—
+(2) A transport service operator may apply to the Director under this Part to take part as an approved employer in the accelerated licensing process if the operator has—
 
 - (a) an operator safety rating of 4 stars or more as specified in clause 2.1(2) of Land Transport Rule: Operator Safety Rating 2008, if a rating has been assigned; and
 - (b) a reporting and control system that is—
-  - (i) approved by the Agency in writing; and
+  - (i) approved by the Director in writing; and
   - (ii) designed to provide appropriate supervision of a driver participating in the accelerated licensing process.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19B: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19B(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19B(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19B(2)(b)(i): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -877,7 +899,7 @@ In this Part,—
 
 #### 19C Form of application
 
-(1) An application to take part in the accelerated licensing process must be made on an application form approved by the Agency.
+(1) An application to take part in the accelerated licensing process must be made on an application form approved by the Director.
 
 (2) The application must include the following information:
 
@@ -887,11 +909,13 @@ In this Part,—
 - (d) the licence class to which the application relates:
 - (e) details of any traffic offences committed by the applicant.
 
-(3) If the application is to take part as a driver, the applicant must produce to the Agency a medical certificate in accordance with [clause 44](#DLM281522).
+(3) If the application is to take part as a driver, the applicant must produce to the Director a medical certificate in accordance with [clause 44](#DLM281522).
 
 <details><summary>Amendment history</summary>
 
 - Clause 19C: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19C(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19C(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -899,7 +923,7 @@ In this Part,—
 
 #### 19D Approval to take part in accelerated licensing process
 
-The Agency may approve an application to take part in the accelerated licensing process as a driver or an employer if the Agency considers that the applicant is—
+The Director may approve an application to take part in the accelerated licensing process as a driver or an employer if the Director considers that the applicant is—
 
 - (a) a suitable candidate for the process; and
 - (b) likely to comply with the requirements of this Part.
@@ -907,6 +931,7 @@ The Agency may approve an application to take part in the accelerated licensing 
 <details><summary>Amendment history</summary>
 
 - Clause 19D: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19D: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -914,15 +939,17 @@ The Agency may approve an application to take part in the accelerated licensing 
 
 #### 19E Revocation of approval
 
-The Agency may revoke an approval of a driver or an employer under [clause 19D](#DLM4786448) if—
+The Director may revoke an approval of a driver or an employer under [clause 19D](#DLM4786448) if—
 
 - (a) the driver does not comply with any of the conditions specified in [clause 19H(3)](#DLM4786454) or [19K(3)](#DLM4786458); or
 - (b) the employer is assigned an operator safety rating of 1, 2, or 3 stars under clause 2.1(2) of Land Transport Rule: Operator Safety Rating 2008, if a rating has been assigned; or
-- (c) the Agency considers that the employer's reporting and control system does not provide appropriate supervision of the driver.
+- (c) the Director considers that the employer's reporting and control system does not provide appropriate supervision of the driver.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19E: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19E: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19E(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -938,18 +965,20 @@ The Agency may revoke an approval of a driver or an employer under [clause 19D](
 
 #### 19F Notice of approval to commence stage 1
 
-(1) On approving an application under [clause 19D](#DLM4786448), the Agency must provide the driver with a written notice of approval to commence stage 1.
+(1) On approving an application under [clause 19D](#DLM4786448), the Director must provide the driver with a written notice of approval to commence stage 1.
 
 (2) The notice of approval must state—
 
 - (a) the applicant's name and driver licence number; and
 - (b) whether the approval is in respect of a Class 4 or Class 5 licence.
 
-(3) The Agency must specify an expiry date on the notice of approval after which date the approval is no longer valid for the purpose of commencing stage 1.
+(3) The Director must specify an expiry date on the notice of approval after which date the approval is no longer valid for the purpose of commencing stage 1.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19F: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19F(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19F(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -957,11 +986,12 @@ The Agency may revoke an approval of a driver or an employer under [clause 19D](
 
 #### 19G Stage 1: preliminary assessment
 
-A driver whose application has been approved by the Agency must successfully complete a preliminary assessment to determine the driver's suitability to drive a vehicle for which either a Class 4 or Class 5 licence is required in accordance with the conditions set out in [clause 19H(3)](#DLM4786454).
+A driver whose application has been approved by the Director must successfully complete a preliminary assessment to determine the driver's suitability to drive a vehicle for which either a Class 4 or Class 5 licence is required in accordance with the conditions set out in [clause 19H(3)](#DLM4786454).
 
 <details><summary>Amendment history</summary>
 
 - Clause 19G: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19G: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -977,7 +1007,7 @@ A driver whose application has been approved by the Agency must successfully com
 
 #### 19H Stage 2: supervised driving with conditions
 
-(1) A driver who has successfully completed the stage 1 assessment under [clause 19G](#DLM4786452) may be issued with a written notice of approval by the Agency to drive a motor vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
+(1) A driver who has successfully completed the stage 1 assessment under [clause 19G](#DLM4786452) may be issued with a written notice of approval by the Director to drive a motor vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
 
 (2) The notice of approval must state the conditions with which the driver must comply.
 
@@ -987,13 +1017,13 @@ A driver whose application has been approved by the Agency must successfully com
 - (b) must produce the notice of approval for inspection without delay after being required to do so by an enforcement officer:
 - (c) may only be employed by the approved employer specified under [clause 19C(2)(c)](#DLM4786447) while driving a vehicle for which either a Class 4 or Class 5 licence is required:
 - (d) must maintain a logbook in a format specified in clause 8.1(6) of Land Transport Rule: Work Time and Logbooks 2007:
-- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Agency (including an alternative fatigue management scheme):
+- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Director (including an alternative fatigue management scheme):
 - (f) must not drive the vehicle for more than 8 hours in a cumulative work day:
 - (g) must not undertake any other work time duties, except those specified in the notice of approval:
 - (h) must not drive the vehicle during the hours of darkness:
 - (i) must not drive the vehicle unless accompanied by a supervisor.
 
-(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Agency has approved the change for the purposes of this Part.
+(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Director has approved the change for the purposes of this Part.
 
 (5) The driver must not drive a vehicle to which the approval relates unless accompanied by a supervisor who—
 
@@ -1001,11 +1031,15 @@ A driver whose application has been approved by the Agency must successfully com
 - (b) is in charge of the vehicle; and
 - (c) is seated next to the driver at all times.
 
-(6) The Agency must specify an expiry date on the notice of approval after which date the approval is no longer valid.
+(6) The Director must specify an expiry date on the notice of approval after which date the approval is no longer valid.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19H: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19H(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19H(3)(e): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19H(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19H(6): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1013,15 +1047,18 @@ A driver whose application has been approved by the Agency must successfully com
 
 #### 19I Application to undertake stage 2 assessment
 
-(1) A driver who has completed at least 60 hours of supervised driving in a vehicle for which a Class 4 or Class 5 licence is required may apply to the Agency to undertake a stage 2 assessment.
+(1) A driver who has completed at least 60 hours of supervised driving in a vehicle for which a Class 4 or Class 5 licence is required may apply to the Director to undertake a stage 2 assessment.
 
-(2) The application must be in a form approved by the Agency and be accompanied by a signed statement from the driver and the applicant's approved employer that the conditions set out in [clause 19H(3)](#DLM4786454) have been complied with.
+(2) The application must be in a form approved by the Director and be accompanied by a signed statement from the driver and the applicant's approved employer that the conditions set out in [clause 19H(3)](#DLM4786454) have been complied with.
 
-(3) The Agency may approve an application to take part in a stage 2 assessment if the Agency considers that the applicant is a suitable candidate for the process and has completed the requirements set out in [clause 19G](#DLM4786452).
+(3) The Director may approve an application to take part in a stage 2 assessment if the Director considers that the applicant is a suitable candidate for the process and has completed the requirements set out in [clause 19G](#DLM4786452).
 
 <details><summary>Amendment history</summary>
 
 - Clause 19I: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19I(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19I(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19I(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1053,7 +1090,7 @@ A driver whose application has been approved by the Agency must successfully com
 
 #### 19K Stage 3: unsupervised driving with conditions
 
-(1) A driver who has successfully completed the requirements of a course specified in [clause 93(j)](#DLM281990) may be issued with a written notice of approval by the Agency to drive a vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
+(1) A driver who has successfully completed the requirements of a course specified in [clause 93(j)](#DLM281990) may be issued with a written notice of approval by the Director to drive a vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
 
 (2) A notice of approval must state the conditions with which the driver must comply.
 
@@ -1063,18 +1100,22 @@ A driver whose application has been approved by the Agency must successfully com
 - (b) must produce the notice of approval for inspection without delay if required to do so by an enforcement officer:
 - (c) may only be employed by the approved employer specified under [clause 19C(2)(c)](#DLM4786447) while driving a vehicle for which either a Class 4 or Class 5 licence is required:
 - (d) must maintain a logbook in a format specified in clause 8.1(6) of Land Transport Rule: Work Time and Logbooks 2007:
-- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Agency (including an alternative fatigue management scheme):
+- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Director (including an alternative fatigue management scheme):
 - (f) may only drive for more than 8 hours in each cumulative work day when 140 hours or more of unsupervised driving of the vehicle have been completed:
 - (g) must not undertake any other work time duties, except those specified in the notice of approval:
 - (h) may only drive during the hours of darkness when 60 hours or more of unsupervised driving of the vehicle have been completed.
 
-(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Agency has approved the change for the purposes of this Part.
+(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Director has approved the change for the purposes of this Part.
 
-(5) The Agency must state an expiry date on the notice of approval after which date the approval is no longer valid.
+(5) The Director must state an expiry date on the notice of approval after which date the approval is no longer valid.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19K: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19K(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19K(3)(e): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19K(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19K(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1090,9 +1131,9 @@ A driver whose application has been approved by the Agency must successfully com
 
 #### 19L Application to undertake exit assessment
 
-(1) A driver who has completed at least 200 hours of unsupervised driving may apply to the Agency for an approval to undertake a course assessing the driver's driving skills specified in [clause 93(k)](#DLM281990).
+(1) A driver who has completed at least 200 hours of unsupervised driving may apply to the Director for an approval to undertake a course assessing the driver's driving skills specified in [clause 93(k)](#DLM281990).
 
-(2) The application must be in a form approved by the Agency and be accompanied by a signed statement from the driver and the driver's employer that the conditions specified in [clause 19K(3)](#DLM4786458) have been complied with.
+(2) The application must be in a form approved by the Director and be accompanied by a signed statement from the driver and the driver's employer that the conditions specified in [clause 19K(3)](#DLM4786458) have been complied with.
 
 (3) To avoid doubt, the hours of unsupervised driving accumulated for the purposes of an exit assessment are in addition to the hours of supervised driving specified in [clause 19I(1)](#DLM4786455).
 
@@ -1101,6 +1142,8 @@ A driver whose application has been approved by the Agency must successfully com
 <details><summary>Amendment history</summary>
 
 - Clause 19L: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19L(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19L(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1192,7 +1235,7 @@ A person who, for financial or commercial gain, provides instruction on a road i
 - (d) the person passes a full licence test under [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a driving instructor endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (g) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a driving instructor endorsement.
+- (g) the Director is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a driving instructor endorsement.
 
 (2) Despite subclause (1), a person who holds a driving instructor endorsement and who applies to add another class of vehicle to that endorsement is entitled to obtain a driving instructor endorsement for that class of vehicle if—
 
@@ -1208,7 +1251,7 @@ A person who, for financial or commercial gain, provides instruction on a road i
 - Clause 23(1)(d): substituted, on 1 June 2006, by [clause 11](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375696) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 23(1)(d): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 23(1)(f): amended, on 4 October 1999, by [clause 9(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293677) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 23(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 23(1)(g): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 23(2): added, on 4 October 1999, by [clause 9(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293677) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 23(2)(a): amended, on 1 October 2011, by [clause 17(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956722) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -1227,12 +1270,12 @@ A driving instructor endorsement, when followed by a licence class number, autho
 The holder of a driving instructor endorsement must—
 
 - (a) retain, for at least 12 months after the instruction is provided, records of the driving instruction provided by the person for financial or commercial gain; and
-- (b) comply with any requirement made in writing by the Agency to that person arising out of an audit of that person under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+- (b) comply with any requirement made in writing by the Director to that person arising out of an audit of that person under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 25(a): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Clause 25(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 25(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1301,7 +1344,7 @@ The holder of a driving instructor endorsement must—
 - (d) *\[Revoked\]*
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a passenger endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (g) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a passenger endorsement.
+- (g) the Director is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a passenger endorsement.
 
 (2) Despite subclause (1), a person need not comply with paragraph (d) of that subclause if,—
 
@@ -1315,7 +1358,7 @@ The holder of a driving instructor endorsement must—
 - Clause 27(1)(c): revoked, on 1 October 2017, by [clause 6](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420930) of the Land Transport (Driver Licensing) Amendment Rule 2017 (LI 2017/265).
 - Clause 27(1)(d): revoked, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 27(1)(f): amended, on 4 October 1999, by [clause 10(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 27(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 27(1)(g): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 27(2): added, on 4 October 1999, by [clause 10(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 
 </details>
@@ -1375,7 +1418,7 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 - (c) the person passes a certification test under [clause 54](#DLM281560); and
 - (d) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (e) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a testing officer endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (f) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a testing officer endorsement.
+- (f) the Director is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a testing officer endorsement.
 
 <details><summary>Amendment history</summary>
 
@@ -1384,7 +1427,7 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 - Clause 31(ba): inserted, on 1 June 2006, by [clause 14](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376103) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 31(ba): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 31(e): amended, on 4 October 1999, by [clause 11](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293679) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 31(f): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 31(f): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1395,11 +1438,11 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 The holder of a testing officer endorsement must—
 
 - (a) retain, for at least 12 months after the testing is provided, records of the driver testing undertaken by the person for hire or reward; and
-- (b) comply with any requirement made in writing by the Agency to that person arising out of an audit of that person under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+- (b) comply with any requirement made in writing by the Director to that person arising out of an audit of that person under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Clause 32(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 32(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1419,11 +1462,11 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 - (a) the person has made an application in accordance with [Part 3](#DLM281323); and
 - (b) the person holds, and has held for at least 2 years, a New Zealand full licence of a class other than Class 6; and
-- (c) the person passes a full licence test under  [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
+- (c) the person passes a full licence test under [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (d) the person provides evidence of successful completion by the person of an approved course of a type specified in [clause 93(b)(ii)](#DLM281990); and
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a vehicle recovery endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (g) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a vehicle recovery endorsement.
+- (g) the Director is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a vehicle recovery endorsement.
 
 (2) Despite subclause (1), a person need not comply with paragraph (d) of that subclause if,—
 
@@ -1437,7 +1480,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 - Clause 34(1)(c): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 34(1)(c): amended, on 1 June 2006, by [clause 15(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376104) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 34(1)(f): amended, on 4 October 1999, by [clause 12(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293680) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 34(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 34(1)(g): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 34(2): added, on 4 October 1999, by [clause 12(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293680) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 
 </details>
@@ -1446,7 +1489,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 35 Criteria and procedure in relation to fit and proper person test
 
-(1) In determining whether the applicant for, or the holder of, an endorsement specified in column 1 of the table to this subclause is a fit and proper person for the purposes of this rule, the Agency may consider, and give such relative weight as the Agency considers fit to, the criteria in subpart 2 of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of the Act set out in column 2 of the table to this subclause in relation to that type of endorsement.
+(1) In determining whether the applicant for, or the holder of, an endorsement specified in column 1 of the table to this subclause is a fit and proper person for the purposes of this rule, the Director may consider, and give such relative weight as the Director considers fit to, the criteria in subpart 2 of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of the Act set out in column 2 of the table to this subclause in relation to that type of endorsement.
 
 **Table to clause 35(1)**
 
@@ -1462,25 +1505,26 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 | Vehicle recovery | [section 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) |
 |  | [section 30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) |
 
-(2) The Agency may, for the purpose of determining whether or not a person is a fit and proper person for the purposes of this rule,—
+(2) The Director may, for the purpose of determining whether or not a person is a fit and proper person for the purposes of this rule,—
 
-- (a) seek and receive such information as the Agency thinks fit; and
+- (a) seek and receive such information as the Director thinks fit; and
 - (b) consider information obtained from any source.
 
-(3) If the Agency proposes to take into account any information that is or may be prejudicial to the person, the Agency must disclose that information to the person and give the person a reasonable opportunity to refute or comment on it.
+(3) If the Director proposes to take into account any information that is or may be prejudicial to the person, the Director must disclose that information to the person and give the person a reasonable opportunity to refute or comment on it.
 
-(4) Nothing in subclause (3) requires the Agency to disclose any information the disclosure of which would be likely to endanger the safety of any person.
+(4) Nothing in subclause (3) requires the Director to disclose any information the disclosure of which would be likely to endanger the safety of any person.
 
 (5) Nothing in this clause limits or affects the provisions of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of the Act in respect of any transport service driver.
 
 <details><summary>Amendment history</summary>
 
 - Clause 35(1): substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 35(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 35(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 35(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 35(2)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 35(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 35(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 35(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 35(2)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 35(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 35(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 35(5): amended, on 1 December 2014, by [clause 17](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216930) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 
 </details>
@@ -1598,19 +1642,19 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 40 Special medical examination
 
-(1) The Agency may require any of the following persons to undergo a medical examination if he or she considers that there are reasonable grounds to require the person to undergo a medical examination in the interests of public safety:
+(1) The Director may require any of the following persons to undergo a medical examination if he or she considers that there are reasonable grounds to require the person to undergo a medical examination in the interests of public safety:
 
 - (a) an applicant for a driver licence:
 - (b) an applicant for an endorsement:
 - (c) an applicant for the renewal of a driver licence:
 - (d) an applicant for the renewal of an endorsement.
 
-(2) A licensing agent (other than the Agency) may, if the licensing agent considers that there may be grounds for requiring an applicant to be medically examined under subclause (1), refer any application for a driver licence or an endorsement, or for the renewal of a driver licence or an endorsement, to the Agency to enable the Agency to consider whether to require a medical examination under subclause (1).
+(2) A licensing agent (other than the Director) may, if the licensing agent considers that there may be grounds for requiring an applicant to be medically examined under subclause (1), refer any application for a driver licence or an endorsement, or for the renewal of a driver licence or an endorsement, to the Director to enable the Director to consider whether to require a medical examination under subclause (1).
 
 <details><summary>Amendment history</summary>
 
-- Clause 40(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 40(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 40(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 40(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1621,14 +1665,14 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 (1) A medical examination required under [clause 40(1)](#DLM281515) must be carried out by—
 
 - (a) a health practitioner nominated by the applicant; or
-- (b) a health practitioner nominated by the Agency.
+- (b) a health practitioner nominated by the Director.
 
-(2) The Agency may nominate a person under subclause (1)(b) only if—
+(2) The Director may nominate a person under subclause (1)(b) only if—
 
 - (a) the applicant fails to nominate a person under subclause (1)(a); or
-- (b) the Agency is not satisfied that the person nominated by the applicant is appropriately qualified to undertake the medical examination.
+- (b) the Director is not satisfied that the person nominated by the applicant is appropriately qualified to undertake the medical examination.
 
-(3) A person who is nominated to undertake a medical examination under subclause (1) must be a member of one of the class or classes of registered health professional that, in the opinion of the Agency, is appropriately qualified to undertake the examination in the particular case.
+(3) A person who is nominated to undertake a medical examination under subclause (1) must be a member of one of the class or classes of registered health professional that, in the opinion of the Director, is appropriately qualified to undertake the examination in the particular case.
 
 (4) A medical examination required under [clause 40(1)](#DLM281515) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners.
 
@@ -1636,12 +1680,12 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 - Clause 41(1)(a): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 41(1)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Clause 41(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 41(1)(b): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Clause 41(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 41(1)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Clause 41(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 41(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 41(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 41(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 41(2)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 41(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 41(4): amended, on 1 June 2019, by [clause 7](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136012) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 41(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -1649,20 +1693,20 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 <a id="DLM281518"></a>
 
-#### 42 Powers of Agency
+#### 42 Powers of Director
 
-The Agency may decline to issue or renew a driver licence or endorsement or may issue or renew the licence or endorsement with conditions—
+The Director may decline to issue or renew a driver licence or endorsement or may issue or renew the licence or endorsement with conditions—
 
 - (a) if an applicant refuses or fails to undergo an examination required under [clause 40(1)](#DLM281515); or
-- (b) if, following an examination required under [clause 40(1)](#DLM281515), the Agency—
+- (b) if, following an examination required under [clause 40(1)](#DLM281515), the Director—
   - (i) is satisfied on medical grounds that the applicant is not a fit and proper person to be granted a driver licence or endorsement of the relevant class or type; or
   - (ii) considers that, in the interests of public safety, any driver licence or endorsement held by the applicant requires conditions that take into account any relevant physical or mental condition of the applicant.
 
 <details><summary>Amendment history</summary>
 
-- Clause 42 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 42: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 42(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 42 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 42: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 42(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1670,11 +1714,11 @@ The Agency may decline to issue or renew a driver licence or endorsement or may 
 
 #### 43 Advice of right to appeal
 
-The Agency must give written notice to an applicant whose application for the issue or renewal of a driver licence or endorsement has been declined under [clause 42](#DLM281518), or granted subject to conditions under that clause, of the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+The Director must give written notice to an applicant whose application for the issue or renewal of a driver licence or endorsement has been declined under [clause 42](#DLM281518), or granted subject to conditions under that clause, of the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Clause 43: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 43: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1692,7 +1736,7 @@ The Agency must give written notice to an applicant whose application for the is
 
 (1) A person who is required by this rule to produce a medical certificate to any person must—
 
-- (a) obtain, from a person who is a member of 1 or more of the class or classes of health practitioner qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners; and
+- (a) obtain, from a person who is a member of 1 or more of the class or classes of health practitioner qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Director entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners; and
 - (b) pay the appropriate fee (if any) specified in or assessed in accordance with regulations made under the Act.
 
 (1A) In the case of a person applying for a driver licence of Classes 2 to 5, a Class 1 medical certificate issued under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and Part 67 of the Civil Aviation Rules may be produced instead of a medical certificate described in subclause (1)(a).
@@ -1718,9 +1762,9 @@ The Agency must give written notice to an applicant whose application for the is
 
 <details><summary>Amendment history</summary>
 
+- Clause 44(1)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 44(1)(a): amended, on 1 June 2019, by [clause 8(1)(a)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 44(1)(a): amended, on 1 June 2019, by [clause 8(1)(b)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
-- Clause 44(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 44(1A): inserted, on 1 June 2006, by [clause 16(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 44(2A): inserted, on 1 June 2006, by [clause 16(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 44(2A)(b): amended, on 1 June 2019, by [clause 8(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
@@ -1734,12 +1778,12 @@ The Agency must give written notice to an applicant whose application for the is
 
 (1) This clause applies if a medical certificate is required for the purposes of this rule.
 
-(2) The person who issues the medical certificate must, as soon as practicable, give written notice to the Agency of his or her assessment if he or she assesses the applicant as not medically fit to drive a motor vehicle for which a driver licence is required.
+(2) The person who issues the medical certificate must, as soon as practicable, give written notice to the Director of his or her assessment if he or she assesses the applicant as not medically fit to drive a motor vehicle for which a driver licence is required.
 
 <details><summary>Amendment history</summary>
 
 - Clause 44A: inserted, on 4 December 2006, by [clause 8](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386145) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
-- Clause 44A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 44A(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1780,9 +1824,9 @@ The Agency must give written notice to an applicant whose application for the is
 - (a) of any of Classes 1L, 2L, 3L, 5L, or 6L; or
 - (b) for a licence of any class if the applicant is required under any other provision of this rule to pass a theory test—
 
-must pass the appropriate theory test approved by the Agency in relation to the class of licence sought.
+must pass the appropriate theory test approved by the Director in relation to the class of licence sought.
 
-(1A) Despite subclause (1), a person does not have to pass the appropriate theory test approved by the Agency if,—
+(1A) Despite subclause (1), a person does not have to pass the appropriate theory test approved by the Director if,—
 
 - (a) at the close of 2 May 1999, the person held a Class LL licence; and
 - (b) the person applies for a Class 3L or Class 5L licence before 3 May 2001.
@@ -1791,10 +1835,10 @@ must pass the appropriate theory test approved by the Agency in relation to the 
 
 <details><summary>Amendment history</summary>
 
-- Clause 45(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 45(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 45(1): amended, on 16 January 2006, by [section 95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 45(1A): inserted, on 4 October 1999, by [clause 14](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293682) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 45(1A): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 45(1A): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 45(1A): amended, on 16 January 2006, by [section 95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -1803,11 +1847,11 @@ must pass the appropriate theory test approved by the Agency in relation to the 
 
 #### 46 Standard for passing theory test
 
-An applicant passes a theory test approved by the Agency if the applicant answers correctly the number of questions required to be answered correctly as approved by the Agency.
+An applicant passes a theory test approved by the Director if the applicant answers correctly the number of questions required to be answered correctly as approved by the Director.
 
 <details><summary>Amendment history</summary>
 
-- Clause 46: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 46: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 46: amended, on 16 January 2006, by [section 95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -1824,19 +1868,23 @@ A theory test must be conducted by a licensing agent or a testing officer.
 
 #### 48 Practical skills tests required
 
-(1) An applicant for a Class 6L licence must take a basic handling skills test approved by the Agency.
+(1) An applicant for a Class 6L licence must take a basic handling skills test approved by the Director.
 
-(2) An applicant for a Class 1R or 6R licence must take the appropriate restricted licence test approved by the Agency in relation to the class of licence sought.
+(2) An applicant for a Class 1R or 6R licence must take the appropriate restricted licence test approved by the Director in relation to the class of licence sought.
 
-(3) An applicant for a Class 1, 2, 3, 4, 5, or 6 licence must take the appropriate full licence test approved by the Agency in relation to the class of licence sought.
+(3) An applicant for a Class 1, 2, 3, 4, 5, or 6 licence must take the appropriate full licence test approved by the Director in relation to the class of licence sought.
 
 (4) Except as provided in subclause (5) or [clause 53](#DLM281558), the applicant must, in accordance with [Schedule 3](#DLM4391100), take the practical driving test in a vehicle to which the class of licence sought relates.
 
-(5) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Agency approves the use of that other vehicle for the test.
+(5) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Director approves the use of that other vehicle for the test.
 
 <details><summary>Amendment history</summary>
 
 - Clause 48: substituted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 48(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 48(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 48(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 48(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1891,11 +1939,12 @@ No practical driving test may be taken on a moped, all-terrain vehicle, tractor,
 
 #### 51 Standard for passing practical test
 
-An applicant passes a practical test approved by the Agency if the applicant passes the test to the standard determined by the Agency.
+An applicant passes a practical test approved by the Director if the applicant passes the test to the standard determined by the Director.
 
 <details><summary>Amendment history</summary>
 
 - Clause 51: substituted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 51: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1911,18 +1960,19 @@ An applicant passes a practical test approved by the Agency if the applicant pas
   - (ii) an agent of the Authority; or
   - (iii) the New Zealand Defence Force.
 
-(2) Despite subclause (1), a basic motorcycle handling skills test approved by the Agency may only be carried out by—
+(2) Despite subclause (1), a basic motorcycle handling skills test approved by the Director may only be carried out by—
 
 - (a) a person referred to in subclause (1); or
 - (b) an approved motorcycle instructor.
 
-(3) The Agency may approve a motorcycle instructor to conduct the test referred to in subclause (2).
+(3) The Director may approve a motorcycle instructor to conduct the test referred to in subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Clause 52: substituted, on 1 June 2006, by [clause 19](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376108) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 52(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 52(2): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 52(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 52(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1971,11 +2021,12 @@ is only required to complete 1 practical driving test if the applicant completes
 
 #### 54 Certification test for testing officer
 
-An applicant for a testing officer endorsement must complete the certification test approved by the Agency to the standard determined by the Agency.
+An applicant for a testing officer endorsement must complete the certification test approved by the Director to the standard determined by the Director.
 
 <details><summary>Amendment history</summary>
 
 - Clause 54: substituted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 54: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1987,11 +2038,12 @@ An applicant for a testing officer endorsement must complete the certification t
 
 A person undertaking a test required under this Part must present to the person conducting the test either—
 
-- (a) the person's photographic driver licence or a current temporary driver licence that is accompanied by a form of photographic identification of the applicant that is acceptable to the Agency; or
+- (a) the person's photographic driver licence or a current temporary driver licence that is accompanied by a form of photographic identification of the applicant that is acceptable to the Director; or
 - (b) in the case of a theory test, identification in the form specified in [clause 11(2) or 11(3)](#DLM281336).
 
 <details><summary>Amendment history</summary>
 
+- Clause 55(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 55(a): amended, on 1 October 2011, by [clause 25(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956730) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 55(b): amended, on 1 December 2014, by [clause 20](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216934) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 55(b): amended, on 1 October 2011, by [clause 25(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956730) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
@@ -2006,27 +2058,29 @@ A person undertaking a test required under this Part must present to the person 
 
 #### 56 Conditions relating to physical disability
 
-(1) The Agency may direct that a person may drive a motor vehicle only if the person complies with 1 or more of the following conditions:
+(1) The Director may direct that a person may drive a motor vehicle only if the person complies with 1 or more of the following conditions:
 
-- (a) the person uses correcting lenses, an occluder covering 1 eye, aids to hearing, or artificial limbs, that the Agency considers are appropriate; or
-- (b) the person drives the vehicle during periods, and under circumstances, that the Agency considers are appropriate given—
+- (a) the person uses correcting lenses, an occluder covering 1 eye, aids to hearing, or artificial limbs, that the Director considers are appropriate; or
+- (b) the person drives the vehicle during periods, and under circumstances, that the Director considers are appropriate given—
   - (i) the person's physical or mental condition at the time of application; or
   - (ii) the outcome of a review of the person's fitness to drive under [clause 77(1)](#DLM281931); or
 - (c) the vehicle is specially adapted or has specified features; or
-- (d) the person consults with a health practitioner who is a member of a designated class of health practitioners at intervals specified by the Agency.
+- (d) the person consults with a health practitioner who is a member of a designated class of health practitioners at intervals specified by the Director.
 
-(2) The Agency must notify a person on whose driver licence or endorsement conditions have been imposed under subclause (1) of the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+(2) The Director must notify a person on whose driver licence or endorsement conditions have been imposed under subclause (1) of the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
 
-(3) In subclause (1)(d), **designated class of health practitioners** means a class of health practitioners designated by the Agency.
+(3) In subclause (1)(d), **designated class of health practitioners** means a class of health practitioners designated by the Director.
 
 <details><summary>Amendment history</summary>
 
-- Clause 56(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 56(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 56(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 56(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 56(1)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 56(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 56(1)(d): replaced, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Clause 56(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 56(1)(d): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 56(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 56(3): inserted, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Clause 56(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2034,13 +2088,13 @@ A person undertaking a test required under this Part must present to the person 
 
 #### 57 Condition imposed on Class 1R licence in relation to driving motor vehicle with automatic transmission
 
-The Agency must impose a condition on a person's Class 1R licence permitting the person to drive only a motor vehicle with an automatic transmission if, when obtaining a Class 1R licence, the person passes the restricted licence test under [clause 48](#DLM281540) in a motor vehicle with an automatic transmission.
+The Director must impose a condition on a person's Class 1R licence permitting the person to drive only a motor vehicle with an automatic transmission if, when obtaining a Class 1R licence, the person passes the restricted licence test under [clause 48](#DLM281540) in a motor vehicle with an automatic transmission.
 
 <details><summary>Amendment history</summary>
 
 - Clause 57: substituted, on 1 June 2006, by [clause 20](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376111) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 57: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 57: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 57: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2122,7 +2176,7 @@ A condition under [clause 57](#DLM281566) does not apply if the person is drivin
 
 (2) A driver licence that is replaced under this rule must be issued with an expiry date that is the same as the expiry date of the licence being replaced.
 
-(3) Despite subclause (1), but subject to subclause (3A), the Agency may extend the period of validity of a driver licence for a period not exceeding 1 year.
+(3) Despite subclause (1), but subject to subclause (3A), the Director may extend the period of validity of a driver licence for a period not exceeding 1 year.
 
 (3A) The period of validity of a driver licence of Class 1L, Class 1R, Class 6L, or Class 6R must not be extended beyond the expiry date on the licence unless the holder of the licence passes an appropriate theory test in accordance with [clause 45(1)(b)](#DLM281531).
 
@@ -2145,6 +2199,7 @@ A condition under [clause 57](#DLM281566) does not apply if the person is drivin
 - Clause 60(1D): inserted, on 1 November 2019, by [clause 5(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 60(1E): inserted, on 1 November 2019, by [clause 5(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 60(3): replaced, on 1 December 2014, by [clause 21(4)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 60(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 60(3A): inserted, on 1 December 2014, by [clause 21(4)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 60(3B): inserted, on 1 November 2019, by [clause 5(2)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 60(6): inserted, on 1 December 2014, by [clause 21(5)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
@@ -2184,8 +2239,8 @@ A driver licence (other than a temporary driver licence) must have the following
   - (i) for a full driver licence, green:
   - (ii) for a restricted driver licence, yellow:
   - (iii) for a learner driver licence, blue:
-  - (iv) for a a limited licence, an alcohol interlock licence, or a zero alcohol licence, such background colour as the Agency considers desirable to protect the integrity of the licence:
-  - (v) for a driver licence if the holder holds licences to which 2 or more of paragraphs (i) to (iv) apply, such background colour as the Agency considers desirable to protect the integrity of the licence:
+  - (iv) for a a limited licence, an alcohol interlock licence, or a zero alcohol licence, such background colour as the Director considers desirable to protect the integrity of the licence:
+  - (v) for a driver licence if the holder holds licences to which 2 or more of paragraphs (i) to (iv) apply, such background colour as the Director considers desirable to protect the integrity of the licence:
 - (c) the words “NEW ZEALAND DRIVER LICENCE”:
 - (d) the word “LEARNER”, if the driver licence is a learner licence:
 - (e) the word “LIMITED”, if the driver licence is a limited licence issued under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act:
@@ -2203,9 +2258,9 @@ A driver licence (other than a temporary driver licence) must have the following
 
 <details><summary>Amendment history</summary>
 
+- Clause 62(b)(iv): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 62(b)(iv): amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 62(b)(iv): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 62(b)(v): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 62(b)(v): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 62(e): amended, on 1 October 2012, by [clause 27](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956517) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 62(fa): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 62(fb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -2216,7 +2271,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 63 Form of driver licence
 
-(1) A driver licence must, at the discretion of the Agency, display the following information on either the front or back of the licence:
+(1) A driver licence must, at the discretion of the Director, display the following information on either the front or back of the licence:
 
 - (a) the word “LEARNER”, if the driver licence is a learner licence:
 - (b) the word “RESTRICTED”, if the driver licence is a restricted licence:
@@ -2244,7 +2299,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - (f) *\[Revoked\]*
 - (g) the driver licence number and driver licence card version number.
 
-(3) The Agency may require that anti-counterfeiting security features be included on a driver licence if the Agency considers it necessary.
+(3) The Director may require that anti-counterfeiting security features be included on a driver licence if the Director considers it necessary.
 
 (4) An endorsement must be indicated on a driver licence in the following way:
 
@@ -2254,12 +2309,14 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 63: substituted, on 1 October 2011, by [clause 28](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956732) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 63(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 63(1)(ca): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 63(1)(cb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 63(1)(e): amended, on 1 December 2014, by [clause 22(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216936) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 63(1)(fa): inserted, on 1 December 2014, by [clause 22(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216936) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 63(2)(d): replaced, on 1 November 2012, by [clause 8](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773440) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 - Clause 63(2)(f): revoked, on 1 December 2014, by [clause 22(3)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216936) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 63(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2362,7 +2419,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 67 Renewal of driver licence
 
-(1) The Agency may, from time to time, on the application of the holder of a licence, renew the licence.
+(1) The Director may, from time to time, on the application of the holder of a licence, renew the licence.
 
 (1A) The application may be made,—
 
@@ -2406,6 +2463,7 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 67(1): replaced, on 1 December 2014, by [clause 23(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216937) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 67(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 67(1A): inserted, on 1 December 2014, by [clause 23(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216937) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67(1A)(a)(i): replaced, on 1 November 2019, by [clause 6(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264759) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 67(2)(a): replaced, on 1 December 2014, by [clause 23(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216937) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
@@ -2425,7 +2483,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 67A Reinstatement of driver licence with respect to those who have been disqualified for more than 12 months after end of disqualification
 
-(1) The Agency may, from time to time, on the application of a person who has been disqualified for more than 12 months, reinstate that person's licence.
+(1) The Director may, from time to time, on the application of a person who has been disqualified for more than 12 months, reinstate that person's licence.
 
 (2) A person is entitled to have his or her driver licence reinstated if—
 
@@ -2466,7 +2524,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 - Clause 67A: inserted, on 16 January 2006, by [section 95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 67A heading: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 67A(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 67A(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 67A(2)(c): substituted, on 1 October 2011, by [clause 31](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956736) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 67A(2)(d): substituted, on 4 December 2006, by [clause 11(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67A(2)(f)(i)(B): amended, on 4 December 2006, by [clause 11(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
@@ -2483,7 +2541,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 67B Reinstatement of driver licence after end of suspension for any period (other than under section 95 of Act) or disqualification for a period of not more than 12 months
 
-(1) The Agency may reinstate the licence of a person who—
+(1) The Director may reinstate the licence of a person who—
 
 - (a) has been, but is no longer, subject to—
   - (i) a period or periods of suspension for any period (other than under [section 95](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Act); or
@@ -2506,6 +2564,7 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 67B: inserted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 67B(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 67B(3): amended, on 1 December 2014, by [clause 25(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216939) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67B(4): replaced, on 1 December 2014, by [clause 25(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216939) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67B(5): replaced, on 1 December 2014, by [clause 25(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216939) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
@@ -2516,7 +2575,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 67C Reinstatement of driver licence when there is no alcohol interlock licence or zero alcohol licence in force
 
-(1) The Agency may reinstate the licence of a person who—
+(1) The Director may reinstate the licence of a person who—
 
 - (a) has been, but is no longer, the holder of or required to hold either of the following:
   - (i) an alcohol interlock licence; or
@@ -2539,6 +2598,7 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 67C: inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 67C(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 67C(3): amended, on 1 December 2014, by [clause 26(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216940) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67C(4): replaced, on 1 December 2014, by [clause 26(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216940) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67C(5): replaced, on 1 December 2014, by [clause 26(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216940) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
@@ -2563,11 +2623,11 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 69 Renewal of endorsement
 
-The Agency may from time to time, on the application of the holder of an endorsement, renew the endorsement.
+The Director may from time to time, on the application of the holder of an endorsement, renew the endorsement.
 
 <details><summary>Amendment history</summary>
 
-- Clause 69: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 69: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2588,7 +2648,7 @@ The Agency may from time to time, on the application of the holder of an endorse
 - (b) in the case of an application for the renewal of an endorsement that was issued for a period of 5 years, the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (ba) in the case of an application for the renewal of an endorsement that was issued for a period of less than 5 years, the person produces a medical certificate in accordance with [clause 44](#DLM281522) if the person has not, within the 5 years immediately preceding the date of the application, produced a certificate that complies with the requirements of clause 44; and
 - (c) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of the endorsement and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (d) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of the endorsement.
+- (d) the Director is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of the endorsement.
 
 (3) A person is entitled to have his or her dangerous goods endorsement renewed, for a period of 5 years from the date of the expiry of the endorsement, or the date of renewal, whichever is later, if the person—
 
@@ -2604,7 +2664,7 @@ The Agency may from time to time, on the application of the holder of an endorse
 - Clause 70(2)(b): substituted, on 4 October 1999, by [clause 18(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293687) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 70(2)(ba): inserted, on 4 October 1999, by [clause 18(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293687) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 70(2)(c): amended, on 4 October 1999, by [clause 18(3)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293687) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 70(2)(d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 70(2)(d): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 70(3): amended, on 1 June 2006, by [clause 26(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376119) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 70(3)(a): replaced, on 1 December 2014, by [clause 27(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216941) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 70(3)(b): amended, on 1 October 2011, by [clause 33](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956738) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
@@ -2649,13 +2709,13 @@ The Agency may from time to time, on the application of the holder of an endorse
 
 #### 73 Renewal of driver identification card
 
-(1) The Agency may from time to time, on the application of the holder of a driver identification card, made before or after the expiry of the card, renew the card.
+(1) The Director may from time to time, on the application of the holder of a driver identification card, made before or after the expiry of the card, renew the card.
 
 (2) The application must be made in accordance with [Part 3](#DLM281323).
 
 <details><summary>Amendment history</summary>
 
-- Clause 73(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 73(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 73(2): replaced, on 1 December 2014, by [clause 29](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216943) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 
 </details>
@@ -2666,13 +2726,13 @@ The Agency may from time to time, on the application of the holder of an endorse
 
 #### 74 Replacement of driver licence or driver identification card if lost, stolen, etc
 
-(1) The Agency may, on the application of the holder of a driver licence or a driver identification card, issue a replacement driver licence or driver identification card.
+(1) The Director may, on the application of the holder of a driver licence or a driver identification card, issue a replacement driver licence or driver identification card.
 
 (2) The holder of a driver licence or a driver identification card must apply for a replacement driver licence or driver identification card, as the case may be, if—
 
 - (a) it is lost, stolen, destroyed, defaced, mutilated, or becomes illegible; or
 - (b) the holder's name is changed from that recorded on the licence and in the person's driver licence records, or on the driver identification card; or
-- (c) in the opinion of the Agency, the holder's appearance has changed significantly from that recorded on the licence or driver identification card.
+- (c) in the opinion of the Director, the holder's appearance has changed significantly from that recorded on the licence or driver identification card.
 
 (3) A person is entitled to be issued with a replacement driver licence or driver identification card if the person—
 
@@ -2692,8 +2752,8 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 <details><summary>Amendment history</summary>
 
-- Clause 74(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 74(2)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 74(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 74(2)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 74(3)(a): replaced, on 1 December 2014, by [clause 30(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216944) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 74(4): amended, on 1 December 2014, by [clause 30(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216944) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 
@@ -2703,12 +2763,13 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 #### 75 Replacement of driver licence or driver identification card if surrendered
 
-(1) The Agency may, on the application of the holder of a driver licence or a driver identification card, issue a replacement licence or driver identification card to a person who surrenders a driver licence under [section 30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, or delivers a driver licence or driver identification card to the Agency under [clause 84](#DLM281955) or [clause 85](#DLM281956), for those classes of licence or types of endorsement held by the person (if any) that have not been revoked or surrendered.
+(1) The Director may, on the application of the holder of a driver licence or a driver identification card, issue a replacement licence or driver identification card to a person who surrenders a driver licence under [section 30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, or delivers a driver licence or driver identification card to the Agency under [clause 84](#DLM281955) or [clause 85](#DLM281956), for those classes of licence or types of endorsement held by the person (if any) that have not been revoked or surrendered.
 
 (2) A driver identification card that is replaced under this clause must be issued with an expiry date that is the same as the expiry date of the card being replaced.
 
 <details><summary>Amendment history</summary>
 
+- Clause 75(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 75(1): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 75(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -2718,13 +2779,15 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 #### 76 Discovery of replaced licence or driver identification card
 
-(1) A person to whom a replacement driver licence or driver identification card has been issued under [clause 74](#DLM281927) must surrender the person's previous driver licence or driver identification card to the Agency if the previous driver licence or driver identification card subsequently comes into the person's possession.
+(1) A person to whom a replacement driver licence or driver identification card has been issued under [clause 74](#DLM281927) must surrender the person's previous driver licence or driver identification card to the Agency or the Director if the previous driver licence or driver identification card subsequently comes into the person's possession.
 
-(2) A person who has been issued with a replacement driver licence or driver identification card must advise the Agency if that person becomes aware that another person has the previous driver licence or driver identification card.
+(2) A person who has been issued with a replacement driver licence or driver identification card must advise the Agency or the Director if that person becomes aware that another person has the previous driver licence or driver identification card.
 
 <details><summary>Amendment history</summary>
 
+- Clause 76(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 76(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 76(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 76(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2737,41 +2800,43 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 #### 77 Requirements for tests, medical examinations, and approved courses
 
-(1) The Agency may, if it considers that the holder of a class of driver licence or a type of endorsement may not be a fit and proper person to continue to hold that class of licence or type of endorsement and that further information would assist the Agency to make a determination, require the person to do 1 or more of the following:
+(1) The Director may, if the Director considers that the holder of a class of driver licence or a type of endorsement may not be a fit and proper person to continue to hold that class of licence or type of endorsement and that further information would assist the Director to make a determination, require the person to do 1 or more of the following:
 
 - (a) undergo a medical examination, pass a test, or successfully complete a course approved under [clause 93](#DLM281990) that the person would be required to undergo, pass, or complete as an applicant for the class of licence or type of endorsement held:
 - (b) produce any certificate that the person would be required to produce as an applicant for the class of licence or type of endorsement held:
-- (c) undergo any other medical examination, pass any other test, or successfully complete any other course approved under [clause 93](#DLM281990) that the Agency considers to be relevant and reasonable in the circumstances, having regard to the classes of licence and types of endorsement (if any) held by the person.
+- (c) undergo any other medical examination, pass any other test, or successfully complete any other course approved under [clause 93](#DLM281990) that the Director considers to be relevant and reasonable in the circumstances, having regard to the classes of licence and types of endorsement (if any) held by the person.
 
 (2) A test, medical examination, or course required under subclause (1) must be carried out by a health practitioner, testing officer, or approved course provider nominated by—
 
 - (a) the applicant or holder of the driver licence or endorsement; or
-- (b) the Agency.
+- (b) the Director.
 
-(3) The Agency may nominate a person under subclause (2)(b) only if—
+(3) The Director may nominate a person under subclause (2)(b) only if—
 
 - (a) the person required to undertake the test, medical examination, or approved course fails to nominate a person under subclause (2)(a); or
-- (b) the Agency is not satisfied that the person nominated by the person required to undertake the test, medical examination, or approved course is appropriately qualified to carry out the test, medical examination, or approved course.
+- (b) the Director is not satisfied that the person nominated by the person required to undertake the test, medical examination, or approved course is appropriately qualified to carry out the test, medical examination, or approved course.
 
-(4) A person who is nominated to carry out a medical examination under subclause (2) must be a member of one of the class or classes of registered health professional that, in the opinion of the Agency, is appropriately qualified to carry out the examination in the particular case.
+(4) A person who is nominated to carry out a medical examination under subclause (2) must be a member of one of the class or classes of registered health professional that, in the opinion of the Director, is appropriately qualified to carry out the examination in the particular case.
 
 (5) A medical examination required under subclause (1) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners.
 
 <details><summary>Amendment history</summary>
 
 - Clause 77 heading: substituted, on 1 June 2006, by [clause 29(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 77(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 77(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 77(1)(a): substituted, on 1 June 2006, by [clause 29(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 77(1)(c): substituted, on 1 June 2006, by [clause 29(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 77(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 77(1)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 77(2): substituted, on 1 June 2006, by [clause 29(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 77(2): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Clause 77(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 77(2)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 77(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 77(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 77(3)(a): amended, on 1 June 2006, by [clause 29(5)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 77(3)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 77(3)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 77(3)(b): amended, on 1 June 2006, by [clause 29(6)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 77(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 77(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 77(4): amended, on 1 June 2006, by [clause 29(7)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 77(5): amended, on 1 June 2019, by [clause 9](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136014) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 77(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2789,7 +2854,7 @@ the replacement licence may be issued with an expiry date as if the person had a
   - (i) the date, time, and place of the required medical examination or test (if applicable) and the date by which, and the place at which, any required certificate must be produced; or
   - (ii) that the holder of the driver licence or the endorsement must contact the Agency within a stated period to arrange the date, time, and place of the required medical examination or test and the date by which, and the place at which, any required certificate must be produced, if applicable; or
   - (iii) the date by which the approved course must be completed; and
-- (c) that, if the person does not comply with the Agency’s requirement, the Agency has the power to impose conditions, or revoke the relevant driver licence or endorsement in accordance with [clause 82](#DLM281950); and
+- (c) that, if the person does not comply with the Director’s requirement, the Director has the power to impose conditions, or revoke the relevant driver licence or endorsement in accordance with [clause 82](#DLM281950); and
 - (d) the details of any requirement imposed under [clause 77(2)(b)](#DLM281931).
 
 (2) A notice issued under subclause (1) must be in writing and must be delivered to the person to whom it concerns more than 5 working days before any date, or the expiry of the period, specified in the notice under subclause (1)(b).
@@ -2798,6 +2863,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 - Clause 78(1)(b): substituted, on 1 June 2006, by [clause 30](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376123) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 78(1)(b)(ii): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 78(1)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 78(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2811,12 +2877,13 @@ the replacement licence may be issued with an expiry date as if the person had a
 - (a) comply with the requirement, and pay the appropriate fee (if any) specified in or assessed in accordance with regulations made under the Act; or
 - (b) surrender the person's driver licence (including any endorsement held by the person), and the person's driver identification card (if any).
 
-(2) A person may surrender a driver licence under subclause (1)(b) by notifying the Agency of that fact and delivering the driver licence and driver identification card (if any) to the Agency.
+(2) A person may surrender a driver licence under subclause (1)(b) by notifying the Agency or the Director of that fact and delivering the driver licence and driver identification card (if any) to the Agency.
 
 <details><summary>Amendment history</summary>
 
 - Clause 79 heading: amended, on 1 June 2006, by [clause 31(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376124) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 79(1): amended, on 1 June 2006, by [clause 31(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376124) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 79(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 79(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2827,7 +2894,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 #### 80 Suspending driver licence for medical reasons
 
-(1) The Agency may, if it considers that allowing a person to continue to hold a driver licence is, for medical reasons, a significant risk to public safety, issue a notice suspending that person's driver licence until a medical examination has been completed and reviewed.
+(1) The Director may, if the Director considers that allowing a person to continue to hold a driver licence is, for medical reasons, a significant risk to public safety, issue a notice suspending that person's driver licence until a medical examination has been completed and reviewed.
 
 (2) A notice issued under subclause (1) must be in writing and must—
 
@@ -2836,15 +2903,16 @@ the replacement licence may be issued with an expiry date as if the person had a
 - (c) state the period of suspension of the driver licence; and
 - (d) outline the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
 
-(3) The period of suspension of a driver licence specified under subclause (2)(c) must not exceed the period that, in the opinion of the Agency, will reasonably be required to determine whether conditions should be imposed on the licence or the licence should be revoked.
+(3) The period of suspension of a driver licence specified under subclause (2)(c) must not exceed the period that, in the opinion of the Director, will reasonably be required to determine whether conditions should be imposed on the licence or the licence should be revoked.
 
-(4) The Agency may at any time withdraw a suspension imposed under this clause.
+(4) The Director may at any time withdraw a suspension imposed under this clause.
 
 <details><summary>Amendment history</summary>
 
+- Clause 80(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 80(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 80(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 80(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 80(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 80(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2872,8 +2940,8 @@ the replacement licence may be issued with an expiry date as if the person had a
 (1) A person may be issued with a notice under subclause (2) if—
 
 - (a) the person fails to comply with a requirement under [clause 77](#DLM281931) in the manner specified in [clause 78(1)(b)](#DLM281941); or
-- (b) the person fails to pass a test or successfully complete an approved course that the Agency has required the person to undergo or complete; or
-- (c) the Agency is satisfied that the person has ceased to be a fit and proper person to hold an endorsement; or
+- (b) the person fails to pass a test or successfully complete an approved course that the Director has required the person to undergo or complete; or
+- (c) the Director is satisfied that the person has ceased to be a fit and proper person to hold an endorsement; or
 - (d) in the opinion of a health practitioner, the person is one whose physical or mental condition is such that, in the interests of public safety, the person—
   - (i) should not be permitted to drive motor vehicles of a specified class or classes; or
   - (ii) should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; or
@@ -2881,7 +2949,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 - (f) the person holds a testing officer endorsement and fails to comply with [clause 32](#DLM281396); or
 - (g) the person is the holder of a passenger endorsement and has been prohibited from holding or obtaining a passenger endorsement under [section 29A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434566) of the Act.
 
-(2) The Agency may, if it considers it appropriate to do so, issue 1 or more of the following notices to a person to whom this clause applies:
+(2) The Director may, if the Director considers it appropriate to do so, issue 1 or more of the following notices to a person to whom this clause applies:
 
 - (a) a notice revoking a driver licence:
 - (b) a notice revoking an endorsement:
@@ -2897,19 +2965,22 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 (4) A notice issued to a person under subclause (2) may apply to a particular class of licence or type of endorsement or to every class of driver licence or type of endorsement held by the person.
 
-(5) The period specified under subclause (3)(b) must not exceed a period that the Agency considers to be reasonable in the circumstances.
+(5) The period specified under subclause (3)(b) must not exceed a period that the Director considers to be reasonable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Clause 82(1)(b): substituted, on 1 June 2006, by [clause 32](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376125) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 82(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 82(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 82(1)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 82(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 82(1)(d): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 82(1)(d): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 82(1)(f): amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 82(1)(g): added, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 82(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 82(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 82(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 82(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2944,13 +3015,13 @@ The holder of a driver licence or an endorsement that has been suspended or revo
 
 The holder of a driver licence or an endorsement may surrender 1 or more classes of driver licence or 1 or more types of endorsement—
 
-- (a) by notifying the Agency that the person is surrendering 1 or more classes of driver licence or 1 or more types of endorsement; and
+- (a) by notifying the Director that the person is surrendering 1 or more classes of driver licence or 1 or more types of endorsement; and
 - (b) by delivering the driver licence and driver identification card (if any) to the Agency.
 
 <details><summary>Amendment history</summary>
 
 - Clause 85: substituted, on 1 June 2006, by [clause 33](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376126) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 85(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 85(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2959,31 +3030,31 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 
 #### 85A Reinstatement of surrendered driver licence or endorsement
 
-(1) A person who has surrendered 1 or more classes of driver licence or 1 or more types of endorsement under [clause 85](#DLM281956) may apply to the Agency for reinstatement of the classes of licence or types of endorsement in accordance with subclause (4), subclause (5), subclause (6), or subclause (7), as the case may be.
+(1) A person who has surrendered 1 or more classes of driver licence or 1 or more types of endorsement under [clause 85](#DLM281956) may apply to the Director for reinstatement of the classes of licence or types of endorsement in accordance with subclause (4), subclause (5), subclause (6), or subclause (7), as the case may be.
 
-(2) The Agency may reinstate a surrendered driver licence or an endorsement in accordance with this clause.
+(2) The Director may reinstate a surrendered driver licence or an endorsement in accordance with this clause.
 
-(3) Before reinstating a surrendered driver licence or an endorsement, the Agency may require the applicant to satisfy 1 or more of the requirements in [clause 77(1)](#DLM281931).
+(3) Before reinstating a surrendered driver licence or an endorsement, the Director may require the applicant to satisfy 1 or more of the requirements in [clause 77(1)](#DLM281931).
 
-(4) The Agency may reinstate a surrendered driver licence, even if the licence has expired, provided—
+(4) The Director may reinstate a surrendered driver licence, even if the licence has expired, provided—
 
 - (a) the driver licence has not been surrendered for more than 5 years; and
 - (b) the driver licence has not been expired for more than 5 years; and
 - (c) the applicant complies with the applicable requirements in [clause 67(2)(a), (b), (c), and (d)](#DLM281590) (which relates to the renewal of a driver licence).
 
-(5) The Agency may reinstate a surrendered special-type vehicle endorsement, even if the endorsement has expired, provided—
+(5) The Director may reinstate a surrendered special-type vehicle endorsement, even if the endorsement has expired, provided—
 
 - (a) the endorsement has not been surrendered for more than 5 years; and
 - (b) the endorsement has not been expired for more than 5 years; and
 - (c) the applicant complies with [clause 71(2)(a)](#DLM281921) (which relates to the renewal of special-type vehicle endorsements).
 
-(6) The Agency may reinstate a surrendered passenger, vehicle recovery, driving instructor, or testing officer endorsement, even if the endorsement has expired, provided—
+(6) The Director may reinstate a surrendered passenger, vehicle recovery, driving instructor, or testing officer endorsement, even if the endorsement has expired, provided—
 
 - (a) the endorsement has not been surrendered for more than 5 years; and
 - (b) the endorsement has not been expired for more than 5 years; and
 - (c) the applicant complies with [clause 70(2)](#DLM281913) as it relates to the endorsements referred to in this subclause.
 
-(7) The Agency may reinstate a surrendered dangerous goods endorsement only if—
+(7) The Director may reinstate a surrendered dangerous goods endorsement only if—
 
 - (a) the endorsement has not expired; and
 - (b) the applicant complies with [clause 70(3)](#DLM281913) (which relates to the renewal of a dangerous goods endorsement).
@@ -2991,13 +3062,13 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 <details><summary>Amendment history</summary>
 
 - Clause 85A: inserted, on 1 June 2006, by [clause 33](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376126) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 85A(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 85A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 85A(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 85A(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 85A(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 85A(6): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 85A(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 85A(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 85A(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 85A(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 85A(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 85A(6): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 85A(7): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3009,33 +3080,34 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 
 (1) A person whose driver licence or endorsement has been revoked on medical grounds may apply for a replacement driver licence or replacement endorsement of the same class or type as the licence or endorsement that was revoked, if—
 
-- (a) the person provides the Agency with a medical certificate issued in accordance with [clause 44](#DLM281522) stating that the person is now medically fit to drive; and
+- (a) the person provides the Director with a medical certificate issued in accordance with [clause 44](#DLM281522) stating that the person is now medically fit to drive; and
 - (ab) the person passes the on-road safety test, if referred for the test under [clause 44B](#DLM281527); and
-- (b) the Agency notifies the person that it is satisfied that the person's medical condition has improved.
+- (b) the Director notifies the person that the Director is satisfied that the person's medical condition has improved.
 
 (2) A person who satisfies the requirements of subclause (1) is entitled to be issued with a replacement driver licence of the appropriate class or a replacement endorsement of the appropriate type if—
 
 - (a) the person makes an application in accordance with [Part 3](#DLM281323); and
 - (b) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person, if the endorsement is an endorsement for which a fit and proper person check is required, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (c) the person is, in the opinion of the Agency, a fit and proper person, in accordance with the criteria specified in the table to [clause 35(1)](#DLM281504), to be the holder of an endorsement of that type; and
+- (c) the person is, in the opinion of the Director, a fit and proper person, in accordance with the criteria specified in the table to [clause 35(1)](#DLM281504), to be the holder of an endorsement of that type; and
 - (d) in a case where the period since the driver licence or endorsement was revoked is more than 12 months, the person—
   - (i) passes the appropriate theory test or tests under [clause 45](#DLM281531) for the class of driver licence that the person is applying to have replaced; and
   - (ii) passes or successfully completes the appropriate practical driving test in accordance with [clauses 48](#DLM281540) and [53](#DLM281558) for that class of driver licence, or the applicable course specified in [clause 93](#DLM281990) for that type of endorsement.
 
-(3) If a person to whom subclause (2)(d) applies complies with subclause (2)(d)(i), the Agency may, if the person has applied for a replacement driver licence, issue a replacement licence subject to the condition specified in [clause 16(1)(a)](#DLM281347).
+(3) If a person to whom subclause (2)(d) applies complies with subclause (2)(d)(i), the Director may, if the person has applied for a replacement driver licence, issue a replacement licence subject to the condition specified in [clause 16(1)(a)](#DLM281347).
 
 (4) A condition imposed under subclause (3) continues in force until the person to whom it applies complies with subclause (2)(d)(ii).
 
 <details><summary>Amendment history</summary>
 
-- Clause 86(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 86(1)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 86(1)(ab): inserted, on 4 December 2006, by [clause 13(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386154) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Clause 86(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 86(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 86(2)(a): replaced, on 1 December 2014, by [clause 31](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216945) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 86(2)(b): amended, on 4 October 1999, by [clause 19](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293688) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 86(2)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 86(2)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 86(2)(d)(ii): amended, on 4 December 2006, by [clause 13(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386154) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
-- Clause 86(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 86(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3275,12 +3347,12 @@ If the driver licence or permit referred to in paragraph (a) or (b) of [clause 8
 - (b) the person's employment as a member of the private staff of a person referred to in paragraph (a); or
 - (c) the person's relationship as a member of the family, or as a spouse or partner, of the person referred to in paragraph (a) or (b).
 
-(2) A person to whom this clause applies may, on application to the Secretary of Foreign Affairs and Trade, be issued by the Agency with a driver licence if that person holds 1 or more of the licences or permits referred to in paragraphs (a) and (b) of [clause 88(1)](#DLM281967).
+(2) A person to whom this clause applies may, on application to the Secretary of Foreign Affairs and Trade, be issued by the Director with a driver licence if that person holds 1 or more of the licences or permits referred to in paragraphs (a) and (b) of [clause 88(1)](#DLM281967).
 
 (3) A driver licence issued under this clause—
 
 - (a) must authorise the person to drive the same types of motor vehicle as the licences or permits referred to in [clause 88(1)](#DLM281967); and
-- (b) may be subject to conditions specified by the Agency; and
+- (b) may be subject to conditions specified by the Director; and
 - (c) expires when the first of the following situations occurs:
   - (i) the holder no longer meets the requirements of subclause (1) under which the holder was issued with a New Zealand driver licence; or
   - (ii) the relevant mission or consular post is notified, through the Secretary of Foreign Affairs and Trade, that the driver licence has been revoked; or
@@ -3291,8 +3363,8 @@ If the driver licence or permit referred to in paragraph (a) or (b) of [clause 8
 
 - Clause 91(1)(b): amended, on 1 October 2011, by [clause 38](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956745) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 91(1)(c): added, on 1 October 2011, by [clause 38](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956745) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 91(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 91(3)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 91(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 91(3)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3300,11 +3372,11 @@ If the driver licence or permit referred to in paragraph (a) or (b) of [clause 8
 
 #### 92 Obtaining International Driving Permit
 
-A person who holds a current full New Zealand driver licence issued or having effect under this rule may apply to an organisation approved for that purpose by the Agency to be issued with an International Driving Permit in accordance with the United Nations Convention on Road Traffic signed at Geneva on 19 September 1949.
+A person who holds a current full New Zealand driver licence issued or having effect under this rule may apply to an organisation approved for that purpose by the Director to be issued with an International Driving Permit in accordance with the United Nations Convention on Road Traffic signed at Geneva on 19 September 1949.
 
 <details><summary>Amendment history</summary>
 
-- Clause 92: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 92: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3316,9 +3388,9 @@ A person who holds a current full New Zealand driver licence issued or having ef
 
 <a id="DLM281990"></a>
 
-#### 93 Agency may approve courses
+#### 93 Director may approve courses
 
-The Agency may approve the following courses:
+The Director may approve the following courses:
 
 - (a) courses teaching advanced driving skills, to reduce the period of time for which a person must hold a Class 1R licence before being allowed to apply for a Class 1 full licence:
 - (b) courses teaching specialist knowledge and skills required to obtain—
@@ -3343,8 +3415,10 @@ The Agency may approve the following courses:
 <details><summary>Amendment history</summary>
 
 - Clause 93: substituted, on 1 October 2011, by [clause 39](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956519) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 93(d), (e), (j), and (k): brought into force, on 1 October 2012, by [clause 2(1)(j)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956578) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 93 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 93: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 93(b)(i): revoked, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Clause 93(d), (e), (j), and (k): brought into force, on 1 October 2012, by [clause 2(1)(j)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956578) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
 
@@ -3395,7 +3469,7 @@ The Agency may approve the following courses:
 
 (2) The applicant must—
 
-- (a) complete an application in a form approved by the Agency; and
+- (a) complete an application in a form approved by the Director; and
 - (b) pay the appropriate fee or fees (if any) specified or assessed in accordance with regulations made under the Act; and
 - (c) produce—
   - (i) a copy of the intended syllabus, including a description of what is required to successfully complete the course; and
@@ -3404,7 +3478,7 @@ The Agency may approve the following courses:
 
 <details><summary>Amendment history</summary>
 
-- Clause 95(2)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 95(2)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3412,48 +3486,48 @@ The Agency may approve the following courses:
 
 #### 96 Approval of course
 
-(1) The Agency may approve a course if the applicant has complied with [clause 95](#DLM281994) and the Agency is satisfied that the course will meet the requirements specified in relation to the particular type of course in [clause 94](#DLM281992).
+(1) The Director may approve a course if the applicant has complied with [clause 95](#DLM281994) and the Director is satisfied that the course will meet the requirements specified in relation to the particular type of course in [clause 94](#DLM281992).
 
-(2) When approving a course, the Agency may impose conditions under which the course must be conducted.
+(2) When approving a course, the Director may impose conditions under which the course must be conducted.
 
-(3) Without limiting subclause (2), when approving a course, the Agency may allow the course to be conducted using an appropriately configured or loaded vehicle of a class other than the class to which the course relates.
+(3) Without limiting subclause (2), when approving a course, the Director may allow the course to be conducted using an appropriately configured or loaded vehicle of a class other than the class to which the course relates.
 
 <details><summary>Amendment history</summary>
 
-- Clause 96(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 96(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 96(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 96(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 96(3): added, on 4 October 1999, by [clause 20](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293689) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 96(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 96(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM281997"></a>
 
-#### 97 Agency may consent to modification of course
+#### 97 Director may consent to modification of course
 
-(1) The Agency may from time to time,—
+(1) The Director may from time to time,—
 
 - (a) on the application of the individual or organisation that applied to have the course approved or of an approved course provider, give consent to the modification of an approved course; or
 - (b) on the Agency’s own motion, require that a course be modified,—
 
-if the Agency is satisfied that the modification is necessary or desirable in order for the approved course to continue to meet the requirements specified in relation to the particular type of course in [clause 94](#DLM281992), or to meet those requirements in an improved way.
+if the Director is satisfied that the modification is necessary or desirable in order for the approved course to continue to meet the requirements specified in relation to the particular type of course in [clause 94](#DLM281992), or to meet those requirements in an improved way.
 
-(2) If the Agency consents to a course being modified or requires a course to be modified under subclause (1), the Agency must give reasonable notice in writing of the modification to any course provider who is providing the course.
+(2) If the Director consents to a course being modified or requires a course to be modified under subclause (1), the Director must give reasonable notice in writing of the modification to any course provider who is providing the course.
 
 <details><summary>Amendment history</summary>
 
-- Clause 97 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 97(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 97 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 97(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 97(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 97(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 97(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM281998"></a>
 
-#### 98 Agency may revoke course approval
+#### 98 Director may revoke course approval
 
-(1) The Agency may, by notice in writing, revoke the approval of a course granted under [clause 96](#DLM281995) if the holder of the course approval does not comply with conditions imposed under [clause 96(2)](#DLM281995) or a requirement imposed under [clause 97(1)](#DLM281997).
+(1) The Director may, by notice in writing, revoke the approval of a course granted under [clause 96](#DLM281995) if the holder of the course approval does not comply with conditions imposed under [clause 96(2)](#DLM281995) or a requirement imposed under [clause 97(1)](#DLM281997).
 
 (2) A notice of revocation must—
 
@@ -3463,8 +3537,8 @@ if the Agency is satisfied that the modification is necessary or desirable in or
 
 <details><summary>Amendment history</summary>
 
-- Clause 98 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 98(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 98 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 98(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3472,14 +3546,14 @@ if the Agency is satisfied that the modification is necessary or desirable in or
 
 <a id="DLM282200"></a>
 
-#### 99 Agency may approve course providers
+#### 99 Director may approve course providers
 
-The Agency may approve specific individuals or organisations to provide courses referred to in [clause 93](#DLM281990).
+The Director may approve specific individuals or organisations to provide courses referred to in [clause 93](#DLM281990).
 
 <details><summary>Amendment history</summary>
 
-- Clause 99 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 99: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 99 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 99: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3498,7 +3572,7 @@ To be approved, a course provider must—
 
 An applicant for approval as a course provider must—
 
-- (a) complete an application in a form approved by the Agency; and
+- (a) complete an application in a form approved by the Director; and
 - (b) pay the appropriate fee or fees (if any) specified or assessed in accordance with regulations made under the Act; and
 - (c) specify the approved course or courses that the applicant intends to provide; and
 - (d) produce details of the procedures that will be used to maintain a register of—
@@ -3510,7 +3584,7 @@ An applicant for approval as a course provider must—
 
 <details><summary>Amendment history</summary>
 
-- Clause 101(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 101(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3518,11 +3592,11 @@ An applicant for approval as a course provider must—
 
 #### 102 Approval as course provider
 
-(1) The Agency may approve a course provider if the applicant has complied with [clause 101](#DLM282202) and the Agency is satisfied that the course provider will meet the requirements specified in [clause 100](#DLM282201).
+(1) The Director may approve a course provider if the applicant has complied with [clause 101](#DLM282202) and the Director is satisfied that the course provider will meet the requirements specified in [clause 100](#DLM282201).
 
-(2) When approving a course provider, the Agency may impose conditions under which the course provider must conduct courses.
+(2) When approving a course provider, the Director may impose conditions under which the course provider must conduct courses.
 
-(3) The Agency must issue a certificate to the approved course provider, specifying—
+(3) The Director must issue a certificate to the approved course provider, specifying—
 
 - (a) the name of the course provider; and
 - (b) the name of the approved course or courses that the course provider is approved to provide.
@@ -3531,25 +3605,25 @@ An applicant for approval as a course provider must—
 
 - (a) the course provider must only credit a person with completing an approved course if that person has successfully completed the course in accordance with the course syllabus; and
 - (b) the course provider must retain for at least 12 months after an approved course has been conducted a record of the matters specified in subparagraphs (i), (ii), (iv), and (v) of [clauses 101(d)](#DLM282202) in relation to that course; and
-- (c) the course provider must comply with any requirements made in writing by the Agency to the course provider arising out of any audit under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+- (c) the course provider must comply with any requirements made in writing by the Director to the course provider arising out of any audit under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Clause 102(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 102(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 102(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 102(4)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 102(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 102(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 102(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 102(4)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM282204"></a>
 
-#### 103 Agency may revoke or suspend approval of course provider
+#### 103 Director may revoke or suspend approval of course provider
 
-(1) The Agency may, by notice in writing, revoke or suspend (in whole or in part) the approval of a course provider granted under [clause 102](#DLM282203) if—
+(1) The Director may, by notice in writing, revoke or suspend (in whole or in part) the approval of a course provider granted under [clause 102](#DLM282203) if—
 
 - (a) the course provider fails to comply with any instruction given under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
-- (b) the course provider fails to comply with a requirement made in writing by the Agency to the course provider arising out of an audit under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
+- (b) the course provider fails to comply with a requirement made in writing by the Director to the course provider arising out of an audit under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
 - (c) the course provider ceases to meet the requirements described in paragraphs (a) and (b) of [clause 100](#DLM282201).
 
 (2) The notice of revocation or suspension must—
@@ -3560,11 +3634,11 @@ An applicant for approval as a course provider must—
 
 <details><summary>Amendment history</summary>
 
+- Clause 103 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 103 heading: amended, on 1 October 2011, by [clause 41(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 103 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 103(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 103(1): amended, on 1 October 2011, by [clause 41(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 103(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 103(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 103(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 103(2): amended, on 1 October 2011, by [clause 41(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 103(2)(a): amended, on 1 October 2011, by [clause 41(4)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 103(2)(b): amended, on 1 October 2011, by [clause 41(5)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
@@ -3740,7 +3814,7 @@ Any condition or restriction that, immediately before 3 May 1999, applied to any
 (1) A person who, immediately before 3 May 1999, held a Class C or Class D licence and who applies under [clause 113](#DLM282223) for the issue of a passenger endorsement must—
 
 - (a) consent to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a passenger endorsement, and consent to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (b) be a person who the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) is a fit and proper person to be the holder of a passenger endorsement; and
+- (b) be a person who the Director is satisfied in accordance with [clause 35(1)](#DLM281504) is a fit and proper person to be the holder of a passenger endorsement; and
 - (c) if, in the 12 months immediately preceding the application the person has not successfully undergone a medical examination in accordance with regulation 26J and regulation 8(2)(a) of the Transport (Drivers Licensing) Regulations 1987, produce a medical certificate in accordance with [clause 44](#DLM281522).
 
 (2) *\[Revoked\]*
@@ -3749,7 +3823,7 @@ Any condition or restriction that, immediately before 3 May 1999, applied to any
 
 - Clause 114(1): amended, on 1 October 2011, by [clause 43(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956749) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 114(1)(a): amended, on 4 October 1999, by [clause 24](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293695) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 114(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 114(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 114(2): revoked, on 1 October 2011, by [clause 43(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956749) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
@@ -3761,13 +3835,13 @@ Any condition or restriction that, immediately before 3 May 1999, applied to any
 A person who, immediately before 3 May 1999, held a Class N licence and who applies under [clause 113](#DLM282223) to obtain a vehicle recovery endorsement must—
 
 - (a) consent to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a vehicle recovery endorsement, and consent to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (b) be a person who the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) is a fit and proper person to be the holder of a vehicle recovery endorsement; and
+- (b) be a person who the Director is satisfied in accordance with [clause 35(1)](#DLM281504) is a fit and proper person to be the holder of a vehicle recovery endorsement; and
 - (c) if, in the 12 months immediately preceding the application, the person has not successfully undergone a medical examination in accordance with regulation 26J and regulation 8(2)(a) of the Transport (Drivers Licensing) Regulations 1987, produce a medical certificate in accordance with [clause 44](#DLM281522).
 
 <details><summary>Amendment history</summary>
 
 - Clause 115(a): amended, on 4 October 1999, by [clause 25](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293696) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 115(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 115(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -4367,6 +4441,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436139) (LI 2020/322)
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2019](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264750) (LI 2019/259)
 
