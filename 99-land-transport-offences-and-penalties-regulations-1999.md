@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 April 2021
 
 Michael Hardie Boys, Governor-General
 
@@ -223,7 +223,7 @@ If a condition of a permit issued under section 5 of Land Transport Rule: Vehicl
 
 #### 6 Demerit points
 
-(1) The number of demerit points to be recorded by the Agency in respect of any person convicted of an offence described in [Schedule 2](#DLM280512) that was committed on or after 27 February 2005 is the number of demerit points shown in relation to the offence.
+(1) The number of demerit points to be recorded by the Director of Land Transport in respect of any person convicted of an offence described in [Schedule 2](#DLM280512) that was committed on or after 27 February 2005 is the number of demerit points shown in relation to the offence.
 
 (2) Despite subclause (1), no demerit points may be recorded in respect of any offence for which the defendant is disqualified from holding or obtaining a driver licence for a period of 6 months or more.
 
@@ -234,7 +234,7 @@ If a condition of a permit issued under section 5 of Land Transport Rule: Vehicl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 6(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 6(1): amended, on 27 February 2005, by [regulation 8(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 6(3): added, on 27 February 2005, by [regulation 8(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 6(3): amended, on 1 August 2011, by [regulation 5](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825825) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
@@ -750,7 +750,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
 | 4.7 | Responsibilities in relation to declarations | 2,000 | 2,000 | — | — |
 | *Operator Licensing 2017 (81001):* |  |  |  |  |  |
-| 2.4 | Holder of transport service licence must notify the Agency of specified changes, and within specified time | 1,000 | 2,000 | 500 | 1,000 |
+| 2.4 | Holder of transport service licence must notify the Director of Land Transport of specified changes, and within specified time | 1,000 | 2,000 | 500 | 1,000 |
 | 2.5(2) | Failure to display current transport service licence card | 2,000 | 10,000 | 400 | 2,000 |
 | 2.6(2) | Holder of transport service licence must ensure transport service licence card is displayed on vehicle | 2,000 | 10,000 | 400 | 2,000 |
 | 2.6(3) | Holder of vehicle recovery service licence must ensure certain information is displayed on vehicle in an approved form | 2,000 | 10,000 | 400 | 2,000 |
@@ -904,6 +904,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 1: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1: amended, on 17 January 2020, by [regulation 4](../2019/302-land-transport-offences-and-penalties-amendment-regulations-no-2-2019.md#LMS286348) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2019 (LI 2019/302).
 - Schedule 1: amended, on 10 January 2020, by [regulation 4](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286190) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019 (LI 2019/303).
@@ -1522,7 +1523,7 @@ Location:
   - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
   - □ (f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
   - □ (g) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment).
-- 2 You are required to immediately surrender your driver licence to me. It will be forwarded to the New Zealand Transport Agency.
+- 2 You are required to immediately surrender your driver licence to me. It will be forwarded to the New Zealand Transport Agency or the Director of Land Transport.
 - 2A If a blood sample has been taken, the suspension will cease to have effect when you are notified of the result of the blood test, but only if—
   - the blood test shows that you had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood or, if you have been convicted of 1 or more previous offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act in the last 4 years, 80 milligrams of alcohol per 100 millilitres of blood; and
   - the result of the blood test is notified to you before the close of the 28-day suspension period.
@@ -1540,7 +1541,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 ###### What are my appeal rights?
 
-- (1) In the first instance you may appeal to the New Zealand Transport Agency and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 101](../../../act/public/1998/110-land-transport-act-1998.md#DLM435069) and [109](../../../act/public/1998/110-land-transport-act-1998.md#DLM435088) of the Act.
+- (1) In the first instance you may appeal to the Director of Land Transport and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 101](../../../act/public/1998/110-land-transport-act-1998.md#DLM435069) and [109](../../../act/public/1998/110-land-transport-act-1998.md#DLM435088) of the Act.
 
 ###### What are the grounds for appeal?
 
@@ -1558,19 +1559,19 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 ###### How do I lodge an appeal?
 
-- (3) If you believe you have grounds for appealing against the suspension of your driver licence, you should contact the New Zealand Transport Agency by either calling the New Zealand Transport Agency help desk on free-phone \[*here specify the applicable telephone number*\] (in which case the appeal documents will be posted to you), or by obtaining the appeal documents from a New Zealand Transport Agency Regional Office. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations.
+- (3) If you believe you have grounds for appealing against the suspension of your driver licence, you should contact the Director of Land Transport by either calling the New Zealand Transport Agency help desk on free-phone \[*here specify the applicable telephone number*\] (in which case the appeal documents will be posted to you), or by obtaining the appeal documents from a New Zealand Transport Agency Regional Office. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations.
 
 ###### Who will determine my appeal?
 
-- (4) The initial appeal against the 28 day suspension of your driver licence will be determined by an employee of the New Zealand Transport Agency.
+- (4) The initial appeal against the 28 day suspension of your driver licence will be determined by a person authorised by the New Zealand Transport Agency or the Director of Land Transport.
 
 ###### Is there a time limit within which an appeal must be determined?
 
-- (5) The employee of the New Zealand Transport Agency who determines your appeal has 5 working days after an appeal has been lodged to either allow the appeal and remove the suspension or dismiss the appeal. You will be advised of the outcome of your appeal.
+- (5) The person authorised by the New Zealand Transport Agency or the Director of Land Transport to determine your appeal has 5 working days after an appeal has been lodged to either allow the appeal and remove the suspension or dismiss the appeal. You will be advised of the outcome of your appeal.
 
-###### Results of appeal to New Zealand Transport Agency
+###### Results of appeal to New Zealand Transport Agency or Director of Land Transport
 
-- (6) The employee of the New Zealand Transport Agency who determines your appeal will either allow the appeal or dismiss it. He or she may refuse to consider your appeal if satisfied that the appeal is frivolous or vexatious, or that you have provided insufficient information. If your appeal is not dismissed on these grounds, the person considering your appeal will allow it if satisfied that one of the grounds listed in paragraph 2 above is established. If he or she is not satisfied that one of the grounds listed in paragraph 2 is established, the appeal will be dismissed.
+- (6) The person authorised by the New Zealand Transport Agency or the Director of Land Transport to determine your appeal will either allow the appeal or dismiss it. He or she may refuse to consider your appeal if satisfied that the appeal is frivolous or vexatious, or that you have provided insufficient information. If your appeal is not dismissed on these grounds, the person considering your appeal will allow it if satisfied that one of the grounds listed in paragraph 2 above is established. If he or she is not satisfied that one of the grounds listed in paragraph 2 is established, the appeal will be dismissed.
 
 ###### Appeal to District Court
 
@@ -1579,7 +1580,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 ###### Return of licence
 
 - (8) If your appeal is allowed, or if before the suspension of your drivers licence ceases to have effect the Police finally decide not to take proceedings against you, or if proceedings have been taken and you are acquitted, the suspension will immediately cease to have effect. In these circumstances your licence will be returned to you at your last known place of residence or business or postal address, or held at the office of the New Zealand Transport Agency nominated by you in the statutory declaration that must accompany your appeal.
-- (9) If paragraph 8 does not apply you should contact a licensing agent appointed by the Agency after the expiry of the period of suspension of your driver licence.
+- (9) If paragraph 8 does not apply you should contact a licensing agent authorised by the New Zealand Transport Agency or the Director of Land Transport after the expiry of the period of suspension of your driver licence.
 
 ###### Where can I get further information?
 
@@ -1603,6 +1604,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 3 form: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 3 form: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 3 form: amended, on 1 August 2008, pursuant to [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2300,6 +2302,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
