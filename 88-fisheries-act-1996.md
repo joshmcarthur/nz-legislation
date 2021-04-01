@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-03-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 March 2021
+**Version as at:** 1 April 2021
 
 **Assent:** 13 August 1996
 
@@ -3534,6 +3534,12 @@ The explanatory note of an Order in Council made under [section 74(7)](#DLM39651
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2022-07-01
+
+[Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503537)
+
+This order deemed revoked on close of 30 June 2022 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -16642,6 +16648,26 @@ COC7A
 
 COC7B
 
+CRA1
+
+CRA2
+
+CRA3
+
+CRA4
+
+CRA5
+
+CRA6
+
+CRA7
+
+CRA8
+
+CRA9
+
+CRA10
+
 LFE11
 
 LFE12
@@ -16690,7 +16716,7 @@ SFE17
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5A: amended, on 1 April 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md#LMS319958) of the Fisheries (Schedule 5A—Rock Lobster) Order 2020 (LI 2020/37).
+- Schedule 5A: amended, on 1 April 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md#LMS319959) of the Fisheries (Schedule 5A—Rock Lobster) Order 2020 (LI 2020/37).
 - Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 14(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872263) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 14(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872263) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 5A: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 8(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872251) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
