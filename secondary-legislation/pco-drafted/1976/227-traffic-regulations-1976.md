@@ -10,9 +10,9 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 April 2021
 
 Edward Denis Blundell, Governor-General<br>By his Deputy, Richard Wild
 
@@ -61,8 +61,8 @@ In these regulations, unless the context otherwise requires,—
 
 **approved**—
 
-- (a) in relation to child restraints, means approved by the Agency under [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
-- (b) in relation to any other appliance, apparatus, device, system, component, equipment, or fitting, means approved by the Agency under these regulations
+- (a) in relation to child restraints, means approved by the Agency or the Director under [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
+- (b) in relation to any other appliance, apparatus, device, system, component, equipment, or fitting, means approved by the Agency or the Director under these regulations
 
 **articulated vehicle** means any motor vehicle with a trailer attached, so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle. Such a trailer shall be called a semi-trailer
 
@@ -86,6 +86,8 @@ In these regulations, unless the context otherwise requires,—
 **cycle** means a vehicle having at least 2 wheels and designed to be propelled solely by the muscular energy of the rider
 
 **direction-indicator lamp** means a lamp used for signalling an intention to change direction to the right or to the left
+
+**Director** means the Director of Land Transport appointed under [section 104A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
 
 **driver** means the driver of a vehicle; and includes the rider of a motorcycle or moped or cycle; and **drive** has a corresponding meaning
 
@@ -122,7 +124,7 @@ for the purpose of separating opposing traffic
 **gross vehicle mass**, in relation to any vehicle, means the greatest of the following masses:
 
 - (a) the mass specified as the gross vehicle mass by the manufacturer of the vehicle:
-- (b) the mass specified as the gross vehicle mass of the vehicle, or of a vehicle of that kind, by the Agency by notice in writing to the owner:
+- (b) the mass specified as the gross vehicle mass of the vehicle, or of a vehicle of that kind, by the Director by notice in writing to the owner:
 - (c) the mass of the vehicle, together with the load that the vehicle is for the time being carrying, including any equipment and accessories
 
 **headlamp** means a forward-facing vehicle lamp displaying a beam of light substantially white or amber in colour to provide illumination of the road ahead, incorporating one or both of—
@@ -237,7 +239,7 @@ and **park** has a corresponding meaning
 
 - (a) in relation to a vehicle with only 1 non-steering axle, means that axle:
 - (b) in relation to a vehicle with 2 or more non-steering axles, means a horizontal line at right angles to the longitudinal centre-line of the vehicle and midway between the first and last non-steering axles:
-- (c) in relation to a vehicle with no non-steering axle, means a horizontal line at right angles to the longitudinal centre-line of the vehicle at a point to be determined by the Agency
+- (c) in relation to a vehicle with no non-steering axle, means a horizontal line at right angles to the longitudinal centre-line of the vehicle at a point to be determined by the Director
 
 **reflective material** means any material or surface that reflects a beam of light generally parallel to the path of the beam and in an opposite direction to that path
 
@@ -323,7 +325,7 @@ provided that if a roadway is marked with a centre line or lane line to show the
 - (g) any invalid wheelchair not propelled by mechanical power:
 - (h) any other contrivance specified by the Agency by notice in the *Gazette*
 
-**vehicle compliance certifier** means a person appointed by the Agency under land transport rules to certify motor vehicles in accordance with those rules
+**vehicle compliance certifier** means a person authorised in that capacity by the Agency or the Director under land transport rules to certify motor vehicles in accordance with those rules
 
 **warrant of fitness**, except in the definition in this regulation of the term evidence of vehicle inspection, means evidence of vehicle inspection
 
@@ -350,8 +352,10 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **all terrain vehicle**: inserted, on 1 November 1993, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
 - Regulation 2 **approved**: replaced, on 1 September 1984, by regulation 3(1) of the Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
+- Regulation 2 **approved** paragraph (a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **approved** paragraph (a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **approved** paragraph (a): amended, on 1 April 2002, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 2 **approved** paragraph (b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **approved** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **Authority**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **auxiliary headlamp**: amended, on 1 August 1987, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
@@ -359,13 +363,14 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **centre line**: replaced, on 1 September 1997, by [regulation 2(1)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
 - Regulation 2 **certificate of fitness or permit**: replaced, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 - Regulation 2 **controlling authority**: amended, on 22 December 1983, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 9 (SR 1983/282).
+- Regulation 2 **Director**: inserted, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **driver**: amended, on 1 March 1984, by regulation 2(3) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
 - Regulation 2 **evidence of vehicle inspection**: inserted, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 - Regulation 2 **fire authority**: revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Regulation 2 **flush median**: inserted, on 1 September 1997, by [regulation 2(2)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
 - Regulation 2 **gross vehicle mass**: inserted, on 1 September 1999, by [regulation 2(1)](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) of the Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Regulation 2 **gross vehicle mass** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **gross vehicle mass** paragraph (b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **heavy motor vehicle**: amended, on 1 November 1989, by regulation 2 of the Traffic Regulations 1976, Amendment No 20 (SR 1989/312).
 - Regulation 2 **intersection** second proviso: amended, on 1 July 1992, by regulation 2(2) of the Transport Regulations 1976, Amendment No 23 (SR 1992/184).
 - Regulation 2 **invalid carriage**: revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -394,7 +399,7 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **power cycle**: revoked, on 1 March 1984, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
 - Regulation 2 **rail service**: revoked, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Regulation 2 **rail vehicle**: inserted, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Regulation 2 **rear axis** paragraph (c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **rear axis** paragraph (c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **reflective material**: inserted, on 16 April 1998, by [regulation 2(2)](../1998/45-traffic-amendment-regulations-1998.md#DLM245704) of the Traffic Amendment Regulations 1998 (SR 1998/45).
 - Regulation 2 **road**: amended, on 22 December 1983, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 9 (SR 1983/282).
 - Regulation 2 **roadway**: amended, on 27 February 2005, by [regulation 3(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
@@ -416,7 +421,7 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **vehicle** paragraph (d): revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2 **vehicle** paragraph (h): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **vehicle compliance certifier**: inserted, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
-- Regulation 2 **vehicle compliance certifier**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **vehicle compliance certifier**: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **warrant of appointment**: revoked, on 1 July 1992, by regulation 2(5) of the Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
 - Regulation 2 **warrant of fitness**: replaced, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 - Regulation 2 **zone parking control**: inserted, on 4 April 1996, by regulation 2 of the Traffic Regulations 1976, Amendment No 28 (SR 1996/43).
@@ -3514,6 +3519,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
