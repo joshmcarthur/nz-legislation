@@ -10,9 +10,9 @@ gazetted: "2020-02-27"
 
 # Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/14/en/2020-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/14/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2020
+**Version as at:** 1 April 2021
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020: revoked, on 1 April 2021, by [clause 4](../2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453386) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
+
+</details>
 
 This order is made under [section 452(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026) and (2)(c) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) on the advice and with the consent of the Executive Council.
 
@@ -111,5 +117,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16): [clause 4](../2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453386)
 
 Subordinate Legislation Confirmation Act 2020 (2020 No 66): [section 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md)
