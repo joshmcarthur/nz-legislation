@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2019-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2019
+**Version as at:** 1 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -2237,7 +2237,7 @@ SR 1976/227 [r 31(1), (4), (6)](../1976/227-traffic-regulations-1976.md#DLM51070
 
 (3) [Clause 7.12](#DLM303630) does not apply to any driver of or rider on an all terrain vehicle, a motorcycle, or a moped who is—
 
-- (a) driving or riding in accordance with the terms and conditions of any certificate of exemption issued by the Agency under [clause 7.14](#DLM303632); and
+- (a) driving or riding in accordance with the terms and conditions of any certificate of exemption issued by the Director of Land Transport under [clause 7.14](#DLM303632); and
 - (b) carrying that certificate of exemption; and
 - (c) travelling at a speed not exceeding 50 km per hour.
 
@@ -2245,7 +2245,7 @@ SR 1976/227 [r 31(2), (3)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 <details><summary>Amendment history</summary>
 
-- Clause 7.13(3)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 7.13(3)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2253,17 +2253,17 @@ SR 1976/227 [r 31(2), (3)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 #### 7.14 Certificate of exemption
 
-(1) The Agency may issue a certificate of exemption from the requirement in [clause 7.12](#DLM303630) to wear a safety helmet to any person who produces a medical certificate, issued by a health practitioner not more than 60 days before the date on which the person applies to the Agency, to the effect that the person is unable, because of a medical condition, to wear a safety helmet.
+(1) The Director of Land Transport may issue a certificate of exemption from the requirement in [clause 7.12](#DLM303630) to wear a safety helmet to any person who produces a medical certificate, issued by a health practitioner not more than 60 days before the date on which the person applies to the Director of Land Transport, to the effect that the person is unable, because of a medical condition, to wear a safety helmet.
 
-(2) A certificate of exemption is current for a period not exceeding 2 years, and is subject to any terms and conditions that the Agency thinks fit to impose.
+(2) A certificate of exemption is current for a period not exceeding 2 years, and is subject to any terms and conditions that the Director of Land Transport thinks fit to impose.
 
 SR 1976/227 [r 31(3A), (3B)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 <details><summary>Amendment history</summary>
 
+- Clause 7.14(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 7.14(1): amended, on 1 June 2019, by [clause 14](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136251) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
-- Clause 7.14(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 7.14(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 7.14(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2400,7 +2400,7 @@ A road user must exercise due care towards—
 
 (1) This clause applies to the driver of a small passenger service vehicle that is fitted with 1 or more child safety locks.
 
-(2) The driver must ensure that a sign approved by the Agency is displayed at the handle on the outside of each door that is fitted with a child safety lock.
+(2) The driver must ensure that a sign approved by the Director of Land Transport is displayed at the handle on the outside of each door that is fitted with a child safety lock.
 
 (3) The driver must ensure that a child safety lock is used only at the request of—
 
@@ -2409,7 +2409,8 @@ A road user must exercise due care towards—
 
 <details><summary>Amendment history</summary>
 
-- Clause 7.3: inserted, on 1 November 2009, by [clause 29](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255799) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 7.23: inserted, on 1 November 2009, by [clause 29](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255799) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 7.23(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2925,11 +2926,11 @@ SR 1976/227 [r 38](../1976/227-traffic-regulations-1976.md#DLM51105)
 
 (6) A person riding, or being carried on, a cycle on a road who is stopped by an enforcement officer must, if so requested by that or any other enforcement officer, produce for inspection by the officer the person's safety helmet or proof of an exemption granted under subclause (7).
 
-(7) Subclauses (1) and (5) do not apply to a person if the Agency grants the person a written exemption from the requirement to wear a safety helmet on the grounds of religious belief or physical disability or other reasonable grounds.
+(7) Subclauses (1) and (5) do not apply to a person if the Director of Land Transport grants the person a written exemption from the requirement to wear a safety helmet on the grounds of religious belief or physical disability or other reasonable grounds.
 
-(8) The Agency may at any time revoke in writing an exemption granted under subclause (7).
+(8) The Director of Land Transport may at any time revoke in writing an exemption granted under subclause (7).
 
-(9) The Agency may, by notice in the *Gazette*, approve types of safety helmets for use under this clause.
+(9) The Director of Land Transport may, by notice in the *Gazette*, approve types of safety helmets for use under this clause.
 
 (10) In proceedings for an offence of breaching this clause, proof that a safety helmet worn by the defendant did not bear a standard specification mark or a registered trademark is, until the contrary is proved, sufficient evidence that the helmet was not of an approved standard.
 
@@ -2940,9 +2941,9 @@ SR 1976/227 [r 38A](../1976/227-traffic-regulations-1976.md#DLM51109)
 - Clause 11.8(2)(a): amended, on 1 November 2012, by [clause 9(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 11.8(2)(b): replaced, on 1 November 2012, by [clause 9(2)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 11.8(2)(c): replaced, on 1 November 2012, by [clause 9(3)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
-- Clause 11.8(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 11.8(8): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 11.8(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 11.8(7): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11.8(8): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11.8(9): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3193,6 +3194,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 [Land Transport (Road User) Amendment Rule 2019](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136217) (LI 2019/83)
 
