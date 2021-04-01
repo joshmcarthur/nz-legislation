@@ -9,9 +9,9 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 1 October 1992
 
@@ -206,8 +206,8 @@ provided that, in the case of a ship not having a stern post or rudder stock, th
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 9 June 1999, by [section 2(1)](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30532) of the Ship Registration Amendment Act 1999 (1999 No 67).
-- Section 3(3): repealed, on 9 June 1999, by [section 2(2)](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30532) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 3(1): amended, on 9 June 1999, by [section 2(1)](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30532) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
+- Section 3(3): repealed, on 9 June 1999, by [section 2(2)](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30532) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 
 </details>
 
@@ -240,6 +240,22 @@ Shipping Registration Act 1981 s 9 (Aust)
 - (b) the ship is one that would be required to be registered either in Part A or Part B of the Register, if it were owned by a New Zealand citizen.
 
 1987 No 184 s 3; Shipping Registration Act 1981 ss 5, 6, 7 (Aust)
+
+<a id="LMS482720"></a>
+
+#### 5A Act is maritime Act
+
+(1) This Act is a maritime Act under [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+
+(2) This has the effect that transport instruments may be made for the purposes of this Act under [section 452B](../1994/104-maritime-transport-act-1994.md#LMS482571) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a maritime Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 April 2021, by [section 60(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290407) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM275941"></a>
 
@@ -508,7 +524,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(b): amended, on 9 June 1999, by [section 3](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30533) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 14(1)(b): amended, on 9 June 1999, by [section 3](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30533) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 - Section 14(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -773,7 +789,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 21(6): added, on 9 June 1999, by [section 4](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30534) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 21(6): added, on 9 June 1999, by [section 4](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30534) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 
 </details>
 
@@ -993,7 +1009,7 @@ the Registrar shall, subject to subsection (3), either enter the alteration on t
 <details><summary>Amendment history</summary>
 
 - Section 30(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 30(5): added, on 9 June 1999, by [section 5](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30535) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 30(5): added, on 9 June 1999, by [section 5](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30535) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 
 </details>
 
@@ -1059,7 +1075,7 @@ the owner of the ship shall, immediately after obtaining knowledge of the event,
 
 <details><summary>Amendment history</summary>
 
-- Section 32(3A): inserted, on 9 June 1999, by [section 6](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30536) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 32(3A): inserted, on 9 June 1999, by [section 6](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30536) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 - Section 32(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1275,7 +1291,7 @@ enter in the Register the name of that person as mortgagee of the ship or share 
 
 <details><summary>Amendment history</summary>
 
-- Section 45: substituted, on 9 June 1999, by [section 7](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30537) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 45: substituted, on 9 June 1999, by [section 7](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30537) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 
 </details>
 
@@ -1916,7 +1932,7 @@ Where the Registrar requires any person to furnish evidence of a transmission of
 
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted, on 9 June 1999, by [section 8](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30538) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 81: substituted, on 9 June 1999, by [section 8](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30538) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 
 </details>
 
@@ -2282,6 +2298,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 60](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290407)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
