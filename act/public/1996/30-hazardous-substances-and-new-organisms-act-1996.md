@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2020-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 10 June 1996
 
@@ -4467,8 +4467,8 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 - (a) WorkSafe must ensure that the provisions of this Act in respect of disposal and ecotoxic controls, and equivalent conditions in group standards issued under [section 96B](#DLM384637) that relate to hazardous substances, are enforced in any workplace:
 - (b) WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
-- (c) the New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
-- (d) the Commissioner of Police (after consultation with the New Zealand Transport Agency) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
+- (c) the New Zealand Transport Agency or the Director of Land Transport may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
+- (d) the Commissioner of Police (after consultation with the New Zealand Transport Agency or the Director of Land Transport) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (da) in relation to the retail sale of fireworks, the Commissioner of Police must ensure that any restrictions and prohibitions imposed under this Act are enforced:
 - (e) the Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in or on any aircraft and that the provisions of this Act relating to the discharge of hazardous substances from an aircraft are enforced:
 - (f) the Director of Maritime New Zealand shall ensure that the provisions of this Act are enforced in or on any ship:
@@ -4498,8 +4498,10 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 - Section 97(1): amended, on 30 October 2003, by [section 44](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215489) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 97(1)(a): replaced, on 1 December 2017, by [section 37(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(1)(b): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)(c): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 97(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(c): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 97(1)(d): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 97(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(d): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)(da): inserted, on 1 December 2017, by [section 37(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -10242,6 +10244,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426296) (LI 2020/286)
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
