@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 April 2021
 
 **Assent:** 5 April 2004
 
@@ -216,6 +216,34 @@ Annex to the Convention, Chapter XI-2 r 1; Code, Part A s 2
 #### 6 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="LMS481958"></a>
+
+#### 6A Act is maritime Act
+
+(1) This Act is a maritime Act under [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+
+(2) This has the effect that transport instruments may be made for the purposes of this Act under [section 452B](../1994/104-maritime-transport-act-1994.md#LMS482571) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a maritime Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 April 2021, by [section 23](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290350) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481960"></a>
+
+#### 6B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS483189) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6B: inserted, on 1 April 2021, by [section 23](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290350) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM241696"></a>
 
@@ -1505,7 +1533,7 @@ No employee of a port facility or an organisation servicing a port facility, or 
 
 #### 64 Right of appeal to District Court
 
-(1) A person has a right of appeal to the District Court if affected by a decision of the chief executive under [section 23](#DLM241816), [section 25](#DLM241818), [section 41](#DLM241835), or [section 43](#DLM241837).
+(1) A person has a right of appeal to the District Court if affected by a decision of the chief executive under [section 23](#DLM241816), [section 25](#DLM241818), [section 41](#DLM241835), [section 43](#DLM241837), or [section 77](#DLM241879) (other than any decision made in relation to a class exemption under section 77, including a decision to grant (or not to grant), to amend, or to revoke a class exemption).
 
 (2) The court may confirm, reverse, or modify the decision appealed against.
 
@@ -1522,6 +1550,7 @@ No employee of a port facility or an organisation servicing a port facility, or 
 
 <details><summary>Amendment history</summary>
 
+- Section 64(1): amended, on 1 April 2021, by [section 24](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448505) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1682,14 +1711,16 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 
 (2) Regulations made under this section may prescribe offences and penalties for contravention of, or non-compliance with, their provisions, on the conviction of any offender, not exceeding,—
 
-- (a) in the case of an individual, a fine of $5,000; and
-- (b) in the case of a body corporate, a fine of $30,000.
+- (a) in the case of an individual, a fine of $10,000; and
+- (b) in the case of a body corporate, a fine of $50,000.
 
 (3) For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 76(2)(a): amended, on 1 April 2021, by [section 25(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290351) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 76(2)(b): amended, on 1 April 2021, by [section 25(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290351) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -1697,23 +1728,47 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 
 #### 77 Exemptions from regulations
 
-(1) The chief executive may, if he or she considers it appropriate and on the conditions that he or she considers appropriate, exempt any person, ship, or port facility from any requirement specified in regulations made under this Act.
+(1) The chief executive may, if the chief executive thinks it appropriate,—
 
-(2) The chief executive may not grant an exemption under subsection (1) unless he or she is satisfied in the circumstances that—
+- (a) exempt 1 or more named or specified persons, ships, port facilities, or other things from 1 or more specified requirements in a regulation made under this Act; or
+- (b) exempt any class of person, ship, port facility, or other thing from 1 or more specified requirements in a regulation made under this Act.
 
-- (a) the exemption will not breach New Zealand's international obligations under any maritime convention; and
-- (b) 1 or more of the following applies:
-  - (i) the prescribed requirements have been substantially complied with and that further compliance is unnecessary; or
-  - (ii) the action taken or provision made in respect of the matter to which the prescribed requirements relate is as effective or more effective than actual compliance with the prescribed requirements; or
-  - (iii) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
-  - (iv) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
-- (c) the risk to safety will not be significantly increased by the granting of the exemption.
+(2) The chief executive must not grant an exemption unless satisfied that—
 
-(3) The number and nature of any exemptions granted under subsection (1) must be notified as soon as practicable in the *Gazette*.
+- (a) granting the exemption will not breach New Zealand’s obligations under any convention; and
+- (b) one of the following applies:
+  - (i) the requirement has been substantially complied with and further compliance is unnecessary:
+  - (ii) the manner in which the requirement has been, or is sought to be, fulfilled is as effective as or more effective than actual compliance with the requirement:
+  - (iii) the requirement is clearly unreasonable or inappropriate in this particular case:
+  - (iv) events have occurred that make the requirement unnecessary or inappropriate in this particular case; and
+- (c) the risk to security will not be significantly increased by granting the exemption.
 
-(4) Nothing in this section applies in any case where the Maritime Rules specify that exemptions may not be granted.
+(3) The power under subsection (1) must not be used to provide an exemption from a requirement of a regulation if the relevant regulation specifically provides that no exemptions from the requirement may be granted.
 
-1994 No 104 [s 47](../1994/104-maritime-transport-act-1994.md#DLM335714)
+(4) This section does not limit or affect any other power of exemption conferred on any person under this Act or any other maritime Act.
+
+(5) [Sections 40AA(5), (7), and (8)](../1994/104-maritime-transport-act-1994.md#LMS482366) and [40AB](../1994/104-maritime-transport-act-1994.md#LMS482367), and [subpart 2](../1994/104-maritime-transport-act-1994.md#LMS482632) of Part 3 of Schedule 1AA of the Maritime Transport Act 1994 apply with any necessary modifications to exemptions granted under subsection (1), but, to avoid doubt, the definition of class exemption in section 40AA(8) of that Act must be read as referring to a class exemption granted under subsection (1)(b) of this section.
+
+(6) An exemption granted under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* (and include the text of the exemption) |  |
+|  | • publish it on the Agency’s Internet site |  |
+|  | • comply with [section 40AA(7)](../1994/104-maritime-transport-act-1994.md#LMS482366) of the Maritime Transport Act 1994 |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 77: replaced, on 1 April 2021, by [section 26](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290353) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM241880"></a>
 
@@ -1840,15 +1895,74 @@ For the purposes of any inspection or audit carried out in respect of any person
 
 (1)–(8) *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM338804).*
 
-(9) The [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (SR 1998/444) are amended in the manner set out in [Part 1](#DLM241892) of the Schedule.
+(9) The [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (SR 1998/444) are amended in the manner set out in [Part 1](#DLM241892) of Schedule 1.
 
-(10) The Maritime Rules are amended in the manner set out in [Part 2](#DLM241895) of the Schedule.
+(10) The Maritime Rules are amended in the manner set out in [Part 2](#DLM241895) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(9): amended, on 1 April 2021, by [section 27](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290354) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 81(10): amended, on 1 April 2021, by [section 27](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290354) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS483189"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6B](#LMS481960)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2021, by [section 29](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290356) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS483188"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Transport) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 April 2021, by [section 29](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290356) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS483185"></a>
+
+#### 1 Interpretation
+
+In this Part, **amendment Act** means the [Regulatory Systems (Transport) Amendment Act 2021](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290305).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 April 2021, by [section 29](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290356) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS483187"></a>
+
+#### 2 Pre-existing exemptions from regulations made under section 77
+
+Any exemption granted under [section 77](#DLM241879) before [section 26](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290353) of the amendment Act comes into force continues to have effect as if that section had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 April 2021, by [section 29](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290356) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM241891"></a>
 
-## Schedule Consequential amendments to Maritime Regulations and Maritime Rules
+## Schedule 1 Consequential amendments to Maritime Regulations and Maritime Rules
 
 [s 81(9), (10)](#DLM241890)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 schedule number: inserted, on 1 April 2021, by [section 28](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290355) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM1801600"></a>
 
@@ -1905,6 +2019,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 2](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290357)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
