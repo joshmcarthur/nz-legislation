@@ -10,7 +10,9 @@ gazetted: "2019-11-28"
 
 # Railways Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/286/en/2019-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/286/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 25th day of November 2019
 
 Present:<br>Hon Kelvin Davis presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [sections 59](../../../act/public/2005/37-railways-act-2005.md#DLM342639) and [60](../../../act/public/2005/37-railways-act-2005.md#DLM342640) of the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567) on the advice and with the consent of the Executive Council.
 
@@ -69,7 +77,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS28
 
 (1) This regulation and [regulations 6 to 9](#LMS283892) apply to a licence holder that is a rail operator or an access provider.
 
-(2) The licence holder must pay annual safety charges to the Agency for the purpose of meeting, or assisting in meeting, the costs and expenses incurred by the Agency in performing or exercising functions, duties, or powers, or in providing services, under—
+(2) The licence holder must pay annual safety charges to the Agency for the purpose of meeting, or assisting in meeting, the costs and expenses incurred by the Agency or the Director in performing or exercising functions, duties, or powers, or in providing services, under—
 
 - (a) the Act; or
 - (b) the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229); or
@@ -88,7 +96,7 @@ k x 13.2 cents = $c
 
 where—
 
-*k* is the number of passenger service kilometres assessed by the Agency as having been operated by the licence holder during the previous year
+*k* is the number of passenger service kilometres assessed by the Director as having been operated by the licence holder during the previous year
 
 *$c* is the charge payable.
 
@@ -98,9 +106,17 @@ k x 6.6 cents = $c
 
 where—
 
-*k* is the number of network traffic kilometres assessed by the Agency as having been operated during the previous year on the railway line whose use is controlled by the licence holder
+*k* is the number of network traffic kilometres assessed by the Director as having been operated during the previous year on the railway line whose use is controlled by the licence holder
 
 *$c* is the charge payable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 5(5) formula item k: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 5(6) formula item k: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 <a id="LMS283892"></a>
 
@@ -120,7 +136,13 @@ where—
 - (a) a rail operator that operated more than 2,500,000 passenger service kilometres in the previous year; or
 - (b) an access provider that had more than 5,000,000 network traffic kilometres operated on its railway line in the previous year.
 
-(3) In this regulation, any reference to a number of passenger service kilometres or network traffic kilometres is a reference to the number of those kilometres assessed by the Agency for the purposes of this regulation.
+(3) In this regulation, any reference to a number of passenger service kilometres or network traffic kilometres is a reference to the number of those kilometres assessed by the Director for the purposes of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 <a id="LMS283893"></a>
 
@@ -179,21 +201,28 @@ where—
 
 (1) For the purposes of [section 16(1)(c)](../../../act/public/2005/37-railways-act-2005.md#DLM342279) of the Act, the fee that must accompany an application for a licence is $120.
 
-(2) After an application for a licence has been considered and decided by the Agency, the applicant must pay to the Agency a fee that is calculated in accordance with the following formula:
+(2) After an application for a licence has been considered and decided by the Director, the applicant must pay to the Agency a fee that is calculated in accordance with the following formula:
 
 (h – 1) x $120 = $f
 
 where—
 
-*h* is the sum of the number of hours (including part-hours) spent by each employee or agent of the Agency in considering and deciding the application (including consideration and approval of the applicant’s safety case under section 32 of the Act)
+*h* is the sum of the number of hours (including part-hours) spent by a person authorised in that capacity by the Agency or the Director in considering and deciding the application (including consideration and approval of the applicant’s safety case under section 32 of the Act)
 
 *$f* is the fee payable.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 10(2) formula item h: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
 <a id="LMS283900"></a>
 
-#### 11 Fees for other Agency activities
+#### 11 Fees for other activities of the Agency or the Director
 
-(1) This regulation imposes a fee for the following activities of the Agency:
+(1) This regulation imposes a fee for the following activities of the Agency or the Director:
 
 - (a) assisting, under an agreement entered into under subclause (4), in the development of any of the following:
   - (i) an application under section 16 of the Act:
@@ -202,13 +231,13 @@ where—
 - (b) considering and deciding on the replacement or variation of a safety case under [section 35](../../../act/public/2005/37-railways-act-2005.md#DLM342609) of the Act:
 - (c) activities in relation to any non-compliance with the Act by a rail participant.
 
-(2) A rail participant for which the Agency performs an activity must pay to the Agency a fee that is calculated in accordance with the following formula:
+(2) A rail participant for which the Agency or the Director performs an activity must pay to the Agency a fee that is calculated in accordance with the following formula:
 
 h x $120 = $f
 
 where—
 
-*h* is the sum of the number of hours (including part-hours) spent by each employee or agent of the Agency in performing the activity
+*h* is the sum of the number of hours (including part-hours) spent by a person authorised in that capacity by the Agency or the Director in performing the activity
 
 *$f* is the fee payable.
 
@@ -222,13 +251,23 @@ where—
 - (f) requiring the preparation of a safety improvement plan under [section 36](../../../act/public/2005/37-railways-act-2005.md#DLM342610) of the Act:
 - (g) giving notice that remedial action by a rail participant is necessary under [section 42](../../../act/public/2005/37-railways-act-2005.md#DLM342618) of the Act.
 
-(4) The Agency may enter into an agreement with a rail participant under which the Agency will provide the assistance referred to in subclause (1)(a).
+(4) The Agency or the Director may enter into an agreement with a rail participant under which the Agency or the Director will provide the assistance referred to in subclause (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 11(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 11(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 11(2) formula item h: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 11(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 <a id="LMS283902"></a>
 
 #### 12 Costs of safety assessments
 
-(1) A rail participant must reimburse the Agency for costs incurred in carrying out, or in paying for the carrying out of, a safety assessment under [section 37](../../../act/public/2005/37-railways-act-2005.md#DLM342613) of the Act.
+(1) A rail participant must reimburse the Agency for costs incurred by the Agency or the Director in carrying out, or in paying for the carrying out of, a safety assessment under [section 37](../../../act/public/2005/37-railways-act-2005.md#DLM342613) of the Act.
 
 (2) The rail participant must also pay to the Agency a charge that is calculated in accordance with the following formula:
 
@@ -236,22 +275,38 @@ h x $120 = $c
 
 where—
 
-*h* is the sum of the number of hours (including part-hours) spent by each employee or agent of the Agency or by any safety assessor in performing the activity
+*h* is the sum of the number of hours (including part-hours) spent by each person authorised in that capacity by the Agency or the Director or by any safety assessor in performing the activity
 
 *$c* is the charge payable.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 12(2) formula item h: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
 <a id="LMS283903"></a>
 
-#### 13 Charges to reimburse Agency expenses
+#### 13 Charges to reimburse expenses of the Agency or the Director
 
-(1) A rail participant that is required to pay a fee or costs under [regulation 10](#LMS283898), [11](#LMS283900), or [12](#LMS283902) for an activity of the Agency must also pay charges under this regulation.
+(1) A rail participant that is required to pay a fee or costs under [regulation 10](#LMS283898), [11](#LMS283900), or [12](#LMS283902) for an activity of the Agency or the Director must also pay charges under this regulation.
 
-(2) The rail participant must pay to the Agency a charge for any reasonable expenses (including for travelling time and accommodation) incurred by the employee or agent of the Agency in carrying out the activity.
+(2) The rail participant must pay to the Agency a charge for any reasonable expenses (including for travelling time and accommodation) incurred by the person authorised in that capacity by the Agency or the Director in carrying out the activity.
 
-(3) The rail participant must pay to the Agency a charge in the amount of the following expenses incurred by the Agency in engaging a contractor to carry out the activity:
+(3) The rail participant must pay to the Agency a charge in the amount of the following expenses incurred by the Agency or the Director in engaging a contractor to carry out the activity:
 
 - (a) the contractor’s remuneration:
 - (b) any reasonable expenses (including for travelling time and accommodation) incurred by the contractor in carrying out the activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 13(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 13(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 13(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 ### Administration of charges and fees
 
@@ -267,8 +322,14 @@ Charges and fees under these regulations are exclusive of goods and services tax
 
 The Agency may waive or refund the whole or any part of a charge or fee payable under [regulation 5](#LMS283891), [10](#LMS283898), [11](#LMS283900), or [12](#LMS283902) if—
 
-- (a) the activity or application is of a minor nature and the work of, or expense to, the Agency is reduced to an extent that justifies the waiver or refund; or
+- (a) the activity or application is of a minor nature and the work of, or expense to, the Agency or the Director is reduced to an extent that justifies the waiver or refund; or
 - (b) in all the circumstances of the case, it would be inappropriate to require the charge or fee to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 ### Matters prescribed for the Act
 
@@ -378,4 +439,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 28 November 2019.
 
-These regulations are administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Railways Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
