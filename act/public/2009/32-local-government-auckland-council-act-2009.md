@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 22 September 2009
 
@@ -1092,6 +1092,8 @@ No person may be a member of more than 1 local board at the same time.
 
 **director** includes the chairperson and the deputy chairperson of the board of directors of Auckland Transport
 
+**Director of Land Transport** means the Director of Land Transport appointed under [section 104A](../2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
+
 **New Zealand Railways Corporation** means the corporation constituted under [section 4](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57605) of the New Zealand Railways Corporation Act 1981
 
 **New Zealand Transport Agency** means the Crown entity established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003.
@@ -1102,6 +1104,7 @@ No person may be a member of more than 1 local board at the same time.
 
 - Section 37: substituted, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 37(1) **Auckland transport system** paragraph (a)(ii): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 37(1) **Director of Land Transport**: inserted, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
@@ -1278,13 +1281,14 @@ The functions of Auckland Transport are to—
 - (c) carry out research and provide education and training in relation to land transport in Auckland; and
 - (d) undertake any other transport functions that the Auckland Council may lawfully direct it to perform or delegate to it (for example, management of off-street parking facilities owned by the Council); and
 - (e) without limiting paragraph (d), undertake any transport functions expressly conferred on the Auckland Council by any enactment (for example, under a local Act) that the Council may lawfully direct it to perform or delegate to it; and
-- (f) undertake or exercise any functions, powers, and duties in respect of State highways that the New Zealand Transport Agency may lawfully delegate to it; and
+- (f) undertake or exercise any functions, powers, and duties in respect of State highways that the New Zealand Transport Agency or the Director of Land Transport may lawfully delegate to it; and
 - (g) undertake any other functions that are given to it by this Act or any other enactment, or that are incidental and related to, or consequential upon, any of its functions under this Act or any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 45: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 45(a): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 45(f): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3353,6 +3357,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
