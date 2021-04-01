@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 1 April 2021
 
 **Assent:** 20 December 1994
 
@@ -810,8 +810,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
     - (B) an amount imposed under [section 157](#DLM356984) of this Act or payable under [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985:
     - (C) an amount payable by a payer (as defined in [section 153](../1991/142-child-support-act-1991.md#DLM256551) of the Child Support Act 1991) under [Part 10](../1991/142-child-support-act-1991.md#DLM256550) of the Child Support Act 1991:
     - (CB) an amount required to be deducted under subpart 1 of [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029) of the KiwiSaver Act 2006:
-    - (CC) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
-    - (CD) an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of the KiwiSaver Act 2006:
+    - (CC) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions:
+    - (CD) an amount of compulsory employer contributions unpaid, specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of the KiwiSaver Act 2006:
     - (D) a salary or wage deduction (as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011), or an amount recovered in accordance with [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of that Act:
   - (iv) a credit of tax under a tax law:
   - (v) a tax of the general character described in any of paragraphs (i) to (iv)—
@@ -822,7 +822,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
   - (vi) interest imposed under [Part 7](#DLM354985):
   - (vii) subject to paragraph (b), a civil penalty:
-  - (viii) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
+  - (viii) *\[Repealed\]*
   - (ix) financial support (as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991):
   - (x) an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
   - (xi) *\[Repealed\]*
@@ -1386,11 +1386,12 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **tax** paragraph (a)(iii)(B): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax** paragraph (a)(iii)(CB): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 3(1) **tax** paragraph (a)(iii)(CC): inserted, on 1 April 2008, by [section 14(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (a)(iii)(CC): replaced, on 1 April 2021, by [section 144(4)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax** paragraph (a)(iii)(CD): inserted, on 1 April 2008, by [section 14(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (a)(iii)(CD): amended, on 1 April 2021, by [section 144(4)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax** paragraph (a)(iii)(D): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (a)(v)(A): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 3(1) **tax** paragraph (a)(viii): replaced, on 1 April 2008, by [section 14(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (a)(viii): repealed, on 1 April 2021, by [section 144(4)(c)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax** paragraph (a)(x): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (a)(x): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) **tax** paragraph (a)(xi): repealed, on 1 April 2019, by [section 5(62)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1534,7 +1535,7 @@ For example, a reference to paragraph (f) is to be construed as a reference to p
 - (aa) deductions of levies under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act; or
 - (b) deductions under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (bb) deductions under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); or
-- (bc) amounts of compulsory employer contributions that must be paid under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act; or
+- (bc) amounts of [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions paid or to be paid to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of that Act; or
 - (c) salary or wage deductions under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
 where the relevant liabilities arise or are to be performed at the same time as the tax liabilities under the PAYE rules.
@@ -1579,7 +1580,7 @@ the relevant provision is to be read as if it referred with respect to both obje
 - Section 4A(3)(aa): inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 4A(3)(aa): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)(bb): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 4A(3)(bc): inserted, on 1 April 2008, by [section 16](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107179) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4A(3)(bc): replaced, on 1 April 2021, by [section 145](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352704) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4A(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 4A(4): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 69(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 597(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6540,12 +6541,12 @@ A person who receives a payment of resident passive income, that is interest, mu
 
 #### 28C Person advising retirement savings scheme of retirement scheme prescribed rate
 
-A person who gives a notice that the retirement scheme prescribed rate for the person and an income year is less than 33% must include the person's tax file number in the notice.
+A person who gives a notice that the retirement scheme prescribed rate for the person and an income year is less than 39% must include the person's tax file number in the notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 28C: inserted (with effect on 1 April 2007), on 19 December 2007, by [section 192](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 28C: amended, on 1 October 2010, by [section 42](../2010/27-taxation-budget-measures-act-2010.md#DLM2981080) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 28C: amended, on 1 April 2021, by [section 27](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430782) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -8612,7 +8613,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - (j) the amount of Maori authority credits used to meet the liability for RSCT on the retirement scheme contribution; and
 - (k) the amount of RSCT remaining owing on the retirement scheme contribution after the use of imputation credits and Maori authority credits; and
 - (l) the amount of RSCT on the retirement scheme contribution paid other than by the use of imputation credits and Maori authority credits; and
-- (m) the tax file number, if a rate of less than 33% is used to calculate the RSCT on a retirement scheme contribution; and
+- (m) the tax file number, if a rate of less than 39% is used to calculate the RSCT on a retirement scheme contribution; and
 - (n) the amount of the imputation credits or Maori authority credits attached to the retirement scheme contribution that are not used to meet the liability for RSCT; and
 - (o) the total amount of NRWT payable on retirement scheme contributions; and
 - (p) the amount of each retirement scheme contribution that is non-resident passive income; and
@@ -8641,7 +8642,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - Section 48B(2)(j): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(k): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(l): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(m): amended (with effect on 1 October 2010), on 26 June 2019, by [section 99](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175541) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 48B(2)(m): amended, on 1 April 2021, by [section 28](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430783) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section 48B(2)(m): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(n): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(o): amended, on 1 April 2008, by [section 206(2)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -9072,7 +9073,7 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (5) The Commissioner may vary the requirements set out in subsection (2) for a trustee or class of trustees.
 
-(6) A variation under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(6) A variation under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 <details><summary>Amendment history</summary>
 
@@ -9554,7 +9555,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
   - (iii) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007 and any associated provisions; and
   - (iv) the person has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* [sections 33E](#LMS200698) and [124ZI](#LMS337356)).
 
-(3) The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the **first income year**) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (4) on or before the 7th day of the 2nd month after the end of the first income year.
+(3) The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the **first income year**) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (4) on or before the last day of the 6th month before the end of the first income year (**application date**). The Commissioner may accept and approve an application after the application date if the taxpayer has changed the end date of their income year due to a change in their balance date for the first income year.
 
 (4) A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
@@ -9580,6 +9581,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68CC: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 68CC(2)(a): repealed, on 1 April 2020, by [section 207(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) (and see [section 207(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 68CC(2)(b)(iv): amended (with effect on 1 April 2020), on 30 March 2021, by [section 164(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 68CC(3): amended, on 1 April 2021, by [section 164(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -16215,7 +16217,7 @@ Nothing in this Part applies to—
 - (aa) *\[Repealed\]*
 - (a) a person (other than an employer and the Commissioner) specified in [section 157A](#DLM357421) in relation to the person's obligations under a tax law specified in that section:
 - (b) a liable person in relation to child support (both as defined in the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)):
-- (bb) an employer in relation to amounts of compulsory employer contributions that must be paid under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act:
+- (bb) an employer in relation to amounts of compulsory employer contributions unpaid and specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of the KiwiSaver Act 2006:
 - (c) a borrower in relation to repayment obligation (both as defined in the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)).
 
 <details><summary>Amendment history</summary>
@@ -16223,7 +16225,7 @@ Nothing in this Part applies to—
 - Section 120B: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120B(aa): repealed, on 1 April 2016, by [section 263](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391994) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 120B(aa): inserted, on 1 April 2016, by [section 200](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505225) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 120B(bb): inserted, on 1 April 2008, by [section 19](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107182) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 120B(bb): replaced, on 1 April 2021, by [section 169](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352716) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 120B(c): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -21985,9 +21987,10 @@ but does not include money deposited in any account that is—
 - (f) an amount of unpaid tax subject to [Part 10A](#DLM357923):
 - (g) an amount of unpaid contribution that was payable under [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of Part 3 of the KiwiSaver Act 2006:
 - (h) an amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
-- (i) an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of the KiwiSaver Act 2006:
+- (i) an amount of compulsory employer contributions unpaid, specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of the KiwiSaver Act 2006:
 - (j) an amount payable in relation to a loan made under the small business cashflow scheme:
-- (k) an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme
+- (k) an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme:
+- (l) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions
 
 **taxpayer**—
 
@@ -22040,9 +22043,11 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (g): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 157(10) **income tax** paragraph (h): inserted, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) **income tax** paragraph (i): inserted, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) **income tax** paragraph (i): amended, on 1 April 2021, by [section 173(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352719) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 157(10) **income tax** paragraph (i): amended (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 157(10) **income tax** paragraph (j): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 157(10) **income tax** paragraph (k): inserted, on 18 February 2021, by [section 6](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452947) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section 157(10) **income tax** paragraph (l): inserted, on 1 April 2021, by [section 173(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352719) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 157(10) **penalty**: repealed, on 26 July 1996, by [section 45(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392998) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) **taxpayer**: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(11): inserted, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -25196,7 +25201,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
   - (i) were being significantly adversely affected as a consequence of the event at the end of the period that is to be recommended is specified; or
   - (ii) are likely to continue to be significantly adversely affected as a consequence of the event at least until the end of the period that is to be recommended is specified.
 
-(7) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(7) An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 <details><summary>Amendment history</summary>
 
@@ -25919,7 +25924,7 @@ Tax Administration Act 1994
 |  | b | the tax file number, if supplied to the employer |
 |  | c | the tax code for a PAYE income payment that is not an extra pay |
 |  | d | the amount of gross earnings, including the value of a benefit arising under an employee share scheme |
-|  | e | the name of every person who is an employee who receives an extra pay at a rate less than the rate set out in [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part B, table 1, row 2 of the Income Tax Act 2007 |
+|  | e | the name of every person who is an employee who receives an extra pay at a rate less than the rate set out in [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part B, table 1, row 3 of the Income Tax Act 2007 |
 |  | f | the total amount of tax withheld before any tax credits are taken into account |
 |  | g | the amount of earnings not liable to the earner levy, including the value of a benefit arising under an employee share scheme |
 | 5 | Particulars of the following amounts for every person who is an employee, as applicable: |  |
@@ -25965,6 +25970,7 @@ Tax Administration Act 1994
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 table 1 row 4 item e: amended, on 1 April 2021, by [section 29](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430784) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Schedule 4 table 1 row 4 item g: amended, on 1 April 2019, by [section 108](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55453) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 4 table 1 row 5 item f: inserted, on 1 April 2020, by [section 238](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217900) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
@@ -26000,7 +26006,7 @@ Tax Administration Act 1994
 
 (2) The table in [clause 4](#LMS195594) lists the tax codes from which an employee must choose the code that applies to their circumstances unless they have a tailored tax code under [part B](#LMS195602), clauses 1 to 3.
 
-(3) An employee who receives a PAYE income payment of a main benefit and a PAYE income payment that does not consist of a main benefit may choose, for their non-benefit income, a secondary tax code set out in the table in [clause 4](#LMS195594), rows 3 to 6, that applies to their circumstances.
+(3) An employee who receives a PAYE income payment of a main benefit and a PAYE income payment that does not consist of a main benefit may choose, for their non-benefit income, a secondary tax code set out in the table in [clause 4](#LMS195594), rows 3 to 6B, that applies to their circumstances.
 
 (4) If another Act requires an employer to withhold the amount of tax for a PAYE income payment to an employee and pay the amount to the Commissioner, the tax code may be combined with another code applying under that Act.
 
@@ -26008,6 +26014,7 @@ Tax Administration Act 1994
 
 - Schedule 5 Part A clause 1: inserted, on 1 April 2019, by [section 372(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 5 Part A clause 1(2): amended, on 1 April 2019, by [section 109(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 1(3): amended, on 1 April 2021, by [section 30](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430785) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Schedule 5 Part A clause 1(3): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
@@ -26072,7 +26079,8 @@ Tax Administration Act 1994
 | 3 | **SB** | for secondary employment earnings for an employee whose total PAYE income payments are not more than $14,000 |
 | 4 | **S** | for secondary employment earnings for an employee whose total PAYE income payments are more than $14,000 but not more than $48,000 |
 | 5 | **SH** | for secondary employment earnings for an employee whose total PAYE income payments are more than $48,000 but not more than $70,000 |
-| 6 | **ST** | for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000 |
+| 6 | **ST** | for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000 but not more than $180,000 |
+| 6B | **SA** | for secondary employment earnings for an employee whose total PAYE income payments are more than $180,000 |
 | 7 | **CAE** | for salary or wages for employment as a casual agricultural employee |
 | 8 | **EDW** | for salary or wages for employment as an election day worker |
 | 9 | **NSW** | for salary or wages for employment as a non-resident seasonal worker |
@@ -26080,7 +26088,11 @@ Tax Administration Act 1994
 <details><summary>Amendment history</summary>
 
 - Schedule 5 Part A clause 4: inserted, on 1 April 2019, by [section 372(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 5 Part A clause 4 table: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 3: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 4: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 5: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 6: replaced, on 1 April 2021, by [section 31](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430787) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Schedule 5 Part A clause 4 table row 6B: inserted, on 1 April 2021, by [section 31](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430787) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -28700,7 +28712,7 @@ Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matt
 
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1): [Part 1](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452950)
 
-Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [sections 33–35](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430791)
+Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [sections 27–31](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430782), [33–35](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430791)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
