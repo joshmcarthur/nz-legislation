@@ -10,9 +10,17 @@ gazetted: "2011-03-31"
 
 # Land Transport (Trade Plates) Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/82/en/2011-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/82/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to section 261 of the Land Transport Act 1998, the Minister of Transport gives the following notice.
+**Version as at:** 1 April 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry of Transport.
+
+Pursuant to [section 261](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705505) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister of Transport gives the following notice.
 
 **Notice**
 
@@ -56,24 +64,38 @@ In this notice, unless the context otherwise requires, **motor vehicle trader**�
 - (g) any person engaged in the business of delivering unregistered motor vehicles, for use on those motor vehicles while they are being used on a road in the course of being delivered directly from a place of storage to a place of sale, inspection, or repair:
 - (h) any person engaged in the business of repairing motor vehicles that are not required to be registered or licensed or that cannot be registered or licensed until the repairs are completed, for use on those motor vehicles while they are being used on a road for repair, evaluation, or testing:
 - (i) any person engaged in the business of dismantling unregistered or unlicensed motor vehicles, for use on those motor vehicles while they are being used on a road in the course of being collected for dismantling:
-- (j) any person appointed by the New Zealand Transport Agency to carry out the activities specified in section 2.2(1)(d), (e), (f), and (g) of the Land Transport Rule: Vehicle Standards Compliance 2002 in relation to unregistered or unlicensed motor vehicles while they are being used on a road for evaluation, testing, modification, or certification.
+- (j) any person authorised by the Director of Land Transport to carry out the activities specified in section 2.2(1)(d), (e), (f), and (g) of the Land Transport Rule: Vehicle Standards Compliance 2002 in relation to unregistered or unlicensed motor vehicles while they are being used on a road for evaluation, testing, modification, or certification.
 
 (2) Any person to whom subclause (1) applies may apply to the Registrar for 1 or more trade plates, in accordance with regulation 24 of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1)(j): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 Dated at Wellington this 20th day of March 2011.
 
 Hon Steven Joyce,<br>Minister of Transport.
 
-<a id="DLM3602817"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 1 May 2011, specifies the persons or classes of persons who are eligible to apply for and receive trade plates, and the purposes for which the persons or classes of persons may use trade plates.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 March 2011.
 
-This notice is administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Land Transport (Trade Plates) Notice 2011 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
