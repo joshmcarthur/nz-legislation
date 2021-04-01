@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 1 April 2021
 
 **Assent:** 1 November 2007
 
@@ -83778,7 +83778,7 @@ civil union partner, de facto partner, in-work tax credit, main benefit, spouse
 
 (1) The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, is normally an earner (the **earner**). Also, the earner must—
 
-- (a) derive income as set out in subsections (2) and (3) as an earner or derive an amount of compensation described in subsection (4); or
+- (a) derive income as set out in subsections (2) and (3) as a full-time earner, or derive an amount of compensation described in subsection (4), or not derive income but meet the alternative requirements in subsection (6); or
 - (b) if they are an earner in relation to a close company, be a major shareholder in the close company, and the company must derive gross income in the income year.
 
 **Income**
@@ -83817,6 +83817,10 @@ civil union partner, de facto partner, in-work tax credit, main benefit, spouse
 
 (5) Despite subsection (1), a person also meets the fifth requirement if they are normally a full-time earner as described in subsection (1)(a) but, in a 1-week period, they do not work, or work less than, the number of hours required to be a full-time earner because of the birth of a child. However, this subsection applies only if the person is entitled to receive the parental tax credit for the child.
 
+**14 day concession**
+
+(6) A person meets the fifth requirement if they do not derive income or otherwise do not meet the fifth requirement, but have met the fifth requirement within the last 14 days.
+
 amount, business, child, child tax credit, civil union partner, close company, contract activity or service, contract payment, de facto partner, earner, entitlement period, income, income from employment, income year, in-work tax credit, major shareholder, non-resident contractor, parental tax credit, pay, PAYE income payment, schedular payment, spouse, tax credit
 
 2004 No 35 s [KD 2AAA(1)(d), (5)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -83829,7 +83833,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 - Section MD 9(1): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 126(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9(1): amended, on 1 July 2020, by [section 19(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 126(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section MD 9(1)(a): amended, on 1 July 2020, by [section 19(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MD 9(1)(a): amended, on 1 April 2021, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 9(1)(b): amended, on 1 July 2020, by [section 19(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 360(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(b): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 163](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12330) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -83842,6 +83846,8 @@ amount, business, child, child tax credit, civil union partner, close company, c
 - Section MD 9(3)(e): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9(4)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9(4)(c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MD 9(6) heading: inserted, on 1 April 2021, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section MD 9(6): inserted, on 1 April 2021, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 9 list of defined terms **close company**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 126(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9 list of defined terms **earner**: inserted, on 1 July 2020, by [section 19(6)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9 list of defined terms **full-time earner**: repealed, on 1 July 2020, by [section 19(6)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327197) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
@@ -83876,8 +83882,8 @@ amount, business, child, child tax credit, civil union partner, close company, c
   - (i) 3; and
   - (ii) the number of children for whom the person is allowed the in-work tax credit:
 - (d) **weekly periods**—
-  - (i) for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b):
-  - (ii) for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b).
+  - (i) for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies:
+  - (ii) for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies.
 
 **Order in Council increasing amount**
 
@@ -83893,8 +83899,10 @@ amount, child, civil union partner, de facto partner, earner, entitlement period
 - Section MD 10(1): amended, on 1 April 2008, by [section 475(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)(a): amended, on 1 April 2016, by [section 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 10(3)(c)(ii): amended, on 1 April 2008, by [section 475(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)(d)(i): amended, on 1 April 2021, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 10(3)(d)(i): amended, on 1 July 2020, by [section 20(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327198) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10(3)(d)(i): amended (with effect on 1 April 2011), on 2 November 2012, by [section 127(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 10(3)(d)(ii): amended, on 1 April 2021, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 10(3)(d)(ii): amended, on 1 July 2020, by [section 20(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327198) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2008), on 2 November 2012, by [section 127(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 127(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -84286,7 +84294,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $29,432:
+- (a) **prescribed amount** is $30,576:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -84310,7 +84318,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended (with effect on 1 April 2020), on 7 December 2020, by [section 37(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798) (and see [section 37(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section ME 1(3)(a): amended, on 1 April 2021, by [section 10(1)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452953) (and see [section 10(2)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452953) for application) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -99303,9 +99311,10 @@ amount of tax, pay, PAYE income payment
 
 (2) An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows:
 
-- (a) for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 2; or
-- (b) for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 3; or
-- (c) for other employees, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 4.
+- (a) for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 3; or
+- (b) for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 4; or
+- (c) for an employee whose taxable income for the income year is expected to be not more than $180,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 5; or
+- (d) for other employees, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 6.
 
 **Relationship with section RD 17**
 
@@ -99313,11 +99322,11 @@ amount of tax, pay, PAYE income payment
 
 **Rates for extra pays: non-resident seasonal workers**
 
-(2C) The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 1B (Basic tax rates for PAYE income payments). This rate applies for both a worker who has notified their employer under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom schedule 5, part B, [clause 3](../1994/166-tax-administration-act-1994.md#LMS195601) of that Act applies. This subsection overrides subsection (2).
+(2C) The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 1 (Basic tax rates for PAYE income payments). This rate applies for both a worker who has notified their employer under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom schedule 5, part B, [clause 3](../1994/166-tax-administration-act-1994.md#LMS195601) of that Act applies. This subsection overrides subsection (2).
 
 **Rates for extra pays: non-notified tax codes**
 
-(2D) The amount of tax for an extra pay that is paid to an employee who has not notified their employer of their tax code is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 5.
+(2D) The amount of tax for an extra pay that is paid to an employee who has not notified their employer of their tax code is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 7.
 
 **Schedular payments**
 
@@ -99339,17 +99348,17 @@ amount, amount of tax, Commissioner, employee, employer, extra pay, gross, incom
 <details><summary>Amendment history</summary>
 
 - Section RD 10(1): amended, on 29 March 2018, by [section 198(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 10(2)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2)(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2): replaced, on 1 April 2021, by [section 5(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430750) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2C) heading: inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2C): inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): amended, on 1 April 2021, by [section 5(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430750) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 10(2C): amended, on 1 April 2019, by [section 198(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2C): amended, on 1 April 2019, by [section 198(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2D) heading: inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2D): inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2D): amended, on 1 April 2021, by [section 5(3)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430750) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 10(3)(a): replaced, on 1 April 2017, by [section 90](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912602) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 10(3)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 124(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933103) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 10 list of defined terms **non-resident seasonal worker**: inserted, on 29 March 2018, by [section 198(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -99667,14 +99676,15 @@ amount of tax, business, employer, employment, PAYE income payment, private dome
 
 (2) For the sum of the amounts referred to in subsection (1) listed in the following paragraphs, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in the relevant row of [schedule 2](#DLM1523232), part B, table 1 (Basic tax rates for PAYE income payments):
 
-- (a) if the sum of the amounts is $14,000 or less, the amount determined by applying row 1:
-- (b) if the sum of the amounts is more than $14,000 but not more than $48,000, the amount determined by applying row 2:
-- (c) if the sum of the amounts is more than $48,000 but not more than $70,000, the amount determined by applying row 3:
-- (d) if the sum of the amounts is more than $70,000, the amount determined by applying row 4.
+- (a) if the sum of the amounts is $14,000 or less, the amount determined by applying row 2:
+- (b) if the sum of the amounts is more than $14,000 but not more than $48,000, the amount determined by applying row 3:
+- (c) if the sum of the amounts is more than $48,000 but not more than $70,000, the amount determined by applying row 4:
+- (d) if the sum of the amounts is more than $70,000 but not more than $180,000, the amount determined by applying row 5:
+- (e) if the sum of the amounts is more than $180,000, the amount determined by applying row 6.
 
 **When secondary tax codes apply**
 
-(3) Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), part A, clause 4, rows 3 to 6 of the Tax Administration Act 1994 applies, the rate under [schedule 2](#DLM1523232), part B, table 1 applying to the extra pay is determined using the formula—
+(3) Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), part A, clause 4, rows 3 to 6B of the Tax Administration Act 1994 applies, the rate under [schedule 2](#DLM1523232), part B, table 1 applying to the extra pay is determined using the formula—
 
 extra pay + annualised amount + low threshold amount.
 
@@ -99688,7 +99698,8 @@ extra pay + annualised amount + low threshold amount.
   - (i) for secondary code SB, $0:
   - (ii) for secondary code S, $14,001:
   - (iii) for secondary code SH, $48,001:
-  - (iv) for secondary code ST, $70,001.
+  - (iv) for secondary code ST, $70,001:
+  - (v) for secondary code SA, $180,001.
 
 amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify, pay, PAYE income payment, tax code
 
@@ -99704,12 +99715,15 @@ amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify
 - Section RD 17(1C) heading: inserted, on 29 March 2018, by [section 206(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(1C): replaced, on 1 April 2019, by [section 206(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(2): replaced, on 1 April 2021, by [section 6(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430751) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(3): amended, on 1 April 2021, by [section 6(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430751) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 17(3): amended, on 1 April 2019, by [section 206(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(4)(c)(iv): amended, on 1 April 2021, by [section 6(3)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430751) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 17(4)(c)(v): inserted, on 1 April 2021, by [section 6(4)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430751) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 17 list of defined terms **non-resident seasonal worker**: inserted, on 29 March 2018, by [section 206(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 17 list of defined terms **tax code**: inserted, on 29 March 2018, by [section 206(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -100808,11 +100822,11 @@ tax on all-inclusive pay − tax on cash pay.
 
 **Exception for shareholder-employees and persons with attributed income**
 
-(4) If the employer has an exception for an employee under [section RD 52](#DLM1520105) in a tax year, and the employer pays FBT at the rate of 42.86% of the taxable value of the attributed fringe benefits under [section RD 52(3)(a)](#DLM1520105), the employer must deduct the FBT payable in the tax year from the result of the formula in subsection (2).
+(4) If the employer has an exception for an employee under [section RD 52](#DLM1520105) in a tax year, and the employer pays FBT at the rate of 49.25% of the taxable value of the attributed fringe benefits under [section RD 52(3)(a)](#DLM1520105), the employer must deduct the FBT payable in the tax year from the result of the formula in subsection (2).
 
 **Further option**
 
-(5) Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 49.25% on the taxable value of the attributed fringe benefits.
+(5) Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 63.93% on the taxable value of the attributed fringe benefits.
 
 amount, employee, employer, FBT, fringe benefit, pay, tax year
 
@@ -100821,11 +100835,8 @@ amount, employee, employer, FBT, fringe benefit, pay, tax year
 <details><summary>Amendment history</summary>
 
 - Section RD 50(3)(a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RD 50(4): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 64(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(4): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 64(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(5): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 64(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(5): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 64(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(5): amended, on 1 April 2009, by [section 29(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 50(4): amended, on 1 April 2021, by [section 7(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430752) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 50(5): amended, on 1 April 2021, by [section 7(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430752) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -100920,8 +100931,8 @@ amount, associated person, dividend, employee, employer, extra pay, FBT, fringe 
 
 (3) The employer must either—
 
-- (a) pay FBT at the rate of 42.86% of the taxable value of the fringe benefits attributed for the tax year, and apply [sections RD 50](#DLM1520086) and [RD 51](#DLM1520091) to the benefits in the next tax year; or
-- (b) pay FBT at the rate of 49.25% of the taxable value of the fringe benefits attributed for the tax year.
+- (a) pay FBT at the rate of 49.25% of the taxable value of the fringe benefits attributed for the tax year, and apply [sections RD 50](#DLM1520086) and [RD 51](#DLM1520091) to the benefits in the next tax year; or
+- (b) pay FBT at the rate of 63.93% of the taxable value of the fringe benefits attributed for the tax year.
 
 company, employee, employer, FBT, fringe benefit, income, income year, pay, salary or wages, shareholder-employee, tax year
 
@@ -100930,11 +100941,8 @@ company, employee, employer, FBT, fringe benefit, income, income year, pay, sala
 <details><summary>Amendment history</summary>
 
 - Section RD 52(1)(a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 213](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12349) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 52(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 65(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 65(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 65(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 65(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(b): amended, on 1 April 2009, by [section 30(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826035) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 52(3)(a): amended, on 1 April 2021, by [section 8(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430753) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 52(3)(b): amended, on 1 April 2021, by [section 8(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430753) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -100967,8 +100975,8 @@ company, employee, employer, FBT, fringe benefit, income, income year, pay, sala
 
 (4) The employer must calculate FBT for the final quarter of the tax year on the annual taxable value of the pooled fringe benefits—
 
-- (a) at the rate of 49.25% for the first pool; and
-- (b) at the rate of 42.86% for the second pool.
+- (a) at the rate of 63.93% for the first pool; and
+- (b) at the rate of 49.25% for the second pool.
 
 associated person, employee, employer, employment-related loan, FBT, fringe benefit, group of persons, life insurer, major shareholder, quarter, subsidised transport, tax year
 
@@ -100976,11 +100984,8 @@ associated person, employee, employer, employment-related loan, FBT, fringe bene
 
 <details><summary>Amendment history</summary>
 
-- Section RD 53(4)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 66(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 53(4)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 66(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 53(4)(a): amended, on 1 April 2009, by [section 31(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826036) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 53(4)(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 66(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 53(4)(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 66(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 53(4)(a): amended, on 1 April 2021, by [section 9(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430754) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 53(4)(b): amended, on 1 April 2021, by [section 9(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430754) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -101122,7 +101127,7 @@ amount, associated person, employee, employer, FBT, fringe benefit, GST, income 
 
 **Rate for all quarters**
 
-(1) An employer who chooses to pay their FBT liability under the single rate option must pay FBT at the rate of 49.25% of the taxable value of a fringe benefit for each of the 4 quarters of a tax year.
+(1) An employer who chooses to pay their FBT liability under the single rate option must pay FBT at the rate of 63.93% of the taxable value of a fringe benefit for each of the 4 quarters of a tax year.
 
 **Replacing final quarter calculation**
 
@@ -101135,6 +101140,7 @@ amount, ask, Commissioner, employer, FBT, fringe benefit, pay, quarter, tax year
 <details><summary>Amendment history</summary>
 
 - Section RD 58(1): substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 67(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981124) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 58(1): amended, on 1 April 2021, by [section 10](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430755) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 58 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -101149,11 +101155,11 @@ amount, ask, Commissioner, employer, FBT, fringe benefit, pay, quarter, tax year
 
 **First three quarters**
 
-(2) The employer may pay FBT for any or all of the first 3 quarters of a tax year at 43% of the taxable value of a fringe benefit.
+(2) The employer may pay FBT for any or all of the first 3 quarters of a tax year at 49.25% of the taxable value of a fringe benefit.
 
 **Alternate rate**
 
-(3) The employer must pay FBT at the rate of 49.25% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 43% under subsection (2).
+(3) The employer must pay FBT at the rate of 63.93% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 49.25% under subsection (2).
 
 **Final quarter**
 
@@ -101169,9 +101175,11 @@ amount, employee, employer, FBT, fringe benefit, pay, quarter, tax year
 
 <details><summary>Amendment history</summary>
 
+- Section RD 59(2): amended, on 1 April 2021, by [section 11(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430756) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 59(2): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 68(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 59(2): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 68(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 59(3): substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 68(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 59(3): amended, on 1 April 2021, by [section 11(2)(a)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430756) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 59(3): amended, on 1 April 2021, by [section 11(2)(b)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430756) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 59(4): amended, on 2 November 2012, by [section 138](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505165) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -101201,7 +101209,7 @@ amount, employee, employer, FBT, fringe benefit, pay, quarter, tax year
 
 (3) The employer must pay FBT on the taxable value of fringe benefits in the income year in which they make their election and in later income years either—
 
-- (a) at the rate of 49.25% of the taxable value of a fringe benefit; or
+- (a) at the rate of 63.93% of the taxable value of a fringe benefit; or
 - (b) by calculating for the relevant income year the total pay of each employee under [sections RD 50](#DLM1520086) and [RD 53](#DLM1520107).
 
 **Replacing rate with calculated liability**
@@ -101228,9 +101236,7 @@ amount of tax, ask, business, close company, Commissioner, employee, employer, e
 - Section RD 60(1)(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 86(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166031) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 60(2): amended, on 2 June 2016, by [section 59(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516070) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60(2)(b): amended, on 1 April 2009, by [section 18(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 60(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 69(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 69(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)(a): amended, on 1 April 2009, by [section 8(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764926) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 60(3)(a): amended, on 1 April 2021, by [section 12](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430757) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 60(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 517(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60 list of defined terms **ask**: inserted, on 2 June 2016, by [section 59(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516070) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 517(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -101261,7 +101267,7 @@ amount of tax, ask, business, close company, Commissioner, employee, employer, e
 
 (3) The employer must pay FBT on the taxable value of fringe benefits in the tax year in which they make their election and in later tax years either—
 
-- (a) at the rate of 49.25% of the taxable value of a fringe benefit; or
+- (a) at the rate of 63.93% of the taxable value of a fringe benefit; or
 - (b) by calculating for the relevant tax year the total pay of each employee under [sections RD 50](#DLM1520086) and [RD 53](#DLM1520107).
 
 **Replacing rate with calculated amount**
@@ -101285,9 +101291,7 @@ amount of tax, ask, business, Commissioner, employee, employer, employer's super
 - Section RD 61(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 518(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 94(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912608) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 61(2): amended, on 2 June 2016, by [section 60(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516071) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RD 61(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 70(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 61(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 70(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 61(3)(a): amended, on 1 April 2009, by [section 9(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764927) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 61(3)(a): amended, on 1 April 2021, by [section 13](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430758) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 61(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 518(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61 list of defined terms **ask**: inserted, on 2 June 2016, by [section 60(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516071) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 518(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -101520,15 +101524,17 @@ amount, amount of tax, Commissioner, employee, employer, employer's superannuati
 The amount of tax for an employer's superannuation cash contribution is—
 
 - (a) the amount determined under [schedule 1](#DLM1523192), part D, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), unless paragraph (b) applies; or
-- (b) 33% of the employer's superannuation cash contribution, if—
+- (b) 39% of the employer's superannuation cash contribution, if—
   - (i) the contribution is made by a person for the benefit of 1 or more of their past employees:
-  - (ii) an employer chooses 33% and the contribution is to a defined benefit fund.
+  - (ii) an employer chooses 39% and the contribution is to a defined benefit fund.
 
 amount, amount of tax, defined benefit fund, employer, employer's superannuation cash contribution
 
 <details><summary>Amendment history</summary>
 
 - Section RD 67: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 142](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985911) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 67(b): amended, on 1 April 2021, by [section 14(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430759) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 67(b)(ii): amended, on 1 April 2021, by [section 14(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430759) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -104707,7 +104713,7 @@ RLWT rate × (current purchase price − vendor’s acquisition cost).
 
 (3) In the formula in subsection (2),—
 
-- (a) **RLWT rate** means the rate provided in schedule 1, part A, [clause 1](#DLM1523194), table 1, row 4 or, if the vendor is a company that is not acting as a trustee, the rate provided in schedule 1, part A, [clause 2](#DLM1523201):
+- (a) **RLWT rate** means the rate provided in schedule 1, part A, [clause 1](#DLM1523194), table 1, row 5 or, if the vendor is a company that is not acting as a trustee, the rate provided in schedule 1, part A, [clause 2](#DLM1523201):
 - (b) **current purchase price** is the purchase price agreed by the vendor and purchaser for the disposal of the residential land, including deposits and part payments, that the residential land purchase amount relates to:
 - (c) **vendor’s acquisition cost** is the purchase price paid by the vendor for their acquisition of the residential land.
 
@@ -104750,6 +104756,7 @@ amount, amount of tax, company, dispose, licensed non-bank deposit taker, licens
 
 - Section RL 4: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RL 4(1): amended (with effect on 1 July 2016), on 21 February 2017, by [section 97](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034426) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 4(3)(a): amended, on 1 April 2021, by [section 15](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430760) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RL 4(8)(b): amended, on 29 March 2018, by [section 232(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175487) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RL 4 list of defined terms **licensed non-bank deposit taker**: inserted, on 29 March 2018, by [section 232(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175487) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
@@ -116913,7 +116920,8 @@ tax under table 1 ÷ taxable income:
 | 1 | $0 – $14,000 | 0.105 |
 | 2 | $14,001 – $48,000 | 0.175 |
 | 3 | $48,001 – $70,000 | 0.300 |
-| 4 | $70,001 upwards | 0.330 |
+| 4 | $70,001 – $180,000 | 0.330 |
+| 5 | $180,001 upwards | 0.390 |
 
 |  |
 | --- |
@@ -116922,7 +116930,7 @@ tax under table 1 ÷ taxable income:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by [section 128(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198423) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Schedule 1 part A table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 71(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981128) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 1 part A table 1: replaced, on 1 April 2021, by [section 16](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430762) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -117077,7 +117085,8 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
   | 1 | $0 – $12,530 | 0.1173 |
   | 2 | $12,531 – $40,580 | 0.2121 |
   | 3 | $40,581 – $55,980 | 0.4286 |
-  | 4 | $55,981 upwards | 0.4925 |
+  | 4 | $55,981 – $129,680 | 0.4925 |
+  | 5 | $129,681 upwards | 0.6393 |
 
   |  |
   | --- |
@@ -117085,7 +117094,7 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part C table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 72(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981131) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 1 part C table 1: replaced, on 1 April 2021, by [section 17](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430764) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -117112,7 +117121,8 @@ For the purposes of [section RD 67(a)](#DLM1520168), the amount of tax is determ
 | 1 | $0 – $16,800 | 0.105 |
 | 2 | $16,801 – $57,600 | 0.175 |
 | 3 | $57,601 – $84,000 | 0.300 |
-| 4 | $84,001 upwards | 0.330 |
+| 4 | $84,001 – $216,000 | 0.330 |
+| 5 | $216,001 upwards | 0.390 |
 
 |  |
 | --- |
@@ -117123,8 +117133,7 @@ For the purposes of [section RD 67(a)](#DLM1520168), the amount of tax is determ
 - Schedule 1 part D clause 1 heading: amended, on 1 April 2012, by [section 136(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 1 part D clause 1: amended, on 1 April 2012, by [section 136(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 1 part D clause 1: amended, on 1 April 2012, by [section 14(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741026) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Schedule 1 part D table 1: substituted, on 1 October 2010, by [section 31](../2010/27-taxation-budget-measures-act-2010.md#DLM2981063) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 1: amended, on 1 April 2012, by [section 14(c)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741026) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Schedule 1 part D table 1: replaced, on 1 April 2021, by [section 18](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430766) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -117283,10 +117292,10 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 | **Row** | **Conditions** | **Payment rate** |
 | --- | --- | --- |
-| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.33 payment rate in row 2. | 0.175 |
+| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.390 payment rate in row 2. | 0.175 |
 | 2 | The Maori authority: |  |
 |  | - (a) makes a taxable Maori authority distribution that is more than $200; and |  |
-|  | - (b) does not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
+|  | - (b) does not have a record of the tax file number of the member to whom the distribution is made. | 0.390 |
 
 |  |
 | --- |
@@ -117295,11 +117304,9 @@ The payment rate for a payment of resident passive income that consists of a tax
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part D clause 6: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Schedule 1 part D table 4 row 1: amended (with effect on 1 October 2010), on 29 August 2011, by [section 136(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule 1 part D table 4 row 1: amended, on 1 April 2021, by [section 21(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430771) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Schedule 1 part D table 4 row 1: amended, on 1 April 2011, by [section 136(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425820) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Schedule 1 part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(5)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Schedule 1 part D table 4 row 2: amended, on 1 October 2010, by [section 34](../2010/27-taxation-budget-measures-act-2010.md#DLM2981069) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 4 row 2: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(5)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 part D table 4 row 2: amended, on 1 April 2021, by [section 21(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430771) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -117326,16 +117333,17 @@ The payment rate for an amount of a retirement scheme contribution made by a ret
 | **Row** | **Conditions** | **Payment rate** |
 | --- | --- | --- |
 | 1 | The person responsible for withholding RSCT— |  |
-|  | - (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 12.5 or 10.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
+|  | - (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 10.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
 |  | - (b) has been supplied with the tax file number of the person. | 0.105 |
 | 2 | The person is a non-resident and a distribution of no more than $200 is made to them by a retirement scheme contributor that is a Maori authority. | 0.105 |
 | 3 | The person responsible for withholding RSCT— |  |
-|  | - (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 21 or 17.5 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | - (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 17.5 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
 |  | - (b) has been supplied with the tax file number of the person. | 0.175 |
 | 4 | The person responsible for withholding RSCT— |  |
-|  | - (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 33 or 30 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | - (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 30 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
 |  | - (b) has been supplied with the tax file number of the person. | 0.300 |
-| 5 | When none of rows 1 to 4 apply. | 0.330 |
+| 5 | The person responsible for withholding RSCT—<br>- (a) has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and<br>- (b) has been supplied with the tax file number of the person. | 0.330 |
+| 6 | When none of rows 1 to 5 apply. | 0.390 |
 
 |  |
 | --- |
@@ -117344,7 +117352,7 @@ The payment rate for an amount of a retirement scheme contribution made by a ret
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part D clause 7: added, on 1 July 2008, by [section 554(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 1 part D table 5: substituted, on 1 October 2010, by [section 35](../2010/27-taxation-budget-measures-act-2010.md#DLM2981070) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 1 part D table 5: replaced, on 1 April 2021, by [section 22](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430773) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -117467,6 +117475,18 @@ If an employee has notified their employer that the employee’s tax code is “
 
 </details>
 
+<a id="LMS494959"></a>
+
+#### 6B “SA” tax code
+
+If an employee has notified their employer that the employee’s tax code is “SA” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.390 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 part A clause 6B: inserted, on 1 April 2021, by [section 23](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430775) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+
+</details>
+
 <a id="DLM1523245"></a>
 
 #### 7 “CAE” or “EDW” tax code
@@ -117517,12 +117537,13 @@ If an employee has notified their employer that the employee's tax code is “SB
 
 | **Row** | **Condition** | **Tax rate** |
 | --- | --- | --- |
-| 1 | [Section RD 17(2)(a)](#DLM1519976) applies and the sum is $14,000 or less. | 0.105 |
-| 1B | [Section RD 10(2C)](#DLM1519961) applies. | 0.105 |
-| 2 | [Section RD 10(2)(a)](#DLM1519961) or [RD 17(2)(b)](#DLM1519976) applies. | 0.175 |
-| 3 | [Section RD 10(2)(b)](#DLM1519961) or [RD 17(2)(c)](#DLM1519976) applies. | 0.300 |
-| 4 | [Section RD 10(2)(c)](#DLM1519961) or [RD 17(2)(d)](#DLM1519976) applies. | 0.330 |
-| 5 | [Section RD 10(2D)](#DLM1519961) applies. | 0.450 |
+| 1 | [Section RD 10(2C)](#DLM1519961) applies. | 0.105 |
+| 2 | [Section RD 17(2)(a)](#DLM1519976) applies and the sum is $14,000 or less. | 0.105 |
+| 3 | [Section RD 10(2)(a)](#DLM1519961) or [RD 17(2)(b)](#DLM1519976) applies. | 0.175 |
+| 4 | [Section RD 10(2)(b)](#DLM1519961) or [RD 17(2)(c)](#DLM1519976) applies. | 0.300 |
+| 5 | [Section RD 10(2)(c)](#DLM1519961) or [RD 17(2)(d)](#DLM1519976) applies. | 0.330 |
+| 6 | [Section RD 10(2)(d)](#DLM1519961) or [RD 17(2)(e)](#DLM1519976) applies. | 0.390 |
+| 7 | [Section RD 10(2D)](#DLM1519961) applies. | 0.450 |
 
 |  |
 | --- |
@@ -117530,9 +117551,7 @@ If an employee has notified their employer that the employee's tax code is “SB
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part B table 1: substituted, on 1 October 2010, by [section 37](../2010/27-taxation-budget-measures-act-2010.md#DLM2981073) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 2 part B table 1 row 1B: inserted, on 29 March 2018, by [section 252(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 2 part B table 1 row 5: inserted, on 29 March 2018, by [section 252(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 part B table 1: replaced, on 1 April 2021, by [section 24](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430777) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -118416,13 +118435,14 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 | **Row** | **Conditions** | **Prescribed rate** |
 | --- | --- | --- |
-| 1 | For a person other than a person described in any of rows 2 to 7. | 0.330 |
-| 2 | For a person who, in either of the 2 income years before the income year in which the contribution is made, derives more than $48,000 but not more than $70,000 in taxable income. | 0.300 |
-| 3 | For a person who is not a person described in row 2 and who, in either of the 2 income years before the income year in which the contribution is made, derives more than $14,000 but not more than $48,000 in taxable income. | 0.175 |
-| 4 | For a person who is not a person described in row 2 or 3 and who, in either of the 2 income years before the income year in which the contribution is made, derives taxable income of $14,000 or less. | 0.105 |
-| 5 | For a non-resident person to whom a distribution of no more than $200 is made by a retirement scheme contributor that is a Maori authority. | 0.105 |
-| 6 | For a non-resident person who supplies a retirement scheme contributor that is a Maori authority with a notice under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994. | 0.105 |
-| 7 | For a non-resident person in relation to a contribution that consists of non-resident passive income. | 0.000 |
+| 1 | For a person other than a person described in any of rows 2 to 8. | 0.390 |
+| 2 | For a person who, in either of the 2 income years before the income year in which the contribution is made, derives more than $70,000 but not more than $180,000 in taxable income. | 0.330 |
+| 3 | For a person who is not a person described in row 2 and who, in either of the 2 income years before the income year in which the contribution is made, derives more than $48,000 but not more than $70,000 in taxable income. | 0.300 |
+| 4 | For a person who is not a person described in row 2 or 3 and who, in either of the 2 income years before the income year in which the contribution is made, derives more than $14,000 but not more than $48,000 in taxable income. | 0.175 |
+| 5 | For a person who is not a person described in row 2, 3, or 4 and who, in either of the 2 income years before the income year in which the contribution is made, derives taxable income of $14,000 or less. | 0.105 |
+| 6 | For a non-resident person to whom a distribution of no more than $200 is made by a retirement scheme contributor that is a Maori authority. | 0.105 |
+| 7 | For a non-resident person who supplies a retirement scheme contributor that is a Maori authority with a notice under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994. | 0.105 |
+| 8 | For a non-resident person in relation to a contribution that consists of non-resident passive income. | 0.000 |
 
 |  |
 | --- |
@@ -118430,12 +118450,7 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 table 2 row 1: amended, on 1 October 2010, by [section 40(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981077) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 6 table 2 row 2: amended, on 1 October 2010, by [section 40(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981077) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 6 table 2 row 3: amended, on 1 October 2010, by [section 40(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981077) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 6 table 2 row 4: amended, on 1 October 2010, by [section 40(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981077) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 6 table 2 row 5: amended, on 1 October 2010, by [section 40(e)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981077) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 6 table 2 row 6: amended, on 1 October 2010, by [section 40(f)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981077) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 6 table 2: replaced, on 1 April 2021, by [section 25](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430779) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -136812,7 +136827,7 @@ Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021
 
 [Income Tax (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md#LMS433598) (LI 2020/308)
 
-Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [sections 37](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798), [38](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430800)
+Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [Part 1](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430788), [sections 37](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798), [38](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430800)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
