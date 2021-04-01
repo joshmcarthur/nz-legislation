@@ -10,9 +10,9 @@ gazetted: "2014-09-04"
 
 # Land Transport (Certification and Other Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/291/en/2020-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/291/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2020
+**Version as at:** 1 April 2021
 
 Jerry Mateparae, Governor-General
 
@@ -56,22 +56,32 @@ In these regulations, unless the context otherwise requires,—
 
 **authorised person** means a person, or a member of a specified class of persons, authorised by the Agency to collect a fee under these regulations
 
+**Director** means the Director of Land Transport appointed under [section 104A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
+
 **exemption** means an exemption under [section 166](../../../act/public/1998/110-land-transport-act-1998.md#DLM435404) of the Act for a vehicle from a specified requirement in a land transport rule
 
 **heavy motor vehicle** means a motor vehicle of a kind specified as a heavy motor vehicle in the Vehicle Standards Compliance rule
 
-**inspecting organisation** means a person or organisation appointed by the Agency under clause 2.2(1) of the Vehicle Standards Compliance rule who is responsible for inspection and certification outcomes
+**inspecting organisation** means a person authorised in that capacity by the Director under clause 2.2(1) of the Vehicle Standards Compliance rule who is responsible for inspection and certification outcomes
 
 **land transport rule** means a rule made under [Part 11](../../../act/public/1998/110-land-transport-act-1998.md#DLM435178) of the Act
 
 **light motor vehicle** means any motor vehicle of a kind that is not a heavy motor vehicle
 
-**vehicle inspector** means an individual appointed by the Agency under clause 2.2(1) of the Vehicle Standards Compliance rule to carry out inspection and certification activities in accordance with requirements and conditions imposed by the Agency
+**vehicle inspector** means a person authorised in that capacity by the Director under clause 2.2(1) of the Vehicle Standards Compliance rule to carry out inspection and certification activities in accordance with requirements and conditions imposed by the Director
 
 **Vehicle Standards Compliance rule** means the rule for the time being in force under the Act that imposes—
 
 - (a) requirements for the certification of motor vehicles for compliance with applicable requirements; and
 - (b) requirements relating to certification of motor vehicles generally.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Director**: inserted, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 3 **inspecting organisation**: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Regulation 3 **vehicle inspector**: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 <a id="DLM6235725"></a>
 
@@ -88,11 +98,17 @@ The following fees are payable for an application for appointment as an inspecti
 
 #### 5 Hourly rate for Agency services
 
-The Agency may charge an hourly rate of $160 for the following services:
+The Agency may charge an hourly rate of $160 for the following services provided by the Director:
 
 - (a) monitoring and review of an inspecting organisation or a vehicle inspector under the Vehicle Standards Compliance rule where there is evidence of serious or repeated failures to comply with any of the requirements or conditions of appointment:
 - (b) assessing an application from an approved inspecting organisation to add or change an inspection activity, an inspection site, or a condition of approval:
 - (c) assessing an application for an exemption.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 <a id="DLM6235729"></a>
 
@@ -105,7 +121,7 @@ The Agency may charge an hourly rate of $160 for the following services:
 - (c) an applicant for appointment as a vehicle inspector applies to resit an assessment; or
 - (d) a person is renewing his or her appointment as a vehicle inspector; or
 - (e) an application for appointment as an inspecting organisation or a vehicle inspector, or for an exemption, is withdrawn part of the way through the process; or
-- (f) aspects of the assessment of an application for appointment as an inspecting organisation or a vehicle inspector are undertaken by a person or persons approved by the Agency and billed separately by that person or those persons, and it would be inequitable for the Agency to charge the applicant the full application fee; or
+- (f) aspects of the assessment of an application for appointment as an inspecting organisation or a vehicle inspector are undertaken by a person or persons authorised by the Director and billed separately by that person or those persons, and it would be inequitable for the Agency to charge the applicant the full application fee; or
 - (g) a person applies for an exemption and previous decisions have been made on applications of the same kind with the result that the amount of work and the cost involved in deciding the application are reduced; or
 - (h) a person applies for an exemption from a requirement of a land transport rule that has become outdated but the person can effectively comply using a more advanced motor vehicle technology.
 
@@ -113,6 +129,12 @@ The Agency may charge an hourly rate of $160 for the following services:
 
 - (a) the work actually done to collect information does not justify the payment (or full payment) of the fee; or
 - (b) there are special circumstances applicable to the particular case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(f): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
 
 <a id="DLM6235718"></a>
 
@@ -288,6 +310,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 [Land Transport (Certification and Other Fees) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/304-land-transport-certification-and-other-fees-amendment-regulations-2019.md) (LI 2019/304)
 
