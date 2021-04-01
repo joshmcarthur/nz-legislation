@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 8 December 1998
 
@@ -93,7 +93,7 @@ An Act—
 
 **approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
 
-**approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
+**approved provider**, in relation to alcohol interlock devices, means a person approved by the Director to install, maintain, or remove alcohol interlock devices
 
 **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice in the *Gazette*
 
@@ -129,6 +129,8 @@ An Act—
 **certificate of compliance** means a certificate given under [section 75A](#DLM434846) by a person authorised by the Science Minister
 
 **certificate of loading** means a certificate of loading issued under the regulations or the rules
+
+**class exemption** means an exemption granted under [section 168D(1)(b)](#LMS481851)
 
 **Commissioner** means the Commissioner of Police
 
@@ -166,6 +168,8 @@ An Act—
 
 **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
+**Director** or **Director of Land Transport** means the Director of Land Transport appointed under [section 104A](../2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
+
 **drink** means alcoholic drink
 
 **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
@@ -177,7 +181,7 @@ An Act—
 **enforcement authority**, in relation to an infringement offence, means (except in relation to [Part 17](#DLM2214226))—
 
 - (a) the New Zealand Police, in any case:
-- (b) the Agency, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or on behalf of the Agency:
+- (b) the Agency or the Director, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or the Director or on behalf of the Agency:
 - (ba) an airport authority:
 - (c) *\[Repealed\]*
 - (d) a local authority, in the case of an infringement offence for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
@@ -246,9 +250,9 @@ An Act—
 **gross vehicle mass** means the maximum safe operating mass for a vehicle (including the mass of any accessories, crew, passengers, or load) that is derived from the design, capabilities, and capacities of the vehicle’s construction, systems, and components, and that—
 
 - (a) is determined by—
-  - (i) the Agency; or
+  - (i) the Director; or
   - (ii) the manufacturer of the vehicle; or
-  - (iii) if the vehicle is modified after manufacture, a certifier approved by the Agency; and
+  - (iii) if the vehicle is modified after manufacture, a certifier approved by the Director; and
 - (b) may be recorded in kilograms on the register of motor vehicles
 
 **gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
@@ -320,7 +324,7 @@ An Act—
 
 **local authority** means any regional council or territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**logbook** means a logbook that is in a form approved by the Agency in accordance with the rules, and includes any alternative means approved under [section 30ZG](#DLM434630)
+**logbook** means a logbook that is in a form approved by the Director in accordance with the rules, and includes any alternative means approved under [section 30ZG](#DLM434630)
 
 **mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
@@ -374,7 +378,7 @@ An Act—
 **motorcycle**—
 
 - (a) means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
-- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
+- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Director; but
 - (c) does not include a moped
 
 **moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
@@ -649,6 +653,8 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 used on a road for the purpose of traffic control
 
+**transport instrument** means an instrument made under [section 168G](#LMS481883)
+
 **transport service**—
 
 - (a) means any goods service, passenger service, rental service, or vehicle recovery service; but
@@ -718,7 +724,7 @@ used on a road for the purpose of traffic control
     - (B) the owner or employee of a garage or workshop who intends to carry out repairs to the vehicle; or
   - (v) the removal of vehicles by New Zealand Defence Force tow trucks at the request of an enforcement officer; or
   - (vi) routine towing services operated by New Zealand Defence Force personnel in areas where there is no suitable and available commercial towing service nearby; or
-  - (vii) any service where the Agency has provided the transport service operator with a written notice that—
+  - (vii) any service where the Director has provided the transport service operator with a written notice that—
     - (A) must be carried in the vehicle used in the service; and
     - (B) specifies that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
   - (viii) any service specified as an exempt vehicle recovery service in the regulations or the rules
@@ -783,6 +789,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **alcohol interlock licence**: amended, on 1 July 2018, by [section 5(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **alcohol interlock sentence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **approved provider**: amended, on 1 April 2021, by [section 24(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **approved taxi organisation**: repealed, on 1 October 2017, by [section 61(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **approved vehicle surveillance equipment**: amended, on 1 September 2020, by [section 24(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -793,6 +800,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **blood test fee**: amended, on 1 November 2009, by [section 5(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **Board** and **Transfund**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **certificate of compliance**: inserted, on 29 December 2001, by [section 4(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) **class exemption**: inserted, on 1 April 2021, by [section 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290325) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) **commercial public transport service**: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) **compulsory impairment test**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **conclusive evidential breath-testing device**: repealed, on 29 December 2001, by [section 4(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
@@ -806,12 +814,14 @@ used on a road for the purpose of traffic control
 - Section 2(1) **cruising**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **cumulative work day**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **Director** or **Director of Land Transport**: inserted, on 1 April 2021, by [section 24(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **doctor’s surgery**: repealed, on 7 November 2018, by [section 4(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): replaced, on 1 September 2020, by [section 24(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **enforcement authority** paragraph (b): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **enforcement authority** paragraph (ba): inserted, on 10 May 2011, by [section 4(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **enforcement authority** paragraph (c): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **enforcement authority** paragraph (d): substituted, on 10 May 2011, by [section 4(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -831,6 +841,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **goods service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **gross laden weight**: repealed, on 11 August 2017, by [section 46(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **gross vehicle mass**: inserted, on 11 August 2017, by [section 46(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **gross vehicle mass** paragraph (a)(i): amended, on 1 April 2021, by [section 24(6)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **gross vehicle mass** paragraph (a)(iii): amended, on 1 April 2021, by [section 24(6)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **health practitioner**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **heavy motor vehicle**: amended, on 11 August 2017, by [section 46(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **heavy traffic**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -855,7 +867,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **light rental service vehicle**: amended, on 11 August 2017, by [section 46(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **logbook**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **logbook**: amended, on 1 April 2021, by [section 24(9)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **logbook**: amended, on 1 October 2007, by [section 4(8)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **medical centre**: inserted, on 7 November 2018, by [section 4(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **medical expenses**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -876,6 +888,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **motor vehicle** paragraph (c)(vii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **motor vehicle** paragraph (c)(viii): added, on 22 June 2005, by [section 4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **motorcycle**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **motorcycle** paragraph (b): amended, on 1 April 2021, by [section 24(10)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **moving vehicle offence** paragraph (b): amended, on 11 August 2017, by [section 89(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **moving vehicle offence** paragraph (c): amended, on 10 May 2011, by [section 4(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **moving vehicle offence** paragraph (c): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -951,6 +964,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **traction engine**: inserted, on 22 June 2005, by [section 4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **traction engine** paragraph (b): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **Transit** and **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **transport instrument**: inserted, on 1 April 2021, by [section 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290325) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) **transport service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **transport service** paragraph (b)(i): substituted, on 10 May 2011, by [section 4(13)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **transport service driver**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -964,7 +978,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **vehicle** paragraph (c)(viii): amended, on 22 June 2005, by [section 4(12)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **vehicle** paragraph (c)(x): added, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **vehicle recovery service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **vehicle recovery service** paragraph (b)(vii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **vehicle recovery service** paragraph (b)(vii): amended, on 1 April 2021, by [section 24(14)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **vehicle recovery service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **vehicle recovery service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **work time**: substituted, on 10 May 2011, by [section 4(16)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1014,7 +1028,7 @@ This Act binds the Crown.
 
 (3) A participant, other than a rail participant, must ensure that the activities or functions for which the land transport document has been granted are carried out by the participant, and by all persons for whom the participant is responsible, safely and in accordance with the relevant prescribed safety standards and practices.
 
-(4) A person who applies for a land transport document that authorises the provision of a service within the land transport system must, if so required by the rules, satisfy the Agency that the person is a fit and proper person; and the Agency must determine whether a person is a fit and proper person for the purposes of this subsection in accordance with [subpart 2](#DLM434591) of Part 4A, which applies with any necessary modifications.
+(4) A person who applies for a land transport document that authorises the provision of a service within the land transport system must, if so required by the rules, satisfy the Director that the person is a fit and proper person; and the Director must determine whether a person is a fit and proper person for the purposes of this subsection in accordance with [subpart 2](#DLM434591) of Part 4A, which applies with any necessary modifications.
 
 (5) A participant who holds a land transport document that authorises the provision of a service within the land transport system—
 
@@ -1027,7 +1041,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4(3): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Section 4(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(4): amended, on 1 April 2021, by [section 25](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286696) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(4): amended, on 1 October 2007, by [section 5](../2005/77-land-transport-amendment-act-2005.md#DLM352363) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -1329,7 +1343,7 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 <a id="DLM434534"></a>
 
-#### 18 Health practitioners to give Agency medical reports of persons unfit to drive
+#### 18 Health practitioners to give Director medical reports of persons unfit to drive
 
 (1) This section applies if a health practitioner, who has attended or been consulted in respect of a driver licence holder, considers that—
 
@@ -1338,7 +1352,7 @@ A person may not, with intent to cause a false record of the distance travelled 
   - (ii) should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; and
 - (b) the licence holder is likely to drive a motor vehicle.
 
-(2) If this section applies, the health practitioner must as soon as practicable give the Agency written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
+(2) If this section applies, the health practitioner must as soon as practicable give the Director written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
 
 (3) A health practitioner who gives a notice under subsection (2) in good faith is not liable to civil or professional liability because of any disclosure of personal medical information in that notice.
 
@@ -1348,12 +1362,12 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 <details><summary>Amendment history</summary>
 
+- Section 18 heading: amended, on 1 April 2021, by [section 26(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286697) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 18 heading: amended, on 7 November 2018, by [section 6(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 18 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 18(1): amended, on 7 November 2018, by [section 6(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 18(2): amended, on 1 April 2021, by [section 26(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286697) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 18(2): amended, on 7 November 2018, by [section 6(3)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 18(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 18(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 18(3): amended, on 7 November 2018, by [section 6(4)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -1367,19 +1381,19 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 (1) If a person who holds a driver licence becomes subject to a compulsory treatment order that is an inpatient order or becomes a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175),—
 
-- (a) the person in charge of the hospital to which the person is referred or at which the person is detained must notify the Agency of the making of an inpatient order or that the person is a special patient (as the case may be); and
+- (a) the person in charge of the hospital to which the person is referred or at which the person is detained must notify the Director of Land Transport of the making of an inpatient order or that the person is a special patient (as the case may be); and
 - (b) the licence is suspended while the holder is subject to an inpatient order or is a special patient.
 
 (2) A person who has possession of the driver licence of a person referred to in subsection (1) must, on the request of the person in charge of the hospital at which the holder is an inpatient, deliver the licence to the person in charge of the hospital; and the person in charge must forward the licence to the Director of Area Mental Health Services.
 
 (3) The Director of Area Mental Health Services must retain a driver licence received under this section until it ceases to be subject to this section, and then,—
 
-- (a) in the case of a licence that applies to commercial vehicles, forward the licence to the Agency; or
+- (a) in the case of a licence that applies to commercial vehicles, forward the licence to the Director of Land Transport; or
 - (b) in any other case, return the licence to the holder or to the person in possession referred to in subsection (2).
 
-(4) If a person to whom this section applies ceases to be a person referred to in subsection (1) and his or her responsible clinician considers that person to be unfit to hold a driver licence, the responsible clinician must advise the Director of Area Mental Health Services of that opinion and that Director must give the Agency a certificate to that effect and (if it is in his or her possession) return the licence to the Agency; and the licence has no effect unless it is returned to the holder under subsection (5).
+(4) If a person to whom this section applies ceases to be a person referred to in subsection (1) and his or her responsible clinician considers that person to be unfit to hold a driver licence, the responsible clinician must advise the Director of Area Mental Health Services of that opinion and that Director must give the Director of Land Transport a certificate to that effect and (if it is in his or her possession) return the licence to the Director of Land Transport; and the licence has no effect unless it is returned to the holder under subsection (5).
 
-(5) A person referred to in subsection (4) may apply to the Agency for the return of his or her driver licence and the Agency must return the licence if satisfied the holder is fit to drive.
+(5) A person referred to in subsection (4) may apply to the Director of Land Transport for the return of his or her driver licence and the Director of Land Transport must return the licence if satisfied the holder is fit to drive.
 
 (6) If—
 
@@ -1388,20 +1402,21 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 subsection (1)(b) does not apply to that person while that person is absent on leave from the hospital, and, if that person's driver licence is held by the Director of Area Mental Health Services, the licence must be returned to the holder.
 
-(7) In any case to which subsection (3)(a) applies, once the holder ceases to be subject to this section, the Agency must, as soon as practicable after the Agency is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection (2).
+(7) In any case to which subsection (3)(a) applies, once the holder ceases to be subject to this section, the Director of Land Transport must, as soon as practicable after the Director of Land Transport is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection (2).
 
 1986 No 6 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(1)(a): amended, on 1 April 2021, by [section 27(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 19(1)(a): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(3)(a): amended, on 1 April 2021, by [section 27(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 19(3)(a): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(4): amended, on 1 April 2021, by [section 27(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 19(4): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(5): amended, on 1 April 2021, by [section 27(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 19(5): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(7): amended, on 1 April 2021, by [section 27(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 19(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19(7): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
 
@@ -1852,11 +1867,11 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 #### 23 Issue of driver licences
 
-(1) The Agency must issue driver licences in accordance with the regulations and the rules.
+(1) The Director must issue driver licences in accordance with the regulations and the rules.
 
 (2) Except as provided in subsection (3), a driver licence may be issued for a period not exceeding 10 years and, unless the licence is extended under that subsection or for any reason ceases to have effect on an earlier date, the licence expires on the expiry date specified on the licence.
 
-(3) The Agency may—
+(3) The Director may—
 
 - (a) issue licences for a period not exceeding 11 years in cases provided for by the rules:
 - (b) extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months.
@@ -1867,30 +1882,30 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 23(1): amended, on 1 April 2021, by [section 29](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 23(3): amended, on 1 April 2021, by [section 29](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM434553"></a>
 
-#### 24 Agency may issue temporary driver licences
+#### 24 Director may issue temporary driver licences
 
-(1) If an applicant for a driver licence meets the requirements for the issue of a licence of the class sought and the Agency is satisfied there will be some delay in issuing the licence, the Agency may issue to the person a temporary driver licence which—
+(1) If an applicant for a driver licence meets the requirements for the issue of a licence of the class sought and the Director is satisfied there will be some delay in issuing the licence, the Director may issue to the person a temporary driver licence which—
 
 - (a) must be in such form and contain such details as may be specified in the rules; and
 - (b) is valid for such period, not exceeding 21 days, as may be specified on the temporary licence.
 
 (2) A temporary driver licence issued under this section has the same effect as a driver licence of the same class issued under [section 23](#DLM434552).
 
-(3) Despite subsection (1), in the case of a person whose licence has expired or been revoked, the Agency may issue a temporary licence, valid for a period not exceeding 1 year as specified on the temporary licence, as necessary to enable the person to continue to drive while his or her fitness to drive is assessed by the Agency or a person authorised by the Agency.
+(3) Despite subsection (1), in the case of a person whose licence has expired or been revoked, the Director may issue a temporary licence, valid for a period not exceeding 1 year as specified on the temporary licence, as necessary to enable the person to continue to drive while his or her fitness to drive is assessed by the Director or a person authorised by the Director.
 
 <details><summary>Amendment history</summary>
 
-- Section 24 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 24(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24 heading: amended, on 1 April 2021, by [section 30(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286700) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 24(1): amended, on 1 April 2021, by [section 30(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286700) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 24(3): added, on 16 January 2006, by [section 12](../2005/77-land-transport-amendment-act-2005.md#DLM352377) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 24(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24(3): amended, on 1 April 2021, by [section 30(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286700) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1898,7 +1913,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 #### 24A Authorised persons may request driver licences for certain persons
 
-(1) Despite [section 23](#DLM434552), the following persons may make a written request to the Agency to create and issue a driver licence for an assumed identity:
+(1) Despite [section 23](#DLM434552), the following persons may make a written request to the Director to create and issue a driver licence for an assumed identity:
 
 - (a) the Commissioner, for the purpose of protecting a person who—
   - (i) is a Police employee or a person who is, has been, or may be a witness in any proceedings:
@@ -1909,14 +1924,14 @@ If an enforcement officer, acting in the course of his or her official duties, b
   - (i) a fishery officer; or
   - (ii) approved by the chief executive to undertake activities for the Ministry.
 
-(2) The Agency may create and issue a driver licence for an assumed identity if the Agency receives a request under subsection (1)(a), (b), or (c).
+(2) The Director may create and issue a driver licence for an assumed identity if the Director receives a request under subsection (1)(a), (b), or (c).
 
-(3) New identity information is created by the Agency by omitting, amending, or adding to—
+(3) New identity information is created by the Director by omitting, amending, or adding to—
 
 - (a) birth information, description information, name change information, or address information (including, if necessary, the creation of other identities to support the person's new identity information); and
 - (b) operational or administrative information as necessary, so that it supports the information described in paragraph (a).
 
-(4) The Agency may omit, amend, or add information as necessary if the Agency receives notification that the driver licence is no longer required, or has been compromised, from—
+(4) The Director may omit, amend, or add information as necessary if the Director receives notification that the driver licence is no longer required, or has been compromised, from—
 
 - (a) the Commissioner, in relation to the driver licence created as a result of a request under subsection (1)(a); or
 - (b) the Director-General of an intelligence and security agency, in relation to new identity information created as the result of a request under subsection (1)(b); or
@@ -1944,7 +1959,11 @@ If an enforcement officer, acting in the course of his or her official duties, b
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 10 May 2011, by [section 11](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231164) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 24A(1): amended, on 1 April 2021, by [section 31(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286701) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 24A(1)(b): replaced, on 28 September 2017, by [section 281(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(2): amended, on 1 April 2021, by [section 31(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286701) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 24A(3): amended, on 1 April 2021, by [section 31(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286701) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 24A(4): amended, on 1 April 2021, by [section 31(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286701) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 24A(4)(b): replaced, on 28 September 2017, by [section 281(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 24A(5) **Director-General of an intelligence and security agency**: inserted, on 28 September 2017, by [section 281(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 24A(5) **Director of Security**, **employee**, and **officer**: repealed, on 28 September 2017, by [section 281(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -1961,7 +1980,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (2) However, a person who holds a New Zealand driver licence immediately before 1 August 2011 and is younger than 16 years may continue to hold that driver licence.
 
-(3) A person referred to in subsection (2) may apply to the Agency to reinstate or replace that licence as necessary, or apply for a limited licence if an order has been made under [section 105](#DLM435080).
+(3) A person referred to in subsection (2) may apply to the Director to reinstate or replace that licence as necessary, or apply for a limited licence if an order has been made under [section 105](#DLM435080).
 
 1986 No 6 [s 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
@@ -1970,6 +1989,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 25(1): amended, on 1 August 2011, by [section 12(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 25(2): added, on 1 August 2011, by [section 12(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 25(3): added, on 1 August 2011, by [section 12(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 25(3): amended, on 1 April 2021, by [section 32](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286702) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1977,17 +1997,17 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 #### 26 Drivers may be tested and examined
 
-The Agency may require an applicant for a driver licence and holders of driver licences to—
+The Director may require an applicant for a driver licence and holders of driver licences to—
 
-- (a) complete courses that are approved by the Agency:
-- (b) pass tests and examinations that are approved by the Agency.
+- (a) complete courses that are approved by the Director:
+- (b) pass tests and examinations that are approved by the Director.
 
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 16 January 2006, by [section 13](../2005/77-land-transport-amendment-act-2005.md#DLM352378) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 26: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26: amended, on 1 April 2021, by [section 33(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286703) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 26(a): amended, on 1 April 2021, by [section 33(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286703) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 26(b): amended, on 1 April 2021, by [section 33(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286703) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -1995,11 +2015,11 @@ The Agency may require an applicant for a driver licence and holders of driver l
 
 #### 27 Suspension and revocation of licences
 
-The Agency may suspend or revoke a driver licence in accordance with the regulations and the rules.
+The Director may suspend or revoke a driver licence in accordance with the regulations and the rules.
 
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27: amended, on 1 April 2021, by [section 34](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286704) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2105,7 +2125,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 (3) Despite subsection (1), a person may hold a passenger endorsement if—
 
 - (a) the person has not, with respect to a conviction for a specified serious offence, been sentenced to imprisonment for a term exceeding 12 months; and
-- (b) the Agency is, having regard to the criteria in [section 29B(2)(b)](#DLM434576), satisfied that allowing the person to hold a passenger endorsement would not—
+- (b) the Director is, having regard to the criteria in [section 29B(2)(b)](#DLM434576), satisfied that allowing the person to hold a passenger endorsement would not—
   - (i) be contrary to the public interest; and
   - (ii) pose an undue risk to public safety or security.
 
@@ -2147,7 +2167,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - Section 29A heading: amended, on 21 March 2006, by [section 4(1)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) of the Land Transport Amendment Act 2006 (2006 No 2).
 - Section 29A(1): amended, on 21 March 2006, by [section 4(2)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) of the Land Transport Amendment Act 2006 (2006 No 2).
 - Section 29A(3): substituted, on 21 March 2006, by [section 4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) of the Land Transport Amendment Act 2006 (2006 No 2).
-- Section 29A(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 29A(3)(b): amended, on 1 April 2021, by [section 36](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286706) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 29A(3)(b): amended, on 20 September 2007, by [section 4](../2007/66-land-transport-amendment-act-2007.md#DLM968375) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 29A(4): added, on 21 March 2006, by [section 4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) of the Land Transport Amendment Act 2006 (2006 No 2).
 
@@ -2157,14 +2177,14 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 #### 29B Passenger endorsement may be reinstated in certain cases
 
-(1) A person who has a conviction for a specified serious offence may apply to the Agency to have the passenger endorsement reinstated if—
+(1) A person who has a conviction for a specified serious offence may apply to the Director to have the passenger endorsement reinstated if—
 
 - (a) the person's passenger endorsement—
   - (i) is deemed to be expired and of no effect under [section 29A(2)](#DLM434566); or
   - (ii) expired during the period beginning on 22 June 2005 and ending on the close of 15 January 2006; and
 - (b) the person has not, with respect to a conviction for an offence specified in paragraph (a) or paragraph (b) of the definition of specified serious offence in [section 29A(4)](#DLM434566), been sentenced to imprisonment for a term exceeding 12 months.
 
-(2) If an application is made under subsection (1), the Agency—
+(2) If an application is made under subsection (1), the Director—
 
 - (a) may reinstate the applicant's passenger endorsement if satisfied that allowing the applicant to hold a passenger endorsement would not—
   - (i) be contrary to the public interest; and
@@ -2175,11 +2195,11 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
   - (iii) the nature and circumstances of each specified serious offence for which the applicant has been convicted; and
   - (iv) any other convictions that the applicant has; and
   - (v) the general safety criteria set out in [section 30C](#DLM434593); and
-  - (vi) any other matters that the Agency considers relevant, including (but not limited to) submissions by any affected party.
+  - (vi) any other matters that the Director considers relevant, including (but not limited to) submissions by any affected party.
 
-(3) If the Agency decides to reinstate the person's passenger endorsement under subsection (2) or allow a person to hold a passenger endorsement under [section 29A(3)](#DLM434566), section 29A(1) does not apply with respect to the person unless the person commits a specified serious offence on or after the date of the Agency's decision.
+(3) If the Director decides to reinstate the person's passenger endorsement under subsection (2) or allow a person to hold a passenger endorsement under [section 29A(3)](#DLM434566), section 29A(1) does not apply with respect to the person unless the person commits a specified serious offence on or after the date of the Director’s decision.
 
-(4) If the Agency decides not to reinstate the person's passenger endorsement under subsection (2) or allow a person to hold a passenger endorsement under [section 29A(3)](#DLM434566), the person may appeal to the High Court.
+(4) If the Director decides not to reinstate the person's passenger endorsement under subsection (2) or allow a person to hold a passenger endorsement under [section 29A(3)](#DLM434566), the person may appeal to the High Court.
 
 (5) For the purposes of this section,—
 
@@ -2190,11 +2210,12 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 <details><summary>Amendment history</summary>
 
 - Section 29B: substituted, on 21 March 2006, by [section 5(1)](../2006/2-land-transport-amendment-act-2006.md#DLM368295) of the Land Transport Amendment Act 2006 (2006 No 2).
-- Section 29B(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 29B(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 29B(2)(b)(vi): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 29B(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 29B(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 29B(1): amended, on 1 April 2021, by [section 37(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286707) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 29B(2): amended, on 1 April 2021, by [section 37(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286707) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 29B(2)(b)(vi): amended, on 1 April 2021, by [section 37(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286707) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 29B(3): amended, on 1 April 2021, by [section 37(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286707) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 29B(3): amended, on 1 April 2021, by [section 37(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286707) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 29B(4): amended, on 1 April 2021, by [section 37(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286707) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2202,9 +2223,9 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 #### 30 Driver licences are property of Agency and are to be surrendered in certain circumstances
 
-(1) Driver licences are the property of the Agency and, except where [section 19](#DLM434536) or subsection (4B) applies, must be surrendered or forwarded to the Agency in accordance with subsections (2) to (4A).
+(1) Driver licences are the property of the Agency and, except where [section 19](#DLM434536) or subsection (4B) applies, must be surrendered or forwarded to the Agency or the Director in accordance with subsections (2) to (4A).
 
-(2) The holder of a driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Agency if—
+(2) The holder of a driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Agency or the Director if—
 
 - (a) the licence is suspended or revoked under any Act; or
 - (b) the suspension or revocation applies to any endorsement or class specified in the licence but not to the whole licence.
@@ -2218,7 +2239,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 (4A) The holder of a driver licence must, if that licence is superseded by another driver licence, surrender that driver licence to—
 
 - (a) the Agency; or
-- (b) a person appointed by the Agency; or
+- (b) a person appointed by the Agency or the Director; or
 - (c) a constable.
 
 (4B) A person on whom a driver licence stop order is imposed must,—
@@ -2226,7 +2247,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - (a) if the order is served in a way other than that described in [section 91B(1)(a)](#DLM5706322), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court:
 - (b) if the order is served in the way described in [section 91B(1)(a)](#DLM5706322), surrender his or her driver licence to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
 
-(5) The Agency must, subject to [sections 82A](#DLM3805440), [83](#DLM434889), and [105(6A)](#DLM435080) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
+(5) The Director must, subject to [sections 82A](#DLM3805440), [83](#DLM434889), and [105(6A)](#DLM435080) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
 
 - (a) issue a new driver licence to the person when the disqualification or suspension expires or is removed; or
 - (b) in the case where a court authorises the issue of an alcohol interlock licence, issue an alcohol interlock licence to the person; or
@@ -2237,9 +2258,11 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 - Section 30 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30 heading: amended, on 22 June 2005, by [section 17(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(1): amended, on 1 April 2021, by [section 38(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30(1): amended, on 1 November 2013, by [section 5(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(1): amended, on 22 June 2005, by [section 17(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(2): amended, on 1 April 2021, by [section 38(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 30(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2248,12 +2271,14 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - Section 30(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4): amended, on 20 September 2007, by [section 5(2)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 30(4A): inserted, on 22 June 2005, by [section 17(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(4A)(b): amended, on 1 April 2021, by [section 38(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30(4A)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 30(4B): inserted, on 1 November 2013, by [section 5(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(4B)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 30(5): substituted, on 10 May 2011, by [section 14](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231173) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 30(5): amended, on 1 April 2021, by [section 38(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2286,13 +2311,13 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - (a) every vehicle to be used in the service is maintained in a fit and proper condition and that the requirements of any Act, regulation, or rule made for this purpose are met:
 - (b) no vehicle is used in the service unless and until all fees payable in respect of the vehicle and the service under any Act, regulation, or bylaw have been duly paid or appropriate arrangements have been made for payment.
 
-(2) The holder of any transport service licence must, whenever required to do so by the Agency, present for inspection any transport service vehicle used in the service.
+(2) The holder of any transport service licence must, whenever required to do so by the Director, present for inspection any transport service vehicle used in the service.
 
-(2A) The driver of a small passenger service vehicle must, whenever required to do so by the Agency, present the vehicle for inspection.
+(2A) The driver of a small passenger service vehicle must, whenever required to do so by the Director, present the vehicle for inspection.
 
 (3) No evidence of vehicle inspection may be issued in respect of a transport service vehicle unless the person issuing the evidence of vehicle inspection has been notified of the transport service licence number under which the vehicle is being operated.
 
-(4) No person may use a transport service vehicle if that vehicle has suffered serious damage until the vehicle has been inspected and passed as being safe by a person authorised by the Agency, or the owner of the vehicle has been informed by such a person that the vehicle is not to be inspected.
+(4) No person may use a transport service vehicle if that vehicle has suffered serious damage until the vehicle has been inspected and passed as being safe by a person authorised by the Director, or the owner of the vehicle has been informed by such a person that the vehicle is not to be inspected.
 
 (5) Nothing in subsection (1), (3), or (4) applies to a vehicle used in a small passenger service.
 
@@ -2309,10 +2334,11 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - Section 30A: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30A(1)(a): amended, on 1 October 2017, by [section 62(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30A(1)(b): amended, on 1 October 2017, by [section 62(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30A(2): amended, on 1 April 2021, by [section 39](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286709) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30A(2): amended, on 1 October 2017, by [section 62(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30A(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30A(2A): inserted, on 1 October 2017, by [section 62(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30A(2A): amended, on 1 April 2021, by [section 39](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286709) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30A(4): amended, on 1 April 2021, by [section 39](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286709) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30A(5): inserted, on 1 October 2017, by [section 62(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30A(6): inserted, on 1 October 2017, by [section 62(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 
@@ -2352,21 +2378,21 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 #### 30C General safety criteria
 
-(1) When assessing whether or not a person is a fit and proper person in relation to any transport service, the Agency must consider, in particular, any matter that the Agency considers should be taken into account—
+(1) When assessing whether or not a person is a fit and proper person in relation to any transport service, the Director must consider, in particular, any matter that the Director considers should be taken into account—
 
 - (a) in the interests of public safety; or
 - (b) to ensure that the public is protected from serious or organised criminal activity.
 
-(2) For the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Agency may consider, and may give any relative weight that the Agency thinks fit having regard to the degree and nature of the person's involvement in any transport service, to the following matters:
+(2) For the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Director may consider, and may give any relative weight that the Director thinks fit having regard to the degree and nature of the person's involvement in any transport service, to the following matters:
 
 - (a) the person's criminal history (if any):
 - (b) any offending by the person in respect of transport-related offences (including any infringement offences):
 - (c) any history of serious behavioural problems:
 - (d) any complaints made in relation to any transport service provided or operated by the person or in which the person is involved, particularly complaints made by users of the service:
 - (e) any history of persistent failure to pay fines incurred by the person in respect of transport-related offences:
-- (f) any other matter that the Agency considers it is appropriate in the public interest to take into account.
+- (f) any other matter that the Director considers it is appropriate in the public interest to take into account.
 
-(3) In determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Agency may consider—
+(3) In determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Director may consider—
 
 - (a) any conviction for an offence, whether or not—
   - (i) the conviction was in a New Zealand court; or
@@ -2374,18 +2400,18 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
   - (iii) the person incurred demerit points under this Act or a corresponding former enactment in respect of the conviction; and
 - (b) the fact that the person has been charged with any offence that is of such a nature that the public interest would seem to require that a person convicted of committing such an offence not be considered to be fit and proper for the purposes of this section.
 
-(4) Despite subsection (3), the Agency may take into account any other matters and evidence as the Agency considers relevant.
+(4) Despite subsection (3), the Director may take into account any other matters and evidence as the Director considers relevant.
 
 1989 No 74 [s 24(1), (2)(d), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30C: inserted, on 1 October 2007 (with effect on 21 March 2006 for the purposes of section 29B(2)(b)(v)), by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30C(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30C(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30C(2)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30C(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30C(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30C(1): amended, on 1 April 2021, by [section 40(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286710) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30C(2): amended, on 1 April 2021, by [section 40(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286710) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30C(2)(f): amended, on 1 April 2021, by [section 40(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286710) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30C(3): amended, on 1 April 2021, by [section 40(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286710) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30C(4): amended, on 1 April 2021, by [section 40(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286710) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2393,7 +2419,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 #### 30D Additional criteria for small passenger service and vehicle recovery service
 
-Without in any way limiting the matters that the Agency may consider under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any small passenger service, or to any vehicle recovery service, the Agency must consider, in particular,—
+Without in any way limiting the matters that the Director may consider under [section 30C(2)](#DLM434593), when the Director is assessing whether or not a person is a fit and proper person in relation to any small passenger service, or to any vehicle recovery service, the Director must consider, in particular,—
 
 - (a) any history of serious behavioural problems:
 - (b) any offending in respect of offences of violence, sexual offences, drugs offences, arms offences, or offences involving organised criminal activities:
@@ -2407,8 +2433,8 @@ Without in any way limiting the matters that the Agency may consider under [sect
 
 - Section 30D: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30D heading: amended, on 1 October 2017, by [section 64(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960859) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30D: amended, on 1 April 2021, by [section 41](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286711) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30D: amended, on 1 October 2017, by [section 64(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960859) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30D: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2416,7 +2442,7 @@ Without in any way limiting the matters that the Agency may consider under [sect
 
 #### 30E Additional criteria for large passenger service
 
-Without in any way limiting the matters that the Agency may have regard to under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any large passenger service, the Agency must consider, in particular,—
+Without in any way limiting the matters that the Director may have regard to under [section 30C(2)](#DLM434593), when the Director is assessing whether or not a person is a fit and proper person in relation to any large passenger service, the Director must consider, in particular,—
 
 - (a) any history of serious behavioural problems that indicate a propensity for violence:
 - (b) any offending in respect of offences of violence or sexual offences:
@@ -2428,8 +2454,8 @@ Without in any way limiting the matters that the Agency may have regard to under
 
 - Section 30E: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30E heading: amended, on 1 October 2017, by [section 65(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960860) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30E: amended, on 1 April 2021, by [section 42](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286712) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30E: amended, on 1 October 2017, by [section 65(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960860) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30E: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2437,7 +2463,7 @@ Without in any way limiting the matters that the Agency may have regard to under
 
 #### 30F Additional criteria for goods service
 
-Without in any way limiting the matters that the Agency may have regard to under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any goods service, the Agency must consider, in particular,—
+Without in any way limiting the matters that the Director may have regard to under [section 30C(2)](#DLM434593), when the Director is assessing whether or not a person is a fit and proper person in relation to any goods service, the Director must consider, in particular,—
 
 - (a) any criminal activity conducted in the course of any transport service or transport-related business or employment:
 - (b) any offending in respect of major transport-related offences, particularly offences relating to safety or to road user charges.
@@ -2447,7 +2473,7 @@ Without in any way limiting the matters that the Agency may have regard to under
 <details><summary>Amendment history</summary>
 
 - Section 30F: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30F: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30F: amended, on 1 April 2021, by [section 43](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286713) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2461,11 +2487,11 @@ Without in any way limiting the matters that the Agency may have regard to under
 
 <a id="DLM434598"></a>
 
-#### 30G Agency may require information for fit and proper person assessment
+#### 30G Director may require information for fit and proper person assessment
 
-The Agency may, for the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Act,—
+The Director may, for the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Act,—
 
-- (a) seek and receive any information that the Agency thinks fit; and
+- (a) seek and receive any information that the Director thinks fit; and
 - (b) consider information obtained from any source.
 
 1989 No 74 [s 24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
@@ -2473,35 +2499,35 @@ The Agency may, for the purpose of determining whether or not a person is a fit 
 <details><summary>Amendment history</summary>
 
 - Section 30G: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30G heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30G: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30G(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30G heading: amended, on 1 April 2021, by [section 44(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286714) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30G: amended, on 1 April 2021, by [section 44(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286714) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30G(a): amended, on 1 April 2021, by [section 44(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286714) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM434599"></a>
 
-#### 30H Agency’s duties concerning prejudicial information
+#### 30H Director’s duties concerning prejudicial information
 
-If the Agency proposes to take into account any information that is or may be prejudicial to the person, the Agency must, subject to [section 30I(1)](#DLM434600) and to [subpart 5](#DLM434615), disclose that information to the person and, in accordance with subpart 5, give the person a reasonable opportunity to refute or comment on it.
+If the Director proposes to take into account any information that is or may be prejudicial to the person, the Director must, subject to [section 30I(1)](#DLM434600) and to [subpart 5](#DLM434615), disclose that information to the person and, in accordance with subpart 5, give the person a reasonable opportunity to refute or comment on it.
 
 1989 No 74 [s 24(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30H: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30H heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30H: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30H heading: amended, on 1 April 2021, by [section 45(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286715) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30H: amended, on 1 April 2021, by [section 45(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286715) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM434600"></a>
 
-#### 30I Non-disclosure by Agency of information for safety reasons
+#### 30I Non-disclosure by Director of information for safety reasons
 
-(1) Nothing in [section 30H](#DLM434599) requires the Agency to disclose any information the disclosure of which would be likely to endanger the safety of any person.
+(1) Nothing in [section 30H](#DLM434599) requires the Director to disclose any information the disclosure of which would be likely to endanger the safety of any person.
 
-(2) If the Agency determines not to disclose any information in reliance on subsection (1), the Agency must inform the person of the fact of non-disclosure and,—
+(2) If the Director determines not to disclose any information in reliance on subsection (1), the Director must inform the person of the fact of non-disclosure and,—
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
   - (i) inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
@@ -2515,9 +2541,9 @@ If the Agency proposes to take into account any information that is or may be pr
 <details><summary>Amendment history</summary>
 
 - Section 30I: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30I heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30I(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30I(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30I heading: amended, on 1 April 2021, by [section 46(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286716) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30I(1): amended, on 1 April 2021, by [section 46(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286716) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30I(2): amended, on 1 April 2021, by [section 46(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286716) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30I(2)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 30I(2)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
@@ -2574,7 +2600,7 @@ A transport service operator may not carry on (or, in relation to a small passen
 
 #### 30L Grant of licence
 
-(1) After considering an application for a transport service licence, the Agency may grant the licence only if the Agency is satisfied that—
+(1) After considering an application for a transport service licence, the Director may grant the licence only if the Director is satisfied that—
 
 - (a) the applicant is a fit and proper person to hold a transport service licence; and
 - (b) any person who is to have, or is likely to have, control of the transport service is a fit and proper person to have such control; and
@@ -2582,12 +2608,12 @@ A transport service operator may not carry on (or, in relation to a small passen
 - (d) the applicant or any person who is to have control of the transport service is the holder of the appropriate certificate (if any) required by the regulations or the rules; and
 - (e) all relevant requirements of this Act, the regulations, and the rules have been complied with.
 
-(1A) The Agency may grant a small passenger service licence only if the Agency is satisfied that—
+(1A) The Director may grant a small passenger service licence only if the Director is satisfied that—
 
 - (a) a person who is to have control of the small passenger service in New Zealand lives in New Zealand; or
 - (b) the small passenger service operator has a representative who lives in New Zealand.
 
-(2) In determining whether or not a person is a fit and proper person in relation to any transport service, the Agency must consider the matters specified in [subpart 2](#DLM434591).
+(2) In determining whether or not a person is a fit and proper person in relation to any transport service, the Director must consider the matters specified in [subpart 2](#DLM434591).
 
 (3) [Subpart 5](#DLM434615) applies to a decision not to grant a transport service licence.
 
@@ -2597,9 +2623,11 @@ A transport service operator may not carry on (or, in relation to a small passen
 
 - Section 30L: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30L(1): replaced, on 1 October 2017, by [section 67(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960863) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30L(1): amended, on 1 April 2021, by [section 47(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286717) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30L(1A): inserted, on 1 October 2017, by [section 67(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960863) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30L(1A): amended, on 1 April 2021, by [section 47(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286717) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30L(2): amended, on 1 April 2021, by [section 47(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286717) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30L(2): amended, on 1 October 2017, by [section 67(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960863) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30L(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2607,7 +2635,7 @@ A transport service operator may not carry on (or, in relation to a small passen
 
 #### 30M Conditions of goods service licence
 
-Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence on such conditions as the Agency may specify on the licence or in writing to the holder if the applicant applies for a goods service licence and the Agency—
+Despite [section 30L(1) and (2)](#DLM434604), the Director may grant the licence on such conditions as the Director may specify on the licence or in writing to the holder if the applicant applies for a goods service licence and the Director—
 
 - (a) is not satisfied that the applicant is a fit and proper person to operate a goods service under the licence sought; but
 - (b) is satisfied that—
@@ -2620,7 +2648,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 - Section 30M: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30M heading: amended, on 1 October 2017, by [section 68](../2017/34-land-transport-amendment-act-2017.md#DLM6960864) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30M: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30M: amended, on 1 April 2021, by [section 48](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286718) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2653,7 +2681,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 - (b) deemed to be surrendered under subsection (3); or
 - (c) revoked under [section 30S](#DLM434612).
 
-(2) The holder of a transport service licence may surrender the transport service licence at any time by written notice to the Agency.
+(2) The holder of a transport service licence may surrender the transport service licence at any time by written notice to the Agency or the Director.
 
 (3) If no vehicle has been operated under a transport service licence for a period of 2 years, the licence is deemed to have been surrendered.
 
@@ -2662,17 +2690,18 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 - (a) the New Zealand Defence Force; or
 - (b) Fire and Emergency New Zealand; or
 - (c) the Police; or
-- (d) any emergency service organisation approved by the Agency for the purposes of this section.
+- (d) any emergency service organisation approved by the Director for the purposes of this section.
 
 1989 No 74 [ss 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30O: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30O(2): amended, on 1 April 2021, by [section 49(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286719) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30O(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30O(4)(a): amended, on 11 August 2017, by [section 50](../2017/34-land-transport-amendment-act-2017.md#DLM6960809) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30O(4)(b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 30O(4)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30O(4)(d): amended, on 1 April 2021, by [section 49(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286719) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2705,13 +2734,15 @@ A transport service driver must, when using a vehicle in a transport service,—
 (2) The person who keeps the records required under subsection (1) must—
 
 - (a) keep each record for 12 months from the date it is made; and
-- (b) make all records referred to in subsection (1) in the possession or control of that person available for immediate inspection on demand at any reasonable time by the Agency.
+- (b) make all records referred to in subsection (1) in the possession or control of that person available for immediate inspection on demand at any reasonable time by the Director.
 
-(3) A person employed by the Agency to whom records are made available for inspection under subsection (2)(b) is entitled to make copies of those records.
+(3) The Director may make copies of records made available under subsection (2)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 30Q: replaced, on 1 October 2017, by [section 69](../2017/34-land-transport-amendment-act-2017.md#DLM6960865) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30Q(2)(b): amended, on 1 April 2021, by [section 50(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286720) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30Q(3): replaced, on 1 April 2021, by [section 50(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286720) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2739,9 +2770,9 @@ A transport service driver must, when using a vehicle in a transport service,—
 
 <a id="DLM434612"></a>
 
-#### 30S When Agency may revoke transport service licence
+#### 30S When Director may revoke transport service licence
 
-(1) The Agency may revoke a transport service licence if the Agency is satisfied that—
+(1) The Director may revoke a transport service licence if the Director is satisfied that—
 
 - (a) the holder of the transport service licence is not a fit and proper person to be the holder of a transport service licence; or
 - (b) any person who has control of the transport service is not a fit and proper person to have control of the service; or
@@ -2757,8 +2788,8 @@ A transport service driver must, when using a vehicle in a transport service,—
 <details><summary>Amendment history</summary>
 
 - Section 30S: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30S heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30S(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30S heading: amended, on 1 April 2021, by [section 51(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286721) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30S(1): amended, on 1 April 2021, by [section 51(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286721) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30S(1)(b): replaced, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30S(1)(c): inserted, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30S(1)(d): inserted, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -2768,22 +2799,22 @@ A transport service driver must, when using a vehicle in a transport service,—
 
 <a id="DLM434613"></a>
 
-#### 30T Procedure Agency must follow before revoking transport service licence
+#### 30T Procedure Director must follow before revoking transport service licence
 
 If the proposed revocation of a licence under [section 30S](#DLM434612) is on the ground that a person other than the licence holder is not a fit and proper person,—
 
-- (a) the notice required to be given to the licence holder by [section 30W](#DLM434617) must specify the steps that the Agency will require to be taken if the licence is not to be revoked, which steps may include a requirement that the person concerned cease all involvement in the service within a specified period; and
-- (b) the licence must not be revoked where the licence holder complies with any such requirements of the Agency.
+- (a) the notice required to be given to the licence holder by [section 30W](#DLM434617) must specify the steps that the Director will require to be taken if the licence is not to be revoked, which steps may include a requirement that the person concerned cease all involvement in the service within a specified period; and
+- (b) the licence must not be revoked where the licence holder complies with any such requirements of the Director.
 
 1989 No 74 [s 11(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30T: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30T heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30T heading: amended, on 1 April 2021, by [section 52(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286722) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30T: amended, on 1 October 2017, by [section 71](../2017/34-land-transport-amendment-act-2017.md#DLM6960869) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30T(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30T(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30T(a): amended, on 1 April 2021, by [section 52(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286722) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30T(b): amended, on 1 April 2021, by [section 52(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286722) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2791,7 +2822,7 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
 
 #### 30U Suspension of transport service licence or imposition of conditions
 
-(1) The Agency may suspend or impose conditions on a licence if—
+(1) The Director may suspend or impose conditions on a licence if—
 
 - (a) the holder of a transport service licence, or any person who has control of the service, does not hold a certificate required by the regulations or the rules; or
 - (b) the holder of a transport service licence, or any person who has control of the service, does not comply with the applicable requirements in this Part, [Part 4B](#DLM434620), the regulations, or the rules; or
@@ -2799,9 +2830,9 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
   - (i) a person with control of the service in New Zealand who lives in New Zealand; or
   - (ii) a representative who lives in New Zealand.
 
-(2) A suspension ceases immediately when the Agency is satisfied that subsection (1)(a), (b), or (c) no longer applies.
+(2) A suspension ceases immediately when the Director is satisfied that subsection (1)(a), (b), or (c) no longer applies.
 
-(2A) Any conditions imposed are immediately removed when the Agency is satisfied that subsection (1)(a), (b), or (c) no longer applies.
+(2A) Any conditions imposed are immediately removed when the Director is satisfied that subsection (1)(a), (b), or (c) no longer applies.
 
 (3) [Subpart 5](#DLM434615) applies to a decision to suspend a transport service licence.
 
@@ -2814,10 +2845,13 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
 - Section 30U: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30U heading: amended, on 1 September 2020, by [section 53(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(1): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1): amended, on 1 September 2020, by [section 53(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1)(b): amended, on 1 September 2020, by [section 53(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(2): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2A): inserted, on 1 September 2020, by [section 53(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30U(2A): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(4): inserted, on 1 September 2020, by [section 53(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -2838,7 +2872,7 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
 
 In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 
-**adverse decision** means any decision of the Agency—
+**adverse decision** means any decision of the Director—
 
 - (a) that a person is not a fit and proper person under [subpart 2](#DLM434591); or
 - (b) to refuse to grant a transport service licence under [section 30L](#DLM434604); or
@@ -2853,7 +2887,7 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 
 **person directly affected**, in relation to any adverse decision, means the person who would be entitled under [section 106](#DLM435083) to appeal against that adverse decision
 
-**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the ground that any person is not a fit and proper person for the purposes of the relevant service, licence, or other matter to which the decision relates, means the person whom the Agency assesses as not being a fit and proper person.
+**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the ground that any person is not a fit and proper person for the purposes of the relevant service, licence, or other matter to which the decision relates, means the person whom the Director assesses as not being a fit and proper person.
 
 1989 No 74 [s 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
@@ -2861,30 +2895,31 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 
 - Section 30V: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30V **adverse decision**: replaced, on 1 October 2017, by [section 73(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30V **adverse decision**: amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30V **adverse decision** paragraph (e): amended, on 1 September 2020, by [section 54](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286727) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30V **affected licence holder**: amended, on 1 October 2017, by [section 73(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30V **person on the basis of whose character the adverse decision arises**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30V **person on the basis of whose character the adverse decision arises**: amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM434617"></a>
 
-#### 30W Agency to notify proposal to make adverse decision
+#### 30W Director to notify proposal to make adverse decision
 
-(1) If the Agency proposes to make an adverse decision under this Part in respect of any person, the Agency must, by notice in writing,—
+(1) If the Director proposes to make an adverse decision under this Part in respect of any person, the Director must, by notice in writing,—
 
 - (a) notify the person directly affected of the proposed decision; and
 - (b) subject to subsection (3), inform that person of the grounds for the proposed decision; and
-- (c) specify a date by which submissions may be made to the Agency in respect of the proposed decision (which date must not be less than 21 days after the date on which the notice is given); and
-- (d) if appropriate, specify the date on which the proposed decision will, unless the Agency otherwise determines, take effect, being a date not earlier than 28 days after the date the notice is given; and
-- (e) notify the person of the person's right of appeal under [section 106](#DLM435083), in the event of the Agency proceeding with the proposed decision; and
+- (c) specify a date by which submissions may be made to the Director in respect of the proposed decision (which date must not be less than 21 days after the date on which the notice is given); and
+- (d) if appropriate, specify the date on which the proposed decision will, unless the Director otherwise determines, take effect, being a date not earlier than 28 days after the date the notice is given; and
+- (e) notify the person of the person's right of appeal under [section 106](#DLM435083), in the event of the Director proceeding with the proposed decision; and
 - (f) specify such other matters as in any particular case may be required by this Act or any other Act.
 
-(2) If the Agency gives a notice under subsection (1), the Agency—
+(2) If the Director gives a notice under subsection (1), the Director—
 
 - (a) must also supply a copy of the notice to—
   - (i) any person on the basis of whose character the adverse decision arises, where that person is not the person directly affected:
-  - (ii) any affected licence holder, if the Agency considers that the proposed adverse decision is likely to have a significant impact on the operations of that licence holder:
+  - (ii) any affected licence holder, if the Director considers that the proposed adverse decision is likely to have a significant impact on the operations of that licence holder:
 - (b) may supply a copy of the notice to any other affected licence holder.
 
 (3) No notice or copy of a notice given under this section may include or be accompanied by any information referred to in [section 30H](#DLM434599) except to the extent that—
@@ -2897,13 +2932,13 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 30W: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30W heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30W(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30W(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30W(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30W(1)(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30W(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30W(2)(a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30W heading: amended, on 1 April 2021, by [section 55(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30W(1): amended, on 1 April 2021, by [section 55(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30W(1)(c): amended, on 1 April 2021, by [section 55(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30W(1)(d): amended, on 1 April 2021, by [section 55(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30W(1)(e): amended, on 1 April 2021, by [section 55(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30W(2): amended, on 1 April 2021, by [section 55(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30W(2)(a)(ii): amended, on 1 April 2021, by [section 55(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286728) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2913,30 +2948,30 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 
 If any notice or copy of a notice is given to any person under [section 30W](#DLM434617),—
 
-- (a) it is the responsibility of the person to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice under section 30W(1)(c), or within any further period that the Agency may allow in any case:
-- (b) the Agency may, but is not obliged to, consider any information supplied by the person after the expiry of the period referred to in paragraph (a), other than information requested by the Agency and supplied by the person within such reasonable time as the Agency may specify:
-- (c) the Agency must consider any submissions made in accordance with paragraph (a), and any information supplied pursuant to a request referred to in paragraph (b), but is not obliged to hear any person on the matter.
+- (a) it is the responsibility of the person to ensure that all information that the person wishes to have considered by the Director in relation to the proposed adverse decision is received by the Director within the period specified in the notice under section 30W(1)(c), or within any further period that the Director may allow in any case:
+- (b) the Director may, but is not obliged to, consider any information supplied by the person after the expiry of the period referred to in paragraph (a), other than information requested by the Director and supplied by the person within such reasonable time as the Director may specify:
+- (c) the Director must consider any submissions made in accordance with paragraph (a), and any information supplied pursuant to a request referred to in paragraph (b), but is not obliged to hear any person on the matter.
 
 1989 No 74 [s 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30X: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30X(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30X(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30X(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30X(a): amended, on 1 April 2021, by [section 56(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286729) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30X(b): amended, on 1 April 2021, by [section 56(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286729) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30X(c): amended, on 1 April 2021, by [section 56(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286729) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM434619"></a>
 
-#### 30Y Agency’s determination
+#### 30Y Director’s determination
 
-After considering the matters referred to in [section 30X(c)](#DLM434618), the Agency must—
+After considering the matters referred to in [section 30X(c)](#DLM434618), the Director must—
 
 - (a) finally determine whether or not to make the proposed adverse decision; and
 - (b) as soon as practicable thereafter, notify in writing to the person directly affected, and any other person of a kind referred to in [section 30W(2)(a)](#DLM434617), of—
-  - (i) the Agency's decision; and
+  - (i) the Director’s decision; and
   - (ii) if appropriate, the date on which the decision will take effect; and
   - (iii) if appropriate, the right of appeal under [section 106](#DLM435083).
 
@@ -2945,9 +2980,9 @@ After considering the matters referred to in [section 30X(c)](#DLM434618), the A
 <details><summary>Amendment history</summary>
 
 - Section 30Y: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30Y heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30Y: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30Y(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30Y heading: amended, on 1 April 2021, by [section 57(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286730) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30Y: amended, on 1 April 2021, by [section 57(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286730) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30Y(b)(i): amended, on 1 April 2021, by [section 57(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286730) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2978,31 +3013,33 @@ Nothing in this Part applies in relation to—
 
 <a id="DLM434622"></a>
 
-#### 30ZA Agency may grant exemptions or approve alternative fatigue management schemes
+#### 30ZA Director may grant exemptions or approve alternative fatigue management schemes
 
-(1) If the Agency takes into account the criteria specified in [section 166(2)](#DLM435404), the Agency may, upon any conditions that the Agency considers appropriate,—
+(1) If the Director takes into account the criteria specified in [section 168D(3)](#LMS481851), the Director may, upon any conditions that the Director considers appropriate,—
 
 - (a) with respect to [subpart 1](#DLM434623), grant written variations to work time requirements specified in subpart 1 or the rules:
 - (b) with respect to [subpart 2](#DLM434627), grant partial or total written exemptions from some or all of the requirements to maintain logbooks:
 - (c) approve, in accordance with the rules, an alternative fatigue management scheme that varies the work time restrictions or rest time requirements of any rule for specified drivers covered by the relevant transport service licence.
 
-(2) A variation or exemption granted, or an approval given under subsection (1), in relation to work time or logbooks may be amended or revoked at any time by the Agency in writing.
+(2) A variation or exemption granted, or an approval given under subsection (1), in relation to work time or logbooks may be amended or revoked at any time by the Director in writing.
 
-(3) The Agency may revoke, by notice in writing, any exemption from logbook use granted under the rules if the Agency has reason to believe that the person has breached the rules or any conditions imposed under subsection (1).
+(3) The Director may revoke, by notice in writing, any exemption from logbook use granted under the rules if the Director has reason to believe that the person has breached the rules or any conditions imposed under subsection (1).
 
-(4) Before approving an alternative fatigue management scheme under subsection (1)(c), the Agency must be satisfied that the applicant has consulted any representatives of the drivers covered by the relevant transport licence (including, but not limited to, unions).
+(4) Before approving an alternative fatigue management scheme under subsection (1)(c), the Director must be satisfied that the applicant has consulted any representatives of the drivers covered by the relevant transport licence (including, but not limited to, unions).
 
 1962 No 135 [s 70B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), (5)
 
 <details><summary>Amendment history</summary>
 
 - Section 30ZA: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30ZA heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30ZA heading: amended, on 1 April 2021, by [section 58(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286731) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30ZA(1): amended, on 1 April 2021, by [section 5](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290326) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 30ZA(1): amended, on 1 April 2021, by [section 58(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286731) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30ZA(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30ZA(1)(c): amended, on 7 August 2011, by [section 16](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231174) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 30ZA(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30ZA(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30ZA(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30ZA(2): amended, on 1 April 2021, by [section 58(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286731) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30ZA(3): amended, on 1 April 2021, by [section 58(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286731) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30ZA(4): amended, on 1 April 2021, by [section 58(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286731) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3170,15 +3207,15 @@ Unless exempted under [section 30ZA(1)](#DLM434622), the regulations, or the rul
 
 <a id="DLM434630"></a>
 
-#### 30ZG Agency may approve or revoke alternative means of recording matters
+#### 30ZG Director may approve or revoke alternative means of recording matters
 
-The Agency may, in accordance with the rules, approve or revoke an alternative means of recording matters relevant to the monitoring of work time.
+The Director may, in accordance with the rules, approve or revoke an alternative means of recording matters relevant to the monitoring of work time.
 
 <details><summary>Amendment history</summary>
 
 - Section 30ZG: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30ZG heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30ZG: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30ZG heading: amended, on 1 April 2021, by [section 59(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286732) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30ZG: amended, on 1 April 2021, by [section 59(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286732) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3301,7 +3338,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 (2) Nothing in subsection (1) applies to any person—
 
-- (a) who has been ordered by a court to attend an approved driving improvement course under [section 92(1)](#DLM435016) or a programme approved by the Agency under [section 99A](#DLM435062) or to undergo any test or examination approved by the Agency; and
+- (a) who has been ordered by a court to attend an approved driving improvement course under [section 92(1)](#DLM435016) or a programme approved by the Director under [section 99A](#DLM435062) or to undergo any test or examination approved by the Director; and
 - (b) who, in the course of his or her attendance at that course or programme or while undergoing such a test or examination,—
   - (i) in the case of a motorcyclist, drives under the supervision of a person who holds a driving instructor or testing officer endorsement under [Part 5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281359) of the Land Transport (Driver Licensing) Rule 1999 that is relevant to a class of licence for a motorcycle:
   - (ii) in any other case, drives while accompanied by a person who holds a driving instructor or testing officer endorsement under [Part 5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281359) of the Land Transport (Driver Licensing) Rule 1999.
@@ -3329,8 +3366,8 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 <details><summary>Amendment history</summary>
 
 - Section 32(1)(b): amended, on 10 September 2012, by [section 18(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231178) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 32(2)(a): amended, on 1 April 2021, by [section 60](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286733) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 32(2)(a): amended, on 10 September 2012, by [section 18(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231178) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 32(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(2)(a): amended, on 16 January 2006, by [section 21(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b): amended, on 16 January 2006, by [section 21(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(i): substituted, on 16 January 2006, by [section 21(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -4547,7 +4584,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) This section applies to offences against any of [sections 56 to 62](#DLM434692).
 
-(2) A court must make an order requiring a person to attend an assessment centre and disqualifying the person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100 if—
+(2) A court must make an order requiring a person to attend an assessment centre and disqualifying the person from holding or obtaining a driver licence until the Director removes that disqualification under section 100 if—
 
 - (a) the court convicts that person of a second or subsequent offence against any of [sections 56 to 62](#DLM434692); and
 - (b) the previous offence was committed within 5 years of the date of the commission of the offence being dealt with by the court.
@@ -4561,7 +4598,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (3A) The mandatory disqualification in subsection (2) is replaced by any alcohol interlock sentence ordered under [section 65AC(1)](#LMS61395) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (2)).
 
-(4) The court must make an order that requires a person to attend an assessment centre and that disqualifies that person from holding or obtaining a driver licence until the Agency removes that disqualification under [section 100](#DLM435064) if—
+(4) The court must make an order that requires a person to attend an assessment centre and that disqualifies that person from holding or obtaining a driver licence until the Director removes that disqualification under [section 100](#DLM435064) if—
 
 - (a) the court convicts that person of a third or subsequent offence to which this section applies; and
 - (b) the 2 or more previous offences were committed within 5 years of the date of the commission of the offence being dealt with by the court.
@@ -4576,10 +4613,11 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - Section 65 heading: replaced, on 1 July 2018, by [section 25(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(2): substituted, on 10 May 2011, by [section 29(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 65(2): amended, on 1 April 2021, by [section 61](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286734) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 65(3): amended, on 10 May 2011, by [section 29(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 65(3A): inserted, on 1 July 2018, by [section 25(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(4): substituted, on 16 January 2006, by [section 36](../2005/77-land-transport-amendment-act-2005.md#DLM352570) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 65(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65(4): amended, on 1 April 2021, by [section 61](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286734) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 65(4A): inserted, on 1 July 2018, by [section 25(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
@@ -4800,11 +4838,12 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 
 (3) [Sections 65AG](#LMS61403), [65AJ](#LMS61414), and this section continue to apply to the new alcohol interlock licence as if it were the previous alcohol interlock licence and the previous alcohol interlock licence had not been interrupted by the disqualification.
 
-(4) When the person applies under [section 100A(1)](#DLM4740418) in relation to the new alcohol interlock licence, the Agency must accept any compliance with the requirements of [section 65AG](#LMS61403) in relation to the person’s previous alcohol interlock licence as compliance with the requirements of section 65AG in relation to the person’s new alcohol interlock licence.
+(4) When the person applies under [section 100A(1)](#DLM4740418) in relation to the new alcohol interlock licence, the Director must accept any compliance with the requirements of [section 65AG](#LMS61403) in relation to the person’s previous alcohol interlock licence as compliance with the requirements of section 65AG in relation to the person’s new alcohol interlock licence.
 
 <details><summary>Amendment history</summary>
 
 - Section 65AK: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65AK(4): amended, on 1 April 2021, by [section 62](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286735) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -4831,7 +4870,7 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 (3) A person authorised under a section referred to in subsection (1) may apply for a zero alcohol licence,—
 
 - (a) in the case of a person who is subject to 1 or more orders of disqualification, no earlier than the day after the end of the last period of disqualification to which the person is subject; or
-- (b) in the case of a person who is subject to an alcohol interlock sentence, when the Agency makes an order under [section 100A(1)](#DLM4740418).
+- (b) in the case of a person who is subject to an alcohol interlock sentence, when the Director makes an order under [section 100A(1)](#DLM4740418).
 
 (4) A person who has been authorised to apply for a zero alcohol licence and who does not apply for a zero alcohol licence is disqualified from holding or obtaining a driver licence.
 
@@ -4842,6 +4881,7 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 - Section 65B(1): replaced, on 1 July 2018, by [section 27(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65B(2): replaced, on 1 July 2018, by [section 27(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65B(3): amended, on 1 July 2018, by [section 27(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(3)(b): amended, on 1 April 2021, by [section 63](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286736) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 65B(3)(b): amended, on 1 July 2018, by [section 27(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65B(4): replaced, on 1 July 2018, by [section 27(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
 
@@ -5549,7 +5589,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
-(3) A person who is convicted of a second or subsequent offence against subsection (1) is liable on conviction to a fine not exceeding $25,000 and the court may, if it thinks appropriate, order any or every transport service vehicle used under the transport service to be immediately impounded and held at a location that the Agency specifies, at the expense of the convicted person (which is in addition to the fine and any other costs (if any) ordered by the court), for a period specified by the court that does not exceed 90 days.
+(3) A person who is convicted of a second or subsequent offence against subsection (1) is liable on conviction to a fine not exceeding $25,000 and the court may, if it thinks appropriate, order any or every transport service vehicle used under the transport service to be immediately impounded and held at a location that the Director specifies, at the expense of the convicted person (which is in addition to the fine and any other costs (if any) ordered by the court), for a period specified by the court that does not exceed 90 days.
 
 (4) Any fees and charges incurred with respect to an impoundment under subsection (3) are recoverable from the convicted person by the vehicle recovery service operator or storage provider.
 
@@ -5559,7 +5599,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 (7) The storage provider must immediately comply with a direction under this Act to release the vehicle to the owner or a person authorised for the purpose by the owner.
 
-(8) The Agency, or a person authorised for the purpose by the Agency, may enter into such arrangements with vehicle recovery service operators and storage providers as the Agency considers necessary for the purposes of this section.
+(8) The Director, or a person authorised for the purpose by the Director, may enter into such arrangements with vehicle recovery service operators and storage providers as the Director considers necessary for the purposes of this section.
 
 1989 No 74 [s 5(2), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
@@ -5567,9 +5607,10 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 - Section 79A: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79A(1): replaced, on 1 October 2017, by [section 79(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960880) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 79A(3): amended, on 1 April 2021, by [section 64(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286737) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 79A(3): amended, on 1 October 2017, by [section 79(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960880) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 79A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 79A(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79A(8): amended, on 1 April 2021, by [section 64(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286737) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 79A(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -5596,15 +5637,15 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 #### 79B Provision of incorrect information
 
-A licence holder or person having control of a transport service who notifies the Agency that the licence holder or person holds the appropriate certificate, knowing that the information is incorrect or being reckless as to whether or not it is correct, commits an offence and is liable on conviction to a fine not exceeding $10,000.
+A licence holder or person having control of a transport service who notifies the Director that the licence holder or person holds the appropriate certificate, knowing that the information is incorrect or being reckless as to whether or not it is correct, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1989 No 74 [s 18(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79B: amended, on 1 April 2021, by [section 65](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286738) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 79B: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 79B: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -5612,9 +5653,9 @@ A licence holder or person having control of a transport service who notifies th
 
 #### 79C Failure to present vehicle for inspection
 
-(1) A transport service licence holder commits an offence if the holder fails to present a transport service vehicle used in the service for inspection when required to do so by the Agency.
+(1) A transport service licence holder commits an offence if the holder fails to present a transport service vehicle used in the service for inspection when required to do so by the Director.
 
-(1A) A driver of a small passenger service vehicle commits an offence if the driver fails to present the vehicle for inspection when required to do so by the Agency.
+(1A) A driver of a small passenger service vehicle commits an offence if the driver fails to present the vehicle for inspection when required to do so by the Director.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
@@ -5622,7 +5663,9 @@ A licence holder or person having control of a transport service who notifies th
 
 - Section 79C: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79C(1): replaced, on 1 October 2017, by [section 81](../2017/34-land-transport-amendment-act-2017.md#DLM6960883) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 79C(1): amended, on 1 April 2021, by [section 66](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286739) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 79C(1A): inserted, on 1 October 2017, by [section 81](../2017/34-land-transport-amendment-act-2017.md#DLM6960883) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 79C(1A): amended, on 1 April 2021, by [section 66](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286739) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5886,7 +5929,7 @@ Every person commits an offence who fails to comply with any work time restricti
     - (A) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
     - (B) is used in the relevant transport service; or
     - (C) is used to carry goods for hire or reward; or
-  - (ii) the person must complete a work time and log-book course approved by the Agency:
+  - (ii) the person must complete a work time and log-book course approved by the Director:
 - (b) in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by 60 minutes or more in a cumulative work day, a fine not exceeding $2,000, and the person must, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
   - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
   - (ii) is used in the relevant transport service; or
@@ -5903,7 +5946,7 @@ Every person commits an offence who fails to comply with any work time restricti
 - Section 79O(a)(i): amended, on 7 August 2011, by [section 41(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(a)(i)(A): amended, on 7 August 2011, by [section 41(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(a)(i)(B): amended, on 7 August 2011, by [section 41(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79O(a)(ii): amended, on 1 April 2021, by [section 67](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286740) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 79O(b): amended, on 7 August 2011, by [section 41(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(b)(i): amended, on 7 August 2011, by [section 41(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(b)(ii): amended, on 7 August 2011, by [section 41(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -6180,12 +6223,14 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 (2) If this section applies, a person’s driver licence remains of no effect when the period of suspension or disqualification ends until—
 
-- (a) the person applies to the Agency to have the licence reinstated; and
-- (b) the Agency reinstates, if permitted by the regulations or the rules, the person’s licence in accordance with the regulations and the rules.
+- (a) the person applies to the Director to have the licence reinstated; and
+- (b) the Director reinstates, if permitted by the regulations or the rules, the person’s licence in accordance with the regulations and the rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 82A: inserted, on 10 May 2011, by [section 48(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231215) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 82A(2)(a): amended, on 1 April 2021, by [section 68](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286741) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 82A(2)(b): amended, on 1 April 2021, by [section 68](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286741) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6209,12 +6254,14 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 
 (2) If this section applies, a person’s driver licence remains of no effect when the alcohol interlock licence or zero alcohol licence expires until—
 
-- (a) the person applies to the Agency to have the licence reinstated; and
-- (b) the Agency reinstates, if permitted by the regulations or the rules, the person’s licence in accordance with the regulations and the rules.
+- (a) the person applies to the Director to have the licence reinstated; and
+- (b) the Director reinstates, if permitted by the regulations or the rules, the person’s licence in accordance with the regulations and the rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 82C: inserted, on 10 September 2012, by [section 48(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231215) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 82C(2)(a): amended, on 1 April 2021, by [section 69](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286742) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 82C(2)(b): amended, on 1 April 2021, by [section 69](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286742) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6225,11 +6272,11 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 (1) If a person is disqualified from holding or obtaining a driver licence for a period of more than 12 months or for 2 or more cumulative periods totalling more than 12 months,—
 
 - (a) the licence continues to be of no effect after the disqualification ends until the person applies for the same class of licence and the person qualifies for the licence by any or all (as the case may be) of the following:
-  - (i) completing any courses approved by the Agency for that purpose:
-  - (ii) passing the tests and examinations approved by the Agency for that purpose; and
-- (b) the Agency may issue a new licence.
+  - (i) completing any courses approved by the Director for that purpose:
+  - (ii) passing the tests and examinations approved by the Director for that purpose; and
+- (b) the Director may issue a new licence.
 
-(1A) If a person to whom subsection (1) applies has passed the appropriate theory test, the Agency may—
+(1A) If a person to whom subsection (1) applies has passed the appropriate theory test, the Director may—
 
 - (a) issue a new licence to that person with the supervisory condition (if any) applicable to a learner licence for that class of vehicle as specified in the rules; or
 - (b) endorse that person's existing licence with the supervisory condition (if any) applicable to a learner licence for that class of vehicle as specified in the rules.
@@ -6242,12 +6289,12 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 
 - Section 83 heading: amended, on 16 January 2006, by [section 43(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352908) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 83(1)(a): substituted, on 16 January 2006, by [section 43(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352908) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 83(1)(a)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 83(1)(a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 83(1)(a)(i): amended, on 1 April 2021, by [section 70(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286743) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 83(1)(a)(ii): amended, on 1 April 2021, by [section 70(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286743) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 83(1)(b): amended, on 1 April 2021, by [section 70(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286743) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 83(1)(b): amended, on 1 December 2009, by [section 19](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095541) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 83(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 83(1A): inserted, on 16 January 2006, by [section 43(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352908) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 83(1A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 83(1A): amended, on 1 April 2021, by [section 70(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286743) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6261,10 +6308,10 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 - (b) the person—
   - (i) applies for a class of licence that the person held immediately before that person was disqualified; and
   - (ii) qualifies for that class of licence by any or all of the following:
-    - (A) completing any courses approved by the Agency for that purpose:
-    - (B) passing the tests and examinations approved by the Agency for that purpose.
+    - (A) completing any courses approved by the Director for that purpose:
+    - (B) passing the tests and examinations approved by the Director for that purpose.
 
-(2) If this section applies, then the Agency must issue a new licence to that person to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified.
+(2) If this section applies, then the Director must issue a new licence to that person to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified.
 
 (3) A class of licence to drive a motorcycle does not entitle a person to drive a motor vehicle other than a motor vehicle authorised by that class of licence.
 
@@ -6273,9 +6320,10 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 - Section 84 heading: amended, on 10 May 2011, by [section 49(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3664106) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 84: substituted, on 16 January 2006, by [section 44](../2005/77-land-transport-amendment-act-2005.md#DLM352909) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 84(1)(a): amended, on 10 May 2011, by [section 49(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3664106) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 84(1)(b)(ii)(A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 84(1)(b)(ii)(B): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 84(1)(b)(ii)(A): amended, on 1 April 2021, by [section 71(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286744) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 84(1)(b)(ii)(B): amended, on 1 April 2021, by [section 71(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286744) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 84(2): substituted, on 10 May 2011, by [section 49(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3664106) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 84(2): amended, on 1 April 2021, by [section 71(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286744) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6316,7 +6364,7 @@ the court must order the person to be disqualified from holding or obtaining a d
 
 <a id="DLM434897"></a>
 
-#### 87 Particulars of certain court orders to be sent to Agency and offender
+#### 87 Particulars of certain court orders to be sent to Director and offender
 
 (1) This section applies to the following orders:
 
@@ -6326,18 +6374,18 @@ the court must order the person to be disqualified from holding or obtaining a d
 - (d) an order under [section 99](#DLM435051) (reducing a disqualification):
 - (e) an order under [section 105](#DLM435080) (authorising the issue of a limited licence).
 
-(2) If a court makes an order to which this section applies, the Registrar of the court must notify the Agency and the offender in writing of the particulars of the order.
+(2) If a court makes an order to which this section applies, the Registrar of the court must notify the Director and the offender in writing of the particulars of the order.
 
 (3) A failure to comply with the notification requirements in subsection (1) does not affect the validity of the order concerned.
 
 <details><summary>Amendment history</summary>
 
-- Section 87 heading: amended, on 10 September 2012, by [section 50(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 87 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87 heading: amended, on 1 April 2021, by [section 72(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286745) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 87(1): replaced, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 87(1)(b): amended, on 1 July 2018, by [section 30(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960765) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 87(1)(c): replaced, on 1 July 2018, by [section 30(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960765) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 87(2): inserted, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 87(2): amended, on 1 April 2021, by [section 72(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286745) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6353,14 +6401,14 @@ the court must order the person to be disqualified from holding or obtaining a d
 
 #### 87A Disqualification of transport service driver
 
-If the Agency is satisfied that a transport service driver is not a fit and proper person within the meaning of [subpart 2](#DLM434591) of Part 4A to drive a transport service vehicle, the Agency may disqualify that person, for a period not exceeding 10 years, from driving any vehicle being used in a transport service (other than a rental service) or a specified class of transport service.
+If the Director is satisfied that a transport service driver is not a fit and proper person within the meaning of [subpart 2](#DLM434591) of Part 4A to drive a transport service vehicle, the Director may disqualify that person, for a period not exceeding 10 years, from driving any vehicle being used in a transport service (other than a rental service) or a specified class of transport service.
 
 1989 No 74 [s 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 1 October 2007, by [section 45](../2005/77-land-transport-amendment-act-2005.md#DLM352911) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 87A: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87A: amended, on 1 April 2021, by [section 73](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286746) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6368,7 +6416,7 @@ If the Agency is satisfied that a transport service driver is not a fit and prop
 
 #### 87B Disqualification of holder of transport service licence from holding transport service licence
 
-If the Agency revokes a transport service licence, the Agency may disqualify, for a period not exceeding 10 years, the holder of the transport service licence, or any other person who was in control of the transport service and whose fitness and propriety was the basis of, or contributed to, a decision to revoke the transport service licence, from—
+If the Director revokes a transport service licence, the Director may disqualify, for a period not exceeding 10 years, the holder of the transport service licence, or any other person who was in control of the transport service and whose fitness and propriety was the basis of, or contributed to, a decision to revoke the transport service licence, from—
 
 - (a) holding or obtaining a transport service licence:
 - (b) having any form of control of a transport service.
@@ -6376,8 +6424,8 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 1 October 2007, by [section 45](../2005/77-land-transport-amendment-act-2005.md#DLM352911) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 87B: amended, on 1 April 2021, by [section 74](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286747) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 87B: amended, on 1 October 2017, by [section 85](../2017/34-land-transport-amendment-act-2017.md#DLM6960885) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 87B: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -6407,14 +6455,14 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 87D Immediate suspension of transport service driver and other persons in interests of public safety
 
-(1) If the circumstances described in subsection (2) apply, the Agency may, by notice in writing to the person concerned, immediately suspend that person from—
+(1) If the circumstances described in subsection (2) apply, the Director may, by notice in writing to the person concerned, immediately suspend that person from—
 
 - (a) driving any vehicle used in a transport service (other than a rental service) or a specified class of transport service:
 - (b) being a driving instructor or testing officer, as the case may be.
 
 (2) The circumstances referred to in subsection (1) are—
 
-- (a) the Agency considers that—
+- (a) the Director considers that—
   - (i) the person concerned is not a fit and proper person within the meaning of [subpart 2](#DLM434591) of Part 4A to drive a transport service vehicle or to be a driving instructor or testing officer, as the case may be; and
   - (ii) the interests of public safety, or the need to ensure that the public is protected from serious or organised criminal activity, would seem to require immediate suspension of the person as a transport service driver, driving instructor, or testing officer, as the case may be; or
 - (b) the person has been charged with any offence that is of such a nature that the interests of public safety, or the need to protect the public against serious or organised criminal activity, would require that a person convicted of committing such an offence not be a transport service driver, or driving instructor, or testing officer, as the case may be.
@@ -6430,9 +6478,9 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 <details><summary>Amendment history</summary>
 
 - Section 87D: inserted, on 1 October 2007, by [section 45](../2005/77-land-transport-amendment-act-2005.md#DLM352911) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 87D(1): amended, on 1 April 2021, by [section 75(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286748) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 87D(1): amended, on 10 May 2011, by [section 51](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231220) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 87D(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 87D(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87D(2)(a): amended, on 1 April 2021, by [section 75(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286748) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6440,18 +6488,21 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 87E Procedure for suspending persons under section 87D
 
-(1) If the Agency suspends a person under [section 87D](#DLM435003), the notice must—
+(1) If the Director suspends a person under [section 87D](#DLM435003), the notice must—
 
 - (a) inform the person of the grounds of the suspension; and
 - (b) advise the person that—
   - (i) the suspension has effect from the day on which the notice was received by the person, or any later date that is specified in the notice; and
-  - (ii) the person may make submissions on the matter to the Agency and notify the person of the right of appeal under [section 106](#DLM435083).
+  - (ii) the person may make submissions on the matter to the Director and that the person has a right of appeal under [section 106](#DLM435083).
 
-(2) The Agency must, as soon as practicable, consider any submissions on the matter made by the person and notify the person of the result of the consideration.
+(2) The Director must, as soon as practicable, consider any submissions on the matter made by the person and notify the person of the result of the consideration.
 
 <details><summary>Amendment history</summary>
 
 - Section 87E: substituted, on 10 May 2011, by [section 52](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3435314) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 87E(1): amended, on 1 April 2021, by [section 76(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286749) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 87E(1)(b)(ii): amended, on 1 April 2021, by [section 76(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286749) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 87E(2): amended, on 1 April 2021, by [section 76(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286749) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6459,9 +6510,9 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 87F Term of suspension
 
-(1) A suspension under [section 87D](#DLM435003) may take effect either immediately or from any date that the Agency may specify.
+(1) A suspension under [section 87D](#DLM435003) may take effect either immediately or from any date that the Director may specify.
 
-(2) The Agency may at any time withdraw a suspension imposed under [section 87D](#DLM435003).
+(2) The Director may at any time withdraw a suspension imposed under [section 87D](#DLM435003).
 
 (3) If any suspension has been imposed in respect of a person to whom [section 87D(2)(b)](#DLM435003) applies, the suspension ceases immediately if—
 
@@ -6473,8 +6524,8 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 <details><summary>Amendment history</summary>
 
 - Section 87F: inserted, on 1 October 2007, by [section 45](../2005/77-land-transport-amendment-act-2005.md#DLM352911) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 87F(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 87F(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87F(1): amended, on 1 April 2021, by [section 77](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286750) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 87F(2): amended, on 1 April 2021, by [section 77](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286750) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6490,21 +6541,21 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 87G Effect of disqualification or suspension of transport service driver and other persons
 
-(1) If the Agency disqualifies or suspends any person from driving a transport service vehicle or being a driving instructor or testing officer under either [section 87A](#DLM434899) or [section 87D](#DLM435003), the Agency may, for the period of the disqualification or suspension,—
+(1) If the Director disqualifies or suspends any person from driving a transport service vehicle or being a driving instructor or testing officer under either [section 87A](#DLM434899) or [section 87D](#DLM435003), the Director may, for the period of the disqualification or suspension,—
 
 - (a) revoke or suspend any driver licence held by the person, not being a licence of a class that relates principally to the use of private motor vehicles, and disqualify the person from holding or obtaining any such licence; and
 - (b) prohibit the person from driving any vehicle used in a transport service (other than a rental service vehicle) or a specified class of transport service, even though the person may obtain or continue to hold a driver licence of a class that, although it relates principally to the use of private motor vehicles, also entitles the person to drive a transport service vehicle; and
 - (c) prohibit the person from carrying out duties or activities as a driving instructor or testing officer.
 
-(2) Nothing in this section or in any of [sections 87A to 87F](#DLM434899) derogates from or affects any power of the Agency under this Act, the regulations, or the rules, to revoke, suspend, or otherwise deal with any driver licence.
+(2) Nothing in this section or in any of [sections 87A to 87F](#DLM434899) derogates from or affects any power of the Director under this Act, the regulations, or the rules, to revoke, suspend, or otherwise deal with any driver licence.
 
 1989 No 74 [s 17(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 87G: inserted, on 1 October 2007, by [section 45](../2005/77-land-transport-amendment-act-2005.md#DLM352911) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 87G(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 87G(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87G(1): amended, on 1 April 2021, by [section 78(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286751) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 87G(2): amended, on 1 April 2021, by [section 78(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286751) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6512,11 +6563,11 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 <a id="DLM435009"></a>
 
-#### 88 Demerit points to be recorded by Agency
+#### 88 Demerit points to be recorded by Director
 
-(1) If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Agency must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
+(1) If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
 
-(2) The Registrar of the court must send to the Agency particulars of convictions to which subsection (1) applies.
+(2) The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
 
 (3) If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
 
@@ -6539,9 +6590,9 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 <details><summary>Amendment history</summary>
 
-- Section 88 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 88 heading: amended, on 1 April 2021, by [section 79(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286752) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 88(1): amended, on 1 April 2021, by [section 79(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286752) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 88(2): amended, on 1 April 2021, by [section 79(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286752) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 88(5): substituted, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 88(6): added, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 88(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -6552,7 +6603,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 89 Notice of demerit points
 
-(1) If 50 or more demerit points have been recorded against a person, the Agency must, when reasonably practicable, send that person a notice in writing telling the person—
+(1) If 50 or more demerit points have been recorded against a person, the Director must, when reasonably practicable, send that person a notice in writing telling the person—
 
 - (a) the number of demerit points recorded against that person; and
 - (b) the consequences of further demerit points being recorded against that person.
@@ -6568,7 +6619,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 <details><summary>Amendment history</summary>
 
-- Section 89(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89(1): amended, on 1 April 2021, by [section 80](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286753) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6576,23 +6627,23 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 90 Suspension of licence or disqualification from driving under demerit points system
 
-(1) If, in any 2-year period, a person has accumulated a total of 100 or more demerit points, the Agency must give notice in writing advising the person that—
+(1) If, in any 2-year period, a person has accumulated a total of 100 or more demerit points, the Director must give notice in writing advising the person that—
 
 - (a) the person has accumulated 100 or more demerit points; and
 - (b) the penalty specified in subsection (3) or (5) has been imposed and takes effect immediately.
 
-(1A) An enforcement officer may also give a notice described in subsection (1) in the circumstances described in that subsection (whether or not the person has received a notice from the Agency).
+(1A) An enforcement officer may also give a notice described in subsection (1) in the circumstances described in that subsection (whether or not the person has received a notice from the Director).
 
 (2) The notice given under subsection (1) or (1A) may be served, including at the roadside, by—
 
-- (a) the Agency; or
-- (b) a person approved for the purpose by the Agency; or
+- (a) the Director; or
+- (b) a person approved for the purpose by the Director; or
 - (c) an enforcement officer.
 
 (3) If the person holds a current driver licence, the effect of a notice given under subsection (1) or (1A) is that the licence—
 
 - (a) is suspended for a period of 3 months; and
-- (b) remains of no effect when the period of suspension ends until the person applies to the Agency to have the licence reinstated and the Agency reinstates the licence.
+- (b) remains of no effect when the period of suspension ends until the person applies to the Director to have the licence reinstated and the Director reinstates the licence.
 
 (4) A person whose driver licence has been suspended under subsection (3) may not hold or obtain a driver licence while the suspension is in force.
 
@@ -6603,11 +6654,16 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 <details><summary>Amendment history</summary>
 
 - Section 90: substituted, on 10 May 2011, by [section 53(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231222) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 90(1): amended, on 1 April 2021, by [section 81(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286754) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 90(1A): inserted, on 11 August 2017, by [section 91(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(1A): amended, on 1 April 2021, by [section 81(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286754) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 90(2): amended, on 11 August 2017, by [section 91(2)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 90(2): amended, on 11 August 2017, by [section 91(2)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(2)(a): amended, on 1 April 2021, by [section 81(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286754) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 90(2)(b): amended, on 1 April 2021, by [section 81(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286754) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 90(3): amended, on 11 August 2017, by [section 91(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 90(3)(a): amended, on 11 August 2017, by [section 91(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(3)(b): amended, on 1 April 2021, by [section 81(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286754) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 90(5): amended, on 11 August 2017, by [section 91(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
@@ -6618,19 +6674,19 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 (1) When 2 years have elapsed since the commission of an offence in respect of which demerit points were recorded, the entry of the points made in respect of that offence ceases to have effect in relation to the person who committed that offence; but if demerit points were recorded in respect of 2 or more offences committed by that person, the entry ceases to have effect when 2 years have elapsed since the commission of the most recent of those offences.
 
-(2) If a suspension under [section 90](#DLM435012) is imposed in respect of a person's driver licence or a disqualification is imposed under that section in respect of a person, the Agency must cancel all demerit points for the time being recorded in respect of that person.
+(2) If a suspension under [section 90](#DLM435012) is imposed in respect of a person's driver licence or a disqualification is imposed under that section in respect of a person, the Director must cancel all demerit points for the time being recorded in respect of that person.
 
-(3) The Agency must cancel all demerit points for the time being recorded against a person if a court disqualifies the person from holding or obtaining a driver licence for a period of 6 months or more.
+(3) The Director must cancel all demerit points for the time being recorded against a person if a court disqualifies the person from holding or obtaining a driver licence for a period of 6 months or more.
 
-(4) If a person's suspension or disqualification is removed on appeal, the Agency must reinstate the demerit points cancelled under this section.
+(4) If a person's suspension or disqualification is removed on appeal, the Director must reinstate the demerit points cancelled under this section.
 
 1962 No 135 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 91(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(2): amended, on 1 April 2021, by [section 82](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286755) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91(3): amended, on 1 April 2021, by [section 82](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286755) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91(4): amended, on 1 April 2021, by [section 82](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286755) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6765,7 +6821,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (f) that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
 - (g) if the defendant does not hold a current driver licence when the order takes effect, that—
   - (i) the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
-  - (ii) if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Agency until the driver licence stop order is so cancelled or terminated.
+  - (ii) if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Director until the driver licence stop order is so cancelled or terminated.
 
 (4) When the order is issued for service, the defendant becomes liable to pay a single fee for the order, and that single fee—
 
@@ -6783,6 +6839,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 91E(3)(b): replaced, on 14 November 2018, by [section 150(3)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)(e): replaced, on 14 November 2018, by [section 150(4)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 91E(3)(g)(ii): amended, on 1 April 2021, by [section 83](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286756) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6803,11 +6860,12 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (b) if the defendant on whom the order is imposed does not hold a current driver licence when the order takes effect, the defendant is disqualified from holding or obtaining a driver licence, including any limited licence under [section 105](#DLM435080); and
 - (c) if the defendant's driver licence is suspended under paragraph (a), the defendant may not hold or obtain another driver licence, including any limited licence under [section 105](#DLM435080).
 
-(4) The chief executive of the Ministry of Justice must notify the Agency and may notify the Commissioner of the driver licence stop order and of the date and time when it took effect.
+(4) The chief executive of the Ministry of Justice must notify the Director and may notify the Commissioner of the driver licence stop order and of the date and time when it took effect.
 
 <details><summary>Amendment history</summary>
 
 - Section 91F: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91F(4): amended, on 1 April 2021, by [section 84](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286757) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6822,17 +6880,20 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) was imposed or served in error; or
 - (b) is inconsistent with a judicial determination.
 
-(3) The chief executive of the Ministry of Justice must give notice of the cancellation to the person on whom the order was imposed and to the Agency.
+(3) The chief executive of the Ministry of Justice must give notice of the cancellation to the person on whom the order was imposed and to the Director.
 
 (4) The cancellation takes effect when it is shown on the national register maintained under [section 199](#DLM435603).
 
-(5) When the Agency receives notice of the cancellation, the Agency must, if the defendant's driver licence was surrendered and forwarded to the Agency and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
+(5) When the Director receives notice of the cancellation, the Director must, if the defendant's driver licence was surrendered and forwarded to the Director and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
 
-(6) The chief executive of the Ministry of Justice must pay the Agency the prescribed fee for replacing the photographic driver licence in accordance with subsection (5).
+(6) The chief executive of the Ministry of Justice must pay the Director the prescribed fee for replacing the photographic driver licence in accordance with subsection (5).
 
 <details><summary>Amendment history</summary>
 
 - Section 91G: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91G(3): amended, on 1 April 2021, by [section 85(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286758) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91G(5): amended, on 1 April 2021, by [section 85(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286758) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91G(6): amended, on 1 April 2021, by [section 85(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286758) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6842,17 +6903,20 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (1) The chief executive of the Ministry of Justice must terminate a driver licence stop order if the defendant's obligation to pay the traffic fine is discharged by payment in full or remission in full or if the defendant's obligation is resolved.
 
-(2) The chief executive of the Ministry of Justice must give notice of the termination to the defendant and to the Agency.
+(2) The chief executive of the Ministry of Justice must give notice of the termination to the defendant and to the Director.
 
 (3) The termination takes effect when it is shown on the national register maintained under [section 199](#DLM435603).
 
-(4) When the Agency receives notice of the termination, the Agency must, if the defendant's driver licence was surrendered and forwarded to the Agency and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
+(4) When the Director receives notice of the termination, the Director must, if the defendant's driver licence was surrendered and forwarded to the Director and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
 
-(5) The chief executive of the Ministry of Justice must pay the Agency the prescribed fee for replacing the photographic driver licence in accordance with subsection (4).
+(5) The chief executive of the Ministry of Justice must pay the Director the prescribed fee for replacing the photographic driver licence in accordance with subsection (4).
 
 <details><summary>Amendment history</summary>
 
 - Section 91H: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91H(2): amended, on 1 April 2021, by [section 86(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286759) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91H(4): amended, on 1 April 2021, by [section 86(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286759) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91H(5): amended, on 1 April 2021, by [section 86(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286759) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6862,11 +6926,11 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 #### 92 Compulsory attendance at driving improvement course or dangerous goods course
 
-(1) If a person is convicted of an offence concerning the driving of a motor vehicle, the court may, whether or not it imposes any other penalty for the offence, order that person to attend an appropriate driving improvement course approved by the Agency.
+(1) If a person is convicted of an offence concerning the driving of a motor vehicle, the court may, whether or not it imposes any other penalty for the offence, order that person to attend an appropriate driving improvement course approved by the Director.
 
-(2) If a person is convicted of an offence against this Act involving dangerous goods, the court may, whether or not it imposes any other penalty for the offence, order the person to attend an appropriate dangerous goods course approved by the Agency.
+(2) If a person is convicted of an offence against this Act involving dangerous goods, the court may, whether or not it imposes any other penalty for the offence, order the person to attend an appropriate dangerous goods course approved by the Director.
 
-(3) On the making of an order under subsection (1) or subsection (2), the Registrar of the court must notify the Agency of the particulars of the order and the conviction for which it is made.
+(3) On the making of an order under subsection (1) or subsection (2), the Registrar of the court must notify the Director of the particulars of the order and the conviction for which it is made.
 
 (4) A person who has been ordered under subsection (1) or (2) to attend a course must,—
 
@@ -6874,7 +6938,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (b) within 90 days after being required to do so, complete the course; and
 - (c) if the person has successfully completed the course, provide the court with evidence that verifies that the person has successfully completed the course.
 
-(5) Despite subsection (4)(b), if a person is unable to complete an appropriate driving improvement course approved by the Agency owing to factors beyond the person's control, the court may—
+(5) Despite subsection (4)(b), if a person is unable to complete an appropriate driving improvement course approved by the Director owing to factors beyond the person's control, the court may—
 
 - (a) grant an extension as the court considers appropriate in the circumstances; or
 - (b) suspend or cancel the order requiring the person to complete the course.
@@ -6883,11 +6947,12 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 <details><summary>Amendment history</summary>
 
-- Section 92(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 92(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 92(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(1): amended, on 1 April 2021, by [section 87](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286760) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 92(2): amended, on 1 April 2021, by [section 87](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286760) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 92(3): amended, on 1 April 2021, by [section 87](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286760) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 92(4): replaced, on 10 September 2012, by [section 55](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231227) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 92(5): inserted, on 10 September 2012, by [section 55](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231227) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 92(5): amended, on 1 April 2021, by [section 87](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286760) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -6895,20 +6960,20 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 #### 93 Court may order compulsory driving test
 
-(1) If the holder of a driver licence is convicted of an offence concerning the driving of a motor vehicle, the court may, whether or not it imposes any other penalty or makes any other order concerning the offence, order that person to undergo any tests and examinations approved by the Agency authorising the person to drive a motor vehicle of the class he or she was driving at the time of the offence.
+(1) If the holder of a driver licence is convicted of an offence concerning the driving of a motor vehicle, the court may, whether or not it imposes any other penalty or makes any other order concerning the offence, order that person to undergo any tests and examinations approved by the Director authorising the person to drive a motor vehicle of the class he or she was driving at the time of the offence.
 
-(2) On the making of an order under subsection (1), the Registrar of the court must notify the Agency of the particulars of the order and the conviction for which it is made.
+(2) On the making of an order under subsection (1), the Registrar of the court must notify the Director of the particulars of the order and the conviction for which it is made.
 
 (3) The following provisions apply to the tests and examinations:
 
-- (a) the Agency must give the person who is to be tested or examined not less than 14 clear days' notice of the date, time, and place of each test and examination:
-- (b) the tests and examinations must be carried out under the supervision of the Agency.
+- (a) the Director must give the person who is to be tested or examined not less than 14 clear days' notice of the date, time, and place of each test and examination:
+- (b) the tests and examinations must be carried out under the supervision of the Director.
 
 (4) The driver licence of a person who fails to pass the approved tests and examinations is suspended until the person passes the tests and examinations, and, if a person fails without reasonable excuse to attend on the date and at the time and place specified in a notice given under subsection (3)(a), the person's licence is to be treated as having been suspended until the person presents himself or herself for the purpose of undergoing the approved tests and examinations.
 
 (5) A person whose driver licence has been suspended under this section is disqualified from holding or obtaining a driver licence until such time as he or she passes the approved tests and examinations.
 
-(6) If a person passes the approved tests and examinations, the Agency may issue a new licence to have effect in place of the suspended licence or endorse the suspended licence.
+(6) If a person passes the approved tests and examinations, the Director may issue a new licence to have effect in place of the suspended licence or endorse the suspended licence.
 
 (7) If a person undergoes any tests and examinations under an order made under this section, that person is liable to pay the same fees as the person would be liable to pay if the person were an applicant for a licence.
 
@@ -6916,14 +6981,15 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1): amended, on 1 April 2021, by [section 88(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286761) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 93(1): amended, on 10 May 2011, by [section 56(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231228) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 93(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 93(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 93(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 93(2): amended, on 1 April 2021, by [section 88(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286761) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 93(3)(a): amended, on 1 April 2021, by [section 88(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286761) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 93(3)(b): amended, on 1 April 2021, by [section 88(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286761) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 93(4): amended, on 10 May 2011, by [section 56(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231228) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 93(5): amended, on 10 May 2011, by [section 56(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231228) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 93(6): amended, on 1 April 2021, by [section 88(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286761) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 93(6): amended, on 10 May 2011, by [section 56(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231228) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 93(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -6994,7 +7060,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
     - (B) to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood; or
 - (b) failed or refused to undergo a blood test, after having been required or requested to do so under [section 72](#DLM434833) or [section 73](#DLM434836); or
 - (c) driven a motor vehicle on a road at a speed exceeding—
-  - (i) the applicable permanent posted speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
+  - (i) the permanent speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
   - (ii) any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
 
 (1A) If an enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath,—
@@ -7039,6 +7105,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 95(1)(a)(i): amended, on 10 May 2011, by [section 57(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231229) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)(a)(ii)(B): amended, on 10 May 2011, by [section 57(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231229) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)(c): substituted, on 16 January 2006, by [section 49(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)(c)(i): amended, on 1 April 2021, by [section 89](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS352007) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 95(1A): inserted, on 29 December 2001, by [section 10(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by [section 49(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)(b): amended, on 16 January 2006, by [section 49(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -7185,9 +7252,9 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (8) Nothing in subsection (1) applies to a person driving a vehicle if—
 
-- (a) he or she has been ordered by a court to attend an approved course or programme; and
-- (b) the driving occurs in the course of his or her attendance at that course or programme, either,—
-  - (i) in the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Agency under the regulations or the rules:
+- (a) the person has been ordered by a court to attend an approved course or programme; and
+- (b) the driving occurs in the course of the person’s attendance at that course or programme, either,—
+  - (i) in the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Director under the regulations or the rules:
   - (ii) in any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
 
 (9) Nothing in subsection (1A) applies to a person operating a motor vehicle in a manner that is authorised by law within the meaning of [section 22A(4)](#DLM434542).
@@ -7219,9 +7286,11 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96(6)(b): substituted, on 23 July 2011, by [section 8](../2011/31-land-transport-amendment-act-2011.md#DLM3556234) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 96(6A): inserted, on 16 January 2006, by [section 50(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(6B): inserted, on 11 August 2017, by [section 42(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(8)(a): amended, on 1 April 2021, by [section 90(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286762) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)(a): amended, on 16 January 2006, by [section 50(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(8)(b): amended, on 1 April 2021, by [section 90(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286762) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)(b): amended, on 16 January 2006, by [section 50(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96(8)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(8)(b)(i): amended, on 1 April 2021, by [section 90(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286762) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(9): added, on 2 May 2003, by [section 8(5)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
 </details>
@@ -7280,7 +7349,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (6) A vehicle to which a notice under this section relates must be released to the owner if—
 
-- (a) the Agency or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
+- (a) the Director or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
 - (b) the vehicle has not been—
   - (i) released; or
   - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
@@ -7300,7 +7369,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96A(4): substituted, on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A): inserted, as section 96A(5), on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A) subsection number: substituted, on 10 May 2011, by [section 60](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231234) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 96A(6)(a): amended, on 1 August 2008, pursuant to [clause 40(2) of Schedule 2](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313731) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96A(6)(a): amended, on 1 April 2021, by [section 91](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286763) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96A(6)(b): substituted, on 23 July 2011, by [section 9](../2011/31-land-transport-amendment-act-2011.md#DLM3556235) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
@@ -7646,71 +7715,76 @@ In this Part,—
 
 <a id="DLM435062"></a>
 
-#### 99A Agency may approve programmes
+#### 99A Director may approve programmes
 
-(1) The Agency may approve any programme for the purposes of [sections 32](#DLM434641) and [99](#DLM435051).
+(1) The Director may approve any programme for the purposes of [sections 32](#DLM434641) and [99](#DLM435051).
 
-(2) When approving a programme, the Agency may consult with any persons that the Agency considers appropriate having regard to the nature of the programme and the persons to whom it is targeted.
+(2) When approving a programme, the Director may consult with any persons that the Director considers appropriate having regard to the nature of the programme and the persons to whom it is targeted.
 
 <details><summary>Amendment history</summary>
 
 - Section 99A: inserted, on 16 January 2006, by [section 54](../2005/77-land-transport-amendment-act-2005.md#DLM352938) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99A heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 99A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 99A(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 99A heading: amended, on 1 April 2021, by [section 92(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286764) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 99A(1): amended, on 1 April 2021, by [section 92(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286764) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 99A(2): amended, on 1 April 2021, by [section 92(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286764) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM435064"></a>
 
-#### 100 Agency to remove certain disqualifications
+#### 100 Director to remove certain disqualifications
 
-(1) If an order has been made under [section 65](#DLM434820) in respect of a person (**the applicant**), the Agency must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
+(1) If an order has been made under [section 65](#DLM434820) in respect of a person (**the applicant**), the Director must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
 
 - (a) the applicant is a fit person to hold a driver licence, having regard to—
-  - (i) a report which is from a health practitioner attached to an assessment centre and which is made available to the Agency by the applicant or the assessment centre; and
-  - (ii) any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant.
+  - (i) a report which is from a health practitioner attached to an assessment centre and which is made available to the Director by the applicant or the assessment centre; and
+  - (ii) any other evidence submitted by the applicant or otherwise available to the Director relating to the medical condition of the applicant.
 - (b) *\[Repealed\]*
 
-(2) If the Agency makes an order under subsection (1), every order made under [section 65](#DLM434820) that applies to the applicant concerned must be treated as having expired.
+(2) If the Director makes an order under subsection (1), every order made under [section 65](#DLM434820) that applies to the applicant concerned must be treated as having expired.
 
 (3) No order may be made under subsection (1) if the applicant concerned is subject to an order made under [section 65](#DLM434820) that has been in force less than 1 year and 1 day.
 
-(4) If the Agency decides not to remove the disqualification under subsection (1), the Agency must refer the applicant to the right of appeal under [section 108](#DLM435087).
+(4) If the Director decides not to remove the disqualification under subsection (1), the Director must refer the applicant to the right of appeal under [section 108](#DLM435087).
 
 1962 No 135 [s 30C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 100 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 100(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100 heading: amended, on 1 April 2021, by [section 93(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286765) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 100(1): amended, on 1 April 2021, by [section 93(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286765) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 100(1)(a)(i): amended, on 1 April 2021, by [section 93(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286765) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 100(1)(a)(i): amended, on 7 November 2018, by [section 18](../2016/77-land-transport-amendment-act-2016.md#DLM6984130) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 100(1)(a)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1)(a)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48)
-- Section 100(1)(a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100(1)(a)(ii): amended, on 1 April 2021, by [section 93(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286765) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 100(1)(b): repealed, on 16 January 2006, by [section 55(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352940) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 100(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100(2): amended, on 1 April 2021, by [section 93(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286765) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 100(3): amended, on 16 January 2006, by [section 55(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352940) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 100(4): inserted, on 1 July 2018, by [section 33](../2017/34-land-transport-amendment-act-2017.md#DLM6960768) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 100(4): amended, on 1 April 2021, by [section 93(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286765) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM4740418"></a>
 
-#### 100A Agency may authorise removal of alcohol interlock device and certify that requirements of alcohol interlock sentence have been fulfilled
+#### 100A Director may authorise removal of alcohol interlock device and certify that requirements of alcohol interlock sentence have been fulfilled
 
-(1) If satisfied that the holder of an alcohol interlock licence (the **applicant**) is a fit person to hold a driver licence and has complied with [section 65AG](#LMS61403), the Agency must—
+(1) If satisfied that the holder of an alcohol interlock licence (the **applicant**) is a fit person to hold a driver licence and has complied with [section 65AG](#LMS61403), the Director must—
 
 - (a) authorise the removal of the alcohol interlock device from every motor vehicle or vehicle the person drives; and
 - (b) certify that the requirements of the alcohol interlock sentence have been fulfilled.
 
-(2) If the Agency acts under subsection (1), every order made under [section 65AC(1)](#LMS61395) that applies to the applicant must be treated as having expired.
+(2) If the Director acts under subsection (1), every order made under [section 65AC(1)](#LMS61395) that applies to the applicant must be treated as having expired.
 
-(3) If the Agency does not act under subsection (1), the Agency must refer the applicant to the right of appeal under [section 108(1)](#DLM435087).
+(3) If the Director does not act under subsection (1), the Director must refer the applicant to the right of appeal under [section 108(1)](#DLM435087).
 
 <details><summary>Amendment history</summary>
 
 - Section 100A: replaced, on 1 July 2018, by [section 34](../2017/34-land-transport-amendment-act-2017.md#DLM6960769) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 100A heading: amended, on 1 April 2021, by [section 94(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286766) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 100A(1): amended, on 1 April 2021, by [section 94(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286766) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 100A(2): amended, on 1 April 2021, by [section 94(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286766) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 100A(3): amended, on 1 April 2021, by [section 94(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286766) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -7757,31 +7831,32 @@ In this Part,—
 
 <a id="DLM435069"></a>
 
-#### 101 Appeal to Agency against mandatory suspension of driver licence
+#### 101 Appeal to Director against mandatory suspension of driver licence
 
-(1) A person whose driver licence has been suspended under [section 95](#DLM435024) may appeal to the Agency against the suspension on the grounds that—
+(1) A person whose driver licence has been suspended under [section 95](#DLM435024) may appeal to the Director against the suspension on the grounds that—
 
 - (a) the person was not the driver of the vehicle at the time of the act or omission to which that section applies; or
 - (b) the enforcement officer did not have reasonable grounds of belief as required by section 95 or did not give a notice that complied with subsection (2) of that section.
 
 (2) An appeal under this section must be set out in a statutory declaration.
 
-(3) The Agency must, within 5 working days after an appeal under this section is lodged, either—
+(3) The Director must, within 5 working days after an appeal under this section is lodged, either—
 
 - (a) remove the suspension immediately, if satisfied that a ground referred to in subsection (1) has been established; or
 - (b) dismiss the appeal.
 
-(4) If a suspension is removed under subsection (3)(a), the suspension ceases to have effect when that decision is made and the Agency must return the licence to the holder's last known place of residence or business or postal address, or to the holder at an office of the Agency.
+(4) If a suspension is removed under subsection (3)(a), the suspension ceases to have effect when that decision is made and the Director must return the licence to the holder's last known place of residence or business or postal address, or to the holder at an office of the Agency.
 
-(5) The Agency may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
+(5) The Director may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
 
 <details><summary>Amendment history</summary>
 
-- Section 101 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 101(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 101(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 101 heading: amended, on 1 April 2021, by [section 95(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286767) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 101(1): amended, on 1 April 2021, by [section 95(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286767) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 101(3): amended, on 1 April 2021, by [section 95(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286767) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 101(4): amended, on 1 April 2021, by [section 95(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286767) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 101(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 101(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 101(5): amended, on 1 April 2021, by [section 95(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286767) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -7941,12 +8016,12 @@ In this Part,—
 - (a) the court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 - (b) otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-(6) Subject to subsection (6A) and [section 30(5)](#DLM434583), if the court makes an order under this section, the Agency must, subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the order even though—
+(6) Subject to subsection (6A) and [section 30(5)](#DLM434583), if the court makes an order under this section, the Director must, subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the order even though—
 
 - (a) the person's driver licence is suspended under [section 90](#DLM435012); or
 - (b) the person is disqualified from holding or obtaining a driver licence.
 
-(6A) If, after the court makes an order under this section, the Agency becomes aware that the applicant is not entitled to apply for or be granted a limited licence in accordance with [sections 103](#DLM435075) and [104](#DLM435078), the Agency may—
+(6A) If, after the court makes an order under this section, the Director becomes aware that the applicant is not entitled to apply for or be granted a limited licence in accordance with [sections 103](#DLM435075) and [104](#DLM435078), the Director may—
 
 - (a) decline to issue the limited licence; and
 - (b) refer the applicant to the right of appeal under [section 106](#DLM435083).
@@ -7961,7 +8036,7 @@ In this Part,—
 - (a) is revoked or may not be issued (as the case may be); and
 - (b) may, when a driver licence stop order is cancelled under [section 91G](#DLM5706327) or terminated under [section 91H](#DLM5706328), be reissued or issued (as the case may be) unless the person is otherwise disqualified from holding a limited licence.
 
-(8) The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
+(8) A person who holds a limited licence that is revoked under subsection (7) must immediately surrender their photographic driver licence to the court by which the person was convicted, to an enforcement officer, or at an office of the Agency (whether or not demand is made on the person).
 
 (8A) The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
@@ -7974,11 +8049,12 @@ In this Part,—
 - Section 105(2)(ab): inserted, on 10 May 2011, by [section 66(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 105(6): substituted, on 23 July 2011, by [section 11(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(6): amended, on 1 April 2021, by [section 96(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286768) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 105(6A): inserted, on 10 May 2011, by [section 66(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(6A): amended, on 1 April 2021, by [section 96(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286768) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 105(7)(a): amended, on 23 July 2011, by [section 11(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(7A): inserted, on 1 November 2013, by [section 11(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 105(8): amended, on 1 November 2013, by [section 11(4)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 105(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(8): replaced, on 1 April 2021, by [section 96(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286768) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 105(8A): inserted, on 1 November 2013, by [section 11(5)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(9): added, on 22 June 2005, by [section 59](../2005/77-land-transport-amendment-act-2005.md#DLM352944) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -7990,23 +8066,26 @@ In this Part,—
 
 #### 106 General right of appeal to District Court
 
-(1) Any person who is dissatisfied with any decision made under this Act by the Agency in respect of the grant, issue, revocation, or suspension of a land transport document sought or held by that person may appeal to the District Court against that decision.
+(1) Any person who is dissatisfied with any decision made under this Act by the Director in respect of the grant, issue, revocation, or suspension of a land transport document sought or held by that person may appeal to the District Court against that decision.
 
 (2) The court may confirm, reverse, or modify the decision appealed against.
 
-(3) Every decision of the Agency appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with any of the provisions of this Act on the ground that any appeal is pending.
+(3) Every decision of the Director appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with any of the provisions of this Act on the ground that any appeal is pending.
 
-(4) Even though an appeal under this section may have been determined in favour of the appellant, the Agency may, subject to the like right of appeal, refuse to deal with in accordance with the provisions of this Act the matter of the grant, issue, revocation, or suspension of the land transport document concerned on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
+(4) Even though an appeal under this section may have been determined in favour of the appellant, the Director may, subject to the like right of appeal, refuse to deal with in accordance with the provisions of this Act the matter of the grant, issue, revocation, or suspension of the land transport document concerned on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
 
-(5) Subsection (1) does not apply if a right of appeal to the District Court against the decision concerned is conferred by some other section of this Act.
+(5) Subsection (1) does not apply—
+
+- (a) if a right of appeal to the District Court against the decision concerned is conferred by any other section of this Act:
+- (b) to any decision made in relation to a class exemption, including a decision to grant (or not to grant), to amend, or to revoke a class exemption.
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1): amended, on 1 April 2021, by [section 97](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286769) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 106(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 106(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 106(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 106(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 106(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 106(3): amended, on 1 April 2021, by [section 97](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286769) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 106(4): amended, on 1 April 2021, by [section 97](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286769) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 106(5): replaced, on 1 April 2021, by [section 6](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS369781) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -8034,7 +8113,7 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 (4) If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of the District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
 
-(5) If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Agency of the result of the appeal.
+(5) If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Director of the result of the appeal.
 
 (6) In determining the period for which a person is disqualified from holding or obtaining a licence, any time during which the operation of the disqualification order is deferred under this section must be disregarded.
 
@@ -8052,49 +8131,52 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 - Section 107(2B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 107(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 107(5): amended, on 1 April 2021, by [section 98](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286770) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM435087"></a>
 
-#### 108 Appeal against Agency’s refusal to remove disqualification or replace alcohol interlock licence with zero alcohol licence
+#### 108 Appeal against Director’s refusal to remove disqualification or replace alcohol interlock licence with zero alcohol licence
 
-(1) A person may appeal to the District Court against the refusal of the Agency to—
+(1) A person may appeal to the District Court against the refusal of the Director to—
 
 - (a) remove a disqualification under [section 100](#DLM435064); or
 - (b) replace an alcohol interlock licence with a zero alcohol licence under [section 100A](#DLM4740418).
 
 (2) In determining the appeal, the court may—
 
-- (a) direct the Agency to remove a disqualification or replace an alcohol interlock licence with a zero alcohol licence; or
+- (a) direct the Director to remove a disqualification or replace an alcohol interlock licence with a zero alcohol licence; or
 - (b) dismiss the appeal.
 
 <details><summary>Amendment history</summary>
 
 - Section 108: replaced, on 1 July 2018, by [section 36](../2017/34-land-transport-amendment-act-2017.md#DLM6960774) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 108 heading: amended, on 1 April 2021, by [section 99(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286771) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 108(1): amended, on 1 April 2021, by [section 99(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286771) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 108(2)(a): amended, on 1 April 2021, by [section 99(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286771) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
 <a id="DLM435088"></a>
 
-#### 109 Appeal against refusal of Agency to remove suspension of driver licence
+#### 109 Appeal against refusal of Director to remove suspension of driver licence
 
-(1) A person who unsuccessfully appeals to the Agency under [section 101](#DLM435069) may, on any grounds set out in subsection (1) of that section, appeal to the District Court against the decision under that section.
+(1) A person who unsuccessfully appeals to the Director under [section 101](#DLM435069) may, on any grounds set out in subsection (1) of that section, appeal to the District Court against the decision under that section.
 
 (2) The court must determine the appeal on 1 or more of the grounds set out in subsection (1) or subsection (5) of [section 101](#DLM435069) and may not consider any other grounds.
 
 (3) The court may—
 
-- (a) direct that the suspension be removed, in which case that direction has effect as if it had been made under [section 101](#DLM435069) by the Agency; or
+- (a) direct that the suspension be removed, in which case that direction has effect as if it had been made under [section 101](#DLM435069) by the Director; or
 - (b) dismiss the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 109 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 109 heading: amended, on 1 April 2021, by [section 100(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286772) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 109(1): amended, on 1 April 2021, by [section 100(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286772) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 109(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 109(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 109(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 109(3)(a): amended, on 1 April 2021, by [section 100(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286772) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8197,14 +8279,14 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 - (b) a recording of demerit points made in relation to the offence before the filing of the notice of appeal and any disqualification imposed as a result is cancelled:
 - (c) if on the determination of the appeal the conviction is upheld, or if the appeal is abandoned or is dismissed for want of prosecution, demerit points must be recorded in relation to the offence.
 
-(2) The Registrar of the court in which the appellant was convicted must notify the Agency of the filing of the notice of appeal and of the result of the determination of the appeal, or of the abandonment or dismissal of the appeal.
+(2) The Registrar of the court in which the appellant was convicted must notify the Director of the filing of the notice of appeal and of the result of the determination of the appeal, or of the abandonment or dismissal of the appeal.
 
-(3) If a conviction for an offence to which [section 88](#DLM435009) applies is quashed on an application for judicial review, demerit points may not be recorded for that offence or (if recorded) the Agency must cancel the demerit points recorded and any disqualification imposed for that offence.
+(3) If a conviction for an offence to which [section 88](#DLM435009) applies is quashed on an application for judicial review, demerit points may not be recorded for that offence or (if recorded) the Director must cancel the demerit points recorded and any disqualification imposed for that offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 112(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 112(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 112(2): amended, on 1 April 2021, by [section 101](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286773) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112(3): amended, on 1 April 2021, by [section 101](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286773) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8218,24 +8300,29 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 <a id="LMS411520"></a>
 
-#### 112A Agency may accept enforceable undertakings
+#### 112A Director may accept enforceable undertakings
 
-(1) The Agency may accept an enforceable undertaking given by a person in writing in connection with a matter relating to a contravention or an alleged contravention by the person under any land transport Act (**the contravention or alleged contravention**).
+(1) The Director may accept an enforceable undertaking given by a person in writing in connection with a matter relating to a contravention or an alleged contravention by the person under any land transport Act (**the contravention or alleged contravention**).
 
-(2) However, the Agency may refuse to accept the undertaking if it does not provide for the reimbursement of any costs and expenses of the Agency incurred in relation to—
+(2) However, the Director may refuse to accept the undertaking if it does not provide for the reimbursement of any costs and expenses of the Agency and the Director incurred in relation to—
 
 - (a) the undertaking; and
 - (b) the contravention or alleged contravention.
 
-(3) The Agency must not accept an undertaking if the Agency believes that the contravention or alleged contravention would amount to an offence against any of [sections 36AA](#DLM3820293), [38](#DLM434659), [39](#DLM434662), [61](#DLM434807), or [62](#DLM434811) of this Act.
+(3) The Director must not accept an undertaking if the Director believes that the contravention or alleged contravention would amount to an offence against any of [sections 36AA](#DLM3820293), [38](#DLM434659), [39](#DLM434662), [61](#DLM434807), or [62](#DLM434811) of this Act.
 
 (4) The giving of an undertaking does not constitute an admission of guilt by the person giving it in relation to the contravention or alleged contravention to which the undertaking relates.
 
-(5) To avoid doubt, the costs and expenses of the Agency include any costs or expenses incurred in relation to an employee, agent, or contractor of the Agency.
+(5) To avoid doubt, the costs and expenses of the Agency or the Director include any costs or expenses incurred in relation to an employee, agent, or contractor of the Agency or the Director.
 
 <details><summary>Amendment history</summary>
 
 - Section 112A: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112A heading: amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112A(1): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112A(2): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112A(3): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112A(5): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8243,16 +8330,19 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 #### 112B Notice of decision and reasons for decision
 
-(1) The Agency must give the person seeking to make an enforceable undertaking written notice of—
+(1) The Director must give the person seeking to make an enforceable undertaking written notice of—
 
-- (a) the Agency’s decision to accept or reject the undertaking; and
+- (a) the Director’s decision to accept or reject the undertaking; and
 - (b) the reasons for the decision.
 
-(2) The Agency must publish, on the Agency’s Internet site, notice of a decision to accept an enforceable undertaking and the reasons for that decision.
+(2) The Director must publish, on the Agency’s Internet site, notice of a decision to accept an enforceable undertaking and the reasons for that decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 112B: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112B(1): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112B(1)(a): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112B(2): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8260,11 +8350,12 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 #### 112C When enforceable undertaking is enforceable
 
-An enforceable undertaking takes effect and becomes enforceable when the Agency’s decision to accept the undertaking is given to the person who made the undertaking, or at any later date specified by the Agency.
+An enforceable undertaking takes effect and becomes enforceable when the Director’s decision to accept the undertaking is given to the person who made the undertaking, or at any later date specified by the Director.
 
 <details><summary>Amendment history</summary>
 
 - Section 112C: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112C: amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8289,23 +8380,26 @@ An enforceable undertaking takes effect and becomes enforceable when the Agency�
 
 #### 112E Contravention of enforceable undertaking
 
-(1) The Agency may apply to the District Court for an order if a person contravenes an enforceable undertaking.
+(1) The Director may apply to the District Court for an order if a person contravenes an enforceable undertaking.
 
 (2) If the court is satisfied that the person who made the enforceable undertaking has contravened the undertaking, the court may make either or both of the following orders:
 
 - (a) an order directing the person to comply with the undertaking:
 - (b) an order discharging the undertaking.
 
-(3) In addition to the orders referred to in subsection (2), the court may make any other order that the court considers appropriate in the circumstances, including orders directing the person to pay to the Agency—
+(3) In addition to the orders referred to in subsection (2), the court may make any other order that the court considers appropriate in the circumstances, including orders directing the person to pay to the Director—
 
 - (a) the costs of the proceedings; and
-- (b) the reasonable costs of the Agency in monitoring compliance with the enforceable undertaking in the future.
+- (b) the reasonable costs of the Director in monitoring compliance with the enforceable undertaking in the future.
 
 (4) This section does not prevent proceedings being brought for the contravention or alleged contravention to which the enforceable undertaking relates.
 
 <details><summary>Amendment history</summary>
 
 - Section 112E: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112E(1): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112E(3): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112E(3)(b): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8313,18 +8407,20 @@ An enforceable undertaking takes effect and becomes enforceable when the Agency�
 
 #### 112F Withdrawal or variation of enforceable undertaking
 
-(1) A person who has given an enforceable undertaking may at any time, with the written agreement of the Agency,—
+(1) A person who has given an enforceable undertaking may at any time, with the written agreement of the Director,—
 
 - (a) withdraw the undertaking; or
 - (b) vary the undertaking.
 
 (2) However, the provisions of the undertaking cannot be varied to provide for a different contravention or alleged contravention.
 
-(3) The Agency must publish on the Agency’s Internet site notice of the withdrawal or variation of an enforceable undertaking.
+(3) The Director must publish on the Agency’s Internet site notice of the withdrawal or variation of an enforceable undertaking.
 
 <details><summary>Amendment history</summary>
 
 - Section 112F: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112F(1): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112F(3): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8339,13 +8435,15 @@ An enforceable undertaking takes effect and becomes enforceable when the Agency�
 - (a) has made an enforceable undertaking in relation to that contravention or alleged contravention; and
 - (b) has completely discharged the enforceable undertaking.
 
-(3) The Agency may accept an enforceable undertaking in relation to a contravention or alleged contravention before proceedings in relation to that contravention or alleged contravention have been completed.
+(3) The Director may accept an enforceable undertaking in relation to a contravention or alleged contravention before proceedings in relation to that contravention or alleged contravention have been completed.
 
-(4) If the Agency accepts an enforceable undertaking before the proceedings are completed, the Agency must take all reasonable steps to have the proceedings discontinued as soon as practicable.
+(4) If the Director accepts an enforceable undertaking before the proceedings are completed, the Director must take all reasonable steps to have the proceedings discontinued as soon as practicable.
 
 <details><summary>Amendment history</summary>
 
 - Section 112G: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112G(3): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112G(4): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -8466,9 +8564,9 @@ An enforceable undertaking takes effect and becomes enforceable when the Agency�
 
 (2) A notice given under subsection (1) continues in force until the vehicle—
 
-- (a) has been inspected by a person authorised by the Agency; and
+- (a) has been inspected by a person authorised by the Director; and
 - (b) the person is satisfied that the vehicle has been made to comply with the regulations and the rules or with the particular requirement of the regulations or the rules; and
-- (c) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
+- (c) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
 
 (2A) Despite subsection (2), the enforcement officer may specify that the notice in subsection (1) continues in force until—
 
@@ -8478,10 +8576,10 @@ An enforceable undertaking takes effect and becomes enforceable when the Agency�
 (3) An enforcement officer who believes on reasonable grounds that a vehicle on a road is not in a safe condition to be driven on the road, may—
 
 - (a) affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Minister by notice in the *Gazette*; and
-- (b) give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
-  - (i) it has been inspected by a person authorised by the Agency; and
+- (b) give the driver or owner of the vehicle a notice in a form approved by the Director by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
+  - (i) it has been inspected by a person authorised by the Director; and
   - (ii) the person is satisfied that the vehicle is in a safe condition for driving on the road; and
-  - (iii) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
+  - (iii) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
 
 (3A) When issuing a notice under subsection (3), an enforcement officer may direct the driver or owner of the vehicle to comply with any applicable requirements with respect to the noise emitted by the vehicle's exhaust system if the enforcement officer believes on reasonable grounds that the vehicle does not comply with those requirements.
 
@@ -8501,13 +8599,13 @@ An enforceable undertaking takes effect and becomes enforceable when the Agency�
 - Section 115(1)(a): amended, on 7 August 2011, by [section 68(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(1)(b): amended, on 7 August 2011, by [section 68(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(2): substituted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 115(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(2)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(2)(a): amended, on 1 April 2021, by [section 103(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(2)(c): amended, on 1 April 2021, by [section 103(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(2A): inserted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(3)(a): amended, on 7 August 2011, by [section 68(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 115(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(3)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(3)(b)(iii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)(b): amended, on 1 April 2021, by [section 103(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(3)(b)(i): amended, on 1 April 2021, by [section 103(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(3)(b)(iii): amended, on 1 April 2021, by [section 103(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(3A): inserted, on 1 December 2009, by [section 31](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095557) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(3B): inserted, on 1 December 2009, by [section 31](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095557) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(6): amended, on 7 August 2011, by [section 68(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -8737,16 +8835,16 @@ must release the vehicle to that person immediately.
 
 <a id="DLM435118"></a>
 
-#### 123 Enforcement officer may seize and impound vehicle for up to 7 days in relation to certain offences
+#### 123 Enforcement officer may seize and impound vehicle for up to 10 working days in relation to certain offences
 
-(1) An enforcement officer may seize and impound a motor vehicle for such period (which may not exceed 7 days) as is necessary to preserve evidence (or to enable a scientific examination of evidence) or to establish the cause of a serious traffic accident, if the officer believes on reasonable grounds that—
+(1) An enforcement officer may seize and impound a motor vehicle for such period (which may not exceed 10 working days) as is necessary to preserve evidence (or to enable a scientific examination of evidence) or to establish the cause of a serious traffic accident, if the officer believes on reasonable grounds that—
 
 - (a) the vehicle has been involved in a serious traffic accident or a hit and run offence; or
 - (b) a driver has failed to stop (or remain stopped) as signalled, requested, or required under [section 114](#DLM435105).
 
 (2) [Section 96(4)](#DLM435033) and [section 97](#DLM435046) (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
 
-(3) A constable who is of or above the level of position of inspector may from time to time, after giving notice in writing to the person registered under [Part 17](#DLM2214226) in respect of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 7 days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
+(3) A constable who is of or above the level of position of inspector may from time to time, after giving notice in writing to the person registered under [Part 17](#DLM2214226) in respect of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 10 working days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
 
 (4) For the purposes of this section,—
 
@@ -8756,8 +8854,11 @@ must release the vehicle to that person immediately.
 
 <details><summary>Amendment history</summary>
 
+- Section 123 heading: amended, on 1 April 2021, by [section 7(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290327) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 123 heading: amended, on 11 August 2017, by [section 45(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960791) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 123(1): amended, on 1 April 2021, by [section 7(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290327) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 123(1)(b): replaced, on 11 August 2017, by [section 45(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960791) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 123(3): amended, on 1 April 2021, by [section 7(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290327) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 123(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 123(3): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -9048,7 +9149,7 @@ until the officer is satisfied that the breach has been rectified.
 - (a) evidence of that person's appointment as an officer; and
 - (b) evidence of that person's identity.
 
-(2C) An enforcement officer or a dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or an animal to assist the officer with an inspection, and a person assisting the officer has the powers conferred on an officer by this section.
+(2C) An enforcement officer or a dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or an animal to assist the officer with an inspection, and a person assisting the officer has the powers conferred on an officer by this section.
 
 (3) Nothing in this section limits or affects the privilege against self incrimination.
 
@@ -9060,6 +9161,7 @@ until the officer is satisfied that the breach has been rectified.
 - Section 129(2A): inserted, on 11 August 2017, by [section 94](../2017/34-land-transport-amendment-act-2017.md#DLM6960901) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2B): inserted, on 11 August 2017, by [section 94](../2017/34-land-transport-amendment-act-2017.md#DLM6960901) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2C): inserted, on 11 August 2017, by [section 94](../2017/34-land-transport-amendment-act-2017.md#DLM6960901) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(2C): amended, on 1 April 2021, by [section 104](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286784) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9089,7 +9191,7 @@ until the enforcement officer is satisfied that the breach has been rectified.
 - (a) evidence of that person's appointment as an enforcement officer; and
 - (b) evidence of that person's identity.
 
-(5) A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
+(5) A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 
 (6) Nothing in this section limits or affects the privilege against self incrimination.
 
@@ -9102,7 +9204,7 @@ until the enforcement officer is satisfied that the breach has been rectified.
 - Section 130(2): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 130(2)(b): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 130(3)(a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Section 130(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 130(5): amended, on 1 April 2021, by [section 105](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286785) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9127,7 +9229,7 @@ until the enforcement officer is satisfied that the breach has been rectified.
 - (a) evidence of that person's appointment as an enforcement officer; and
 - (b) evidence of that person's identity.
 
-(4) A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
+(4) A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 
 (5) Nothing in this section limits or affects the privilege against self incrimination.
 
@@ -9138,7 +9240,7 @@ until the enforcement officer is satisfied that the breach has been rectified.
 - Section 131(1)(a)(i): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 131(1)(a)(ii): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 131(2): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Section 131(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 131(4): amended, on 1 April 2021, by [section 106](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286786) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9278,13 +9380,14 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (4) In proceedings for an offence against [section 42](#DLM434667), the court must, in determining whether or not the operator of a vehicle has been at fault, have regard to any of the following provisions if the court considers the operator was or should have been aware of them:
 
-- (a) the provisions of any code of practice issued by the Agency (or any amendment or addition to any such code):
+- (a) the provisions of any code of practice issued by the Agency or the Director (or any amendment or addition to any such code):
 - (b) the provisions of the rules.
 
 1962 No 135 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 134(4)(a): amended, on 1 April 2021, by [section 107](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286787) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 134(4)(a): amended, on 29 June 2009, by [section 24](../2009/17-land-transport-amendment-act-2009.md#DLM2014948) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 134(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -9298,7 +9401,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (1) *\[Repealed\]*
 
-(1A) Proceedings for an offence against [Part 6A](#DLM434857) or [6B](#DLM434871) must be commenced by the Agency or an enforcement officer.
+(1A) Proceedings for an offence against [Part 6A](#DLM434857) or [6B](#DLM434871) must be commenced by the Director or an enforcement officer.
 
 (1B) In the absence of proof to the contrary, it is presumed that proceedings for an offence against [Part 6A](#DLM434857) or [6B](#DLM434871) have been commenced by a person authorised to do so under subsection (1A).
 
@@ -9311,6 +9414,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 135 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 135(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 135(1A): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(1A): amended, on 1 April 2021, by [section 108](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286788) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 135(1B): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 135(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 135(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -9491,7 +9595,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (3) Subject to subsections (4) and (5), all infringement fees received under this Act by an enforcement authority or recovered under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) must be paid into a Crown Bank Account, except that the enforcement authority may retain any portion of the fees so received that the Minister of Finance from time to time approves as being the expenses incidental to their collection.
 
-(4) An enforcement authority that is the Agency or a local authority may retain the portion of the infringement fees received by it under this Act—
+(4) An enforcement authority that is the Agency, the Director, or a local authority may retain the portion of the infringement fees received by it under this Act—
 
 - (a) that the Minister of Finance from time to time approves; and
 - (b) that is received in respect of an infringement offence in relation to the use of a special vehicle lane.
@@ -9513,6 +9617,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 <details><summary>Amendment history</summary>
 
 - Section 141: substituted, on 10 May 2011, by [section 77](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3664107) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 141(4): amended, on 1 April 2021, by [section 109](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286789) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9771,22 +9876,22 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 
 #### 149 Admissibility of certain statements by drivers of certain vehicles
 
-(1) A statement made to an enforcement officer, or to an employee of the Agency authorised for the purpose by the Agency, to the effect described in subsection (2) may be given in evidence by that officer or employee and is admissible in evidence in proceedings for an offence against this Act as evidence of the matters referred to in the statement.
+(1) A statement made to an enforcement officer, or to a person authorised for that purpose by the Agency or the Director, to the effect described in subsection (2) may be given in evidence by that officer or person and is admissible in evidence in proceedings for an offence against this Act as evidence of the matters referred to in the statement.
 
 (2) A statement referred to in subsection (1) must be to the effect that the statement—
 
 - (a) was made by the driver of—
   - (i) a vehicle that is or ought to be used in a transport service (other than a rental service); or
   - (ii) a heavy motor vehicle; and
-- (b) was made to an enforcement officer or to an employee of the Agency authorised for the purpose by the Agency; and
+- (b) was made to an enforcement officer or to a person authorised for that purpose by the Agency or the Director; and
 - (c) relates to the identity of the employer of that driver or a matter that is or ought to be specified in a logbook.
 
 1962 No 135 [s 196A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 149(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 149(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 149(1): amended, on 1 April 2021, by [section 110(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286790) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 149(2)(b): amended, on 1 April 2021, by [section 110(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286790) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9796,18 +9901,21 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 
 (1) In proceedings for an offence against this Act,—
 
-- (a) a document that purports to be issued by an employee of the Agency who is authorised by the Agency for the purpose, and that is certified by that person to be a true copy of a certificate or other document issued under this Act or the regulations or the rules, is (in the absence of evidence to the contrary) sufficient evidence of the facts stated in the copy:
-- (b) a document that is certified by an employee of the Agency authorised by the Agency for the purpose to be a true copy of a person's demerit points record, including any attempts by the employee to notify the person under [section 90(1)](#DLM435012), is (in the absence of evidence to the contrary) sufficient evidence of the facts stated in the copy:
+- (a) a document that purports to be issued by a person authorised for that purpose by the Agency or the Director, and that is certified by that person to be a true copy of a certificate or other document issued under this Act or the regulations or the rules, is (in the absence of evidence to the contrary) sufficient evidence of the facts stated in the copy:
+- (b) a document that is certified by a person authorised for that purpose by the Agency or the Director to be a true copy of a person's demerit points record, including any attempts by the authorised person to notify the person under [section 90(1)](#DLM435012), is (in the absence of evidence to the contrary) sufficient evidence of the facts stated in the copy:
 - (c) a scanned copy of a document specified in paragraph (a) or (b) is (in the absence of evidence to the contrary) sufficient evidence of the facts stated in the scanned copy.
 
-(2) An employee of the Agency who certifies such a copy as a true copy is, in the absence of evidence to the contrary, to be presumed to be authorised to certify it.
+(2) A person authorised by the Agency or the Director who certifies such a copy as a true copy is, in the absence of evidence to the contrary, to be presumed to be authorised to certify it.
 
 1962 No 135 [s 196B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 150(1): substituted, on 10 May 2011, by [section 79](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231262) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 150(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 150(1)(a): amended, on 1 April 2021, by [section 111(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286791) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 150(1)(b): amended, on 1 April 2021, by [section 111(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286791) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 150(1)(b): amended, on 1 April 2021, by [section 111(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286791) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 150(2): amended, on 1 April 2021, by [section 111(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286791) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9853,6 +9961,7 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
   - (ii) the Minister’s functions under [section 169A](#DLM435420):
   - (iii) the Agency’s objective under [section 94](../2003/118-land-transport-management-act-2003.md#DLM228045) of the Land Transport Management Act 2003:
   - (iv) the Agency’s functions under [section 95](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:
+  - (v) the Director’s functions under [section 104B](../2003/118-land-transport-management-act-2003.md#LMS475880) of the Land Transport Management Act 2003:
 - (h) any other matter contemplated by a provision of this Act.
 
 <details><summary>Amendment history</summary>
@@ -9860,6 +9969,7 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 - Section 152: substituted, on 1 December 2004, by [section 4](../2004/96-land-transport-amendment-act-2004.md#DLM321264) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 152(ba): inserted, on 11 August 2017, by [section 57](../2017/34-land-transport-amendment-act-2017.md#DLM6960820) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 152(g): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 152(g)(v): inserted, on 1 April 2021, by [section 112](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286792) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -9979,7 +10089,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (d) set, or provide for the setting of, speed limits (including maximum, minimum, variable, and temporary speed limits) for roads throughout New Zealand or in a particular locality, which speed limits may vary according to vehicle classes, types of roads, locality, and time of year:
 - (e) empower or require road controlling authorities to set speed limits referred to in paragraph (d) for roads within their jurisdiction, and—
   - (i) set out criteria, requirements, and procedures to be complied with by road controlling authorities when setting speed limits:
-  - (ii) authorise the Agency to change, or modify the application of, a speed limit that does not comply with the prescribed criteria, requirements, or procedures:
+  - (ii) authorise the Agency or the Director to change, or modify the application of, a speed limit that does not comply with the prescribed criteria, requirements, or procedures:
 - (f) provide that a road controlling authority may declare any of its roads or part of any such road to be a construction zone; prescribe the signs to be erected in a construction zone; and provide for the exemption from specified provisions of the rules of specified classes of motor vehicles while used within a construction zone:
 - (g) provide for the design, construction, maintenance, and operation of traffic control devices:
 - (h) regulate or prohibit the use of reflective material on signs, hoardings, and similar structures that may pose a traffic hazard on any road.
@@ -9987,6 +10097,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 <details><summary>Amendment history</summary>
 
 - Section 157(e): amended, on 1 September 2020, by [section 113](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286793) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 157(e)(ii): amended, on 1 April 2021, by [section 8](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448659) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 157(e)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -10025,8 +10136,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (viia) specify the publication requirements for the performance levels for the categories of performance; and
   - (viib) provide the means for assessing and re-assessing levels of performance; and
   - (viic) provide incentives and rewards for transport service operators that meet specified levels of performance:
-  - (viii) empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or other certificates:
-  - (ix) specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
+  - (viii) empower the Agency or the Director to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or other certificates:
+  - (ix) specify the circumstances in which the Agency or the Director can require an applicant for, or the holder of, a certificate of knowledge of law and practice or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
   - (x) specify the drivers involved in transport services that must display or wear a photographic identification card and the details of such a card:
   - (xi) *\[Repealed\]*
   - (xii) provide for the notification of vehicles used in a transport service:
@@ -10055,9 +10166,11 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 158(b)(viic): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viic): amended, on 1 October 2017, by [section 87(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(viii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(viii): amended, on 1 April 2021, by [section 114](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286794) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 158(b)(viii): amended, on 1 October 2017, by [section 87(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(viii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)(ix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(ix): amended, on 1 April 2021, by [section 114](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286794) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 158(b)(ix): amended, on 1 October 2017, by [section 87(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(ix): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)(x): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -10093,23 +10206,23 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (2) The rules may set out the requirements, standards, and application procedure for each land transport document, and the maximum period for which each document may be issued or recognised (as the case may be).
 
-(3) The rules may require a person who applies for or holds a land transport document that is required for the provision of a service that involves contact with the public (such as driving instruction or driver testing) to satisfy the Agency that the person is a fit and proper person to hold that document, and—
+(3) The rules may require a person who applies for or holds a land transport document that is required for the provision of a service that involves contact with the public (such as driving instruction or driver testing) to satisfy the Director that the person is a fit and proper person to hold that document, and—
 
 - (a) specify which of the criteria set out in [subpart 2](#DLM434591) of Part 4A are to be applied in determining whether a person is a fit and proper person:
 - (b) set out different fit and proper person assessments for different classes of land transport documents, applicants, or holders.
 
 (4) The rules may provide for the issue, endorsement, alteration, replacement, renewal, surrender, expiry, suspension, and revocation of land transport documents.
 
-(5) Subject to the rules, a land transport document may be issued or a document may be recognised as a land transport document, as the case may be, by the Agency for such period and subject to such conditions as the Agency considers appropriate in each particular case.
+(5) Subject to the rules, a land transport document may be issued or a document may be recognised as a land transport document, as the case may be, by the Director for such period and subject to such conditions as the Director considers appropriate in each particular case.
 
 1994 No 104 [s 34](../1994/104-maritime-transport-act-1994.md#DLM335685)
 
 <details><summary>Amendment history</summary>
 
 - Section 159(1)(i): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Section 159(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 159(3): amended, on 1 April 2021, by [section 115(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286795) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 159(3)(a): amended, on 1 October 2007, by [section 77](../2005/77-land-transport-amendment-act-2005.md#DLM352971) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 159(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 159(5): amended, on 1 April 2021, by [section 115(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286795) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -10129,6 +10242,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (c) which of the following persons is authorised to appoint members of the committee (and the term for which they are appointed):
   - (i) the Minister:
   - (ii) the Agency:
+  - (iia) the Director:
   - (iii) the Secretary:
   - (iv) any combination of the persons listed in subparagraphs (i) to (iii).
 
@@ -10137,13 +10251,14 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (a) the date on which the committee is to be dissolved or a process by which that date is determined:
 - (b) any other matter relating to establishing and operating the committee.
 
-(4) Section 96B of the Land Transport Management Act 2003 applies when the relevant person referred to in subsection (2)(c) of this section is considering appointing a member of a committee established by a rule under this section.
+(4) [Section 96B](../2003/118-land-transport-management-act-2003.md#LMS475879) of the Land Transport Management Act 2003 applies when the relevant person referred to in subsection (2)(c) of this section is considering appointing a member of a committee established by a rule under this section.
 
-(5) Section 96C of the Land Transport Management Act 2003 applies to any committee established by a rule under this section.
+(5) [Section 96C](../2003/118-land-transport-management-act-2003.md#LMS475430) of the Land Transport Management Act 2003 applies to any committee established by a rule under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 159A: inserted, on 1 September 2020, by [section 116](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 159A(2)(c)(iia): inserted, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -10159,7 +10274,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (4) An ordinary rule may—
 
-- (a) require or provide for a matter to be determined, undertaken, or approved by the Agency or any other person, and empower the Agency or any other person to impose requirements or conditions as to the performance of activities:
+- (a) require or provide for a matter to be determined, undertaken, or approved by the Agency, the Director, or any other person:
+- (aa) empower the Agency, the Director, or any other person to impose requirements or conditions as to the performance of activities:
 - (b) specify standards, procedures, and requirements for the purposes of the rules:
 - (c) impose conditions, restrictions, and prohibitions:
 - (d) specify the definitions, abbreviations, and units of measurement to apply within the land transport system:
@@ -10181,7 +10297,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 <details><summary>Amendment history</summary>
 
-- Section 160(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 160(4)(a): replaced, on 1 April 2021, by [section 117](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286799) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 160(4)(aa): inserted, on 1 April 2021, by [section 117](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286799) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 160(5): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 160(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 160(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -10383,47 +10500,25 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 #### 166 Agency may grant exemptions
 
-(1) The Agency may, if the Agency considers it appropriate and upon such conditions as the Agency considers appropriate, exempt a person, vehicle, rail vehicle, or land transport related service from a specified requirement in a rule made under this Part.
-
-(2) Before granting an exemption under this section, the Agency must be satisfied in the circumstances of each case that the risk to safety will not be significantly increased by the granting of the exemption and that—
-
-- (a) the requirement has been substantially complied with and that further compliance is unnecessary; or
-- (b) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
-- (c) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
-- (d) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case.
-
-(2A) In addition to the factors that must be considered under subsection (2), if the exemption relates to a heavy vehicle, the Agency must have regard to the potential impact on infrastructure (including, for example, potential damage to infrastructure such as roads and the cost of repairing the infrastructure).
-
-(3) The number and nature of exemptions granted under subsection (1) must be notified in the *Gazette* at intervals not longer than 3 months.
-
-(4) Nothing in this section applies in a case where a rule specifically provides that no exemptions are to be granted, but in other cases nothing in the rules limits or affects the Agency’s powers under this section.
-
-1993 No 88 s 13
-
 <details><summary>Amendment history</summary>
 
-- Section 166 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 166(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 166(1): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Section 166(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 166(2A): inserted, on 11 August 2017, by [section 59](../2017/34-land-transport-amendment-act-2017.md#DLM6960822) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 166(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 166: repealed, on 1 April 2021, by [section 9](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290328) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7417411"></a>
 
 #### 166A Agency may grant exemptions to New Zealand Defence Force
 
-(1) The Agency may, if the Agency considers it appropriate and on the conditions the Agency considers appropriate, exempt the New Zealand Defence Force from a specified requirement in a rule made under this Part in relation to a vehicle, a group of vehicles, or a type of vehicle belonging to the Defence Force.
-
-(2) [Section 166(2) to (4)](#DLM435404) applies to an exemption made under this section in the same way as section 166(2) to (4) applies to an exemption made under section 166(1).
-
 <details><summary>Amendment history</summary>
 
-- Section 166A: inserted, on 11 August 2017, by [section 98](../2017/34-land-transport-amendment-act-2017.md#DLM7158319) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 166A: repealed, on 1 April 2021, by [section 9](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290328) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regulations
 
@@ -10459,7 +10554,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (ia) specifying the criteria that—
   - (i) a person must meet to install or remove an alcohol interlock device:
   - (ii) a person with an alcohol interlock licence must meet to apply for the removal of an alcohol interlock device from the person's vehicle:
-- (ib) specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)(ii):
+- (ib) specifying the circumstances in which the Director may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)(ii):
 - (j) specifying the matters for which fees or charges are to be paid under this Act or any other land transport Act:
 - (k) providing for the collection of land transport related fees and charges:
 - (l) prescribing forms for the purposes of this Act:
@@ -10471,7 +10566,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (v) the hours during which the Police and members of the public are to have access to the premises:
   - (vi) the arrangements for the payment of fees and charges in respect of impounded vehicles:
 - (ma) exempting any service or class or category of service from being a transport service for the purposes of [Part 4A](#DLM434587) and [Part 6A](#DLM434857):
-- (mb) exempting any vehicle or class or category of vehicle from being a transport service vehicle for the purposes of Part 4A and Part 6A:
+- (mb) exempting any vehicle or class or category of vehicle from being a transport service vehicle for the purposes of [Part 4A](#DLM434587) and [Part 6A](#DLM434857):
+- (mba) specifying for the purpose of [section 168D(2)(b)](#LMS481851) those requirements of the regulations to which [sections 168D](#LMS481851) and [168E](#LMS481855) apply:
 - (mc) specifying that a substance, preparation, mixture, or article is not a qualifying drug for the purposes of this Act:
 - (md) prescribing, for the purpose of [section 98D(2)(a)](#LMS303024), the maximum amount that may be charged by an operator:
 - (me) prescribing criteria for the purpose of considering whether an operator has complied with [section 98D(3)](#LMS303024):
@@ -10500,9 +10596,11 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ia): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ib): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)(ib): amended, on 1 April 2021, by [section 118(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)(j): amended, on 1 September 2020, by [section 118(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)(ma): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mb): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(mba): inserted, on 1 April 2021, by [section 10](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424404) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 167(1)(mc): inserted, on 1 November 2009, by [section 25](../2009/17-land-transport-amendment-act-2009.md#DLM2014949) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by [section 34](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475709) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(1)(md): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
@@ -10521,8 +10619,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (1) Without limiting the generality of [section 167(1)(j)](#DLM435407), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-- (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
-- (b) to meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport:
+- (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under this Act or any other land transport Act:
+- (b) to meet, or assist in meeting, the costs and expenses incurred by the Agency, the Director, or the Crown in the exercise of functions or powers, the performance of duties, or the provision of services under any legislation specified in paragraph (a):
 - (c) to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of exempt services under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
 
 (2) Different rates of fees or charges, or both, may be so prescribed or fixed in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis.
@@ -10548,14 +10646,12 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 <details><summary>Amendment history</summary>
 
+- Section 168(1)(a): amended, on 1 April 2021, by [section 119(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286801) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 168(1)(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 168(1)(a): amended, on 10 May 2011, by [section 88](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231273) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 168(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 168(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 168(1)(a): amended, on 1 October 2007, by [section 79(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 168(1)(a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 168(1)(a): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 168(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168(b): replaced, on 1 April 2021, by [section 119(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286801) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 168(1)(c): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(1)(c): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 168(2): amended, on 1 October 2007, by [section 79(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -10574,17 +10670,19 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 (1) Without limiting the generality of [section 167(1)(mf)](#DLM435407), regulations made under that provision may—
 
 - (a) specify a category of decisions or other things for which land transport records may be created (for example, specifying a category of speed limits or cycle paths):
-- (b) require that a land transport record be created for 1 or more bylaws, or 1 or more classes of bylaws:
-- (c) provide for a land transport record to be created for 1 or more bylaws or 1 or more classes of bylaws:
+- (b) if a bylaw, or a class of bylaws, is in a category of decisions or other things specified by regulations made under paragraph (a),—
+  - (i) require or authorise a land transport record to be created for the bylaw or class of bylaws; and
+  - (ii) prescribe any additional requirements relating to the creation of a land transport record for the bylaw or class of bylaws:
+- (c) *\[Repealed\]*
 - (d) provide for the consequences of a land transport record being created for a bylaw, which may include amending, replacing, or revoking the bylaw:
 - (e) specify the circumstances in which the Registrar is required or authorised to create a land transport record, amend a land transport record, or remove a land transport record from the register (including, for example, any criteria that the land transport record must satisfy, or any criteria the Registrar must consider before doing so):
 - (f) specify any information the Registrar must record in the register for a land transport record:
 - (g) prescribe when, or the circumstances in which, the Registrar is not required to operate the register:
 - (h) provide for any limitations on, or requirements for, accessing or searching the register, or making copies of information in the register (including, for example, the requirement to pay a fee or charge):
 - (i) provide for any notices, records, certificates, or other information that must be given, kept, or produced in relation to a land transport record or the register:
-- (j) prescribe the persons or class of persons the Registrar must inform if the Registrar amends or revokes a land transport record:
+- (j) prescribe the persons or class of persons the Registrar must inform if the Registrar creates, amends, or revokes a land transport record:
 - (k) provide for the consequences if a land transport record—
-  - (i) conflicts with or duplicates a bylaw; or
+  - (i) conflicts with or duplicates a bylaw (which consequences may include amending, replacing, or revoking the bylaw); or
   - (ii) conflicts with any other secondary legislation made under a land transport Act:
 - (l) prescribe transitional or savings provisions relating to land transport records.
 
@@ -10597,13 +10695,18 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - (a) means a bylaw, or part of a bylaw, made by a road controlling authority—
   - (i) under any enactment (including [section 22AB](#DLM2609705)); and
-  - (ii) whether made before or after regulations made for the purposes of subsection (1)(a), (b), or (c); and
+  - (ii) whether made before or after regulations made for any of the purposes in subsection (1)(a) to (l); and
 - (b) includes any decision or resolution made under a bylaw referred to in paragraph (a) (for example, a resolution under [section 22AB(3)](#DLM2609705) of this Act); and
 - (c) includes any resolution made under [section 22AB(3A)](#DLM2609705).
 
 <details><summary>Amendment history</summary>
 
 - Section 168AAA: inserted, on 1 September 2020, by [section 120](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346336) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 168AAA(1)(b): replaced, on 1 April 2021, by [section 11(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448527) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 168AAA(1)(c): repealed, on 1 April 2021, by [section 11(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448527) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 168AAA(1)(j): amended, on 1 April 2021, by [section 11(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448527) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 168AAA(1)(k)(i): amended, on 1 April 2021, by [section 11(3)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448527) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 168AAA(3)(a)(ii): amended, on 1 April 2021, by [section 11(4)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448527) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -10630,6 +10733,12 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2023-01-01
+
+[Land Transport (Railway Track User Charges) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/278-land-transport-railway-track-user-charges-regulations-2021.md#LMS518937)
+
+This is a confirmable instrument and will be revoked at the close of 31 December 2022 unless earlier confirmed by an Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
@@ -10684,7 +10793,7 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 #### 168C Piloting fees
 
-(1) In any case where the Agency gives written permission under any regulations made under this Part for the use on any road of any motor vehicle that, or the load of which, exceeds any maximum dimension prescribed by the regulations, the Agency may, as a condition of that permission, require that—
+(1) In any case where the Agency or the Director gives written permission under any regulations made under this Part for the use on any road of any motor vehicle that, or the load of which, exceeds any maximum dimension prescribed by the regulations, the Agency or the Director may, as a condition of that permission, require that—
 
 - (a) the motor vehicle be used only under the supervision of 1 or more enforcement officers; and
 - (b) the person to whom the permission is given pay to the Commissioner any fee that the Commissioner fixes to cover the costs incurred by the Police in providing that supervision.
@@ -10696,6 +10805,192 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 <details><summary>Amendment history</summary>
 
 - Section 168C: inserted, on 10 May 2011, by [section 89](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231274) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 168C(1): amended, on 1 April 2021, by [section 121](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286802) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+### Director may grant exemptions from rules and regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481851"></a>
+
+#### 168D Director may grant exemptions
+
+(1) The Director may, if the Director thinks it appropriate,—
+
+- (a) exempt 1 or more named or specified persons, vehicles, vehicle components, rail vehicles, land transport-related services, or other things from 1 or more specified requirements in a regulation or rule made under this Part; or
+- (b) exempt any class of person, vehicle, vehicle component, rail vehicle, land transport-related service, or other thing from 1 or more specified requirements in a regulation or rule made under this Part.
+
+(2) The power under subsection (1)—
+
+- (a) must not be used to provide an exemption from a requirement of a rule if the relevant rule specifically provides that no exemptions from the requirement may be granted; and
+- (b) may be used to allow an exemption from the requirement of a regulation only if the regulations specify under [section 167(1)(mba)](#DLM435407) that this section and [section 168E](#LMS481855) apply to that requirement.
+
+(3) The Director must not grant an exemption unless satisfied that—
+
+- (a) the exemption is no broader than is reasonably necessary to address the matters that gave rise to the proposed exemption; and
+- (b) it is appropriate to grant the exemption considering—
+  - (i) the Agency’s objective in [section 94](../2003/118-land-transport-management-act-2003.md#DLM228045) of the Land Transport Management Act 2003; and
+  - (ii) the need to maintain or improve land transport safety; and
+  - (iii) whether the exemption supports the response to an emergency or other event; and
+  - (iv) any other matter that the Director considers appropriate in the circumstances.
+
+(4) This section does not limit or affect any other power of exemption conferred on any person under this Act or any other land transport Act.
+
+(5) The Director must notify the number and nature of exemptions granted under subsection (1)(a) in the *Gazette* at intervals not longer than 3 months.
+
+(6) A class exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* (and include the text of the exemption) |  |
+|  | • publish it on the Agency’s Internet site |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 168D: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481855"></a>
+
+#### 168E General provisions relating to exemptions
+
+(1) This section applies to exemptions under [section 168D](#LMS481851).
+
+(2) The Director may—
+
+- (a) grant an exemption on any terms and conditions that the Director thinks fit:
+- (b) amend or revoke an exemption:
+- (c) grant an exemption for an indefinite or limited period:
+- (d) replace an exemption either before or when it expires.
+
+(3) An exemption takes effect from the date specified in the exemption (which, for a class exemption, must not be a date earlier than the date on which the exemption is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)).
+
+(4) An exemption granted for a limited period expires (unless it is sooner replaced or revoked) on the date specified in the exemption.
+
+(5) If the term of an exemption is not specified in the exemption, it has effect for an indefinite period (or until it is replaced or revoked).
+
+(6) The breach of a term or condition of an exemption is a breach of the relevant provision in the regulation or rule to which the exemption relates (unless the terms of the exemption provide otherwise).
+
+<details><summary>Amendment history</summary>
+
+- Section 168E: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+### Transport instruments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481881"></a>
+
+#### 168F Regulations or rules may provide for transport instruments
+
+(1) A regulation or rule made under a land transport Act may provide for any matter that could be included in that regulation or rule to be dealt with in a transport instrument.
+
+(2) A regulation or rule providing under subsection (1) for a matter to be dealt with in a transport instrument may be made only if,—
+
+- (a) in the case of a regulation or rule to be made by the Governor-General, the Minister recommends it after being satisfied that the subject matter is appropriate to be in a transport instrument rather than in the regulation or rule itself; or
+- (b) in the case of a rule to be made by the Minister, the Minister is satisfied that the subject matter is appropriate to be in a transport instrument rather than in the rule itself; or
+- (c) in the case of a rule to be made by the Agency, the Agency is satisfied that the subject matter is appropriate to be in a transport instrument rather than in the rule itself.
+
+(3) A regulation or rule that provides for a transport instrument must specify who may make the instrument (the Agency, the Director, or the Secretary).
+
+(4) A regulation or rule that provides for a transport instrument may—
+
+- (a) provide for a particular transport instrument as amended or replaced from time to time:
+- (b) provide for any transport instrument that may be made for the purposes of that regulation or rule (even if the instrument has not been made at the time the regulation or rule is made):
+- (c) provide for any requirements in relation to the instrument or its creation.
+
+(5) A transport instrument provided for in a regulation or rule is part of that regulation or rule.
+
+(6) To avoid doubt,—
+
+- (a) a transport instrument has effect only to the extent that a regulation or rule made under a land transport Act refers to it; and
+- (b) a breach of a transport instrument is a breach of the regulation or rule that provides for the instrument.
+
+(7) If a regulation or rule provides for a transport instrument,—
+
+- (a) a transport instrument made under the regulation or rule is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulation or rule must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)(a)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 168F: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481883"></a>
+
+#### 168G Agency, Director, or Secretary may make transport instruments
+
+(1) For the purposes of [section 168F](#LMS481881), the Agency, the Director, or the Secretary may make a transport instrument.
+
+(2) The Agency must not delegate the power to make, amend, or revoke a transport instrument to any person other than the Director or the Secretary.
+
+(3) The Secretary or the Director (as the case may be) must not delegate the power to make, amend, or revoke a transport instrument to any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 168G: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481891"></a>
+
+#### 168H Procedures relating to transport instruments
+
+(1) The Agency, the Director, or the Secretary must not make, amend, or revoke a transport instrument unless satisfied that all persons and organisations that the Agency, the Director, or the Secretary thinks appropriate have been consulted, having regard to the subject matter of the proposed instrument, amendment, or revocation.
+
+(2) The Agency, the Director, or the Secretary (as the case may be) may amend a transport instrument without complying with subsection (1) if satisfied that the amendment is to correct an error, for example, a grammatical or spelling error, or an error in numbering or cross-referencing.
+
+<details><summary>Amendment history</summary>
+
+- Section 168H: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481893"></a>
+
+#### 168I Incorporation of material in transport instruments
+
+(1) [Section 165](#DLM435403) (which provides for the incorporation of material by reference) applies to transport instruments as if—
+
+- (a) transport instruments were rules; and
+- (b) references in that section to the person making the rule were references to the person making the transport instrument.
+
+(2) To avoid doubt, any material incorporated by reference in a transport instrument is to be treated for all purposes as part of the regulation or rule that provides for the instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 168I: inserted, on 1 April 2021, by [section 12](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290338) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -11126,19 +11421,19 @@ The functions of the Minister under this Act are—
 
 #### 198 Inspections and audits
 
-(1) The Agency may in writing require any person who holds a land transport document that authorises the provision of a service in the land transport system to undergo such inspections and audits as the Agency reasonably considers necessary in the interests of land transport safety (including inspections and audits of vehicles operated by such persons).
+(1) The Director may in writing require any person who holds a land transport document that authorises the provision of a service in the land transport system to undergo such inspections and audits as the Director reasonably considers necessary in the interests of land transport safety (including inspections and audits of vehicles operated by such persons).
 
-(2) The Agency may carry out such inspections and audits as the Agency reasonably considers necessary in the interests of land transport safety.
+(2) The Director may carry out such inspections and audits as the Director reasonably considers necessary in the interests of land transport safety.
 
-(3) For the purposes of any inspection or audit carried out in respect of any person under this section, the Agency may in writing require that person to provide such information as the Agency reasonably considers relevant to the inspection or audit.
+(3) For the purposes of any inspection or audit carried out in respect of any person under this section, the Director may in writing require that person to provide such information as the Director reasonably considers relevant to the inspection or audit.
 
 (4) A person to whom a requirement is made under this section must comply with that requirement.
 
 <details><summary>Amendment history</summary>
 
-- Section 198(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 198(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 198(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 198(1): amended, on 1 April 2021, by [section 122](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286803) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 198(2): amended, on 1 April 2021, by [section 122](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286803) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 198(3): amended, on 1 April 2021, by [section 122](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286803) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -11342,7 +11637,7 @@ In [sections 200B to 200O](#LMS411536), unless the context otherwise requires,�
 
 #### 200B Secondary legislation may require creation of land transport record
 
-(1) Secondary legislation made under a land transport Act may require that a land transport record be created for a decision or other thing made or done in accordance with that legislation.
+(1) Secondary legislation made under a land transport Act may require or authorise a land transport record to be created for a decision or other thing made or done in accordance with that secondary legislation.
 
 (2) Subsection (1) applies only if the decision or other thing falls within a category of decisions or other things specified in regulations made for the purpose of [section 168AAA(1)(a)](#LMS411493) of this Act.
 
@@ -11351,6 +11646,7 @@ In [sections 200B to 200O](#LMS411536), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Section 200B: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200B(1): amended, on 1 April 2021, by [section 13](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448528) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -11358,35 +11654,25 @@ In [sections 200B to 200O](#LMS411536), unless the context otherwise requires,�
 
 #### 200C Land transport records must be created for certain bylaws
 
-(1) A land transport record must be created for a bylaw.
-
-(2) Subsection (1) applies only if—
-
-- (a) regulations made for the purpose of [section 168AAA(1)(b)](#LMS411493) require that a record be created; and
-- (b) the bylaw falls within a category of decisions or other things specified in regulations made for the purpose of [section 168AAA(1)(a)](#LMS411493).
-
 <details><summary>Amendment history</summary>
 
-- Section 200C: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200C: repealed, on 1 April 2021, by [section 14](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460784) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS411538"></a>
 
 #### 200D Land transport records may be created for certain bylaws
 
-(1) A land transport record may be created for a bylaw.
-
-(2) Subsection (1) applies only if—
-
-- (a) regulations made for the purpose of [section 168AAA(1)(c)](#LMS411493) provide for a record to be created; and
-- (b) the bylaw falls within a category of decisions or other things specified in regulations made for the purpose of [section 168AAA(1)(a)](#LMS411493).
-
 <details><summary>Amendment history</summary>
 
-- Section 200D: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200D: repealed, on 1 April 2021, by [section 14](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460784) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS411539"></a>
 
@@ -11411,7 +11697,7 @@ In [sections 200B to 200O](#LMS411536), unless the context otherwise requires,�
 
 The purpose of the register is—
 
-- (a) to create legally enforceable obligations (as set out in [section 200H(2)](#LMS411542)); and
+- (a) to provide conclusive evidence of a land transport record; and
 - (b) to provide a public record of land transport records; and
 - (c) to enable any person to access, or get copies of, land transport records; and
 - (d) to assist or enable any person to perform or exercise the person’s functions, powers, or duties under this Act or any other land transport Act (for example, to commence proceedings against a person for exceeding a speed limit).
@@ -11419,6 +11705,7 @@ The purpose of the register is—
 <details><summary>Amendment history</summary>
 
 - Section 200F: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200F(a): replaced, on 1 April 2021, by [section 15](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460785) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -11426,33 +11713,27 @@ The purpose of the register is—
 
 #### 200G When Registrar must create land transport record
 
-(1) This section applies if a land transport record—
-
-- (a) is required to be created for a decision or other thing in accordance with [section 200B](#LMS411536) or [200C](#LMS411537); or
-- (b) is authorised to be created for a decision or other thing in accordance with [section 200D](#LMS411538).
-
-(2) The Registrar must create a land transport record for the decision or other thing if—
-
-- (a) any relevant criteria specified by the regulations are satisfied; and
-- (b) the Registrar has received the necessary information submitted under [section 200L](#LMS411546).
-
 <details><summary>Amendment history</summary>
 
-- Section 200G: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200G: repealed, on 1 April 2021, by [section 16](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460786) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="LMS411542"></a>
 
-#### 200H Effect of land transport record
+#### 200H Date of effect of land transport record
 
 (1) A land transport record has effect only on and from the day after it is created, unless any later date is specified in the record, in which case it has effect on and from that later date.
 
-(2) A land transport record is the source of any legally enforceable obligation (not the decision or other thing for which the land transport record has been created).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 200H: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200H heading: amended, on 1 April 2021, by [section 17(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460787) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 200H(2): repealed, on 1 April 2021, by [section 17(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460787) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -11551,7 +11832,7 @@ Once a land transport record is created, the Registrar must notify the person th
 
 #### 200N Registrar may notify record or changes to register
 
-(1) The Registrar must inform the persons or class of persons prescribed in the regulations if the Registrar amends or revokes a land transport record.
+(1) The Registrar must inform the persons or class of persons prescribed in the regulations if the Registrar creates, amends, or revokes a land transport record.
 
 (2) The Registrar may also give notice of the following matters to any person or class of persons or to the public generally:
 
@@ -11563,20 +11844,30 @@ Once a land transport record is created, the Registrar must notify the person th
 <details><summary>Amendment history</summary>
 
 - Section 200N: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200N(1): amended, on 1 April 2021, by [section 18](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS468301) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
 <a id="LMS411549"></a>
 
-#### 200O Certified copy of information on register
+#### 200O Evidentiary effect of information on register
 
-(1) The Registrar must provide a copy, or a certified copy, of any information on the register to any person who applies for it and pays the prescribed fee or charge (if any).
+(1) Subsection (2) applies to a document that—
 
-(2) A certified copy of information on the register purporting to be signed by the Registrar is conclusive evidence for all purposes that the information in the certified copy is entered in the register.
+- (a) appears to be or to represent an image of a land transport record; and
+- (b) does not appear to have been altered in any way.
+
+(2) Unless there is proof to the contrary, the document is conclusive evidence of the contents of the land transport record.
+
+(3) The Registrar must provide a copy, or a certified copy, of any information on the register to any person who applies for it and pays the prescribed fee or charge (if any).
+
+(4) A certified copy of information on the register purporting to be signed by the Registrar is conclusive evidence for all purposes that the information in the certified copy is entered in the register.
+
+(5) The copies referred to in subsections (3) and (4) may be provided in electronic form if the Registrar so determines.
 
 <details><summary>Amendment history</summary>
 
-- Section 200O: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 200O: replaced, on 1 April 2021, by [section 19](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS460789) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -11664,9 +11955,9 @@ Once a land transport record is created, the Registrar must notify the person th
 
 <a id="DLM435635"></a>
 
-#### 207 Delegation of Minister's functions or powers to Agency
+#### 207 Delegation of Minister's functions or powers to Agency or Director
 
-(1) The Minister may from time to time, either generally or particularly, delegate to the Agency all or any of the Minister's functions and powers under this Act or under any other enactment affecting land transport.
+(1) The Minister may from time to time, either generally or particularly, delegate to the Agency or Director all or any of the Minister's functions and powers under this Act or under any other enactment affecting land transport.
 
 (2) A delegation under this section must be in writing.
 
@@ -11677,9 +11968,9 @@ Once a land transport record is created, the Registrar must notify the person th
 - (a) is subject to [section 160(8)](#DLM435194) and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 - (b) does not limit a power of delegation conferred on the Minister by any other Act.
 
-(5) Subject to any general or special directions given or conditions imposed by the Minister, the Agency may exercise any functions or powers so delegated to the Agency in the same manner and with the same effect as if they had been conferred on the Agency directly by this section and not by delegation.
+(5) Subject to any general or special directions given or conditions imposed by the Minister, the Agency or Director may exercise any functions or powers so delegated to the Agency or Director in the same manner and with the same effect as if they had been conferred on the Agency or Director directly by this section and not by delegation.
 
-(6) If the Agency purports to act under a delegation made under this section, the Agency is, in the absence of proof to the contrary, to be presumed to be acting in accordance with the terms of the delegation.
+(6) If the Agency or Director purports to act under a delegation made under this section, the Agency or Director is, in the absence of proof to the contrary, to be presumed to be acting in accordance with the terms of the delegation.
 
 (7) A delegation under this section does not affect or prevent the performance or exercise of any function or power by the Minister, nor does the delegation affect the responsibility of the appropriate Minister for the actions of a person acting under the delegation.
 
@@ -11687,9 +11978,13 @@ Once a land transport record is created, the Registrar must notify the person th
 
 <details><summary>Amendment history</summary>
 
+- Section 207 heading: amended, on 1 April 2021, by [section 124(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286825) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 207 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 207(1): amended, on 1 April 2021, by [section 124(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286825) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 207(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 207(5): amended, on 1 April 2021, by [section 124(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286825) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 207(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 207(6): amended, on 1 April 2021, by [section 124(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286825) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 207(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -12105,7 +12400,13 @@ All rules made under Part 2 of the Land Transport Act 1993 and in force immediat
 
 (1) All certificates, permits, licences, warrants of fitness, exemptions, notices, and other documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (other than those documents to which any other provision of this Part applies) and in force immediately before the commencement of this section have effect for the purposes of this Act as if issued under this Act.
 
-(2) Exemptions granted under section 13 of the Land Transport Act 1993 have effect as if granted under [section 166](#DLM435404).
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 222(2): repealed, on 1 April 2021, by [section 20](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290339) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM435667"></a>
 
@@ -12309,7 +12610,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 **enforcement authority**, in relation to an infringement offence under this Part, means—
 
 - (a) the New Zealand Police:
-- (b) the Agency, if an infringement notice is issued by an employee of the Agency or by a person acting on behalf of the Agency:
+- (b) the Agency or the Director, if an infringement notice is issued by an employee of the Agency or by a person acting on behalf of the Agency or the Director:
 - (c) a local authority, if an infringement notice is issued by an employee of the local authority or by a person acting on behalf of the local authority:
 - (d) the Registrar
 
@@ -12359,6 +12660,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 
 - Section 233: added, on 29 June 2009, by [section 32(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 233(1) **accident insurance levy**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 233(1) **enforcement authority** paragraph (b): replaced, on 1 April 2021, by [section 126](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286829) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 233(1) **moped**: repealed, on 10 May 2011, by [section 96(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) **motor vehicle (synthetic greenhouse gas) levy**: inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) **motorcycle**: repealed, on 10 May 2011, by [section 96(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -13406,11 +13708,12 @@ An enforcement authority may, in relation to infringement offences against regul
 
 #### 271 Appointment of Registrar
 
-Nothing in this Part prevents the Minister from appointing the Agency to be the Registrar of Motor Vehicles if the Minister thinks it appropriate to do so.
+Nothing in this Part prevents the Minister from appointing the Agency or the Director to be the Registrar of Motor Vehicles if the Minister thinks it appropriate to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 271: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 271: amended, on 1 April 2021, by [section 127](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286830) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -13710,6 +14013,198 @@ Taxi stands, shuttle stands, and transit lanes that may be used by any type of s
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 10: inserted, on 1 October 2017, by [section 109(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS479193"></a>
+
+## Part 2 Provisions relating to Land Transport (NZTA) Legislation Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS479195"></a>
+
+#### 11 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Land Transport (NZTA) Legislation Amendment Act 2020](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286645)
+
+**Director function** means any function, duty, or power of the Agency under this Act (or any secondary legislation made under this Act) that becomes a function, duty, or power of the Director—
+
+- (a) on and from the transfer date; and
+- (b) by operation of the amendment Act
+
+**transfer date** means the date determined under [section 2(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350520) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS479198"></a>
+
+#### 12 Matters, documents, decisions, etc, not affected by transfer of Director functions
+
+(1) If the Agency commences a matter or process relating to a Director function, but does not complete it before the transfer date, the Director must complete the matter or process after the transfer date in place of the Agency.
+
+(2) Any land transport document, notice, or similar document given by the Agency is deemed to be a document given by the Director if—
+
+- (a) it relates to a Director function; and
+- (b) it is in force immediately before the transfer date.
+
+(3) The transfer of a Director function to the Director does not, of itself, affect—
+
+- (a) any decision made, or anything done or omitted to be done, by the Agency in relation to the Director function before the transfer date; or
+- (b) any other matter or thing arising out of the Agency performing the Director function before the transfer date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS479201"></a>
+
+#### 13 Personal information
+
+If the Agency collected personal information when performing a Director function before the transfer date, the Director’s use of the information on and from the transfer date is not an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 13: amended, on 1 April 2021, by [section 21(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS479203"></a>
+
+#### 14 References to Agency in documents
+
+On and from the transfer date, a reference to the Agency in a land transport document, notice, or similar document written or prepared by or on behalf of the Agency must be read as a reference to the Director if—
+
+- (a) the reference relates to a Director function; and
+- (b) the document was written or prepared before the transfer date; and
+- (c) such a reading is consistent with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS481939"></a>
+
+## Part 3 Provisions relating to Regulatory Systems (Transport) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481943"></a>
+
+### Subpart 1 Pre-existing exemptions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 subpart 1: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481946"></a>
+
+#### 15 Interpretation
+
+In this subpart, **amendment Act** means the [Regulatory Systems (Transport) Amendment Act 2021](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290305).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481948"></a>
+
+#### 16 Pre-existing exemptions from requirements in rules made under Part 11
+
+Any exemption granted under [section 166](#DLM435404) or [166A](#DLM7417411) before [section 9](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290328) of the amendment Act comes into force continues to have effect as if that section had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481950"></a>
+
+### Subpart 2 Provisions relating to Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 subpart 2: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481952"></a>
+
+#### 17 Application of subpart
+
+This subpart applies until the main commencement date (as defined in [clause 2](../2019/58-legislation-act-2019.md#DLM7298528) of Schedule 1 of the Legislation Act 2019).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481953"></a>
+
+#### 18 Exemptions granted under section 168D
+
+**Class exemptions**
+
+(1) A class exemption is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(2) As soon as practicable after granting a class exemption, the Director must—
+
+- (a) notify the exemption in the *Gazette* (and include the text of the exemption); and
+- (b) publish the exemption on the Agency’s Internet site.
+
+(3) The reference in [section 168E(3)](#LMS481855) to the date on which the exemption is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) is to be read as a reference to the date on which the exemption is notified under subclause (2)(a).
+
+**Other exemptions**
+
+(4) An exemption granted under [section 168D(1)(a)](#LMS481851) is not a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS481955"></a>
+
+#### 19 Transport instruments
+
+(1) A transport instrument is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(2) The Agency, the Director, or the Secretary (as the case may be) must, as soon as practicable after making, amending, or revoking a transport instrument,—
+
+- (a) notify the instrument, amendment, or revocation in the *Gazette* (but need not incorporate the text of the instrument, amendment, or revocation); and
+- (b) ensure that a copy of the instrument, amendment, or revocation is—
+  - (i) published on the Agency’s Internet site; and
+  - (ii) available for purchase in hard copy at a reasonable charge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -14099,6 +14594,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 1](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290341)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 2](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286831)
 
