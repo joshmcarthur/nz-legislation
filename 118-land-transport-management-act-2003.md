@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 12 November 2003
 
@@ -146,6 +146,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **Crown Bank Account** has the same meaning as in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
+**Director** means the Director of Land Transport appointed under [section 104A](#LMS475458)
+
 **district** means—
 
 - (a) the district of a territorial authority:
@@ -192,6 +194,11 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 **land transport Act** has the meaning given in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **land transport disbursement account** means an account kept under [section 24](#DLM227196)
+
+**land transport document** means—
+
+- (a) a land transport document within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; and
+- (b) a rail document within the meaning of [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
 **land transport options and alternatives** includes land transport demand management options and alternatives
 
@@ -352,11 +359,6 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (c) for the purposes of regional land transport plans, the national land transport programme, and any expenditures approved under [section 20](#DLM227180) by the Agency, a proposed State highway; and
 - (d) land that becomes a State highway under [section 88(2)](../1989/75-transit-new-zealand-act-1989.md#DLM175464) of the Government Roading Powers Act 1989
 
-**statutorily independent function** means,—
-
-- (a) in the case of the Agency, a function specified in [section 95(2)](#DLM228046):
-- (b) a matter in respect of which this Act provides must be carried out independently
-
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **toll** means a toll that is payable under [Part 2](#DLM227127), and includes different levels of tolls if more than 1 level is set in respect of the same road
@@ -423,6 +425,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **concession agreement**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **concession road**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **concessionaire**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **Director**: inserted, on 1 April 2021, by [section 4(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286664) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) **entity**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **event**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **excise duty**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -439,6 +442,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **KiwiRail**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **land transport**: substituted, on 1 December 2004, by [section 3(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **land transport Act**: inserted, on 1 September 2020, by [section 4(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286664) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 5(1) **land transport document**: inserted, on 1 April 2021, by [section 4(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286664) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) **land transport programme**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **large passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **listed company**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -496,10 +500,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(12)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(13)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **State highway** paragraph (d): inserted, on 13 June 2013, by [section 6(14)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 August 2008, by [section 6(9)(a)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 August 2008, by [section 6(9)(b)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) **statutorily independent function** paragraph (b): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) **statutorily independent function**: repealed, on 1 April 2021, by [section 4(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286664) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) **taxi service**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) **toll payment point**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **traffic management**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -618,6 +619,26 @@ This Act binds the Crown.
 
 </details>
 
+<a id="LMS480724"></a>
+
+#### 7C Act is land transport Act
+
+(1) This Act is a land transport Act under [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+(2) This has the effect that—
+
+- (a) transport instruments may be made for the purposes of this Act under [section 168G](../1998/110-land-transport-act-1998.md#LMS481883) of that Act; and
+- (b) enforceable undertakings may be given for the purposes of this Act in accordance with [section 112A](../1998/110-land-transport-act-1998.md#LMS411520) of that Act; and
+- (c) a land transport record may be required to be created for the purposes of this Act in accordance with [section 200B](../1998/110-land-transport-act-1998.md#LMS411536) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a land transport Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: inserted, on 1 April 2021, by [section 57(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
 <a id="DLM227127"></a>
 
 ## Part 2 Planning and funding of land transport system
@@ -656,12 +677,14 @@ This Act binds the Crown.
 
 #### 9 The Crown’s authority to incur certain land transport expenses and capital expenditure
 
-(1) In accordance with any regulations made under [section 109(b)(i)](#DLM228063), the Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed by the responsible Minister and the Minister of Finance that is not more than the excise duty and excise-equivalent duty estimated to have been paid by users of pleasure craft (within the meaning of [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994) in that financial year, for the following activities and services:
+(1) In accordance with any regulations made under [section 109(b)(i)](#DLM228063), the Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed by the responsible Minister and the Minister of Finance that is not more than the excise duty and excise-equivalent duty estimated to have been paid by users of pleasure craft (within the meaning of [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994) and users of aircraft in recreational aviation in that financial year, for the following activities and services:
 
 - (a) search and rescue activities, whether in relation to pleasure craft or otherwise; and
 - (b) recreational boating safety and safety awareness; and
 - (c) maritime safety services that benefit the users of pleasure craft; and
-- (d) administration by the Secretary in relation to the activities and services described in paragraphs (a) to (c).
+- (ca) recreational aviation safety and safety awareness activities and services; and
+- (cb) aviation safety services that benefit recreational aviation; and
+- (d) administration by the Secretary in relation to the activities and services described in paragraphs (a) to (cb).
 
 (1A) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed between the Minister of Transport and the Minister of Finance to fund the Agency’s regulatory functions and the Ministry’s associated monitoring functions.
 
@@ -712,9 +735,23 @@ where—
 
 *c* is the calculated amount.
 
+(6) To avoid doubt, the Agency’s regulatory functions referred to in subsection (1A) include—
+
+- (a) any function of the Director under this Act or any other Act; and
+- (b) any regulatory function of the Agency under this Act or any other Act (including the functions referred to in [section 95(1)(b) to (g)](#DLM228046)); and
+- (c) any function of the Agency that relates to—
+  - (i) a function of the Director referred to in paragraph (a); or
+  - (ii) a function of the Agency referred to in paragraph (b).
+
+(7) In subsection (1), **recreational aviation** means the use of aircraft for private sport and recreation operations, including flight training.
+
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 1 August 2008, by [section 12](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313390) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1): amended, on 1 April 2021, by [section 57(3)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 9(1)(ca): inserted, on 1 April 2021, by [section 57(4)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 9(1)(cb): inserted, on 1 April 2021, by [section 57(4)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 9(1)(d): amended, on 1 April 2021, by [section 57(5)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 9(1A): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(1B): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(1C): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -724,6 +761,8 @@ where—
 - Section 9(2)(c): inserted, on 1 July 2020, by [section 7(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 9(3): amended, on 1 September 2020, by [section 5(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(5) formula, item b: amended, on 1 September 2020, by [section 5(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(6): inserted, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(7): inserted, on 1 April 2021, by [section 57(6)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -3288,12 +3327,25 @@ The Agency’s functions under this subpart include—
   - (ii) a registry of users of fuel for an exempt use and the locations where any fuel supplied to them will be used exclusively for an exempt use; and
 - (c) administering the provision of RFT rebates; and
 - (d) transferring the net revenue from an RFT scheme to the appropriate regional council; and
-- (e) monitoring the revenues and costs of RFT schemes, and fuel prices and volumes related to the schemes; and
-- (f) prosecuting offences under [section 65ZI](#LMS56400).
+- (e) monitoring the revenues and costs of RFT schemes, and fuel prices and volumes related to the schemes.
+- (f) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 65N: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65N(f): repealed, on 1 April 2021, by [section 7](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344113) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS474458"></a>
+
+#### 65NA Functions of Director under this subpart
+
+The Director’s functions under this subpart include prosecuting offences under [section 65ZI](#LMS56400).
+
+<details><summary>Amendment history</summary>
+
+- Section 65NA: inserted, on 1 April 2021, by [section 8](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346864) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3558,8 +3610,8 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 
 (2) If an RF taxpayer has failed to file a return in accordance with [section 65V](#LMS56373) for any month in respect of which regional fuel tax is payable,—
 
-- (a) a filing penalty of up to 10%, as determined by the Agency, of the regional fuel tax for that month is payable by the RF taxpayer and must be paid together with the regional fuel tax for that month; and
-- (b) the Agency must determine what the amount, if any, of the filing penalty will be, taking into account the following principles:
+- (a) a filing penalty of up to 10%, as determined by the Director, of the regional fuel tax for that month is payable by the RF taxpayer and must be paid together with the regional fuel tax for that month; and
+- (b) the Director must determine what the amount, if any, of the filing penalty will be, taking into account the following principles:
   - (i) a higher amount of penalty is more likely to be appropriate in any case of a repeated failure to file a return:
   - (ii) a lesser amount of penalty is more likely to be appropriate in any case where the RF taxpayer neither knew nor ought to have known that they had an obligation to file a return:
   - (iii) a lesser amount of penalty is more likely to be appropriate in any case where the failure to file a return is promptly remedied.
@@ -3573,6 +3625,8 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 <details><summary>Amendment history</summary>
 
 - Section 65W: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65W(2)(a): amended, on 1 April 2021, by [section 9](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344118) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65W(2)(b): amended, on 1 April 2021, by [section 9](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344118) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3602,7 +3656,7 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 
 (4) If an amount of regional fuel tax that is required to be paid under subsection (1)(a) or (b) remains unpaid on the day that is 1 month after the date by which it is required to be paid, a late-payment penalty of 2% of the unpaid amount is payable by the RF taxpayer and must be paid together with the regional fuel tax, and the same applies for each following month until the regional fuel tax is fully paid.
 
-(5) Despite [section 65W(2)](#LMS56375) and subsections (2), (3), and (4), the Agency may, at any time, reduce or waive any filing penalty, late-payment penalty, or under-reporting penalty referred to in those provisions if it considers that it is just to do so, but may not reduce or waive them so as to result in total penalties of less than 1% per month on any unpaid amount of regional fuel tax.
+(5) Despite [section 65W(2)](#LMS56375) and subsections (2), (3), and (4), the Director may, at any time, reduce or waive any filing penalty, late-payment penalty, or under-reporting penalty referred to in those provisions if the Director considers that it is just to do so, but may not reduce or waive them so as to result in total penalties of less than 1% per month on any unpaid amount of regional fuel tax.
 
 (6) The Agency must repay or credit to an RF taxpayer any overpayment by the taxpayer of regional fuel tax.
 
@@ -3611,6 +3665,8 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 <details><summary>Amendment history</summary>
 
 - Section 65X: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65X(5): amended, on 1 April 2021, by [section 10(a)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344119) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65X(5): amended, on 1 April 2021, by [section 10(b)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344119) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3870,15 +3926,17 @@ where—
 
 <a id="LMS56396"></a>
 
-#### 65ZF Agency and Auditor-General may require information
+#### 65ZF Agency, Director, and Auditor-General may require information
 
-(1) The Agency may require any person or regional council to provide to it information that it reasonably believes is relevant to the administration or enforcement of an RFT scheme.
+(1) The Agency or the Director may require any person or regional council to provide to the Agency or the Director (as the case may be) information that the Agency or Director reasonably believes is relevant to the administration or enforcement of an RFT scheme.
 
 (2) For the purposes of this subpart, the Auditor-General has the same powers in respect of the records relevant to the administration of an RFT scheme, including the determination of regional fuel tax payable under the scheme, as the Auditor-General has under [Part 4](../2001/10-public-audit-act-2001.md#DLM88908) of the Public Audit Act 2001.
 
 <details><summary>Amendment history</summary>
 
 - Section 65ZF: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZF heading: amended, on 1 April 2021, by [section 11(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344120) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZF(1): replaced, on 1 April 2021, by [section 11(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344120) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3886,23 +3944,28 @@ where—
 
 #### 65ZG Inspection of records or other information
 
-(1) For the purpose of issuing an assessment under [section 65W](#LMS56375), or otherwise ascertaining whether the provisions of this Act have been, or are being, complied with by any person to whom this Act applies, the Agency may require that person to produce for inspection any records or other information in that person’s possession or control that are relevant to the regional fuel tax payable by the RF taxpayer.
+(1) For the purpose of issuing an assessment under [section 65W](#LMS56375), or otherwise ascertaining whether the provisions of this Act have been, or are being, complied with by any person to whom this Act applies, the Agency or the Director may require that person to produce for inspection any records or other information in that person’s possession or control that are relevant to the regional fuel tax payable by the RF taxpayer.
 
-(2) The Agency may, in relation to any records or other information produced under subsection (1),—
+(2) The Agency or the Director may, in relation to any records or other information produced under subsection (1),—
 
 - (a) take extracts from the records or other information:
 - (b) make copies of the records or other information at the place of inspection:
-- (c) remove the records or other information if the Agency is satisfied that it is impracticable to copy the records or other information at the place of inspection.
+- (c) remove the records or other information if the Agency or the Director is satisfied that it is impracticable to copy the records or other information at the place of inspection.
 
-(3) If the Agency removes any records or other information under subsection (2)(c), the Agency must—
+(3) If the Agency or the Director removes any records or other information under subsection (2)(c), the Agency or the Director must—
 
 - (a) issue a receipt for the records or other information to the person from whom the records or other information was taken; and
 - (b) return the records or other information as soon as practicable; and
-- (c) for as long as the records or other information is held by the Agency, allow the person from whom the records or other information was taken, at any reasonable time, to inspect, and obtain copies of, the records or other information at the premises where the records or other information is held.
+- (c) for as long as the records or other information is held by the Agency or the Director, allow the person from whom the records or other information was taken, at any reasonable time, to inspect, and obtain copies of, the records or other information at the premises where the records or other information is held.
 
 <details><summary>Amendment history</summary>
 
 - Section 65ZG: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZG(1): amended, on 1 April 2021, by [section 12(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZG(2): amended, on 1 April 2021, by [section 12(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZG(2)(c): amended, on 1 April 2021, by [section 12(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZG(3): amended, on 1 April 2021, by [section 12(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZG(3)(c): amended, on 1 April 2021, by [section 12(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -3938,8 +4001,8 @@ where—
 (1) A person commits an offence if the person knowingly or recklessly—
 
 - (a) refuses or fails to file a monthly return in accordance with [section 65V](#LMS56373); or
-- (b) refuses or fails to provide information relevant to the administration or enforcement of regional fuel tax that has been reasonably requested by the Agency; or
-- (c) in relation to the administration or enforcement of an RFT scheme, provides to the Agency any information that is false or misleading; or
+- (b) refuses or fails to provide information relevant to the administration or enforcement of regional fuel tax that has been reasonably requested by the Agency or the Director; or
+- (c) in relation to the administration or enforcement of an RFT scheme, provides to the Agency or the Director any information that is false or misleading; or
 - (d) produces false records or information under [section 65ZG](#LMS56397); or
 - (e) refuses or fails to pay any regional fuel tax in accordance with [section 65X](#LMS56377); or
 - (f) evades the payment of any regional fuel tax payable by the person under this subpart; or
@@ -3956,6 +4019,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 65ZI: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZI(1)(b): amended, on 1 April 2021, by [section 13](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344391) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZI(1)(c): amended, on 1 April 2021, by [section 13](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344391) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5032,48 +5097,60 @@ The objective of the Agency is to undertake its functions in a way that contribu
 
 #### 95 Functions of Agency
 
-(1) The Agency has the following functions:
+(1) The functions of the Agency are as follows:
 
 - (a) to contribute to an effective, efficient, and safe land transport system in the public interest:
-- (b) to investigate and review accidents and incidents involving transport on land in its capacity as the responsible safety authority, subject to any limitations set out in the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710):
-- (c) to manage the State highway system, including planning, funding, design, supervision, construction, and maintenance and operations, in accordance with this Act and the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368):
-- (d) to deliver or manage the delivery of its other activities, including (but not limited to) those relating to research, education, and training:
-- (e) to manage funding of the land transport system, including (but not limited to)—
-  - (i) administration of land transport revenue; and
-  - (ii) auditing the performance of approved organisations in relation to activities approved by the Agency and the operation of the land transport disbursement accounts of approved organisations:
-- (f) to manage regulatory requirements for transport on land, including (but not limited to) maintaining and preserving records and documents concerning activities within the land transport system, and maintaining registers:
-- (g) to assist, advise, and co-operate with approved organisations:
-- (ga) to assist, advise, and co-operate with KiwiRail in relation to KiwiRail’s role in preparing each rail network investment programme:
-- (gb) to monitor and report to the Minister on the matters set out in [section 102A](#LMS374470):
-- (h) to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Agency are satisfied that the performance of the Agency’s functions and duties will not be compromised:
-- (i) to provide the Minister with any advice relating to the Agency’s functions that the Minister may request:
-- (ia) to issue guidelines for, and monitor the development of, regional public transport plans:
-- (j) to carry out any other functions relating to land transport that the Minister directs in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004:
-- (k) to carry out those functions conferred on the Agency by other provisions in this Act or under any other Act.
+
+**Regulatory functions**
+
+- (b) to contribute to establishing, implementing, operating, delivering, monitoring, and enforcing the regulation of the land transport system:
+- (c) to publish its regulatory strategy in accordance with [section 96A](#LMS475363):
+- (d) to appoint and oversee the performance of the Director, including by ensuring that the Director performs efficiently and effectively:
+- (e) to issue warnings, reports, and guidance, and to comment about any regulatory matter relating to the land transport system and its participants or any other persons engaged with it:
+- (f) to manage and oversee regulatory requirements for land transport, including maintaining and preserving records and documents concerning activities within the land transport system and providing and maintaining registers:
+- (g) to investigate and review accidents and incidents involving transport on land in its capacity as the responsible safety authority (subject to any limitations set out in the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710)):
+
+**Infrastructure, planning, and investment management functions**
+
+- (h) to manage the State highway system (including its planning, funding, design, supervision, construction, maintenance, and operation) in accordance with this Act and the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368):
+- (i) to oversee the planning, operation, implementation, and delivery of public transport (including issuing guidelines for regional public transport plans):
+- (j) to manage funding of the land transport system, including—
+  - (i) administering land transport revenue; and
+  - (ii) auditing the performance of approved organisations in relation to activities approved by the Agency; and
+  - (iii) auditing the operation of the land transport disbursement accounts of those organisations:
+- (k) to assist, advise, and co-operate with approved organisations:
+- (l) to assist, advise, and co-operate with KiwiRail in relation to KiwiRail’s role in preparing each rail network investment programme:
+- (m) to monitor and report to the Minister on the matters set out in [section 102A](#LMS374470):
+
+**General functions**
+
+- (n) to deliver, or manage the delivery of, activities relating to research, education, and training in relation to the land transport system:
+- (o) to deliver, or manage the delivery of, activities for ticketing systems and payments in relation to the land transport system (and for this purpose, the statutory exemption in [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986 applies to any activities delivered or managed in accordance with this provision):
+- (p) to issue reports and guidance and to comment about any matter relating to the land transport system and its participants or any other persons engaged with it:
+- (q) to advise, assist, or co-operate with any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Agency are satisfied that the performance of the Agency’s functions and duties will not be compromised:
+- (r) to advise, assist, or co-operate with other specified agencies and overseas agencies (including under [section 109B](#LMS411074)):
+- (s) to provide the Minister with any advice relating to the Agency’s functions that the Minister requests:
+- (t) to carry out any other functions relating to land transport that the Minister directs in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004:
+- (u) to carry out the Agency’s functions, powers, and duties under other provisions of this Act or any other Act.
+
+**Statutorily independent functions**
 
 (2) The Agency’s statutorily independent functions are to—
 
-- (a) issue, endorse, alter, replace, renew, suspend, or revoke any land transport document or other authorisation under any enactment; and
-- (b) grant exemptions under any enactment; and
-- (c) enforce the provisions of any enactment conferring functions or duties on the Agency; and
-- (d) determine whether particular activities should be included in a national land transport programme; and
-- (e) approve activities or combinations of activities under [section 20](#DLM227180); and
-- (f) approve procurement procedures.
+- (a) determine whether particular activities should be included in a national land transport programme:
+- (b) approve activities or combinations of activities under [section 20](#DLM227180):
+- (c) approve procurement procedures under [section 25](#DLM227500).
 
-(3) In this section, **land transport document** includes—
+(3) When performing a statutorily independent function,—
 
-- (a) a land transport document as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; and
-- (b) a rail document as defined in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005.
+- (a) the Agency must act independently; and
+- (b) the Minister may not give directions to the Agency in relation to performing that function.
+
+(4) For the purposes of subsection (1)(r), **overseas agency** and **specified agency** have the meanings given in [section 109B](#LMS411074).
 
 <details><summary>Amendment history</summary>
 
-- Section 95: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 95(1)(a): replaced, on 13 June 2013, by [section 61(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 95(1)(d): replaced, on 13 June 2013, by [section 61(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 95(1)(e)(i): amended, on 13 June 2013, by [section 61(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 95(1)(ga): inserted, on 1 July 2020, by [section 12](../2020/33-land-transport-rail-legislation-act-2020.md#LMS353164) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 95(1)(gb): inserted, on 1 July 2020, by [section 12](../2020/33-land-transport-rail-legislation-act-2020.md#LMS353164) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 95(1)(ia): inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 95: replaced, on 1 April 2021, by [section 15](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286669) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5106,6 +5183,71 @@ The objective of the Agency is to undertake its functions in a way that contribu
 
 </details>
 
+<a id="LMS475363"></a>
+
+#### 96A Agency must adopt and publish regulatory strategy
+
+(1) The Agency must adopt a regulatory strategy that sets out how the Agency and the Director will perform their regulatory functions—
+
+- (a) under the land transport Acts; and
+- (b) under any other Acts that confer significant regulatory functions upon the Agency or the Director.
+
+(2) The strategy must include the following matters:
+
+- (a) key areas of focus, including the key risks being targeted within those areas; and
+- (b) the regulatory approach to be adopted, including in relation to monitoring, enforcement, and compliance; and
+- (c) how performance will be assessed; and
+- (d) methods for managing any potential conflict between the Agency’s regulatory functions and its other functions, powers, and duties; and
+- (e) a summary of how the strategy will be updated and reviewed.
+
+(3) The Agency must make a copy of the strategy publicly available in accordance with [section 108](#DLM228062).
+
+<details><summary>Amendment history</summary>
+
+- Section 96A: inserted, on 1 April 2021, by [section 16](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286672) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475879"></a>
+
+#### 96B Interests of persons in relation to committees that Agency required to establish under rules
+
+(1) In this section, **committee** means a committee that the Agency is required to establish by an ordinary rule to which [section 159A](../1998/110-land-transport-act-1998.md#LMS411485) of the Land Transport Act 1998 applies.
+
+(2) A person must not be appointed as a member of a committee unless, before appointment, they disclose, to the relevant person referred to in [section 159A(2)(c)](../1998/110-land-transport-act-1998.md#LMS411485) of the Land Transport Act 1998, the details of any interest they might have if they were a member of the committee.
+
+(3) Whether a person has an interest must be determined under [section 62](../2004/115-crown-entities-act-2004.md#DLM329995) of the Crown Entities Act 2004, and that section applies—
+
+- (a) as if the committee were a statutory entity; and
+- (b) with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 96B: inserted, on 1 April 2021, by [section 16](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286672) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475430"></a>
+
+#### 96C Delegation restrictions and other matters relating to committees that Agency required to establish under rules
+
+The following matters apply to a committee that the Agency is required to establish by an ordinary rule to which [section 159A](../1998/110-land-transport-act-1998.md#LMS411485) of the Land Transport Act 1998 applies:
+
+- (a) the Agency may delegate any of its functions or powers (except its general power of delegation), either generally or specifically, to the committee, but only if—
+  - (i) the function or power relates to the purpose for which the committee was established; and
+  - (ii) the delegation is within the scope specified in the rule of matters that can be delegated:
+- (b) the members of the committee may regulate their own procedure except as otherwise provided in the rule:
+- (c) the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies (or does not apply) to the committee as follows:
+  - (i) [sections 74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) apply, with any necessary modifications, to delegations made in accordance with paragraph (a); and
+  - (ii) [clause 14 of Schedule 5](../2004/115-crown-entities-act-2004.md#DLM331147) does not apply; and
+  - (iii) [clause 15 of Schedule 5](../2004/115-crown-entities-act-2004.md#DLM331148) applies to the members of the committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 96C: inserted, on 1 April 2021, by [section 16](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286672) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
 <a id="DLM228048"></a>
 
 #### 97 Agency must consider delegating or contracting out functions and powers
@@ -5122,7 +5264,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 #### 98 Agency’s board
 
-(1) The Agency’s board must have at least 6, but no more than 8, board members appointed in accordance with [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+(1) The Agency’s board must have at least 7, but no more than 9, board members appointed in accordance with [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
 (2) The responsible Minister must not appoint a board member unless he or she has consulted with the persons, representative groups within the land transport sector or elsewhere, government departments, and Crown entities that he or she considers appropriate.
 
@@ -5131,6 +5273,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 98: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 98(1): amended, on 1 April 2021, by [section 57(7)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -5165,7 +5308,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 - (a) the basis on which the Agency will prepare the national land transport programme and how that programme will give effect to the GPS on land transport:
 - (b) any requirement to review or revise the national land transport programme and the basis on which that review or revision is to be carried out:
 - (c) the basis on which the Agency will approve procurement procedures under [section 25](#DLM227500):
-- (d) any directions under [section 95(1)(j)](#DLM228046) or under [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004:
+- (d) any directions under [section 95(1)(t)](#DLM228046) or under [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004:
 - (e) a statement as to how the Agency will implement the principles, systems, and procedures in [section 96](#DLM228047):
 - (f) any steps that the Agency intends to take, having considered ways in which it might foster the development of Māori capacity to contribute to the Agency’s land transport decision-making processes, over the period covered by the statement of intent:
 - (g) any other matters that the Agency and the Minister agree or the Minister requires.
@@ -5176,6 +5319,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 - Section 100: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1)(a): amended, on 13 June 2013, by [section 63](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663336) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 100(1)(d): amended, on 1 April 2021, by [section 17](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286673) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5329,6 +5473,119 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 104: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+### Director of Land Transport
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2021, by [section 18](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286678) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475458"></a>
+
+#### 104A Director of Land Transport
+
+(1) The Agency must appoint a Director of Land Transport.
+
+(2) The Director must not also hold the position of chief executive of the Agency.
+
+(3) The Agency must appoint the Director for a term of not more than 5 years, but may reappoint the Director.
+
+(4) The Agency’s board and the Director must agree the Director’s terms and conditions of employment.
+
+(5) To avoid doubt, when performing or exercising a function, duty, or power under this Act or any other Act, the Director—
+
+- (a) does so as an employee of the Agency; but
+- (b) must exercise independent judgement if that Act requires the Director to do so (for example, if there is any requirement to act independently of the Agency or any other person).
+
+<details><summary>Amendment history</summary>
+
+- Section 104A: inserted, on 1 April 2021, by [section 18](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286678) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475880"></a>
+
+#### 104B Functions, powers, and duties of Director
+
+(1) The Director has—
+
+- (a) the functions, powers, and duties conferred or imposed directly on the Director under this Act or any other Act; and
+- (b) the functions and powers delegated to the Director by the Agency under this Act or any other Act.
+
+(2) Without limiting subsection (1), the Director’s functions and powers include—
+
+- (a) providing leadership within the Agency in relation to any regulatory matters:
+- (b) exercising control over entry into and exit from the land transport system through land transport documents:
+- (c) monitoring, investigating, managing, and enforcing compliance in relation to matters under the land transport Acts:
+- (d) monitoring adherence of the land transport system to regulatory requirements in other legislation relating to—
+  - (i) safety and security, including personal security; or
+  - (ii) access and mobility; or
+  - (iii) public health; or
+  - (iv) environmental sustainability:
+- (e) monitoring and evaluating the performance of any person who carries out functions within the land transport system in a regulatory capacity:
+- (f) ensuring regular reviews of the land transport regulatory system (including the funding system) to contribute to the achievement of the Agency’s objective:
+- (g) issuing warnings, reports, or guidance, or commenting about,—
+  - (i) any matter relating to the regulation of land transport; or
+  - (ii) 1 or more holders of a land transport document; or
+  - (iii) 1 or more persons who engage in conduct in relation to land transport.
+
+**Statutorily independent functions**
+
+(3) The Director’s statutorily independent functions are to—
+
+- (a) issue, endorse, alter, replace, renew, suspend, revoke, or impose conditions on any land transport document for which the Director is responsible; and
+- (b) grant exemptions for which the Director is responsible; and
+- (c) carry out any enforcement responsibilities conferred on the Director under this Act or any other Act.
+
+(4) When performing a statutorily independent function,—
+
+- (a) the Director must act independently; and
+- (b) the Minister, the Agency, or the Secretary may not give directions to the Director in relation to performing that function.
+
+<details><summary>Amendment history</summary>
+
+- Section 104B: inserted, on 1 April 2021, by [section 18](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286678) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475881"></a>
+
+#### 104C Delegation of Director’s functions and powers
+
+(1) The Director may, either generally or particularly, delegate to any of the following persons any of the Director’s functions or powers conferred on the Director under any legislation:
+
+- (a) a specified person:
+- (b) persons of a specified class:
+- (c) the holder or holders for the time being of a specified office:
+- (d) the holder or holders for the time being of a specified class of offices.
+
+(2) Subsection (1) does not apply to—
+
+- (a) the general power of delegation contained in this section; or
+- (b) any functions or powers specified in any legislation as not being capable of delegation; or
+- (c) any functions or powers specified in any legislation as only being capable of delegation to certain persons (for example, employees of the Agency) to the extent that the delegation exceeds the delegation’s capability.
+
+(3) A delegation must be in writing.
+
+(4) A delegation to any employee of the Agency, until revoked, continues in force according to its tenor even if the Director has ceased to hold office.
+
+(5) A delegation to any other person—
+
+- (a) must not be made without the written consent of the Agency; and
+- (b) must be given for a specified period; and
+- (c) may be revoked at any time by written notice.
+
+(6) Any person purporting to act under a delegation must, when reasonably requested to do so, produce evidence of the person’s authority to so act.
+
+(7) For the purposes of this section, [sections 74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the Crown Entities Act 2004 apply as if references to the board were references to the Director, with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 104C: inserted, on 1 April 2021, by [section 18](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286678) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5614,18 +5871,21 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) in accordance with [section 109B](#LMS411074); or
   - (ii) to a person who the Agency is satisfied has a proper interest in receiving the information or document.
 
-(3) The Agency must not publish or disclose, or direct a person to publish or disclose, any information or document to a person under subsection (2)(f)(ii) unless the Agency is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(3) The Agency must not publish or disclose, or direct a person to publish or disclose, any information or document to a person under subsection (2)(f)(ii) unless the Agency is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
-(4) In relation to personal information, this section applies subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) In relation to personal information, this section applies subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) To avoid doubt, in this section and [section 109B](#LMS411074), **Agency** includes, for example,—
 
-- (a) any statutory officer who carries out work for the Agency; and
+- (a) the Director or any other statutory officer who carries out work for the Agency; and
 - (b) the Agency acting in any capacity.
 
 <details><summary>Amendment history</summary>
 
 - Section 109A: inserted, on 1 September 2020, by [section 21](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325613) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 109A(3): amended, on 1 April 2021, by [section 57(8)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 109A(4): amended, on 1 April 2021, by [section 57(8)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 109A(5)(a): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5647,7 +5907,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (4) Subsections (1) and (2) are subject to any other Act.
 
-(5) In relation to personal information, this section applies subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(5) In relation to personal information, this section applies subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (6) This section applies despite anything to the contrary in any contract, deed, or document.
 
@@ -5675,6 +5935,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 <details><summary>Amendment history</summary>
 
 - Section 109B: inserted, on 1 September 2020, by [section 21](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325613) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 109B(5): amended, on 1 April 2021, by [section 57(9)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -6923,6 +7184,90 @@ If any of the following actions are taken in relation to a proposal to establish
 
 If an RFT scheme is established for Auckland under [section 65K](#LMS56356) before 1 January 2021, then, before paying any amount to the Auckland Council under [section 65Z](#LMS56381), the Agency must pay to the Crown out of the revenue from the RFT scheme the amount of $1,000,000.
 
+<a id="LMS475740"></a>
+
+## Part 2 Provisions relating to Land Transport (NZTA) Legislation Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 April 2021, by [section 22](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350573) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475736"></a>
+
+#### 5 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Land Transport (NZTA) Legislation Amendment Act 2020](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286645)
+
+**Director function** means any function, duty, or power of the Agency under this Act (or any secondary legislation made under this Act) that becomes a function, duty, or power of the Director—
+
+- (a) on and from the transfer date; and
+- (b) by operation of the amendment Act
+
+**secondary legislation** means regulations within the meaning of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
+
+**transfer date** means the date determined under [section 2(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350520) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 April 2021, by [section 22](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350573) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475737"></a>
+
+#### 6 Matters, documents, decisions, etc, not affected by transfer of Director functions
+
+(1) If the Agency commences a matter or process relating to a Director function, but does not complete it before the transfer date, the Director must complete the matter or process after the transfer date in place of the Agency.
+
+(2) Any land transport document, notice, or similar document given by the Agency is deemed to be a document given by the Director if—
+
+- (a) it relates to a Director function; and
+- (b) it is in force immediately before the transfer date.
+
+(3) The transfer of a Director function to the Director does not, of itself, affect—
+
+- (a) any decision made, or anything done or omitted to be done, by the Agency in relation to the Director function before the transfer date; or
+- (b) any other matter or thing arising out of the Agency performing the Director function before the transfer date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 April 2021, by [section 22](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350573) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS475738"></a>
+
+#### 7 Personal information
+
+If the Agency collected personal information when performing a Director function before the transfer date, the Director’s use of the information on and from the transfer date is not an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 April 2021, by [section 22](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350573) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1AA clause 7: amended, on 1 April 2021, by [section 57(10)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS475739"></a>
+
+#### 8 References to Agency in documents
+
+On and from the transfer date, a reference to the Agency in a land transport document, notice, or similar document written or prepared by or on behalf of the Agency must be read as a reference to the Director if—
+
+- (a) the reference relates to a Director function; and
+- (b) the document was written or prepared before the transfer date; and
+- (c) such a reading is consistent with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 April 2021, by [section 22](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350573) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
 <a id="DLM228068"></a>
 
 ## Schedule 1 Provisions relating to programmes
@@ -7330,6 +7675,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 57](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 1](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286680)
 
