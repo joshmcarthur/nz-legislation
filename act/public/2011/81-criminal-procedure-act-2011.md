@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 17 October 2011
 
@@ -6886,7 +6886,7 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 - (d) must, if that offence is a first or second offence to which [section 56](../1998/110-land-transport-act-1998.md#DLM434692), [57A](../1998/110-land-transport-act-1998.md#DLM2507342), [58](../1998/110-land-transport-act-1998.md#DLM434697), or [60](../1998/110-land-transport-act-1998.md#DLM434802) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 56, 57A, 58, or 60 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the court, for special reasons relating to the offence, thinks fit to order otherwise:
 - (e) must, if that offence is an offence to which [section 57](../1998/110-land-transport-act-1998.md#DLM434696) or [57AA(3)](../1998/110-land-transport-act-1998.md#DLM4738719) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 57 or 57AA(3) of that Act disqualifying the person from holding or obtaining a driver licence for 3 months or more, unless the court, for special reasons relating to the offence, thinks fit to order otherwise:
 - (f) may, if that offence is an offence to which [section 59](../1998/110-land-transport-act-1998.md#DLM434801) of the Land Transport Act 1998 applies, make an order under that section disqualifying the person from holding or obtaining a driver licence for any period that the court thinks fit, whether or not the court imposes any other penalty for the offence:
-- (g) must, if the offence is one to which [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 applies, make, subject to subsection (3) of that section, an order under that section requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the New Zealand Transport Agency makes an order under [section 100](../1998/110-land-transport-act-1998.md#DLM435064) of that Act removing that disqualification:
+- (g) must, if the offence is one to which [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 applies, make, subject to subsection (3) of that section, an order under that section requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Director of Land Transport makes an order under [section 100](../1998/110-land-transport-act-1998.md#DLM435064) of that Act removing that disqualification:
 - (ga) must, if the offence is a qualifying offence as described in [section 65AB(1)](../1998/110-land-transport-act-1998.md#LMS63089) of the Land Transport Act 1998, impose an alcohol interlock sentence:
 - (gb) *\[Repealed\]*
 - (gc) must, if [section 65AI](../1998/110-land-transport-act-1998.md#LMS61412) of the Land Transport Act 1998 applies, make an order authorising the person to apply for a zero alcohol licence that has effect for a period of 3 years from the date on which the licence is issued:
@@ -6906,7 +6906,7 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 - Section 358(1)(ba): inserted, on 1 July 2013, by [section 15(1)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 358(1)(d): amended, on 1 July 2013, by [section 15(2)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 358(1)(e): amended, on 1 July 2013, by [section 15(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 358(1)(g): amended, on 1 July 2013, by [section 15(4)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 358(1)(g): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 358(1)(ga): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 358(1)(gb): repealed, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 358(1)(gc): inserted, on 1 July 2013, by [section 15(5)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
@@ -17491,6 +17491,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 10](../2019/56-statutes-amendment-act-2019.md#LMS58930)
 
