@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 5 May 2002
 
@@ -6461,7 +6461,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (c) [section 84](../1998/110-land-transport-act-1998.md#DLM434893) (new licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes):
 - (d) [section 85](../1998/110-land-transport-act-1998.md#DLM434895) (when disqualification starts):
 - (e) [section 86](../1998/110-land-transport-act-1998.md#DLM434896) (term of disqualification if person already disqualified):
-- (f) [section 87](../1998/110-land-transport-act-1998.md#DLM434897) (particulars of court orders relating to disqualification to be sent to New Zealand Transport Agency and offender):
+- (f) [section 87](../1998/110-land-transport-act-1998.md#DLM434897) (particulars of court orders relating to disqualification to be sent to Director of Land Transport and offender):
 - (g) [section 99](../1998/110-land-transport-act-1998.md#DLM435051) (court may remove disqualification):
 - (h) [section 103](../1998/110-land-transport-act-1998.md#DLM435075) (persons who may apply to court for limited licence):
 - (i) [section 104](../1998/110-land-transport-act-1998.md#DLM435078) (issue of limited licence to be delayed or prohibited in certain cases):
@@ -6473,7 +6473,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
-- Section 126(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 126(f): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 126(ja): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
@@ -9094,6 +9094,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
+
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 8](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158745)
@@ -9173,8 +9175,6 @@ Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-
 [Sentencing (Offences Against Children) Amendment Act 2008](../2008/109-sentencing-offences-against-children-amendment-act-2008.md#DLM1763900) (2008 No 109)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349)
-
-Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
