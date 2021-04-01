@@ -9,9 +9,9 @@ assent: "1996-05-16"
 
 # Submarine Cables and Pipelines Protection Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2021
 
 **Assent:** 16 May 1996
 
@@ -51,7 +51,7 @@ In this Act, unless the context otherwise requires,—
 
 **approved maritime surveillance equipment** means any maritime surveillance equipment of a kind approved by the Minister under [section 35](#DLM375894)
 
-**cable** includes works within the meaning of section 2 of the Electricity Act 1992 and a line within the meaning of section 5 of the Telecommunications Act 2001
+**cable** includes works within the meaning of [section 2](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992 and a line within the meaning of [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
 
 **Director** means the person who is for the time being the Director of Maritime New Zealand under [section 439](../1994/104-maritime-transport-act-1994.md#DLM338836) of the Maritime Transport Act 1994
 
@@ -137,6 +137,22 @@ This Act applies to acts or omissions—
 The provisions of this Act are in addition to, and not in substitution for, the provisions of any other enactment and, except as expressly provided by this Act, nothing in this Act derogates from the provisions of any other enactment.
 
 1966 No 5 s 10
+
+<a id="LMS482734"></a>
+
+#### 5A Act is maritime Act
+
+(1) This Act is a maritime Act under [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+
+(2) This has the effect that transport instruments may be made for the purposes of this Act under [section 452B](../1994/104-maritime-transport-act-1994.md#LMS482571) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a maritime Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 April 2021, by [section 62(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290411) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM375852"></a>
 
@@ -808,6 +824,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 62](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290411)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
