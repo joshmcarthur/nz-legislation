@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 April 2021
 
 **Assent:** 20 February 2012
 
@@ -305,6 +305,26 @@ The purpose of this Act is to—
 #### 6 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="LMS482705"></a>
+
+#### 6A Act is land transport Act
+
+(1) This Act is a land transport Act under [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+(2) This has the effect that—
+
+- (a) transport instruments may be made for the purposes of this Act under [section 168G](../1998/110-land-transport-act-1998.md#LMS481883) of that Act; and
+- (b) enforceable undertakings may be given for the purposes of this Act in accordance with [section 112A](../1998/110-land-transport-act-1998.md#LMS411520) of that Act; and
+- (c) a land transport record may be required to be created for the purposes of this Act in accordance with [section 200B](../1998/110-land-transport-act-1998.md#LMS411536) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a land transport Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 April 2021, by [section 59(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290405) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
 
 <a id="DLM3394952"></a>
 
@@ -1908,6 +1928,12 @@ The explanatory note of regulations made under [section 85(1)](#DLM3395071) must
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2023-01-01
+
+[Road User Charges (Rates) Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/306-road-user-charges-rates-amendment-regulations-2021.md#LMS552624)
+
+These Regulations deemed revoked on close of 31 December 2022 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2513,6 +2539,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 59](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290405)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
