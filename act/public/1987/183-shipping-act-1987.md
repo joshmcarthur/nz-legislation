@@ -9,9 +9,9 @@ assent: "1987-07-20"
 
 # Shipping Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/183-shipping-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/183-shipping-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/183-shipping-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/183/en/2019-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/183-shipping-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/183-shipping-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/183-shipping-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/183/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2019
+**Version as at:** 1 April 2021
 
 **Assent:** 20 July 1987
 
@@ -62,6 +62,22 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **direction**: repealed, on 14 August 2019, by [section 33(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188714) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2 **registered New Zealand ship**: amended, on 29 October 1992, by [section 88(2)](../1992/89-ship-registration-act-1992.md#DLM276674) of the Ship Registration Act 1992 (1992 No 89).
 - Section 2 **unfair practice**: repealed, on 14 August 2019, by [section 33(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188714) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+
+</details>
+
+<a id="LMS482726"></a>
+
+#### 2A Act is maritime Act
+
+(1) This Act is a maritime Act under [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+
+(2) This has the effect that transport instruments may be made for the purposes of this Act under [section 452B](../1994/104-maritime-transport-act-1994.md#LMS482571) of that Act.
+
+(3) This section is intended as a guide only and is not an exhaustive statement as to the effects of this Act being a maritime Act under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 April 2021, by [section 61(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290409) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
 
@@ -269,6 +285,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 61](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290409)
 
 Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): [section 33](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188714)
 
