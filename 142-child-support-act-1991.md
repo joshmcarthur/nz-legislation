@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2021
+**Version as at:** 1 April 2021
 
 **Assent:** 18 December 1991
 
@@ -982,7 +982,8 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 - (a) ceases to be a qualifying child; or
 - (b) is adopted; or
-- (c) dies.
+- (c) dies; or
+- (d) in any case to which [section 8(2)](#DLM253527) applied, ceases to be a child in respect of whom payments are required to be made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989.
 
 (2) A liable parent ceases to be liable to pay child support under a formula assessment on the day the parent ceases to be a liable parent under [section 17](#DLM253548), or on the day before the date on which the parent—
 
@@ -1000,7 +1001,7 @@ that person shall not be a parent of the child for the purposes of this Act.
   - (ii) the day before the date on which a properly completed application for formula assessment is received by the Commissioner from a carer in place of the carer who has died:
 - (b) the day before the date on which the receiving carer ceases to provide at least 35% of ongoing daily care to the child:
 - (c) the day before the date on which the receiving carer starts to live, or resumes living, with the liable parent of the child in a marriage, civil union, or de facto relationship:
-- (d) in any case to which [section 8(2)](#DLM253527) applies, the day before the date on which the carer ceases to be under a duty to make payments under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989 in respect of the child:
+- (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 - (f) in a case where a voluntary agreement made in relation to the child between the liable parent and the carer is accepted by the Commissioner, the day before the date on which that voluntary agreement first applies, in accordance with [section 59](#DLM254096).
 
@@ -1014,7 +1015,8 @@ that person shall not be a parent of the child for the purposes of this Act.
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 1 April 2015, by [section 11](../2013/12-child-support-amendment-act-2013.md#DLM4071778) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 25(3)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 25(1)(d): inserted, on 1 April 2021, by [section 7(1)](../2021/6-child-support-amendment-act-2021.md#LMS301934) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 25(3)(d): repealed, on 1 April 2021, by [section 7(2)](../2021/6-child-support-amendment-act-2021.md#LMS301934) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 25(3)(e): repealed, on 25 February 2016, by [section 10(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 25(4): inserted, on 25 February 2016, by [section 10(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 25(5): inserted, on 25 February 2016, by [section 10(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -1323,13 +1325,13 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 (1) A parent's **living allowance** in a child support year is the appropriate amount referred to in subsection (2)—
 
-- (a) increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007); and
+- (a) increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined as at 1 January in the immediately preceding child support year, in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007); and
 - (b) annualised.
 
 (2) The amount of living allowance is as follows:
 
 - (a) for a person not identified in paragraph (b), the rate set out in clause 1 of [Part 2](../2018/32-social-security-act-2018.md#DLM6784854) of Schedule 4 of the Social Security Act 2018 (ignoring the reference to Income Test 1):
-- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018, special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to such a payment, or both, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
+- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018 who is, for the purposes of that benefit, a single beneficiary with 1 or more dependent children, special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to such a payment, or both, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
 
 (3) The version of the appropriate schedule of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
 
@@ -1338,8 +1340,10 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 35A(1)(a): amended, on 1 April 2021, by [section 11(1)](../2021/6-child-support-amendment-act-2021.md#LMS310176) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 35A(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 35A(2)(b): replaced (with effect on 20 April 2020), on 30 April 2020, by [section 28](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340971) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 35A(2)(b): amended, on 1 April 2021, by [section 11(2)](../2021/6-child-support-amendment-act-2021.md#LMS310176) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 35A(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -2971,7 +2975,7 @@ In this Part, unless the context otherwise requires,—
 **hospital patient** means a person who is, for the time being,—
 
 - (a) a patient in a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; or
-- (b) a patient within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041)
+- (b) a resident in a treatment centre within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041); or
 
 **income**—
 
@@ -3005,7 +3009,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89B: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 89B **hospital patient** paragraph (b): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
+- Section 89B **hospital patient** paragraph (b): replaced, on 1 April 2021, by [section 23(1)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B **income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B **social security benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -3648,7 +3652,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 - (a) just and equitable as regards the child, the receiving carer, the liable parent, and any other child, carer, or parent that may be affected by the Commissioner’s decision; and
 - (b) otherwise proper.
 
-(4) The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with [section 85K](../1994/166-tax-administration-act-1994.md#DLM352885) of the Tax Administration Act 1994.
+(4) The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with [section 18H](../1994/166-tax-administration-act-1994.md#LMS181155) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
@@ -3657,6 +3661,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 - Section 89Z(1)(c): replaced, on 27 June 2019, by [section 109(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 89Z(1A): inserted, on 27 June 2019, by [section 109(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 89Z(3): replaced, on 27 June 2019, by [section 109(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(4): amended, on 1 April 2021, by [section 33](../2021/6-child-support-amendment-act-2021.md#LMS310239) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -5611,32 +5616,25 @@ Child Support (Assessment) Act 1989 s 135 (Aust)
 
 </details>
 
-### Urgent maintenance orders and suspension orders
+### Suspension orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 April 2021, by [section 38](../2021/6-child-support-amendment-act-2021.md#LMS302417) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
 
 <a id="DLM255381"></a>
 
 #### 116 Urgent maintenance orders
 
-(1) Where, at any time after an application has been made to the Commissioner for formula assessment of child support for a child (whether or not the Commissioner has accepted or refused to accept the application), the Family Court is of the opinion that the child is in urgent need of financial assistance, the court may order the payment of such periodic or other amount towards the maintenance of the child as the court considers appropriate.
-
-(2) An order under subsection (1) has effect for such period as is specified in the order, other than a period that ends after—
-
-- (a) the final determination under this Act that child support is not payable for the child; or
-- (b) if a determination is made under this Act that child support is payable for the child, the receipt by the carer of, or on account of, the first payment of such child support.
-
-(3) A proceeding under this section may be instituted by a carer who has applied for formula assessment of child support (other than a carer who is a social security beneficiary), against the person from whom the application sought payment of child support.
-
-(4) The Commissioner shall, as soon as practicable, take such action as is necessary to give effect to any order made under this section.
-
-Child Support (Assessment) Act 1989 s 139 (Aust)
-
 <details><summary>Amendment history</summary>
 
-- Section 116(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 116(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 116(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 116: repealed, on 1 April 2021, by [section 39](../2021/6-child-support-amendment-act-2021.md#LMS301949) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM255382"></a>
 
@@ -6000,52 +5998,50 @@ Where any person who is required to pay financial support under this Act is in r
 
 #### 134 Penalties for late payment of financial support debts
 
-**Late payment penalties (initial and incremental)**
+**Late payment penalties**
 
-(1) A person liable to pay a financial support debt (whether that debt is incurred before, on, or after 1 April 2016) is liable to pay to the Commissioner a penalty of the amount stated in subsection (2), (3), (4), (5), or (6) if—
+(1) A person liable to pay a financial support debt (whether that debt is incurred before, on, or after 1 April 2016) is liable to pay to the Commissioner a penalty of the amount stated in subsection (2) or (3) if—
 
 - (a) the time stated in that subsection (which is a time after the time at which all of the debt became due and payable) occurs on or after 1 April 2016; and
 - (b) at the time stated in that subsection, some or all of the debt remains unpaid.
 
-**Initial late payment penalty: due date**
+**Late payment penalty: due date**
 
-(2) At the expiry of the due date, the penalty is the greater of the following amounts:
+(2) At the expiry of the due date, the penalty is an amount equal to 2% of the amount of financial support remaining unpaid at the expiry of the due date.
 
-- (a) the amount of $5; and
-- (b) an amount equal to 2% of the amount of financial support remaining unpaid at the expiry of the due date.
+**Late payment penalty: 27th day after due date**
 
-**Initial late payment penalty: seventh day after due date**
-
-(3) At the expiry of the seventh day after the due date, the penalty is an amount equal to 8% of so much (if any) of the amount of financial support (excluding the penalty imposed under subsection (2)) remaining unpaid at that expiry.
+(3) At the expiry of the 27th day after the due date, the penalty is an amount equal to 8% of so much (if any) of the amount of financial support (excluding the penalty imposed under subsection (2)) remaining unpaid at that expiry.
 
 **Incremental late payment penalty: first month after due date**
 
-(4) At the expiry of the period of 1 month that starts on the day after the due date, the penalty is an amount equal to 2% of so much (if any) of the sum of the following as remains unpaid at that expiry:
-
-- (a) the amount of financial support remaining unpaid at the expiry of the due date:
-- (b) all penalties, if any, imposed under either of subsections (2) and (3).
+(4) *\[Repealed\]*
 
 **Incremental late payment penalty: first 11 later months**
 
-(5) At the expiry of each of the first 11 periods of 1 month (if any) that, consecutively, follow the 1-month period referred to in subsection (4), the penalty is an amount equal to 2% of so much (if any) of the sum of the following as remains unpaid at that expiry:
-
-- (a) the amount of financial support remaining unpaid at the expiry of the due date:
-- (b) all penalties, if any, imposed under any of subsections (2) to (4):
-- (c) all penalties, if any, earlier imposed under this subsection.
+(5) *\[Repealed\]*
 
 **Incremental late payment penalty: months after 1 year**
 
-(6) At the expiry of each of the periods of 1 month (if any) that, consecutively, follow the last of the 11 periods of 1 month referred to in subsection (5), the penalty is an amount equal to 1% of so much (if any) of the sum of the following as remains unpaid at that expiry:
-
-- (a) the amount of financial support remaining unpaid at the expiry of the due date:
-- (b) all penalties, if any, imposed under any of subsections (2) to (5):
-- (c) all penalties, if any, earlier imposed under this subsection.
+(6) *\[Repealed\]*
 
 1976 No 65 s 398; 1985 No 141 [s 41](../1985/141-goods-and-services-tax-act-1985.md#DLM84517)
 
 <details><summary>Amendment history</summary>
 
 - Section 134: replaced, on 1 April 2016, by [section 39](../2013/12-child-support-amendment-act-2013.md#DLM4071866) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 156 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 134(1) heading: amended, on 1 April 2021, by [section 42(1)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(1): amended, on 1 April 2021, by [section 42(2)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(2) heading: replaced, on 1 April 2021, by [section 42(3)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(2): replaced, on 1 April 2021, by [section 42(3)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(3) heading: amended, on 1 April 2021, by [section 42(4)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(3): amended, on 1 April 2021, by [section 42(5)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(4) heading: repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(4): repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(5) heading: repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(5): repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(6) heading: repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(6): repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6070,11 +6066,12 @@ A penalty payable under [section 134](#DLM256023)—
 
 #### 134B Act's provisions on liable person's financial support debt also apply to payees' debts arising from overpayments
 
-This Act's provisions on a liable person's financial support debt (including, without limitation, [sections 134](#DLM256023) and [135](#DLM256026) to [135N](#DLM256088)) also apply, in accordance with [sections 151(2)](#DLM256544) and [151AA(5) and (6)](#DLM6803455), to payees' debts arising from overpayments.
+This Act's provisions on a liable person's financial support debt (including, without limitation, [sections 134](#DLM256023) and [135](#DLM256026) to [135G](#DLM256049)) also apply, in accordance with [sections 151(2)](#DLM256544) and [151AA(5) and (6)](#DLM6803455), to payees' debts arising from overpayments.
 
 <details><summary>Amendment history</summary>
 
 - Section 134B: inserted, on 1 April 2016, by [section 39](../2013/12-child-support-amendment-act-2013.md#DLM4071866) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 134B: amended, on 1 April 2021, by [section 44](../2021/6-child-support-amendment-act-2021.md#LMS426796) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6088,28 +6085,17 @@ This Act's provisions on a liable person's financial support debt (including, wi
 
 <a id="DLM256026"></a>
 
-#### 135 Interpretation for purposes of sections 135AA to 135O
+#### 135 Interpretation for purposes of sections 135A to 135G
 
-For the purposes of [sections 135A to 135O](#DLM256036), unless the context otherwise requires,—
+For the purposes of [sections 135A to 135G](#DLM256036), unless the context otherwise requires,—
 
-**incremental penalty** means a penalty that is imposed—
+**penalty** means a penalty that is imposed under [section 134](#DLM256023), excluding a pre-2021 penalty
 
-- (a) before 1 April 2016 under [section 134(1)(b) or (c)](#DLM256023) (as repealed by the [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702)); or
-- (b) on or after 1 April 2016 under [section 134(4), (5), or (6)](#DLM256023) (as substituted by the [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702))
-
-**initial late payment penalty** means a penalty that is imposed—
-
-- (a) before 1 April 2016 under [section 134(1)(a)](#DLM256023) (as repealed by the [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702)); or
-- (b) on or after 1 April 2016 under [section 134(2) or (3)](#DLM256023) (as substituted by the [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702))
-
-**penalty** means a penalty that is imposed under [section 134](#DLM256023).
+**pre-2021 penalty** means a penalty that is imposed under [section 134](#DLM256023) before 1 April 2021.
 
 <details><summary>Amendment history</summary>
 
-- Section 135: substituted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135 heading: amended, on 25 February 2016, by [section 40(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837627) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135 **incremental penalty**: replaced, on 1 April 2016, by [section 40(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071872) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 157 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
-- Section 135 **initial late payment penalty**: replaced, on 1 April 2016, by [section 40(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071872) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 157 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 135: replaced, on 1 April 2021, by [section 45](../2021/6-child-support-amendment-act-2021.md#LMS439309) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6143,31 +6129,40 @@ For the purposes of [sections 135A to 135O](#DLM256036), unless the context othe
 
 </details>
 
-### Discretionary relief in respect of penalties
+### Discretionary relief in respect of penalties and pre-2021 penalties
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Heading: replaced, on 1 April 2021, by [section 46](../2021/6-child-support-amendment-act-2021.md#LMS439303) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
 <a id="DLM256036"></a>
 
-#### 135A Application of sections 135B to 135GA
+#### 135A Application of sections 135AB to 135G
 
-(1) [Sections 135B to 135GA](#DLM256038) apply in relation to a penalty that is payable by a liable person in relation to a financial support debt.
+(1) [Sections 135AB to 135G](#LMS482742) apply in relation to a penalty or pre-2021 penalty that is payable by a liable person in relation to a financial support debt.
 
-(2) The Commissioner may grant relief to a liable person on any of the grounds specified in [sections 135B to 135GA](#DLM256038) by—
+(2) The Commissioner may grant relief to a liable person on any of the grounds specified in [sections 135AB to 135G](#LMS482742) by—
 
-- (a) writing off the whole or part of a penalty; or
-- (b) if a penalty has been paid, in whole or in part, refunding to the liable person the whole or any part of that penalty that has been paid, with or without the writing off of any part of that penalty that has not been paid.
+- (a) writing off the whole or part of a penalty or pre-2021 penalty; or
+- (b) if a penalty or pre-2021 penalty has been paid, in whole or in part, refunding to the liable person the whole or any part of that penalty or pre-2021 penalty that has been paid, with or without the writing off of any part of that penalty or pre-2021 penalty that has not been paid.
 
 <details><summary>Amendment history</summary>
 
-- Section 135A: substituted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135A heading: amended, on 25 February 2016, by [section 42(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837629) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135A(1): amended, on 25 February 2016, by [section 42(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837629) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135A(2): amended, on 25 February 2016, by [section 42(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837629) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135A: replaced, on 1 April 2021, by [section 46](../2021/6-child-support-amendment-act-2021.md#LMS439303) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS482742"></a>
+
+#### 135AB Discretionary relief for pre-2021 penalties
+
+The Commissioner may grant relief to a liable person from the payment of pre-2021 penalties in the manner prescribed by [section 135A](#DLM256036) if the Commissioner is satisfied that it would be fair and reasonable to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 135AB: inserted, on 1 April 2021, by [section 47](../2021/6-child-support-amendment-act-2021.md#LMS439297) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6223,6 +6218,20 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 </details>
 
+<a id="LMS482780"></a>
+
+#### 135DA Discretionary relief if recovery is inefficient use of Commissioner’s resources
+
+(1) This section applies in relation to penalties that have been imposed in respect of any part of the benefit component of an amount of child support that has been written off by the Commissioner under [section 180A(1)(b)(ii)](#DLM6803475) on the ground that recovery would involve an inefficient use of the Commissioner’s resources.
+
+(2) The Commissioner may grant relief to a liable person in the manner prescribed by [section 135A](#DLM256036) if the Commissioner is satisfied that recovery of the penalties would involve an inefficient use of the Commissioner’s resources.
+
+<details><summary>Amendment history</summary>
+
+- Section 135DA: inserted, on 1 April 2021, by [section 48](../2021/6-child-support-amendment-act-2021.md#LMS426797) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
 <a id="DLM256045"></a>
 
 #### 135E Discretionary relief if error made by Department
@@ -6262,42 +6271,23 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 #### 135FA Discretionary relief from incremental penalties unpaid before agreement entered into on or after 1 April 2016
 
-(1) For the purposes of this section,—
-
-**initial debt**, in relation to a payment agreement, means the amount the liable person owes at the time that the agreement is entered into in respect of financial support and initial late payment penalties
-
-**payment agreement** means an agreement entered into on or after 1 April 2016 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
-
-- (a) the amount of the initial debt; and
-- (b) the amount of financial support (if any) that the person will become liable to pay during the term of the payment agreement.
-
-(2) The Commissioner may grant relief to the liable person in the manner prescribed by [section 135A](#DLM256036) in respect of the incremental penalties of the liable person that were unpaid at the time a payment agreement was entered into if the Commissioner is satisfied—
-
-- (a) that recovery of those incremental penalties would place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)); or
-- (b) that it would be fair and reasonable to grant relief.
-
-(3) Before making a decision under subsection (2)(a), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
-
 <details><summary>Amendment history</summary>
 
-- Section 135FA: inserted, on 1 April 2016, by [section 43](../2013/12-child-support-amendment-act-2013.md#DLM4071885) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 60 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1) and section 158 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 135FA: repealed, on 1 April 2021, by [section 49](../2021/6-child-support-amendment-act-2021.md#LMS439289) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM256049"></a>
 
-#### 135G Discretionary relief from payment of incremental penalties
+#### 135G Discretionary relief if serious hardship
 
-(1) The Commissioner may grant relief to a liable person from the payment of incremental penalties in the manner prescribed by [section 135A](#DLM256036) if—
+(1) The Commissioner may grant relief to a liable person from the payment of penalties in the manner prescribed by [section 135A](#DLM256036) if the Commissioner is satisfied that recovery of the penalties would place the liable person in serious hardship.
 
-- (a) the liable person has paid some or all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
-- (b) the Commissioner is satisfied—
-  - (i) that recovery of the incremental penalties would place the liable person in serious hardship; or
-  - (ii) that it would be fair and reasonable to grant relief.
+(2) Before making a decision under subsection (1), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
 
-(2) Before making a decision under subsection (1)(b)(i), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
-
-(3) In this section and [sections 135GA](#DLM6763402) and [180A(1)(b)(i)](#DLM6803475),—
+(3) In this section and  [section 180A(1)(b)(i)](#DLM6803475),—
 
 **serious hardship**, in relation to a liable person,—
 
@@ -6315,10 +6305,11 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 <details><summary>Amendment history</summary>
 
 - Section 135G: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135G heading: amended, on 25 February 2016, by [section 44(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837631) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135G(1)(a): amended, on 25 February 2016, by [section 44(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837631) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135G(1)(b): replaced, on 1 April 2016, by [section 45(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495410) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135G heading: amended, on 1 April 2021, by [section 50(1)](../2021/6-child-support-amendment-act-2021.md#LMS439288) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 135G(1): replaced, on 1 April 2021, by [section 50(2)](../2021/6-child-support-amendment-act-2021.md#LMS439288) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 135G(2): amended, on 1 April 2021, by [section 50(3)](../2021/6-child-support-amendment-act-2021.md#LMS439288) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 135G(2): amended, on 1 April 2016, by [section 45(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495410) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135G(3): amended, on 1 April 2021, by [section 50(4)](../2021/6-child-support-amendment-act-2021.md#LMS439288) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 135G(3): amended, on 25 February 2016, by [section 44(3)](../2013/12-child-support-amendment-act-2013.md#DLM4837631) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -6327,38 +6318,19 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 #### 135GA Discretionary relief for residual penalty-only debt
 
-(1) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by [section 135A](#DLM256036) if—
-
-- (a) the liable person has paid, or had written off in accordance with this Act, all of the liable person's financial support debt; and
-- (b) the Commissioner is satisfied—
-  - (i) that recovery of those penalties would place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)); or
-  - (ii) that it would be fair and reasonable to grant relief.
-
-(2) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by [section 135A](#DLM256036) if—
-
-- (a) the Commissioner has under [section 180A](#DLM6803475) written off some or all of the benefit component of an amount of child support (as defined in section 180A(2)) that is payable by the liable person to the Crown under this Act; and
-- (b) the Commissioner is satisfied that those penalties relate to, or arise from, some or all of that written-off benefit component; and
-- (c) the Commissioner is satisfied—
-  - (i) that recovery of those penalties would place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)); or
-  - (ii) that it would be fair and reasonable to grant relief.
-
-(3) Before making a decision under subsection (1)(b)(i) or (2)(c)(i), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
-
 <details><summary>Amendment history</summary>
 
-- Section 135GA: inserted, on 25 February 2016, by [section 45](../2013/12-child-support-amendment-act-2013.md#DLM4071892) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135GA(1)(b): replaced, on 1 April 2016, by [section 46(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 135GA(2)(b): replaced, on 1 April 2016, by [section 46(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 135GA(2)(c): inserted, on 1 April 2016, by [section 46(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 135GA(3): amended, on 1 April 2016, by [section 46(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135GA: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 ### Mandatory relief in respect of initial late payment penalty
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Heading: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6366,93 +6338,43 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 #### 135GB Relief from initial late payment penalty if full or substantial compliance with payment arrangement entered into or made on or after 1 April 2016 and within 3-month period
 
-(1) The Commissioner must write off an initial late payment penalty if satisfied that—
-
-- (a) that penalty was imposed in respect of a debt that is or includes the first payment of financial support payable by the liable person under a formula assessment, voluntary agreement, or order of the court issued or made before, on, or after 1 April 2016; and
-- (b) a payment arrangement was entered into or made on or after 1 April 2016 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully or substantially complied with in accordance with subsection (5).
-
-(2) The payment arrangement referred to in subsection (1)(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
-
-(3) The payment agreement is one that the liable person entered into with the Commissioner to pay, in 1 sum or 2 or more instalments of specified amounts,—
-
-- (a) the first payment mentioned in subsection (1)(a); and
-- (b) other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a), or any other assessment, voluntary agreement, or order of the court) by the liable person.
-
-(4) The deduction notice is one that the Commissioner gave a person under [section 154](#DLM256562) in relation to the liable person in order to collect, in 1 sum or 2 or more deductions and payments,—
-
-- (a) the first payment mentioned in subsection (1)(a); and
-- (b) other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a) or any other assessment, voluntary agreement, or order of the court) by the liable person.
-
-(5) The payment arrangement referred to in subsection (1)(b) has been fully or substantially complied with in accordance with this subsection if the arrangement has operated for a period that the Commissioner considers reasonable and—
-
-- (a) it is a payment agreement, and to date there has been either no default in the payment in accordance with that agreement of the 1 sum, or every one of the 2 or more instalments, specified in subsection (3), or only default of that kind to an extent, or arising from a cause, that the Commissioner considers reasonable; or
-- (b) it is a deduction notice, and to date there has been either no default in the making in accordance with that notice of every one of the 2 or more deductions and payments specified in subsection (4), or only default of that kind to an extent, or arising from a cause, that the Commissioner considers reasonable.
-
-(6) If an initial late payment penalty written off under subsection (1) has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the penalty paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135GB: inserted, on 1 April 2016, by [section 46](../2013/12-child-support-amendment-act-2013.md#DLM4071895) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 159(1) & (2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 135GB: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256055"></a>
 
 #### 135H Relief from initial late payment penalty if full compliance with payment arrangement entered into or made before 1 April 2016 and within 3-month period
 
-(1) The Commissioner must write off an initial late payment penalty if satisfied that—
-
-- (a) that penalty was imposed in respect of a debt that is or includes the first payment of financial support payable by the liable person under a formula assessment, voluntary agreement, or order of the court issued or made before, on, or after 1 April 2016; and
-- (b) a payment arrangement was entered into or made on or after 26 September 2006 and before 1 April 2016 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully complied with in accordance with subsection (5).
-
-(2) The payment arrangement referred to in subsection (1)(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
-
-(3) The payment agreement is one that the liable person entered into with the Commissioner to pay, in 1 sum or 2 or more instalments of specified amounts,—
-
-- (a) the first payment mentioned in subsection (1)(a); and
-- (b) other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a), or any other assessment, voluntary agreement, or order of the court) by the liable person.
-
-(4) The deduction notice is one that the Commissioner gave a person under [section 154](#DLM256562) in relation to the liable person in order to collect, in 1 sum or 2 or more deductions and payments,—
-
-- (a) the first payment mentioned in subsection (1)(a); and
-- (b) other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a) or any other assessment, voluntary agreement, or order of the court) by the liable person.
-
-(5) The payment arrangement referred to in subsection (1)(b) has been fully complied with in accordance with this subsection if—
-
-- (a) it is a payment agreement, and the 1 sum, or every one of the 2 or more instalments, specified in subsection (3) is paid in full in accordance with that agreement; or
-- (b) it is a deduction notice, and every one of the 2 or more deductions and payments specified in subsection (4) is made in accordance with that notice.
-
-(6) If an initial late payment penalty written off under subsection (1) has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the penalty paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135H: replaced, on 1 April 2016, by [section 46](../2013/12-child-support-amendment-act-2013.md#DLM4071895) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 159(3) & (4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 135H: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256058"></a>
 
 #### 135I Relief from initial late payment penalty if minimum amount
 
-(1) The Commissioner must write off an initial late payment penalty in relation to a financial support debt if the Commissioner is satisfied that—
-
-- (a) the amount of the penalty is no more than $5; and
-- (b) the amount of the financial support debt that the penalty relates to is less than the amount of the penalty; and
-- (c) the liable person does not have a history of default in previous payments of financial support.
-
-(2) If an initial late payment penalty is written off under this section, and that penalty has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the initial late payment penalty that has been paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135I: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135I: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 ### Mandatory relief in respect of incremental penalties
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Heading: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6460,261 +6382,73 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 #### 135J Relief from incremental penalties unpaid before agreement entered into on or after 26 September 2006
 
-(1) For the purposes of this section,—
-
-**initial debt**, in relation to a payment agreement, means the amount the liable person owes at the time that the agreement is entered into in respect of financial support and related initial late payment penalties
-
-**payment agreement** means an agreement entered into on or after 26 September 2006 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
-
-- (a) the amount of the initial debt; and
-- (b) the amount of financial support (if any) that the person will become liable to pay during the term of the payment agreement
-
-**review date** means—
-
-- (a) the day that is 26 weeks after the date that the liable person enters into the payment agreement; and
-- (b) each of the days on which there expire periods of 26 weeks that consecutively succeed the first period of 26 weeks described in paragraph (a); and
-- (c) the day on which the payment agreement expires.
-
-(2) If a liable person has entered into a payment agreement, and the person has complied with the payment agreement up until a particular review date in accordance with subsection (3), the Commissioner must, on that review date,—
-
-- (a) review the incremental penalties in relation to the initial debt of the liable person that were unpaid at the time the payment agreement was entered into; and
-- (b) write off those penalties proportionally in accordance with subsection (4).
-
-(3) For the purposes of subsection (2), a person has complied with the payment agreement up until a particular review date if—
-
-- (a) the person has paid every instalment in full that has fallen due in accordance with the agreement; or
-- (b) in the case of an agreement to pay 1 sum only, the person has paid that sum in accordance with the agreement.
-
-(4) For the purposes of subsection (2), the proportion of incremental penalties that must be written off must be calculated in accordance with the following formula:
-
-r = (a × c ÷ b) − d
-
-where—
-
-- (r) is the amount of incremental penalty that is to be written off
-- (a) is the total amount of the initial debt that has been paid since the payment agreement was entered into
-- (b) is the initial debt
-- (c) is the total amount of incremental penalties related to the initial debt of the liable person that were unpaid at the time that the payment agreement was entered into
-- (d) is the total amount of incremental penalties related to the initial debt of the liable person that have already been written off in accordance with this section since the payment agreement was entered into.
-
-(5) If an incremental penalty that is written off under this section has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the incremental penalty that has been paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135J: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135J heading: amended, on 1 April 2016, by [section 47(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071899) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135J(1) **payment agreement**: amended, on 1 April 2016, by [section 47(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071899) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135J: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6804050"></a>
 
 #### 135JA Relief from incremental penalties unpaid before deduction plan made on or after 1 April 2016
 
-(1) For the purposes of this section,—
-
-**deduction plan** means a plan made on or after 1 April 2016 by the Commissioner in relation to a liable person—
-
-- (a) that is a plan for the collection, by way of automatic deduction under [Part 10](#DLM256550) from relevant payments, of—
-  - (i) the amount of the initial debt; and
-  - (ii) the amount of financial support (if any) that the liable person will become liable to pay during the term of the plan; and
-- (b) that is not made with the agreement of the liable person
-
-**initial debt**, in relation to a deduction plan, means the amount the liable person owes in respect of financial support and related initial late payment penalties at the time the deduction plan is made
-
-**relevant deduction notice**, in relation to a deduction plan, means a deduction notice given by the Commissioner under [section 154](#DLM256562) for the purpose of collecting amounts in accordance with the deduction plan
-
-**relevant payments** means payments of—
-
-- (a) income specified in paragraph (a) of the definition of withholding income in [section 2(1)](#DLM253157); or
-- (b) earnings related compensation (as defined in [section 82(9)](../1994/166-tax-administration-act-1994.md#DLM352455) of the Tax Administration Act 1994); or
-- (c) a benefit of the kind referred to in [section 131](#DLM256015); or
-- (d) a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350)
-
-**review date** means—
-
-- (a) the day that is 26 weeks after the date on which the deduction plan is made; and
-- (b) each of the days on which there expire periods of 26 weeks that consecutively succeed the first period of 26 weeks described in paragraph (a); and
-- (c) the day on which the deduction plan expires.
-
-(2) If a deduction plan has been made and the deduction plan has been complied with up until a particular review date in accordance with subsection (3), the Commissioner must, on that review date,—
-
-- (a) review the incremental penalties in relation to the initial debt of the liable person that were unpaid at the time the deduction plan was made; and
-- (b) write off those penalties proportionally in accordance with subsection (4).
-
-(3) For the purposes of subsection (2), a deduction plan has been complied with up until a particular review date if all of the deductions and payments required to be made under relevant deduction notices by that date have been made in accordance with those notices.
-
-(4) For the purposes of subsection (2), the proportion of incremental penalties that must be written off must be calculated in accordance with the following formula:
-
-r = \[(a × c) ÷ b\] − d
-
-where—
-
-*r* is the amount of incremental penalty that is to be written off
-
-*a* is the total amount of the initial debt that has been paid since the deduction plan was made
-
-*b* is the initial debt
-
-*c* is the total amount of incremental penalties related to the initial debt of the liable person that were unpaid at the time the deduction plan was made
-
-*d* is the total amount of incremental penalties related to the initial debt of the liable person that have already been written off in accordance with this section since the deduction plan was made.
-
-(5) If an incremental penalty that is written off under this section has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the incremental penalty that has been paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135JA: inserted, on 1 April 2016, by [section 47](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495412) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135JA: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256072"></a>
 
 #### 135K Relief from incremental penalties in relation to arrangements entered into or made before 26 September 2006
 
-(1) For the purposes of this section,—
-
-**initial debt** means the amount the liable person owes at the commencement of this section in respect of financial support and related initial late payment penalties
-
-**payment agreement** means an agreement entered into before 26 September 2006 between a liable person and the Commissioner that—
-
-- (a) requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
-  - (i) the amount of the initial debt; and
-  - (ii) the amount of financial support (if any) that the person will become liable to pay during the term of the payment agreement; and
-- (b) is still in force immediately before this section comes into force
-
-**review date** means—
-
-- (a) the day that is 26 weeks after the commencement of this section; and
-- (b) each of the days on which there expire periods of 26 weeks that consecutively succeed the first period of 26 weeks described in paragraph (a); and
-- (c) in relation to—
-  - (i) a payment agreement, the day on which the payment agreement expires; and
-  - (ii) a specified deduction notice, the day on which the deduction notice is revoked
-
-**specified deduction notice** means a deduction notice given by the Commissioner under [section 154](#DLM256562) in relation to a liable person before 26 September 2006—
-
-- (a) for the purpose of collecting, in 1 sum or 2 or more deductions and payments,—
-  - (i) the amount of the initial debt; and
-  - (ii) the amount of financial support (if any) that the liable person will become liable to pay during the period in which the deduction notice is in force; and
-- (b) that is still in force immediately before 26 September 2006.
-
-(2) If a liable person has entered into a payment agreement, and the person has complied with the payment agreement up until a particular review date in accordance with subsection (3), the Commissioner must, on that review date,—
-
-- (a) review the incremental penalties in relation to the initial debt of the liable person that were unpaid at the commencement of this section; and
-- (b) write off those penalties proportionally in accordance with subsection (6).
-
-(3) For the purposes of subsection (2), a person has complied with the payment agreement up until a particular review date if—
-
-- (a) the person has paid every instalment in full that has fallen due in accordance with the agreement; or
-- (b) in the case of an agreement to pay 1 sum only, the person has paid that sum in accordance with that agreement.
-
-(4) If a specified deduction notice has been given to a person in relation to a liable person, and the person to whom that notice is given has complied with that notice up until a particular review date in accordance with subsection (5), the Commissioner must, on that review date,—
-
-- (a) review the incremental penalties in relation to the initial debt of the liable person that were unpaid at the commencement of this section; and
-- (b) write off those penalties proportionally in accordance with subsection (6).
-
-(5) For the purposes of subsection (4), a person has complied with a specified deduction notice up until a particular review date if all of the deductions and payments required to be made under the specified deduction notice by that date have been made in accordance with that notice.
-
-(6) For the purposes of subsections (2) and (4), the proportion of incremental penalties that must be written off must be calculated in accordance with the following formula:
-
-r = (a × c ÷ b) − d
-
-where—
-
-- (r) is the amount of incremental penalty that is to be written off
-- (a) is the total amount of the initial debt that has been paid since the commencement of this section
-- (b) is the initial debt
-- (c) is the total amount of incremental penalties in relation to the initial debt of the liable person that were unpaid at the commencement of this section
-- (d) is the total amount of incremental penalties related to the initial debt of the liable person that have already been written off in accordance with this section.
-
-(7) If an incremental penalty that is written off under this section has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the incremental penalty that has been paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135K: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135K heading: amended, on 1 April 2016, by [section 48(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071901) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135K(1) **payment agreement**: amended, on 1 April 2016, by [section 48(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071901) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135K(1) **specified deduction notice**: amended, on 1 April 2016, by [section 48(3)(a)](../2013/12-child-support-amendment-act-2013.md#DLM4071901) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135K(1) **specified deduction notice** paragraph (b): amended, on 1 April 2016, by [section 48(3)(b)](../2013/12-child-support-amendment-act-2013.md#DLM4071901) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135K: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256084"></a>
 
 #### 135L Writing-off of incremental penalties if non-compliance with arrangement
 
-(1) Subsection (2) applies if,—
-
-- (a) at the time of a review date in relation to a payment agreement under [section 135J](#DLM256062) or [135K](#DLM256072), the liable person has failed to pay any amount in accordance with the agreement; and
-- (b) the Commissioner is satisfied, in respect of each failure to make a payment in accordance with the payment agreement, that the circumstances in relation to the failure would, if they were related to the payment of a debt to which a penalty relates, entitle the Commissioner to grant relief under any of the provisions of [sections 135B to 135E](#DLM256038).
-
-(2) The Commissioner may disregard a failure to make a payment for the purpose of applying [section 135J](#DLM256062) or [135K](#DLM256072) as the case may be.
-
-(2A) Subsection (2B) applies if,—
-
-- (a) at the time of a review date in relation to a deduction plan under [section 135JA](#DLM6804050), there has been a failure to make any deduction and payment in accordance with a relevant deduction notice (as defined in section 135JA); and
-- (b) the Commissioner is satisfied, in respect of each failure to make a deduction and payment in accordance with a relevant deduction notice (as defined in [section 135JA](#DLM6804050)), that the circumstances in relation to the failure would, if they were related to the payment of a debt to which a penalty relates, entitle the Commissioner to grant relief under any of the provisions of [sections 135B to 135E](#DLM256038).
-
-(2B) The Commissioner may disregard a failure to make a deduction and payment for the purpose of applying [section 135JA](#DLM6804050).
-
-(3) Subsection (4) applies if,—
-
-- (a) at the time of a review date in relation to a specified deduction notice under [section 135K](#DLM256072), there has been a failure to make any deduction and payment in accordance with the specified deduction notice; and
-- (b) the Commissioner is satisfied, in respect of each failure to make a deduction and payment in accordance with the specified deduction notice, that the circumstances in relation to the failure would, if they were related to the payment of a debt to which a penalty relates, entitle the Commissioner to grant relief under [section 135B](#DLM256038), [135C](#DLM256041), or [135E](#DLM256045).
-
-(4) The Commissioner may disregard a failure to make a deduction and payment for the purpose of applying [section 135K](#DLM256072).
-
 <details><summary>Amendment history</summary>
 
-- Section 135L: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135L(2A): inserted, on 1 April 2016, by [section 48](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495425) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 135L(2B): inserted, on 1 April 2016, by [section 48](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495425) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135L: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256086"></a>
 
 #### 135M Relief from ongoing incremental penalties if payment agreement in force
 
-(1) This section applies if—
-
-- (a) an incremental penalty is by operation of law imposed on a person at the expiry of a 1-month period; and
-- (b) during that 1-month period, the person is liable to pay financial support, initial late payment penalties, or incremental penalties that are payable in 1 sum, or in 2 or more instalments, under a payment agreement entered into between the person and the Commissioner; and
-- (c) every sum or instalment payable under the payment agreement during that 1-month period has during that 1-month period been paid in full in accordance with the payment agreement.
-
-(2) The Commissioner must grant relief to the liable person—
-
-- (a) by writing off the incremental penalty referred to in subsection (1)(a); or
-- (b) if that incremental penalty has been paid, in whole or in part, by refunding to that person the whole or the part of that incremental penalty that has been paid, with or without writing off any part of that incremental penalty that has not been paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135M: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135M(1): replaced, on 1 April 2016, by [section 49](../2013/12-child-support-amendment-act-2013.md#DLM4071904) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135M: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256088"></a>
 
 #### 135N Relief from ongoing incremental penalties if deduction notice in force
 
-(1) This section applies if—
-
-- (a) an incremental penalty is by operation of law imposed on a person at the expiry of a 1-month period; and
-- (b) during that 1-month period, the person is liable to pay financial support, initial late payment penalties, or incremental penalties by way of deductions required to be made, and paid to the Commissioner, under a deduction notice given under [section 154](#DLM256562); and
-- (c) each deduction required during that 1-month period to be made, and paid to the Commissioner, under the deduction notice has during that 1-month period been made (even if it has not also been paid to the Commissioner) in accordance with the deduction notice.
-
-(2) The Commissioner must grant relief to the liable person—
-
-- (a) by writing off the incremental penalty referred to in subsection (1)(a); or
-- (b) if that incremental penalty has been paid, in whole or in part, by refunding to that person the whole or the part of that incremental penalty that has been paid, with or without writing off any part of that incremental penalty that has not been paid.
-
 <details><summary>Amendment history</summary>
 
-- Section 135N: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135N(1): replaced, on 1 April 2016, by [section 50](../2013/12-child-support-amendment-act-2013.md#DLM4071905) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135N: repealed, on 1 April 2021, by [section 51](../2021/6-child-support-amendment-act-2021.md#LMS439287) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
@@ -6728,11 +6462,12 @@ where—
 
 #### 135O Refunds paid out of Crown Bank Account without further appropriation
 
-Any refund made under [sections 135A to 135N](#DLM256036) must be paid out of a Crown Bank Account without further appropriation than this section.
+Any refund made under [sections 135A to 135G](#DLM256036) must be paid out of a Crown Bank Account without further appropriation than this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 135O: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135O: amended, on 1 April 2021, by [section 52](../2021/6-child-support-amendment-act-2021.md#LMS439547) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6762,7 +6497,7 @@ Any refund made under [sections 135A to 135N](#DLM256036) must be paid out of a 
 
 Where, in any month, an amount is paid to, or to be credited by, the Commissioner, or an amount is paid to and an amount is to be credited by the Commissioner, in relation to any person on account of financial support payable under this Act, the Commissioner shall, despite any direction given by or on behalf of the person, apply the amount of the payment or credit, or the sum of the amounts of the payment and credit, in payment successively as follows:
 
-- (a) any urgent financial assistance payable by the person in accordance with an order made under [section 116](#DLM255381):
+- (a) *\[Repealed\]*
 - (b) any money payable by the person by way of a lump sum in accordance with an order made under [section 109](#DLM255362):
 - (c) any child support payable by the person in respect of any days in that month in the order in which those days occurred:
 - (d) any child support debts for any days in any preceding months in the order in which those days occurred:
@@ -6772,6 +6507,7 @@ Where, in any month, an amount is paid to, or to be credited by, the Commissione
 
 <details><summary>Amendment history</summary>
 
+- Section 137(a): repealed, on 1 April 2021, by [section 53](../2021/6-child-support-amendment-act-2021.md#LMS302057) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 137(e): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 137(f): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
@@ -7142,7 +6878,7 @@ the amount is repayable by the payee to the Commissioner and is a debt due by th
 - (a) that amount was financial support; and
 - (b) the payee was a liable person.
 
-(6) [Sections 134](#DLM256023), [134A](#DLM6803402), and [135 to 135N](#DLM256026) (which relate to penalties and to relief from them) apply to an amount assessed under subsection (3) and to the payee unless the Commissioner, in the Commissioner's discretion under this subsection, determines that all of those sections do not apply to the amount assessed.
+(6) [Sections 134](#DLM256023), [134A](#DLM6803402), and [135 to 135G](#DLM256026) (which relate to penalties and to relief from them) apply to an amount assessed under subsection (3) and to the payee unless the Commissioner, in the Commissioner's discretion under this subsection, determines that all of those sections do not apply to the amount assessed.
 
 (7) The Commissioner must notify the payee in writing of a determination under subsection (6), and the determination may be combined with an assessment under subsection (3).
 
@@ -7151,6 +6887,7 @@ the amount is repayable by the payee to the Commissioner and is a debt due by th
 <details><summary>Amendment history</summary>
 
 - Section 151AA: inserted, on 1 April 2016, by [section 53](../2013/12-child-support-amendment-act-2013.md#DLM4837660) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 161 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 151AA(6): amended, on 1 April 2021, by [section 54](../2021/6-child-support-amendment-act-2021.md#LMS450610) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -8685,7 +8422,27 @@ Any refund of financial support under this Act may be made without further appro
 
 (5) Notwithstanding any other provision of this section, a person who is personally absent from New Zealand in the service in any capacity of the Government of New Zealand shall be deemed to be ordinarily resident in New Zealand during that absence.
 
+(6) The Commissioner may treat a child as ordinarily resident in New Zealand if the Commissioner is satisfied that the child is personally present in New Zealand and is likely to be ordinarily resident in New Zealand within the meaning of this section.
+
+(7) The Commissioner may treat a child as not ordinarily resident in New Zealand if the Commissioner is satisfied that the child is not personally present in New Zealand and is not likely to be ordinarily resident in New Zealand within the meaning of this section.
+
+(8) The Commissioner may treat a person other than a child as ordinarily resident in New Zealand if the Commissioner is satisfied that the person is personally present in New Zealand and intends to be ordinarily resident in New Zealand within the meaning of this section.
+
+(9) The Commissioner may treat a person other than a child as not ordinarily resident in New Zealand if the Commissioner is satisfied that the person is not personally present in New Zealand and does not intend to be ordinarily resident in New Zealand within the meaning of this section.
+
+(10) Subsections (6) to (9) apply despite subsections (2) to (4).
+
 1976 No 65 s 241; 1988 No 225 s 23(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 218(6): inserted, on 1 April 2021, by [section 56](../2021/6-child-support-amendment-act-2021.md#LMS302063) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 218(7): inserted, on 1 April 2021, by [section 56](../2021/6-child-support-amendment-act-2021.md#LMS302063) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 218(8): inserted, on 1 April 2021, by [section 56](../2021/6-child-support-amendment-act-2021.md#LMS302063) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 218(9): inserted, on 1 April 2021, by [section 56](../2021/6-child-support-amendment-act-2021.md#LMS302063) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 218(10): inserted, on 1 April 2021, by [section 56](../2021/6-child-support-amendment-act-2021.md#LMS302063) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
 
 <a id="DLM257329"></a>
 
@@ -10184,6 +9941,155 @@ The amendments made by [sections 43](../2016/1-taxation-annual-rates-for-201516-
 
 </details>
 
+<a id="LMS483568"></a>
+
+## Part 4 Provisions relating to Child Support Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483570"></a>
+
+#### 13 Interpretation in this Part
+
+In this Part,—
+
+**2021 Amendment Act** means the [Child Support Amendment Act 2021](../2021/6-child-support-amendment-act-2021.md#LMS301923)
+
+**commencement**, in relation to any provision of the 2021 Amendment Act, means the commencement of that provision
+
+**old**, in relation to a provision, means the provision as if the amendments made to the provision by the 2021 Amendment Act had not been made
+
+**old Act** means the [Child Support Act 1991](#DLM253150) as if the amendments made by the 2021 Amendment Act had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483572"></a>
+
+#### 14 2021 Amendment Act does not have retrospective effect
+
+Except as provided in this Part and in [section 2(2)](../2021/6-child-support-amendment-act-2021.md#LMS301928) of the 2021 Amendment Act, the old Act continues to apply in relation to financial support in respect of a child support year ending before 1 April 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483574"></a>
+
+#### 15 Amendments to section 5 (Children who qualify for child support)
+
+(1) The amendment to section 5(1) (financial independence qualification) made by [section 5(1)](../2021/6-child-support-amendment-act-2021.md#LMS301932) of the 2021 Amendment Act applies only to a child who turns 16 on or after commencement of section 5(1) of the 2021 Amendment Act.
+
+(2) The amendment to section 5 (age qualification) made by [section 5(2)](../2021/6-child-support-amendment-act-2021.md#LMS301932) of the 2021 Amendment Act applies only to a child who turns 18 on or after commencement of section 5(2) of the 2021 Amendment Act.
+
+(3) The old section 5 continues to apply if the child turned 18 before commencement of [section 5(2)](../2021/6-child-support-amendment-act-2021.md#LMS301932) of the 2021 Amendment Act as if section 5(2) of the 2021 Amendment Act had not been enacted.
+
+(4) The old section 5(4) continues to apply in relation to the child support year starting on 1 April 2015.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483576"></a>
+
+#### 16 Amendment to section 19 (When liability to pay child support starts)
+
+(1) The amendment to [section 19](#DLM253551) made by [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the 2021 Amendment Act applies only to applications for formula assessment of child support that are received by the Commissioner on or after commencement of section 6 of the 2021 Amendment Act.
+
+(2) The old section 19 continues to apply if the application was made before commencement of [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the 2021 Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483669"></a>
+
+#### 17 Insertion of section 81A (Amendments of assessments arising from living circumstances existing at time initial assessment made)
+
+Section 81A (as inserted by [section 18](../2021/6-child-support-amendment-act-2021.md#LMS301942) of the 2021 Amendment Act) applies on or after commencement, including if the assessment was made before commencement of section 18 of the 2021 Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483726"></a>
+
+#### 18 Insertion of section 87A (Four-year time bar for amendment of certain assessments)
+
+Section 87A (as inserted by [section 20](../2021/6-child-support-amendment-act-2021.md#LMS301943) of the 2021 Amendment Act) applies in respect of all child support years, whether ending before commencement or on or after commencement of section 20 of the 2021 Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483728"></a>
+
+#### 19 Savings provision about orders for offsetting of liabilities situations
+
+The repeal of [sections 105(2)(e)](#DLM255350) and [106B](#DLM6804019) by [sections 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) and [37](../2021/6-child-support-amendment-act-2021.md#LMS302051) of the 2021 Amendment Act does not affect—
+
+- (a) any order made under [section 106B](#DLM6804019) before commencement of [sections 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) and [37](../2021/6-child-support-amendment-act-2021.md#LMS302051) of the 2021 Amendment Act, which continues in full force and effect; or
+- (b) the power of the court in any proceedings that were commenced under [section 103B](#DLM255336) or [104](#DLM255345) before commencement of [sections 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) and [37](../2021/6-child-support-amendment-act-2021.md#LMS302051) of the 2021 Amendment Act but that were not completed, and the court may make an order under [section 106](#DLM255352) on the ground in section 105(2)(e) as if [sections 105(2)(e)](#DLM255350) and [106B](#DLM6804019) had not been repealed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483730"></a>
+
+#### 20 Amendments to section 134 (Penalties for late payment of financial support debts)
+
+The amendments to [section 134](#DLM256023) made by [section 42](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the 2021 Amendment Act apply to a financial support debt if the expiry of the seventh day after the due date falls on or after commencement of section 42 of the 2021 Amendment Act, but do not apply to a financial support debt if the expiry of the seventh day after the due date falls before commencement of that provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483732"></a>
+
+#### 21 Savings provision about relief from penalty if full or substantial compliance with payment arrangement entered into or made within 3-month period
+
+[Section 135GB](#DLM6803438) continues to apply during the period beginning on 1 April 2021 and ending with the commencement of [section 43](../2021/6-child-support-amendment-act-2021.md#LMS302056) of the 2021 Amendment Act (sixty-day grace period before penalties apply) as if section 135GB had not been repealed by the 2021 Amendment Act and as if section 135GB applies both to initial late payment penalties that are imposed under old section 134 and to penalties that are imposed under new section 134.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS483734"></a>
+
+#### 22 Amendment to section 152B (Offsetting child support payments)
+
+The amendment to [section 152B](#DLM6439592) made by [section 55](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the 2021 Amendment Act applies to all child support years, regardless of the period in which the liability to pay financial support arose or when an amount of financial support became due and payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
 <a id="DLM6439599"></a>
 
 ## Schedule 2 Care cost percentage
@@ -10742,7 +10648,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Child Support Amendment Act 2021 (2021 No 6): [section 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931)
+Child Support Amendment Act 2021 (2021 No 6): [section 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931), [7](../2021/6-child-support-amendment-act-2021.md#LMS301934), [11](../2021/6-child-support-amendment-act-2021.md#LMS310176), [23(1)](../2021/6-child-support-amendment-act-2021.md#LMS301947), [33](../2021/6-child-support-amendment-act-2021.md#LMS310239), [38](../2021/6-child-support-amendment-act-2021.md#LMS302417), [39](../2021/6-child-support-amendment-act-2021.md#LMS301949), [42](../2021/6-child-support-amendment-act-2021.md#LMS302055), [44–54](../2021/6-child-support-amendment-act-2021.md#LMS426796), [56](../2021/6-child-support-amendment-act-2021.md#LMS302063), [57](../2021/6-child-support-amendment-act-2021.md#LMS302064)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
@@ -10767,8 +10673,6 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [section 383](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645)
-
-Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
