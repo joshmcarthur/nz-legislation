@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2021-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 8 April 2021
 
 **Assent:** 28 April 1986
 
@@ -1029,14 +1029,17 @@ Trade Practices Act 1974 s 45B(1)–(3), (7) (Aust)
 
 #### 30 Prohibition on entering into or giving effect to cartel provision
 
-No person may—
+(1) No person may—
 
 - (a) enter into a contract or arrangement, or arrive at an understanding, that contains a cartel provision; or
 - (b) give effect to a cartel provision.
 
+(2) *See* [section 80](#DLM89442) for liability to a pecuniary penalty, and [section 82B](#LMS485452) for criminal liability, for contravention of this section.
+
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 30(2): inserted, on 8 April 2021, by [section 5](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11568) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 
 </details>
 
@@ -1112,19 +1115,19 @@ In this Act, in relation to a cartel provision,—
 
 **Exception for entering into cartel provision**
 
-(1) Nothing in [section 30(a)](#DLM88271) applies to a person in relation to a cartel provision if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision,—
+(1) Nothing in [section 30(1)(a)](#DLM88271) applies to a person in relation to a cartel provision if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision,—
 
 - (a) the person and 1 or more other parties to the contract, arrangement, or understanding are involved in a collaborative activity; and
 - (b) the cartel provision is reasonably necessary for the purpose of the collaborative activity.
 
 **Exceptions for giving effect to cartel provision**
 
-(2) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision if, at the time of giving effect to the cartel provision,—
+(2) Nothing in [section 30(1)(b)](#DLM88271) applies to a person in relation to a cartel provision if, at the time of giving effect to the cartel provision,—
 
 - (a) the person and 1 or more other parties to the contract, arrangement, or understanding that contains the provision are involved in a collaborative activity; and
 - (b) the cartel provision is reasonably necessary for the purpose of the collaborative activity.
 
-(3) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision that constitutes a restraint of trade if—
+(3) Nothing in [section 30(1)(b)](#DLM88271) applies to a person in relation to a cartel provision that constitutes a restraint of trade if—
 
 - (a) the person and 1 or more other parties to the contract, arrangement, or understanding that contains the provision were involved in a collaborative activity that has ended; and
 - (b) the cartel provision was reasonably necessary for the purpose of the collaborative activity; and
@@ -1142,6 +1145,9 @@ In this Act, in relation to a cartel provision,—
 <details><summary>Amendment history</summary>
 
 - Section 31: replaced, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 31(1): amended, on 8 April 2021, by [section 6(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11569) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 31(2): amended, on 8 April 2021, by [section 6(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11569) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 31(3): amended, on 8 April 2021, by [section 6(3)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11569) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 - Section 31(3)(a): amended, on 26 October 2018, by [section 19](../2018/42-commerce-amendment-act-2018.md#LMS72426) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
@@ -1474,9 +1480,9 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 (3) Nothing in [section 27(4)](#DLM88263) affects the enforceability of a provision in any contract to which subsection (1) or (2) applies.
 
-(4) Nothing in [section 30(a)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of restricting output or market allocating if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision, the circumstances in subsection (6) apply.
+(4) Nothing in [section 30(1)(a)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of restricting output or market allocating if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision, the circumstances in subsection (6) apply.
 
-(5) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of restricting output or market allocating if, at the time of giving effect to the provision, the circumstances in subsection (6) apply.
+(5) Nothing in [section 30(1)(b)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of restricting output or market allocating if, at the time of giving effect to the provision, the circumstances in subsection (6) apply.
 
 (6) The circumstances are that—
 
@@ -1501,6 +1507,8 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 14 August 2019, by [section 10](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335530) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 44A(4): amended, on 8 April 2021, by [section 7(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11570) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 44A(5): amended, on 8 April 2021, by [section 7(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11570) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 
 </details>
 
@@ -1508,9 +1516,9 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 #### 44B Further exception in relation to international liner shipping services (price fixing in relation to space on ship)
 
-(1) Nothing in [section 30(a)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of price fixing if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision, the circumstances in subsection (3) apply.
+(1) Nothing in [section 30(1)(a)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of price fixing if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision, the circumstances in subsection (3) apply.
 
-(2) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of price fixing if, at the time of giving effect to the provision, the circumstances in subsection (3) apply.
+(2) Nothing in [section 30(1)(b)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of price fixing if, at the time of giving effect to the provision, the circumstances in subsection (3) apply.
 
 (3) The circumstances are that—
 
@@ -1524,6 +1532,8 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44B: inserted, on 14 August 2019, by [section 10](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335530) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 44B(1): amended, on 8 April 2021, by [section 8(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11571) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 44B(2): amended, on 8 April 2021, by [section 8(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11571) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 
 </details>
 
@@ -6000,11 +6010,11 @@ as the case may be, to which the application relates, will in all the circumstan
 
 This section and [sections 65AA to 65AD](#LMS348997) are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-21
+2022-06-19
 
 [Commerce Act 1986](#DLM87622)
 
-Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (21 June 2021 (renewed by https://gazette.govt.nz/notice/id/2021-go935), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
+Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (19 December 2021 (renewed by https://gazette.govt.nz/notice/id/2021-go3885), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
 
 <details><summary>Amendment history</summary>
 
@@ -6702,15 +6712,17 @@ In any proceedings under this Part for a pecuniary penalty—
 
 #### 79B Relationship between pecuniary penalties and criminal liability
 
-(1) Once criminal proceedings against a person for an offence under [section 86B](#DLM1688027) or [87B](#DLM1688042) are determined, the High Court may not order the person to pay a pecuniary penalty in respect of the conduct, events, transactions, or other matters that were the subject of the criminal proceedings.
+(1) Once criminal proceedings against a person for an offence under [section 82B](#LMS485452), [86B](#DLM1688027), or [87B](#DLM1688042) are determined, the High Court may not order the person to pay a pecuniary penalty in respect of the conduct, events, transactions, or other matters that were the subject of the criminal proceedings.
 
-(2) Once civil proceedings against a person for a pecuniary penalty under this Part are determined, the person may not be convicted of an offence under [section 86B](#DLM1688027) or [87B](#DLM1688042) in respect of the conduct, events, transactions, or other matters that were the subject of the civil proceedings.
+(2) Once civil proceedings against a person for a pecuniary penalty under this Part are determined, the person may not be convicted of an offence under [section 82B](#LMS485452), [86B](#DLM1688027), or [87B](#DLM1688042) in respect of the conduct, events, transactions, or other matters that were the subject of the civil proceedings.
 
 (3) Any uncompleted proceedings for an order under this Act that a person pay a pecuniary penalty must be stayed if criminal proceedings are started or have already been started against the person for the same act or omission, or substantially the same act or omission, in respect of which the pecuniary penalty order is sought.
 
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 14 October 2008, by [section 12(1)](../2008/70-commerce-amendment-act-2008.md#DLM1432010) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 79B(1): amended, on 8 April 2021, by [section 9(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11573) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 79B(2): amended, on 8 April 2021, by [section 9(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11573) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 - Section 79B(3): inserted, on 15 August 2017, by [section 21](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188708) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 
 </details>
@@ -6782,7 +6794,9 @@ Trade Practices Act 1974 ss 76, 77 (Aust)
 (1) A body corporate must not indemnify any director, employee, or agent, or former director, employee, or agent, of the body corporate or of any of its interconnected bodies corporate (**person A**) in respect of—
 
 - (a) any pecuniary penalty imposed on person A by the court under [section 80](#DLM89442) in respect of a contravention of [section 30](#DLM88271); or
-- (b) any costs incurred by person A in defending any civil proceedings in which the pecuniary penalty referred to in paragraph (a) is imposed.
+- (b) any costs incurred by person A in defending any civil proceedings in which the pecuniary penalty referred to in paragraph (a) is imposed; or
+- (c) any penalty imposed on person A by the court following the conviction of person A under [section 82B](#LMS485452); or
+- (d) any costs incurred by person A in defending any criminal proceedings in which person A is convicted under [section 82B](#LMS485452).
 
 (2) An indemnity given in contravention of subsection (1) is void.
 
@@ -6791,6 +6805,9 @@ Trade Practices Act 1974 ss 76, 77 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 80A: replaced, on 15 August 2017, by [section 23](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188709) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 80A(1)(b): amended, on 8 April 2021, by [section 10(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11574) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 80A(1)(c): inserted, on 8 April 2021, by [section 10(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11574) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 80A(1)(d): inserted, on 8 April 2021, by [section 10(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11574) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 
 </details>
 
@@ -6933,9 +6950,102 @@ Trade Practices Act 1974 s 82 (Aust)
 - (a) whether a pecuniary penalty has been imposed on the defendant for a contravention involving the conduct concerned in the claim for exemplary damages; and
 - (b) if so, the amount of the pecuniary penalty.
 
+(3) The court may not order a person to pay exemplary damages in relation to conduct for which the person has been convicted of an offence under [section 82B](#LMS485452).
+
 <details><summary>Amendment history</summary>
 
 - Section 82A: inserted, on 26 May 2001, by [section 20](../2001/32-commerce-amendment-act-2001.md#DLM92704) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 82A(3): inserted, on 8 April 2021, by [section 11](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11575) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+
+</details>
+
+<a id="LMS485452"></a>
+
+#### 82B Offence relating to cartel prohibition
+
+(1) A person commits an offence if—
+
+- (a) the person,—
+  - (i) in contravention of [section 30(1)(a)](#DLM88271), enters into a contract or arrangement, or arrives at an understanding, that contains a cartel provision; and
+  - (ii) intends, at that time, to engage in price fixing, restricting output, or market allocating; or
+- (b) the person,—
+  - (i) in contravention of [section 30(1)(b)](#DLM88271), gives effect to a cartel provision; and
+  - (ii) intends, at the time the cartel provision is given effect to, to engage in price fixing, restricting output, or market allocating.
+
+(2) An individual who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 7 years or a fine not exceeding $500,000, or both.
+
+(3) A person other than an individual that commits an offence against this section is liable on conviction to a fine not exceeding the greater of the following:
+
+- (a) $10 million:
+- (b) either,—
+  - (i) if it can be readily ascertained and if the court is satisfied that the offence occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
+  - (ii) if the commercial gain cannot be readily ascertained, 10% of the turnover of the person and all its interconnected bodies corporate (if any) in each accounting period in which the contravention occurred.
+
+(4) *See* the exceptions set out in Part 2, which relate to conduct that would otherwise contravene [section 30(1)(a) or (b)](#DLM88271).
+
+<details><summary>Amendment history</summary>
+
+- Section 82B: inserted, on 8 April 2021, by [section 4](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11566) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+
+</details>
+
+<a id="LMS485454"></a>
+
+#### 82C Defence relating to exceptions to cartel prohibition
+
+(1) In a prosecution under [section 82B](#LMS485452), it is a defence if, at the time of the alleged contravention, the defendant believed on reasonable grounds that 1 or more of the exceptions set out in [Part 2](#DLM88261) applied in relation to the conduct that constituted the alleged contravention.
+
+(2) However, the defence does not apply if the defendant’s belief is based on ignorance, or mistake, of any matter of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 82C: inserted, on 8 April 2021, by [section 4](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11566) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+
+</details>
+
+<a id="LMS485460"></a>
+
+#### 82D Disclosure by defendant in cartel prosecution
+
+(1) A defendant that wishes to claim that an exception set out in [Part 2](#DLM88261) applied in relation to the conduct that constituted the alleged contravention, or to rely on the defence in [section 82C](#LMS485454), must—
+
+- (a) notify the prosecution of that fact within 20 working days after the defendant pleads not guilty (or at any later time with the leave of the court); and
+- (b) at the same time, provide sufficient details about the application of the relevant section to inform the prosecution about how the exception is claimed to have applied or how the defence will be relied on.
+
+(2) The court or the Registrar of the court must give written notice of the requirements in subsection (1) to a defendant who pleads not guilty.
+
+<details><summary>Amendment history</summary>
+
+- Section 82D: inserted, on 8 April 2021, by [section 4](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11566) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+
+</details>
+
+<a id="LMS485465"></a>
+
+#### 82E Consequences of failure to disclose under section 82D
+
+(1) This section applies if, at the hearing or trial of a defendant, the court is satisfied that—
+
+- (a) evidence sought to be adduced by the defendant is, or is based on, information that should have been disclosed to the prosecution under [section 82D](#LMS485460); and
+- (b) that information was not disclosed.
+
+(2) The court may—
+
+- (a) exclude the evidence; or
+- (b) with or without requiring the evidence to be disclosed, adjourn the hearing or trial; or
+- (c) admit the evidence if it is in the interests of justice to do so; or
+- (d) exercise its powers under any other enactment or rule of law that deals with the failure of a party to comply with the directions of the court.
+
+(3) However, if it appears to the court that the defendant was not given notice in accordance with [section 82D(2)](#LMS485460), the court—
+
+- (a) must not order the exclusion of evidence under subsection (2)(a); but
+- (b) must adjourn the hearing or trial if the prosecution requests an adjournment.
+
+2008 No 38 [s 34](../2008/38-criminal-disclosure-act-2008.md#DLM1378892)
+
+<details><summary>Amendment history</summary>
+
+- Section 82E: inserted, on 8 April 2021, by [section 4](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11566) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 
 </details>
 
@@ -8344,6 +8454,26 @@ For the purposes of this Act, judicial notice shall be taken in all courts and f
 
 </details>
 
+<a id="LMS485830"></a>
+
+#### 107 Cartel prosecutors panel
+
+(1) The Solicitor-General must appoint a cartel prosecutors panel for the purpose of enabling prosecutions under [section 82B](#LMS485452) to be taken speedily.
+
+(2) The Solicitor-General must consult with the chairperson before appointing the panel.
+
+(3) The panel must consist of those lawyers that the Solicitor-General considers appropriate.
+
+(4) Only members of the panel may conduct prosecutions under [section 82B](#LMS485452) on behalf of the Crown.
+
+(5) In this section, **lawyer** has the meaning given in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 107: inserted, on 8 April 2021, by [section 12](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS141671) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+
+</details>
+
 <a id="DLM89974"></a>
 
 #### 107 Annual report
@@ -8554,13 +8684,13 @@ For the purposes of this Act, the Commission may from time to time prescribe for
 
 #### 2 Transitional provisions for cartel prohibition under section 30
 
-(1) [Section 30(a)](#DLM88271) (which relates to entering into a contract or an arrangement, or arriving at an understanding, that contains a cartel provision) applies only to contracts, arrangements, or understandings that are entered into or arrived at after section 30 comes into force.
+(1) [Section 30(1)(a)](#DLM88271) (which relates to entering into a contract or an arrangement, or arriving at an understanding, that contains a cartel provision) applies only to contracts, arrangements, or understandings that are entered into or arrived at after section 30 comes into force.
 
-(2) [Section 30(b)](#DLM88271) (which relates to giving effect to a cartel provision in a contract, arrangement, or understanding) applies only to conduct occurring after section 30 comes into force, but applies whether the contract, arrangement, or understanding is entered into or arrived at before or after section 30 comes into force, and whether or not the contract, arrangement, or understanding has been suspended at any time.
+(2) [Section 30(1)(b)](#DLM88271) (which relates to giving effect to a cartel provision in a contract, arrangement, or understanding) applies only to conduct occurring after section 30 comes into force, but applies whether the contract, arrangement, or understanding is entered into or arrived at before or after section 30 comes into force, and whether or not the contract, arrangement, or understanding has been suspended at any time.
 
 (3) Subclauses (4) to (6) apply to a contract, arrangement, or understanding that was entered into or arrived at before the commencement of [section 30](#DLM88271) and that, at the time of that commencement, contained or may have contained a cartel provision.
 
-(4) Despite subclause (2), no proceedings under [section 80](#DLM89442), [80B](#DLM89458), [80C](#DLM89460), [81](#DLM89466), or [82](#DLM89467) may be commenced for a contravention of [section 30(b)](#DLM88271) or [80A](#DLM89447) occurring during the transitional period.
+(4) Despite subclause (2), no proceedings under [section 80](#DLM89442), [80B](#DLM89458), [80C](#DLM89460), [81](#DLM89466), or [82](#DLM89467) may be commenced for a contravention of [section 30(1)(b)](#DLM88271) or [80A](#DLM89447) occurring during the transitional period.
 
 (5) However,—
 
@@ -8574,6 +8704,14 @@ For the purposes of this Act, the Commission may from time to time prescribe for
 - (c) imposing a penalty or other remedy or making an order in proceedings to which subclause (5) applies.
 
 (7) In this section, **transitional period** means the 9-month period starting on the commencement of [section 30](#DLM88271).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2(1): amended, on 8 April 2021, by [section 13(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11576) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Schedule 1AA clause 2(2): amended, on 8 April 2021, by [section 13(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11576) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Schedule 1AA clause 2(3): amended, on 8 April 2021, by [section 13(3)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11576) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+
+</details>
 
 <a id="DLM7417542"></a>
 
@@ -9119,6 +9257,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+
+[Commerce (Criminalisation of Cartels) Amendment Act 2019](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11555) (2019 No 9)
 
 [Commerce Amendment Act 2018](../2018/42-commerce-amendment-act-2018.md#LMS25494) (2018 No 42)
 
