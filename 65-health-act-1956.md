@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 9 April 2021
 
 **Assent:** 25 October 1956
 
@@ -9179,7 +9179,7 @@ Cysticercosis
 
 Decompression sickness
 
-Lead absorption equal to or in excess of 0.48 µmol/ℓ
+Lead absorption equal to or in excess of 0.24 µmol/ℓ
 
 Poisoning arising from chemical contamination of environment
 
@@ -9189,6 +9189,7 @@ Trichinosis
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Section B: amended, on 9 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/35-infectious-and-notifiable-diseases-order-2021.md#LMS454198) of the Infectious and Notifiable Diseases Order 2021 (LI 2021/35).
 - Schedule 2 Section B: amended, on 3 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/202-infectious-and-notifiable-diseases-order-2007.md#DLM443051) of the Infectious and Notifiable Diseases Order 2007 (SR 2007/202).
 - Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(a)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 - Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(b)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
@@ -9753,6 +9754,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Infectious and Notifiable Diseases Order 2021](../../../secondary-legislation/pco-drafted/2021/35-infectious-and-notifiable-diseases-order-2021.md#LMS454193) (LI 2021/35)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
