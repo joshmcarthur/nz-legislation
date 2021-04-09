@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2021
+**Version as at:** 9 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -67,7 +67,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **airport** has the meaning given by subclause (2)
 
-**confirmed allocation** means a confirmed allocation in the managed isolation allocation system to enter an MIQF in New Zealand
+**confirmed allocation** has the meaning given by [clause 15H](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
 **evidence of a confirmed allocation** means—
 
@@ -85,7 +85,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
 
-**managed isolation allocation system** means a Web-based managed isolation allocation system operated by or on behalf of the New Zealand Government
+**managed isolation allocation system** has the meaning given by [clause 15H](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
 **medical examination and testing** means examination or testing that involves only 1 or more of the following:
 
@@ -119,14 +119,13 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - Clause 4(1) **airport**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **airside**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **airside condition**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
-- Clause 4(1) **confirmed allocation**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
-- Clause 4(1) **confirmed allocation**: amended, at 11.59 pm on 20 December 2020, by [clause 4(3)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **confirmed allocation**: replaced, at 11.59 pm on 9 April 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
 - Clause 4(1) **evidence of a confirmed allocation**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
 - Clause 4(1) **exempt person**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **fellow traveller**: replaced, at 11.59 pm on 4 October 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **higher-risk route**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **higher-risk route**: amended, at 11.59 pm on 20 December 2020, by [clause 4(4)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
-- Clause 4(1) **managed isolation allocation system**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
+- Clause 4(1) **managed isolation allocation system**: replaced, at 11.59 pm on 9 April 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
 - Clause 4(1) **MIQF**: inserted, at 11.59 pm on 20 December 2020, by [clause 4(5)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **overseas airside condition**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **place of isolation or quarantine**: replaced, at 11.59 pm on 20 December 2020, by [clause 4(6)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
@@ -1008,6 +1007,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) (LI 2021/1)
 
