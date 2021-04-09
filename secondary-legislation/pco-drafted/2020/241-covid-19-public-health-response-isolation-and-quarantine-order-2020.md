@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2020-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2020
+**Version as at:** 9 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -643,7 +643,141 @@ A relevant worker is permitted to leave the accommodation notified to the Minist
 
 <a id="LMS401731"></a>
 
-## Part 2 Security of managed isolation and quarantine facilities
+## Part 2 Management of isolation and quarantine facilities
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: replaced, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479127"></a>
+
+### Subpart 1 Management of MIQF allocations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479121"></a>
+
+#### 15H Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**chief executive** means the chief executive of MBIE
+
+**confirmed allocation** means a confirmed allocation issued under the managed isolation allocation system to a low-risk MIQF
+
+**managed isolation allocation system** means a managed isolation allocation system operated by or on behalf of the New Zealand Government
+
+**New Zealander** means a person who—
+
+- (a) is a New Zealand citizen; or
+- (b) holds, or is deemed to hold, a permanent resident visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15H: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479122"></a>
+
+#### 15I Chief executive responsible for operation of managed isolation allocation system
+
+(1) The chief executive is responsible for the operation of the managed isolation allocation system.
+
+(2) The chief executive must ensure that the managed isolation allocation system does not at any time permit the issue of more confirmed allocations than the number of available allocations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15I: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479123"></a>
+
+#### 15J Issue of confirmed allocations
+
+(1) A person may obtain a confirmed allocation by—
+
+- (a) registering on the managed isolation allocation system online portal and obtaining a voucher (an **online allocation**); or
+- (b) applying to the chief executive in the form approved by the chief executive and submitting supporting evidence (an **offline allocation**).
+
+(2) The Minister must determine the apportionment between the issue of online allocations and offline allocations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15J: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479124"></a>
+
+#### 15K Online allocations
+
+(1) Online allocations to low-risk MIQFs may be issued on a basis that the Minister decides.
+
+(2) In making a decision under subclause (1), the Minister must take into account—
+
+- (a) the right of New Zealanders to enter New Zealand; and
+- (b) the need to mitigate, so far as possible, the social, economic, and other impacts of COVID-19.
+
+(3) The basis on which online allocations to low-risk MIQFs are issued may—
+
+- (a) distinguish between different classes of persons entering New Zealand (for example, between New Zealanders and non-New Zealanders); and
+- (b) prioritise allocations as between different classes of persons; and
+- (c) reserve for a particular class, or any classes, of persons a specific proportion of allocations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15K: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479125"></a>
+
+#### 15L Offline allocations
+
+(1) Offline allocations to low-risk MIQFs may be issued to persons meeting the criteria decided by the Minister and published from time to time by the chief executive on MBIE’s Internet site.
+
+(2) A person may apply to the chief executive for an offline allocation and the chief executive must, as soon as is reasonably practicable, determine that application.
+
+(3) If the chief executive is satisfied that an application meets the criteria, the chief executive may issue to the applicant an offline allocation to a low-risk MIQF.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15L: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479126"></a>
+
+#### 15M Amendment and cancellation of allocations
+
+The chief executive of MBIE may at any time—
+
+- (a) amend an online or offline allocation issued to any person (for example, if the starting date for isolation specified in an offline allocation issued to an individual is required to be changed because of a travel delay):
+- (b) cancel an online or offline allocation issued to any person (for example, if the person no longer requires the allocation, or can no longer use the allocation because of a cancelled flight).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15M: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+<a id="LMS479112"></a>
+
+### Subpart 2 Management of MIQF security
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
 
 <a id="LMS401727"></a>
 
@@ -685,13 +819,19 @@ The chief executive of MBIE may appoint a person as the site manager or deputy s
 
 #### 19 Revocation
 
-The [COVID-19 Public Health Response (Security of Managed Isolation and Quarantine Facilities) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/221-covid-19-public-health-response-security-of-managed-isolation-and-quarantine.md) (LI 2020/221) is revoked.
-
 2020-09-06
 
 [COVID-19 Public Health Response (Security of Managed Isolation and Quarantine Facilities) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/221-covid-19-public-health-response-security-of-managed-isolation-and-quarantine.md)
 
 at 11.59 pm on 6 September 2020
+
+<details><summary>Amendment history</summary>
+
+- Clause 19: revoked, at 11.59 pm on 9 April 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS401747"></a>
 
@@ -1175,6 +1315,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
 
 COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330): [Part 2](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437701)
 
