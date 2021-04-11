@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2021
+**Version as at:** 11 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -181,7 +181,7 @@ Nothing in this order limits or affects the immunities of any foreign military a
 
 <a id="LMS441762"></a>
 
-#### 7B Certain air carriers to comply with other requirements
+#### 7B Certain air carriers to comply with requirements relating to pre-departure testing
 
 (1) This clause applies to any air carrier that is responsible for, or has a commercial obligation in, the transporting of a person (other than an exempt person) on a flight or a multi-leg flight from a specified place to New Zealand.
 
@@ -192,6 +192,36 @@ Nothing in this order limits or affects the immunities of any foreign military a
 <details><summary>Amendment history</summary>
 
 - Clause 7B: inserted, at 11.59 pm on 15 January 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
+- Clause 7B heading: replaced, at 4 pm on 11 April 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
+
+</details>
+
+<a id="LMS481614"></a>
+
+#### 7C Certain air carriers to comply with requirements relating to travel from India
+
+(1) This clause applies to any air carrier that is responsible for, or has a commercial obligation in, the transporting of a person (other than an exempt person) on a flight or a multi-leg flight from another country to New Zealand.
+
+(2) The air carrier must not cause an aircraft to arrive in New Zealand unless it has taken the steps set out in subclause (3) or (4).
+
+**Flights departing from India**
+
+(3) If the flight departs from India, the air carrier must take reasonable steps to ensure that the person does not board the flight.
+
+**Flights departing from other countries**
+
+(4) If the flight departs from a country other than India, the air carrier must take reasonable steps to ensure that the person,—
+
+- (a) when checking in for the flight or initially checking in for the multi-leg flight, is informed that the person is prohibited from entering New Zealand under [clause 8A](#LMS481617) if they have been in India within the 14 days immediately before the date of their arrival in New Zealand; and
+- (b) does not board the flight unless the person has stated verbally (or by other means of communication if verbal communication is not possible) that they have not been in India within that period.
+
+(5) A person has **been in India** even if they were in the country only for the purposes of transit.
+
+(6) In this clause, **exempt person** means a person who is exempt from [clause 8A](#LMS481617) by or under this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7C: inserted, at 4 pm on 11 April 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
 
 </details>
 
@@ -290,6 +320,22 @@ Nothing in this order limits or affects the immunities of any foreign military a
 - Clause 8(4A): amended, at 11.59 pm on 15 January 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
 - Clause 8(4B): inserted, at 11.59 pm on 15 January 2021, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
 - Clause 8(5): replaced, at 11.59 pm on 15 January 2021, by [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
+
+</details>
+
+<a id="LMS481617"></a>
+
+#### 8A Obligations on persons arriving in New Zealand by air having been in India
+
+(1) A person must not arrive in New Zealand by air if they have been in India within the 14 days immediately before the date of their arrival.
+
+(2) A person has **been in India** even if they were in the country only for the purposes of transit.
+
+(3) To avoid doubt, a person who arrives in New Zealand in breach of subclause (1) must still comply with [clause 8](#LMS403374).
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted, at 4 pm on 11 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
 
 </details>
 
@@ -505,6 +551,36 @@ A member of the New Zealand Police arriving in New Zealand by air is exempt from
 
 - Clause 18: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 18: amended, at 11.59 pm on 15 January 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
+
+</details>
+
+### Exemptions from clause 8A
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, at 4 pm on 11 April 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
+
+</details>
+
+<a id="LMS481627"></a>
+
+#### 18A Exemptions relating to persons arriving in New Zealand by air having been in India
+
+(1) The following persons are exempt from [clause 8A](#LMS481617):
+
+- (a) a person who is entitled to any immunity from jurisdiction by or under—
+  - (i) the [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) (other than a person referred to in [section 10D(2)(d)](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388064) of that Act) or the [Consular Privileges and Immunities Act 1971](../../../act/public/1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288); or
+  - (ii) any order under either of those Acts:
+- (b) a person who is a member of the New Zealand Defence Force and returning from service outside New Zealand:
+- (c) an aircrew member:
+- (d) a person who is on an aircraft that is required to stop for non-traffic purposes in New Zealand:
+- (e) a person who is granted (or who is a member of a class of persons that is granted) an exemption for humanitarian reasons under [clause 27B](#LMS481622).
+
+(2) In this clause, **stop for non-traffic purposes** means to land for any purpose other than taking on or discharging passengers, cargo, or mail.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18A: inserted, at 4 pm on 11 April 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
 
 </details>
 
@@ -748,6 +824,27 @@ Despite anything in [clause 10](#LMS439165), the Director-General may exempt any
 
 </details>
 
+<a id="LMS481622"></a>
+
+#### 27B Power for Director-General to grant exemptions from clause 8A for humanitarian reasons
+
+(1) The Director-General may exempt any person or class of persons from [clause 8A](#LMS481617) for humanitarian reasons.
+
+(2) The Director-General may impose conditions on the exemption as the Director-General considers necessary.
+
+(3) An exemption for any specified person must be notified in writing to the applicant and the exempt person.
+
+(4) An exemption for any class of persons must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 27B: inserted, at 4 pm on 11 April 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
+
+</details>
+
 <a id="LMS403389"></a>
 
 ## Part 3 Exemptions
@@ -984,6 +1081,28 @@ at 11.59 pm on 6 September 2020
 
 There are no transitional, savings, or related provisions relating to this order as made.
 
+<a id="LMS481625"></a>
+
+## Part 2 Provisions relating to COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, at 4 pm on 11 April 2021, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
+
+</details>
+
+<a id="LMS481624"></a>
+
+#### 1 Exemption from clause 8A if multi-leg flight departed before 4 pm on 11 April 2021
+
+A person is exempt from [clause 8A](#LMS481617) if they departed on a multi-leg flight to New Zealand before 4 pm on 11 April 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, at 4 pm on 11 April 2021, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/64).
+
+</details>
+
 Dated at Wellington this 4th day of September 2020.
 
 Hon Chris Hipkins,<br>Minister of Health.
@@ -1007,6 +1126,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md) (LI 2021/64)
 
 COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
 
