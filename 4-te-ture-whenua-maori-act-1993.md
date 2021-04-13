@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2021-02-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2021-04-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 February 2021
+**Version as at:** 13 April 2021
 
 **Other title:** Maori Land Act 1993
 
@@ -4543,6 +4543,22 @@ The Registrar-General of Land shall not register any instrument affecting Maori 
 
 - Section 128(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 128(1A): inserted, on 6 February 2021, by [section 34](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS224906) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS486038"></a>
+
+#### 128A Registrar may advise local authority whether rating units were previously part of same block of Maori freehold land
+
+(1) This section applies if a local authority makes an application under section 20A(4) of the Local Government (Rating) Act 2002 for a determination as to whether 2 or more rating units were previously part of the same block of Maori freehold land.
+
+(2) The Registrar may make a determination as to whether the rating units were previously part of the same block of Maori freehold land.
+
+(3) The Registrar may decline to make a determination if satisfactory evidence is unavailable.
+
+<details><summary>Amendment history</summary>
+
+- Section 128A: inserted, on 13 April 2021, by [section 80](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291691) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
@@ -9553,6 +9569,21 @@ The Maori Land Court may at any time, on the application of any person or of its
 
 </details>
 
+<a id="LMS486042"></a>
+
+#### 330B Obligation to notify territorial authority of occupation order
+
+The Registrar of the Maori Land Court must notify the relevant local authority of—
+
+- (a) any occupation order made under [section 328](#DLM292863); and
+- (b) any amendment or cancellation of an occupation order made under [section 330](#DLM292869).
+
+<details><summary>Amendment history</summary>
+
+- Section 330B: inserted, on 13 April 2021, by [section 81](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290603) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="DLM292872"></a>
 
 #### 331 Regulations
@@ -10687,6 +10718,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 80–81](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291691)
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [Part 1](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155279)
 
