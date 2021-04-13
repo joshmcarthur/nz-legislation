@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Māori Land Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 February 2021
+**Version as at:** 13 April 2021
 
 Jerry Mateparae, Governor-General
 
@@ -407,6 +407,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (m) | order for name to be included in roll of beneficiaries under section 13(4) of the Orakei Act 1991 | – | 60 |
 |  | (n) | order vesting land (or interest in land) acquired by Māori Trustee in persons or body corporate beneficially interested under [section 39(5)](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282906) of the Māori Trustee Act 1953 | – | 60 |
 |  | (o) | determination of use of audio-visual links in civil proceeding under [section 7](../../../act/public/2010/94-courts-remote-participation-act-2010.md#DLM2600759) of the Courts (Remote Participation) Act 2010 | – | 20 |
+|  | (p) | determination whether rating units were previously part of the same block of Māori freehold land | [128A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS486038) | 60 |
 | 26 | Filing an application in relation to the Wi Pere Trust under the [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md#DLM229597) |  | – | 20 |
 | 27 | Filing an application under any section of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) not specifically mentioned in this schedule |  | – | 60 |
 | 28 | Filing an application under any legislative provision (not being [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)) not specifically mentioned in this schedule |  | – | 200 |
@@ -419,6 +420,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 - Schedule Part 12 item 23(g): replaced, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule Part 12 item 23A: inserted, on 6 February 2021, by [section 105(1)](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Schedule Part 12 item 25 paragraph (aa): inserted, on 6 February 2021, by [section 105(2)](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Schedule Part 12 item 25 paragraph (p): inserted, on 13 April 2021, by [section 103](../../../act/public/2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS306232) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Schedule Part 12 item 26: amended, on 12 May 2017, by [section 11(2)](../../../act/public/2017/18-maori-purposes-act-2017.md#DLM6532431) of the Māori Purposes Act 2017 (2017 No 18).
 
 </details>
@@ -444,6 +446,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [section 103](../../../act/public/2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS306232)
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 105](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355)
 
