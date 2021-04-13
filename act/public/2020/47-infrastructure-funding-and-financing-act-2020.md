@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 April 2021
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Housing and Urban Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1316,7 +1324,18 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 (1) For the purpose of agreeing on the terms of a levy remission policy or a levy postponement policy (or agreeing not to have 1 or either of those policies) in relation to rating units located on Maori freehold land, the responsible SPV and the responsible levy authority must have regard to the matters and objectives set out in [Schedule 11](../2002/84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002, which applies with all necessary modifications.
 
+(1A) [Section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 (remission of rates for Maori freehold land under development) applies to a levy under this Act.
+
+(1B) However, the responsible levy authority may remit a levy under [section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 only with the consent of the responsible SPV.
+
 (2) In this section, **Maori freehold land** has the same meaning as in [section 11(2)](#LMS284320).
+
+<details><summary>Amendment history</summary>
+
+- Section 77(1A): inserted, on 13 April 2021, by [section 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 77(1B): inserted, on 13 April 2021, by [section 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS252589"></a>
 
@@ -1378,6 +1397,7 @@ The responsible levy authority may take recovery action in relation to unpaid le
 
 - (a) [section 61](../2002/6-local-government-rating-act-2002.md#DLM132719) (default by person other than owner):
 - (b) [section 62](../2002/6-local-government-rating-act-2002.md#DLM132720) (recovery of rates if owner in default):
+- (ba) [section 62A](../2002/6-local-government-rating-act-2002.md#LMS483982) (person actually using certain abandoned general land liable for rates):
 - (c) [section 63](../2002/6-local-government-rating-act-2002.md#DLM132722) (legal proceedings to recover rates):
 - (d) [section 64](../2002/6-local-government-rating-act-2002.md#DLM132723) (service of summons):
 - (e) [section 65](../2002/6-local-government-rating-act-2002.md#DLM132724) (limitation of time for recovery of rates):
@@ -1394,15 +1414,27 @@ The responsible levy authority may take recovery action in relation to unpaid le
 - (p) [section 76](../2002/6-local-government-rating-act-2002.md#DLM132739) (application of balance of proceeds):
 - (q) [section 84](../2002/6-local-government-rating-act-2002.md#DLM132752) (Crown land held on lease or licence).
 
+<details><summary>Amendment history</summary>
+
+- Section 82(2)(ba): inserted, on 13 April 2021, by [section 70](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464731) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS273021"></a>
 
 #### 83 Legal proceedings to recover levy
 
 (1) A responsible SPV may commence proceedings to recover as a debt due a levy that remains unpaid for 4 months after the due date for payment.
 
-(2) [Sections 63 to 76](../2002/6-local-government-rating-act-2002.md#DLM132722) (other than [sections 75 to 75B](../2002/6-local-government-rating-act-2002.md#DLM132736)) of the Local Government (Rating) Act 2002 apply to those proceedings.
+(2) [Sections 62A to 76](../2002/6-local-government-rating-act-2002.md#LMS483982) (other than [sections 75 to 75B](../2002/6-local-government-rating-act-2002.md#DLM132736)) of the Local Government (Rating) Act 2002 apply to those proceedings.
 
 (3) [Section 84](#LMS273022) of this Act applies instead of [sections 75 to 75B](../2002/6-local-government-rating-act-2002.md#DLM132736) of the Local Government (Rating) Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 13 April 2021, by [section 71](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464732) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS273022"></a>
 
@@ -2846,20 +2878,20 @@ In [section 4](../2010/98-utilities-access-act-2010.md#DLM2248933), insert in th
 >
 > **SPV** means a responsible SPV that is identified by a levy order made under the Infrastructure Funding and Financing Act 2020 as having responsibility for the construction of eligible infrastructure
 
-**Legislative history**
+**Reprints notes**
 
-2019-12-12 Introduction (Bill 204–1)
+### 1 General
 
-2019-12-17 First reading and referral to Transport and Infrastructure Committee
+This is a reprint of the Infrastructure Funding and Financing Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-06-24 Reported from Transport and Infrastructure Committee
+### 2 Legal status
 
-(Bill 204–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-07-21 Second reading
+### 3 Editorial and format changes
 
-2020-07-22 Committee of the whole House, third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-08-06 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Housing and Urban Development.
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726), [70](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464731), [71](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464732)
