@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 13 April 2021
 
 **Assent:** 10 October 1975
 
@@ -1506,6 +1506,8 @@ Ngāti Awa Claims Settlement Act 2005, [section 15(3) and (4)](../2005/28-ngati-
 
 Ngāti Hauā Claims Settlement Act 2014, [section 15(4) and (5)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658034)
 
+Ngāti Hinerangi Claims Settlement Act 2021, [section 15(4) and (5)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252222)
+
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, [section 25(4) and (5)](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954834)
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014, [section 15(6) and (7)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541024)
@@ -1596,6 +1598,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 13 April 2021, by [section 16(2)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252224) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
 - Schedule 3: amended, on 1 August 2019, by [section 16(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48129) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
 - Schedule 3: amended, on 19 December 2018, by [section 16(2)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381852) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Schedule 3: amended, on 14 September 2018, by [section 16(2)](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072430) of the Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28).
@@ -1663,6 +1666,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11): [section 16](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252224)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
