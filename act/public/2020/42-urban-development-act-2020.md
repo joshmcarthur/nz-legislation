@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 13 April 2021
 
 **Assent:** 6 August 2020
 
@@ -4068,7 +4068,7 @@ A relevant territorial authority must—
 **Recovery of unpaid rates**
 
 - (i) [sections 59](../2002/6-local-government-rating-act-2002.md#DLM132716) and [60](../2002/6-local-government-rating-act-2002.md#DLM132717) (recovery of unpaid rates):
-- (j) [sections 61](../2002/6-local-government-rating-act-2002.md#DLM132719) and [62](../2002/6-local-government-rating-act-2002.md#DLM132720) (recovery from persons other than owner):
+- (j) [sections 61 to 62A](../2002/6-local-government-rating-act-2002.md#DLM132719) (recovery from persons other than owner):
 - (k) [sections 63 to 66](../2002/6-local-government-rating-act-2002.md#DLM132722) (legal proceedings to recover rates):
 - (l) [sections 67 to 76](../2002/6-local-government-rating-act-2002.md#DLM132727) (rating sales and leases):
 - (m) [sections 77 to 83](../2002/6-local-government-rating-act-2002.md#DLM132741) (abandoned land):
@@ -4087,6 +4087,12 @@ A relevant territorial authority must—
 **Section 75 of Local Government (Rating) Act 2002**
 
 (5) In applying [section 75](../2002/6-local-government-rating-act-2002.md#DLM132736) of that Act, the reference to the district must be read as a reference to the project area.
+
+<details><summary>Amendment history</summary>
+
+- Section 206(1)(j): amended, on 13 April 2021, by [section 94](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464747) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Remission and postponement of rates
 
@@ -4155,6 +4161,8 @@ A relevant territorial authority must record targeted rates that are remitted un
 
 (2) In applying [Part 4](../2002/6-local-government-rating-act-2002.md#DLM132768) of that Act, a reference to a local authority's policy on the remission and postponement of rates on Māori freehold land must be read as a reference to the relevant policy on the remission and postponement of rates on Māori freehold land.
 
+(2A) A relevant territorial authority may remit targeted rates under [section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 only with the consent of Kāinga Ora.
+
 **Order exempting Māori freehold land from rates**
 
 (3) An Order in Council under [section 116](../2002/6-local-government-rating-act-2002.md#DLM133111) of the Local Government (Rating) Act 2002—
@@ -4168,6 +4176,12 @@ A relevant territorial authority must record targeted rates that are remitted un
 
 - (a) the relevant policy on the remission and postponement of rates on Māori freehold land; and
 - (b) the objectives set out in [Schedule 11](../2002/84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 211(2A): inserted, on 13 April 2021, by [section 99](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464754) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Rating information database and rates records
 
@@ -6612,5 +6626,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 94](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464747) and [99](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464754)
 
 Urban Development Act 2020 (2020 No 42): [section 298](#LMS376985)
