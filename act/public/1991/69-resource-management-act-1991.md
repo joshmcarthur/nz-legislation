@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 13 April 2021
 
 **Assent:** 22 July 1991
 
@@ -29963,6 +29963,8 @@ Ngāti Awa Claims Settlement Act 2005
 
 Ngāti Hauā Claims Settlement Act 2014
 
+Ngāti Hinerangi Claims Settlement Act 2021
+
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014
@@ -30058,6 +30060,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Schedule 11 Ngāti Hauā Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 43(2)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658092) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
+- Schedule 11 Ngāti Hinerangi Claims Settlement Act 2021: inserted, on 13 April 2021, by [section 47(2)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
 - Schedule 11 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 55](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954900) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
 - Schedule 11 Ngāti Koroki Kahukura Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 34(2)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541067) of the Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74).
 - Schedule 11 Ngāti Kuri Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 121(2)](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6056298) of the Ngāti Kuri Claims Settlement Act 2015 (2015 No 76).
@@ -31153,6 +31156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11): [section 47](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
