@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2021
+**Version as at:** 13 April 2021
 
 **Assent:** 24 December 2002
 
@@ -10754,6 +10754,48 @@ The relevant amendments do not apply to a local government reorganisation for wh
 
 </details>
 
+<a id="LMS485922"></a>
+
+## Part 4 Provisions relating to Local Government (Rating of Whenua Māori) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 13 April 2021, by [section 78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS485921"></a>
+
+#### 22 Delayed effective date of requirement for certain funding and financial policies to support principles in Preamble to Te Ture Whenua Maori Act 1993
+
+(1) [Section 102(3A)](#DLM172359) (as inserted by [section 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598) of the Local Government (Rating of Whenua Māori) Amendment Act 2021) does not apply to any policy adopted before the effective date for the relevant policy.
+
+(2) The policies referred to in [section 102(3A)](#DLM172359) must—
+
+- (a) be reviewed for compliance with that section by the effective date for the relevant policy; and
+- (b) be amended or replaced as required in order to achieve compliance with that section on or before the effective date.
+
+(3) If a local authority amends its revenue and financing policy under [section 93(4)](#DLM172344) before 1 July 2024 solely for the purpose of complying with [section 102(3A)](#DLM172359), the amendment is not required to be audited in accordance with [sections 93D(4)](#DLM6236841) and [94](#DLM172346).
+
+(4) In this clause,—
+
+**commencement date** means the commencement of [section 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598) of the Local Government (Rating of Whenua Māori) Amendment Act 2021
+
+**effective date** means,—
+
+- (a) for a revenue and financing policy adopted under [section 102(1)](#DLM172359), 1 July 2024:
+- (b) for a policy on development contributions or financial contributions adopted under [section 102(1)](#DLM172359), the date of the completion of the first review of the policy in accordance with [section 106(6)](#DLM172364) that commenced after the commencement date:
+- (c) for a policy on the remission and postponement of rates on Māori freehold land adopted under [section 102(1)](#DLM172359), 1 July 2022:
+- (d) for any rates remission policy or rates postponement policy adopted under [section 102(3)](#DLM172359), the earlier of—
+  - (i) 1 July 2024; and
+  - (ii) the date of the completion of the first review of the policy under [section 109(2A)](#DLM172372) or [110(2A)](#DLM172374) that commenced after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 13 April 2021, by [section 78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS350282"></a>
 
 ## Part 4 Provisions relating to COVID-19 Response (Further Management Measures) Legislation Act 2020
@@ -14269,11 +14311,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-06-21
+2021-09-20
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2021-go935) now expires on 21 June 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2021-go2283) now expires on 20 September 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -21073,6 +21115,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [section 78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
