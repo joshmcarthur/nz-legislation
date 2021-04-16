@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Biosecurity (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2021-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 16 April 2021
 
 Jerry Mateparae, Governor-General
 
@@ -69,8 +69,6 @@ In this order, unless the context otherwise requires,—
 
 **exempt traveller** means a traveller who is exempt from the levy under [clause 9(1)](#DLM6642069)
 
-**initial levy period** means the period of 30 months beginning with 1 January 2016 and ending with 30 June 2018
-
 **international air service licensee** means a person who is licensed to carry on a scheduled international air service in New Zealand under [Part 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
 **international aircraft** means an aircraft that—
@@ -80,14 +78,14 @@ In this order, unless the context otherwise requires,—
 
 **international cruise business** means a business that involves operating ships, boats, or other vessels for international cruises, if places on the cruises are purchased by or for members of the public on the basis of schedules or itineraries that are publicly available or are made available to members of the public upon request
 
-**levy**, except in [clauses 4 to 8](#DLM6642064), includes any goods and services tax payable on the levy
+**levy**, except in [clauses 4A to 8](#LMS486169), includes any goods and services tax payable on the levy
 
 **levy period** means—
 
-- (a) the initial levy period; or
+- (a) the special levy period; or
 - (b) a later period of 12, 24, or 36 months beginning with 1 July and ending with 30 June
 
-**non-levy funded exempt traveller** means a traveller who is exempt from the levy under any of paragraphs (e) to (i) of [clause 9(1)](#DLM6642069) (whether or not the traveller is also exempt under any of paragraphs (a) to (d) of clause 9(1))
+**non-levy funded exempt traveller** means a traveller who is exempt from the levy under any of paragraphs (e) to (g) of [clause 9(1)](#DLM6642069) (whether or not the traveller is also exempt under any of paragraphs (a) to (d) of clause 9(1))
 
 **non-passenger commercial craft** means a craft—
 
@@ -102,36 +100,81 @@ In this order, unless the context otherwise requires,—
 
 **scheduled international air service** has the meaning given by [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
+**special levy period** means the period beginning on 16 April 2021 and ending on 30 June 2022
+
 **traveller** has the meaning given by [section 140AA(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3 **initial levy period**: revoked, on 16 April 2021, by [clause 4(1)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 3 **levy**: amended, on 16 April 2021, by [clause 4(2)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 3 **levy period** paragraph (a): replaced, on 16 April 2021, by [clause 4(3)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 - Clause 3 **levy period** paragraph (b): amended, on 1 July 2018, by [clause 4](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44413) of the Biosecurity (Border Processing Levy) Amendment Order 2018 (LI 2018/89).
+- Clause 3 **non-levy funded exempt traveller**: amended, on 16 April 2021, by [clause 4(4)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 3 **special levy period**: inserted, on 16 April 2021, by [clause 4(5)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 
 </details>
 
 ### Initial levy period
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 16 April 2021, by [clause 6](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460471) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
+
 <a id="DLM6642064"></a>
 
 #### 4 Levy rates for initial levy period
 
-(1) The rates of levy for the initial levy period are as follows:
+<details><summary>Amendment history</summary>
 
-- (a) $8.38 for a traveller other than a cruise ship traveller:
-- (b) $12.20 for a cruise ship traveller.
+- Clause 4: revoked, on 16 April 2021, by [clause 6](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460471) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
+
+*\[Revoked\]*
+
+### Special levy period
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 April 2021, by [clause 5](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460470) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
+
+<a id="LMS486169"></a>
+
+#### 4A Levy rates for special levy period
+
+(1) The rates of levy for the special levy period are as follows:
+
+- (a) $8.50 for a traveller other than a cruise ship traveller:
+- (b) $3.81 for a cruise ship traveller.
 
 (2) The rates of levy set by subclause (1) are exclusive of goods and services tax.
 
-(3) The Director-General must, before 1 January 2016, notify the rates of levy set by subclause (1) by notice in the *Gazette*.
+(3) The Director-General must ensure that the rates of levy set by subclause (1) are notified by notice in the *Gazette* before 16 April 2021.
 
-### Later levy periods
+<details><summary>Amendment history</summary>
+
+- Clause 4A: inserted, on 16 April 2021, by [clause 5](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460470) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
+
+### Periods other than special levy period
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 16 April 2021, by [clause 7](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460473) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
 
 <a id="DLM6642082"></a>
 
-#### 5 Levy rates for later levy periods
+#### 5 Levy rates for periods other than special levy period
 
-(1) The rates of levy for each levy period after the initial levy period must be set and notified as follows.
+(1) The rates of levy for each levy period other than the special levy period must be set and notified as follows.
 
 (2) The Director-General must, before the levy period begins,—
 
@@ -154,6 +197,8 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Clause 5 heading: amended, on 16 April 2021, by [clause 8(1)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460474) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 5(1): amended, on 16 April 2021, by [clause 8(2)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460474) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 - Clause 5(2): replaced, on 1 July 2018, by [clause 5(1)](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44414) of the Biosecurity (Border Processing Levy) Amendment Order 2018 (LI 2018/89).
 - Clause 5(5): replaced, on 1 July 2018, by [clause 5(2)](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44414) of the Biosecurity (Border Processing Levy) Amendment Order 2018 (LI 2018/89).
 
@@ -223,7 +268,7 @@ where—
 
 #### 8 Resetting of levy rates
 
-(1) This clause applies if the Director-General is satisfied that it is appropriate to reset a rate of levy for a levy period after the initial levy period because of circumstances that—
+(1) This clause applies if the Director-General is satisfied that it is appropriate to reset a rate of levy for a levy period other than the special levy period because of circumstances that—
 
 - (a) occur before or during the levy period but after the rate of levy was set under [clause 5(2)](#DLM6642082) or was last reset under subclause (2) of this clause; and
 - (b) were not anticipated by the Director-General when setting the rate of levy under [clause 5(2)](#DLM6642082) or last resetting the rate of levy under subclause (2) of this clause.
@@ -246,6 +291,12 @@ where—
 - (b) the amount of time remaining in the levy period; and
 - (c) any other matters that the Director-General considers relevant.
 
+<details><summary>Amendment history</summary>
+
+- Clause 8(1): amended, on 16 April 2021, by [clause 9](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460475) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
+
 ### Exemptions
 
 <a id="DLM6642069"></a>
@@ -267,15 +318,22 @@ where—
   - (iv) a craft being used for the purposes of an official expedition of a Contracting Party:
   - (v) a non-passenger commercial craft:
 - (f) a traveller who arrives in New Zealand after having been rescued at sea:
-- (g) a traveller who arrives in New Zealand wholly for the purpose of seeking temporary relief from stress of weather:
-- (h) a traveller who arrives in New Zealand before 1 January 2017 on an international aircraft as a passenger being carried on a ticket that was purchased, and fully paid for, before 1 January 2016:
-- (i) a traveller who arrives in New Zealand before 1 January 2017 on a cruise ship as a passenger on an international cruise and whose place on the cruise was purchased, and fully paid for, before 1 January 2016.
+- (g) a traveller who arrives in New Zealand wholly for the purpose of seeking temporary relief from stress of weather.
+- (h) *\[Revoked\]*
+- (i) *\[Revoked\]*
 
 (2) In this clause,—
 
 **Contracting Party** has the meaning given by [section 7(1)](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md#DLM342795) of the Antarctica (Environmental Protection) Act 1994
 
 **official expedition**, in relation to a Contracting Party, has the meaning given by [section 7(1)](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md#DLM342795) of the Antarctica (Environmental Protection) Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(1)(h): revoked, on 16 April 2021, by [clause 10](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460476) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 9(1)(i): revoked, on 16 April 2021, by [clause 10](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460476) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
 
 ### When and how levy is to be paid
 
@@ -368,41 +426,25 @@ The Director-General may extend the time for payment of the levy given by [claus
 
 #### 15 International air service licensees to make returns relating to travellers exempt under clause 9(1)(h)
 
-(1) If international aircraft operated by an international air service licensee arrive in New Zealand in 2016, the international air service licensee must provide the Customs with sufficient information to enable the reasonable verification of the number of service travellers who are exempt from the levy under [clause 9(1)(h)](#DLM6642069).
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subclause (1), the international air service licensee must,—
+- Clause 15: revoked, on 16 April 2021, by [clause 11](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460477) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 
-- (a) no later than the date given by subclause (3), provide the Customs with a return containing the required information in relation to—
-  - (i) service travellers who arrive in New Zealand before the date of the return; and
-  - (ii) persons who are scheduled to arrive in New Zealand as service travellers on or after the date of the return; and
-- (b) promptly provide the Customs with returns updating the information provided under paragraph (a)(ii) or this paragraph as necessary to take account of actual arrivals of service travellers or changes to the persons who are scheduled to arrive in New Zealand as service travellers.
+</details>
 
-(3) The date referred to in subclause (2)(a) is the later of the following:
-
-- (a) 1 February 2016:
-- (b) the first day in 2016 on which service travellers arrive in New Zealand.
-
-(4) In this clause, **service traveller** means a traveller who arrives in New Zealand in 2016 on an international aircraft operated by the international air service licensee.
+*\[Revoked\]*
 
 <a id="DLM6642604"></a>
 
 #### 16 Cruise lines to make returns relating to travellers exempt under clause 9(1)(i)
 
-(1) If cruise ships operated by a cruise line arrive in New Zealand in 2016, the cruise line must provide the Customs with sufficient information to enable the reasonable verification of the number of relevant cruise ship travellers who are exempt from the levy under [clause 9(1)(i)](#DLM6642069).
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subclause (1), the cruise line must,—
+- Clause 16: revoked, on 16 April 2021, by [clause 12](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460478) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 
-- (a) no later than the date given by subclause (3), provide the Customs with a return containing the required information in relation to—
-  - (i) relevant cruise ship travellers who arrive in New Zealand before the date of the return; and
-  - (ii) persons who are scheduled to arrive in New Zealand as relevant cruise ship travellers on or after the date of the return; and
-- (b) promptly provide the Customs with returns updating the information provided under paragraph (a)(ii) or this paragraph as necessary to take account of actual arrivals of relevant cruise ship travellers or changes to the persons who are scheduled to arrive in New Zealand as relevant cruise ship travellers.
+</details>
 
-(3) The date referred to in subclause (2)(a) is the later of the following:
-
-- (a) 1 February 2016:
-- (b) the first day in 2016 on which relevant cruise ship travellers arrive in New Zealand.
-
-(4) In this clause, **relevant cruise ship traveller** means a traveller who arrives in New Zealand in 2016 on a cruise ship operated by the cruise line.
+*\[Revoked\]*
 
 <a id="DLM6642688"></a>
 
@@ -417,10 +459,16 @@ The Director-General may extend the time for payment of the levy given by [claus
   - (iv) the payments of levy (including additional levy) made by the collection agent to the Director-General, including the days on which the payments are made:
 - (b) records that reasonably explain any differences between—
   - (i) the amounts of levy that the collection agent is required to pay to the Director-General:
-  - (ii) any estimates of amounts of levy payable included in notices issued to the collection agent under [clause 14](#DLM6642094):
-- (c) if the levy period is the initial levy period, copies of any returns made by the collection agent under [clause 15](#DLM6642606) or [16](#DLM6642604).
+  - (ii) any estimates of amounts of levy payable included in notices issued to the collection agent under [clause 14](#DLM6642094).
+- (c) *\[Revoked\]*
 
 (2) The records must be retained for 2 years after the close of the levy period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17(1)(c): revoked, on 16 April 2021, by [clause 13](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460479) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
 
 <a id="DLM6642689"></a>
 
@@ -432,16 +480,23 @@ The Director-General may extend the time for payment of the levy given by [claus
 - (b) records that reasonably verify the following:
   - (i) the amounts of levy (including amounts of additional levy) paid to the Director-General, the days on which the payments are made, and the persons by whom the payments are made:
   - (ii) the ways in which the levy (including additional levy) is spent:
-- (c) copies of any notices issued under [clause 14](#DLM6642094):
-- (d) if the levy period is the initial levy period, any returns received under [clause 15](#DLM6642606) or [16](#DLM6642604).
+- (c) copies of any notices issued under [clause 14](#DLM6642094).
+- (d) *\[Revoked\]*
 
-(2) The Director-General must, in respect of each levy period after the initial levy period, also keep records of the following:
+(2) The Director-General must, in respect of each levy period other than the special levy period, also keep records of the following:
 
 - (a) any estimates used by the Director-General as referred to in [clauses 6](#DLM6642078) and [7](#DLM6642076):
 - (b) any shortfalls in recovery, or any over-recoveries, of costs taken into account by the Director-General under [clause 6(2)(b)](#DLM6642078) or [7(2)(b)](#DLM6642076):
 - (c) the ways in which the things referred to in paragraphs (a) and (b) were calculated.
 
 (3) The records referred to in subclauses (1) and (2) must be retained for 2 years after the close of the levy period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18(1)(d): revoked, on 16 April 2021, by [clause 14(1)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460480) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 18(2): amended, on 16 April 2021, by [clause 14(2)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460480) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+
+</details>
 
 <a id="DLM6642690"></a>
 
@@ -470,6 +525,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Border Processing Levy) Amendment Order 2021](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460454) (LI 2021/45)
 
 [Biosecurity (Border Processing Levy) Amendment Order 2018](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44405) (LI 2018/89)
 
