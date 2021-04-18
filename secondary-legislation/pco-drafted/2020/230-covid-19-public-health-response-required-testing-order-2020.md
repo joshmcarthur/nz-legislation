@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2020-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2020
+**Version as at:** 18 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -48,7 +48,9 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 In this order, unless the context otherwise requires,—
 
-**affected airport**, in relation to a place, means an airport where an aircraft arrives from a location outside New Zealand
+**affected aircraft** means an aircraft (other than an aircraft undertaking a QFT flight) that arrives from a location outside New Zealand
+
+**affected airport**, in relation to a place, means an airport at which an affected aircraft arrives from a location outside New Zealand
 
 **affected person**, in relation to a place, means a person—
 
@@ -65,12 +67,12 @@ In this order, unless the context otherwise requires,—
 
 - (a) cabin crew who—
   - (i) are ordinarily resident in New Zealand; and
-  - (ii) work on an international flight on or after 19 October 2020:
+  - (ii) work on an international flight (other than a QFT flight) on or after 19 October 2020:
 - (b) other persons who—
   - (i) are ordinarily resident in New Zealand; and
-  - (ii) are identified as crew members on a crew manifest for an aircraft that has travelled internationally on or after 19 October 2020; and
+  - (ii) are identified as crew members on a crew manifest for an affected aircraft that has travelled internationally on or after 19 October 2020; and
   - (iii) have an international layover (whether airside or landside) during that travel:
-- (c) cabin crew who, on or after 19 October 2020, travel on a domestic flight within New Zealand that carries international arriving or international transiting passengers who have not yet completed isolation or quarantine at a managed isolation or quarantine facility
+- (c) cabin crew who, on or after 19 October 2020, travel on a domestic flight within New Zealand that carries international arriving or international transiting passengers (other than QFT persons) who have not yet completed isolation or quarantine at a managed isolation or quarantine facility
 
 **airside**, in relation to an affected airport, means any part of the affected airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers (for example, a civil aviation security area or a Customs-controlled area)
 
@@ -106,6 +108,10 @@ In this order, unless the context otherwise requires,—
 
 **port** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
+**QFT flight** has the meaning given by [clause 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020
+
+**QFT person** has the meaning given by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020
+
 **relevant PCBU**, in relation to an affected person, means the PCBU (within the meaning of [section 17](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976849) of the Health and Safety at Work Act 2015) who employs or engages the affected person to carry out work for the PCBU
 
 **ship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
@@ -116,11 +122,15 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Clause 4 **affected airport**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **affected aircraft**: inserted, at 11.59 pm on 18 April 2021, by [clause 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+- Clause 4 **affected airport**: replaced, at 11.59 pm on 18 April 2021, by [clause 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4 **affected person**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **affected port**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **aircraft**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **aircrew member**: inserted, at 11.59 pm on 4 October 2020, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4 **aircrew member** paragraph (a)(ii): amended, at 11.59 pm on 18 April 2021, by [clause 41(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+- Clause 4 **aircrew member** paragraph (b)(ii): amended, at 11.59 pm on 18 April 2021, by [clause 41(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+- Clause 4 **aircrew member** paragraph (c): amended, at 11.59 pm on 18 April 2021, by [clause 41(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4 **enclosed space**: inserted, at 11.59 pm on 25 November 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
 - Clause 4 **excluded airport person** (previously **excluded airside person**): replaced, at 11.59 pm on 25 November 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
 - Clause 4 **landside**: inserted, at 11.59 pm on 4 October 2020, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
@@ -128,6 +138,8 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **port**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **Port of Tauranga**: revoked, at 11.59 pm on 16 September 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **Ports of Auckland**: revoked, at 11.59 pm on 16 September 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **QFT flight**: inserted, at 11.59 pm on 18 April 2021, by [clause 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+- Clause 4 **QFT person**: inserted, at 11.59 pm on 18 April 2021, by [clause 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4 **relevant PCBU**: inserted, at 11.59 pm on 25 November 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
 - Clause 4 **ship**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 
@@ -322,7 +334,7 @@ There are no transitional, savings, or related provisions relating to this order
 | 2.1 | Workers at managed isolation facility | Community testing centre, testing centre at isolation facility, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
 | 2.2 | Workers who transport to or from managed isolation facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre, testing centre at isolation facility, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
 | *Part 3: Groups in relation to affected airports* |  |  |  |
-| 3.1 | Persons (other than excluded airport persons) who spend more than 15 minutes in enclosed space on board aircraft that arrives from location outside New Zealand | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
+| 3.1 | Persons (other than excluded airport persons) who spend more than 15 minutes in enclosed space on board affected aircraft | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
 | 3.2 | Airside government officials (other than excluded airport persons), including (without limitation) personnel from Immigration New Zealand, New Zealand Customs Service, Aviation Security Service, or Ministry for Primary Industries | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
 | 3.3 | Airside district health board workers (other than excluded airport persons) | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
 | 3.4 | Airside retail, food, and beverage workers (other than excluded airport persons) | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
@@ -331,7 +343,7 @@ There are no transitional, savings, or related provisions relating to this order
 | 3.7 | Airside airport workers (other than excluded airport persons) who interact with passengers | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
 | 3.8 | Airside cleaning workers (other than excluded airport persons) | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
 | 3.9 | All other airside workers (other than excluded airport persons) | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 25 November 2020 |
-| 3.10 | All landside workers (other than excluded airport persons) who interact with international arriving or international transiting passengers | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 25 November 2020 |
+| 3.10 | All landside workers (other than excluded airport persons) who interact with international arriving or international transiting passengers (other than those arriving on QFT flights) | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 25 November 2020 |
 | *Part 4: Groups in relation to affected ports* |  |  |  |
 | 4.1 | Persons (other than excluded port persons) who spend more than 15 minutes in enclosed space on board affected ship | Community testing centre, testing centre at affected port, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
 | 4.2 | Pilots (other than excluded port persons) carrying out work on or around affected ship | Community testing centre, testing centre at affected port, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
@@ -341,6 +353,13 @@ There are no transitional, savings, or related provisions relating to this order
 | 4.6 | All other port workers (other than excluded port persons) who interact with persons required to be in isolation or quarantine under COVID-19 order | Community testing centre, testing centre at affected port, or other healthcare facility | Once every 14 days starting on 25 November 2020 |
 |  |  | *Part 5: Aircrew members* |  |
 | 5.1 | Aircrew members | Community testing centre, testing centre at airport, or other healthcare facility | Once every 7 days starting on 19 October 2020 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 3.1: amended, at 11.59 pm on 18 April 2021, by [clause 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+- Schedule 2 item 3.10: amended, at 11.59 pm on 18 April 2021, by [clause 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+
+</details>
 
 Dated at Wellington this 27th day of August 2020.
 
@@ -365,6 +384,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73): [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) (LI 2020/284)
 
