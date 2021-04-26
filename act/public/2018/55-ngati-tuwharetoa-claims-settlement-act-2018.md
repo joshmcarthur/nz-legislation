@@ -9,9 +9,9 @@ assent: "2018-12-18"
 
 # Ngāti Tūwharetoa Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/55/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/55/en/2021-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 26 April 2021
 
 **Assent:** 18 December 2018
 
@@ -38,6 +38,12 @@ This Act is the Ngāti Tūwharetoa Claims Settlement Act 2018.
 (1) This Act, other than [sections 92 to 94](#LMS141631), comes into force on the day after the date on which it receives the Royal assent.
 
 (2) [Sections 92 to 94](#LMS141631) come into force on a date appointed by Order in Council on the recommendation of the Minister for Treaty of Waitangi Negotiations and the Minister of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 92 to 94 brought into force, on 26 April 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/76-ngati-tuwharetoa-claims-settlement-act-commencement-order-2021.md#LMS478194) of the Ngāti Tūwharetoa Claims Settlement Act Commencement Order 2021 (LI 2021/76).
+
+</details>
 
 <a id="DLM7381732"></a>
 
@@ -4547,5 +4553,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ngāti Tūwharetoa Claims Settlement Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/76-ngati-tuwharetoa-claims-settlement-act-commencement-order-2021.md#LMS478190) (LI 2021/76)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
