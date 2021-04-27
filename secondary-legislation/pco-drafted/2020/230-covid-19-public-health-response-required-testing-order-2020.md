@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-04-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2021
+**Version as at:** 27 April 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -308,8 +308,8 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 (2) The record must—
 
-- (a) be in writing or kept in a form or in a manner that allows the information in the record to be easily accessed and converted into written form; and
-- (b) made available as soon as practicable to an enforcement officer who requests access to the record.
+- (a) be entered on a register kept, maintained, and monitored by, or on behalf of, the Ministry of Health; and
+- (b) be made available as soon as practicable to an enforcement officer who requests access to the record.
 
 (3) For the purpose of this clause, the affected person must—
 
@@ -325,6 +325,8 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 <details><summary>Amendment history</summary>
 
 - Clause 11: replaced, at 11.59 pm on 25 November 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
+- Clause 11(2)(a): replaced, on 27 April 2021, by clause 7(1) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
+- Clause 11(2)(b): amended, on 27 April 2021, by clause 7(2) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
 
 </details>
 
