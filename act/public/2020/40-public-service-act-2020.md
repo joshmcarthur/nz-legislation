@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 February 2021
+**Version as at:** 29 April 2021
 
 **Assent:** 6 August 2020
 
@@ -2641,9 +2641,21 @@ The Treasury
 |  | Ministry for Primary Industries |  |
 |  | Ministry of Transport |  |
 |  | New Zealand Customs Service |  |
+| Strategic Planning Reform Board | Department of Conservation | Ministry for the Environment |
+|  | Department of Internal Affairs |  |
+|  | Ministry for Culture and Heritage |  |
+|  | Ministry for Primary Industries |  |
+|  | Ministry for the Environment |  |
+|  | Ministry of Business, Innovation, and Employment |  |
+|  | Ministry of Housing and Urban Development |  |
+|  | Ministry of Māori Development—Te Puni Kōkiri |  |
+|  | Ministry of Transport |  |
+|  | Office for Māori Crown Relations—Te Arawhiti |  |
+|  | The Treasury |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 3: amended, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md#LMS465242) of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 - Schedule 2 Part 3: amended, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 
 </details>
@@ -3911,6 +3923,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Service (Strategic Planning Reform Board) Order 2021](../../../secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md#LMS465236) (LI 2021/54)
 
 [Public Service (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436105) (LI 2020/307)
 
