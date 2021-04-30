@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2021-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2020
+**Version as at:** 30 April 2021
 
 Patsy Reddy, Governor-General
 
@@ -49,8 +49,16 @@ These regulations are the Resource Management (National Environmental Standards 
 
 (2) However,—
 
-- (a) [subpart 3](#LMS376713) of Part 2 (intensive winter grazing) comes into force on 1 May 2021:
-- (b) [regulations 12 to 14](#LMS364220) (stockholding areas other than feedlots) and [subpart 4](#LMS364253) of Part 2 (application of synthetic nitrogen fertiliser to pastoral land) come into force on 1 July 2021.
+- (a) [regulations 28 to 31](#LMS378629) (temporary standards for intensification of intensive winter grazing) come into force on 1 May 2021:
+- (b) [regulations 12 to 14](#LMS364220) (stockholding areas other than feedlots) and [subpart 4](#LMS364253) of Part 2 (application of synthetic nitrogen fertiliser to pastoral land) come into force on 1 July 2021:
+- (c) [regulations 26](#LMS376711) and [27](#LMS376712) (general standards for intensive winter grazing) come into force on 1 May 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2)(a): replaced, on 30 April 2021, by [regulation 4(1)](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478216) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+- Regulation 2(2)(c): inserted, on 30 April 2021, by [regulation 4(2)](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478216) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+
+</details>
 
 <a id="LMS364213"></a>
 
@@ -731,6 +739,32 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 **Enforcement officer may require information**
 
 (5) A person undertaking a permitted activity under [regulation 26](#LMS376711) must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with the conditions in subclause (3) of this regulation.
+
+**How this regulation applies until regulations 26 and 27 come into force**
+
+(6) Until [regulations 26](#LMS376711) and [27](#LMS376712) come into force, this regulation applies as follows:
+
+- (a) despite subclause (1) of this regulation, an activity described in [regulation 26(1) or (2)](#LMS376711)—
+  - (i) must comply with the conditions in subclause (3) of this regulation to be a permitted activity; but
+  - (ii) does not need to comply with the applicable condition, or applicable conditions, in [regulation 26(3) or (4)](#LMS376711) to be a permitted activity; and
+- (b) subclauses (2) and (4) of this regulation have no effect; and
+- (c) subclause (5) of this regulation applies as if it referred to a person undertaking a permitted activity under this regulation (rather than under [regulation 26](#LMS376711)).
+
+(7) This subclause, subclause (6), and the heading above subclause (6) are revoked on 1 May 2022.
+
+2022-05-01
+
+[Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
+
+r 29(6) & (7) (and heading above r 26(6)) revoked on 1 May 2022 (see r 29(7))
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(6) heading: inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+- Regulation 29(6): inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+- Regulation 29(7): inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+
+</details>
 
 <a id="LMS378649"></a>
 
@@ -2136,5 +2170,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478210) (LI 2021/77)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395954) (LI 2020/228)
