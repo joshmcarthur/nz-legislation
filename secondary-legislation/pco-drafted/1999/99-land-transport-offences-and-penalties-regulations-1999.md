@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2021-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 30 April 2021
 
 Michael Hardie Boys, Governor-General
 
@@ -626,7 +626,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [7.3(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Operate vehicle with insecure load | 1,000 | — | 600 | — |
 | [7.3(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Operate vehicle with load dragging on roadway | 1,000 | — | 600 | — |
 | [7.3(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Tow caravan with occupant | 1,000 | — | 150 | — |
-| [7.3A](../2004/427-land-transport-road-user-rule-2004.md#DLM2510830) | Driver uses mobile phone while driving a vehicle | 1,000 | — | 80 | — |
+| [7.3A](../2004/427-land-transport-road-user-rule-2004.md#DLM2510830) | Driver uses mobile phone while driving a vehicle | 1,000 | — | 150 | — |
 | [7.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Operate vehicle that creates excessive noise | 1,000 | — | 50 | — |
 | [7.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Create excessive noise within or on vehicle | 1,000 | — | 50 | — |
 | [7.4(5)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Unreasonable use of warning device | 1,000 | — | 150 | — |
@@ -904,6 +904,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 April 2021, by [regulation 4](../2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md#LMS458264) of the Land Transport (Offences and Penalties) Amendment Regulations 2021 (LI 2021/57).
 - Schedule 1: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 1: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1: amended, on 17 January 2020, by [regulation 4](../2019/302-land-transport-offences-and-penalties-amendment-regulations-no-2-2019.md#LMS286348) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2019 (LI 2019/302).
@@ -2302,6 +2303,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2021](../2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md#LMS458257) (LI 2021/57)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
