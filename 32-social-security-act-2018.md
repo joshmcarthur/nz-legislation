@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 1 May 2021
 
 **Assent:** 28 September 2018
 
@@ -8369,6 +8369,12 @@ This order is deemed revoked on the close of 30 June 2022 unless confirmed prior
 
 This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
 
+2022-07-01
+
+[Social Security (Rates of Main Benefits) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/120-social-security-rates-of-main-benefits-order-2021.md)
+
+This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
+
 ### Repeals and revocations
 
 <a id="DLM6784033"></a>
@@ -11286,9 +11292,9 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | 1 | The rates of winter energy payment are as follows: |  |  |  |
-|  | (a) | to a person who is single and has no dependent children |  | $900 per winter period |
-|  | (b) | to a person who is single and has 1 or more dependent children |  | $1,400 per winter period |
-|  | (c) | to a person who is in a relationship, and who is the 1 spouse or partner who is entitled under [section 72(3)](#LMS4444) |  | $1,400 per winter period |
+|  | (a) | to a person who is single and has no dependent children |  | $450 per winter period |
+|  | (b) | to a person who is single and has 1 or more dependent children |  | $700 per winter period |
+|  | (c) | to a person who is in a relationship, and who is the 1 spouse or partner who is entitled under [section 72(3)](#LMS4444) |  | $700 per winter period |
 | 2 | For the purposes of clause 1(a) and (b), **dependent child**, in relation to a person, means any other person who— |  |  |  |
 |  | (a) | is a child— |  |  |
 |  |  | (i) | whose care is primarily the responsibility of the person; and |  |
@@ -11300,9 +11306,9 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 8 clause 1(a): amended, on 1 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 8 clause 1(b): amended, on 1 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 8 clause 1(c): amended, on 1 April 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 8 clause 1(a): amended, on 1 May 2021, by [section 36(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327233) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 4 Part 8 clause 1(b): amended, on 1 May 2021, by [section 36(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327233) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 4 Part 8 clause 1(c): amended, on 1 May 2021, by [section 36(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327233) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 
 </details>
 
@@ -14878,7 +14884,7 @@ Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS
 
 [Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350323) (2020 No 20)
 
-Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) (as amended by [Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) (LI 2020/49))
+COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [section 36](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327233)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
