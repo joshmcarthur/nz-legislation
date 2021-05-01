@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2021-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 1 May 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -117,7 +117,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **class**, in relation to a driver licence, means a class of licence specified in [Schedule 3](#DLM4391100)
 
-**combination vehicle** means any motor vehicle (other than a special-type vehicle) with a trailer attached or that has any pivot points to allow any part of the chassis of the vehicle to move or rotate in relation to any other part of the chassis of the vehicle
+**combination vehicle** means a towing vehicle in combination with 1 or more trailers or other motor vehicles that are being towed
 
 **correcting lenses** includes glasses, contact lenses, and other aids to vision worn by a person
 
@@ -246,6 +246,8 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **Testing Officer's Manual** means the Driver Testing Officer's Manual produced by the Authority setting out the requirements for administering theory tests and practical driving tests for the purposes of this rule
 
+**towing vehicle** means a rigid vehicle that tows a trailer or other motor vehicle
+
 **trade vehicle** means a motor vehicle designed exclusively or principally for the carriage of goods; and—
 
 - (a) includes—
@@ -315,7 +317,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **approved motorcycle** paragraph (c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 2(1) **Authority**: substituted, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Clause 2(1) **Authority**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 2(1) **combination vehicle**: amended, on 4 October 1999, by [clause 2(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 2(1) **combination vehicle**: replaced, on 1 May 2021, by [clause 6(1)](../2021/92-land-transport-driver-licensing-amendment-rule-2021.md#LMS453277) of the Land Transport (Driver Licensing) Amendment Rule 2021 (LI 2021/92).
 - Clause 2(1) **country**: inserted, on 1 July 2013, by [clause 6](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159809) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
 - Clause 2(1) **dangerous goods**: amended, on 1 October 2011, by [clause 6(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **dependant** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -363,6 +365,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **small passenger service vehicle**: replaced, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 2(1) **special-type vehicle** paragraph (c)(ii): amended, on 4 October 1999, by [clause 2(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 2(1) **spouse**: revoked, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Clause 2(1) **towing vehicle**: inserted, on 1 May 2021, by [clause 6(2)](../2021/92-land-transport-driver-licensing-amendment-rule-2021.md#LMS453277) of the Land Transport (Driver Licensing) Amendment Rule 2021 (LI 2021/92).
 - Clause 2(1) **trade vehicle** paragraph (b)(v): added, on 1 June 2006, by [clause 3(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **trade vehicle** paragraph (b)(vi): added, on 1 June 2006, by [clause 3(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **tradesperson's vehicle**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -4316,8 +4319,16 @@ Republic of Korea
 | New Zealand name change certificate | Department of Internal Affairs (identity services) |
 | New Zealand marriage certificate | Department of Internal Affairs (identity services) |
 | New Zealand civil union certificate | Department of Internal Affairs (identity services) |
+| Copy of particulars of civil union (in the form required by the [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384)) | Department of Internal Affairs (identity services) |
+| Copy of particulars of marriage (in the form required by the [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027)) | Department of Internal Affairs (identity services) |
 | New Zealand dissolution of marriage or civil union papers | Ministry of Justice |
 | Certificate of annulment | Ministry of Justice |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 3: amended, on 1 May 2021, by [clause 7](../2021/92-land-transport-driver-licensing-amendment-rule-2021.md#LMS453279) of the Land Transport (Driver Licensing) Amendment Rule 2021 (LI 2021/92).
+
+</details>
 
 Dated at Wellington this 31st day of March 1999.
 
@@ -4439,6 +4450,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Driver Licensing) Amendment Rule 2021](../2021/92-land-transport-driver-licensing-amendment-rule-2021.md#LMS453263) (LI 2021/92)
 
 [Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436139) (LI 2020/322)
 
