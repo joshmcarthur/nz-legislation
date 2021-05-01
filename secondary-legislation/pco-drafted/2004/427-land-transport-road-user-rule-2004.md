@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2021-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 1 May 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -395,7 +395,26 @@ In this rule, unless the context otherwise requires,—
 
 **power-assisted cycle** means a cycle to which is attached 1 or more auxiliary propulsion motors that have a combined maximum power output not exceeding 300 W
 
-**public holiday** means a day specified as a public holiday in [section 44(1)](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the Holidays Act 2003
+**public holiday** means the following days:
+
+- (a) Christmas Day:
+- (b) Boxing Day:
+- (c) if Christmas Day falls on a Friday, the following Monday:
+- (d) if Christmas Day falls on a Saturday or a Sunday, the following Monday and Tuesday:
+- (e) New Year’s Day:
+- (f) 2 January:
+- (g) if New Year’s Day falls on a Friday, the following Monday:
+- (h) if New Year’s Day falls on a Saturday or a Sunday, the following Monday and Tuesday:
+- (i) Waitangi Day:
+- (j) if Waitangi Day falls on a Saturday or a Sunday, the following Monday:
+- (k) Good Friday:
+- (l) Easter Sunday:
+- (m) Easter Monday:
+- (n) Anzac Day:
+- (o) if Anzac Day falls on a Saturday or a Sunday, the following Monday:
+- (p) the birthday of the reigning Sovereign (observed on the first Monday in June):
+- (q) Labour Day (the fourth Monday in October):
+- (r) the day of the anniversary of a province or the day locally observed as that day
 
 **rail vehicle**—
 
@@ -604,6 +623,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **parking warden**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 1.6 **passenger service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **power-assisted cycle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 1.6 **public holiday**: replaced, on 1 May 2021, by [rule 6](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459915) of the Land Transport (Road User) Amendment Rule 2021 (LI 2021/93).
 - Clause 1.6 **safety chain**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **safety chain** paragraph (b): amended, on 1 November 2012, by [clause 6(4)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **school bus**: substituted, on 1 October 2011, by [clause 6(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
@@ -655,7 +675,7 @@ SR 1976/227 [r 56](../1976/227-traffic-regulations-1976.md#DLM51523)
 
 (3) A person is not in breach of this rule if that person proves that the act or omission complained of—
 
-- (a) took place in compliance with the directions of an enforcement officer, a parking warden, a traffic signal, or a traffic sign; or
+- (a) took place in compliance with the directions of an enforcement officer, a parking warden, or a traffic control device; or
 - (b) in the case of an act or omission done by an enforcement officer or a parking warden, was necessary in the execution of the person's duty.
 
 (4) A person is not in breach of [clauses 2.1 to 2.9](#DLM303041), [2.13](#DLM303057), or [5.3](#DLM303085), or [Part 6](#DLM303096), in relation to a vehicle, if that person proves that—
@@ -666,6 +686,12 @@ SR 1976/227 [r 56](../1976/227-traffic-regulations-1976.md#DLM51523)
 - (d) he or she took all reasonable care to prevent the occurrence of any accident, mishap, collision, or damage, or any injury to or interference with any person, animal, or property arising because of the act or omission.
 
 SR 1976/227 [rr 3A(4)](../1976/227-traffic-regulations-1976.md#DLM50827), [36(1)](../1976/227-traffic-regulations-1976.md#DLM51091)
+
+<details><summary>Amendment history</summary>
+
+- Clause 1.8(3)(a): amended, on 1 May 2021, by [rule 7](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459916) of the Land Transport (Road User) Amendment Rule 2021 (LI 2021/93).
+
+</details>
 
 <a id="DLM303039"></a>
 
@@ -2928,6 +2954,10 @@ SR 1976/227 [r 38](../1976/227-traffic-regulations-1976.md#DLM51105)
 
 (7) Subclauses (1) and (5) do not apply to a person if the Director of Land Transport grants the person a written exemption from the requirement to wear a safety helmet on the grounds of religious belief or physical disability or other reasonable grounds.
 
+(7A) A person riding a bicycle on a road is not in breach of subclause (1) if the person proves that at the time of the commission of the alleged breach the person was an adherent of the Sikh religion.
+
+(7B) Subclause (7A) does not apply if the bicycle was being ridden at a speed exceeding 50 km per hour.
+
 (8) The Director of Land Transport may at any time revoke in writing an exemption granted under subclause (7).
 
 (9) The Director of Land Transport may, by notice in the *Gazette*, approve types of safety helmets for use under this clause.
@@ -2942,6 +2972,8 @@ SR 1976/227 [r 38A](../1976/227-traffic-regulations-1976.md#DLM51109)
 - Clause 11.8(2)(b): replaced, on 1 November 2012, by [clause 9(2)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 11.8(2)(c): replaced, on 1 November 2012, by [clause 9(3)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 11.8(7): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11.8(7A): inserted, on 1 May 2021, by [rule 8](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459917) of the Land Transport (Road User) Amendment Rule 2021 (LI 2021/93).
+- Clause 11.8(7B): inserted, on 1 May 2021, by [rule 8](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459917) of the Land Transport (Road User) Amendment Rule 2021 (LI 2021/93).
 - Clause 11.8(8): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 11.8(9): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
@@ -3195,6 +3227,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Land Transport (Road User) Amendment Rule 2021](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459903) (LI 2021/93)
+
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 [Land Transport (Road User) Amendment Rule 2019](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136217) (LI 2019/83)
@@ -3215,7 +3249,7 @@ Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act
 
 [Land Transport (Road User) Amendment Rule (No 2) 2013](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272430) (SR 2013/278)
 
-Land Transport (Road User) Amendment Rule (No 2) 2009[Land Transport (Road User) Amendment Rule 2013](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102723) (SR 2013/101)
+[Land Transport (Road User) Amendment Rule 2013](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102723) (SR 2013/101)
 
 [Land Transport (Road User) Amendment Rule 2012](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773732) (SR 2012/303)
 
