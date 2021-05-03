@@ -10,7 +10,7 @@ gazetted: "2021-05-06"
 
 # Cadastral Survey Rules 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2021-05-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2021-05-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 These rules are made by the Surveyor-General under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994).
 
@@ -1590,7 +1590,7 @@ A title diagram must prominently depict the annotations set out in table 8, as a
 | An adopted water boundary that has become an irregular boundary under rule 10(3)(a) | “Former water boundary not coincident with water’s edge” |
 | An adopted water boundary where accretion is not being claimed under rule 10(2)(b) | “Adopted boundary not coincident with water’s edge” |
 | New boundary angles created due to fault zone movement | “Boundary includes new angles due to fault zone movement” |
-| Boundary accepted in areas of ground movement in terms of rules 109(1), (4), and (5) and 110(6) | “Boundary not surveyed since ground movement” |
+| Boundary accepted in areas of ground movement in terms of rules 109(1), (4), and (5) and 110(5) | “Boundary not surveyed since ground movement” |
 
 SR 2010/492 r 10.4.8
 
@@ -1765,7 +1765,7 @@ SR 2010/492 r 8.5
 
 (3) A complex boundary reinstatement survey must comply with [rules 16](#LMS489344) and [18 to 37](#LMS489346) and its CSD must comply with [rules 71 to 91](#LMS489431).
 
-(4) All other boundary reinstatement surveys may be recorded on a simple boundary reinstatement CSD as specified in [subparts 3](#LMS489499) and [4](#LMS489502).
+(4) All other boundary reinstatement surveys may be recorded on a simple boundary reinstatement CSD as specified in [subparts 4](#LMS489502) and [5](#LMS489508).
 
 (5) The decision tree set out below illustrates where complex and simple boundary reinstatement surveys can be used, along with their specific requirements.
 
