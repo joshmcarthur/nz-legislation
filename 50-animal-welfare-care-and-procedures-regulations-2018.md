@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2021-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2020
+**Version as at:** 9 May 2021
 
 Patsy Reddy, Governor-General
 
@@ -63,20 +63,32 @@ These regulations are the Animal Welfare (Care and Procedures) Regulations 2018.
 
 In these regulations, unless the context otherwise requires,—
 
+**breeder chicken or turkey** means an animal of the *Gallus gallus domesticus* or *Meleagris gallopavo* species whose offspring are breeding stock or laying or meat birds
+
 **castrate** means to remove the testes, sever or crush blood supply to the testes, sever or crush the spermatic cords, or force the testes against the abdominal wall
+
+**dehorn** means to remove the horn or any part of the horn (including any regrowth after disbudding) from an animal by amputation, but does not include—
+
+- (a) removal of the hard insensitive tip of the horn resulting in a blunt hard end; or
+- (b) removal of an ingrown horn (as described in [regulation 38(4)(a) or (b)](#LMS22887)) within 3 cm of the point where the tip of the horn touches or breaks the surface of the skin or touches the eyelid or surface of the eye
+
+**disbud** means to destroy, by any method, free-floating immature horn tissue
 
 **dock** means to shorten or remove the tail of an animal by any method
 
+**equid** means any member of the equidae family, including any horse, pony, donkey, mule, wild ass, zebra, and any of their hybrids
+
 **farrowing crate** means a crate in which sows are confined individually before, during, and after farrowing
 
-**horse**,—
+**high tension band** means a band that is mechanically tightened during application, with tension maintained by a crimp or similar device when the band is released from the applicator
 
-- (a) except in [regulation 54](#LMS22920), means any equid, including any horse, pony, or donkey, and any of their hybrids; but
-- (b) in any case does not include a zebra
+**layer hen** means a female chicken of the *Gallus gallus domesticus* species (of any age) kept primarily for laying eggs
 
 **off farm**, in relation to a calf, means off the property on which the calf was born or resides
 
-**pain relief** means any analgesic or local anaesthetic drugs (or both) administered with the aim of providing significant alleviation of pain
+**pain relief** means any anaesthetic, analgesic, or sedation administered with the aim of providing effective and significant alleviation of pain
+
+**prolapse** means the displacement of an organ or anatomical structure from its normal position
 
 **skin abrasion** means an injury where the skin has started to scrape or rub away, but does not include (by itself) hair loss
 
@@ -87,17 +99,32 @@ In these regulations, unless the context otherwise requires,—
 - (a) means an enclosure in which a pig is kept individually and that prevents the pig from turning around; but
 - (b) does not include a farrowing crate
 
+**supernumerary teat** means an extra teat in excess of the normal number of teats
+
 **tether** means any form of restraint that secures any part of an animal to an object or the ground
 
 **therapeutic purpose** means for the purpose of responding to an existing disease or injury
 
 **transporter** means a person who is in charge of an animal only for the purpose of transport
 
+**yearling deer** means a deer that is not over 12 months of age or that has its first set of antlers
+
 **young calf** means a bovine that is up to 14 days of age and has been separated from its mother.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **breeder chicken or turkey**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **dehorn**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **disbud**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **equid**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **horse**: revoked, on 9 May 2021, by [regulation 4(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **high tension band**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **layer hen**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **pain relief**: replaced, on 9 May 2021, by [regulation 4(2)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **prolapse**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
 - Regulation 3 **stall**: inserted, on 1 October 2018, by [regulation 4](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81968) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+- Regulation 3 **supernumerary teat**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 3 **yearling deer**: inserted, on 9 May 2021, by [regulation 4(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329875) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
 
 </details>
 
@@ -350,13 +377,19 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (3) The offence in subclause (2) is an infringement offence with an infringement fee of $500.
 
-### Horses
+### Equids
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 9 May 2021, by [regulation 5](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329876) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22850"></a>
 
-#### 18 Horses tethered for purpose of grazing
+#### 18 Horses and other equids tethered for purpose of grazing
 
-(1) The owner of, and every person in charge of, a horse that is tethered for the purpose of grazing must ensure that, at all times while the horse is tethered, the horse has access to—
+(1) The owner of, and every person in charge of, an equid that is tethered for the purpose of grazing must ensure that, at all times while the equid is tethered, the equid has access to—
 
 - (a) food; and
 - (b) water; and
@@ -367,18 +400,29 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (3) The offence in subclause (2) is an infringement offence with an infringement fee of $300.
 
+(4) In this regulation, **equid** does not include a zebra.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: amended, on 9 May 2021, by [regulation 6(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329878) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 18(1): amended, on 9 May 2021, by [regulation 6(2)(a)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329878) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 18(1): amended, on 9 May 2021, by [regulation 6(2)(b)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329878) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 18(4): inserted, on 9 May 2021, by [regulation 6(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329878) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
 <a id="LMS22851"></a>
 
-#### 19 Use of equipment that may injure horses
+#### 19 Use of equipment that may injure horses and other equids
 
-(1) The owner of, and every person in charge of, a horse must ensure that—
+(1) The owner of, and every person in charge of, an equid must ensure that—
 
-- (a) any halter, lead rope, or other equipment on the horse’s head or neck does not—
+- (a) any halter, lead rope, or other equipment on the equid’s head or neck does not—
   - (i) cause a cut that bleeds or discharges; or
   - (ii) cause a skin abrasion that bleeds or discharges; or
   - (iii) cause a swelling; or
   - (iv) prevent the animal from breathing normally or drinking; and
-- (b) any other equipment used on the rest of the horse’s body does not—
+- (b) any other equipment used on the rest of the equid’s body does not—
   - (i) cause a cut that bleeds or discharges; or
   - (ii) cause a skin abrasion that bleeds or discharges; or
   - (iii) prevent the animal from breathing normally or drinking.
@@ -387,15 +431,37 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (3) The offence in subclause (2) is an infringement offence with an infringement fee of $300.
 
+(4) In this regulation, **equid** does not include a zebra.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19 heading: amended, on 9 May 2021, by [regulation 7(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329880) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 19(1): amended, on 9 May 2021, by [regulation 7(2)(a)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329880) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 19(1)(a): amended, on 9 May 2021, by [regulation 7(2)(b)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329880) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 19(1)(b): amended, on 9 May 2021, by [regulation 7(2)(b)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329880) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 19(4): inserted, on 9 May 2021, by [regulation 7(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329880) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
 <a id="LMS22852"></a>
 
-#### 20 Persons must not strike horse on its head
+#### 20 Persons must not strike equid on its head
 
-(1) A person must not strike a horse on its head.
+(1) A person must not strike an equid on its head.
 
 (2) A person who fails to comply with this regulation commits an offence and is liable on conviction to a fine not exceeding $1,500.
 
 (3) The offence in subclause (2) is an infringement offence with an infringement fee of $500.
+
+(4) In this regulation, **equid** does not include a zebra.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20 heading: amended, on 9 May 2021, by [regulation 8(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329882) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 20(1): amended, on 9 May 2021, by [regulation 8(2)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329882) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 20(4): inserted, on 9 May 2021, by [regulation 8(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329882) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 ### Layer hens
 
@@ -815,7 +881,7 @@ Regulation 27 is revoked on 18 December 2025
 
 (4) The owner of, or person in charge of, a deer to which this regulation applies may transport the deer, or allow the deer to be transported, to a slaughter premises if—
 
-- (a) the deer is a yearling deer (that is, it is not over 12 months of age or has its first set of antlers); and
+- (a) the deer is a yearling deer; and
 - (b) this regulation applies because the deer’s first set of velvet antlers were removed; and
 - (c) rubber rings designed for the purpose of inducing analgesia during velvet antler removal were used for pain relief and are still attached to the deer; and
 - (d) the deer arrives at the slaughter premises no later than 72 hours after the velvet antlers were removed.
@@ -823,6 +889,12 @@ Regulation 27 is revoked on 18 December 2025
 (5) A person who fails to comply with this regulation commits an offence and is liable on conviction to a fine not exceeding $1,500.
 
 (6) The offence in subclause (5) is an infringement offence with an infringement fee of $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(4)(a): amended, on 9 May 2021, by [regulation 9](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329883) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22892"></a>
 
@@ -1100,6 +1172,31 @@ Regulation 27 is revoked on 18 December 2025
 - (b) the person docked the tail of the dog for therapeutic purposes; and
 - (c) the dog was given pain relief at the time of the procedure.
 
+<a id="LMS493015"></a>
+
+#### 51A Docking equids’ tails
+
+(1) A person must not dock the tail of an equid.
+
+(2) The owner of, and every person in charge of, an equid must not allow the equid’s tail to be docked.
+
+(3) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(4) A person has a defence to a prosecution for an offence against this regulation if—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) the person docked the tail of the equid for therapeutic purposes; and
+- (c) the equid was given pain relief at the time of the procedure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51A: inserted, on 9 May 2021, by [regulation 11](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329886) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
 <a id="LMS22915"></a>
 
 #### 52 Docking pigs’ tails
@@ -1134,15 +1231,69 @@ Regulation 27 is revoked on 18 December 2025
 - (a) in the case of an individual, to a fine not exceeding $3,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
+<a id="LMS493017"></a>
+
+#### 52A Docking sheep’s tails
+
+(1) A person must not dock the tail of a sheep that is under 6 months of age unless the person—
+
+- (a) uses a hot iron or rubber ring; and
+- (b) docks the tail no shorter than the distal end of the caudal fold.
+
+(2) The owner of, and every person in charge of, a sheep must not allow the sheep’s tail to be docked in breach of—
+
+- (a) subclause (1)(a); or
+- (b) subclause (1)(b).
+
+(3) A person must not dock the tail of a sheep that is 6 months of age or older unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) the sheep is given pain relief at the time of the procedure.
+
+(4) The owner of, and every person in charge of, a sheep must not allow its tail to be docked in breach of subclause (3).
+
+(5) A person who docks the tail of a sheep must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(6) The owner of, and every person in charge of, a sheep that is to have its tail docked must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(7) A person who fails to comply with subclause (1)(a) or (2)(a) commits an offence and is liable on conviction to a fine not exceeding $1,500.
+
+(8) The offence in subclause (7) is an infringement offence with an infringement fee of $500.
+
+(9) A person who fails to comply with subclause (1)(b) or (2)(b) commits an offence and is liable on conviction to a fine not exceeding,—
+
+- (a) in the case of an individual, $1,500; or
+- (b) in the case of a body corporate that has been issued an infringement notice for the offence, $1,500; or
+- (c) in the case of a body corporate that has not been issued an infringement notice for the offence (because proceedings in respect of the infringement offence have been commenced by filing a charging document), $7,500.
+
+(10) The offence in subclause (9) is an infringement offence with an infringement fee of $500.
+
+(11) A person who fails to comply with subclause (3) or (4) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52A: inserted, on 9 May 2021, by [regulation 12](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329888) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
 ### Castration
 
 <a id="LMS22918"></a>
 
 #### 53 Castrating cattle beasts and sheep
 
-(1) A person must not castrate a cattle beast or a sheep that is over 6 months of age unless throughout the procedure the animal is under the influence of an appropriately placed and effective local anaesthetic that is authorised by a veterinarian for the purpose of the procedure.
+(1) A person must not castrate a cattle beast or a sheep that is over 6 months of age unless throughout the procedure the animal is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
 
-(2) A person must not castrate a cattle beast or a sheep (of any age) using a high tension band unless throughout the procedure the animal is under the influence of an appropriately placed and effective local anaesthetic that is authorised by a veterinarian for the purpose of the procedure.
+(2) A person must not castrate a cattle beast or a sheep (of any age) using a high tension band unless throughout the procedure the animal is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
 
 (3) A person who castrates a cattle beast or a sheep must—
 
@@ -1159,25 +1310,44 @@ Regulation 27 is revoked on 18 December 2025
 - (a) in the case of an individual, to a fine not exceeding $3,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
-(6) In this regulation, **high tension band** means a band that is mechanically tightened during application, with tension maintained by a crimp or similar device when the band is released from the applicator.
+(6) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1): amended, on 9 May 2021, by [regulation 13(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329889) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 53(2): amended, on 9 May 2021, by [regulation 13(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329889) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 53(6): revoked, on 9 May 2021, by [regulation 13(2)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329889) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22920"></a>
 
-#### 54 Castrating horses
+#### 54 Castrating equids
 
-(1) A person must not castrate a horse unless—
+(1) A person must not castrate an equid unless—
 
 - (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
-- (b) the horse is given pain relief at the time of the procedure.
+- (b) the equid is given pain relief at the time of the procedure.
 
-(2) The owner of, and every person in charge of, a horse must not allow the horse to be castrated in breach of subclause (1).
+(2) The owner of, and every person in charge of, an equid must not allow the equid to be castrated in breach of subclause (1).
 
 (3) A person who fails to comply with this regulation commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
-(4) In this regulation, **horse** means any equid that is a horse or pony, but does not include any other equid referred to in the definition of horse in [regulation 3](#LMS22817).
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54 heading: amended, on 9 May 2021, by [regulation 14(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329890) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 54(1): amended, on 9 May 2021, by [regulation 14(2)(a)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329890) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 54(1)(b): amended, on 9 May 2021, by [regulation 14(2)(b)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329890) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 54(2): amended, on 9 May 2021, by [regulation 14(2)(a)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329890) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 54(2): amended, on 9 May 2021, by [regulation 14(2)(b)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329890) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 54(4): revoked, on 9 May 2021, by [regulation 14(3)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329890) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22921"></a>
 
@@ -1195,7 +1365,440 @@ Regulation 27 is revoked on 18 December 2025
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
-### Other procedures
+<a id="LMS493051"></a>
+
+#### 55A Castrating goats
+
+(1) A person must not castrate a goat that is over 6 months of age unless throughout the procedure the goat is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) A person must not castrate a goat (of any age) using a high tension band unless throughout the procedure the goat is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, a goat must not allow the goat to be castrated in breach of subclause (1) or (2).
+
+(4) A person who castrates a goat must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, a goat that is to be castrated must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55A: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Prolapses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493056"></a>
+
+#### 55B Uterine or vaginal prolapse in sheep
+
+(1) A person who treats a uterine or vaginal prolapse in a sheep must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(2) The owner of, and every person in charge of, a sheep that is treated for a uterine or vaginal prolapse must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55B: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493060"></a>
+
+#### 55C Vaginal prolapse in cattle beasts
+
+(1) A person must not treat a vaginal prolapse in a cattle beast unless throughout the procedure the cattle beast is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a cattle beast must not allow the cattle beast’s prolapsed vagina to be treated in breach of subclause (1).
+
+(3) A person who treats a vaginal prolapse in a cattle beast must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a cattle beast that is to have its vaginal prolapse treated must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55C: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493063"></a>
+
+#### 55D Vaginal prolapse in goats
+
+(1) A person must not treat a vaginal prolapse in a goat unless throughout the procedure the goat is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a goat must not allow its vaginal prolapse to be treated in breach of subclause (1).
+
+(3) A person who treats a vaginal prolapse in a goat must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a goat that is treated for a vaginal prolapse must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55D: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493066"></a>
+
+#### 55E Rectal prolapse in pigs
+
+(1) A person who treats a rectal prolapse in a pig must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(2) The owner of, and every person in charge of, a pig that is treated for a prolapsed rectum must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55E: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Teat removal and occlusion
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493085"></a>
+
+#### 55F Removing sheep’s teats
+
+(1) A person must not remove a main teat from a sheep of any age unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) the sheep is given pain relief at the time of the procedure.
+
+(2) A person must not remove a supernumerary teat from a sheep that is over 1 week of age unless throughout the procedure the sheep is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, a sheep must not allow a teat to be removed from a sheep in breach of subclause (1) or (2).
+
+(4) A person who removes a supernumerary teat from a sheep of any age must ensure that the procedure creates a clean cut and does not tear the tissue.
+
+(5) The owner of, and every person in charge of, a sheep must not allow a supernumerary teat to be removed from a sheep in breach of subclause (4).
+
+(6) A person who removes a supernumerary teat from a sheep of any age must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(7) The owner of, and every person in charge of, a sheep of any age that is to have a supernumerary teat removed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(8) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(9) A person who fails to comply with subclause (4) or (5) commits an offence and is liable on conviction to a fine not exceeding $1,500.
+
+(10) The offence in subclause (9) is an infringement offence with an infringement fee of $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55F: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493090"></a>
+
+#### 55G Removing goats’ teats
+
+(1) A person must not remove a main teat from a goat of any age unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) the goat is given pain relief at the time of the procedure.
+
+(2) A person must not remove a supernumerary teat from a goat that is over 4 weeks of age unless throughout the procedure the goat is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, a goat must not allow a teat to be removed from a goat in breach of subclause (1) or (2).
+
+(4) A person who removes a supernumerary teat from a goat of any age must ensure that the procedure creates a clean cut and does not tear the tissue.
+
+(5) The owner of, and every person in charge of, a goat must not allow a teat to be removed from a goat in breach of subclause (4).
+
+(6) A person who removes a supernumerary teat from a goat of any age must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(7) The owner of, and every person in charge of, a goat that is to have a supernumerary teat removed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(8) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(9) A person who fails to comply with subclause (4) or (5) commits an offence and is liable on conviction to a fine not exceeding $1,500.
+
+(10) The offence in subclause (9) is an infringement offence with an infringement fee of $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55G: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493092"></a>
+
+#### 55H Removing cattle beasts’ teats
+
+(1) A person must not remove a main teat from a cattle beast unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) the cattle beast is given pain relief at the time of the procedure.
+
+(2) A person must not remove a supernumerary teat from a cattle beast that is over 10 weeks of age unless throughout the procedure the cattle beast is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, a cattle beast must not allow a teat to be removed from a cattle beast in breach of subclause (1) or (2).
+
+(4) A person who removes a supernumerary teat from a cattle beast of any age must ensure that the procedure creates a clean cut and does not tear the tissue.
+
+(5) The owner of, and every person in charge of, a cattle beast must not allow a teat to be removed from a cattle beast in breach of subclause (4).
+
+(6) A person who removes a supernumerary teat from a cattle beast of any age must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(7) The owner of, and every person in charge of, a cattle beast that is to have a supernumerary teat removed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(8) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(9) A person who fails to comply with subclause (4) or (5) commits an offence and is liable on conviction to a fine not exceeding $1,500.
+
+(10) The offence in subclause (9) is an infringement offence with an infringement fee of $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55H: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493098"></a>
+
+#### 55I Occlusion of cattle beasts’ teats
+
+(1) A person must not occlude a cattle beast’s teat unless the person—
+
+- (a) uses a teat sealant that is registered under the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576); or
+- (b) uses a teat drain or a teat plug in a manner permitted under subclause (2); or
+- (c) is reinserting or replacing a teat plug that was inserted by a veterinarian, or a veterinary student under the direct supervision of a veterinarian, for therapeutic purposes.
+
+(2) A person must not occlude a cattle beast’s teat using a teat drain or a teat plug unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) the person occludes the teat with the teat drain or teat plug for therapeutic purposes.
+
+(3) The owner of, and every person in charge of, a cattle beast must not allow the cattle beast’s teat to be occluded in breach of subclause (1) or (2).
+
+(4) A person who reinserts or replaces a teat plug must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, a cattle beast that is to have its teat occluded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55I: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Branding
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493108"></a>
+
+#### 55J Freeze branding dogs
+
+(1) A person must not freeze brand a dog unless throughout the procedure the dog is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a dog must not allow the dog to be freeze branded in breach of subclause (1).
+
+(3) A person who freeze brands a dog must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a dog that is to be freeze branded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55J: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493168"></a>
+
+#### 55K Freeze branding cattle beasts or equids
+
+(1) A person who freeze brands a cattle beast or an equid must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(2) The owner of, and every person in charge of, a cattle beast or equid that is to be freeze branded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55K: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493170"></a>
+
+#### 55L Prohibition on hot branding of animals generally
+
+(1) A person must not hot brand an animal other than an animal to which [regulation 55M](#LMS493172) applies.
+
+(2) The owner of, and every person in charge of, an animal must not allow the animal to be hot branded in breach of subclause (1).
+
+(3) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55L: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493172"></a>
+
+#### 55M Hot branding of horses, ponies, and donkeys
+
+(1) A person must not hot brand a horse, pony, or donkey unless the horse, pony, or donkey is given pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a horse, pony, or donkey must not allow the horse, pony, or donkey to be hot branded in breach of subclause (1).
+
+(3) A person who hot brands a horse, pony, or donkey must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a horse, pony, or donkey that is to be hot branded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation, **horse, pony, or donkey**—
+
+- (a) includes any hybrid of a horse, pony, or donkey; but
+- (b) does not include any other equids.
+
+(7) This regulation is revoked on the date that is 5 years after the commencement date.
+
+2026-05-09
+
+[Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
+
+Regulation 55M is revoked on the date that is 5 years after the commencement date (see regulation 55M(7)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55M: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Removing digits
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 9 May 2021, by [regulation 16](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329910) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22927"></a>
 
@@ -1224,11 +1827,266 @@ Regulation 27 is revoked on 18 December 2025
 
 **non-articulated hind limb first digit** means a vestigial structure consisting of a terminal phalanx (bone), with a claw attached, that is connected to the hind limb only by skin and soft tissue (which digit is commonly referred to as a non-articulated dew claw).
 
+<a id="LMS493261"></a>
+
+#### 56A Partial amputation of breeder chickens’ toes
+
+(1) A person must not partially amputate 1 or more of a breeder chicken’s toes unless the breeder chicken is 3 days of age or under.
+
+(2) The owner of, and every person in charge of, a breeder chicken must not allow any of the chicken’s toes to be partially amputated in breach of subclause (1).
+
+(3) A person who partially amputates a breeder chicken’s toe must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a breeder chicken that is to have 1 or more toes partially amputated must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation, **partially amputate** means to amputate the first toe joint (the nail bed and 1 phalange) at the end of a breeder chicken’s toe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56A: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Beak tipping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493274"></a>
+
+#### 56B Beak tipping layer hens
+
+(1) A person must not tip the beak of a layer hen unless the layer hen is 3 days of age or under.
+
+(2) The owner of, and every person in charge of, a layer hen must not allow the beak of the layer hen to be tipped in breach of subclause (1).
+
+(3) A person who tips the beak of a layer hen must—
+
+- (a) remove no more than 25% of the beak of the layer hen; and
+- (b) trim the upper and lower beak to the same length.
+
+(4) A person who tips the beak of a layer hen must use an infrared beam to tip the beak.
+
+(5) The owner of, and every person in charge of, a layer hen must not allow the beak of the layer hen to be tipped in breach of subclause (3) or (4).
+
+(6) A person who tips the beak of a layer hen must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(7) The owner of, and every person in charge of, a layer hen that is to have its beak tipped must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(8) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding,—
+
+- (a) in the case of an individual, $1,500; or
+- (b) in the case of a body corporate that has been issued an infringement notice for the offence, $1,500; or
+- (c) in the case of a body corporate that has not been issued an infringement notice for the offence (because proceedings in respect of the infringement offence have been commenced by filing a charging document), $7,500.
+
+(9) The offence in subclause (8) is an infringement offence with an infringement fee of $500.
+
+(10) A person who fails to comply with subclause (3), (4), or (5) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(11) A person has a defence to a prosecution against this regulation if—
+
+- (a) a veterinarian has approved the tipping of the beaks of layer hens to control an outbreak of cannibalism during a laying period; and
+- (b) the tipping of the layer hens’ beaks was carried out in accordance with that veterinary approval.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56B: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493276"></a>
+
+#### 56C Beak tipping breeder chickens and breeder turkeys
+
+(1) A person must not tip the beak of a breeder chicken or breeder turkey unless the breeder chicken or breeder turkey is 6 days of age or under.
+
+(2) The owner of, and every person in charge of, a breeder chicken or breeder turkey must not allow the beak of the breeder chicken or breeder turkey to be tipped in breach of subclause (1).
+
+(3) A person who tips the beak of a breeder chicken or breeder turkey must—
+
+- (a) remove no more than 25% of the beak of the breeder chicken or breeder turkey; and
+- (b) trim the upper and lower beak to the same length.
+
+(4) A person who tips the beak of a breeder chicken or breeder turkey must tip the beak of the breeder chicken or breeder turkey using a machine with—
+
+- (a) an electrically heated blade; or
+- (b) an infrared beam.
+
+(5) The owner of, and every person in charge of, a breeder chicken or breeder turkey must not allow the beak of the breeder chicken or breeder turkey to be tipped in breach of subclause (3) or (4).
+
+(6) A person who tips the beak of a breeder chicken or breeder turkey must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(7) The owner of, and every person in charge of, a breeder chicken or breeder turkey that is to have its beak tipped must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(8) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding—
+
+- (a) in the case of an individual, $1,500; or
+- (b) in the case of a body corporate that has been issued an infringement notice for the offence, $1,500; or
+- (c) in the case of a body corporate that has not been issued an infringement notice for the offence (because proceedings in respect of the infringement offence have been commenced by filing a charging document), $7,500.
+
+(9) The offence in subclause (8) is an infringement offence with an infringement fee of $500.
+
+(10) A person who fails to comply with subclause (3), (4), or (5) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(11) A person has a defence to a prosecution against this regulation if—
+
+- (a) a veterinarian has approved the tipping of the beaks of breeder chickens or breeder turkeys to control an outbreak of cannibalism during a laying period; and
+- (b) the tipping of the beaks was carried out in accordance with that veterinary approval.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56C: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Cutting and extracting teeth
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493360"></a>
+
+#### 56D Cutting teeth of animals
+
+(1) A person must not cut a tooth of an animal unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) the tooth is—
+  - (i) a needle tooth of a pig that is 4 days of age or under; or
+  - (ii) a tusk of a boar; or
+  - (iii) a fighting tooth of a llama or an alpaca; or
+- (c) the tooth of the animal is cut under a standard operating procedure that has been approved by an animal ethics committee.
+
+(2) The owner of, and every person in charge of, an animal must not allow the animal’s teeth to be cut in breach of subclause (1).
+
+(3) A person must not cut a tusk of a boar or a fighting tooth of a llama or an alpaca unless the person uses—
+
+- (a) an obstetrical wire; or
+- (b) a saw suitable for the purpose of dentistry.
+
+(4) The owner of, and every person in charge of, a boar, a llama, or an alpaca must not allow the tusks of the boar, or the teeth of the llama or alpaca, to be cut in breach of subclause (3).
+
+(5) A person who cuts a tooth of an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(6) The owner of, and every person in charge of, an animal that is to have a tooth cut must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(7) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(8) A person who fails to comply with subclause (3) or (4) commits an offence and is liable on conviction, in the case of an individual, to a fine not exceeding $1,500.
+
+(9) The offence in subclause (8) is an infringement offence with an infringement fee of $500.
+
+(10) In this regulation,—
+
+**fighting tooth** means a modified canine and incisor tooth found in the jaw between the incisors and the molars
+
+**needle tooth** means any small sharp tooth in a piglet (sometimes referred to as a milk tooth), but principally a canine tooth.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56D: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493362"></a>
+
+#### 56E Extracting equids’ teeth
+
+(1) A person must not extract a tooth other than a wolf tooth or a finger-loose deciduous tooth from an equid unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; and
+- (b) pain relief is given to the equid at the time of the procedure.
+
+(2) A person must not extract a wolf tooth from an equid unless throughout the procedure the animal is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, an equid must not allow the equid’s teeth to be extracted in breach of subclause (1) or (2).
+
+(4) A person who extracts a wolf tooth or a finger-loose deciduous tooth from an equid must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, an equid that is to have a wolf tooth or finger-loose deciduous tooth removed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(7) In this regulation,—
+
+**deciduous tooth** means a baby tooth or milk tooth
+
+**finger loose**, in relation to a tooth, means the tooth is loose enough to move easily with a finger
+
+**wolf tooth** means an upper or lower first premolar tooth that sits in front of the second premolar (sometimes referred to as a first cheek tooth).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56E: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Disbudding, dehorning, and velvetting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 18](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329931) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
 <a id="LMS22929"></a>
 
 #### 57 Disbudding cattle beasts
 
-(1) A person must not disbud a cattle beast unless throughout the procedure the cattle beast is under the influence of an appropriately placed and effective local anaesthetic that is authorised by a veterinarian for the purpose of the procedure.
+(1) A person must not disbud a cattle beast unless throughout the procedure the cattle beast is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
 
 (2) The owner of, and every person in charge of, a cattle beast must not allow the beast to be disbudded in breach of subclause (1).
 
@@ -1247,13 +2105,78 @@ Regulation 27 is revoked on 18 December 2025
 - (a) in the case of an individual, to a fine not exceeding $3,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
-(6) In this regulation, **disbud** means to destroy, by any method, free-floating immature horn tissue.
+(6) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57(1): amended, on 9 May 2021, by [regulation 19(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329932) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 57(6): revoked, on 9 May 2021, by [regulation 19(2)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329932) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493441"></a>
+
+#### 57A Disbudding sheep
+
+(1) A person must not disbud a sheep unless throughout the procedure the sheep is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a sheep must not allow the sheep to be disbudded in breach of subclause (1).
+
+(3) A person who disbuds a sheep must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a sheep that is to be disbudded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57A: inserted, on 9 May 2021, by [regulation 20](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329935) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493443"></a>
+
+#### 57B Disbudding goats
+
+(1) A person must not disbud a goat unless the goat is given pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a goat must not allow the goat to be disbudded in breach of subclause (1).
+
+(3) A person who disbuds a goat must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a goat that is to be disbudded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57B: inserted, on 9 May 2021, by [regulation 20](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329935) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22931"></a>
 
 #### 58 Dehorning cattle beasts
 
-(1) A person must not dehorn a cattle beast unless throughout the procedure the cattle beast is under the influence of an appropriately placed and effective local anaesthetic that is authorised by a veterinarian for the purpose of the procedure.
+(1) A person must not dehorn a cattle beast unless throughout the procedure the cattle beast is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
 
 (2) The owner of, and every person in charge of, a cattle beast must not allow the beast to be dehorned in breach of subclause (1).
 
@@ -1272,12 +2195,333 @@ Regulation 27 is revoked on 18 December 2025
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
-(6) In this regulation, **dehorn**—
+(6) *\[Revoked\]*
 
-- (a) means to remove the horn or part of the horn (including any regrowth after disbudding) from a cattle beast by amputation; but
-- (b) does not include—
-  - (i) removal of the hard insensitive tip of the horn resulting in a blunt hard end; or
-  - (ii) removal of an ingrown horn (as described in [regulation 38(4)](#LMS22887)) within 3 cm of the point where the horn touches or breaks the surface of the skin or touches the eyelid or surface of the eye.
+<details><summary>Amendment history</summary>
+
+- Regulation 58(1): amended, on 9 May 2021, by [regulation 21(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329936) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 58(6): revoked, on 9 May 2021, by [regulation 21(2)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329936) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493447"></a>
+
+#### 58A Dehorning goats
+
+(1) A person must not dehorn a goat unless the goat is given pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a goat must not allow it to be dehorned in breach of subclause (1).
+
+(3) A person who dehorns a goat must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a goat that is to be dehorned must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58A: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493449"></a>
+
+#### 58B Dehorning sheep
+
+(1) A person must not dehorn a sheep unless throughout the procedure the sheep is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a sheep must not allow it to be dehorned in breach of subclause (1).
+
+(3) A person who dehorns a sheep must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a sheep that is to be dehorned must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58B: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493451"></a>
+
+#### 58C Velvetting deer antlers
+
+(1) A person must not velvet the antlers of a deer unless throughout the procedure the deer is under the influence of an appropriately placed and effective pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) A person must not velvet the antlers of a deer unless the person is—
+
+- (a) a veterinarian who has the relevant expertise and practical experience to perform the procedure; or
+- (b) a veterinary student under the direct supervision of a veterinarian described in paragraph (a); or
+- (c) the owner of the deer, or an employee of the owner (with the owner’s approval), who has a valid written authorisation to perform the procedure by—
+  - (i) the National Velvetting Standards Body; or
+  - (ii) a veterinarian.
+
+(3) A person’s written authorisation under subclause (2)(c) must include details about the person’s—
+
+- (a) knowledge of the appropriate velvetting technique to meet deer health and welfare considerations, including—
+  - (i) deer-handling skills; and
+  - (ii) administration of the authorised pain relief; and
+  - (iii) pre-velvetting deer health and welfare assessment; and
+  - (iv) post-velvetting deer health and welfare aftercare; and
+- (b) practical experience in the velvetting procedure; and
+- (c) access to pain relief and storage receptacles for pain relief; and
+- (d) access to appropriate equipment; and
+- (e) access to appropriate handling facilities to perform the procedure.
+
+(4) A written authorisation is valid for the period specified in the written authorisation (which may be no longer than 12 months).
+
+(5) A person who has received a written authorisation under this regulation must keep the written authorisation for 3 years from the date it is given.
+
+(6) The owner of, and every person in charge of, a deer must not allow its antlers to be velvetted in breach of subclause (1) or (2).
+
+(7) A person who fails to comply with subclause (1), (2), or (6) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(8) In this regulation, **pain relief** includes, in relation to a yearling deer, high-pressure rubber rings designed for the purpose of inducing analgesia during velvetting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58C: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+### Other procedures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493463"></a>
+
+#### 58D Prohibition on cropping dogs’ ears
+
+(1) A person must not crop a dog’s ears.
+
+(2) The owner of, and every person in charge of, a dog must not allow the dog’s ears to be cropped.
+
+(3) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(4) In this regulation, **crop** means to perform a surgical procedure to alter the appearance of the ear of a dog for cosmetic reasons (which may include making the ear stand up).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58D: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493465"></a>
+
+#### 58E Ringing, clipping, and wiring noses of pigs
+
+(1) A person must not insert wire into the nose of a pig.
+
+(2) The owner of, and every person in charge of, a pig must not allow wire to be inserted into its nose in breach of subclause (1).
+
+(3) A person must not insert, unless the insertion is for animal management purposes, a nose ring or clip into the nose of a pig.
+
+(4) The owner of, and every person in charge of, a pig must not allow a nose ring or clip to be inserted into its nose in breach of subclause (3).
+
+(5) A person who inserts a nose ring or clip into the nose of a pig must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(6) The owner of, and every person in charge of, a pig that is to have a nose ring or clip inserted into its nose must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(7) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(8) A person who fails to comply with subclause (3) or (4) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58E: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493467"></a>
+
+#### 58F Ringing and wiring noses of cattle beasts
+
+(1) A person must not insert wire into the nose of a cattle beast.
+
+(2) The owner of, and every person in charge of, a cattle beast must not allow wire to be inserted into its nose in breach of subclause (1).
+
+(3) A person must not insert, unless the insertion is for animal management purposes, a nose ring into the nose of a cattle beast.
+
+(4) The owner of, and every person in charge of, a cattle beast must not allow a nose ring to be inserted into its nose in breach of subclause (3).
+
+(5) A person who inserts a nose ring into the nose of a cattle beast must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(6) The owner of, and every person in charge of, a cattle beast that is to have a nose ring inserted into its nose must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(7) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(8) A person who fails to comply with subclause (3) or (4) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58F: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493470"></a>
+
+#### 58G Removing breeder chickens’ spurs
+
+(1) A person must not remove the spur bud on the back of a breeder chicken’s leg unless the breeder chicken is 3 days of age or under.
+
+(2) The owner of, and every person in charge of, a breeder chicken must not allow the spur bud of a breeder chicken to be removed in breach of subclause (1).
+
+(3) A person who removes or shortens the keratin sheath or removes the spur bud of a breeder chicken must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a breeder chicken that is to have the keratin sheath removed or shortened or the spur bud removed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation,—
+
+**keratin sheath** means the layer of keratin that covers the bone of a spur on the back of a chicken’s leg (sometimes referred to as the nail of the spur)
+
+**spur bud** means the protuding nub of flesh, bone, and keratin on the back of a young chicken’s leg from which a spur develops.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58G: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493472"></a>
+
+#### 58H Dubbing game fowl
+
+(1) A person must not dub a game fowl unless throughout the procedure the game fowl is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a game fowl must not allow it to be dubbed in breach of subclause (1).
+
+(3) A person who dubs a game fowl must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a game fowl that is to be dubbed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation,—
+
+**comb** means a fleshy growth or crest on the top of the head of game fowl
+
+**dub** means to amputate the comb, wattle, or earlobes from the head of game fowl
+
+**game fowl** means old English game fowl and bantams and modern game fowl and bantams
+
+**wattle** means a fleshy appendage hanging from the head, neck, or both of game fowl.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58H: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493474"></a>
+
+#### 58I Prohibition on blistering, firing, soring, and nicking equids
+
+(1) A person must not perform any of the following procedures on an equid:
+
+- (a) blistering:
+- (b) firing:
+- (c) mechanical soring:
+- (d) nicking.
+
+(2) The owner of, and every person in charge of, an equid must not allow the procedures specified in subclause (1) to be performed on the equid.
+
+(3) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(4) In this regulation,—
+
+**blistering**, in relation to an equid, means a procedure that involves the application of a chemical cautery to the legs of the equid and that creates tissue damage to, or an inflammatory reaction in, the legs of the equid
+
+**firing**, in relation to an equid, means a procedure that involves the application of a hot or cold cautery to the legs of the equid and that creates tissue damage to, or an inflammatory reaction in, the legs of the equid
+
+**mechanical soring**—
+
+- (a) means the application of devices, including chains and weighted platforms, to the hooves or legs of an equid for the purpose of distorting the natural gait of the equid; but
+- (b) does not include the use of toe weights
+
+**nicking**, in relation to an equid, means the cutting of the skin or ligaments of the tail of the equid to make the equid carry its tail in a raised position.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58I: inserted, on 9 May 2021, by [regulation 22](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22932"></a>
 
@@ -1289,6 +2533,360 @@ Regulation 27 is revoked on 18 December 2025
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<a id="LMS493983"></a>
+
+#### 59A Surgical reproductive procedures
+
+(1) A person must not perform a surgical reproductive procedure on an animal unless throughout the procedure the animal is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, an animal must not allow the animal to have a surgical reproductive procedure performed on it in breach of subclause (1).
+
+(3) A person who performs a surgical reproductive procedure on an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, an animal that is to have a surgical reproductive procedure performed on it must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation, **surgical reproductive procedure**—
+
+- (a) includes a procedure that involves—
+  - (i) cutting into or piercing the abdominal cavity for the purpose of artificial insemination or for the purpose of harvesting, transferring, or implanting embryos; or
+  - (ii) transvaginal techniques that involve piercing the vaginal wall:
+- (b) does not include a procedure carried out for the primary purpose of desexing or the delivery of offspring.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59A: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493985"></a>
+
+#### 59B Transcervical insemination
+
+(1) A person who performs a transcervical insemination on an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(2) The owner of, and every person in charge of, an animal that is to have a transcervical insemination performed on it must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(3) In this regulation, **transcervical insemination** means a procedure to deliver sperm directly to the uterus through the cervix using a catheter and may involve either or both of the following:
+
+- (a) deep abdominal palpation:
+- (b) using an endoscope.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59B: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493987"></a>
+
+#### 59C Cystocentesis
+
+(1) A person who performs cystocentesis on an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(2) The owner of, and every person in charge of, an animal that is to have cystocentesis performed on it must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(3) In this regulation, **cystocentesis** means a procedure involving the insertion of a needle through the wall of an animal’s body into the bladder to obtain urine samples.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59C: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493989"></a>
+
+#### 59D Performing Caslick’s procedure on horses
+
+(1) A person must not perform a Caslick’s procedure or open or close a seam created in the course of a Caslick’s procedure unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) the person opens a seam created in the course of a Caslick’s procedure on a horse that is being serviced or that is foaling; or
+- (c) the person closes a seam created in the course of a Caslick’s procedure after a horse has been serviced.
+
+(2) A person who is not a veterinarian student or a veterinary student under the direct supervision of a veterinarian must not remove tissue when opening or closing a seam created in the course of a Caslick’s procedure.
+
+(3) A person must not perform a Caslick’s procedure or open or close a seam created in the course of a Caslick’s procedure unless, throughout the procedure, the horse is under the influence of pain relief that is authorised by a veterinarian for the purpose of the procedure.
+
+(4) The owner of, and every person in charge of, a horse must not allow a Caslick’s procedure to be performed or repaired or a seam created in the course of a Caslick’s procedure to be opened in breach of subclause (1), (2), or (3).
+
+(5) A person who opens a seam created through a Caslick’s procedure or closes a seam opened when a horse is being serviced must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(6) The owner of, and every person in charge of, a horse that is to have a seam that was created in the course of a Caslick’s procedure opened must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(7) A person who fails to comply with subclause (1), (2), (3), or (4) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59D: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493991"></a>
+
+#### 59E Epidurals
+
+(1) A person must not perform an epidural on an equid unless the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure.
+
+(2) A person must not perform an epidural on an animal other than an equid unless the person—
+
+- (a) is a veterinarian or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) injects a local anaesthetic authorised by a veterinarian for the purpose of the procedure into the epidural space.
+
+(3) The owner of, and every person in charge of, an animal must not allow an epidural to be performed on the animal in breach of subclause (1) or (2).
+
+(4) A person who performs an epidural on an animal other than an equid must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, an animal other than an equid that is to have an epidural performed on it must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59E: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493993"></a>
+
+#### 59F Urinary catheterisation
+
+(1) A person who performs a urinary catheterisation procedure on an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(2) The owner of, and every person in charge of, an animal that is to have a urinary catheterisation procedure performed on it must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59F: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493995"></a>
+
+#### 59G Rectal examination of equids
+
+(1) A person must not perform a rectal examination of an equid unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) the rectal examination is performed for the purposes of a non-surgical reproductive procedure.
+
+(2) The owner of, and every person in charge of, an equid must not allow a rectal examination of the equid to be performed in breach of subclause (1).
+
+(3) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(4) A person who performs a rectal examination for the purposes of a non-surgical reproductive procedure on an equid must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, an equid that is to have a rectal examination must ensure that the health and welfare needs of the equid are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) In this regulation,—
+
+**non-surgical reproductive procedure**, in relation to an equid,—
+
+- (a) means a procedure for reproductive purposes that does not involve cutting into or piercing the abdominal cavity of the equid; and
+- (b) includes—
+  - (i) transcervical or cervical insemination; and
+  - (ii) embryo retrieval through transcervical methods; and
+  - (iii) pregnancy diagnosis
+
+**rectal examination** includes 1 or more of the following:
+
+- (a) entry into the rectum by any or all of the arm, hand, or fingers:
+- (b) entry into the rectum by an instrument, excluding a rectal thermometer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59G: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS493997"></a>
+
+#### 59H Surgical procedures in course of research, testing, and teaching
+
+A person may perform a surgical procedure in the course of using an animal in research, testing, or teaching in accordance with [Part 6](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50499) of the Animal Welfare Act 1999 and the conditions of any project approval despite any regulations in this Part other than—
+
+- (a) [regulation 55L](#LMS493170) (prohibition on hot branding of animals generally); and
+- (b) [regulation 58D](#LMS493463) (prohibition on cropping dogs’ ears); and
+- (c) [regulation 58I](#LMS493474) (prohibition on blistering, firing, soring, and nicking equids); and
+- (d) [regulation 59](#LMS22932) (prohibition on mulesing sheep).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59H: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS494073"></a>
+
+#### 59I Tissue removal
+
+(1) A person must not remove tissue from an animal unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) the person removes the tissue under a standard operating procedure that has been approved by an animal ethics committee; or
+- (c) the removal is a manipulation described in [section 5(3)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50287) of the Animal Welfare Act 1999.
+
+(2) The owner of, and every person in charge of, an animal must not allow any tissue to be removed from the animal in breach of subclause (1).
+
+(3) A person who removes tissue from an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, an animal that is to have any tissue removed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation, **remove tissue** means to—
+
+- (a) remove the digits of any animal other than—
+  - (i) in accordance with [regulation 56](#LMS22927) (which regulates the removal of dogs’ first digits (dew claws)); or
+  - (ii) in accordance with [regulation 56A](#LMS493261) (which regulates the partial amputation of breeder chickens’ toes):
+- (b) remove the entire fin of a fish:
+- (c) clip or tip the tail of a rat, mouse, or reptile:
+- (d) notch the ear of a rodent under 2 weeks of age:
+- (e) clip the flipper of a pinniped.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59I: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS494128"></a>
+
+#### 59J Surgical tagging
+
+(1) A person must not surgically tag an animal unless—
+
+- (a) the person is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) the tagging is a manipulation described in [section 5(3)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50287) of the Animal Welfare Act 1999; or
+- (c) the person tags the animal under a standard operating procedure that has been approved by an animal ethics committee.
+
+(2) A person must not surgically tag an animal unless the animal is given pain relief authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, an animal must not allow the animal to be surgically tagged in breach of subclause (1) or (2).
+
+(4) A person who surgically tags an animal must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, an animal that is to be surgically tagged must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(7) In this regulation, **surgically tag** means to implant any tag or transponder, other than by simple injection, that requires surgical incision of the body wall and insertion of a tag or transponder into the body cavity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59J: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS494130"></a>
+
+#### 59K Desexing
+
+(1) A person must not desex a rodent, mustelid, rabbit, hare, or fish unless the person—
+
+- (a) is a veterinarian, or a veterinary student under the direct supervision of a veterinarian throughout the procedure; or
+- (b) carries out the procedure under a standard operating procedure approved by an animal ethics committee.
+
+(2) A person must not desex a rodent, mustelid, rabbit, hare, or fish unless the rodent, mustelid, rabbit, hare, or fish is given pain relief authorised by a veterinarian for the purpose of the procedure.
+
+(3) The owner of, and every person in charge of, a rodent, mustelid, rabbit, hare, or fish must not allow the rodent, mustelid, rabbit, hare, or fish to be desexed in breach of subclause (1) or (2).
+
+(4) A person who desexes a rodent, mustelid, rabbit, hare, or fish under subclause (1)(b) must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(5) The owner of, and every person in charge of, a rodent, mustelid, rabbit, hare, or fish that is to be desexed must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(6) A person who fails to comply with subclause (1), (2), or (3) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(7) In this regulation, **desex** means to perform any procedure to render an animal infertile, including (without limitation) vasectomy, castration, hysterectomy, or ovariectomy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59K: inserted, on 9 May 2021, by [regulation 23](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329995) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22939"></a>
 
