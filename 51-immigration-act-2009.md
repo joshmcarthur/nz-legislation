@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 11 May 2021
 
 **Assent:** 16 November 2009
 
@@ -1630,18 +1630,18 @@ At any one time, a person may hold only 1 current visa.
 - (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
 - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(4E) This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(4E) This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
 (5) To avoid doubt,—
 
 - (a) subsection (2) applies whether the resident visa was granted as an exception to residence instructions or otherwise:
 - (b) nothing in this section allows the Minister to impose conditions on a permanent resident visa, whether at the time of or subsequent to granting the visa.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 50(4A) to (4E) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -1650,6 +1650,7 @@ Section 50(4A) to (4E) are repealed immediately after the expiry of the 12-month
 - Section 50(4C): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4D): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4E): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4E): amended, on 11 May 2021, by [section 4](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473123) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -1716,15 +1717,15 @@ Section 50(4A) to (4E) are repealed immediately after the expiry of the 12-month
 - (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
 - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(4E) This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(4E) This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
 (5) Nothing in this section applies to a temporary entry class visa that is subject to restricted temporary entry instructions.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 52(4A) to (4E) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -1733,6 +1734,7 @@ Section 52(4A) to (4E) are repealed immediately after the expiry of the 12-month
 - Section 52(4C): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 52(4D): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 52(4E): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 52(4E): amended, on 11 May 2021, by [section 5](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473124) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -1789,15 +1791,15 @@ Section 52(4A) to (4E) are repealed immediately after the expiry of the 12-month
 - (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
 - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(4E) This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(4E) This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
 (5) To avoid doubt, subsection (2) applies whether the temporary entry class visa was granted as an exception to temporary entry instructions or otherwise.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 53(4A) to (4E) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 53(4A) to (4E) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -1806,6 +1808,7 @@ Section 53(4A) to (4E) are repealed immediately after the expiry of the 12-month
 - Section 53(4C): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 53(4D): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 53(4E): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 53(4E): amended, on 11 May 2021, by [section 6](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473125) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -1913,13 +1916,13 @@ Section 53(4A) to (4E) are repealed immediately after the expiry of the 12-month
 - (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
 - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(7) This subsection and subsections (3) to (6) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(7) This subsection and subsections (3) to (6) are repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 57(3) to (7) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 57(3) to (7) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -1931,6 +1934,7 @@ Section 57(3) to (7) are repealed immediately after the expiry of the 12-month p
 - Section 57(5): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(6): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(7): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 57(7): amended, on 11 May 2021, by [section 7](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473126) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -2044,17 +2048,18 @@ Where an application for a visa is made by or for a person under 18 years of age
 - (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
 - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(7) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(7) This section is repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 61A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 61A is repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 16 May 2020, by [section 9](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342888) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 61A(7): amended, on 11 May 2021, by [section 8](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473127) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -2382,7 +2387,7 @@ The holder of a permanent resident visa is entitled—
 
 (2A) Subsection (2) is subject to any extension of the visa by special direction under [section 78A](#LMS346880).
 
-(2B) This subsection and subsection (2A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(2B) This subsection and subsection (2A) are repealed at the close of 15 May 2023.
 
 (3) Subsection (2) does not require—
 
@@ -2392,16 +2397,17 @@ The holder of a permanent resident visa is entitled—
 
 1987 No 74 [s 35AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 78(2A) and (2B) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 78(2A) and (2B) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 78(2A): inserted, on 16 May 2020, by [section 10](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342889) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 78(2B): inserted, on 16 May 2020, by [section 10](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342889) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 78(2B): amended, on 11 May 2021, by [section 9](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473128) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -2440,17 +2446,18 @@ Section 78(2A) and (2B) are repealed immediately after the expiry of the 12-mont
 - (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
 - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(7) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(7) This section is repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 78A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 78A is repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 78A: inserted, on 16 May 2020, by [section 11](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342891) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 78A(7): amended, on 11 May 2021, by [section 10](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473129) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -2621,7 +2628,7 @@ The following persons may apply for a limited visa:
 - (b) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
 - (c) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
 
-(4C) This subsection and subsections (4A) and (4B) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(4C) This subsection and subsections (4A) and (4B) are repealed at the close of 15 May 2023.
 
 (5) A special direction made under subsection (4)—
 
@@ -2635,17 +2642,18 @@ The following persons may apply for a limited visa:
 
 1987 No 74 [s 14E(1)–(2D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 86(4A) to (4C) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 86(4A) to (4C) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 86(4A): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4B): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4C): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 86(4C): amended, on 11 May 2021, by [section 11](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473130) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 - Section 86(5)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)(c): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 86(7): repealed, on 6 November 2015, by [section 22](../2015/48-immigration-amendment-act-2015.md#DLM5655060) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -3411,17 +3419,18 @@ A person who applies for entry permission must provide a contact address and an 
 
 (7) Without limiting the generality of [section 22](#DLM1440613), immigration instructions certified under section 22(1)(b) may provide for the revocation of entry permission that is deemed to have been granted under regulations made under this Act.
 
-(8) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(8) This section is repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 113A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 113A is repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 113A: inserted, on 16 May 2020, by [section 13](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342894) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 113A(8): amended, on 11 May 2021, by [section 12](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473131) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -10268,7 +10277,7 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 - (c) classifying persons to whom a transit visa waiver applies, in accordance with [section 86(4)(a)](#DLM1440709):
 - (d) suspending, under [section 86(4)(b)](#DLM1440709), a transit visa waiver made in accordance with section 86(2)(a).
 
-(2A) This subsection and subsection (2)(aaa) to (aad) and (ba) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(2A) This subsection and subsection (2)(aaa) to (aad) and (ba) are repealed at the close of 15 May 2023.
 
 (3) A special direction comes into force on the day on which it is made, or any later date specified in the direction.
 
@@ -10286,11 +10295,11 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 
 1987 No 74 [s 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -10299,7 +10308,8 @@ Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed
 - Section 378(2)(aac): inserted, on 16 May 2020, by [section 14(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2)(aad): inserted, on 16 May 2020, by [section 14(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2)(ba): inserted, on 16 May 2020, by [section 14(2)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2A) : inserted, on 16 May 2020, by [section 14(3)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2A): inserted, on 16 May 2020, by [section 14(3)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2A): amended, on 11 May 2021, by [section 13](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473132) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 - Section 378(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -10334,7 +10344,7 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 - (f) the power to certify under [section 163(1)](#DLM1440851) that a person constitutes a threat or risk to security; and
 - (g) the power to make a decision of a kind referred to in [section 139](#DLM1440817) or [199](#DLM1440910) in relation to a protected person who has committed certain crimes or been guilty of certain acts.
 
-(1A) This subsection and subsection (1)(ca) to (cd) and (da) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(1A) This subsection and subsection (1)(ca) to (cd) and (da) are repealed at the close of 15 May 2023.
 
 (2) The immigration officer to whom a delegation may be made may be an officer referred to by name or the officer who for the time being holds a specified position.
 
@@ -10350,11 +10360,11 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 1987 No 74 [s 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -10364,6 +10374,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed i
 - Section 380(1)(cd): inserted, on 16 May 2020, by [section 15(1)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 380(1)(da): inserted, on 16 May 2020, by [section 15(2)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 380(1A): inserted, on 16 May 2020, by [section 15(3)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342896) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1A): amended, on 11 May 2021, by [section 14](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473133) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -11159,23 +11170,26 @@ Without limiting [section 400](#DLM1441233), regulations made under that section
 - (b) measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
 - (c) any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
 
-(5) A suspension may be for a period not exceeding 3 months specified in the regulations.
+(5) A suspension may be for a period not exceeding 6 months specified in the regulations.
 
-(6) If the requirements of subsection (4) continue to be met, regulations may from time to time be made under [section 400](#DLM1441233) that extend the period of a suspension already in force for a further period not exceeding 3 months.
+(6) If the requirements of subsection (4) continue to be met, regulations may from time to time be made under [section 400](#DLM1441233) that extend the period of a suspension already in force for a further period not exceeding 6 months.
 
 (7) An extension referred to in subsection (6) may only be made before the end of the period to be extended.
 
-(8) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(8) This section is repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 401A is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 401A is repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 401A: inserted, on 16 May 2020, by [section 16](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342899) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 401A(5): amended, on 11 May 2021, by [section 15(1)](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473134) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 401A(6): amended, on 11 May 2021, by [section 15(2)](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473134) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 401A(8): amended, on 11 May 2021, by [section 15(3)](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473134) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -11195,17 +11209,18 @@ Section 401A is repealed immediately after the expiry of the 12-month period tha
 
 (3) To avoid doubt, no suspension provided for by regulations made for the purposes of [section 401A](#LMS347466) affects the ability of any person to claim refugee or protected person status.
 
-(4) This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(4) This section is repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 401B is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 401B is repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 401B: inserted, on 16 May 2020, by [section 16](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342899) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 401B(4): amended, on 11 May 2021, by [section 16](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473135) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -11320,17 +11335,18 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 
 (1) The provisions of this Act identified in [Schedule 6](#LMS347545) apply as modified in that schedule.
 
-(2) This section and [Schedule 6](#LMS347545) are repealed immediately after the expiry of the 12-month period that starts on the date on which the [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) comes into force.
+(2) This section and [Schedule 6](#LMS347545) are repealed at the close of 15 May 2023.
 
-2021-05-16
+2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 403B and Schedule 6 are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+Section 403B and Schedule 6 are repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 403B: inserted, on 16 May 2020, by [section 18](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342904) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 403B(2): amended, on 11 May 2021, by [section 17](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473137) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
 
@@ -14661,6 +14677,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (COVID-19 Response) Amendment Act 2021](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473113) (2021 No 14)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
