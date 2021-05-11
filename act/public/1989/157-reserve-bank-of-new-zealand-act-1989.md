@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 11 May 2021
 
 **Assent:** 20 December 1989
 
@@ -995,7 +995,7 @@ Every financial institution commits an offence against this Act if, without lawf
 
 #### 39 Powers
 
-Without limiting [section 5](#DLM199886) or any other provision of this Act, the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), or the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the Bank has power, whether in New Zealand or elsewhere, to—
+Without limiting [section 5](#DLM199886) or any other provision of this Act, the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), or the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the Bank has power, whether in New Zealand or elsewhere, to—
 
 - (a) carry on the business of banking:
 - (b) issue financial products:
@@ -1006,6 +1006,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 
 <details><summary>Amendment history</summary>
 
+- Section 39: amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 39: amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 39: amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 39(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1035,7 +1036,8 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 - (a) this Act; and
 - (b) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); and
 - (c) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100); and
-- (d) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+- (d) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902); and
+- (e) the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904).
 
 (1A) The office of Governor includes performing and exercising functions, powers, and duties as the chairperson and a member of the MPC (*see* [clause 28](#LMS182237) of Schedule 2 for the Governor’s duties as chairperson).
 
@@ -1046,6 +1048,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 - Section 41: replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 41(1)(c): replaced, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 41(1)(d): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 41(1)(e): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 41(1A): inserted, on 1 April 2019, by [section 11(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65479) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 41(2): replaced, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 41(2): amended, on 1 April 2019, by [section 11(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65479) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
@@ -1159,7 +1162,7 @@ The appointment of a person as the Governor under [section 40](#DLM200031) or [4
 (1) No person shall be appointed or reappointed, or continue to hold office, as Governor or Deputy Governor if that person—
 
 - (a) is a member of Parliament; or
-- (b) is a director or an employee of a registered bank or of a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or of a licensed insurer; or
+- (b) is a director or an employee of a registered bank or of a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or of a licensed insurer or of a relevant operator of an FMI; or
 - (c) *\[Repealed\]*
 - (d) is a chief executive of a Government department or an employee of a Government department, appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (e) is an undischarged bankrupt; or
@@ -1177,9 +1180,15 @@ The appointment of a person as the Governor under [section 40](#DLM200031) or [4
 
 (3) If the Governor or Deputy Governor becomes aware that he or she is likely to become disqualified, he or she must disclose that fact to the Board and the Minister as soon as practicable.
 
+(4) In subsection (1)(b), **relevant operator of an FMI**—
+
+- (a) means an operator of an FMI within the meaning of those terms in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021; but
+- (b) does not include an operator that is the Bank or a subsidiary of the Bank.
+
 <details><summary>Amendment history</summary>
 
 - Section 46(1): amended, on 1 April 2019, by [section 14(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(1)(b): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 46(1)(b): amended, on 1 April 2019, by [section 14(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)(b): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 46(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -1197,6 +1206,7 @@ The appointment of a person as the Governor under [section 40](#DLM200031) or [4
 - Section 46(1A): inserted, on 1 April 2019, by [section 14(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(2): amended, on 1 April 2019, by [section 14(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(3): inserted, on 1 April 2019, by [section 14(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(4): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -1204,7 +1214,7 @@ The appointment of a person as the Governor under [section 40](#DLM200031) or [4
 
 #### 47 Incapacity of Governor and Deputy Governor
 
-(1) In the case of the absence or incapacity of the Governor, the Deputy Governor shall have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act, the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+(1) In the case of the absence or incapacity of the Governor, the Deputy Governor shall have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act, the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
 
 (2) In the case of the absence or incapacity of the Governor and the Deputy Governor, the Minister shall, on the recommendation of the Board, appoint—
 
@@ -1220,7 +1230,7 @@ to act as Governor.
 
 to act as Governor for a period not exceeding 28 days.
 
-(4) The person appointed to act as Governor shall, so long as the appointment continues, have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act, the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+(4) The person appointed to act as Governor shall, so long as the appointment continues, have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act, the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
 
 (5) While any of the following persons is acting as Governor in accordance with this section, he or she must be taken to be a director of the Bank:
 
@@ -1232,10 +1242,12 @@ to act as Governor for a period not exceeding 28 days.
 <details><summary>Amendment history</summary>
 
 - Section 47 heading: amended, on 1 April 2019, by [section 15(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 47(1): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 47(1): amended, on 1 April 2019, by [section 15(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 47(1): amended, on 1 April 2019, by [section 15(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 47(1): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 47(2): amended, on 1 April 2019, by [section 15(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 47(4): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 47(4): amended, on 1 April 2019, by [section 15(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 47(4): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 47(5): replaced, on 21 August 2003, by [section 4](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202110) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -1319,7 +1331,7 @@ to act as Governor for a period not exceeding 28 days.
 - (h) that the Governor has, while holding office as Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer or a relevant operator of an FMI as defined in [section 46(4)](#DLM200037); or
   - (iv) had an ownership interest in a bank carrying on business outside New Zealand; or
 - (i) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct.
 
@@ -1334,6 +1346,7 @@ to act as Governor for a period not exceeding 28 days.
 - Section 49(2)(e): repealed, on 1 April 2019, by [section 17(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 49(2)(f): repealed, on 1 April 2019, by [section 17(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 49(2)(h): amended, on 1 April 2019, by [section 17(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(h)(iii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 49(2)(h)(iii): amended, on 1 April 2019, by [section 17(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 49(2)(h)(iii): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 49(2)(h)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -1359,7 +1372,7 @@ to act as Governor for a period not exceeding 28 days.
 - (d) the Deputy Governor has, while holding office as Deputy Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer or a relevant operator of an FMI as defined in [section 46(4)](#DLM200037); or
   - (iv) had an ownership interest in a bank carrying on business outside New Zealand.
 - (e) the Deputy Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct.
 
@@ -1375,6 +1388,7 @@ to act as Governor for a period not exceeding 28 days.
 - Section 50(2)(c): replaced, on 1 April 2019, by [section 18(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 50(2)(ca): inserted, on 1 April 2019, by [section 18(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 50(2)(d): amended, on 1 April 2019, by [section 18(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(d)(iii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 50(2)(d)(iii): amended, on 1 April 2019, by [section 18(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 50(2)(d)(iii): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 50(2)(d)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -1400,7 +1414,8 @@ to act as Governor for a period not exceeding 28 days.
 
 - (a) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (b) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
-- (c) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+- (c) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
+- (d) the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904).
 
 (6) A delegation under this section may be revoked at any time.
 
@@ -1412,7 +1427,8 @@ to act as Governor for a period not exceeding 28 days.
 
 - (a) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (b) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
-- (c) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+- (c) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
+- (d) the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904).
 
 1964 No 134 s 18(3), (4)
 
@@ -1425,8 +1441,10 @@ to act as Governor for a period not exceeding 28 days.
 - Section 51(5): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 51(5): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 51(5)(c): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 51(5)(d): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 51(9): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 51(9)(c): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 51(9)(d): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -1465,7 +1483,7 @@ There shall be a board of directors of the Bank.
 - (f) that the Governor has, while holding office as Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer or a relevant operator of an FMI as defined in [section 46(4)](#DLM200037); or
   - (iv) had an ownership interest in a bank carrying on business outside New Zealand; or
 - (g) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct,—
 
@@ -1479,7 +1497,7 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 - (d) that the Deputy Governor has, while holding office as Deputy Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer or a relevant operator of an FMI as defined in [section 46(4)](#DLM200037); or
   - (iv) had an ownership interest in a bank carrying on business outside New Zealand; or
 - (e) that the Deputy Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct.
 
@@ -1500,11 +1518,13 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 - Section 53(3)(c): replaced, on 1 April 2019, by [section 20(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)(d): repealed, on 1 April 2019, by [section 20(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)(f): amended, on 1 April 2019, by [section 20(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)(f)(iii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 53(3)(f)(iii): amended, on 1 April 2019, by [section 20(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)(f)(iii): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 53(3)(f)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 53(3)(f)(iv): amended, on 1 April 2019, by [section 20(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(4): inserted, on 1 April 2019, by [section 20(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(4)(d)(iii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 53(5): inserted, on 1 April 2019, by [section 20(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(6): inserted, on 1 April 2019, by [section 20(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
@@ -1644,7 +1664,7 @@ In considering the appointment or reappointment of a person to the office of non
 No person may be appointed or reappointed, or continue to hold, the office of non-executive director of the Bank if that person—
 
 - (a) is a member of Parliament; or
-- (b) is a director or an employee of a registered bank or a licensed insurer or a licensed NBDT (as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902)); or
+- (b) is a director or an employee of a registered bank or a licensed insurer or a licensed NBDT (as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902)) or a relevant operator of an FMI (as defined in [section 46(4)](#DLM200037)); or
 - (c) is a member of the MPC; or
 - (ca) is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (cb) is an undischarged bankrupt; or
@@ -1660,6 +1680,7 @@ No person may be appointed or reappointed, or continue to hold, the office of no
 <details><summary>Amendment history</summary>
 
 - Section 58: amended, on 1 April 2019, by [section 24(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(b): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 58(b): amended, on 1 April 2019, by [section 24(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 58(b): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 58(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -2678,7 +2699,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 (6) A direction may be amended, revoked, or replaced in the same way as it may be given.
 
-2004 No 115 ss [104(1)](../2004/115-crown-entities-act-2004.md#DLM330352), [113(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330361), [114](../2004/115-crown-entities-act-2004.md#DLM330363), [115(2)](../2004/115-crown-entities-act-2004.md#DLM330364)
+2004 No 115 [ss 104(1)](../2004/115-crown-entities-act-2004.md#DLM330352), [113(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330361), [114](../2004/115-crown-entities-act-2004.md#DLM330363), [115(2)](../2004/115-crown-entities-act-2004.md#DLM330364)
 
 <details><summary>Amendment history</summary>
 
@@ -7907,6 +7928,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 - (da) *\[Repealed\]*
 - (e) [sections 163](#DLM202091), [166](#DLM202097), [167](#DLM202400), and [190](#DLM202451):
 - (ea) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
+- (eb) the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904):
 - (f) if the Minister and the Governor agree, any other provision of this Act:
 - (g) any other Act.
 
@@ -7923,6 +7945,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 - Section 159(1)(a): amended, on 1 April 2019, by [section 30](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65528) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 159(1)(da): repealed, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 159(1)(ea): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 159(1)(eb): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -8018,8 +8041,12 @@ The purpose of the 3 accountability documents required under this Part is as fol
 
 (1) The Bank must—
 
-- (a) assess the expected regulatory impacts of any policy that it intends to adopt under [Part 5](#DLM200324), [Parts 5B](#DLM201575) and [5C](#DLM201599), and under the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) and the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100); and
-- (b) assess the regulatory impacts of the policies adopted and applied under [Part 5](#DLM200324), [Parts 5B](#DLM201575) and [5C](#DLM201599), and under the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) and the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) at intervals appropriate to the nature of the policy being assessed; and
+- (a) assess the expected regulatory impacts of any policy that it intends to adopt under any of the following:
+  - (i) [Part 5](#DLM200324):
+  - (ii) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
+  - (iii) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
+  - (iv) the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904); and
+- (b) assess the regulatory impacts of the policies adopted under the enactments listed in paragraph (a)(i) to (iv) at intervals appropriate to the nature of the policy being assessed; and
 - (c) give reports on the assessments to the Minister.
 
 (2) Subsection (1) does not apply in respect of any policy that is of a minor or technical nature.
@@ -8038,10 +8065,8 @@ The purpose of the 3 accountability documents required under this Part is as fol
 <details><summary>Amendment history</summary>
 
 - Section 162AB: inserted, on 10 September 2008, by [section 22](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106343) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162AB(1)(a): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 162AB(1)(a): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 162AB(1)(b): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 162AB(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 162AB(1)(a): replaced, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 162AB(1)(b): replaced, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -9158,6 +9183,7 @@ The Board must consult the Governor before making a recommendation under [clause
   - (i) a registered bank; or
   - (ii) a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902); or
   - (iii) a licensed insurer; or
+  - (iv) a relevant operator of an FMI as defined in [section 46(4)](#DLM200037); or
 - (c) a chief executive of a Government department or an employee of a Government department, appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (d) a member of the Board; or
 - (e) subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
@@ -9171,6 +9197,7 @@ The Board must consult the Governor before making a recommendation under [clause
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 11: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 11(2)(b)(iv): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Schedule 2 clause 11(2)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -10005,6 +10032,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
