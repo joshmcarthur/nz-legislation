@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 11 May 2021
 
 **Assent:** 14 October 1999
 
@@ -2419,7 +2419,7 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 
 - (a) either—
   - (i) granted a security interest in that personal property in favour of the operator; or
-  - (ii) transferred that personal property, or the operator's interest in that personal property, to the operator; and
+  - (ii) transferred that personal property, or the participant’s interest in that personal property, to the operator; and
 - (b) taken that action for the purpose of, or in connection with, either—
   - (i) effecting a settlement in accordance with the rules of that designated settlement system; or
   - (ii) mitigating a loss that may be incurred by the operator if the participant defaults.
@@ -2457,6 +2457,7 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 <details><summary>Amendment history</summary>
 
 - Section 103A: added, on 24 November 2009, by [section 22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 103A(1)(a)(ii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -4531,6 +4532,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
