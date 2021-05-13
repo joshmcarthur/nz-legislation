@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/144/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/144/en/2021-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 13 May 2021
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [sections 41](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154618) and [86](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154679) of the Waste Minimisation Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with those sections, makes the following regulations.
+Pursuant to [sections 41](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154618) and [86](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154679) of the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with those sections, makes the following regulations.
 
 **Regulations**
 
@@ -54,7 +54,11 @@ These regulations come into force on 1 July 2009.
 
 **approved facility**, in respect of a financial year, means a disposal facility that has approval under [regulation 9](#DLM2055629) to provide an annual return for that financial year
 
+**cleanfill facility: class 5** has the meaning given in [regulation 3B(3)](#LMS491113)
+
 **compliant**, in relation to a weighing or measuring instrument, means the instrument complies with the requirements of the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241)
+
+**construction and demolition fill disposal facility: class 2** has the meaning given in [regulation 3B(2)](#LMS491113)
 
 **disposal** means—
 
@@ -64,13 +68,7 @@ These regulations come into force on 1 July 2009.
   - (iii) removed from the land for any other reason; and
 - (b) the deliberate burning of waste to destroy it, but not to recover energy from it
 
-**disposal facility** means—
-
-- (a) a facility, including a landfill,—
-  - (i) at which waste is disposed of; and
-  - (ii) at which the waste disposed of includes household waste (meaning waste from a household that is not entirely from construction, renovation, or demolition of the house); and
-  - (iii) that operates, at least in part, as a business to dispose of waste; and
-- (b) any other facility or class of facility at which waste is disposed of that is prescribed as a disposal facility
+**disposal facility** has the meaning given in [section 7](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1166803) of the Act
 
 **diverted material** means any thing that is no longer required for its original purpose and, but for commercial or other waste minimisation activities, would be disposed of or discarded
 
@@ -80,10 +78,24 @@ These regulations come into force on 1 July 2009.
 
 **gross tonnage**, in relation to a disposal facility, has the meaning given by [regulation 11](#DLM2055631)
 
+**household waste** means waste from a household that is not entirely from construction, renovation, or demolition of the house
+
+**industrial monofill facility** has the meaning given in [regulation 3B(3)](#LMS491113)
+
+**inert waste material** means waste that—
+
+- (a) is neither chemically nor biologically reactive; and
+- (b) does not decompose or undergo any change in its chemical properties; and
+- (c) does not alter the chemical properties of any other material
+
 **levy collector**, in relation to a disposal facility, means—
 
 - (a) a person appointed in accordance with [section 40(1)(a)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154616) of the Act to collect the levy from the operator of the facility; or
 - (b) the Secretary, if no such person has been appointed
+
+**managed or controlled fill disposal facility: classes 3 and 4** has the meaning given in [regulation 3B(2)](#LMS491113)
+
+**municipal disposal facility: class 1** has the meaning given in [regulation 3B(2)](#LMS491113)
 
 **net tonnage**, in relation to a disposal facility, means the amount calculated under [regulation 16](#DLM2055634)
 
@@ -96,6 +108,92 @@ These regulations come into force on 1 July 2009.
 - (c) to avoid doubt, includes any component or element of diverted material, if the component or element is disposed of or discarded.
 
 (2) Unless the context requires another meaning, a term or expression that is defined in the Act and used, but not defined, in these regulations has the meaning given by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **cleanfill facility: class 5**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **construction and demolition fill disposal facility: class 2**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **disposal facility**: replaced, on 13 May 2021, by [regulation 4(2)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **household waste**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **industrial monofill facility**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **inert waste material**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **managed or controlled fill disposal facility: classes 3 and 4**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **municipal disposal facility: class 1**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491096"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS491248) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 13 May 2021, by [regulation 5](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474591) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491113"></a>
+
+#### 3B Types of facilities
+
+(1) The facilities defined in subclause (2) are prescribed as disposal facilities under [section 7(b)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1166803) of the Act.
+
+**Prescribed disposal facilities**
+
+(2) In these regulations,—
+
+**construction and demolition fill disposal facility: class 2** means a facility, including a landfill, that—
+
+- (a) accepts for disposal waste that is or includes solid waste from construction and demolition activity; and
+- (b) does not accept any of the following for disposal:
+  - (i) household waste:
+  - (ii) waste from commercial or industrial sources:
+  - (iii) waste from institutional sources (for example, hospitals, educational facilities, and aged care facilities):
+  - (iv) waste generated from a single industrial process (for example, steel or aluminium making, or pulp and paper making) carried out in 1 or more locations; and
+- (c) is not also a managed or controlled fill disposal facility: classes 3 and 4
+
+**managed or controlled fill disposal facility: classes 3 and 4** means a facility that–
+
+- (a) accepts any 1 or more of the following for disposal:
+  - (i) inert waste material from construction and demolition activities:
+  - (ii) inert waste material from earthworks or site remediation; and
+- (b) does not accept any of the following for disposal:
+  - (i) household waste:
+  - (ii) waste from commercial or industrial sources:
+  - (iii) waste from institutional sources (for example, hospitals, educational facilities, and aged care facilities):
+  - (iv) waste generated from a single industrial process (for example, steel or aluminium making, or pulp and paper making) carried out in 1 or more locations:
+  - (v) waste material from construction and demolition activity (except for inert waste material)
+
+**municipal disposal facility: class 1** means a facility, including a landfill,—
+
+- (a) at which waste is disposed of; and
+- (b) that operates, at least in part, as a business to dispose of waste; and
+- (c) that accepts for disposal waste that is or includes any 1 or more of the following:
+  - (i) household waste:
+  - (ii) waste from commercial or industrial sources:
+  - (iii) waste from institutional sources (for example, hospitals, educational facilities, and aged care facilities):
+  - (iv) green waste (for example, degradable plant materials such as tree branches, leaves, grass, and other vegetation matter):
+  - (v) waste that is not accepted at a facility referred to in paragraph (d); and
+- (d) that is not also a cleanfill facility: class 5, a construction and demolition fill disposal facility: class 2, an industrial monofill facility, or a managed or controlled fill disposal facility: classes 3 and 4.
+
+**Other facilities**
+
+(3) In these regulations,—
+
+**cleanfill facility: class 5** means a facility that accepts only virgin excavated natural material (such as clay, soil, or rock) for disposal
+
+**industrial monofill facility** means a facility that accepts for disposal waste that—
+
+- (a) discharges or could discharge contaminants or emissions; and
+- (b) is generated from a single industrial process (for example, steel or aluminium making, or pulp and paper making) carried out in 1 or more locations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 13 May 2021, by [regulation 5](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474591) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
 
 ### Operator of disposal facility pays levy
 
@@ -115,14 +213,16 @@ These regulations come into force on 1 July 2009.
 
 #### 5 Rate of levy
 
-Under [section 27(b)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154594) of the Act, until a rate of levy is prescribed, the levy is payable on the amount of waste disposed of at a disposal facility at the rate (exclusive of goods and services tax) of—
+(1) The levy payable on the amount of waste disposed of at a prescribed disposal facility is—
 
-- (a) $10 per tonne; or
-- (b) $10 per unit of volume that, in accordance with these regulations, is considered equivalent to a tonne.
+- (a) the applicable prescribed rate per tonne; or
+- (b) the applicable prescribed rate per unit of volume, that, in accordance with these regulations, is considered equivalent to a tonne.
+
+(2) In this regulation, **applicable prescribed rate** means the rate of levy (exclusive of goods and services tax) prescribed in [Schedule 2](#LMS491295) that applies to the disposal facility.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5: substituted, on 24 June 2010, by [regulation 4](../2010/124-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#DLM2970215) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2010 (SR 2010/124).
+- Regulation 5: replaced, on 13 May 2021, by [regulation 6](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474594) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
 
 </details>
 
@@ -136,11 +236,14 @@ Under [section 27(b)](../../../act/public/2008/89-waste-minimisation-act-2008.md
 
 (2) The operator of the disposal facility must provide to the levy collector a monthly return for each month of the financial year.
 
+(2A) If an operator is operating more than 1 disposal facility on the same site, the operator must provide a monthly return for each disposal facility.
+
 (3) The operator must provide the monthly return on or before the 20th day of the month after the month to which the return relates.
 
 (4) The monthly return must specify the following information for the month to which it relates:
 
-- (a) the name and site number (if applicable) of the disposal facility; and
+- (a) the name of the disposal facility and its type:
+- (aa) the site number (if applicable) and the physical address at which the facility is located:
 - (b) the full name, contact details, and client number (if applicable) of the operator; and
 - (c) the full name and contact details of the person who prepared the return (unless it was the operator); and
 - (d) the month and the year for which information is being provided; and
@@ -154,6 +257,14 @@ Under [section 27(b)](../../../act/public/2008/89-waste-minimisation-act-2008.md
 
 The monthly return for July is due on or before 20 August.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2A): inserted, on 13 May 2021, by [regulation 7(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474595) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 6(4)(a): replaced, on 13 May 2021, by [regulation 7(2)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474595) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 6(4)(aa): inserted, on 13 May 2021, by [regulation 7(2)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474595) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
 <a id="DLM2055747"></a>
 
 #### 7 Operator of approved facility must provide annual return
@@ -162,9 +273,12 @@ The monthly return for July is due on or before 20 August.
 
 (2) The operator of the approved facility must provide the annual return to the levy collector on or before 20 July after the end of the financial year to which the return relates.
 
+(2A) If an operator is operating more than 1 approved facility on the same site, the operator must provide an annual return for each approved facility.
+
 (3) The annual return must specify the following information for the financial year to which it relates:
 
-- (a) the name and site number (if applicable) of the approved facility; and
+- (a) the name of the approved facility and its type:
+- (aa) the site number (if applicable) and the physical address at which the facility is located:
 - (b) the full name, contact details, and client number (if applicable) of the operator; and
 - (c) the full name and contact details of the person who prepared the return (unless it was the operator); and
 - (d) the dates on which the financial year started and ended; and
@@ -177,6 +291,14 @@ The monthly return for July is due on or before 20 August.
 **Example**
 
 The annual return for the first financial year (starting on 1 July 2009 and ending on 30 June 2010) is due on or before 20 July 2010.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2A): inserted, on 13 May 2021, by [regulation 8(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474596) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 7(3)(a): replaced, on 13 May 2021, by [regulation 8(2)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474596) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 7(3)(aa): inserted, on 13 May 2021, by [regulation 8(2)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474596) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
 
 <a id="DLM2055748"></a>
 
@@ -275,15 +397,22 @@ The levy collector must provide written notice of its decision on or before 15 A
 - (a) the tonnage of waste or diverted material that enters the disposal facility (**gross tonnage**); and
 - (b) the tonnage of waste or diverted material that is reused or recycled at the disposal facility, or is removed from the facility, not later than 6 months after entering the facility (or any later time that the Secretary has agreed to in writing) (**diverted tonnage**).
 
-(2) However, subclause (1) is modified by subclauses (3) and (4).
+(2) However, subclause (1) is modified by subclause (4).
 
-(3) The measurement of gross tonnage may exclude waste or diverted material that, immediately after entering the facility, is separated out for reuse or recycling, or for removal from the facility, as long as it would otherwise have been measured as diverted tonnage later.
+(3) *\[Revoked\]*
 
 (4) The measurement of diverted tonnage must—
 
 - (a) include only waste or diverted material that was previously measured as gross tonnage, and not include anything else (such as anything that is not waste or diverted material or any waste or diverted material that entered the disposal facility before the commencement of these regulations); and
 - (b) include waste or diverted material that is deliberately burnt at the facility to recover energy from it (subject to paragraph (a)); but
 - (c) not include waste that is deliberately burnt at the facility to destroy it, but not to recover energy from it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2): amended, on 13 May 2021, by [regulation 9(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474597) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 11(3): revoked, on 13 May 2021, by [regulation 9(2)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474597) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
 
 <a id="DLM2055638"></a>
 
@@ -328,7 +457,7 @@ tonnage = assessed volume × conversion factor
 - (a) measuring the volume using a compliant measuring instrument; or
 - (b) estimating the volume as accurately as possible.
 
-(4) The operator must apply the conversion factor specified in the [Schedule](#DLM2055659) that the operator considers best applies to the waste or diverted material.
+(4) The operator must apply the conversion factor specified in [Schedule 1](#DLM2055659) that the operator considers best applies to the waste or diverted material.
 
 <a id="DLM2055656"></a>
 
@@ -339,7 +468,7 @@ tonnage = assessed volume × conversion factor
 (2) An average tonnage system may apply only to 1 or more of the following:
 
 - (a) light motor vehicles, meaning motor vehicles that have a gross vehicle mass of 3 500 kg or less:
-- (b) motor vehicles of classes MA (passenger cars), MB (forward control passenger vehicles), MC (off-road passenger vehicles), MD1 and MD2 (certain light buses), and NA (light goods vehicles) (as those classes are defined in table A of Part 2 of Land Transport Rule 33020: Fuel Consumption Information 2008):
+- (b) motor vehicles of classes MA (passenger cars), MB (forward control passenger vehicles), MC (off-road passenger vehicles), MD1 and MD2 (certain light buses), NA (light goods vehicles), NB (medium goods vehicles), and NC (heavy goods vehicles) (as those classes are defined in table A of Part 2 of Land Transport Rule 33020: Fuel Consumption Information 2008):
 - (c) trailers towed by vehicles referred to in paragraph (a) or (b).
 
 (3) The operator's request must include the following:
@@ -364,6 +493,12 @@ tonnage = assessed volume × conversion factor
 (7) The Secretary may, at any time, revoke the approval of an average tonnage system by giving written notice to the operator.
 
 (8) To avoid doubt, the description of a type of motor vehicle included in an operator's request under subclause (3)(a) need not coincide with a class of motor vehicle referred to in subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2)(b): amended, on 13 May 2021, by [regulation 10](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474598) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
 
 ### Calculation of net tonnage
 
@@ -699,6 +834,31 @@ The operator of a disposal facility must pay the levy to the levy collector by�
 
 (4) To avoid doubt, this regulation does not affect any right of an operator to be reimbursed money that it paid to the levy collector, but that was never due as a levy (and so was not actually paid as levy money).
 
+<a id="LMS491206"></a>
+
+#### 33A Net tonnage when levy rate changes or first applies
+
+(1) This regulation applies if—
+
+- (a) all or part of the gross tonnage that entered a disposal facility in one month (the **earlier month**) becomes diverted tonnage in a later month (the **later month**); and
+- (b) either—
+  - (i) a levy applies in the later month to the facility for the first time; or
+  - (ii) a different rate of levy applies in the later month to the facility.
+
+(2) The calculation of net tonnage for the facility for the later month must exclude any diverted tonnage that was measured as gross tonnage in the earlier month.
+
+(3) Instead, there must be deducted from the amount of levy payable by the facility for the later month, an amount that reflects the levy payable on that diverted tonnage at the earlier rate.
+
+(4) The operator of the facility must include in the return required by [regulation 6](#DLM2055650) or [7](#DLM2055747) (as applicable) the amount of diverted tonnage that is subject to the earlier rate.
+
+(5) In this regulation, the **earlier rate** is the rate of levy that applied to the facility in the earlier month, or zero if no levy applied in the earlier month.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33A: inserted, on 13 May 2021, by [regulation 11](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474601) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
 ### Records and information for all disposal facilities
 
 <a id="DLM2055769"></a>
@@ -830,9 +990,152 @@ If these regulations provide that something must or may be done in writing, it m
 
 </details>
 
+<a id="LMS491248"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS491096)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491247"></a>
+
+## Part 1 Provisions relating to Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491241"></a>
+
+#### 1 Current rate of levy continues until 1 July 2021
+
+(1) The rate of levy specified in [regulation 5](#DLM2055664), before that regulation was amended by the amendment regulations, continues to apply to waste disposed of at a disposal facility until 1 July 2021 as if the amendment regulations had not been made.
+
+(2) In this clause, **amendment regulations** means the [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474555).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491242"></a>
+
+#### 2 When new levy rates apply
+
+The levy rates in [Schedule 2](#LMS491295) apply—
+
+- (a) to a construction and demolition fill disposal facility: class 2 on and from 1 July 2022:
+- (b) to a managed or controlled fill disposal facility: classes 3 and 4 on and from 1 July 2023:
+- (c) to a municipal disposal facility: class 1 on and from 1 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491243"></a>
+
+#### 3 Municipal disposal facility: class 1
+
+An operator of a municipal disposal facility: class 1 must comply with [regulations 6](#DLM2055650), [8](#DLM2055748), [11 to 14](#DLM2055631), and [34 to 37](#DLM2055769) on and from 13 May 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491244"></a>
+
+#### 4 Construction and demolition fill disposal facility: class 2
+
+An operator of a construction and demolition fill disposal facility: class 2 must comply with [regulations 6](#DLM2055650), [8](#DLM2055748), [11 to 14](#DLM2055631), and [34 to 37](#DLM2055769) on and from 1 January 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491245"></a>
+
+#### 5 Managed or controlled fill disposal facility: classes 3 and 4
+
+An operator of a managed or controlled fill disposal facility: classes 3 and 4 must—
+
+- (a) provide the levy collector with the information described in [regulation 6(4)(a) to (c)](#DLM2055650) on and from 1 July 2022; and
+- (b) comply with [regulations 6](#DLM2055650), [8](#DLM2055748), [11 to 14](#DLM2055631), and [34 to 37](#DLM2055769) on and from 1 January 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+<a id="LMS491246"></a>
+
+#### 6 Certain facilities may seek approval to provide 6-monthly return for specified period
+
+(1) This clause applies to—
+
+- (a) a construction and demolition fill disposal facility: class 2, if its expected net tonnage for 1 January 2022 to 30 June 2022 (the **applicable period**) is 500 tonnes or less:
+- (b) a managed or controlled fill disposal facility: classes 3 and 4, if its expected net tonnage for 1 January 2023 to 30 June 2023 (the **applicable period**) is 500 tonnes or less.
+
+(2) The operator of a facility to which this clause applies—
+
+- (a) may, in writing, request from the levy collector approval to provide a return for the applicable period; and
+- (b) if approval is given, is not required to provide a monthly return (under [regulation 6](#DLM2055650)) for each month of that period.
+
+(3) The operator must—
+
+- (a) make the request on or before 20 January of the applicable period; and
+- (b) include in the request—
+  - (i) the expected net tonnage of the facility for the applicable period; and
+  - (ii) evidence of how the operator has determined the expected net tonnage.
+
+(4) The levy collector must consider the request on receiving it.
+
+(5) The levy collector may, if satisfied that the expected net tonnage of the facility for the applicable period is 500 tonnes or less,—
+
+- (a) approve the request; and
+- (b) determine the expected net tonnage of the facility for the applicable period.
+
+(6) The levy collector must, on or before 1 February of the applicable period,—
+
+- (a) give written notice of the levy collector’s decision to the operator; and
+- (b) if approval is given, specify the expected net tonnage of the facility as determined by the levy collector.
+
+(7) If approval is given, the return is due on or before 20 July after the end of the applicable period.
+
+(8) The return must specify the following information for the applicable period:
+
+- (a) the name of the facility and its type; and
+- (b) the physical address and site number (if applicable) of the facility; and
+- (c) the full name, contact details, and client number (if applicable) of the operator; and
+- (d) the full name and contact details of the person who prepared the return (unless it was the operator); and
+- (e) the dates on which the applicable period started and ended; and
+- (f) the gross tonnage for the applicable period (measured under [regulations 11](#DLM2055631) and [12](#DLM2055638)); and
+- (g) the diverted tonnage for the applicable period (measured under [regulations 11](#DLM2055631) and [13](#DLM2055641)); and
+- (h) the net tonnage for the applicable period (calculated under [regulation 16](#DLM2055634)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 13 May 2021, by [regulation 12](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474602) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
 <a id="DLM2055659"></a>
 
-## Schedule Conversion factors for volume-to-weight calculations
+## Schedule 1 Conversion factors for volume-to-weight calculations
 
 [r 14(4)](#DLM2055654)
 
@@ -842,6 +1145,25 @@ If these regulations provide that something must or may be done in writing, it m
 | Uncompacted general waste or material | Larger loads (more than 0.5 cubic metres) of uncompacted waste or material from residential, commercial, industrial, construction and demolition (excluding cleanfill), and landscaping activities<br>*or*<br>Waste, or material, for diversion that is similar in density to timber or uncompacted cardboard and paper | 0.200 tonnes (200 kg)/cubic metre |
 | Compacted waste or material | Waste or material carried in a compacted state (including in kerbside collection compactors, stationary compactors, and front-end loaders) and compacted bulk waste or material from transfer stations<br>*or*<br>Waste, or material, for diversion that is similar in density to whole glass bottles and loose light-gauge scrap metal | 0.320 tonnes (320 kg)/cubic metre |
 | High-density waste or material | Waste or material composed of materials with a specific gravity greater than 1.0 (for example, concrete and masonry rubble, clay, soil, slags, sludges (including biosolids), ash, foundry sand, pomace (fruit pulp), and abattoir waste)<br>*or*<br>Waste, or material, for diversion that is similar in density to crushed glass | 1.500 tonnes (1 500 kg)/cubic metre |
+
+<a id="LMS491295"></a>
+
+## Schedule 2 Levy rate
+
+[r 5](#DLM2055664)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 13 May 2021, by [regulation 13](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474603) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+
+</details>
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Prescribed disposal facility** | **Levy rate for period of 1 July 2021 to 30 June 2022 ($ per tonne)** | **Levy rate for period of 1 July 2022 to 30 June 2023 ($ per tonne)** | **Levy rate for period of 1 July 2023 to 30 June 2024 ($ per tonne)** | **Levy rate on and from 1 July 2024 ($ per tonne)** |
+| Construction and demolition fill disposal facility: class 2 |  | 20 | 20 | 30 |
+| Managed or controlled fill disposal facility: classes 3 and 4 |  |  | 10 | 10 |
+| Municipal disposal facility: class 1 | 20 | 30 | 50 | 60 |
 
 <br>Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -865,6 +1187,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+[Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474555) (LI 2021/68)
 
-[Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2010](../2010/124-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#DLM2970208) (SR 2010/124)
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
