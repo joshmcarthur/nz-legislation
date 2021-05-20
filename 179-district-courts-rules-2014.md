@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 20 May 2021
 
 **Former title:** District Courts Rules 2014
 
@@ -6131,7 +6131,7 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 #### 9.56 Failure to comply with subpoena
 
-A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) must be in [HCF G 29](../2016/225-high-court-rules-2016.md#DLM6953151).
+A certificate under [section 161](../../../act/public/2006/69-evidence-act-2006.md#DLM394252) of the Evidence Act 2006 must be in [HCF G 29](../2016/225-high-court-rules-2016.md#DLM6953151).
 
 [HCR 9.65](../2016/225-high-court-rules-2016.md#DLM6951940)
 
@@ -6139,7 +6139,7 @@ A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2
 
 #### 9.57 Evidence and submissions by remote appearance medium from Australia
 
-(1) An application under section 168 of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) for a direction that evidence be given from Australia or submissions be made from Australia by remote appearance medium may be made without notice. Except in the case of an application under section 160 of that Act, the application must be accompanied by an affidavit stating—
+(1) An application under [section 168](../../../act/public/2006/69-evidence-act-2006.md#DLM394263) of the Evidence Act 2006 for a direction that evidence be given from Australia or submissions be made from Australia by remote appearance medium may be made without notice. Except in the case of an application under [section 160](../../../act/public/2006/69-evidence-act-2006.md#DLM394251) of that Act, the application must be accompanied by an affidavit stating—
 
 - (a) the nature of the evidence or the submissions:
 - (b) the place in Australia from which the evidence is to be given or the submissions are to be made:
@@ -6149,7 +6149,7 @@ A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2
 - (f) whether issues of character or credibility are likely to be raised:
 - (g) in a case in which submissions are proposed to be made, an estimate of the time required to make the submissions.
 
-(2) When the court gives a direction under section 168 of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462), it must instruct the Registrar to make appropriate arrangements in New Zealand and Australia in accordance with any particular directions that the court may make.
+(2) When the court gives a direction under [section 168](../../../act/public/2006/69-evidence-act-2006.md#DLM394263) of the Evidence Act 2006, it must instruct the Registrar to make appropriate arrangements in New Zealand and Australia in accordance with any particular directions that the court may make.
 
 (3) Without limiting subclause (2), the court may—
 
@@ -7269,11 +7269,17 @@ SR 1992/109 [r 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 12.2 Judgment when there is no defence or when no cause of action can succeed
 
-(1) The court may give judgment against a defendant if the plaintiff satisfies the court that the defendant has no defence to any cause of action in the statement of claim or to a particular cause of action.
+(1) The court may give judgment against a defendant if the plaintiff satisfies the court that the defendant has no defence to any cause of action in the statement of claim or to a particular part of any such cause of action.
 
 (2) The court may give judgment against a plaintiff if the defendant satisfies the court that none of the causes of action in the plaintiff’s statement of claim can succeed.
 
 [HCR 12.2](../2016/225-high-court-rules-2016.md#DLM6952070)
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.2(1): amended, on 20 May 2021, by [rule 5](../2021/80-district-court-amendment-rules-2021.md#LMS476783) of the District Court Amendment Rules 2021 (LI 2021/80).
+
+</details>
 
 <a id="DLM4890291"></a>
 
@@ -10083,9 +10089,16 @@ SR 1992/109 [r 628(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 19.67 Application for warrant of committal, order imposing fine, or order imposing community work
 
-(1) If the respondent fails to obey the judgment or order referred to in [rule 19.66](#DLM6124091),—
+(1) This rule applies to a court order (as defined in [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019) or an undertaking given to the court that is enforceable under subpart 4 of Part 2 of that Act by a warrant for committal, an order imposing a fine, or an order imposing community work.
 
-- (a) a Registrar, at the request of the applicant, must issue a notice in [form 66](#DLM6124307) not less than 2 working days after the date of service of the endorsed copy of the judgment or order, unless the Judge gives leave for the notice to be issued sooner; and
+(1A) If the respondent fails to comply with a court order,—
+
+- (a) a Registrar, at the request of the applicant, must issue a notice in [form 66](#DLM6124307) not less than 2 working days after the date of service of the endorsed copy of the order, unless the Judge gives leave for the notice to be issued sooner; and
+- (b) the notice must be served on the respondent in the manner required under [rule 6.11](#DLM4874306) (personal service).
+
+(1B) If the respondent fails to comply with an undertaking given to the court,—
+
+- (a) a Registrar, at the request of the applicant, must issue a notice in [form 66](#DLM6124307); and
 - (b) the notice must be served on the respondent in the manner required under [rule 6.11](#DLM4874306) (personal service).
 
 (2) On the day named in the notice, the Judge may issue a warrant for committal, impose a fine, or make an order imposing community work if satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 are met.
@@ -10110,6 +10123,9 @@ SR 1992/109 [r 628(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Rule 19.67: replaced, on 26 August 2020, by [rule 12](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355402) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.67(1): replaced, on 20 May 2021, by [rule 6](../2021/80-district-court-amendment-rules-2021.md#LMS476784) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Rule 19.67(1A): inserted, on 20 May 2021, by [rule 6](../2021/80-district-court-amendment-rules-2021.md#LMS476784) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Rule 19.67(1B): inserted, on 20 May 2021, by [rule 6](../2021/80-district-court-amendment-rules-2021.md#LMS476784) of the District Court Amendment Rules 2021 (LI 2021/80).
 
 </details>
 
@@ -12748,6 +12764,44 @@ Signature:
 | --- |
 | \*Select one. |
 
+<a id="LMS496353"></a>
+
+###### Note
+
+###### Names of registries
+
+| **Name of registry in English/Name of registry in te reo Māori** |  |
+| --- | --- |
+| Alexandra/Manuherekia | North Shore/Ōkahukura |
+| Ashburton/Hakatere | Oamaru/Te Oha-a-Maru |
+| Auckland/Tāmaki Makaurau | Ohakune/Ōhakune |
+| Blenheim/Te Waiharakeke | Ōpōtiki/Ōpōtiki |
+| Chatham Islands/Wharekauri | Palmerston North/Te Papaioea |
+| Christchurch/Ōtautahi | Papakura/Papakura |
+| Dannevirke/Tāmaki-nui-a-Rua | Porirua/Porirua |
+| Dargaville/Tākiwira | Pukekohe/Pukekohe |
+| Dunedin/Ōtepoti | Queenstown/Tāhuna |
+| Gisborne/Tūranganui-a-Kiwa | Rotorua/Te Rotorua-nui-a-Kahumatamomoe |
+| Gore/Maruawai | Ruatoria/Ruatōrea |
+| Greymouth/Māwhera | Taihape/Taihape |
+| Hamilton/Kirikiriroa | Taumarunui/Taumarunui |
+| Hastings/Heretaunga | Taupō/Taupō-nui-a-Tia |
+| Hāwera/Hāwera | Tauranga/Tauranga Moana |
+| Huntly/Rāhui Pōkeka | Te Awamutu/Te Awamutu |
+| Hutt Valley/Te Awakairangi | Te Kuiti/Te Kūiti |
+| Invercargill/Waihōpai | Thames/Pārāwai |
+| Kaikohe/Kaikohe | Timaru/Te Tihi-o-Maru |
+| Kaikōura/Kaikōura | Tokoroa/Tokoroa |
+| Kaitaia/Kaitaia | Waihi/Waihī |
+| Levin/Taitoko | Waipukurau/Waipukurau |
+| Manukau/Manukau | Wairoa/Te Wairoa |
+| Marton/Tūtaenui | Waitākere/Waitākere |
+| Masterton/Whakaoriori | Wellington/Te Whanganui-a-Tara |
+| Morrinsville/Morenawhira | Westport/Kawatiri |
+| Napier/Ahuriri | Whakatāne/Whakatāne |
+| Nelson/Whakatū | Whanganui/Whanganui |
+| New Plymouth/Ngāmotu | Whangārei/Whangārei-terenga-parāoa |
+
 ###### Information for defendant(s)
 
 ###### Advice
@@ -12826,6 +12880,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 1: amended, on 20 May 2021, by [rule 7](../2021/80-district-court-amendment-rules-2021.md#LMS476788) of the District Court Amendment Rules 2021 (LI 2021/80).
 - Schedule 2 form 1: amended, on 1 September 2017, by [rule 15(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 2 form 1: amended, on 1 January 2015, by [rule 9(1)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
 - Schedule 2 form 1: amended, on 1 January 2015, by [rule 9(2)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
@@ -12869,6 +12924,50 @@ And \[*full name, place of residence, occupation*\]
 And \[*full name, place of residence, occupation*\]
 
 (counterclaim defendant)
+
+<a id="LMS496355"></a>
+
+###### Note
+
+###### Names of registries
+
+| **Name of registry in English/Name of registry in te reo Māori** |  |
+| --- | --- |
+| Alexandra/Manuherekia | North Shore/Ōkahukura |
+| Ashburton/Hakatere | Oamaru/Te Oha-a-Maru |
+| Auckland/Tāmaki Makaurau | Ohakune/Ōhakune |
+| Blenheim/Te Waiharakeke | Ōpōtiki/Ōpōtiki |
+| Chatham Islands/Wharekauri | Palmerston North/Te Papaioea |
+| Christchurch/Ōtautahi | Papakura/Papakura |
+| Dannevirke/Tāmaki-nui-a-Rua | Porirua/Porirua |
+| Dargaville/Tākiwira | Pukekohe/Pukekohe |
+| Dunedin/Ōtepoti | Queenstown/Tāhuna |
+| Gisborne/Tūranganui-a-Kiwa | Rotorua/Te Rotorua-nui-a-Kahumatamomoe |
+| Gore/Maruawai | Ruatoria/Ruatōrea |
+| Greymouth/Māwhera | Taihape/Taihape |
+| Hamilton/Kirikiriroa | Taumarunui/Taumarunui |
+| Hastings/Heretaunga | Taupō/Taupō-nui-a-Tia |
+| Hāwera/Hāwera | Tauranga/Tauranga Moana |
+| Huntly/Rāhui Pōkeka | Te Awamutu/Te Awamutu |
+| Hutt Valley/Te Awakairangi | Te Kuiti/Te Kūiti |
+| Invercargill/Waihōpai | Thames/Pārāwai |
+| Kaikohe/Kaikohe | Timaru/Te Tihi-o-Maru |
+| Kaikōura/Kaikōura | Tokoroa/Tokoroa |
+| Kaitaia/Kaitaia | Waihi/Waihī |
+| Levin/Taitoko | Waipukurau/Waipukurau |
+| Manukau/Manukau | Wairoa/Te Wairoa |
+| Marton/Tūtaenui | Waitākere/Waitākere |
+| Masterton/Whakaoriori | Wellington/Te Whanganui-a-Tara |
+| Morrinsville/Morenawhira | Westport/Kawatiri |
+| Napier/Ahuriri | Whakatāne/Whakatāne |
+| Nelson/Whakatū | Whanganui/Whanganui |
+| New Plymouth/Ngāmotu | Whangārei/Whangārei-terenga-parāoa |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 20 May 2021, by [rule 8](../2021/80-district-court-amendment-rules-2021.md#LMS476792) of the District Court Amendment Rules 2021 (LI 2021/80).
+
+</details>
 
 <a id="DLM6119654"></a>
 
@@ -15903,7 +16002,7 @@ Signature:
 
 ### 66 Notice to show cause why order imposing fine, order imposing community work, or order of committal should not be made
 
-[r 19.67(1)](#DLM6124093)
+[r 19.67(1A), (1B)](#DLM6124093)
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
 
@@ -15917,7 +16016,7 @@ Signature:
 
 **Statement A**
 
-- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order under subpart 4 of Part 2 of the Contempt of Court Act 2019 for you to be fined, ordered to do community work, or committed to prison for having disobeyed the order of this court made on \[*date*\] enjoining and restraining you from \[*specify terms of order*\].
+- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order under subpart 4 of Part 2 of the Contempt of Court Act 2019 for you to be fined, ordered to do community work, or committed to prison for failing to comply with the order of this court made on \[*date*\] enjoining and restraining you from \[*specify terms of order*\].
 
   |  |
   | --- |
@@ -15925,7 +16024,15 @@ Signature:
 
 **Statement B**
 
-- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order for you to be fined, ordered to do community work, or committed to prison for not obeying the order made on \[*date*\] requiring you to \[*specify mandatory part of order*\].
+- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order for you to be fined, ordered to do community work, or committed to prison for failing to comply with the order made on \[*date*\] requiring you to \[*specify mandatory part of order*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement C**
+
+- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 for you to be fined, ordered to do community work, or committed to prison for failing to comply with an undertaking given on \[*date*\] under which you undertook to \[*specify terms of undertaking*\].
 
   |  |
   | --- |
@@ -15946,20 +16053,45 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 66: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Schedule 2 form 66 heading: amended, on 20 May 2021, by [rule 9(1)(a)](../2021/80-district-court-amendment-rules-2021.md#LMS476794) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 66: amended, on 20 May 2021, by [rule 9(1)(b)](../2021/80-district-court-amendment-rules-2021.md#LMS476794) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 66: amended, on 20 May 2021, by [rule 9(1)(c)](../2021/80-district-court-amendment-rules-2021.md#LMS476794) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 66: amended, on 20 May 2021, by [rule 9(2)](../2021/80-district-court-amendment-rules-2021.md#LMS476794) of the District Court Amendment Rules 2021 (LI 2021/80).
 
 </details>
 
 <a id="DLM6124309"></a>
 
-### 67 Order of committal for failing to comply with court order
+### 67 Order of committal for failing to comply with court order or undertaking
 
 [r 19.67(3)](#DLM6124093)
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
 
-- (1) On \[*date*\], this court ordered that \[*specify order*\].
-- (2) On the application of \[*name of applicant*\], and on hearing \[*specify*\]/on reading the affidavit of \[*name*\] showing that a copy of the order endorsed with a notice in [form 65](#DLM6124301) and notice of this application have been severally served on \[*persons served*\]\*, and on \[*specify any evidence given*\], the court, on consideration of the facts disclosed by the evidence, has found that \[*name*\] has failed to comply with the order by \[*specify particular matter of non-compliance*\] and—
+- (1) *For this paragraph, select the statement that applies.*
+
+  On \[*date*\], this court ordered that \[*specify order*\].
+
+  **or**
+
+  On \[*date*\], the respondent undertook to the court \[*specify terms of undertaking*\].
+
+- (2) *For this paragraph, select the statement that applies.*
+
+  On the application of \[*name of applicant*\], and on hearing \[*specify*\]/on reading the affidavit of \[*name*\] showing that a copy of the order endorsed with a notice in [form 65](#DLM6124301) and notice of this application have been severally served on \[*persons served*\]\*, and on \[*specify any evidence given*\], the court, on consideration of the facts disclosed by the evidence, has found that \[*name*\] has failed to comply with the order by \[*specify particular matter of non-compliance*\] and—
+
   - (a) orders that \[*name*\] be committed to the prison at \[*place*\] for \[*period of time*\] for failing to comply with an order of this court; and
+  - (b) orders that a warrant of committal for the arrest of \[*name*\] be issued immediately.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  **or**
+
+  On the application of \[*name of applicant*\], and on hearing \[*specify*\]/on reading the affidavit of \[*name*\] showing that a copy of this application has been served on the \[*persons served*\]\*, and that \[*persons served*\] had knowledge or proper notice of the terms of the undertaking, and on \[*specify any evidence given*\], the court, on consideration of the facts disclosed by the evidence, has found that \[*name*\] has failed to comply with an undertaking by \[*specify particular matter of non-compliance*\] and—
+
+  - (a) orders that \[*name*\] be committed to the prison at \[*place*\] for \[*period of time*\] for failing to comply with an undertaking; and
   - (b) orders that a warrant of committal for the arrest of \[*name*\] be issued immediately.
 
   |  |
@@ -15984,6 +16116,9 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 67: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Schedule 2 form 67 heading: amended, on 20 May 2021, by [rule 10(1)](../2021/80-district-court-amendment-rules-2021.md#LMS476797) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 67: amended, on 20 May 2021, by [rule 10(2)](../2021/80-district-court-amendment-rules-2021.md#LMS476797) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 67: amended, on 20 May 2021, by [rule 10(3)](../2021/80-district-court-amendment-rules-2021.md#LMS476797) of the District Court Amendment Rules 2021 (LI 2021/80).
 
 </details>
 
@@ -16007,7 +16142,7 @@ and
 
 **To** the manager of the \[*specify prison*\] at \[*place*\]
 
-- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for failing to comply with an order of this court.
+- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for failing to comply with an order of this court/undertaking\*.
 - (2) You, the bailiff/constable\*, are therefore ordered to arrest \[*name*\] and safely convey and deliver that person to the manager of the prison at \[*place*\], and you, the manager, are ordered to receive \[*name*\] and keep that person safely in the prison for the term of \[*period of time*\] unless that person is sooner discharged by order of this court.
 
   |  |
@@ -16027,12 +16162,13 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 68: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Schedule 2 form 68: amended, on 20 May 2021, by [rule 11](../2021/80-district-court-amendment-rules-2021.md#LMS476798) of the District Court Amendment Rules 2021 (LI 2021/80).
 
 </details>
 
 <a id="LMS410142"></a>
 
-### 68A Order for fine for failing to comply with court order
+### 68A Order for fine for failing to comply with court order or undertaking
 
 [r 19.67(4)](#DLM6124093)
 
@@ -16040,7 +16176,12 @@ Signature:
 
 **To** \[*full name*\] of \[*address*\]
 
-- (1) At the sitting of the \[*court and place*\], on \[*date*\], you were ordered to pay a fine of $\[*amount*\] for failing to comply with an order of that court.
+- (1) At the sitting of the \[*court and place*\], on \[*date*\], you were ordered to pay a fine of $\[*amount*\] for failing to comply with an order of that court/undertaking\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) This court orders that you pay a fine of $\[*amount*\].
 - (3) This court also orders that immediately on \[*date*\] you pay to the Registrar of this court the fine of $\[*amount*\].
 
@@ -16057,12 +16198,15 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 68A: inserted, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Schedule 2 form 68A heading: amended, on 20 May 2021, by [rule 12(1)(a)](../2021/80-district-court-amendment-rules-2021.md#LMS476800) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 68A: amended, on 20 May 2021, by [rule 12(1)(b)](../2021/80-district-court-amendment-rules-2021.md#LMS476800) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 68A: amended, on 20 May 2021, by [rule 12(2)](../2021/80-district-court-amendment-rules-2021.md#LMS476800) of the District Court Amendment Rules 2021 (LI 2021/80).
 
 </details>
 
 <a id="LMS410143"></a>
 
-### 68B Order for community work for failing to comply with court order
+### 68B Order for community work for failing to comply with court order or undertaking
 
 [r 19.67(5)](#DLM6124093)
 
@@ -16070,7 +16214,12 @@ Signature:
 
 **To** \[*full name*\] of \[*address*\]
 
-- (1) At the sitting of the \[*court and place*\] on \[*date*\], you were ordered to do \[*period of time*\] of community work for failing to comply with an order of the court.
+- (1) At the sitting of the \[*court and place*\] on \[*date*\], you were ordered to do \[*period of time*\] of community work for failing to comply with an order of that court/undertaking\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) The date on which the sentence is imposed is \[*date*\].
 - (3) You must report in person to a probation officer in the probation area closest to you as soon as possible, and **not later than 72 hours after the date on which the sentence is imposed**.
 
@@ -16087,6 +16236,9 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 68B: inserted, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Schedule 2 form 68B heading: amended, on 20 May 2021, by [rule 13(1)(a)](../2021/80-district-court-amendment-rules-2021.md#LMS476802) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 68B: amended, on 20 May 2021, by [rule 13(1)(b)](../2021/80-district-court-amendment-rules-2021.md#LMS476802) of the District Court Amendment Rules 2021 (LI 2021/80).
+- Schedule 2 form 68B: amended, on 20 May 2021, by [rule 13(2)](../2021/80-district-court-amendment-rules-2021.md#LMS476802) of the District Court Amendment Rules 2021 (LI 2021/80).
 
 </details>
 
@@ -19010,7 +19162,7 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 | 20 | Other steps in the proceeding not specifically mentioned | As allowed by court |  |  |
 | 21 | Commencement of appeal (including assessing original decision, noting appealable points, and filing and serving notice of appeal and points of appeal) | 0.2 | 0.5 | 2.0 |
 | 22 | Commencement of response to appeal | 0.2 | 0.2 | 0.5 |
-| 23 | Case management (as for ordinary proceeding) | 0.1 | 0.2 | 0.4 |
+| 23 | Case management (as for ordinary proceeding) |  |  |  |
 | 24 | Preparing of case on appeal | 0.5 | 0.5 | 1.0 |
 | 24A | Preparation of written submissions | 0.5 | 1.5 | 3.0 |
 | 25 | Appearance at hearing as principal counsel | The time occupied by the hearing measured in quarter days |  |  |
@@ -19027,6 +19179,7 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 - Schedule 4 item 3: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 4 item 4: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 4 item 7.3A: inserted, on 1 September 2017, by [rule 16(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 23: replaced, on 20 May 2021, by [rule 14](../2021/80-district-court-amendment-rules-2021.md#LMS476804) of the District Court Amendment Rules 2021 (LI 2021/80).
 - Schedule 4 item 24A: replaced, on 1 July 2015, by [rule 11](../2015/103-district-courts-amendment-rules-2015.md#DLM6464459) of the District Courts Amendment Rules 2015 (LI 2015/103).
 - Schedule 4 note: inserted, on 1 September 2017, by [rule 16(3)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 
@@ -19073,6 +19226,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Court Amendment Rules 2021](../2021/80-district-court-amendment-rules-2021.md#LMS476776) (LI 2021/80)
 
 Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
