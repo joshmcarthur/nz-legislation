@@ -10,9 +10,9 @@ gazetted: "2001-12-04"
 
 # Court of Appeal (Criminal) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 20 May 2021
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, [section 409](../../../act/public/1961/43-crimes-act-1961.md#DLM332190) of the Crimes Act 1961, and [section 73](../../../act/public/2000/38-bail-act-2000.md#DLM69642) of the Bail Act 2000, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and, as far as the rules regulate the practice and procedure of the Court of Appeal in the exercise of jurisdiction conferred by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381), with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [section 409](../../../act/public/1961/43-crimes-act-1961.md#DLM332190) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381), and [section 73](../../../act/public/2000/38-bail-act-2000.md#DLM69642) of the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and, as far as the rules regulate the practice and procedure of the Court of Appeal in the exercise of jurisdiction conferred by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381), with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
 **Rules**
 
@@ -198,6 +198,18 @@ Any submissions filed under these rules must—
 
 </details>
 
+<a id="LMS496614"></a>
+
+#### 5AA Heading in te reo Māori
+
+The heading of each document filed in the Registry must include the words “I te Kōti Pira ō Aotearoa”.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5AA: inserted, on 20 May 2021, by [rule 5](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476442) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
+
+</details>
+
 <a id="DLM95773"></a>
 
 ## Part 2 Procedure
@@ -216,8 +228,8 @@ Any submissions filed under these rules must—
 
 (1) An application for leave to appeal (other than by a prosecutor) to which [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act applies must be made by notice of application for leave to appeal in—
 
-- (a) [form 2](#DLM96262), if the application for leave to appeal is for a second appeal against conviction, sentence, or contempt of court; or
-- (b) [form 1](#DLM96261), in any other case.
+- (a) [form 2](#DLM5456729), if the application for leave to appeal is for a second appeal against conviction, sentence, or contempt of court; or
+- (b) [form 1](#DLM5456728), in any other case.
 
 (2) An application for leave to appeal by a prosecutor must be made by notice of application for leave to appeal in [form 3](#DLM5456730).
 
@@ -364,11 +376,11 @@ If the court is required to give reasons under [section 340](../../../act/public
 
 (1) *\[Revoked\]*
 
-(2) A prosecutor appeal must be made by notice of appeal in [form 4](#DLM96264).
+(2) A prosecutor appeal must be made by notice of appeal in [form 4](#DLM5456731).
 
-(3) A general appeal must be made by notice of appeal in [form 5](#DLM96265).
+(3) A general appeal must be made by notice of appeal in [form 5](#DLM5456732).
 
-(4) A bail appeal (other than by a prosecutor) must be made by notice of appeal in [form 6](#DLM96266).
+(4) A bail appeal (other than by a prosecutor) must be made by notice of appeal in [form 6](#DLM5456733).
 
 (5) *\[Revoked\]*
 
@@ -376,8 +388,8 @@ If the court is required to give reasons under [section 340](../../../act/public
 
 (7) An extended supervision order appeal must,—
 
-- (a) if made by the chief executive, be made in [form 4](#DLM96264) (which applies with all necessary modifications); or
-- (b) if made by the offender to whom the extended supervision order relates, be made in [form 7](#DLM96267).
+- (a) if made by the chief executive, be made in [form 4](#DLM5456731) (which applies with all necessary modifications); or
+- (b) if made by the offender to whom the extended supervision order relates, be made in [form 7](#DLM5456734).
 
 SR 1997/168 r 4
 
@@ -418,10 +430,16 @@ SR 1997/168 r 6
 
 #### 8 Persons required or authorised to sign notices and other documents
 
-(1) The appellant must sign a notice of appeal or a notice of application for leave to appeal unless—
+(1) The appellant or the appellant’s lawyer must sign a notice of appeal, a notice of application for leave to appeal, or an interlocutory application unless—
 
-- (a) the notice is required to be marked and signed in accordance with subclause (2); or
+- (a) the notice is required to be marked and signed in accordance with subclause (2); and
 - (b) another person signs the notice under any of subclauses (3) to (5).
+
+(1A) If the appellant’s lawyer signs the notice under subclause (1), they must also—
+
+- (a) certify that personal execution by the appellant is presently impracticable; and
+- (b) certify that the notice has been read by, or to, and approved by the appellant; and
+- (c) undertake that an original notice signed by the appellant will be filed as soon as practicable and prior to any fixture being allocated.
 
 (2) An appellant who is unable to write must affix his or her mark on the notice in the presence of a witness who must also sign the notice.
 
@@ -438,6 +456,8 @@ SR 1997/168 r 7
 
 <details><summary>Amendment history</summary>
 
+- Rule 8(1): replaced, on 20 May 2021, by [rule 4](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476439) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
+- Rule 8(1A): inserted, on 20 May 2021, by [rule 4](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476439) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 - Rule 8(3): amended, on 1 July 2013, by [rule 11](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186613) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 8(5): substituted, on 1 May 2005, by [rule 7](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320388) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 
@@ -1031,7 +1051,7 @@ A hearing of an appeal on the papers under [section 331](../../../act/public/201
 
 #### 32A Solicitor-General's references
 
-(1) An application by the Solicitor-General for leave to refer a question of law to the Court of Appeal under [subpart 11](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360502) of Part 6 of the Act must be made by notice of application for leave in [form 8](#DLM96268).
+(1) An application by the Solicitor-General for leave to refer a question of law to the Court of Appeal under [subpart 11](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360502) of Part 6 of the Act must be made by notice of application for leave in [form 8](#DLM5456735).
 
 (2) An application for leave under subclause (1) must be accompanied by an explanatory memorandum.
 
@@ -1397,6 +1417,8 @@ SR 1997/168 r 39
 
 In the Court of Appeal of New Zealand
 
+I te Kōti Pira ō Aotearoa
+
 \[*Name*\] v \[R *or* Police *or* prosecutor\]
 
 Name of applicant:
@@ -1443,6 +1465,7 @@ If you are granted leave to appeal, your appeal (and application if being consid
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 1: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1455,6 +1478,8 @@ If you are granted leave to appeal, your appeal (and application if being consid
 [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[*Name*\] v \[R *or* Police *or* prosecutor\]
 
@@ -1512,6 +1537,7 @@ If you are granted leave to appeal, your appeal (and application, if being consi
 <details><summary>Amendment history</summary>
 
 - Schedule form 2: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 2: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1524,6 +1550,8 @@ If you are granted leave to appeal, your appeal (and application, if being consi
 [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[R *or* Police *or* prosecutor\] v \[*Name*\]
 
@@ -1574,6 +1602,7 @@ The address for service is: \[*address*\]
 <details><summary>Amendment history</summary>
 
 - Schedule form 3: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 3: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1586,6 +1615,8 @@ The address for service is: \[*address*\]
 [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[R *or* Police *or* prosecutor\] v \[*Name*\]
 
@@ -1622,6 +1653,7 @@ The address for service is: \[*address*\]
 <details><summary>Amendment history</summary>
 
 - Schedule form 4: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 4: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1634,6 +1666,8 @@ The address for service is: \[*address*\]
 [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[*Name*\] v \[R *or* Police *or* prosecutor\]
 
@@ -1687,6 +1721,7 @@ Your appeal will be considered at an oral hearing (that is, a hearing at which o
 <details><summary>Amendment history</summary>
 
 - Schedule form 5: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 5: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1699,6 +1734,8 @@ Your appeal will be considered at an oral hearing (that is, a hearing at which o
 [Section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983) or [52](../../../act/public/2000/38-bail-act-2000.md#DLM68993), Bail Act 2000
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[*Name*\] v \[R *or* Police *or* prosecutor\]
 
@@ -1741,6 +1778,7 @@ You have 20 working days from the date of the determination of the High Court th
 <details><summary>Amendment history</summary>
 
 - Schedule form 6: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 6: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 - Schedule form 6: amended, on 4 October 2013, by [rule 4](../2013/408-court-of-appeal-criminal-amendment-rules-no-2-2013.md#DLM5649314) of the Court of Appeal (Criminal) Amendment Rules (No 2) 2013 (SR 2013/408).
 
 </details>
@@ -1754,6 +1792,8 @@ You have 20 working days from the date of the determination of the High Court th
 [Section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657), Parole Act 2002
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[*Name*\] v \[R *or* Police *or* prosecutor\]
 
@@ -1797,6 +1837,7 @@ Your appeal will be considered at an oral hearing (that is, a hearing at which o
 <details><summary>Amendment history</summary>
 
 - Schedule form 7: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 7: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 - Schedule form 7: amended, on 12 December 2014, by [section 32(3)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Schedule form 7: amended, on 12 December 2014, by [section 32(4)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
@@ -1811,6 +1852,8 @@ Your appeal will be considered at an oral hearing (that is, a hearing at which o
 [Subpart 11](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360502), Part 6, Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 *Solicitor-General reference*
 
@@ -1841,6 +1884,7 @@ The address for service is: \[*address*\]
 <details><summary>Amendment history</summary>
 
 - Schedule form 8: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 8: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1853,6 +1897,8 @@ The address for service is: \[*address*\]
 [Section 337](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360539), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
+
+I te Kōti Pira ō Aotearoa
 
 \[*Name*\] v \[R *or* Police *or* prosecutor\]
 
@@ -1886,6 +1932,7 @@ Description:
 <details><summary>Amendment history</summary>
 
 - Schedule form 9: inserted, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 9: amended, on 20 May 2021, by [rule 6](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476443) of the Court of Appeal (Criminal) Amendment Rules 2021 (LI 2021/85).
 
 </details>
 
@@ -1907,13 +1954,19 @@ Pursuant to section 51C of the Judicature Act 1908, section 409 of the Crimes Ac
 
 **Rules**
 
+<a id="LMS172776"></a>
+
 #### 1 Title
 
 These rules are the [Court of Appeal (Criminal) Amendment Rules 2008](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212400).
 
+<a id="LMS172777"></a>
+
 #### 2 Commencement
 
 These rules come into force on 17 April 2008.
+
+<a id="LMS172778"></a>
 
 #### 17 Transitional provision
 
@@ -1938,6 +1991,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Court of Appeal (Criminal) Amendment Rules 2021](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476433) (LI 2021/85)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
