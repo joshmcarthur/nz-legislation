@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 20 May 2021
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011, [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
+Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
 
 **Rules**
 
@@ -60,7 +60,7 @@ The Criminal Procedure Act 2011 was brought fully into force by SR 2013/162 on 1
 
 <details><summary>Amendment history</summary>
 
-- Rule 1.2: these rules brought into force, on 1 July 2013, pursuant to the [Criminal Procedure Act Commencement Order 2013](../2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194836) (SR 2013/162).
+- Rule 1.2: these rules brought into force, on 1 July 2013, pursuant to [clause 2](../2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194841) of the Criminal Procedure Act Commencement Order 2013 (SR 2013/162).
 
 </details>
 
@@ -420,7 +420,7 @@ The objective of these rules is to—
 (1) The parties must, as soon as practicable after the proceedings are commenced, notify each other and the court of their address for service, which address must,—
 
 - (a) if a party has a postal address, include that postal address; and
-- (b) if a party has an email address for receiving documents while conducting proceedings under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), include that email address.
+- (b) if a party has an email address for receiving documents while conducting proceedings under the Act, include that email address.
 
 (2) An address for service on a defendant may be an address provided by a lawyer representing the defendant.
 
@@ -440,13 +440,19 @@ The objective of these rules is to—
 
 - (a) evidence that the document was sent to an address that complies with [rule 2.5](#DLM4913640) is proof that service was completed; and
 - (b) the document is treated as having been served on the earlier of—
-  - (i) the third working day after the day on which it is sent by mail; or
+  - (i) the fifth working day after the day on which it is sent by mail; or
   - (ii) the day on which it is received.
 
 (3) If any document is served by sending it electronically, the following provisions apply in the absence of proof to the contrary:
 
 - (a) subject to paragraph (b), evidence that the document was sent to a valid address is proof that service was completed:
 - (b) evidence that the document was sent to a valid address on a day that is not a working day or after 5 pm on a working day is proof that the document was served, but the document must be treated as having been served on the next working day.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.10(2)(b)(i): amended, on 20 May 2021, by [rule 5](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476727) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
+
+</details>
 
 <a id="DLM4914757"></a>
 
@@ -592,12 +598,18 @@ In addition to the information required by [sections 16](../../../act/public/201
 - (e) the name and title or (in the case of a Crown organisation) unique identifier of the person issuing the summons; and
 - (f) the date of issue of the summons.
 
-(2) In addition to the information required by subclause (1), a summons must be accompanied by the information set out in the [Schedule](#DLM4914108).
+(2) In addition to the information required by subclause (1), a summons must be accompanied by the information set out in [Schedule 1](#DLM4914108).
 
 (3) For the purposes of subclause (1)(e), **unique identifier** means an identifier, used to identify a person, that is not his or her name and that—
 
 - (a) is assigned to him or her by the Crown organisation that employs or engages him or her for the purposes of its operations; and
 - (b) uniquely identifies him or her in relation to the Crown organisation.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.2(2): amended, on 20 May 2021, by [rule 7](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476729) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
+
+</details>
 
 <a id="DLM4913689"></a>
 
@@ -936,7 +948,13 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 - (a) is making his or her first appearance; and
 - (b) does not have any other criminal proceedings commenced against him or her, and has not been served with a summons or been released on police bail.
 
-(2) A Registrar must give the defendant a notice containing the information set out in the [Schedule](#DLM4914108).
+(2) A Registrar must give the defendant a notice containing the information set out in [Schedule 1](#DLM4914108).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.13(2): amended, on 20 May 2021, by [rule 8](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476730) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
+
+</details>
 
 <a id="DLM6921800"></a>
 
@@ -1294,11 +1312,12 @@ This subpart applies to sentencing hearings—
 
 #### 6.1 Location of rules providing for access to court documents
 
-The rules providing for access to documents in the custody or control of the High Court, Court of Appeal, or Supreme Court in criminal proceedings are set out in the [Senior Courts (Access to Court Documents) Rules 2017](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379844).
+The rules providing for access to documents in the custody or control of the High Court, Court of Appeal, or Supreme Court in criminal proceedings are set out in the [District Court (Access to Court Documents) Rules 2017](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377600).
 
 <details><summary>Amendment history</summary>
 
 - Rule 6.1: replaced, on 1 September 2017, by [rule 18(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
+- Rule 6.1: amended, on 20 May 2021, by [rule 9](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476731) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
 
 </details>
 
@@ -1757,7 +1776,7 @@ Comes into force on the first day on which the Criminal Procedure Act 2011 is fu
 
 <a id="DLM4914108"></a>
 
-## Schedule Information to accompany summonses
+## Schedule 1 Information to accompany summonses
 
 [rr 3.2](#DLM4913687), [4.13](#DLM4914110)
 
@@ -1811,6 +1830,79 @@ Before, when, or soon after you first appear in court, the prosecution must give
 - the maximum penalty for the offence (and minimum penalty, if applicable); and
 - a list of any previous convictions that the prosecutor knows you have.
 
+<a id="LMS496687"></a>
+
+## Schedule 2 Names of courts and Registries
+
+[rr 2.1(2)](#DLM4913650), [3.1](#DLM4913652)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 20 May 2021, by [rule 10](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476732) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
+
+</details>
+
+| **Name of court and Registry in English** | **Name of court and Registry in te reo Māori** |
+| --- | --- |
+| Alexandra | Manuherekia |
+| Ashburton | Hakatere |
+| Auckland | Tāmaki Makaurau |
+| Blenheim | Te Waiharakeke |
+| Chatham Islands | Wharekauri |
+| Christchurch | Ōtautahi |
+| Dannevirke | Tāmaki-nui-a-Rua |
+| Dargaville | Tākiwira |
+| Dunedin | Ōtepoti |
+| Gisborne | Tūranganui-a-Kiwa |
+| Gore | Maruawai |
+| Greymouth | Māwhera |
+| Hamilton | Kirikiriroa |
+| Hastings | Heretaunga |
+| Hāwera | Hāwera |
+| Huntly | Rāhui Pōkeka |
+| Hutt Valley | Te Awakairangi |
+| Invercargill | Waihōpai |
+| Kaikohe | Kaikohe |
+| Kaikōura | Kaikōura |
+| Kaitaia | Kaitaia |
+| Levin | Taitoko |
+| Manukau | Manukau |
+| Marton | Tūtaenui |
+| Masterton | Whakaoriori |
+| Morrinsville | Morenawhira |
+| Napier | Ahuriri |
+| Nelson | Whakatū |
+| New Plymouth | Ngāmotu |
+| North Shore | Ōkahukura |
+| Oamaru | Te Oha-a-Maru |
+| Ohakune | Ōhakune |
+| Ōpōtiki | Ōpōtiki |
+| Palmerston North | Te Papaioea |
+| Papakura | Papakura |
+| Porirua | Porirua |
+| Pukekohe | Pukekohe |
+| Queenstown | Tāhuna |
+| Rotorua | Te Rotorua-nui-a-Kahumatamomoe |
+| Ruatoria | Ruatōrea |
+| Taihape | Taihape |
+| Taumarunui | Taumarunui |
+| Taupō | Taupō-nui-a-Tia |
+| Tauranga | Tauranga Moana |
+| Te Awamutu | Te Awamutu |
+| Te Kuiti | Te Kūiti |
+| Thames | Pārāwai |
+| Timaru | Te Tihi-o-Maru |
+| Tokoroa | Tokoroa |
+| Waihi | Waihī |
+| Waipukurau | Waipukurau |
+| Wairoa | Te Wairoa |
+| Waitākere | Waitākere |
+| Wellington | Te Whanganui-a-Tara |
+| Westport | Kawatiri |
+| Whakatāne | Whakatāne |
+| Whanganui | Whanganui |
+| Whangārei | Whangārei-terenga-parāoa |
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -1832,6 +1924,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Criminal Procedure Amendment Rules 2021](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476720) (LI 2021/87)
 
 Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193): [rule 18](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891)
 
