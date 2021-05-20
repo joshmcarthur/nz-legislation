@@ -9,9 +9,9 @@ assent: "2011-07-22"
 
 # Personal Property Securities Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/42/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/42/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 20 May 2021
 
 **Assent:** 22 July 2011
 
@@ -42,6 +42,7 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 - Section 2: this Act (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b) of the Personal Property Securities Act 1999) brought into force, on 13 February 2012, by [clause 2](../../../secondary-legislation/pco-drafted/2011/389-personal-property-securities-amendment-act-2011-commencement-order-2011.md#DLM4120512) of the Personal Property Securities Amendment Act 2011 Commencement Order 2011 (SR 2011/389).
 - Section 2: section 5 (to the extent that it relates to subparagraph (ii) of section 167A(1)(b) of the Personal Property Securities Act 1999) brought into force, on 1 August 2012, by [clause 2](../../../secondary-legislation/pco-drafted/2012/130-personal-property-securities-amendment-act-2011-commencement-order-2012.md#DLM4504714) of the Personal Property Securities Amendment Act 2011 Commencement Order 2012 (SR 2012/130).
 - Section 2: section 5 (to the extent that it relates to subparagraph (i) of section 167A(1)(b) of the Personal Property Securities Act 1999) brought into force, on 14 April 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2013/424-personal-property-securities-amendment-act-2011-commencement-order-2013.md#DLM5636912) of the Personal Property Securities Amendment Act 2011 Commencement Order 2013 (SR 2013/424).
+- Section 2: section 5 (to the extent that it relates to subparagraph (iv) of section 167A(1)(b) of the Personal Property Securities Act 1999) brought into force, on 20 May 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/83-personal-property-securities-amendment-act-2011-commencement-order-2021.md#LMS479169) of the Personal Property Securities Amendment Act 2011 Commencement Order 2021 (LI 2021/83).
 
 </details>
 
@@ -131,6 +132,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Personal Property Securities Amendment Act 2011 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/83-personal-property-securities-amendment-act-2011-commencement-order-2021.md#LMS479165) (LI 2021/83)
 
 [Personal Property Securities Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/424-personal-property-securities-amendment-act-2011-commencement-order-2013.md#DLM5636907) (SR 2013/424)
 
