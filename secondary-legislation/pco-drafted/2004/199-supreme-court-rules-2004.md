@@ -10,9 +10,9 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2018-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2018
+**Version as at:** 20 May 2021
 
 Dame Sian Elias, Administrator of the Government
 
@@ -247,7 +247,7 @@ SR 2001/371 [r 40](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96249)
 
 (5) However, if the document is received by the relevant electronic system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
 
-(6) Despite subclause (1), an application for leave to appeal must be filed in accordance with [rule 13(1)(a)](#DLM270847) or [rule 14(1)](#DLM270848).
+(6) The court may require a copy of a document filed electronically to be produced.
 
 SR 2001/371 [rr 41](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96250), [42](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96251)
 
@@ -262,6 +262,7 @@ SR 2001/371 [rr 41](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96250)
 - Rule 10(4): amended, on 1 July 2013, by [rule 6(5)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 10(4): amended, on 1 July 2013, by [rule 6(5)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 10(5): amended, on 1 July 2013, by [rule 6(6)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(6): replaced, on 20 May 2021, by [rule 4](../2021/86-supreme-court-amendment-rules-2021.md#LMS476626) of the Supreme Court Amendment Rules 2021 (LI 2021/86).
 
 </details>
 
@@ -329,23 +330,24 @@ If, under these rules, or with the authority of the court, any document or bundl
 
 (1) An application for leave to bring a civil appeal is made only when—
 
-- (a) the applicant files the application in the Registry—
-  - (i) by delivering it by hand to the Registry; or
-  - (ii) by sending it by mail to a postal address published by the Registrar; and
+- (a) the applicant files the application in the Registry; and
 - (b) a copy of the application is served on every person who is a party to the proceeding in the court appealed from.
 
 (2) The applicant is responsible for serving the application.
 
 (3) The Registrar must promptly transmit a copy of the application to the Registrar of the court appealed from.
 
+<details><summary>Amendment history</summary>
+
+- Rule 13(1)(a): replaced, on 20 May 2021, by [rule 5](../2021/86-supreme-court-amendment-rules-2021.md#LMS476627) of the Supreme Court Amendment Rules 2021 (LI 2021/86).
+
+</details>
+
 <a id="DLM270848"></a>
 
 #### 14 Mode of bringing application for leave for criminal appeal
 
-(1) An application for leave to bring a criminal appeal is made when the applicant files the application in the Registry—
-
-- (a) by delivering it by hand to the Registry; or
-- (b) by sending it by mail to a postal address published by the Registrar.
+(1) An application for leave to bring a criminal appeal is made when the applicant files the application in the Registry.
 
 (2) If the applicant is the defendant or the person convicted, the Registrar must promptly transmit a copy of the application—
 
@@ -356,6 +358,12 @@ If, under these rules, or with the authority of the court, any document or bundl
 
 - (a) the applicant must promptly serve a copy of the application on the defendant or the person convicted; and
 - (b) the Registrar must promptly transmit a copy of the application to the Registrar of the court appealed from.
+
+<details><summary>Amendment history</summary>
+
+- Rule 14(1): replaced, on 20 May 2021, by [rule 6](../2021/86-supreme-court-amendment-rules-2021.md#LMS476628) of the Supreme Court Amendment Rules 2021 (LI 2021/86).
+
+</details>
 
 <a id="DLM270849"></a>
 
@@ -1319,6 +1327,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Supreme Court Amendment Rules 2021](../2021/86-supreme-court-amendment-rules-2021.md#LMS476620) (LI 2021/86)
 
 [Supreme Court Amendment Rules 2018](../2018/71-supreme-court-amendment-rules-2018.md#LMS41236) (LI 2018/71)
 
