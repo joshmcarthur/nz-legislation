@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2019-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2019
+**Version as at:** 20 May 2021
 
 Silvia Cartwright, Governor-General
 
@@ -76,7 +76,7 @@ These rules come into force on 1 May 2005.
 
 **Judge** means a Judge of the Court
 
-**legal aid** means legal aid under the [Legal Services Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+**legal aid** means legal aid under the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702)
 
 **month** means a calendar month
 
@@ -314,15 +314,15 @@ SR 1997/180 r 15; SR 2004/199 [r 8](../2004/199-supreme-court-rules-2004.md#DLM2
 - (a) by delivering it to the Registry by hand; or
 - (b) by sending it to the Registry—
   - (i) by mail to a postal address published by the Registrar; or
-  - (ii) *\[Revoked\]*
-  - (iii) by email to an email address published by the Registrar.
+  - (ii) in electronic form—
+    - (A) to an electronic address to which the person filing the document has been directed by the Court or the Registrar to send any documents that are to be filed electronically in the proceeding; or
+    - (B) where no such direction has been made in respect of the proceeding, to an electronic address published by the Registrar for the purpose of allowing the electronic filing of documents.
 
 (2) A document may be served on a party—
 
 - (a) at the address for service notified by the party in the proceeding in the court appealed from, or at an address for service notified by the party for the purposes of the appeal; or
 - (b) by sending it by mail to a postal address supplied by the party for the purposes of the appeal; or
-- (c) *\[Revoked\]*
-- (d) by email to an email address supplied by the party for the purposes of the appeal.
+- (c) by email to an email address supplied by the party for the purposes of the appeal.
 
 (3) If a document is, in accordance with this rule, filed by sending it by mail to the Registry, the document is filed on the day on which the Registry receives it.
 
@@ -331,27 +331,28 @@ SR 1997/180 r 15; SR 2004/199 [r 8](../2004/199-supreme-court-rules-2004.md#DLM2
 - (a) the fifth working day after the day on which it is sent by mail; or
 - (b) the day on which it is received.
 
-(5) If a document is, in accordance with this rule, filed or served by sending it to an email address, the document is filed or served at the time it is received by the relevant email system.
+(5) If a document is, in accordance with this rule, filed or served by sending it to an electronic address, the document is filed or served at the time it is received by the relevant electronic communications or information management, retrieval, or storage system.
 
-(6) However, if the document is received by the relevant email system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
+(6) However, if the document is received by the relevant electronic communications or information management, retrieval, or storage system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
 
-(7) Despite subclauses (1) and (2),—
+(7) The Court may require an original copy of a document filed electronically to be produced.
 
-- (a) an application for leave to appeal or a notice of appeal must be filed in accordance with [rule 16(1)(a)](#DLM319797), [31(1)(a)](#DLM320318), or [32(1)(a)](#DLM320319); and
-- (b) a bundle of authorities must be filed and served in accordance with [rule 42](#DLM320331).
-- (c) *\[Revoked\]*
+(8) Despite subclauses (1) and (2),—
 
-SR 2004/199 [r 10](../2004/199-supreme-court-rules-2004.md#DLM270843)
+- (a) a case on appeal must be filed and served in accordance with [rule 40](#DLM320329); and
+- (b) a written synopsis of argument on appeal must be filed and served in accordance with [rule 40E](#LMS164718); and
+- (c) a bundle of authorities must be filed and served in accordance with [rule 42](#DLM320331); and
+- (d) a list of issues to be determined on the appeal must be filed and served in accordance with [rule 42A](#DLM1231862).
+
+(9) In this rule,—
+
+**electronic address** means any method by which a document communicated in electronic form may be directed to the attention of a particular user of an electronic communications or information management, retrieval, or storage system, and includes email addresses and remotely accessible locations in file directories located on computer hard drives, servers, or Internet-based servers
+
+**published** means having been made available at all reasonable times on a website maintained by or on behalf of a Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Rule 10(1)(b)(ii): revoked, on 1 March 2019, by [rule 14(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 10(2)(c): revoked, on 1 March 2019, by [rule 14(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 10(5): amended, on 1 March 2019, by [rule 14(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 10(6): amended, on 1 March 2019, by [rule 14(4)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 10(7)(a): amended, on 1 March 2019, by [rule 14(5)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 10(7)(b): replaced, on 1 March 2019, by [rule 14(6)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 10(7)(c): revoked, on 1 March 2019, by [rule 14(6)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139094) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 10: replaced, on 20 May 2021, by [rule 4](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476688) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
 
 </details>
 
@@ -359,11 +360,11 @@ SR 2004/199 [r 10](../2004/199-supreme-court-rules-2004.md#DLM270843)
 
 #### 10A Practice note about electronic format
 
-A party who, under these rules or with the authority of the Court, is to file and serve a document or bundle of documents electronically, must comply with the Senior Courts Civil Electronic Document Protocol (published on the Courts of New Zealand Internet site, *see* www.courtsofnz.govt.nz).
+If, under these rules, or with the authority of the Court, any document or bundle of documents is to be served or filed electronically by any party, the party must comply with any practice note issued from time to time by the President of the Court of Appeal about electronic format.
 
 <details><summary>Amendment history</summary>
 
-- Rule 10A: inserted, on 1 March 2019, by [rule 15](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139097) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 10A: replaced, on 20 May 2021, by [rule 5](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476690) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
 
 </details>
 
@@ -544,9 +545,7 @@ An application for leave to appeal or cross-appeal must be in [form 1](#DLM32035
 
 (1) An application for leave to appeal is brought only when—
 
-- (a) the applicant files the application in the Registry—
-  - (i) by delivering it by hand to the Registry; or
-  - (ii) by sending it by mail to a postal address published by the Registrar; and
+- (a) the applicant files the application in the Registry; and
 - (b) a copy of the application is served on every person who was a party to the proceeding in the court appealed from.
 
 (2) The applicant is responsible for serving the application.
@@ -554,6 +553,12 @@ An application for leave to appeal or cross-appeal must be in [form 1](#DLM32035
 (3) The Registrar must promptly transmit a copy of the application to the Registrar of the court appealed from.
 
 SR 2004/199 [r 13](../2004/199-supreme-court-rules-2004.md#DLM270847)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16(1)(a): replaced, on 20 May 2021, by [rule 6](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476691) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
+
+</details>
 
 <a id="LMS164395"></a>
 
@@ -1058,9 +1063,7 @@ In this Part,—
 
 (1) An appeal is brought only when—
 
-- (a) the appellant files the notice of appeal in the Registry—
-  - (i) by delivering it by hand to the Registry; or
-  - (ii) by sending it by mail to a postal address published by the Registrar; and
+- (a) the appellant files the notice of appeal in the Registry; and
 - (b) a copy of the notice of appeal is served on every person who is a party to the proceeding in the court appealed from.
 
 (2) The appellant is responsible for serving the notice of appeal.
@@ -1080,6 +1083,7 @@ SR 1997/180 r 7
 
 <details><summary>Amendment history</summary>
 
+- Rule 31(1)(a): replaced, on 20 May 2021, by [rule 7](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476692) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
 - Rule 31(5): amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 31(6): inserted, on 1 March 2019, by [rule 38](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139134) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
@@ -1091,9 +1095,7 @@ SR 1997/180 r 7
 
 (1) A cross-appeal is brought only when—
 
-- (a) the respondent files the notice of cross-appeal in the Registry—
-  - (i) by delivering it by hand to the Registry; or
-  - (ii) by sending it by mail to a postal address published by the Registrar; and
+- (a) the respondent files the notice of cross-appeal in the Registry; and
 - (b) a copy of the notice of cross-appeal is served on every person who is a party to the proceeding in the court appealed from.
 
 (2) The respondent is responsible for serving the notice of cross-appeal.
@@ -1106,6 +1108,12 @@ SR 1997/180 r 7
 (4) If the cross-appeal relates only to a part of the decision concerned, that part must be identified in the notice of cross-appeal.
 
 SR 1997/180 r 8
+
+<details><summary>Amendment history</summary>
+
+- Rule 32(1)(a): replaced, on 20 May 2021, by [rule 8](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476693) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
+
+</details>
 
 <a id="DLM320320"></a>
 
@@ -1579,7 +1587,7 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 
 (1) An appeal is to be treated as having been abandoned if the appellant does not apply for the allocation of a hearing date and file the case on appeal within 3 months after the appeal is brought.
 
-(1A) Subclause (1) is subject to any suspension or extension of time granted under subclause (1B).
+(1A) Subclause (1) is subject to any suspension granted under subclause (1B) or extension of time granted under subclause (2) or [rule 5A(1)(c)](#LMS164299).
 
 (1B) The Registrar may, on an informal application made before the end of the 3-month period referred to in subclause (1), suspend the application of this rule for periods of up to 1 month at a time if—
 
@@ -1618,7 +1626,7 @@ SR 1997/180 r 10; SR 2004/199 [r 38](../2004/199-supreme-court-rules-2004.md#DLM
 <details><summary>Amendment history</summary>
 
 - Rule 43(1): replaced, on 4 February 2013, by [rule 4(1)](../2012/404-court-of-appeal-civil-amendment-rules-2012.md#DLM4894414) of the Court of Appeal (Civil) Amendment Rules 2012 (SR 2012/404).
-- Rule 43(1A): inserted, on 1 March 2019, by [rule 51(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 43(1A): replaced, on 20 May 2021, by [rule 9](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476694) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
 - Rule 43(1B): inserted, on 1 March 2019, by [rule 51(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 43(2): amended, on 1 March 2019, by [rule 51(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 43(3): replaced, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
@@ -2626,6 +2634,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Court of Appeal (Civil) Amendment Rules 2021](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476677) (LI 2021/84)
 
 [Court of Appeal (Civil) Amendment Rules 2018](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139053) (LI 2018/253)
 
