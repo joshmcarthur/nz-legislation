@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2021
+**Version as at:** 20 May 2021
 
 **Assent:** 14 October 1999
 
@@ -3473,8 +3473,8 @@ Personal Property Security Act 1993 s 50(7) (New Brunswick)
 - Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b)), by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)(b)(i): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 167A(1)(b)(ii): brought into force, on 1 August 2012, by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)(b)(iv): brought into force, on 20 May 2021, by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)(b)(iv): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
-- Section 167A(1)(b)(iv): not yet in force.
 - Section 167A(8)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 167A(8)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
