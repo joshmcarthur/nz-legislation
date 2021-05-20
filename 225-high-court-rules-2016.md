@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 20 May 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -10651,9 +10651,20 @@ In this Part, unless the context otherwise requires,—
 - (b) a party who is liable to another party under a judgment, though not a judgment debtor; or
 - (c) the party whose estate, right, title, or interest in property is liable to be charged under a charging order
 
-**personal property** has the same meaning as in [section 16(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999.
+**personal property** has the same meaning as in [section 16(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
+
+**register** means the personal property securities register kept under the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599)
+
+**secured party** has the same meaning as in [section 16(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999.
 
 1908 No 89 Schedule 2 r 545
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.1 **register**: inserted, on 20 May 2021, by [rule 4](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476643) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+- Rule 17.1 **secured party**: inserted, on 20 May 2021, by [rule 4](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476643) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+
+</details>
 
 <a id="DLM6952247"></a>
 
@@ -11679,18 +11690,103 @@ A person liable to the liable party under a security seized under [rule 17.65](#
 
 1908 No 89 Schedule 2 r 591
 
+<a id="LMS497374"></a>
+
+#### 17.66A Personal property securities register must be checked
+
+(1) If personal property has been, or is to be, seized under a sale order, the entitled party must, before or after the property is seized, and in accordance with the directions (if any) of a Registrar,—
+
+- (a) take all necessary steps to determine whether a financing statement relating to the property has been registered on the register; and
+- (b) if a financing statement has been registered,—
+  - (i) promptly notify its content and the secured party’s registered name and address to the Registrar; and
+  - (ii) authorise the Registrar to serve the secured party at the address provided.
+
+(2) When the Registrar is notified, the Registrar must promptly notify the person named as the secured party in that statement—
+
+- (a) that the enforcing officer may sell the property, in accordance with [rules 17.63 to 17.79](#DLM6952337), if—
+  - (i) the judgment debt remains unpaid; and
+  - (ii) no claim has been made in respect of the property by a person other than the liable party; and
+  - (iii) no court order directs otherwise; and
+- (b) that the secured party has the rights set out in [rule 17.66B](#LMS497375).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.66A: inserted, on 20 May 2021, by [rule 5](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476648) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+
+</details>
+
+<a id="LMS497375"></a>
+
+#### 17.66B Claim by secured party
+
+(1) A secured party who has received a notification under [rule 17.66A(2)](#LMS497374) may, by interlocutory application made not later than 10 working days after the notification, apply for a court order protecting the secured party’s security interest in the personal property.
+
+(2) The secured party must serve a copy of the application on the entitled party, the liable party, and the enforcing officer who seized the property.
+
+(3) For the sole purpose of service under subclause (2), the Registrar may release to the secured party, free of charge, the address for service of the entitled party and the liable party as recorded on the court file.
+
+(4) If the court file does not include an address for service for the liable party, the secured party may serve the liable party at the last known address of that party as recorded on the register.
+
+(5) The filing of an application under subclause (1) stays any proceeding in the High Court or any other court in respect of the claim, or of any damage arising out of the enforcement of the sale order, other than under [rule 17.66C(c) or (d)](#LMS497376).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.66B: inserted, on 20 May 2021, by [rule 5](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476648) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+
+</details>
+
+<a id="LMS497376"></a>
+
+#### 17.66C Court’s power to deal with claim
+
+A Judge may, on application under [rule 17.66B(1)](#LMS497375),—
+
+- (a) order a sale of the whole or part of the personal property on any payment terms the Judge thinks just; and
+- (b) direct the application of the proceeds of the sale in the manner and on the terms the Judge thinks just; and
+- (c) hear and determine any dispute between the entitled party and the secured party or between either of them and the enforcing officer relating to any claim for damages arising, or capable of arising, out of the enforcement of the sale order; and
+- (d) make whatever order in respect of the claim and the costs of the application as the Judge thinks just.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.66C: inserted, on 20 May 2021, by [rule 5](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476648) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+
+</details>
+
+<a id="LMS497377"></a>
+
+#### 17.66D Purchaser of personal property obtains good title
+
+The purchaser of personal property sold by order of the court under [rule 17.66C(a)](#LMS497376), or sold when the secured party has not applied for an order under [rule 17.66B(1)](#LMS497375), obtains good title to the property free of all ownership interests and other proprietary interests held in the property before the sale.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.66D: inserted, on 20 May 2021, by [rule 5](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476648) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+
+</details>
+
 <a id="DLM6952341"></a>
 
 #### 17.67 Disposal of proceeds
 
-The order in which an enforcing officer must apply the proceeds of the sale order is—
+(1) The order in which an enforcing officer must apply the proceeds of the sale order is—
 
 - (a) discharging all claims that have priority over the entitled party’s claim:
 - (b) paying the costs and expenses of executing the sale order:
 - (c) paying the entitled party a sufficient sum to satisfy the amount required by the sale order:
 - (d) paying any surplus to the liable party.
 
+(2) This rule is subject to—
+
+- (a) [sections 108 to 112](../../../act/public/2006/55-insolvency-act-2006.md#DLM386412) of the Insolvency Act 2006; and
+- (b) [sections 251](../../../act/public/1993/105-companies-act-1993.md#DLM321901) and [252](../../../act/public/1993/105-companies-act-1993.md#DLM321902) of the Companies Act 1993.
+
 1908 No 89 Schedule 2 rr 592, 605
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.67(2): inserted, on 20 May 2021, by [rule 6](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476649) of the High Court (Personal Property Securities) Amendment Rules 2021 (LI 2021/82).
+
+</details>
 
 <a id="DLM6952342"></a>
 
@@ -11933,21 +12029,28 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.84 Power to issue arrest order
 
-(1) In this subpart, **original court order** has the same meaning as court order in [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019.
+(1) In this subpart,—
 
-(2) Where an application has been made to the court to enforce an original court order by any person entitled to make an application under [section 16(2)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019, a Judge may issue an order arresting the non-complying party if satisfied that the non-complying party has been served with an original court order and has not complied with it.
+**enforceable undertaking** means an undertaking described in [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019
+
+**original court order** has the same meaning as court order in [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019.
+
+(2) If a person has applied to the court to enforce an original court order or an enforceable undertaking and that person is entitled to make an application under [section 16(2)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019, a Judge may issue an order arresting the non-complying party if,—
+
+- (a) in the case of an application to enforce an original court order, the Judge is satisfied that the non-complying party has been served with the order and has not complied with it; or
+- (b) in the case of an application to enforce an undertaking, the Judge is satisfied that the non-complying party had knowledge or proper notice of the terms of the enforceable undertaking and has not complied with it.
 
 <details><summary>Amendment history</summary>
 
-- Rule 17.84: replaced, on 26 August 2020, by [rule 12](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355457) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Rule 17.84: replaced, on 20 May 2021, by [rule 4](../2021/81-high-court-amendment-rules-2021.md#LMS476570) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
 <a id="DLM6952361"></a>
 
-#### 17.85 Court may impose sanctions for non-compliance with original court order
+#### 17.85 Court may impose sanctions for non-compliance with original court order or enforceable undertaking
 
-(1) Where a party is brought before the court on an arrest order, the court may, if satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 are met, impose a sanction under section 16(4) of that Act unless the party complies with the original court order.
+(1) Where a party is brought before the court on an arrest order, the court may, if satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 are met, impose a sanction under section 16(4) of that Act unless the party complies with the original court order or enforceable undertaking.
 
 (2) A warrant committing a person to prison under [section 16(4)(a)(i)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of that Act must be in [form E 9D](#LMS411393).
 
@@ -11960,6 +12063,8 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 <details><summary>Amendment history</summary>
 
 - Rule 17.85: replaced, on 26 August 2020, by [rule 13](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355459) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Rule 17.85 heading: amended, on 20 May 2021, by [rule 5(1)](../2021/81-high-court-amendment-rules-2021.md#LMS476571) of the High Court Amendment Rules 2021 (LI 2021/81).
+- Rule 17.85(1): amended, on 20 May 2021, by [rule 5(2)](../2021/81-high-court-amendment-rules-2021.md#LMS476571) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
@@ -11971,7 +12076,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 (2) The sequestrator must obtain the rents and profits from the property until—
 
-- (a) the party complies with the original court order or an order to pay money into court in the way specified in the order; or
+- (a) the party complies with the original court order or the enforceable undertaking or an order to pay money into court in the way specified in the order or undertaking; or
 - (b) the court orders otherwise.
 
 (3) A sequestration order may be in [form E 10](#DLM6953196).
@@ -11980,7 +12085,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 <details><summary>Amendment history</summary>
 
-- Rule 17.86(2)(a): replaced, on 26 August 2020, by [rule 14](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355460) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Rule 17.86(2)(a): replaced, on 20 May 2021, by [rule 6](../2021/81-high-court-amendment-rules-2021.md#LMS476572) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
@@ -12138,6 +12243,10 @@ This Part applies to the following types of proceedings:
   - (xiii) the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802):
   - (xiv) any repealed enactment to which [Part 4](#DLM6951294) of the High Court Rules applied immediately before the commencement of these rules if the enactment continues to apply to the plaintiff:
 
+**Declarations of inconsistency under the New Zealand Bill of Rights Act 1990**
+
+- (ba) proceedings (other than appeals) in which the sole relief claimed is a declaration that an enactment is inconsistent with the [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791):
+
 **Contracts for sale of land**
 
 - (c) any proceeding by a party to, or an assignee of, a contract for the sale of the freehold or leasehold in any land, for relief in respect of—
@@ -12160,6 +12269,8 @@ This Part applies to the following types of proceedings:
 <details><summary>Amendment history</summary>
 
 - Rule 18.1(b)(xiii): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Rule 18.1(ba) heading: inserted, on 20 May 2021, by [rule 7](../2021/81-high-court-amendment-rules-2021.md#LMS476573) of the High Court Amendment Rules 2021 (LI 2021/81).
+- Rule 18.1(ba): inserted, on 20 May 2021, by [rule 7](../2021/81-high-court-amendment-rules-2021.md#LMS476573) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
@@ -12511,9 +12622,43 @@ The following office holders may seek the directions of the court by originating
 - (b) a receiver:
 - (c) a judicial manager appointed under [Part 1A](../../../act/public/1908/105-life-insurance-act-1908.md#DLM170036) of the Life Insurance Act 1908:
 - (d) a statutory manager appointed under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
-- (e) a statutory manager appointed under the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+- (e) a statutory manager appointed under the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (f) a trustee seeking directions as to whether or not to bring or defend a proceeding in their capacity as a trustee (a **Beddoe application**).
 
 1908 No 89 Schedule 2 r 458D(1)(d)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.4(f): inserted, on 20 May 2021, by [rule 8](../2021/81-high-court-amendment-rules-2021.md#LMS476575) of the High Court Amendment Rules 2021 (LI 2021/81).
+
+</details>
+
+<a id="LMS496811"></a>
+
+#### 19.4A Application under rule 19.4(f)
+
+(1) A Beddoe application may initially be made without notice and must be accompanied by the following:
+
+- (a) a memorandum—
+  - (i) describing the proceeding in respect of which directions are sought and explaining its significance to the trust estate; and
+  - (ii) stating all other relevant matters relating to the content or conduct of the application, such as whether a stay of the proceeding is sought pending the determination of the application; and
+- (b) an affidavit containing evidence of—
+  - (i) the value and nature of the trust assets; and
+  - (ii) the estimated costs likely to be incurred by the trust, directly or indirectly, in the proceeding and any other expected adverse impact of the proceeding on the trust; and
+  - (iii) the advice of an appropriately qualified lawyer as to the prospects of success of the proceeding and whether bringing or defending the proceeding is in the best interests of the trust; and
+  - (iv) all other relevant matters; and
+- (c) an application for directions as to service giving reasons (if applicable) why it is proposed that—
+  - (i) any beneficiary should not be served with the application; and
+  - (ii) any part of the evidence prescribed in this rule should be withheld from being served on any person; and
+  - (iii) any person should be excluded from any part of the hearing.
+
+(2) This rule is subject to [rule 7.46](#DLM6951659).
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.4A: inserted, on 20 May 2021, by [rule 9](../2021/81-high-court-amendment-rules-2021.md#LMS476577) of the High Court Amendment Rules 2021 (LI 2021/81).
+
+</details>
 
 <a id="DLM6952411"></a>
 
@@ -12987,7 +13132,7 @@ where—
 
 (4) Security must be paid to the Registrar at the registry of the court no later than 10 working days after the case management conference, unless the Judge otherwise directs.
 
-(5) Except in the case of an appeal under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200); and (where non-compliance with the security order results in a deemed abandonment of the appeal under [section 126](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759474) of that Act), if the security is not paid within the time specified under subclause (4), the respondent may apply for an order dismissing the appeal.
+(5) Except in the case of an appeal under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200); and (where non-compliance with the security order results in a deemed abandonment of the appeal under [section 126](../../../act/public/2016/49-district-court-act-2016.md#DLM6942449) of that Act), if the security is not paid within the time specified under subclause (4), the respondent may apply for an order dismissing the appeal.
 
 (6) The Judge must defer the fixing of security until the application for legal aid has been determined if—
 
@@ -21951,7 +22096,7 @@ Signature:
 
 <a id="LMS411393"></a>
 
-### E 9D Warrant of committal for failing to comply with court order
+### E 9D Warrant of committal for failing to comply with court order or undertaking
 
 [r 17.85(2)](#DLM6952361)
 
@@ -21965,7 +22110,12 @@ Before the Honourable Justice \[*name, date*\]
 
 **To** the manager of the prison at \[*place*\]
 
-- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for failing to comply with an order of this court.
+- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for failing to comply with an original court order/enforceable undertaking\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) You, the bailiff/constable\*, are therefore ordered to arrest \[*name*\] and safely convey and deliver that person to the manager of the prison at \[*place*\], and you, the manager, are ordered to receive \[*name*\] and keep that person safely in the prison for the term of \[*period of time*\] or until that person is sooner discharged by order of this court.
 
   |  |
@@ -21985,12 +22135,14 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form E 9D: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Schedule 1 form E 9D heading: amended, on 20 May 2021, by [rule 10(1)](../2021/81-high-court-amendment-rules-2021.md#LMS476579) of the High Court Amendment Rules 2021 (LI 2021/81).
+- Schedule 1 form E 9D paragraph 1: replaced, on 20 May 2021, by [rule 10(2)](../2021/81-high-court-amendment-rules-2021.md#LMS476579) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
 <a id="LMS411394"></a>
 
-### E 9E Order for fine for failing to comply with court order
+### E 9E Order for fine for failing to comply with court order or undertaking
 
 [r 17.85(3)](#DLM6952361)
 
@@ -22000,7 +22152,12 @@ Before the Honourable Justice \[*name, date*\]
 
 **To** \[*full name*\] of \[*address*\]
 
-- (1) At the sitting of the \[*specify court*\] at \[*place*\] on \[*date*\], you were ordered to pay a fine of $\[*amount*\] for failing to comply with an order of that court.
+- (1) At the sitting of the \[*specify court*\] at \[*place*\] on \[*date*\], you were ordered to pay a fine of $\[*amount*\] for failing to comply with an original court order/enforceable undertaking\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) This court orders that you pay a fine of $\[*amount*\].
 - (3) This court also orders that immediately on \[*date*\] you pay to the Registrar of this court the fine of $\[*amount*\].
 
@@ -22017,12 +22174,14 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form E 9E: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Schedule 1 form E 9E heading: amended, on 20 May 2021, by [rule 11(1)](../2021/81-high-court-amendment-rules-2021.md#LMS476581) of the High Court Amendment Rules 2021 (LI 2021/81).
+- Schedule 1 form E 9E paragraph 1: replaced, on 20 May 2021, by [rule 11(2)](../2021/81-high-court-amendment-rules-2021.md#LMS476581) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
 <a id="LMS411395"></a>
 
-### E 9F Order for community work for failing to comply with court order
+### E 9F Order for community work for failing to comply with court order or undertaking
 
 [r 17.85(4)](#DLM6952361)
 
@@ -22032,7 +22191,12 @@ Before the Honourable Justice \[*name, date*\]
 
 **To** \[*full name*\] of \[*address*\]
 
-- (1) At the sitting of the \[*specify court*\] at \[*place*\] on \[*date*\], you were ordered to do \[*period of time*\] of community work for failing to comply with an order of the court.
+- (1) At the sitting of the \[*specify court*\] at \[*place*\] on \[*date*\], you were ordered to do \[*period of time*\] of community work for failing to comply with an original court order/enforceable undertaking\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) The date on which the sentence is imposed is \[*date*\].
 - (3) You must report in person to a probation officer in the probation area closest to you as soon as possible, and **not later than 72 hours after the date on which the sentence is imposed**.
 
@@ -22049,6 +22213,8 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form E 9F: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Schedule 1 form E 9F heading: amended, on 20 May 2021, by [rule 12(1)](../2021/81-high-court-amendment-rules-2021.md#LMS476583) of the High Court Amendment Rules 2021 (LI 2021/81).
+- Schedule 1 form E 9F paragraph 1: replaced, on 20 May 2021, by [rule 12(2)](../2021/81-high-court-amendment-rules-2021.md#LMS476583) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
@@ -22066,7 +22232,9 @@ Before the Honourable Justice \[*name, date*\]
 
 This court orders that you are appointed sequestrator and authorised and required to enter and take possession of all the land and chattels of \[*name of liable party*\] (the liable party). The sequestrator must obtain the rents and profits from the property until—
 
-- (a) the liable party complies with the original court order in the way specified in the original court order made at \[*place, date*\]; or
+- (a) the liable party complies—
+  - (i) with the original court order made at \[*place, date*\] in the way specified in the court order; or
+  - (ii) with the undertaking given at the court at \[*place, date*\]; or
 - (b) the court orders otherwise.
 
 Date:
@@ -22082,6 +22250,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form E 10: replaced, on 26 August 2020, by [rule 19(2)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Schedule 1 form E 10 paragraph (a): replaced, on 20 May 2021, by [rule 13](../2021/81-high-court-amendment-rules-2021.md#LMS476584) of the High Court Amendment Rules 2021 (LI 2021/81).
 
 </details>
 
@@ -26905,6 +27074,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court (Personal Property Securities) Amendment Rules 2021](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476633) (LI 2021/82)
+
+[High Court Amendment Rules 2021](../2021/81-high-court-amendment-rules-2021.md#LMS476559) (LI 2021/81)
 
 [High Court Amendment Rules 2020](../2020/125-high-court-amendment-rules-2020.md#LMS361261) (LI 2020/125)
 
