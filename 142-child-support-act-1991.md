@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 24 May 2021
 
 **Assent:** 18 December 1991
 
@@ -6007,11 +6007,14 @@ Where any person who is required to pay financial support under this Act is in r
 
 **Late payment penalty: due date**
 
-(2) At the expiry of the due date, the penalty is an amount equal to 2% of the amount of financial support remaining unpaid at the expiry of the due date.
+(2) At the expiry of the due date, the penalty is the greater of the following amounts:
 
-**Late payment penalty: 27th day after due date**
+- (a) the amount of $5; and
+- (b) an amount equal to 2% of the amount of financial support remaining unpaid at the expiry of the due date.
 
-(3) At the expiry of the 27th day after the due date, the penalty is an amount equal to 8% of so much (if any) of the amount of financial support (excluding the penalty imposed under subsection (2)) remaining unpaid at that expiry.
+**Late payment penalty: seventh day after due date**
+
+(3) At the expiry of the seventh day after the due date, the penalty is an amount equal to 8% of so much (if any) of the amount of financial support (excluding the penalty imposed under subsection (2)) remaining unpaid at that expiry.
 
 **Incremental late payment penalty: first month after due date**
 
@@ -6033,9 +6036,10 @@ Where any person who is required to pay financial support under this Act is in r
 - Section 134(1) heading: amended, on 1 April 2021, by [section 42(1)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 134(1): amended, on 1 April 2021, by [section 42(2)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 134(2) heading: replaced, on 1 April 2021, by [section 42(3)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 134(2): replaced, on 1 April 2021, by [section 42(3)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(2): replaced (with effect on 1 April 2021), on 24 May 2021, by [section 8(1)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496044) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
+- Section 134(3) heading: amended (with effect on 1 April 2021), on 24 May 2021, by [section 8(3)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496044) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
 - Section 134(3) heading: amended, on 1 April 2021, by [section 42(4)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 134(3): amended, on 1 April 2021, by [section 42(5)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 134(3): amended (with effect on 1 April 2021), on 24 May 2021, by [section 8(3)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496044) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
 - Section 134(4) heading: repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 134(4): repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 134(5) heading: repealed, on 1 April 2021, by [section 42(6)](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the Child Support Amendment Act 2021 (2021 No 6).
@@ -10058,13 +10062,13 @@ The repeal of [sections 105(2)(e)](#DLM255350) and [106B](#DLM6804019) by [secti
 
 #### 20 Amendments to section 134 (Penalties for late payment of financial support debts)
 
-The amendments to [section 134](#DLM256023) made by [section 42](../2021/6-child-support-amendment-act-2021.md#LMS302055) of the 2021 Amendment Act apply to a financial support debt if the expiry of the seventh day after the due date falls on or after commencement of section 42 of the 2021 Amendment Act, but do not apply to a financial support debt if the expiry of the seventh day after the due date falls before commencement of that provision.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 20: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+- Schedule 1 clause 20: repealed (with effect on 1 April 2021), on 24 May 2021, by [section 9(1)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496047) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS483732"></a>
 
@@ -10648,7 +10652,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Child Support Amendment Act 2021 (2021 No 6): [section 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931), [7](../2021/6-child-support-amendment-act-2021.md#LMS301934), [11](../2021/6-child-support-amendment-act-2021.md#LMS310176), [23(1)](../2021/6-child-support-amendment-act-2021.md#LMS301947), [33](../2021/6-child-support-amendment-act-2021.md#LMS310239), [38](../2021/6-child-support-amendment-act-2021.md#LMS302417), [39](../2021/6-child-support-amendment-act-2021.md#LMS301949), [42](../2021/6-child-support-amendment-act-2021.md#LMS302055), [44–54](../2021/6-child-support-amendment-act-2021.md#LMS426796), [56](../2021/6-child-support-amendment-act-2021.md#LMS302063), [57](../2021/6-child-support-amendment-act-2021.md#LMS302064)
+Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [sections 8(1) and (3)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496044), [9(1)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496047)
+
+Child Support Amendment Act 2021 (2021 No 6): [sections 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931), [7](../2021/6-child-support-amendment-act-2021.md#LMS301934), [11](../2021/6-child-support-amendment-act-2021.md#LMS310176), [23(1)](../2021/6-child-support-amendment-act-2021.md#LMS301947), [33](../2021/6-child-support-amendment-act-2021.md#LMS310239), [38](../2021/6-child-support-amendment-act-2021.md#LMS302417), [39](../2021/6-child-support-amendment-act-2021.md#LMS301949), [42](../2021/6-child-support-amendment-act-2021.md#LMS302055), [44–54](../2021/6-child-support-amendment-act-2021.md#LMS426796), [56](../2021/6-child-support-amendment-act-2021.md#LMS302063), [57](../2021/6-child-support-amendment-act-2021.md#LMS302064)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
