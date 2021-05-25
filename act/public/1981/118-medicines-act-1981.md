@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2020-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2021-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2020
+**Version as at:** 25 May 2021
 
 **Assent:** 23 October 1981
 
@@ -539,6 +539,18 @@ For the purposes of this Act, a person operates a pharmacy if the person—
 
 </details>
 
+<a id="LMS499181"></a>
+
+#### 5C Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS499190) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5C: inserted, on 25 May 2021, by [section 5](../2021/16-medicines-amendment-act-2021.md#LMS496445) of the Medicines Amendment Act 2021 (2021 No 16).
+
+</details>
+
 <a id="DLM55011"></a>
 
 ## Part 1 Application and administration of Act
@@ -965,7 +977,7 @@ Medicines Act 1968 ss 20(3), 21 (UK)
 
 #### 23 Minister may give provisional consent
 
-(1) Notwithstanding [sections 20 to 22](#DLM55054), the Minister may, by notice in the *Gazette*, in accordance with this section, give his provisional consent to the sale or supply or use of a new medicine where he is of the opinion that it is desirable that the medicine be sold, supplied, or used on a restricted basis for the treatment of a limited number of patients.
+(1) Notwithstanding [sections 20 to 22](#DLM55054), the Minister may, by notice in the *Gazette*, in accordance with this section, give provisional consent to the sale or supply or use of a new medicine if the Minister is of the opinion that it is desirable that the medicine be sold, supplied, or used.
 
 (2) An application for the Minister's provisional consent under this section shall—
 
@@ -992,6 +1004,7 @@ as he thinks fit.
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): replaced, on 25 May 2021, by [section 4](../2021/16-medicines-amendment-act-2021.md#LMS496442) of the Medicines Amendment Act 2021 (2021 No 16).
 - Section 23(2)(a): amended, on 8 August 1990, by section 3 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
 - Section 23(4): amended, on 23 February 1987, by section 2(1) of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 23(4A): inserted, on 23 February 1987, by section 2(2) of the Medicines Amendment Act 1987 (1987 No 9).
@@ -3955,6 +3968,53 @@ Medicines Act 1968 s 103(1), (2), (5) (UK)
 
 The enactments specified in [Schedule 2](#DLM57004) are hereby repealed.
 
+<a id="LMS499190"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5C](#LMS499181)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 25 May 2021, by [section 6](../2021/16-medicines-amendment-act-2021.md#LMS496446) of the Medicines Amendment Act 2021 (2021 No 16).
+
+</details>
+
+<a id="LMS499189"></a>
+
+## Part 1 Provisions relating to Medicines Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 25 May 2021, by [section 6](../2021/16-medicines-amendment-act-2021.md#LMS496446) of the Medicines Amendment Act 2021 (2021 No 16).
+
+</details>
+
+<a id="LMS499188"></a>
+
+#### 1 Validation of certain provisional consents
+
+(1) The following provisional consents must be treated as having been given under [section 23](#DLM55061) as amended by the [Medicines Amendment Act 2021](../2021/16-medicines-amendment-act-2021.md#LMS496434):
+
+- (a) the provisional consent for Comirnaty (COVID-19 mRNA vaccine) (as notified in Provisional Consent to the Distribution of a New Medicine (*Gazette* 2021-go338)):
+- (b) the provisional consent for Necon 0.5/35 (as notified in Provisional Consent to the Distribution of a New Medicine (*Gazette* 2020-go2377)):
+- (c) the provisional consent for 0.9% Sodium Chloride Injection (as notified in Provisional Consent to the Distribution of a New Medicine (*Gazette* 2020-go3009)):
+- (d) the provisional consent for the Panvax vaccine (as notified in Provisional Consent to the Distribution of a New Medicine (*Gazette* 2018-go6374)):
+- (e) the provisional consent for Brevinor 28 Day (as notified in Provisional Consent to the Distribution of New Medicines (*Gazette* 2020-go1987)):
+- (f) the provisional consent for H5N1 Influenza Vaccine (as notified in Provisional Consent to the Distribution of New Medicines (*Gazette* 2018-go576)).
+
+(2) For the purposes of subclause (1),—
+
+- (a) the [Medicines Amendment Act 2021](../2021/16-medicines-amendment-act-2021.md#LMS496434) must be treated as having been in force when the provisional consents were given; and
+- (b) a reference to a provisional consent includes any renewal of the provisional consent or subsequent provisional consent for the same product; and
+- (c) a reference to a notice in the *Gazette* includes any notice that amends or replaces that notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 25 May 2021, by [section 6](../2021/16-medicines-amendment-act-2021.md#LMS496446) of the Medicines Amendment Act 2021 (2021 No 16).
+
+</details>
+
 <a id="DLM57001"></a>
 
 ## Schedule 1
@@ -4271,40 +4331,6 @@ Nothing in this schedule affects the application of [sections 29 to 32](../2015/
 
 </details>
 
-**Human Assisted Reproductive Technology Act 2004**
-
-2004-11-21
-
-see section 2
-
-<a id="LMS9033"></a>
-
-#### 1 Title
-
-This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240).
-
-<a id="LMS9034"></a>
-
-#### 2 Commencement
-
-(1) Part 1, subpart 1 of Part 2, the provisions of section 67 (other than subsection (2)(c)(ii) to (v)), sections 68 to 75, the provisions of section 76(1), sections 77, 79 to 85, and 87, and Schedules 1 and 2 come into force on the day after the date on which this Act receives the Royal assent.
-
-(2) The rest of this Act comes into force on the expiry of 9 months after the date on which it receives the Royal assent.
-
-<a id="LMS9037"></a>
-
-## Part 4 Enforcement and miscellaneous provisions
-
-### Amendments to other enactments
-
-<a id="LMS9036"></a>
-
-#### 86 Amendment to Medicines Act 1981
-
-(1), (2) *Amendment(s) incorporated in the Act(s)*.
-
-(3) Any application made, before the commencement of this section, under section 96G of the Medicines Act 1981 for the grant of an authorisation in relation to any germ-cell genetic procedure or any cloning procedure must be treated as if this Act had not been enacted; and an authorisation under section 96C or section 96D of that Act granted in respect of such an application has effect as if this Act had not been enacted.
-
 **Reprints notes**
 
 ### 1 General
@@ -4320,6 +4346,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Medicines Amendment Act 2021](../2021/16-medicines-amendment-act-2021.md#LMS496434) (2021 No 16)
 
 Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md)
 
