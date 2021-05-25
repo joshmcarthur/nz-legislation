@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2021-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 25 May 2021
 
 **Assent:** 14 December 2000
 
@@ -2435,7 +2435,7 @@ Neither the Crown nor any publicly-owned health and disability organisation may 
 - (d) providing for reviews or appeals, or both, of any decisions made under any regulations authorised by paragraphs (a) to (c):
 - (e) prescribing offences relating to the improper use of the cards and the fines (not exceeding $10,000) that may be imposed in respect of any such offences.
 
-(4) The [Health Entitlement Card Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) are deemed to have been made under subsection (3) and may be amended or revoked accordingly.
+(4) The [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) are deemed to have been made under subsection (3) and may be amended or revoked accordingly.
 
 (5) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -4827,8 +4827,8 @@ The powers and authorities of the Customs under the [Customs and Excise Act 2018
 | A | 2203.00.12, 2206.00.37, 2208.70.30, 2208.90.62 | More than 1.15% but not more than 2.5% | 1.5% |
 | B | 2203.00.22, 2203.00.31, 2203.00.39, 2206.00.47, 2208.70.40, 2208.90.68 | More than 2.5% but not more than 6% | Variable |
 | C | 2206.00.57, 2208.70.50, 2208.90.72 | More than 6% but not more than 9% | 8% |
-| D | 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.19, 2205.10.38, 2205.90.19, 2205.90.38, 2206.00.08, 2206.00.68, 2208.70.60, 2208.90.78 | More than 9% but not more than 14% | 10% |
-| E | 2204.21.13, 2204.29.13, 2205.10.12, 2205.10.33, 2205.90.12, 2205.90.33, 2206.00.17, 2206.00.78, 2208.70.71, 2208.90.06, 2208.90.85 | More than 14% but not more than 23% | Variable |
+| D | 2204.10.01, 2204.10.18, 2204.21.18, 2204.22.90, 2204.29.90, 2205.10.19, 2205.10.38, 2205.90.19, 2205.90.38, 2206.00.08, 2206.00.68, 2208.70.60, 2208.90.78 | More than 9% but not more than 14% | 10% |
+| E | 2204.21.13, 2204.22.19, 2204.29.20, 2205.10.12, 2205.10.33, 2205.90.12, 2205.90.33, 2206.00.17, 2206.00.78, 2208.70.71, 2208.90.06, 2208.90.85 | More than 14% but not more than 23% | Variable |
 | F | 2206.00.28, 2206.00.89, 2208.20.04, 2208.20.08, 2208.20.19, 2208.20.29, 2208.30.04, 2208.30.08, 2208.30.19, 2208.40.04, 2208.40.08, 2208.40.19, 2208.50.04, 2208.50.08, 2208.50.19, 2208.60.19, 2208.60.29, 2208.60.99, 2208.70.80, 2208.90.08, 2208.90.48, 2208.90.97 | More than 23% | Variable |
 
 <a id="DLM4587075"></a>
@@ -4836,6 +4836,13 @@ The powers and authorities of the Customs under the [Customs and Excise Act 2018
 ###### Method for determining variable rates
 
 For a given financial year, the variable rate for a class is the average alcohol content by volume of all the alcohol of that class that was imported into or manufactured in New Zealand in the preceding statistical year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4B class D: amended, on 25 May 2021, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/48-new-zealand-public-health-and-disability-schedule-4b-order-2021.md) of the New Zealand Public Health and Disability (Schedule 4B) Order 2021 (LI 2021/48).
+- Schedule 4B class E: amended, on 25 May 2021, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/48-new-zealand-public-health-and-disability-schedule-4b-order-2021.md) of the New Zealand Public Health and Disability (Schedule 4B) Order 2021 (LI 2021/48).
+
+</details>
 
 <a id="DLM82811"></a>
 
@@ -5994,67 +6001,6 @@ An organisation (other than NZBOS) is a public office for the purposes of the [P
 
 *Amendment(s) incorporated in the regulations.*
 
-**New Zealand Public Health and Disability Amendment Act 2010**
-
-2010-10-23
-
-see section 2
-
-<a id="LMS102007"></a>
-
-#### 1 Title
-
-This Act is the [New Zealand Public Health and Disability Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md).
-
-<a id="LMS102008"></a>
-
-#### 2 Commencement
-
-(1) This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
-
-(2) To the extent not previously brought into force under subsection (1), this Act comes into force 6 months after the date on which it receives the Royal assent.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) of the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010 (SR 2010/390).
-- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) of the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011 (SR 2011/7).
-
-</details>
-
-<a id="LMS102011"></a>
-
-## Part 2 Transitional arrangements and amendments to other enactments
-
-### Transitional arrangements
-
-<a id="LMS102010"></a>
-
-#### 27 Transitional arrangements for district strategic plans and district annual plans
-
-(1) Every district strategic plan of a DHB that is in force immediately before the commencement of section 15 of this Act continues in force until the sooner of—
-
-- (a) the expiry of the district strategic plan:
-- (b) the commencement of the new plan.
-
-(2) Every district annual plan of a DHB that is in force immediately before the commencement of section 15 of this Act continues in force until the sooner of—
-
-- (a) the expiry of the district annual plan:
-- (b) the commencement of the new plan.
-
-(3) While a plan that is continued in force by subsection (1) or (2) continues in force, the principal Act applies to it as if this Act had not been enacted.
-
-(4) In this section, unless the context otherwise requires,—
-
-**district annual plan** means a plan determined under section 39 of the principal Act
-
-**district strategic plan** means a plan determined under section 38 of the principal Act
-
-**new plan** means, in relation to a DHB, a plan—
-
-- (a) prepared under section 38 of the principal Act as substituted by section 15 of this Act; and
-- (b) to which the DHB is a party; and
-- (c) that would apply in the place of the DHB's district strategic plan, or as the case requires, district annual plan.
-
 **New Zealand Public Health and Disability Amendment Act 2012**
 
 2012-06-06
@@ -6279,6 +6225,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Public Health and Disability (Schedule 4B) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/48-new-zealand-public-health-and-disability-schedule-4b-order-2021.md) (LI 2021/48)
 
 [New Zealand Public Health and Disability Amendment Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) (2020 No 61)
 
