@@ -10,9 +10,9 @@ gazetted: "2021-05-09"
 
 # COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/96/en/2021-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/96/en/2021-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2021
+**Version as at:** 31 May 2021
 
 **Former title:** COVID-19 Public Health Response (Exemption and Conditions for Quarantine-free Travel) Notice 2021
 
@@ -112,7 +112,7 @@ The following notices are revoked:
   - (i) has, for 14 days after their last risk event, complied with the requirements of [clauses 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) and [15G](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020—
     - (A) as if they were a relevant worker and not required to notify the Ministry of Health of their intended place of self-isolation; and
     - (B) with any other necessary modifications; and
-  - (ii) has evidence of a qualifying pre-departure test; or
+  - (ii) has evidence of a qualifying pre-departure test (unless the person is younger than 2 years old or an aircrew member); or
 - (c) the person is a casual contact and—
   - (i) has satisfied all health requirements imposed under the law of the QFT place in which they became a casual contact, including any requirements to isolate from others or be tested for COVID-19; and
   - (ii) is departing on an aircraft for New Zealand no earlier than 14 days after their last risk event.
@@ -155,6 +155,12 @@ The following notices are revoked:
 
 **start time for confirmed cases** means 7.30 pm on 17 April 2021 New Zealand time.
 
+<details><summary>Amendment history</summary>
+
+- Clause 7(2)(b)(ii): amended, at 11.59 pm on 31 May 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/132-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 2) 2021 (LI 2021/132).
+
+</details>
+
 <a id="LMS492888"></a>
 
 #### 8 Person must meet QFT prerequisites on arrival
@@ -179,11 +185,12 @@ The following notices are revoked:
 - (a) a suitably qualified health practitioner responsible for the medical examination and testing of persons under [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order; or
 - (b) a medical officer of health.
 
-### Condition for QFT flights relating to State of Victoria, Australia
+### Conditions for QFT flights relating to State of Victoria, Australia
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, at 7.59 pm on 25 May 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/115-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice 2021 (LI 2021/115).
+- Heading: amended, at 11.59 pm on 31 May 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/132-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 2) 2021 (LI 2021/132).
 
 </details>
 
@@ -200,6 +207,32 @@ The following notices are revoked:
 <details><summary>Amendment history</summary>
 
 - Clause 10: inserted, at 7.59 pm on 25 May 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/115-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice 2021 (LI 2021/115).
+
+</details>
+
+<a id="LMS501063"></a>
+
+#### 10A Evidence of qualifying pre-departure test if person has been in State of Victoria, Australia during specified period
+
+(1) An exemption under [clause 6(1)](#LMS492869) is subject to the condition set out in this clause.
+
+(2) The condition is that, before the person boarded the aircraft, a statement was made by, or on behalf of, the person that they have evidence of a qualifying pre-departure test if they have been in the State of Victoria, Australia at any time—
+
+- (a) after 11.59 pm on 19 May 2021 (New Zealand time); and
+- (b) before 7.59 pm on 25 May 2021 (New Zealand time).
+
+(3) The condition does not apply to—
+
+- (a) a person who is younger than 2 years old; or
+- (b) an aircrew member.
+
+(4) The condition applies only in relation to a QFT flight that departs for New Zealand on or after the commencement of this clause.
+
+(5) In this clause, **qualifying pre-departure test** has the meaning given by [clause 7(3)](#LMS492887).
+
+<details><summary>Amendment history</summary>
+
+- Clause 10A: inserted, at 11.59 pm on 31 May 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/132-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 2) 2021 (LI 2021/132).
 
 </details>
 
@@ -286,5 +319,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/132-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) (LI 2021/132)
 
 [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/115-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) (LI 2021/115)
