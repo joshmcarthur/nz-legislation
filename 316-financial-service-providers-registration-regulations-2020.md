@@ -10,7 +10,9 @@ gazetted: "2020-12-17"
 
 # Financial Service Providers (Registration) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/316/en/2020-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/316/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 June 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 14th day of December 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and [clause 90](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189563) of Schedule 4 of the Financial Markets Conduct Act 2013—
 
@@ -845,7 +853,8 @@ If the applicant has previously been registered as a financial service provider,
 | --- | --- |
 | Financial advice service ([section 5(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether 1 or more of the following apply:<br>- (a) the applicant is applying to be registered under section 22C of the Act:<br>- (b) the applicant holds, or intends to hold, a market services licence that covers the financial advice service:<br>- (c) the applicant is, or intends to be, authorised to provide a financial advice service as an authorised body under a market services licence:<br>- (d) the applicant holds, or intends to hold, a transitional licence:<br>- (e) the applicant is, or intends to be, authorised to provide a financial advice service as an authorised body under a transitional licence:<br>- (f) the applicant is, or will be, required to be registered for a financial advice service but is, or will be, exempt under [section 389(2)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the FMC Act:<br>- (g) the applicant is, or will be, required to be registered for a financial advice service but is, or will be, exempt under [section 389(2)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the FMC Act or exempt from [section 388(ba)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the FMC Act under an FMA exemption.<br>In paragraphs (b) and (c), the references to a market services licence do not include a transitional licence. |
 | Regulated client money or property service (including a custodial service) ([section 5(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, 1 or more of the following:<br>- (a) a custodial service that is a retail service:<br>- (b) a custodial service that is a wholesale service:<br>- (c) a regulated client money or property service (other than a custodial service) that is a retail service:<br>- (d) a regulated client money or property service (other than a custodial service) that is a wholesale service.<br>In this item,—<br>**retail service** means a service that is provided to a retail client (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act) or to a class of clients where there is at least 1 retail client in that class<br>**wholesale service** means a service other than a retail service. |
-| Being a creditor under a credit contract ([section 5(1)(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, the financial service in respect of either or both of the following:<br>- (a) consumer credit contracts:<br>- (b) non-consumer credit contracts. |
+| Being a creditor under a credit contract ([section 5(1)(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, the financial service in respect of either or both of the following:<br>- (a) consumer credit contracts:<br>- (b) non-consumer credit contracts.<br>If the applicant provides, or intends to provide, the financial service in respect of consumer credit contracts,—<br>- (a) whether the applicant is certified under [Part 5A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003 or whether an exemption from certification applies; and<br>- (b) if they are certified,—<br>- (i) the termination date of that certification:<br>- (ii) any conditions of certification:<br>- (iii) whether the certification is suspended. |
+| Being a mobile trader (within the meaning of [section 5](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003) | Whether that person is certified under [Part 5A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003 and, if so,—<br>- (a) the termination date of that certification:<br>- (b) any conditions of certification:<br>- (c) whether the certification is suspended. |
 | Acting as a supervisor in respect of regulated products or financial products offered under an FMC offer ([section 5(1)(ia)(ii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, the financial service in respect of either or both of the following:<br>- (a) debt securities:<br>- (b) managed investment schemes. |
 | Acting as a manager of a registered scheme (other than a restricted scheme) ([section 5(1)(ib)(i)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the applicant holds, or intends to hold, a market services licence that covers the service of acting as a manager of a registered scheme:<br>- (b) the applicant is, or intends to be, authorised to provide that service as an authorised body. |
 | Acting as an independent trustee of a restricted scheme ([section 5(1)(ib)(ii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider holds a market services licence that covers the service of acting as an independent trustee of a restricted scheme:<br>- (b) the provider is authorised to provide that service as an authorised body. |
@@ -860,6 +869,13 @@ If the applicant has previously been registered as a financial service provider,
 | Providing a service of acting as a manager of a managed investment scheme (**scheme A**) where the service is the same, or substantially the same, as acting as a manager of a registered scheme ([section 5(1)(ma)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant—<br>- (a) is, or will be, exempt from the requirement to provide the service under a market services licence because of an FMA exemption; or<br>- (b) offers, or will offer, interests in scheme A only to wholesale investors. |
 | Providing a service that is the same, or substantially the same, as acting as a provider of a discretionary investment management service ([section 5(1)(ma)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant—<br>- (a) is, or will be, exempt from the requirement to provide the service under a market services licence because the service is provided only to wholesale investors; or<br>- (b) is, or will be, exempt from the requirement to provide the service under a market services licence because of an exemption under [section 389(3)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the FMC Act or an FMA exemption. |
 | Providing a service that is the same, or substantially the same, as acting as a derivatives issuer ([section 5(1)(ma)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant—<br>- (a) is, or will be, exempt from the requirement to provide the service under a market services licence because of an FMA exemption; or<br>- (b) offers, or will offer, derivatives only to wholesale investors. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: amended, on 1 June 2021, by [regulation 4(1)](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478759) of the Financial Service Providers (Registration) Amendment Regulations 2021 (LI 2021/89).
+- Schedule 2 Part 2: amended, on 1 June 2021, by [regulation 4(2)](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478759) of the Financial Service Providers (Registration) Amendment Regulations 2021 (LI 2021/89).
+
+</details>
 
 <a id="LMS252738"></a>
 
@@ -896,6 +912,25 @@ The registered financial service provider’s New Zealand Business Number if—
 #### 4
 
 If the registered financial service provider is a body corporate that is not incorporated in New Zealand, the country or jurisdiction in which the registered financial service provider is incorporated.
+
+<a id="LMS501569"></a>
+
+#### 4A
+
+If the registered financial service provider is a creditor or a mobile trader,—
+
+- (a) whether that person is a creditor under consumer credit contracts:
+- (b) whether that person is certified under [Part 5A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003 or whether an exemption from certification applies:
+- (c) if they are certified,—
+  - (i) the termination date of that certification:
+  - (ii) any conditions of certification:
+  - (iii) whether the certification is suspended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4A: inserted, on 1 June 2021, by [regulation 5](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478761) of the Financial Service Providers (Registration) Amendment Regulations 2021 (LI 2021/89).
+
+</details>
 
 <a id="LMS252736"></a>
 
@@ -1096,42 +1131,24 @@ rr [8](#LMS252686), [14 to 17](#LMS322386), [19](#LMS252703), [20](#LMS360241)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS252767"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 15 March 2021, revoke and replace the [Financial Service Providers (Registration) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) (the **2010 regulations**).
-
-The [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (the **Act**) provides for a register of financial service providers (the **register**) to be maintained by the Registrar of Financial Service Providers (the **Registrar**). These regulations prescribe various matters relating to registration under that Act, including—
-
-- information to be provided when applying for registration (*see [regulation 7](#LMS252684)*):
-- information to be contained in the register (*see [regulation 9](#LMS252687)*):
-- circumstances in which access to the register may be refused or its operation suspended (*see [regulation 10](#LMS252688)*):
-- information to be contained in an annual confirmation (*see [regulation 11](#LMS252689)*):
-- circumstances in which the register must be amended (*see [regulation 12](#LMS252690)*).
-
-These regulations substantially carry over the requirements from the 2010 regulations. However, changes have been made to take into account the main commencement of the [Financial Services Legislation Amendment Act 2019](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302) (the **2019 Act**). These include providing for more information to be included in the register about the circumstances in which a financial service is being provided (for example, whether the provider will hold a licence to provide the service).
-
-These regulations include other changes relating to the 2019 Act, including—
-
-- prescribing circumstances in which registration for certain overlapping services is not required (*see [regulation 6](#LMS252683)*):
-- prescribing information that the Registrar may require a person to provide (*see [regulation 8](#LMS252686)*). This information will assist the Registrar to determine whether the Act applies to a person:
-- prescribing a threshold for providing certain financial services to persons in New Zealand (*see regulations [14 to 21](#LMS322386)*). If a service is only provided below the threshold, the Act may not apply to the person under section 7A(1)(a) and they may, accordingly, be deregistered:
-- requiring providers to give a warning about a lack of active regulation in certain circumstances (*see regulations [23](#LMS252711) and [24](#LMS252713)*).
-
-**Regulatory impact assessment**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact assessment in June 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.mbie.govt.nz/assets/433d0dd8f9/impact-summary-regulations-to-help-address-misuse-of-the-financial-service-providers-register.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 December 2020.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Service Providers (Registration) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Registration) Amendment Regulations 2021](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478752) (LI 2021/89)
