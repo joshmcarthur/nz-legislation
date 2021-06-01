@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2020-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2020
+**Version as at:** 1 June 2021
 
 Silvia Cartwright, Governor-General
 
@@ -1244,6 +1244,80 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+### Matters in respect of Part 5A of Act (certification and fit and proper person requirements)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+
+</details>
+
+<a id="LMS501678"></a>
+
+#### 24 Fee for applications for certification
+
+(1) The fee in respect of an application for certification under [section 131F](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502518) of the Act is $1,055 for each person who is one of the applicant’s directors, senior managers, or proposed directors or senior managers.
+
+(2) The fee does not include goods and services tax.
+
+(3) The applicant must pay the fee to the Commission when the application for certification is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+
+</details>
+
+<a id="LMS501684"></a>
+
+#### 25 Which changes in circumstances must be notified
+
+(1) This regulation applies for the purpose of [section 131R](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502536) of the Act (which requires a certified person to notify the Commission about any prescribed change in circumstances (for example, a change in directors or senior managers) relating to a certified person).
+
+(2) The prescribed changes are that—
+
+- (a) a director or senior manager of a certified person—
+  - (i) is appointed; or
+  - (ii) has resigned, is removed, or otherwise ceases to hold the office or position; or
+  - (iii) has been charged with, or convicted of, a crime punishable by imprisonment in New Zealand or overseas; or
+  - (iv) is adjudicated bankrupt or is likely to be adjudicated bankrupt (whether in New Zealand or overseas); or
+  - (v) is a director or senior manager of a corporate entity that has been placed into liquidation, receivership, or voluntary administration in New Zealand or overseas; or
+  - (vi) has been prohibited from acting as a director or promoter of a company or taking part directly or indirectly in the management of a company in New Zealand or overseas; or
+  - (vii) has been prohibited from providing credit or other financial services in New Zealand or overseas; or
+  - (viii) is a director or senior manager of another corporate entity, and a relevant proceeding or action has been commenced or taken against either or both of that corporate entity or that person as a director or senior manager of that corporate entity; or
+- (b) a relevant proceeding or action has been commenced or taken against any or all of the certified person or a director or senior manager of a certified person.
+
+(3) In subclause (2), **relevant proceeding or action** means any of the following (other than a proceeding commenced, or action taken, by the Commerce Commission):
+
+- (a) a civil or criminal proceeding or regulatory action (whether in New Zealand or overseas) in relation to the contravention, or involvement in the contravention, of any—
+  - (i) consumer credit and fair trading laws; or
+  - (ii) financial markets legislation; or
+  - (iii) overseas law that regulates the supply of any financial service, any dealing in financial products, or the management of an entity:
+- (b) a regulatory or disciplinary action for a breach of a professional or industry code of conduct or the rules of a financial product market (whether in New Zealand or overseas):
+- (c) a criminal proceeding for a crime involving dishonesty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+
+</details>
+
+<a id="LMS501685"></a>
+
+#### 26 Fee for notifying changes in circumstances
+
+(1) The fee in respect of a notification under [section 131R](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502536) of the Act is $1,055 for each director or senior manager who is appointed.
+
+(2) The fee does not include goods and services tax.
+
+(3) The certified person must pay the fee to the Commission when the notification is given.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+
+</details>
+
 <a id="DLM278407"></a>
 
 ## Schedule 1 Assumptions that may be used or applied when disclosing information under Act
@@ -1346,6 +1420,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478769) (LI 2021/88)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2020](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS353989) (LI 2020/205)
 
