@@ -10,9 +10,9 @@ gazetted: "2012-11-15"
 
 # Dairy Industry Restructuring (Raw Milk) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/340/en/2017-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/340/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2017
+**Version as at:** 1 June 2021
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 115](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109519) and [116](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109520) of the Dairy Industry Restructuring Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries, makes the following regulations.
+Pursuant to [sections 115](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109519) and [116](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109520) of the [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries, makes the following regulations.
 
 **Regulations**
 
@@ -56,19 +56,15 @@ These regulations come into force on 1 June 2013.
 
 **additional cost of winter milk**, in relation to an Island, means the cost to new co-op of winter milk supplied to new co-op in a season in that Island per kilogram of milksolids minus the farm gate milk price in that season
 
-**farm gate milk price** means the total cost of milk divided by kilograms of milksolids
+**farm gate milk price** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
 **independent processor** includes a body that is an interconnected body of the independent processor
 
 **Island** means the North Island or South Island of New Zealand
 
-**kilograms of milksolids** means (except in [Part 1A](#DLM7278602)) the number of kilograms of milksolids supplied to new co-op in a season by shareholding farmers
+**kilograms of milk solids**, except in [Part 1A](#DLM7278602), has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
-**organic milk** means raw milk certified as organic milk by—
-
-- (a) New Zealand Biological Producers & Consumers Society Incorporated:
-- (b) the Bio Dynamic Farming & Gardening Association in New Zealand Incorporated:
-- (c) AsureQuality Limited
+**organic milk** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
 **own supply**, in relation to an independent processor,—
 
@@ -77,37 +73,30 @@ These regulations come into force on 1 June 2013.
 
 **previous season**, in relation to a current season, means the season immediately before the current season
 
-**raw milk**—
+**raw milk** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
-- (a) means untreated milk from a cow; and
-- (b) includes organic milk; but
-- (c) does not include—
-  - (i) milk or a component of milk from a cow produced under special conditions by, for example, the use of specialised herd selection, specialised farming practice, specialised feeding practice, or new technology:
-  - (ii) colostrum
+**total cost of milk** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
-**total cost of milk** means the total calculated by—
+**total organic milk premium** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
-- (a) getting a sum by adding together all payments to which all the following apply:
-  - (i) the payment is made by new co-op and any body that is an interconnected body of new co-op; and
-  - (ii) the payment is made to a shareholding farmer; and
-  - (iii) the payment is for the raw milk that the farmer supplies to new co-op in a season; and
-- (b) deducting from the sum—
-  - (i) the total organic milk premium for the season; and
-  - (ii) the total winter milk premium for the season
+**total winter milk premium** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act
 
-**total organic milk premium** means the total premium paid to shareholding farmers for the supply of organic milk to new co-op and any body that is an interconnected body of new co-op in a season
+**winter milk** has the meaning given in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act.
 
-**total winter milk premium** means the total premium paid to shareholding farmers for the supply of winter milk to new co-op and any body that is an interconnected body of new co-op in a season
-
-**winter milk** means raw milk supplied in June or July.
-
-(2) Terms used and not defined in these regulations but defined in the [Act](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) have, in these regulations, the same meanings as in the Act.
+(2) Terms used and not defined in these regulations but defined in the Act have, in these regulations, the same meanings as in the Act.
 
 SR 2001/326 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **kilograms of milk solids**: amended, on 31 May 2017, by [regulation 4](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210332) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+- Regulation 3(1) **farm gate milk price**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **kilograms of milk solids**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **organic milk**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **raw milk**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **total cost of milk**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **total organic milk premium**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **total winter milk premium**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **winter milk**: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -184,9 +173,18 @@ SR 2001/326 [r 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (i) for April, 4 million litres:
 - (j) for May, 2 million litres.
 
-(3) Despite subclauses (1) and (2), new co-op is not required to supply raw milk to an independent processor (other than Goodman Fielder New Zealand Limited) in a season beginning on and after 1 June 2016 if the independent processor's own supply of raw milk in each of the 3 consecutive previous seasons was 30 million litres or more as specified in returns provided to new co-op under [regulation 18(2)](#DLM4872305).
+(3) Despite subclauses (1) and (2), new co-op is not required to supply raw milk to an independent processor (other than Goodman Fielder New Zealand Limited) if,—
+
+- (a) in any 3 consecutive seasons before 1 June 2024, the independent processor’s own supply of raw milk is 30 million litres or more in each of those seasons as specified in returns provided to new co-op under [regulation 18(2)](#DLM4872305); or
+- (b) in any season beginning on or after 1 June 2024, the independent processor’s own supply of raw milk is 30 million litres or more as specified in the returns provided to new co-op under [regulation 18(2)](#DLM4872305).
 
 (4) Subclauses (1) and (2) are subject to [regulation 15(2)](#DLM4872301).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM4872289"></a>
 
@@ -194,12 +192,18 @@ SR 2001/326 [r 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) The maximum quantity of raw milk that new co-op must supply to Goodman Fielder New Zealand Limited (other than new co-op) per season—
 
-- (a) is limited to 250 million litres; and
+- (a) is limited to 350 million litres; and
 - (b) for August, September, November, December, January, February, March, April, or May, is limited to 110% of the amount taken by Goodman Fielder New Zealand Limited in October.
 
 (2) Subclause (1) is subject to [regulation 15(2)](#DLM4872301).
 
 SR 2001/326 [r 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(a): amended, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM4872290"></a>
 
@@ -345,10 +349,18 @@ New co-op must, no later than the first working day in July of the current seaso
 
 #### 17 Return by new co-op relating to actual supply of raw milk to independent processors
 
-New co-op must, no later than the first working day in July of the current season, provide a return to the chief executive stating the total quantity of raw milk it actually supplied—
+(1) New co-op must, no later than the first working day in July of the current season, provide a return to the chief executive stating the total quantity of raw milk it actually supplied—
 
 - (a) to each independent processor in each month of the previous season; and
 - (b) to all independent processors for the whole of the previous season.
+
+(2) For the purposes of subclause (1)(a) and (b), new co-op must specify in the return the total quantity of raw milk supplied by new co-op under these regulations (including raw milk supplied at an agreed price under [regulation 20(2)](#DLM4872311)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: replaced, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM4872305"></a>
 
@@ -374,7 +386,7 @@ New co-op must, no later than the first working day in July of the current seaso
 
 #### 19 New co-op must offer to supply raw milk to certain independent processors at fixed quarterly price
 
-(1) This regulation applies to an independent processor (other than Goodman Fielder New Zealand Limited) that requires new co-op to supply it with raw milk in a current season and that—
+(1) This regulation applies to an independent processor  that requires new co-op to supply it with raw milk in a current season and that—
 
 - (a) did not source any raw milk in the previous season from its own supply; or
 - (b) sourced a quantity of raw milk in the previous season from its own supply that was less than 30 million litres (as specified in a return provided to new co-op under [regulation 18(2)](#DLM4872305)).
@@ -386,11 +398,21 @@ New co-op must, no later than the first working day in July of the current seaso
 - (a) the independent processor must notify new co-op, no later than the 5th working day in June of the current season, that the independent processor accepts the offer; and
 - (b) new co-op must supply the raw milk required by the independent processor for the whole of the current season at the fixed quarterly price.
 
-(4) In subclause (2), **most recent forecast of the farm gate milk price** means the forecast published under [regulation 24(1)(c)](#DLM4872319) plus—
+(4) In subclause (2), **most recent forecast of the farm gate milk price**, in relation to an independent processor other than Goodman Fielder New Zealand Limited, means the forecast published under [regulation 24(1)(c)](#DLM4872319) plus—
 
 - (a) the reasonable cost of transporting the raw milk to the independent processor; and
 - (b) for winter milk, the forecast additional cost of winter milk published under [regulation 24(1)(e)](#DLM4872319); and
 - (c) for organic milk, the forecast additional cost of organic milk published under [regulation 24(1)(f)](#DLM4872319).
+
+(5) In subclause (2), **most recent forecast of the farm gate milk price**, in relation to Goodman Fielder New Zealand Limited, means the most recent forecast of the farm gate milk price as defined in subclause (4) plus 10 cents per kilogram of milk solids.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 19(4): amended, on 1 June 2021, by [regulation 4(1)](../2021/109-dairy-industry-restructuring-raw-milk-amendment-regulations-2021.md#LMS491199) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2021 (LI 2021/109).
+- Regulation 19(5): inserted, on 1 June 2021, by [regulation 4(2)](../2021/109-dairy-industry-restructuring-raw-milk-amendment-regulations-2021.md#LMS491199) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2021 (LI 2021/109).
+
+</details>
 
 <a id="DLM4872311"></a>
 
@@ -407,13 +429,22 @@ New co-op must, no later than the first working day in July of the current seaso
 
 (3) However, if new co-op and the independent processor cannot agree a price under subclause (2), the independent processor may require new co-op to supply the raw milk at the default milk price.
 
-(4) In subclause (3), **default milk price** means the farm gate milk price for that season plus—
+(4) In subclause (3), **default milk price**, in relation to an independent processor other than Goodman Fielder New Zealand Limited, means the farm gate milk price for that season plus—
 
 - (a) the reasonable cost of transporting the raw milk to the independent processor; and
 - (b) for winter milk, the additional cost of winter milk in the Island in which the milk is supplied; and
 - (c) for organic milk, the reasonable additional costs to new co-op of procuring and supplying the organic milk.
 
+(5) In subclause (3), **default milk price**, in relation to Goodman Fielder New Zealand Limited, means the default milk price as defined in subclause (4) plus 10 cents per kilogram of milk solids.
+
 SR 2001/326 [r 8(1)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(4): amended, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 20(5): inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Other terms of supply
 
@@ -459,7 +490,15 @@ SR 2001/326 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Part 1A: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+- Part 1A: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017 (LI 2017/73).
+
+</details>
+
+### Returns of milk solids collected from dairy farmers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -473,7 +512,7 @@ SR 2001/326 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23A: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+- Regulation 23A: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017 (LI 2017/73).
 
 </details>
 
@@ -486,10 +525,7 @@ SR 2001/326 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the total amount (in kilograms) of milk solids that the processor collected from dairy farmers during the season; and
 - (b) the part of that total amount (if any) that the processor collected from dairy farmers under the 20% rule.
 
-(2) The information must be provided separately for—
-
-- (a) milk solids collected in the North Island of New Zealand; and
-- (b) milk solids collected in the South Island of New Zealand.
+(2) *\[Revoked\]*
 
 (3) In this regulation,—
 
@@ -502,7 +538,8 @@ SR 2001/326 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23B: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+- Regulation 23B: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017 (LI 2017/73).
+- Regulation 23B(2): revoked, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -516,7 +553,91 @@ SR 2001/326 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23C: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+- Regulation 23C: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017 (LI 2017/73).
+
+</details>
+
+### Returns of raw milk bought or sold by independent processors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS500143"></a>
+
+#### 23D Independent processors must provide return
+
+(1) Each independent processor must, in accordance with this Part, provide a return of raw milk bought from, or sold to, another independent processor in each season.
+
+(2) The return must be provided to the chief executive within 30 days after the end of the season.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23D: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS500151"></a>
+
+#### 23E Required information
+
+(1) The return of an independent processor for a season must specify—
+
+- (a) the total amount (in kilograms) of milk solids that the processor bought from, or sold to, another independent processor during the season; and
+- (b) the part of that total amount (if any) that the processor bought or sold under the 20% rule.
+
+(2) In this regulation,—
+
+**20% rule** means the entitlement to supply to independent processors up to 20% of weekly production under [section 108](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109502) of the Act
+
+**processor**—
+
+- (a) means an independent processor that is required to provide a return; but
+- (b) does not include an independent processor for a season if [regulation 23F](#LMS500155) applies in respect of that season.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23E: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS500155"></a>
+
+#### 23F Independent processor that collects less than 2,000 kilograms of milk solids
+
+(1) If the total amount of milk solids that an independent processor collects from dairy farmers and any other source is less than 2,000 kilograms during a season, the return for that season must indicate that fact.
+
+(2) [Regulation 23E](#LMS500151) does not apply to that return.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23F: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+### Certifiers for organic milk
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS500162"></a>
+
+#### 23G Certifiers
+
+Raw milk may be certified as organic milk by—
+
+- (a) Biogro NZ Limited:
+- (b) the Bio Dynamic Farming & Gardening Association in New Zealand Incorporated:
+- (c) AsureQuality Limited.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23G: inserted, on 1 June 2021, by [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -627,7 +748,7 @@ The maximum quantity of raw milk specified in [regulation 5(1)](#DLM4872286) of 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: inserted, on 31 May 2017, by [regulation 6](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210320) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+- Schedule 1 Part 2: inserted, on 31 May 2017, by [regulation 6](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210320) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017 (LI 2017/73).
 
 </details>
 
@@ -712,6 +833,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2021](../2021/109-dairy-industry-restructuring-raw-milk-amendment-regulations-2021.md#LMS491191) (LI 2021/109)
+
+Dairy Industry Restructuring Amendment Act 2020 (2020 No 46): [section 41(2)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563)
 
 [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210324) (LI 2017/73)
 
