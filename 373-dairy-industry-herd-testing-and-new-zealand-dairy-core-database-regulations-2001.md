@@ -10,9 +10,9 @@ gazetted: "2002-12-06"
 
 # Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2015-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2015
+**Version as at:** 1 June 2021
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 62 to 65](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109136) and [69](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109143) of the Dairy Industry Restructuring Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Agriculture, makes the following regulations.
+Pursuant to [sections 62 to 65](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109136) and [69](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109143) of the [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Agriculture, makes the following regulations.
 
 **Regulations**
 
@@ -50,6 +50,8 @@ These regulations come into force on the 28th day after the date of their notifi
 
 (1) In these regulations, unless the context otherwise requires,—
 
+**Access Panel** means the New Zealand Dairy Core Database Access Panel established by [regulation 13](#DLM97133)
+
 **Act** means the [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750)
 
 **certification body** means a person or body approved by the chief executive under [Schedule 1](#DLM97160)
@@ -60,11 +62,7 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **LIC** means Livestock Improvement Corporation Limited
 
-**manager of the core database** means the dairy industry entity nominated by the Crown under [section 65A(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM1125412) of the Act to manage the core database
-
 **Ministry** means the department of State that is, with the authority of the Prime Minister, responsible for the administration of these regulations
-
-**Panel** means the New Zealand Dairy Core Database Access Panel established by [regulation 13](#DLM97133)
 
 **publish** means to publish in the *Gazette* and on the manager of the core database’s website in an electronic form that is publicly accessible
 
@@ -76,17 +74,21 @@ These regulations come into force on the 28th day after the date of their notifi
 - (b) chief executive:
 - (c) core database:
 - (d) herd testing:
+- (e) manager of the core database.
 - (e) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **Access Panel**: inserted, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 3(1) **approved standard**: revoked, on 26 July 2002, by [regulation 3(1)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 - Regulation 3(1) **dairy herd testing standard**: substituted, on 21 June 2007, by [regulation 4](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436358) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007 (SR 2007/118).
 - Regulation 3(1) **LIC**: amended, on 2 October 2014, by [regulation 4(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
-- Regulation 3(1) **manager of the core database**: inserted, on 2 October 2014, by [regulation 4(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 3(1) **manager of the core database**: revoked, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 3(1) **Panel**: revoked, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 3(1) **publish**: amended, on 2 October 2014, by [regulation 4(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 3(1) **standard**: revoked, on 26 July 2002, by [regulation 3(1)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 - Regulation 3(2): substituted, on 26 July 2002, by [regulation 3(3)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Regulation 3(2)(e): inserted, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 3(2)(e): revoked, on 2 October 2014, by [regulation 4(4)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
@@ -267,17 +269,20 @@ Certified herd testers must comply with the dairy herd testing standard.
 This Part—
 
 - (a) prohibits LIC and the manager of the core database from entering into exclusive arrangements for access to data in the core database:
-- (b) provides for the establishment of a Panel to—
+- (b) provides for the establishment of an Access Panel to—
   - (i) decide applications for access to data in the core database; and
   - (ii) determine other circumstances in which the manager of the core database must make data in the core database available:
-- (c) sets out the criteria on which the Panel must or may grant an application for access or may make a determination regarding access:
-- (d) allows the Panel to set terms and conditions on which data in the core database must be made available:
+- (c) sets out the criteria on which the Access Panel must or may grant an application for access or may make a determination regarding access:
+- (d) allows the Access Panel to set terms and conditions on which data in the core database must be made available:
 - (e) places other restrictions on LIC and the manager of the core database in relation to the core database.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11(a): amended, on 2 October 2014, by [regulation 13(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249622) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 11(b): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 11(b)(ii): amended, on 2 October 2014, by [regulation 13(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249622) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 11(c): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 11(d): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 11(e): amended, on 2 October 2014, by [regulation 13(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249622) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
@@ -296,29 +301,39 @@ Neither LIC nor the manager of the core database may enter into exclusive arrang
 
 </details>
 
-### Panel
-
-<a id="DLM97133"></a>
-
-#### 13 Establishment of Panel
-
-(1) This regulation establishes a Panel to be called the New Zealand Dairy Core Database Access Panel.
-
-(2) The Panel is a body corporate with perpetual succession.
-
-(3) The Panel is not a Crown entity for the purposes of [section 7](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+### Access Panel
 
 <details><summary>Amendment history</summary>
 
+- Heading: replaced, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="DLM97133"></a>
+
+#### 13 Establishment of Access Panel
+
+(1) This regulation establishes an Access Panel to be called the New Zealand Dairy Core Database Access Panel.
+
+(2) The Access Panel is a body corporate with perpetual succession.
+
+(3) The Access Panel is not a Crown entity for the purposes of [section 7](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 13(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 13(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 13(3): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 13(3): amended, on 25 January 2005, by [section 37(1)](../../../act/public/2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
 <a id="DLM97135"></a>
 
-#### 14 Functions of Panel
+#### 14 Functions of Access Panel
 
-The functions of the Panel are to—
+The functions of the Access Panel are to—
 
 - (a) decide applications for access to data in the core database; and
 - (b) determine other circumstances in which the manager of the core database must make data in the core database available (including, for example, at the request of persons who have supplied the information from which that data results); and
@@ -326,6 +341,8 @@ The functions of the Panel are to—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 14: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 14(b): amended, on 2 October 2014, by [regulation 15](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249624) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
@@ -334,19 +351,27 @@ The functions of the Panel are to—
 
 #### 15 Powers
 
-For the purpose of carrying out its functions, the Panel has and may exercise full rights, powers, and privileges.
+For the purpose of carrying out its functions, the Access Panel has and may exercise full rights, powers, and privileges.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97137"></a>
 
-#### 16 Membership of Panel
+#### 16 Membership of Access Panel
 
-The Panel comprises 3 members appointed by the Minister for Primary Industries, of whom—
+The Access Panel comprises 3 members appointed by the Minister for Primary Industries, of whom—
 
 - (a) 2 members must be recommended by DairyNZ Incorporated; and
 - (b) 1 member must have, in the Minister’s opinion, expertise in competition policy.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 16: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 16: amended, on 2 October 2014, by [regulation 16(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 16(a): amended, on 2 October 2014, by [regulation 16(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
@@ -358,63 +383,87 @@ The Panel comprises 3 members appointed by the Minister for Primary Industries, 
 
 An application for access to information in the core database must be—
 
-- (a) made in the manner required by the Panel; and
+- (a) made in the manner required by the Access Panel; and
 - (b) accompanied by a fee of $200 (which is inclusive of goods and services tax).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97140"></a>
 
 #### 18 Criteria for granting access
 
-(1) The Panel must grant an application for access to data in the core database only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry.
+(1) The Access Panel must grant an application for access to data in the core database only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry.
 
-(2) If the Panel is not satisfied that granting an application for access to data in the core database is likely to be beneficial to the New Zealand dairy industry, the Panel may grant an application for access to data in the core database only if the Panel is satisfied that to do so would not be harmful to the New Zealand dairy industry.
-
-<a id="DLM97141"></a>
-
-#### 19 Panel may set terms and conditions of access
-
-(1) The Panel may set terms and conditions (excluding the manager of the core database’s charges) on which data in the core database must be made available, including the form in which it must be made available and the time limits within which it must be made available.
-
-(2) LIC or the manager of the core database may require an applicant for access to the data in the core database to execute an agreement with LIC or the manager (as the case may be) before access is granted.
-
-(3) An agreement required by LIC or the manager of the core database under subclause (2) must contain the terms and conditions set by the Panel under subclause (1).
+(2) If the Access Panel is not satisfied that granting an application for access to data in the core database is likely to be beneficial to the New Zealand dairy industry, the Access Panel may grant an application for access to data in the core database only if the Access Panel is satisfied that to do so would not be harmful to the New Zealand dairy industry.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 18(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="DLM97141"></a>
+
+#### 19 Access Panel may set terms and conditions of access
+
+(1) The Access Panel may set terms and conditions (excluding the manager of the core database’s charges) on which data in the core database must be made available, including the form in which it must be made available and the time limits within which it must be made available.
+
+(2) LIC or the manager of the core database may require an applicant for access to the data in the core database to execute an agreement with LIC or the manager (as the case may be) before access is granted.
+
+(3) An agreement required by LIC or the manager of the core database under subclause (2) must contain the terms and conditions set by the Access Panel under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 19(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 19(1): amended, on 2 October 2014, by [regulation 17(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249626) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 19(2): replaced, on 2 October 2014, by [regulation 17(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249626) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 19(3): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 19(3): amended, on 2 October 2014, by [regulation 17(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249626) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
 
 <a id="DLM97142"></a>
 
-#### 20 Determination by Panel concerning access
+#### 20 Determination by Access Panel concerning access
 
-(1) The Panel may, either on its own initiative or at the request of a person, determine circumstances in which the manager of the core database must make data in the core database available.
+(1) The Access Panel may, either on its own initiative or at the request of a person, determine circumstances in which the manager of the core database must make data in the core database available.
 
-(2) The Panel may make a determination under subclause (1) only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry.
+(2) The Access Panel may make a determination under subclause (1) only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 20(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 20(1): amended, on 2 October 2014, by [regulation 18](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249627) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 20(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
 <a id="DLM97143"></a>
 
-#### 21 Further provisions relating to Panel
+#### 21 Further provisions relating to Access Panel
 
-(1) [Schedules 4](#DLM97181) and [5](#DLM97619) apply to the Panel.
+(1) [Schedules 4](#DLM97181) and [5](#DLM97619) apply to the Access Panel.
 
-(2) The Panel must provide—
+(2) The Access Panel must provide—
 
-- (a) LIC with a written copy of the Panel’s decisions and determinations concerning access to the database, so far as they apply to LIC:
-- (b) the manager of the core database with a written copy of the Panel’s decisions and determinations concerning access to the database, so far as they apply to the manager.
+- (a) LIC with a written copy of the Access Panel’s decisions and determinations concerning access to the database, so far as they apply to LIC:
+- (b) the manager of the core database with a written copy of the Access Panel’s decisions and determinations concerning access to the database, so far as they apply to the manager.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 21(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 21(2): replaced, on 2 October 2014, by [regulation 19](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249628) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 21(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 21(2)(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 21(2)(b): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -446,13 +495,15 @@ An application for access to information in the core database must be—
 
 <a id="DLM97146"></a>
 
-#### 23 LIC and manager of core database must comply with Panel decisions
+#### 23 LIC and manager of core database must comply with Access Panel decisions
 
-LIC and the manager of the core database must comply with every decision of the Panel in relation to the supply of data in the core database (subject to payment of any charge for access).
+LIC and the manager of the core database must comply with every decision of the Access Panel in relation to the supply of data in the core database (subject to payment of any charge for access).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23: replaced, on 2 October 2014, by [regulation 20](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 23 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 23: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -462,7 +513,7 @@ LIC and the manager of the core database must comply with every decision of the 
 
 (1) Neither LIC nor the manager of the core database may make data in the core database available except—
 
-- (a) in accordance with a decision or determination of the Panel; or
+- (a) in accordance with a decision or determination of the Access Panel; or
 - (b) to the owner or person in charge of the dairy herd to which the data relates; or
 - (c) to a person authorised to receive the data by the owner or person in charge of the dairy herd to which the data relates.
 
@@ -473,6 +524,7 @@ LIC and the manager of the core database must comply with every decision of the 
 <details><summary>Amendment history</summary>
 
 - Regulation 24: replaced, on 2 October 2014, by [regulation 20](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 24(1)(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -482,7 +534,7 @@ LIC and the manager of the core database must comply with every decision of the 
 
 (1) LIC and the manager of the core database must keep confidential, and must not disclose to any other person,—
 
-- (a) any information contained in an application to the Panel in relation to the supply of data in the core database:
+- (a) any information contained in an application to the Access Panel in relation to the supply of data in the core database:
 - (b) the fact that an application has been made:
 - (c) the fact that any data in the core database has been made available as a result of an application.
 
@@ -496,6 +548,7 @@ LIC and the manager of the core database must comply with every decision of the 
 <details><summary>Amendment history</summary>
 
 - Regulation 25(1): amended, on 2 October 2014, by [regulation 21(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 25(1)(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 25(2): replaced, on 4 June 2015, by [regulation 4](../2015/80-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6456308) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2015 (LI 2015/80).
 - Regulation 25(3): amended, on 2 October 2014, by [regulation 21(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
@@ -511,7 +564,7 @@ LIC and the manager of the core database must comply with every decision of the 
 
 (1) The manager of the core database must publish the manager’s—
 
-- (a) procedures for complying with decisions of the Panel, including maximum time periods for the provision of data; and
+- (a) procedures for complying with decisions of the Access Panel, including maximum time periods for the provision of data; and
 - (b) procedures for complying with [regulation 25](#DLM97148); and
 - (c) pricing methodology or methodologies used to set charges for access to data in the core database (including charges that the manager makes to businesses it owns for access to that data), and the prices resulting from applying those methodologies.
 
@@ -527,6 +580,7 @@ LIC and the manager of the core database must comply with every decision of the 
 <details><summary>Amendment history</summary>
 
 - Regulation 26: replaced, on 2 October 2014, by [regulation 22](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249636) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 26(1)(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -534,22 +588,26 @@ LIC and the manager of the core database must comply with every decision of the 
 
 #### 27 Audit of LIC and manager of core database for compliance with Part 2 and this Part
 
-(1) The Panel must appoint an auditor to audit LIC’s and the manager of the core database’s compliance with [Part 2](#DLM97127) and this Part no later than 31 May in each year, and may reappoint that auditor.
+(1) The Access Panel must appoint an auditor to audit LIC’s and the manager of the core database’s compliance with [Part 2](#DLM97127) and this Part no later than 31 May in each year, and may reappoint that auditor.
 
-(2) The Panel must set the terms and conditions of the auditor’s appointment.
+(2) The Access Panel must set the terms and conditions of the auditor’s appointment.
 
-(3) The entity that is audited (and not the Panel) must pay all of the auditor’s costs.
+(3) The entity that is audited (and not the Access Panel) must pay all of the auditor’s costs.
 
 (4) The auditor must audit LIC’s and the manager of the core database’s compliance with [Part 2](#DLM97127) and this Part as soon as practicable after 31 May in each year.
 
-(5) The auditor must provide its report to the chief executive and the Panel.
+(5) The auditor must provide its report to the chief executive and the Access Panel.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27 heading: amended, on 2 October 2014, by [regulation 23(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 27(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 27(1): amended, on 2 October 2014, by [regulation 23(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 27(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Regulation 27(3): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Regulation 27(3): amended, on 2 October 2014, by [regulation 23(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 27(4): amended, on 2 October 2014, by [regulation 23(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 27(5): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -660,7 +718,7 @@ LIC and the manager of the core database must comply with every decision of the 
 
 - (a) [regulation 12](#DLM97131) (no exclusive access arrangements):
 - (b) [regulation 22](#DLM97145) (manager must retain data):
-- (c) [regulation 23](#DLM97146) (LIC and manager of core database must comply with Panel decisions):
+- (c) [regulation 23](#DLM97146) (LIC and manager of core database must comply with Access Panel decisions):
 - (d) [regulation 24](#DLM97147) (restrictions on LIC and manager of core database making data available):
 - (e) [regulation 25(1)](#DLM97148) (confidentiality).
 
@@ -668,6 +726,7 @@ LIC and the manager of the core database must comply with every decision of the 
 
 - Regulation 32(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 32(2): replaced, on 2 October 2014, by [regulation 28](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249643) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 32(2)(c): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -695,7 +754,7 @@ Despite [regulation 2](../2014/295-dairy-industry-herd-testing-and-new-zealand-d
 
 #### 2 Transitional provision to apply until core database transferred from LIC to manager of core database
 
-If this clause applies, these regulations continue to apply in relation to the core database until the transfer occurs as if [regulations 4(1) and (2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608), [6 to 28](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249616), and [30 to 32](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249645) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 had not come into force.
+If this clause applies, these regulations continue to apply in relation to the core database until the transfer occurs as if [regulations 4(1) and (2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608), [6 to 28](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249615), and [30 to 32](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249645) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 had not come into force.
 
 <a id="DLM6280849"></a>
 
@@ -713,13 +772,17 @@ If this clause applies, these regulations continue to apply in relation to the c
 
 <a id="DLM6280851"></a>
 
-#### 4 Transitional provisions relating to applications and decisions
+#### 4 Transitional provision relating to decisions of Dairy Herd Improvement Tribunal
 
-(1) Every application to the Dairy Herd Improvement Tribunal for access to data in the core database made before the commencement of these regulations that has not been determined may be determined by the Panel.
+(1) This clause applies to decisions of the Dairy Herd Improvement Tribunal that were in effect immediately before the commencement of [Part 2](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243615) of Schedule 2 of the Dairy Industry Restructuring Amendment Act 2020.
 
-(2) Every decision by the Tribunal granting access to data in the core database made before the commencement of these regulations that was in force at that date remains in effect as if these regulations had not been made.
+(2) The decisions remain in effect until this clause is revoked.
 
-(3) Every application to the New Zealand Dairy Board for a licence under [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) of the Herd Testing Regulations 1958 that remains unresolved is cancelled.
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: replaced, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Transitional provision relating to *Gazette* notice
 
@@ -822,7 +885,7 @@ A certification under this schedule expires 3 years after the date on which it i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7: amended, on 21 June 2007, by [regulation 5](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436358) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007 (SR 2007/118).
+- Schedule 1 clause 7: amended, on 21 June 2007, by [regulation 5](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436361) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007 (SR 2007/118).
 
 </details>
 
@@ -992,9 +1055,15 @@ r [9(2)(b)](#DLM97123)
 
 <a id="DLM97181"></a>
 
-## Schedule 4 Membership of Panel
+## Schedule 4 Membership of Access Panel
 
 [r 21(1)](#DLM97143)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Member’s appointments
 
@@ -1030,7 +1099,13 @@ Every member takes office from the date stated in the notice of appointment.
 
 #### 4 Resignation
 
-A member of the Panel may, at any time, resign from office by written notice given to the Minister.
+A member of the Access Panel may, at any time, resign from office by written notice given to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97189"></a>
 
@@ -1040,7 +1115,13 @@ A member of the Panel may, at any time, resign from office by written notice giv
 
 (2) A member is not entitled to compensation, on any basis, for removal from office under subclause (1).
 
-### Vacancies in Panel’s membership
+### Vacancies in Access Panel’s membership
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97191"></a>
 
@@ -1054,7 +1135,13 @@ A member of the Panel may, at any time, resign from office by written notice giv
 
 #### 7 Effect of vacancy in membership
 
-The functions, duties, and powers of the Panel are not affected by any vacancy in the Panel’s membership.
+The functions, duties, and powers of the Access Panel are not affected by any vacancy in the Access Panel’s membership.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Chairperson and deputy chairperson
 
@@ -1114,13 +1201,15 @@ The members are to be paid the remuneration by way of fees, allowances, or expen
 
 <a id="DLM97603"></a>
 
-#### 14 Protections for members from liabilities of Panel
+#### 14 Protections for members from liabilities of Access Panel
 
-A member is not liable for any liability of the Panel by reason only of being a member.
+A member is not liable for any liability of the Access Panel by reason only of being a member.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 14: added, on 26 July 2002, by [regulation 14](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136640) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Schedule 4 clause 14 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 4 clause 14: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1128,13 +1217,15 @@ A member is not liable for any liability of the Panel by reason only of being a 
 
 #### 15 Immunity of members from civil liability to third parties
 
-(1) A member is not liable to any person (other than the Panel) for any act or omission by him or her in the performance or intended performance of the Panel’s functions, unless it was done or omitted to be done in bad faith.
+(1) A member is not liable to any person (other than the Access Panel) for any act or omission by him or her in the performance or intended performance of the Access Panel’s functions, unless it was done or omitted to be done in bad faith.
 
-(2) The Panel is liable for any act or omission for which, but for this section, a member would have been liable to a person.
+(2) The Access Panel is liable for any act or omission for which, but for this section, a member would have been liable to a person.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 15: added, on 26 July 2002, by [regulation 14](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136640) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Schedule 4 clause 15(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 4 clause 15(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1142,14 +1233,16 @@ A member is not liable for any liability of the Panel by reason only of being a 
 
 #### 16 Indemnity for members for costs from civil and criminal proceedings
 
-The Panel may indemnify a member for costs incurred by him or her in a proceeding—
+The Access Panel may indemnify a member for costs incurred by him or her in a proceeding—
 
-- (a) that relates to acts or omissions by him or her in good faith in the performance or intended performance of the Panel’s functions; and
+- (a) that relates to acts or omissions by him or her in good faith in the performance or intended performance of the Access Panel’s functions; and
 - (b) in which judgment is given in his or her favour, in which he or she is acquitted, or that is discontinued.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 16: added, on 26 July 2002, by [regulation 14](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136640) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Schedule 4 clause 16: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 4 clause 16(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1157,9 +1250,9 @@ The Panel may indemnify a member for costs incurred by him or her in a proceedin
 
 #### 17 Insurance for members
 
-(1) The Panel may effect insurance for a member in relation to—
+(1) The Access Panel may effect insurance for a member in relation to—
 
-- (a) liability for any act or omission in the performance or intended performance of the Panel’s functions; and
+- (a) liability for any act or omission in the performance or intended performance of the Access Panel’s functions; and
 - (b) costs incurred in any proceeding relating to that liability.
 
 (2) However, the insurance may cover criminal liability or criminal proceedings only if the member is acquitted.
@@ -1167,6 +1260,8 @@ The Panel may indemnify a member for costs incurred by him or her in a proceedin
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 17: added, on 26 July 2002, by [regulation 14](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136640) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Schedule 4 clause 17(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 4 clause 17(1)(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1190,9 +1285,15 @@ In [clauses 14 to 17](#DLM97603),—
 
 <a id="DLM97619"></a>
 
-## Schedule 5 Procedure of Panel
+## Schedule 5 Procedure of Access Panel
 
 [r 21(1)](#DLM97143)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### General
 
@@ -1200,7 +1301,13 @@ In [clauses 14 to 17](#DLM97603),—
 
 #### 1 Procedure generally
 
-Except as otherwise provided in these regulations, the Panel may regulate its own procedure.
+Except as otherwise provided in these regulations, the Access Panel may regulate its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Meetings
 
@@ -1208,49 +1315,88 @@ Except as otherwise provided in these regulations, the Panel may regulate its ow
 
 #### 2 Times and places of meetings
 
-(1) The Panel or the chairperson must appoint the times and places for meetings of the Panel.
+(1) The Access Panel or the chairperson must appoint the times and places for meetings of the Access Panel.
 
-(2) Meetings of the Panel may be conducted by teleconference.
+(2) Meetings of the Access Panel may be conducted by teleconference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 5 clause 2(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97624"></a>
 
 #### 3 Quorum
 
-(1) A quorum for a meeting of the Panel is 2 members.
+(1) A quorum for a meeting of the Access Panel is 2 members.
 
-(2) No business may be transacted at a meeting of the Panel if a quorum is not present.
+(2) No business may be transacted at a meeting of the Access Panel if a quorum is not present.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 5 clause 3(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97625"></a>
 
 #### 4 Who presides at meetings
 
-(1) At all meetings of the Panel, the chairperson presides if he or she is present.
+(1) At all meetings of the Access Panel, the chairperson presides if he or she is present.
 
 (2) If the chairperson is not present, or if there is no chairperson, the deputy chairperson must preside.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97626"></a>
 
 #### 5 Voting at meetings
 
-(1) All questions arising at a meeting of the Panel must be decided by a majority of the votes cast by the members present.
+(1) All questions arising at a meeting of the Access Panel must be decided by a majority of the votes cast by the members present.
 
 (2) The member presiding at the meeting has a deliberative vote and, in the case of an equality of votes, also has a casting vote.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97627"></a>
 
 #### 6 Resolutions
 
-(1) A resolution in writing signed or assented to by letter, telegram, telex, fax message, or electronic message by all members of the Panel is as valid and effectual as if it had been passed at a meeting of the Panel duly called and constituted.
+(1) A resolution in writing signed or assented to by letter, telegram, telex, fax message, or electronic message by all members of the Access Panel is as valid and effectual as if it had been passed at a meeting of the Access Panel duly called and constituted.
 
 (2) The resolution may consist of several documents in the same form, each signed or appearing to have been sent by 1 or more members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM97628"></a>
 
 #### 7 Conflict of interest
 
-(1) If any member of the Panel has any interest in any matter under consideration by the Panel, the member must declare that interest at the first meeting of the Panel at which, or after which, the member first becomes aware of the matter.
+(1) If any member of the Access Panel has any interest in any matter under consideration by the Access Panel, the member must declare that interest at the first meeting of the Access Panel at which, or after which, the member first becomes aware of the matter.
 
-(2) In such a case, the member must take no further part in the discussion or deliberations of the Panel on that matter and must withdraw from the room while the matter is being discussed or decided.
+(2) In such a case, the member must take no further part in the discussion or deliberations of the Access Panel on that matter and must withdraw from the room while the matter is being discussed or decided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7(1): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 5 clause 7(2): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Annual report
 
@@ -1264,14 +1410,16 @@ Except as otherwise provided in these regulations, the Panel may regulate its ow
 
 #### 8 Annual report
 
-The Panel must, no later than 2 months after the end of each of its financial years, provide to the chief executive an audited annual report that includes—
+The Access Panel must, no later than 2 months after the end of each of its financial years, provide to the chief executive an audited annual report that includes—
 
-- (a) a report on the exercise of the Panel’s functions and powers during the financial year; and
+- (a) a report on the exercise of the Access Panel’s functions and powers during the financial year; and
 - (b) a report on the receipt and expenditure of any income during the financial year.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 8: added, on 26 July 2002, by [regulation 15](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136653) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Schedule 5 clause 8: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 5 clause 8(a): amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1281,11 +1429,11 @@ The Panel must, no later than 2 months after the end of each of its financial ye
 
 [r 29(1)](#DLM97156)
 
-I, \[*full name*\], of \[*address*\], being a director (*or* officer) of the manager of the core database, solemnly and sincerely declare that, having made all reasonable enquiry, to the best of my knowledge,—
+I, \[*full name*\], of \[*address*\], being a director (*or* officer) of the manager of the core database (*or* LIC), solemnly and sincerely declare that, having made all reasonable enquiry, to the best of my knowledge,—
 
 - (a) the information attached to this declaration is a true copy of information that—
   - (i) complies with the requirements of the [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](#DLM96274); and
-  - (\*(ii) has been made publicly available by the manager of the core database in accordance with those regulations:
+  - (\*(ii) has been made publicly available by the manager of the core database (*or* LIC) in accordance with those regulations:
 - (\*(b) the information, statement(s), or report(s) \[*specify*\] attached to this declaration is (*or* are) the information, statement(s), or report(s) requested to be supplied by the chief executive of the Ministry for Primary Industries under [section 66(2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109140) of the Dairy Industry Restructuring Act 2001.
 
 |  |
@@ -1302,6 +1450,7 @@ And I make this solemn declaration conscientiously believing the same to be true
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 1 June 2021, by [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Schedule 6: amended, on 2 October 2014, by [regulation 32(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249647) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Schedule 6: amended, on 2 October 2014, by [regulation 32(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249647) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
@@ -1328,6 +1477,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Dairy Industry Restructuring Amendment Act 2020 (2020 No 46): [section 41(1)](../../../act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243563)
 
 [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2015](../2015/80-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6456300) (LI 2015/80)
 
