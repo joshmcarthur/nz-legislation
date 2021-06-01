@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 June 2021
 
 **Assent:** 26 September 2001
 
@@ -80,7 +80,7 @@ The purpose of this Act is to—
 - (b) provide for the transition of the New Zealand Dairy Board to a wholly-owned subsidiary of new co-op and its conversion into a company 12 months after the commencement of this Part; and
 - (c) *\[Repealed\]*
 - (d) remove restrictions on the export of dairy products except for exports to designated markets; and
-- (e) provide that Livestock Improvement Corporation Limited is established as a co-operative company that is owned by purchasers of its goods and services and provide for regulation of the core database; and
+- (e) provide for the regulation of matters relating to the core database, including its management; and
 - (f) promote the efficient operation of dairy markets in New Zealand by regulating the activities of new co-op to ensure New Zealand markets for dairy goods and services are contestable; and
 - (g) provide for transitional arrangements following the removal of restrictions on the export of dairy products; and
 - (h) make provision in relation to certain taxation consequences relating to the amalgamation; and
@@ -90,6 +90,7 @@ The purpose of this Act is to—
 
 - Section 4(a): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 4(c): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 4(e): replaced, on 1 June 2021, by [section 4](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243456) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -99,13 +100,13 @@ The purpose of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**Access Panel** means the Access Panel established by regulations made under [section 63](#DLM109137)
+
 **allocation period** means the quota year or years for which export licences are allocated in accordance with [section 26](#DLM108991)
 
 **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
 **application period** means a period set by new co-op as an application period under [section 75](#DLM109152)
-
-**approved restructuring day**, in relation to LIC, means 1 June 2002 or any earlier date in the restructuring plan that is approved by the Minister
 
 **associated person** has the meaning given by subsection (2)
 
@@ -128,6 +129,11 @@ The purpose of this Act is to—
 
 **competent authority** means the department of State that is for the time being responsible for the administration of the Animal Products Act 1999
 
+**constitution** means,—
+
+- (a) in the case of a company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, the constitution of the company; and
+- (b) in the case of any other entity, the documents or instruments that form the constitution of the entity
+
 **control** has the meaning given by [sections 5 to 7](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **conversion date** means 27 September 2002
@@ -139,10 +145,13 @@ The purpose of this Act is to—
 
 **co-operative share standard** means the share standard referred to in new co-op’s constitution that determines the number of shares that a new entrant or shareholding farmer is required to hold
 
-**core database** means the part of the database operated by LIC that comprises the following information:
+**core database** means the database that comprises—
 
-- (a) information provided to LIC under the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) or under the terms and conditions of any licence issued under those regulations:
-- (b) information provided to LIC under any regulations made under this Act
+- (a) information provided to the manager of the core database under—
+  - (i) the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) or under the terms and conditions of any licence issued under those regulations; or
+  - (ii) any regulations made under [section 62](#DLM109136); and
+- (b) information provided to a previous manager under any of the things referred to in paragraph (a) while it was the manager of the core database; and
+- (c) information provided to a previous manager or an intended manager under regulations made under [section 65C](#LMS501577)
 
 **dairy farmer**, in [subpart 5](#DLM109144) of Part 2,—
 
@@ -167,12 +176,23 @@ The purpose of this Act is to—
 - (a) is eligible to hold an export licence; and
 - (b) collects at least 0.1% of total milk solids collected from farmers in New Zealand based on the most representative data of total milk solids collected in New Zealand in the latest year that data is available prior to an allocation period
 
+**entity** means any of the following:
+
+- (a) a company or other body corporate:
+- (b) a corporation sole:
+- (c) in the case of a trust that has—
+  - (i) only 1 trustee, the trustee acting in their capacity as trustee:
+  - (ii) more than 1 trustee, the trustees acting jointly in their capacity as trustees:
+- (d) an unincorporated body (including a partnership)
+
 **export** means any shipment in any craft for transportation to a point outside New Zealand
 
 **export licence**, in respect of a designated market, means any of the following:
 
 - (a) the initial licences of the Board:
 - (b) a licence allocated under [section 25](#DLM108990), [26](#DLM108991), or [29](#DLM108994)
+
+**farm gate milk price** means the total cost of milk divided by kilograms of milk solids that new co-op pays out to shareholder farmers in a season
 
 **general export licence** means an export licence allocated under [section 26(5)](#DLM108991)
 
@@ -205,6 +225,8 @@ The purpose of this Act is to—
 - (c) removal from the register of companies kept pursuant to [section 360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993; or
 - (d) the appointment of a statutory manager under [Part 3](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144941) of the Corporations (Investigation and Management) Act 1989
 
+**intended manager**, in relation to the core database, means an entity named as the intended manager of the core database by regulations made under [section 65B](#LMS501572)
+
 **interconnected body corporate** has the meaning given by [section 2(7)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986
 
 **interim licence** means, in respect of exports to designated markets in—
@@ -220,11 +242,19 @@ The purpose of this Act is to—
 
 **June price** means the price of a co-operative share determined as at 1 June by new co-op’s board under its constitution
 
+**kilograms of milk solids** means the number of kilograms of milk solids supplied to new co-op in a season by shareholding farmers
+
 **LIC** means Livestock Improvement Corporation Limited
 
 **LIC board** means the board of directors of LIC
 
 **licensed market** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**manager of the core database** means—
+
+- (a) DairyNZ Limited; or
+- (b) an entity appointed by regulations made under [section 65A](#DLM1125412), if regulations have been made under that section; or
+- (c) the Crown, if the management of the core database has reverted to the Crown under [section 68](#DLM109142) (and no entity has been appointed by regulations made under [section 65A](#DLM1125412))
 
 **marae** includes the area of land on which all buildings such as wharenui (meeting houses), wharekai (dining rooms), ablution blocks, and any other associated buildings are situated
 
@@ -248,11 +278,13 @@ The purpose of this Act is to—
 
 **new entrant** means a dairy farmer who is not a shareholding farmer who applies to become a shareholding farmer under [section 73](#DLM109150)
 
-**panel** means the panel established under regulations made under [section 63](#DLM109137)
+**organic milk** means raw milk certified as organic milk by a certifying entity or person prescribed by regulations made under [section 115](#DLM109519)
 
 **panel** means the Milk Price Panel established under [section 150D](#DLM4640155)
 
 **person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under [Part 5](../1999/93-animal-products-act-1999.md#DLM34802) of the Animal Products Act 1999
+
+**previous manager**, in relation to the core database, means an entity (or the Crown) replaced as manager of the core database by regulations made under [section 65A](#DLM1125412)
 
 **price range**, in relation to an application under [section 73](#DLM109150) or a notice of withdrawal under [section 97](#DLM109182), means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
 
@@ -264,16 +296,21 @@ The purpose of this Act is to—
 
 **published price** means the price of a co-operative share set under [section 77(1)](#DLM109154) or amended under section 77(2) as published by new co-op
 
-**qualifying company** has the meaning given by section 2A of the Dairy Board Act 1961
-
-**qualifying products or services** means Premier Sires, all nominated semen options, Sire Proving Scheme, contract mating scheme, AB Technician Services, MINDA, MINDA Herd Testing, GeneMark, identification tags, and FarmWise products and services, provided by LIC
-
 **quota year** means, for designated markets in—
 
 - (a) the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
 - (b) Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
 **quoted** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**raw milk**—
+
+- (a) means untreated milk from a cow; and
+- (b) includes untreated organic milk; and
+- (c) includes any other milk of a kind that is not excluded by paragraph (d) and is prescribed by regulations made under [section 115](#DLM109519); but
+- (d) does not include—
+  - (i) milk or a component of milk from a cow if the milk or component is produced under special conditions by, for example, the use of specialised herd selection, specialised farming practice, specialised feeding practice, or new technology; or
+  - (ii) colostrum
 
 **relative**, in relation to any person, means—
 
@@ -301,9 +338,25 @@ The purpose of this Act is to—
 
 **tariff quota** includes trade restrictions with similar effect to a tariff quota
 
+**total cost of milk** means the total calculated by—
+
+- (a) getting a sum by adding together all payments to which all the following apply:
+  - (i) the payment is made by new co-op or any body that is an interconnected body corporate of new co-op; and
+  - (ii) the payment is made to a shareholding farmer; and
+  - (iii) the payment is for the raw milk that the farmer supplies to new co-op or any body that is an interconnected body corporate of new co-op in a season; and
+- (b) deducting from the sum—
+  - (i) the total organic milk premium for the season; and
+  - (ii) the total winter milk premium for the season
+
+**total organic milk premium** means the total premium paid to shareholding farmers for the supply of organic milk to new co-op and any body that is an interconnected body corporate of new co-op in a season
+
+**total winter milk premium** means the total premium paid to shareholding farmers for the supply of winter milk to new co-op and any body that is an interconnected body corporate of new co-op in a season
+
 **trade** has the same meaning as in [section 241(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091310) of the Financial Markets Conduct Act 2013, and for the avoidance of doubt includes exchange
 
 **transacting shareholder** has the meaning given by [section 4](../1996/24-co-operative-companies-act-1996.md#DLM376828) of the Co-operative Companies Act 1996
+
+**winter milk** means raw milk supplied in June or July, and in any other period prescribed by regulations made under [section 115](#DLM109519)
 
 **year** means a calendar year ending on 31 December.
 
@@ -316,24 +369,33 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **Access Panel**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **allocation period**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **approved restructuring day**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **base milk price**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **chief executive**: substituted, on 15 December 2007, by [section 4(2)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **commodity**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **competent authority**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **constitution**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **conversion date**: replaced, on 27 July 2012, by [section 4(2)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **core database**: replaced, on 1 June 2021, by [section 5(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **designated market**: substituted, on 15 December 2007, by [section 4(3)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **eligible participant**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **entity**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **exiting company**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **export licence** paragraph (b): substituted, on 15 December 2007, by [section 4(4)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **farm gate milk price**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **general export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **holder**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **independent**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **initial licence**: amended, on 15 December 2007, by [section 4(5)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **intended manager**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **interim licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **interim period**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **kilograms of milk solids**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **licensed market**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **listed**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) **manager of the core database**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **marae**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **market maker in co-operative shares**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **milk price manual**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -341,20 +403,56 @@ The purpose of this Act is to—
 - Section 5(1) **Ministry**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **new co-op fund**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **new co-op fund securities**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **organic milk**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **panel** first definition: repealed, on 1 June 2021, by [section 5(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **panel** second definition: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **peak note price**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **peak note standard**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **peak notes**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **person eligible to hold an export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **previous manager**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **publicly available**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **qualifying company**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **qualifying products or services**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **quota year**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **quoted**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) **raw milk**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **registered market**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **relative**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **relevant interest**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **specified subpart 5 provisions**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **total cost of milk**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **total organic milk premium**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **total winter milk premium**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **trade**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1) **quota year**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **winter milk**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(2)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="LMS501494"></a>
+
+#### 5A Status of examples
+
+(1) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 June 2021, by [section 6](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243494) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS501496"></a>
+
+#### 5B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM110118) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 1 June 2021, by [section 6](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243494) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1361,25 +1459,66 @@ The Crown is not liable to any person for—
 
 <a id="DLM109111"></a>
 
-### Subpart 4 Livestock Improvement Corporation Limited and core database
+### Subpart 4 Management of core database
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: replaced, on 1 June 2021, by [section 7](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243496) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109112"></a>
 
 #### 43 Overview
 
-(1) [Sections 44 to 61](#DLM109114) describe the procedure by which LIC will be restructured into a co-operative company owned by purchasers of LIC products and services.
+(1) [Section 43A](#LMS501504) states that the constitution of the manager of the core database must be read as requiring the manager to retain the core database.
 
-(2) [Sections 62 to 65A](#DLM109136) contain regulation-making powers relating to herd testing, the provision of information to the core database, access to the core database, disclosure of information by LIC, and regulations relating to a dairy industry entity other than LIC.
+(2) [Sections 48 to 52](#DLM109118) contain provisions relating to the constitution and corporate form of LIC.
 
-(3) [Sections 66 to 69](#DLM109140) provide for information to be supplied to the chief executive, offences, and deeming herd testing regulations to be made under this Act.
+(2A) [Sections 62 to 65D](#DLM109136) contain regulation-making powers relating to—
+
+- (a) herd testing:
+- (b) the provision of information to the core database:
+- (c) access to the core database:
+- (d) disclosure of information by the manager of the core database:
+- (e) the appointment of the manager of the core database and the naming of an intended manager:
+- (f) the regulation of a previous manager or an intended manager of the core database.
+
+(3) [Sections 66 to 68](#DLM109140) provide for information to be supplied to the chief executive, offences, and deeming herd testing regulations to be made under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 43(2): substituted, on 15 December 2007, by [section 16](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063010) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 43(1): replaced, on 1 June 2021, by [section 8(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243497) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 43(2): replaced, on 1 June 2021, by [section 8(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243497) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 43(2A): inserted, on 1 June 2021, by [section 8(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243497) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 43(3): amended, on 1 June 2021, by [section 8(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243497) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS501504"></a>
+
+#### 43A Manager of core database must retain database
+
+(1) The constitution of the manager of the core database must be read as requiring the manager to retain the core database.
+
+(2) Subsection (1) does not apply if—
+
+- (a) the Minister and the manager of the core database agree in writing that the subsection no longer applies; or
+- (b) the manager of the core database is the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 43A: inserted, on 1 June 2021, by [section 10](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243500) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
 ### Restructuring plan for LIC
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2021, by [section 9](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243498) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109114"></a>
 
@@ -1421,7 +1560,13 @@ The Crown is not liable to any person for—
 
 #### 47 Constitution must provide for retention of core database
 
-The LIC board must ensure that the constitution in the restructuring plan requires LIC to retain the core database.
+<details><summary>Amendment history</summary>
+
+- Section 47: repealed, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109118"></a>
 
@@ -1574,6 +1719,12 @@ The provisions of the constitution of LIC referred to in [sections 47 to 50](#DL
 
 ### Implementation of restructuring plan
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2021, by [section 11](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243501) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
 <a id="DLM109133"></a>
 
 #### 60 Implementation of restructuring plan
@@ -1590,14 +1741,13 @@ The provisions of the constitution of LIC referred to in [sections 47 to 50](#DL
 
 #### 61 Employees
 
-For the avoidance of doubt,—
+<details><summary>Amendment history</summary>
 
-- (a) the restructuring of LIC under this subpart does not affect any employment agreement that is applicable to LIC; and
-- (b) each employee of LIC continues to be an employee of LIC and, for the purposes of every enactment, law, award, determination, contract, and agreement relating to the employment of the employee, his or her employment agreement is unbroken and the period of his or her service with LIC, and every other period of service that is recognised by LIC as his or her continuous service, continues to be recognised; and
-- (c) the terms and conditions of the employment of each employee with LIC are (until varied) identical to the terms and conditions of his or her employment before the restructuring and are capable of variation in the same manner; and
-- (d) an employee is not entitled to receive any payment or other benefit by reason only of the restructuring.
+- Section 61: repealed, on 1 June 2021, by [section 11](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243501) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
-1999 No 97 s 38
+</details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
@@ -1614,9 +1764,16 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (iii) providing for other matters related to certifications, including applications, procedures, auditing of herd testers against herd testing practice standards, and the keeping of registers:
 - (c) requiring LIC to offer a nationwide herd testing service:
 - (d) requiring LIC to charge uniform prices for its herd testing service within regions specified in the regulations:
-- (e) specifying information that must be provided to LIC for entering into the core database, the persons who are required to provide it, the form in which it must be provided, and the time limits for its provision:
-- (f) requiring LIC to retain information specified in the regulations in the manner prescribed in the regulations:
+- (e) specifying information that must be provided to the manager of the core database for entering into the core database, the persons who are required to provide it, the form in which it must be provided, and the time limits for its provision:
+- (f) requiring the manager of the core database to retain information specified in the regulations in the manner prescribed in the regulations:
 - (g) restricting the liability of the Crown for acts or omissions of persons approved to issue certifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(e): amended, on 1 June 2021, by [section 12(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243502) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 62(f): amended, on 1 June 2021, by [section 12(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243502) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109137"></a>
 
@@ -1624,28 +1781,28 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-- (a) prohibiting LIC from entering into exclusive arrangements for access to data in the core database:
-- (b) providing for the establishment of a panel (comprising 2 or more persons) to—
+- (a) prohibiting the manager of the core database from entering into exclusive arrangements for access to data in the core database:
+- (b) providing for the establishment of an Access Panel (comprising 2 or more persons) to—
   - (i) decide applications for access to data in the core database; and
-  - (ii) determine other circumstances in which LIC must make data in the core database available (including, for example, at the request of persons who have supplied the information from which that data results):
-- (c) restricting LIC from making available data in the core database except—
-  - (i) in accordance with a decision or determination of the panel; or
+  - (ii) determine other circumstances in which the manager of the core database must make data in the core database available (including, for example, at the request of persons who have supplied the information from which that data results):
+- (c) restricting the manager of the core database from making available data in the core database except—
+  - (i) in accordance with a decision or determination of the Access Panel; or
   - (ii) to the owner of the dairy herd to which the data relates:
-- (d) requiring the panel to grant an application for access, or to make a determination regarding access, to data in the core database only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry:
-- (e) if the panel is not satisfied that to do so is likely to be beneficial to the New Zealand dairy industry, enabling the panel to grant an application for access, or to make a determination regarding access, to data in the core database only if the panel is satisfied that to do so would not be harmful to the New Zealand dairy industry:
-- (f) providing for matters concerning the panel’s functions, powers, members (including their appointment, removal, duties, and protection from liability), procedures, employees, administration, operation, and reporting requirements:
-- (g) allowing the panel to set terms and conditions (excluding LIC’s charges) on which data in the core database may be made available including the form in which it must be made available and time limits for access:
-- (h) requiring LIC to comply with decisions of the panel (subject to payment of any charge for access set by LIC):
-- (i) prescribing fees that may be charged by the panel for applications for access, or the basis on which fees may be calculated:
-- (j) requiring LIC to pay a levy to the Minister in each financial year.
+- (d) requiring the Access Panel to grant an application for access, or to make a determination regarding access, to data in the core database only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry:
+- (e) if the Access Panel is not satisfied that to do so is likely to be beneficial to the New Zealand dairy industry, enabling the Access Panel to grant an application for access, or to make a determination regarding access, to data in the core database only if the Access Panel is satisfied that to do so would not be harmful to the New Zealand dairy industry:
+- (f) providing for matters concerning the Access Panel’s functions, powers, members (including their appointment, removal, duties, and protection from liability), procedures, employees, administration, operation, and reporting requirements:
+- (g) allowing the Access Panel to set terms and conditions (excluding the manager of the core database’s charges) on which data in the core database may be made available including the form in which it must be made available and time limits for access:
+- (h) requiring the manager of the core database to comply with decisions of the Access Panel (subject to payment of any charge for access set by the manager of the core database):
+- (i) prescribing fees that may be charged by the Access Panel for applications for access, or the basis on which fees may be calculated:
+- (j) requiring the manager of the core database to pay a levy to the Minister in each financial year.
 
 (2) A levy order under subsection (1)(j) must specify the amount of the levy or the way the levy must be calculated.
 
-(3) The Minister must calculate the amount of the levy so as to ensure that the costs of the panel (net of any application fees) are met fully from the levy.
+(3) The Minister must calculate the amount of the levy so as to ensure that the costs of the Access Panel (net of any application fees) are met fully from the levy.
 
-(4) LIC must pay any levy required by regulations made under this section.
+(4) The manager of the core database must pay any levy required by regulations made under this section.
 
-(5) The Minister must consult with LIC before making a recommendation under subsection (1)(j).
+(5) The Minister must consult with the manager of the core database before making a recommendation under subsection (1)(j).
 
 (6) The Minister may—
 
@@ -1654,6 +1811,28 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (7) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
+<details><summary>Amendment history</summary>
+
+- Section 63(1)(a): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(b): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(b)(ii): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(c): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(c)(i): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(d): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(e): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(f): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(g): amended, on 1 June 2021, by [section 13(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(g): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(h): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(h): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(i): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(1)(j): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(3): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(4): amended, on 1 June 2021, by [section 13(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(5): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
 <a id="DLM109138"></a>
 
 #### 64 General regulations relating to herd testing and core database
@@ -1661,41 +1840,142 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) providing for the confidentiality of—
-  - (i) information supplied to LIC for entry in the core database; and
+  - (i) information supplied to the manager of the core database for entry in the core database; and
   - (ii) data in the core database; and
   - (iii) information about applications for access:
-- (b) providing for audits of LIC’s compliance with any regulations made under [section 62](#DLM109136) or [section 63](#DLM109137) or this section and for matters related to the audit, including the auditor’s powers:
+- (b) providing for audits of the manager of the core database’s compliance with any regulations made under [section 62](#DLM109136) or [section 63](#DLM109137) or this section and for matters related to the audit, including the auditor’s powers:
 - (c) prescribing offences for the breach of, or non-compliance with, any of those regulations:
 - (d) prescribing penalties not exceeding $20,000 for any offences prescribed under any of those regulations:
 - (e) providing that a person is liable for damages for any loss or damage caused by that person’s contravention of any of those regulations.
 
+<details><summary>Amendment history</summary>
+
+- Section 64(a)(i): amended, on 1 June 2021, by [section 14(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243504) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 64(b): amended, on 1 June 2021, by [section 14(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243504) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
 <a id="DLM109139"></a>
 
-#### 65 Regulations requiring disclosure of information by LIC
+#### 65 Regulations requiring disclosure of information by manager of core database
 
 The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-- (a) requiring LIC to publish, in the prescribed manner, information about the supply of data in the core database, that may include—
-  - (i) LIC’s pricing methodology and other terms and conditions:
-  - (ii) LIC’s procedures, including for complying with decisions of the panel, and for ensuring confidentiality:
+- (a) requiring the manager of the core database to publish, in the prescribed manner, information about the supply of data in the core database, that may include—
+  - (i) the manager’s pricing methodology and other terms and conditions:
+  - (ii) the manager’s procedures, including for complying with decisions of the Access Panel, and for ensuring confidentiality:
 - (b) prescribing the form of statutory declaration and who must provide it under [section 66(4)](#DLM109140):
 - (c) setting rules about when and for how long information must be disclosed.
 
+<details><summary>Amendment history</summary>
+
+- Section 65 heading: amended, on 1 June 2021, by [section 15(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(a): amended, on 1 June 2021, by [section 15(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(a)(i): amended, on 1 June 2021, by [section 15(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(a)(ii): amended, on 1 June 2021, by [section 15(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(a)(ii): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
 <a id="DLM1125412"></a>
 
-#### 65A Regulations relating to dairy industry entity other than LIC
+#### 65A Regulations appointing manager of core database
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the purposes set out in [sections 62 to 65](#DLM109136) in respect of any dairy industry entity, other than LIC, nominated by the Crown to manage the core database.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations appointing an entity to manage the core database.
 
-(2) Regulations may be made under subsection (1) only—
+(2) The Minister may make the recommendation only if—
 
-- (a) if the core database reverts to the Crown under [section 68(2)](#DLM109142); or
-- (b) if provisions of the constitution of LIC are amended or revoked in accordance with [section 51](#DLM109121); or
-- (c) if LIC makes an application under [section 52(2)](#DLM109122).
+- (a) the core database reverts to the Crown under [section 68](#DLM109142); or
+- (b) the existing manager of the core database asks the Minister in writing to make the recommendation; or
+- (c) the existing manager has changed, or the Minister considers it likely that the existing manager will change, its constitution in a way that the Minister considers may compromise its suitability as manager of the core database; or
+- (d) the Minister considers that the existing manager has failed, or is at risk of failing, to—
+  - (i) comply with this Act or any regulations made under [sections 62 to 65](#DLM109136); or
+  - (ii) manage the core database in a way that the Minister considers satisfactory.
+
+(3) The Minister must,—
+
+- (a) before making a recommendation under subsection (2)(c), consult the existing manager:
+- (b) before making a recommendation under subsection (2)(d)(ii), give the existing manager a reasonable opportunity to manage the database in a way that the Minister considers satisfactory.
+
+(4) An appointment under subsection (1) takes effect on a date specified in the regulations.
+
+(5) The appointment of an existing manager ends when an appointment under subsection (1) takes effect.
+
+(6) A failure to comply with subsection (3) does not affect the validity of regulations made under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 65A: inserted, on 15 December 2007, by [section 17](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063011) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 65A: replaced, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS501572"></a>
+
+#### 65B Regulations naming intended manager of core database
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations naming an entity as the intended manager of the core database.
+
+(2) The Minister may make the recommendation only on the written request of the entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS501577"></a>
+
+#### 65C Regulations for previous manager or intended manager of core database
+
+(1) This section applies if 1 or both of the following apply:
+
+- (a) regulations are made under [section 65A](#DLM1125412) to appoint a new manager of the core database:
+- (b) regulations are made under [section 65B](#LMS501572) naming an intended manager of the core database.
+
+(2) For the purposes of this section, the provisions referred to in subsection (3) apply as if the previous manager or intended manager were the manager of the core database.
+
+(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+- (a) the purposes described in—
+  - (i) [section 62(e) and (f)](#DLM109136):
+  - (ii) [section 63(1)(a), (c), (g), (h), and (j)](#DLM109137):
+  - (iii) [section 64(a)](#DLM109138):
+  - (iv) [section 65](#DLM109139):
+- (b) providing for audits of compliance with regulations made under paragraph (a)(i) to (iii) and for matters related to the audit, including the auditor’s powers:
+- (c) prescribing offences for the breach of, or non-compliance with, regulations made under paragraph (a)(i) to (iii):
+- (d) prescribing penalties not exceeding $20,000 for any of those offences:
+- (e) providing that a person is liable for damages for any loss or damage caused by that person’s contravention of regulations made under paragraph (a)(i) to (iii).
+
+(4) If regulations are made, or to be made, under this section for the purpose described in [section 63(1)(j)](#DLM109137), section 63(2) to (7) applies—
+
+- (a) to the previous manager or intended manager as if it were the manager of the core database; and
+- (b) to the regulations as if they were made, or to be made, under [section 63](#DLM109137).
+
+(5) If regulations are made under this section for a purpose described in [section 65](#DLM109139), [sections 66](#DLM109140) and [67](#DLM109141) apply—
+
+- (a) to the previous manager or intended manager as if it were the manager of the core database; and
+- (b) to the regulations as if they were made under [section 65](#DLM109139).
+
+<details><summary>Amendment history</summary>
+
+- Section 65C: inserted, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS501657"></a>
+
+#### 65D Duration of regulations for previous manager or intended manager of core database
+
+(1) Regulations made under [section 65C](#LMS501577) are revoked on the close of the fifth anniversary of their commencement unless—
+
+- (a) the regulations are revoked earlier; or
+- (b) the Governor-General by Order in Council confirms that the regulations will remain in force.
+
+(2) If an Order in Council is made under subsection (1)(b), the regulations remain in force until they are revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 65D: inserted, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1703,19 +1983,21 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 66 Information to be supplied to chief executive
 
-(1) LIC or any other dairy industry entity nominated by the Crown to manage the core database must send a copy of the information that it is required to make publicly available by regulations under [section 65](#DLM109139) to the chief executive within 20 working days of making it publicly available.
+(1) The manager of the core database must send a copy of the information that it is required to make publicly available by regulations under [section 65](#DLM109139) to the chief executive within 20 working days of making it publicly available.
 
-(2) The chief executive may request (in writing) information, statements, or reports from LIC or any other dairy industry entity nominated by the Crown to manage the core database to monitor LIC’s or that other dairy industry entity’s compliance with regulations made under [section 65](#DLM109139).
+(2) The chief executive may request (in writing) information, statements, or reports from the manager of the core database to monitor the manager’s compliance with regulations made under [section 65](#DLM109139).
 
-(3) LIC or any other dairy industry entity nominated by the Crown to manage the core database must comply with a request made under subsection (2) within 20 working days of receiving the request or within any longer period allowed by the chief executive.
+(3) The manager of the core database must comply with a request made under subsection (2) within 20 working days of receiving the request or within any longer period allowed by the chief executive.
 
 (4) Information, statements, or reports supplied to the chief executive under this section must be verified by statutory declaration in the form and by the persons prescribed by regulations made under [section 65(b)](#DLM109139).
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 15 December 2007, by [section 18(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063013) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 66(1): amended, on 1 June 2021, by [section 17(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243511) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 66(2): substituted, on 15 December 2007, by [section 18(2)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063013) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 66(3): amended, on 15 December 2007, by [section 18(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063013) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 66(2): amended, on 1 June 2021, by [section 17(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243511) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 66(2): amended, on 1 June 2021, by [section 17(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243511) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 66(3): amended, on 1 June 2021, by [section 17(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243511) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -1743,20 +2025,35 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 <a id="DLM109142"></a>
 
-#### 68 Database if LIC wound up
+#### 68 When management of core database reverts to the Crown
 
-(1) This section applies if—
+The management of the core database reverts to the Crown if—
 
-- (a) a liquidator or interim liquidator is appointed in respect of LIC under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993; or
-- (b) LIC is removed from the register of companies kept pursuant to [section 360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993.
+- (a) the Minister and the manager of the core database agree under [section 43A(2)(a)](#LMS501504) that section 43A(1) no longer applies; or
+- (b) a liquidator or interim liquidator is appointed for the manager of the core database under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 or any other enactment; or
+- (c) an administrator is appointed for the manager of the core database in respect of a voluntary administration under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993; or
+- (d) a receiver is appointed in respect of all or substantially all of the property of the manager of the core database; or
+- (e) a statutory manager is appointed for the manager of the core database under [Part 3](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144941) of the Corporations (Investigation and Management) Act 1989 or any other enactment; or
+- (f) the manager of the core database is removed from the register of companies kept under [section 360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993; or
+- (g) the manager of the core database is liquidated, wound up, or dissolved or otherwise ceases to exist.
 
-(2) In that case, any interest of LIC in the core database reverts to the Crown until ongoing arrangements can be made for it to be taken over by a dairy industry body.
+<details><summary>Amendment history</summary>
+
+- Section 68: replaced, on 1 June 2021, by [section 18](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243513) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109143"></a>
 
 #### 69 Herd Testing Regulations 1958 deemed to have been made under this Act
 
-The [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) (SR 1958/44) are deemed to have been made under this Act, and may be amended and revoked accordingly.
+<details><summary>Amendment history</summary>
+
+- Section 69: repealed, on 1 June 2021, by [section 19](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243514) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109144"></a>
 
@@ -1820,6 +2117,8 @@ The intention of this subpart is to promote the following principles:
 - (a) allocate responsibility for enforcing this subpart; and
 - (b) contain general provisions.
 
+(11) [Sections 147 to 150](#LMS502885) provide for reports on the operation of [subparts 5](#DLM109144) and [5A](#DLM4640149) of Part 2.
+
 (11) *\[Repealed\]*
 
 (12) *\[Repealed\]*
@@ -1830,6 +2129,7 @@ The intention of this subpart is to promote the following principles:
 - Section 72(5A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 72(5B): inserted, on 27 July 2012, by [section 5](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371945) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 72(6): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(11): inserted, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 72(11): repealed, on 20 February 2018, by [section 6](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518516) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 - Section 72(12): repealed, on 20 February 2018, by [section 6](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518516) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 
@@ -1845,12 +2145,27 @@ The intention of this subpart is to promote the following principles:
 
 (2) New co-op must accept an application to increase the volume of milk supplied as a shareholding farmer to new co-op that is made by a shareholding farmer in an application period.
 
-(3) New co-op must notify acceptance to the applicant within 15 working days of receipt of the application.
+(3) New co-op must notify the applicant, within 15 working days of receipt of the application,—
+
+- (a) of its acceptance of the application; or
+- (b) of its rejection of the application under [section 94](#DLM109173) or [95](#DLM109174).
+
+(3A) Further provisions relating to the exceptions are in—
+
+- (a) [section 94](#DLM109173) (the first exception):
+- (b) [section 95](#DLM109174) (the second exception).
 
 (4) [Sections 136 to 139](#DLM109544) specify—
 
 - (a) how an application may be given; and
 - (b) when an application is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(3): replaced, on 1 June 2021, by [section 22](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243515) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 73(3A): inserted, on 1 June 2021, by [section 22](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243515) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109151"></a>
 
@@ -2507,10 +2822,13 @@ New co-op must ensure that redeemable preference shares issued by it under [sect
 
 (4) New co-op must not treat a shareholding farmer who exercises an entitlement under this subpart any less favourably than a shareholding farmer who does not do so.
 
+(5) In its terms of supply, but subject to subsections (1) to (4), new co-op may provide for differential pricing for milk based on any matters specified in the terms of supply, including, but not limited to, matters that relate to animal welfare, food safety, health and safety, employment conditions, the environment, climate change, and sustainability.
+
 <details><summary>Amendment history</summary>
 
 - Section 106(2): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 106(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 106(5): inserted, on 1 June 2021, by [section 29](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243543) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -2973,7 +3291,10 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (e) empower the Commerce Commission to fix a discount rate in calculating the price of goods or services regulated under this section; and
 - (f) require new co-op and independent processors to provide—
   - (i) periodic returns of milk solids collected from dairy farmers:
+  - (ia) periodic returns of milk solids bought from, or sold to, other persons:
   - (ii) periodic forecasts of milk solids expected to be collected from dairy farmers; and
+- (fa) prescribe entities and persons who may certify raw milk as organic milk; and
+- (fb) prescribe any matter that is authorised to be prescribed for the purposes of the definitions of raw milk and winter milk in [section 5(1)](#DLM106759); and
 - (g) authorise new co-op to perform obligations imposed by the regulations through an associated person.
 
 (2) Regulations made under subsection (1) must not require new co-op to supply a total amount of goods or services that exceeds, in the Minister’s opinion, 5% of the amount of those goods or services produced by, or supplied to, new co-op, as the case may be.
@@ -2996,6 +3317,9 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - Section 115(1)(c): amended, on 9 April 2010, by [section 4(2)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)(d): amended, on 9 April 2010, by [section 4(3)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)(f): replaced, on 27 July 2012, by [section 8(2)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544202) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 115(1)(f)(ia): inserted, on 1 June 2021, by [section 31(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243544) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 115(1)(fa): inserted, on 1 June 2021, by [section 31(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243544) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 115(1)(fb): inserted, on 1 June 2021, by [section 31(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243544) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 115(2A): inserted, on 27 July 2012, by [section 8(3)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544202) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -3270,52 +3594,44 @@ The Commission may amend a determination to clarify it if—
 
 <a id="DLM109541"></a>
 
-#### 134 Levy regulations
+#### 134 New co-op must pay levy
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring new co-op to pay a levy to the Minister in each financial year.
+(1) New co-op must pay, in each financial year, a levy to the Minister that is determined in accordance with regulations made under subsection (2).
 
-(2) The order must specify the amount of the levy or the way the levy must be calculated.
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
-(3) The Minister must calculate the amount of the levy so as to ensure that the costs to the Commission estimated under subsection (4) are met fully from the levy.
+- (a) specifying the amount of the levy, or method of calculating or ascertaining the amount of the levy, on the basis that the costs estimated under subsection (4) should be met fully out of the levy:
+- (b) including in the levy, or providing for the inclusion in the levy of, any shortfall in recovering those actual costs (including, without limitation, providing for a reconciliation of the levy against the levy that would have been payable had the calculation used the actual costs and invoicing new co-op for the amount under-recovered from it as part of the levy):
+- (c) refunding, or providing for refunds of, any over-recovery of those actual costs:
+- (d) specifying 1 or more financial years or part financial years to which the levy applies:
+- (e) providing for the levy amount to be specified in the *Gazette* or some other publication (if the amount is not specified in the regulations):
+- (f) providing for the payment and collection of the levy:
+- (g) requiring payment of the levy for a financial year or part financial year, even though the regulations may be made after that financial year has commenced:
+- (h) exempting or providing for exemptions from, and providing for waivers of, the whole or any part of the levy.
 
-(4) In calculating estimated costs under subsection (3), the Commission—
+(3) The regulations may provide for the levy to apply, and be calculated in respect of, 1 or more financial years (with the levy being collected in each of those years from new co-op).
+
+(4) In calculating estimated costs for the purposes of subsection (2)(a), the Commission—
 
 - (a) may include—
   - (i) the cost of making determinations; and
   - (ii) the cost of enforcing this subpart or [subpart 5A](#DLM4640149); and
   - (iii) the cost of enforcing determinations in the High Court; and
-  - (iv) over-recoveries or under-recoveries referred to in subsection (9); and
+  - (iv) over-recoveries or under-recoveries of actual costs; and
   - (v) the cost of conducting reviews under [subpart 5A](#DLM4640149); and
 - (b) must exclude—
   - (i) the cost of taking other proceedings in the High Court, or defending proceedings against the Commission in the High Court; and
   - (ii) the cost of investigations that are not related to complaints or determinations made under this subpart; and
+  - (iii) the cost of providing input for the reports under [section 147](#DLM109559) on the operation of [subparts 5](#DLM109144) and [5A](#DLM4640149); and
 - (c) must calculate and deduct the total amount of application fees likely to be received.
 
-(5) A levy may be calculated to include costs to the Commission from 1 July 2001, even though regulations imposing the levy may be made after that date.
+(5) The Minister must consult with new co-op and the Commission before making a recommendation under subsection (2).
 
-(6) A levy may be calculated to recover estimated costs to the Commission in respect of a period after the expiry of this subpart.
-
-(7) New co-op must pay any levy required by regulations made under this section.
-
-(8) The Minister must consult with new co-op before making a recommendation under subsection (1).
-
-(9) The Minister may—
-
-- (a) deduct over-recoveries in respect of a financial year from the levy payable in subsequent financial years; or
-- (b) add under-recoveries in respect of a financial year to the levy payable in subsequent financial years.
-
-(10) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
-
-OIC
-
-[Dairy Industry Restructuring Act 2001](#DLM106750)
-
-refer to section 149(2) where section 134 expires 2 years after the date that subpart 5 ceases to apply to both the North Island of New Zealand and the South Island of New Zealand
+(6) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 134(4)(a)(ii): amended, on 27 July 2012, by [section 10(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371970) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 134(4)(a)(v): inserted, on 27 July 2012, by [section 10(2)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371970) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 134: replaced, on 1 June 2021, by [section 32](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243546) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -3421,6 +3737,7 @@ If the court is satisfied, on the application of the Commission or any other per
 The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply with all necessary modifications:
 
 - (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
+- (aa) [sections 74A to 74C](../1986/5-commerce-act-1986.md#DLM89406) (provisions relating to undertakings):
 - (b) [sections 77](../1986/5-commerce-act-1986.md#DLM89425) and [78](../1986/5-commerce-act-1986.md#DLM89430) (lay members):
 - (c) [section 79](../1986/5-commerce-act-1986.md#DLM89439) (evidence not otherwise admissible):
 - (d) [section 88](../1986/5-commerce-act-1986.md#DLM89490) (general provisions relating to granting of injunctions):
@@ -3432,6 +3749,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (j) [section 98G](../1986/5-commerce-act-1986.md#DLM89932) (relating to warrants, etc):
 - (k) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
 - (l) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
+- (la) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (stating case for High Court):
 - (m) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) and [102](../1986/5-commerce-act-1986.md#DLM89950) (notices):
 - (n) [section 103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
 - (o) [section 104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
@@ -3442,7 +3760,9 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 <details><summary>Amendment history</summary>
 
 - Section 145(a): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 145(aa): inserted, on 1 June 2021, by [section 33(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243547) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 145(j): amended, on 1 October 2012, by [section 230(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136958) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 145(la): inserted, on 1 June 2021, by [section 33(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243547) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 145(o): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -3452,6 +3772,85 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 #### 146 Additional proceedings
 
 Proceedings brought under this Part are in addition to any proceedings brought under any other Act.
+
+### Regular reports on operation of subparts 5 and 5A
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 34](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243554) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502885"></a>
+
+#### 147 Minister must require regular reports
+
+(1) The Minister must require regular reports from the chief executive on whether this subpart and [subpart 5A](#DLM4640149) should be retained, repealed, or amended.
+
+(2) The Minister must require the first report no earlier than 4 years after the commencement of the [Dairy Industry Restructuring Amendment Act 2020](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243440) and present the report to the House of Representatives no later than 6 years after commencement of that Act.
+
+(3) The Minister must require any subsequent report no earlier than 4 years after presentation of the previous report to the House of Representatives, and present the report to the House of Representatives no later than 6 years after presentation of the previous report to the House of Representatives, unless subsection (4) or (5) applies.
+
+(4) If a Bill is introduced into the House of Representatives to amend this Act in the 6 years before the Minister is required to present a report under subsection (3) and the Bill is passed, the Minister must instead—
+
+- (a) require a report no earlier than 4 years after the commencement of that enactment or (if different provisions come into force on different dates) the earliest date on which any provision of the enactment commences (the **commencement date**); and
+- (b) present the report to the House no later than 6 years after the commencement date.
+
+(5) If the Bill is withdrawn, lapses with the dissolution or expiry of Parliament, or is defeated, the Minister must—
+
+- (a) request the report no earlier than 4 years after the withdrawal, lapse, or defeat of the Bill; and
+- (b) present the report to the House of Representatives no later than 6 years after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Section 147: inserted, on 1 June 2021, by [section 34](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243554) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502887"></a>
+
+#### 148 Commission input
+
+(1) The Minister may, in consultation with the Minister responsible for the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622), require the Commission to provide input for a regular report under [section 147](#DLM109559).
+
+(2) In providing any input to the report as required by the Minister, the Commission may exercise the powers specified in [section 145](#DLM109554).
+
+<details><summary>Amendment history</summary>
+
+- Section 148: inserted, on 1 June 2021, by [section 34](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243554) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502889"></a>
+
+#### 149 Terms of reference for report to be published
+
+(1) The terms of reference for a report under [section 147](#DLM109559) may provide for any matter that relates to whether [subparts 5](#DLM109144) and [5A](#DLM4640149) should be retained, repealed, or amended that the Minister considers appropriate.
+
+(2) The Minister must publish the terms of reference on the Ministry’s Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 149: inserted, on 1 June 2021, by [section 34](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243554) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502891"></a>
+
+#### 150 Limits on effect of report and response
+
+(1) The Crown is not bound by a report under [section 147](#DLM109559).
+
+(2) [Sections 147 to 149](#DLM109559) are not intended to—
+
+- (a) create any rights or protections in relation to any person or group of persons; or
+- (b) confer any rights or protections on any person or group of persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 150: inserted, on 1 June 2021, by [section 34](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243554) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 ### Expiry of this subpart and subpart 5A
 
@@ -3605,9 +4004,46 @@ It does not detract from the achievement of the purpose set out in [section 150A
   - (ii) new co-op's physical manufacturing capacity for the production of those commodities; and
   - (iii) the need to utilise all components of the milk processed.
 
+(3) For the purposes of subsection (1)(b), any estimate of the return on capital must be made applying the capital asset pricing model.
+
+(4) For the purposes of subsection (3), the asset beta used in the application of the capital asset pricing model must be consistent with the estimated asset betas of other processors of dairy and other food products that are—
+
+- (a) traded in significant quantities in globally contested markets; and
+- (b) characterised by uniform technical specifications.
+
+(5) In subsection (4), **asset beta** means a measurement of a firm’s exposure to systematic risk where systematic risk measures the extent to which the returns on a company fluctuate relative to the equity returns in the stock market as a whole.
+
 <details><summary>Amendment history</summary>
 
 - Section 150C: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150C(3): inserted, on 1 June 2021, by [section 35](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243557) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 150C(4): inserted, on 1 June 2021, by [section 35](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243557) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 150C(5): inserted, on 1 June 2021, by [section 35](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243557) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+### Farm gate milk price
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 36](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS290133) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502899"></a>
+
+#### 150CA Provisions relating to farm gate milk price
+
+(1) For the purposes of this subpart, new co-op may pay a farm gate milk price that differs from the base milk price.
+
+(2) New co-op must publish as soon as practicable after it determines the farm gate milk price for any season, on new co-op’s website in an electronic form that is publicly accessible, a notice that—
+
+- (a) states both the farm gate milk price and the base milk price for that season; and
+- (b) explains why the farm gate milk price differs or does not differ from the base milk price (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 150CA: inserted, on 1 June 2021, by [section 36](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS290133) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -3652,13 +4088,17 @@ It does not detract from the achievement of the purpose set out in [section 150A
 
 (1) New co-op must appoint the members of the panel and must appoint one of the members as the chair.
 
+(1A) New co-op must appoint 1 member of the panel who is nominated by the Minister, and the appointment must be on the same terms and conditions that apply to members appointed under subsection (1).
+
 (2) New co-op must ensure that at all times the chair and a majority of the members (including the chair) are independent.
 
-(3) If, without reasonable excuse, new co-op contravenes subsection (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(3) If, without reasonable excuse, new co-op contravenes subsection (1A) or (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150E: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150E(1A): inserted, on 1 June 2021, by [section 37(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243558) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 150E(3): amended, on 1 June 2021, by [section 37(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243558) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 150E(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -4132,38 +4572,13 @@ For the purposes of the definition of the term available subscribed capital in [
 
 #### 156 Gift duty and taxation in respect of Livestock Improvement Corporation Limited
 
-(1) The issue of shares by LIC under [section 60](#DLM109133) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) or a dividend for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
-
-(2) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the available subscribed capital of the shares issued under [section 60](#DLM109133) is equal to the available subscribed capital of the shares which are cancelled under section 60.
-
-(3) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), if the constitution of LIC is altered on or after the day on which shares in LIC are issued under [section 60](#DLM109133) (or with effect as at or after that date) to allow any part of the funds of LIC to be used or be available to be used for the private pecuniary profit of any shareholder referred to in [section CW 42(5)(b)](../2007/97-income-tax-act-2007.md#DLM1513271) of that Act,—
-
-- (a) the income of LIC that is exempt income only by virtue of [section CW 51](../2007/97-income-tax-act-2007.md#DLM1513289) of that Act immediately before the alteration that is derived in the tax year in which the alteration comes into effect is income of LIC and is not exempt income under section CW 51 of that Act; and
-- (b) the assets and rights of LIC are deemed to be disposed of to a person, not being an associated person of LIC, immediately before the beginning of the tax year in which the alteration is made, and to be re-acquired by LIC from that person for a consideration equal to their market value at the beginning of that tax year; and
-- (c) the alteration of the constitution may not be treated as altering or affecting in any way the status, as exempt income, of any income of LIC that is exempt income under [section CW 51](../2007/97-income-tax-act-2007.md#DLM1513289) of that Act, derived before the beginning of the tax year in which the alteration comes into effect.
-
-(4) Subsection (3)(c) does not apply if the Board retains any interest in LIC at the time that the constitution comes into effect so that any part of the funds of LIC is used or is available for use for the private pecuniary profit of the Board.
-
-(5) Subsection (4) does not apply to an interest that the Board retains in LIC by reason of the issue of shares under [section 60](#DLM109133) to a person.
-
-(6) The interpretation of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) is not affected by subsection (3)(a), except to the extent of the effect of the application of that subsection to LIC in the circumstances indicated in that subsection.
-
-1999 No 97 s 37
-
 <details><summary>Amendment history</summary>
 
-- Section 156(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 156(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 156(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 156(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 156(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), pursuant to [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 156(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 156(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 156(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 156(3)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 156(6): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 156: repealed, on 1 June 2021, by [section 38](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243559) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM109591"></a>
 
@@ -4457,7 +4872,13 @@ Nothing in [section 82](../1993/105-companies-act-1993.md#DLM320437) of the Comp
 
 #### 163 General regulations
 
-Any regulations made under [sections 62 to 65](#DLM109136), [115](#DLM109519), [116](#DLM109520), [119](#DLM109523), or [134](#DLM109541) may provide for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
+Any regulations made under [sections 62 to 65C](#DLM109136), [115](#DLM109519), [116](#DLM109520), [119](#DLM109523), or [134](#DLM109541) may provide for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 163: amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM110108"></a>
 
@@ -4543,6 +4964,135 @@ Despite [section 165(1)](#DLM110110), section 45(2) and (3) of the Dairy Board A
 
 - (a) before that date, became a member of a scheme established under that section; or
 - (b) is entitled to any benefit under the scheme by virtue of a person to whom paragraph (a) applies being a member of that scheme.
+
+<a id="LMS502927"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 5B](#LMS501496)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502926"></a>
+
+## Part 1 Provisions relating to Dairy Industry Restructuring Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+### LIC
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502918"></a>
+
+#### 1 Employees of LIC from before restructuring under subpart 4 of Part 2
+
+(1) This clause applies to a person to whom [section 61](#DLM109134) applied immediately before its repeal by the [Dairy Industry Restructuring Amendment Act 2020](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243440).
+
+(2) To avoid doubt, the repeal does not affect the person’s status or rights, or terms or conditions of employment, under that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502919"></a>
+
+#### 2 LIC to be treated as previous manager of core database
+
+(1) LIC must be treated as a previous manager of the core database for the purposes of this Act.
+
+(2) Information provided to LIC, whether before, on, or after the commencement of this clause, must be treated as information that comprises part of the core database if the information was or is provided under—
+
+- (a) the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) or under the terms and conditions of any licence issued under those regulations; or
+- (b) any regulations made under this Act.
+
+(3) Regulations applying to LIC may be made under [section 65C](#LMS501577) as if LIC were replaced as manager of the core database by regulations made under [section 65A](#DLM1125412) (as inserted by the [Dairy Industry Restructuring Amendment Act 2020](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243440)).
+
+(4) [Section 65D](#LMS501657) does not apply to regulations made under [section 65C](#LMS501577) that apply to LIC.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502921"></a>
+
+#### 3 Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001 continue in force
+
+(1) The [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md#DLM96274) (the **regulations**) continue in force.
+
+(2) To the extent that the regulations were made under [sections 62 to 65A](#DLM109136) as in force immediately before the commencement of this clause, they must be treated as having been made under [sections 62 to 65](#DLM109136) as amended by the [Dairy Industry Restructuring Amendment Act 2020](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243440).
+
+(3) However, to the extent that the regulations apply to LIC, they must be treated as having been made under [section 65C](#LMS501577) as inserted by the [Dairy Industry Restructuring Amendment Act 2020](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243440).
+
+(4) [Section 65D](#LMS501657) does not apply to the regulations referred to in subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+### Levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502923"></a>
+
+#### 4 Levy payable by new co-op
+
+Regulations made under [section 134](#DLM109541) (as replaced by [section 32](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243546) of the Dairy Industry Restructuring Amendment Act 2020) apply to financial years that start on or after 1 July 2021 (and regulations may be made for that purpose under section 134 (as replaced) at any time before that date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+### Changes to open entry provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+<a id="LMS502925"></a>
+
+#### 5 Effect of changes to open entry provisions on existing shareholding farmers
+
+(1) The commencement of [section 73](#DLM109150) (as enacted by [section 24](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311317) of the Dairy Industry Restructuring Amendment Act 2020) does not affect the ability of the Commission to receive and determine applications in respect of conduct before that commencement, or the ability of a party to a determination or the Commission to enforce a determination, and [sections 120 to 133](#DLM109525) have effect for that purpose.
+
+(2) An application under [section 120](#DLM109525) may not be made later than 1 year after that commencement.
+
+(3) The commencement of [section 73](#DLM109150) (as so enacted) does not affect the liability of a person for a contravention of [subpart 5](#DLM109144) or regulations made under this Act committed before that commencement, and [sections 140 to 146](#DLM109549) have effect for that purpose.
+
+(4) Proceedings for a contravention described in subclause (3) may be taken as if [section 73](#DLM109150) (as so enacted) had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM110118"></a>
 
@@ -5229,6 +5779,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Dairy Industry Restructuring Amendment Act 2020 (2020 No 46): [Part 1](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243561)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Dairy Industry Restructuring Amendment Act 2018](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518502) (2018 No 2)
@@ -5257,13 +5809,9 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 
 [Dairy Industry Restructuring Amendment Act 2007](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062940) (2007 No 107)
 
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
 [Dairy Industry Restructuring Amendment Act 2005](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361196) (2005 No 99)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
-
-Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
