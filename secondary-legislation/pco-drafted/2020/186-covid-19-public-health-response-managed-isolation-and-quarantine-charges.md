@@ -10,9 +10,9 @@ gazetted: "2020-08-10"
 
 # COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2021
+**Version as at:** 1 June 2021
 
 Patsy Reddy, Governor-General
 
@@ -132,7 +132,7 @@ These regulations prescribe charges payable for MIQF costs.
 - (a) the person last departed New Zealand on or after 12.01 am on 11 August 2020 and is—
   - (i) a New Zealand citizen or residence class visa holder; or
   - (ii) an Australian citizen or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia and who, on the date on which they entered New Zealand, was ordinarily resident in New Zealand:
-- (b) the person is visiting New Zealand for a period of less than 90 days and is—
+- (b) the person is visiting New Zealand for a period of less than 180 days and is—
   - (i) a New Zealand citizen or residence class visa holder; or
   - (ii) an Australian citizen or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia and who, on the date on which they entered New Zealand, was ordinarily resident in New Zealand:
 - (c) the person is, at the time of arrival in New Zealand, a temporary entry class visa holder:
@@ -144,6 +144,7 @@ These regulations prescribe charges payable for MIQF costs.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(2)(b): amended, on 1 June 2021, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 6(2)(c): replaced, on 25 March 2021, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 6(2)(c): amended, on 25 May 2021, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20).
 - Regulation 6(2)(d): amended, on 25 May 2021, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20).
@@ -266,7 +267,7 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 - (f) a New Zealand citizen who is ordinarily resident in the Cook Islands, Niue, or Tokelau and who—
   - (i) has travelled to New Zealand from another country for the purpose of returning to the Cook Islands, Niue, or Tokelau; and
   - (ii) is visiting New Zealand for less than 90 days; and
-  - (iii) is returning to the Cook Islands, Niue, or Tokelau (as the case may be) for 90 days or more, or, within 90 days of that return, is travelling outside the Cook Islands, Niue, or Tokelau (as the case may be) only as follows:
+  - (iii) is returning to the Cook Islands, Niue, or Tokelau (as the case may be) for 180 days or more, or, within 180 days of that return, is travelling outside the Cook Islands, Niue, or Tokelau (as the case may be) only as follows:
     - (A) travel directly from the Cook Islands, Niue, or Tokelau (as the case may be) to a quarantine-free travel zone; and
     - (B) return directly to the Cook Islands, Niue, or Tokelau (as the case may be) from a quarantine-free travel zone:
 - (g) a caregiver who has elected to enter an MIQF to care for an excepted person:
@@ -277,15 +278,18 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 - (l) a person who is entering New Zealand for the first time since becoming a returning offender (as defined in [section 7](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660060) of the Returning Offenders (Management and Information) Act 2015):
 - (m) a person who is entering New Zealand after being deported from Australia for the first time:
 - (n) a person described in [regulation 6(2)(b)(i) or (ii)](#LMS389345) who—
-  - (i) within 90 days of arriving in New Zealand, travels outside New Zealand only as follows:
+  - (i) within 180 days of arriving in New Zealand, travels outside New Zealand only as follows:
     - (A) travel directly from New Zealand to a quarantine-free travel zone; and
     - (B) return directly to New Zealand from a quarantine-free travel zone; and
-  - (ii) is in New Zealand on the 90th day (of their first arrival).
+  - (ii) is in New Zealand on the 180th day (of their first arrival).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8(f)(iii): replaced, on 25 March 2021, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+- Regulation 8(f)(iii): amended, on 1 June 2021, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 8(n): inserted, on 25 March 2021, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+- Regulation 8(n)(i): amended, on 1 June 2021, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+- Regulation 8(n)(ii): amended, on 1 June 2021, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 
 </details>
 
@@ -489,6 +493,18 @@ The amendments made by the amendment regulations to [regulations 6(2)(c)](#LMS38
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 6: inserted, on 25 March 2021, by [regulation 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+
+</details>
+
+<a id="LMS501251"></a>
+
+#### 7 Effect of amendments to specified regulations
+
+If a person’s stay at an MIQF began before 12.01 am on 1 June 2021, the person’s stay is not affected by the amendments made by [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 1 June 2021, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 
 </details>
 
