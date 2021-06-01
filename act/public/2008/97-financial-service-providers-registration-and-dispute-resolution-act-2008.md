@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 1 June 2021
 
 **Assent:** 29 September 2008
 
@@ -1119,6 +1119,26 @@ However, under the conditions of ABC’s market service licence, the type of ser
 <details><summary>Amendment history</summary>
 
 - Section 22D: inserted, on 15 March 2021, by [section 81](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386586) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Information-sharing provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 64](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184331) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS506350"></a>
+
+#### 23 Information-sharing provisions between Registrar and Commission
+
+[Sections 17(1)(b)](#DLM1109516), [18(2)](#DLM1109518), [19(1)](#DLM1109519), [21(b)](#DLM1109521), and [22(3)(b)](#DLM1585420) apply as if the Commerce Commission were identified in [Schedule 2](#DLM1585437) as a body that is a licensing authority in respect of creditors and mobile traders.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: inserted, on 1 June 2021, by [section 64](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184331) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -2878,6 +2898,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
+
+Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [section 64](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184331)
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8): [Part 2](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386545)
 
