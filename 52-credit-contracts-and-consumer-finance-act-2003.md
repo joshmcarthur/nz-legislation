@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 1 June 2021
 
 **Assent:** 13 October 2003
 
@@ -149,7 +149,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the lowest price at which a person could have purchased that property or those services from the vendor, lessor, or provider on the basis of payment in full at the time the contract was made; or
 - (b) if there is no price in accordance with paragraph (a), the fair market value of that property or those services at the time the contract was made
 
-**certified** means certified under Part 5A
+**certified** means certified under [Part 5A](#LMS502540)
 
 **charge for an optional service** means a fee or charge for a service or benefit that is offered to the debtor in connection with a credit contract if the debtor does not have to accept the service or benefit as a condition of entering into the contract
 
@@ -4480,7 +4480,7 @@ In deciding whether to make an order under [section 91](#DLM213168) and the term
 The court may make all or any of the orders referred to in [section 94](#DLM213173) if the court finds that a person (whether or not that person is a party to any proceedings) has suffered loss or damage by conduct of any creditor, creditor's agent, lessor, transferee, buy-back promoter, paid adviser, or broker that constitutes, or would constitute,—
 
 - (aa) a breach of any of the provisions of [section 9C](#DLM6501318) (lender responsibility principles) or of [sections 9J](#DLM6501328) and [9K](#DLM6501329):
-- (a) a breach of any of the provisions of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (a) a breach of any of the provisions of [Part 2](#DLM212746), [3](#DLM213124), [3A](#DLM6501334), or [5A](#LMS502540):
 - (b) aiding, abetting, counselling, or procuring any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
 - (c) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
 - (d) being in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
@@ -4493,6 +4493,7 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 - Section 93: amended, on 6 June 2015, by [section 59(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 93(aa): inserted, on 6 June 2015, by [section 59(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 93(a): replaced, on 6 June 2015, by [section 59(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 93(a): amended, on 1 June 2021, by [section 33](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184237) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 93(b): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 93(c): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 93(d): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -4643,8 +4644,8 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 (1) The court may, on the application of the Commission or any other person, grant an injunction restraining a person from engaging in conduct that constitutes, or would constitute, any of the following:
 
 - (aa) a breach of any of the provisions of [section 9C](#DLM6501318) (lender responsibility principles) or of [sections 9J](#DLM6501328) and [9K](#DLM6501329):
-- (a) a breach of any of the provisions of [Parts 2](#DLM212746), [3](#DLM213124), and [3A](#DLM6501334):
-- (b) any attempt to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (a) a breach of any of the provisions of [Parts 2](#DLM212746), [3](#DLM213124), [3A](#DLM6501334), and [5A](#LMS502540):
+- (b) any attempt to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), [3A](#DLM6501334), or [5A](#LMS502540):
 - (c) aiding, abetting, counselling, or procuring any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
 - (d) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
 - (e) being in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
@@ -4660,6 +4661,8 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 
 - Section 96(1)(aa): inserted, on 6 June 2015, by [section 63(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 96(1)(a): replaced, on 6 June 2015, by [section 63(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 96(1)(a): amended, on 1 June 2021, by [section 36(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184242) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 96(1)(b): amended, on 1 June 2021, by [section 36(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184242) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 96(1)(b): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 96(1)(c): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 96(1)(d): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -5015,12 +5018,18 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (5) Conduct that constitutes an offence under [section 102A](#DLM6503373) does not constitute an offence under this section.
 
+(6) Every person commits an offence if, with respect to a document required by or for the purposes of section 116AAA or [Part 5A](#LMS502540), the person makes, or authorises the making of, a statement in the document that is false or misleading in a material particular if the person knows it to be false or misleading, and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $200,000; and
+- (b) in the case of a body corporate, to a fine not exceeding $600,000.
+
 <details><summary>Amendment history</summary>
 
 - Section 103: replaced, on 6 June 2015, by [section 68](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109169) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 103(1): amended, on 1 May 2020, by [section 40(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 103(1): amended, on 13 January 2020, by [section 33(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 103(1): amended, on 13 January 2020, by [section 33(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 103(6): inserted, on 1 June 2021, by [section 40(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -5223,8 +5232,8 @@ The court must, in determining whether the breach is due to a reasonable mistake
   - (v) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
   - (vi) section 59B(1) (duty of directors and senior managers of creditors):
   - (vii) section 131B (when person needs to be certified):
-  - (viii) section 131D (prohibitions on holding out that person is certified):
-  - (ix) section 131R (duty to notify changes):
+  - (viii) [section 131D](#LMS502515) (prohibitions on holding out that person is certified):
+  - (ix) [section 131R](#LMS502536) (duty to notify changes):
   - (x) an order made under [section 98A](#LMS347752) (compliance orders) or [section 98B](#LMS347754) (order to disclose information or publish advertisement); or
 - (b) has attempted to contravene such a provision; or
 - (c) has aided, abetted, counselled, or procured any other person to contravene such a provision; or
@@ -5427,6 +5436,7 @@ In any proceedings under this subpart for a pecuniary penalty,—
 - (ac) issue infringement notices for infringement offences; and
 - (b) take prosecutions in relation to breaches of this Act; and
 - (c) take civil proceedings under this Act (including proceedings under [Part 5](#DLM213506)); and
+- (ca) exercise the powers in [Part 5A](#LMS502540) (certification); and
 - (d) make available appropriate information for the guidance of consumers, creditors, debtors, lessors, transferees, and other interested persons in relation to promoting compliance with this Act.
 
 (3) Nothing in this Act imposes on the Commission any duty or obligation to take any proceedings under this Act or to exercise any power conferred by this Act in respect of any particular person.
@@ -5435,6 +5445,7 @@ In any proceedings under this subpart for a pecuniary penalty,—
 
 - Section 111(2)(ab): inserted, on 6 June 2015, by [section 72(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109193) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 111(2)(ac): inserted, on 6 June 2015, by [section 72(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109193) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 111(2)(ca): inserted, on 1 June 2021, by [section 45](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184264) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 111(2)(d): amended, on 6 June 2015, by [section 72(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109193) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
 </details>
@@ -5752,6 +5763,413 @@ The powers of the court may be exercised whether or not—
 
 Nothing in this Part limits [section 41](#DLM212789) or [section 80](#DLM213153) or [section 82](#DLM213155).
 
+<a id="LMS502540"></a>
+
+## Part 5A Certification and fit and proper person requirements
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502511"></a>
+
+#### 131A Interpretation for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**licensed provider** has the same meaning as in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+
+**Registrar** has the same meaning as in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 131A: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Requirement for certification
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502515"></a>
+
+#### 131D Prohibitions on holding out that person is certified
+
+A person must not hold out that the person is certified under this Part if that is not the case.
+
+2013 No 69 [s 391](../2013/69-financial-markets-conduct-act-2013.md#DLM4091568)
+
+<details><summary>Amendment history</summary>
+
+- Section 131D: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Issue of certifications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502517"></a>
+
+#### 131E Commission may issue certification
+
+The Commission may issue a certification in accordance with this Part.
+
+2013 No 69 [s 394](../2013/69-financial-markets-conduct-act-2013.md#DLM4091572)
+
+<details><summary>Amendment history</summary>
+
+- Section 131E: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502518"></a>
+
+#### 131F Application for certification
+
+(1) A person may apply for certification in the manner that is specified by the Commission.
+
+(2) The application may be for a certification in respect of being a creditor under a consumer credit contract, or being a mobile trader, or both.
+
+(3) An applicant must provide to the Commission the information that is required by the Commission to assist it in determining the application.
+
+(4) An applicant may request that 1 or more conditions be imposed on their certification.
+
+2013 No 69 [s 395](../2013/69-financial-markets-conduct-act-2013.md#DLM4091573)
+
+<details><summary>Amendment history</summary>
+
+- Section 131F: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502519"></a>
+
+#### 131G When certification must be issued
+
+(1) The Commission must, after receiving an application under [section 131F](#LMS502518), issue a certification if the Commission is satisfied that the applicant’s directors, senior managers, and proposed directors and senior managers, are fit and proper persons to hold their respective positions.
+
+(2) *See* [section 131L](#LMS502526) for the Commission’s power to impose conditions when it issues a certification.
+
+2013 No 69 [s 396](../2013/69-financial-markets-conduct-act-2013.md#DLM4091574)
+
+<details><summary>Amendment history</summary>
+
+- Section 131G: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502521"></a>
+
+#### 131H Procedural requirements
+
+(1) This section applies to a decision of the Commission as to whether to issue certification under [section 131G](#LMS502519) or to impose conditions under [section 131L(1)(a)](#LMS502526).
+
+(2) The Commission must have regard to the prescribed matters (if any) before making a decision.
+
+(3) The Commission must make the decision in the prescribed manner (if any).
+
+(4) Subsections (5) and (6) apply if the Commission proposes to—
+
+- (a) refuse to issue a certification; or
+- (b) impose a condition when the applicant has not requested a condition; or
+- (c) impose a condition that is materially more restrictive than that requested in the application.
+
+(5) The Commission must give the applicant no less than 10 working days’ written notice of the following matters before it exercises the power:
+
+- (a) that the Commission may refuse to issue the certification or impose the condition; and
+- (b) the reasons why it may exercise that power.
+
+(6) The Commission must give the applicant or the applicant’s representative an opportunity to make written submissions on the matter within that notice period.
+
+(7) In this section, **applicant** means—
+
+- (a) the person applying for certification (for example, the entity that will provide the service); and
+- (b) any director, senior manager, or proposed director or senior manager who the Commission is not satisfied is a fit and proper person to hold their respective position.
+
+2013 No 69 [ss 319](../2013/69-financial-markets-conduct-act-2013.md#DLM4091469), [397](../2013/69-financial-markets-conduct-act-2013.md#DLM4091575)
+
+<details><summary>Amendment history</summary>
+
+- Section 131H: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502522"></a>
+
+#### 131I Notice of decision
+
+(1) The Commission must give written notice of a decision referred to in [section 131H](#LMS502521) to—
+
+- (a) the applicant; and
+- (b) every other prescribed person.
+
+(2) If the Commission refuses to issue a certification or imposes a condition referred to in [section 131H(4)](#LMS502521), the written notice must include a statement of the Commission’s reasons for exercising the power.
+
+2013 No 69 [s 398](../2013/69-financial-markets-conduct-act-2013.md#DLM4091577)
+
+<details><summary>Amendment history</summary>
+
+- Section 131I: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502523"></a>
+
+#### 131J Commission must send certification details to Registrar
+
+(1) The Commission must send the details specified in subsection (2) to the Registrar after making a decision referred to in [section 131H](#LMS502521).
+
+(2) The details, for each certification, are—
+
+- (a) the name of the certified person; and
+- (b) any conditions of the certification; and
+- (c) any other prescribed information.
+
+(3) The Commission may publicly notify any details about a certification as it thinks fit.
+
+2013 No 69 [s 401](../2013/69-financial-markets-conduct-act-2013.md#DLM4091580)
+
+<details><summary>Amendment history</summary>
+
+- Section 131J: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Conditions of certification
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502525"></a>
+
+#### 131K Conditions of certification
+
+(1) The certification is subject to the conditions imposed by the Commission under [section 131L](#LMS502526) and any conditions imposed by regulations (if any).
+
+(2) The certified person must comply with the conditions imposed on the person’s certification.
+
+2013 No 69 [s 402](../2013/69-financial-markets-conduct-act-2013.md#DLM4091582)
+
+<details><summary>Amendment history</summary>
+
+- Section 131K: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502526"></a>
+
+#### 131L When Commission may impose conditions
+
+(1) The Commission may, by written notice to the applicant or certified person,—
+
+- (a) impose conditions on a certification when the certification is issued; and
+- (b) vary, revoke, add to, or substitute any conditions of certification imposed under this section at any time after the certification is issued.
+
+(2) A condition referred to in subsection (1) may only—
+
+- (a) relate to the requirements referred to in [section 131G](#LMS502519) (for example, to ensure that those requirements continue to be satisfied and to require verification that those requirements continue to be satisfied); or
+- (b) specify a date of expiry of the certification.
+
+(3) This section is subject to any regulations made under [section 138(1)(hb)](#DLM213530).
+
+2013 No 69 [s 403](../2013/69-financial-markets-conduct-act-2013.md#DLM4091583)
+
+<details><summary>Amendment history</summary>
+
+- Section 131L: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502527"></a>
+
+#### 131M Certified person may apply for variation of conditions
+
+(1) A certified person may apply, in the manner that is specified by the Commission, for the Commission to exercise a power under [section 131L(1)(b)](#LMS502526).
+
+(2) A certified person must provide to the Commission the information that is required by the Commission to assist it in determining the application.
+
+2013 No 69 [s 404](../2013/69-financial-markets-conduct-act-2013.md#DLM4091585)
+
+<details><summary>Amendment history</summary>
+
+- Section 131M: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502528"></a>
+
+#### 131N Procedure for variation of conditions
+
+The Commission must not exercise a power under [section 131L(1)(b)](#LMS502526) (except on an application under [section 131M](#LMS502527)), or refuse an application for a variation under section 131M, unless—
+
+- (a) the Commission gives the certified person no less than 10 working days’ written notice of the following matters before it exercises the power:
+  - (i) that the Commission may exercise the power; and
+  - (ii) the reasons why it may exercise the power; and
+- (b) the Commission gives the certified person or their representative an opportunity to make written submissions on the matter within that notice period.
+
+2013 No 69 [s 405](../2013/69-financial-markets-conduct-act-2013.md#DLM4091586)
+
+<details><summary>Amendment history</summary>
+
+- Section 131N: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Expiry, suspension, or cancellation of certifications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502531"></a>
+
+#### 131O Duration of certification
+
+(1) A certification continues in force (unless it is cancelled before then) until the earlier of the following dates (the **termination date**):
+
+- (a) the date that is 5 years after the date on which it is issued:
+- (b) its expiry date (if any).
+
+(2) Subsection (3) applies if—
+
+- (a) a certified person applies for a new certification no later than 2 months before the termination date of an existing certification that the new certification is intended to supersede; and
+- (b) the application is not disposed of before the termination date.
+
+(3) The existing certification continues in force until the application is disposed of.
+
+2013 No 69 [s 407](../2013/69-financial-markets-conduct-act-2013.md#DLM4091589)
+
+<details><summary>Amendment history</summary>
+
+- Section 131O: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502532"></a>
+
+#### 131P When Commission may suspend or cancel certification
+
+The Commission may suspend (for a specified period or until a specified requirement is met) or cancel a certification—
+
+- (a) if the certified person, by written notice, requests the Commission to do so; or
+- (b) if the certified person does not meet, or no longer meets, the requirements referred to in [section 131G](#LMS502519); or
+- (c) if the Commission is satisfied that the certified person is incapacitated, has ceased to exist, or has become subject to an insolvency event within the meaning of [section 6(4)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; or
+- (d) if the Commission is satisfied that the certified person has materially contravened a condition of the certification.
+
+2013 No 69 s [408](../2013/69-financial-markets-conduct-act-2013.md#DLM4091590)
+
+<details><summary>Amendment history</summary>
+
+- Section 131P: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502534"></a>
+
+#### 131Q Procedural requirements on suspension or cancellation of certification
+
+(1) The Commission must not suspend or cancel a certification unless—
+
+- (a) the Commission gives the certified person no less than 10 working days’ written notice of the following matters before it exercises the power:
+  - (i) that the Commission may suspend or cancel the certification; and
+  - (ii) the reasons why it may exercise that power; and
+- (b) the Commission gives the certified person or their representative an opportunity to make written submissions on the matter within that notice period.
+
+(2) In this section, **certified person** includes any director or senior manager, or proposed director or senior manager, who the Commission is not satisfied is a fit and proper person to hold their respective position and who is the reason why the Commission proposes to suspend or cancel the certification.
+
+2013 No 69 [s 397](../2013/69-financial-markets-conduct-act-2013.md#DLM4091575)
+
+<details><summary>Amendment history</summary>
+
+- Section 131Q: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Changes relating to certified persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502536"></a>
+
+#### 131R Duty to notify changes
+
+(1) A certified person must notify the Commission about any prescribed change in circumstances (for example, a change in directors or senior managers) relating to a certified person.
+
+(2) The time within which a person must notify the Commission under subsection (1) is 10 working days from the date on which the person comes to know about the change.
+
+(3) A certified person must provide to the Commission the information that is required by the Commission to assist it in determining whether the certified person continues to meet, or no longer meets, the requirements referred to in [section 131G](#LMS502519).
+
+2008 No 97 [s 17](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109516)
+
+<details><summary>Amendment history</summary>
+
+- Section 131R: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+### Other provisions about certifications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502538"></a>
+
+#### 131S Appeals against certification decisions
+
+A person may appeal to the District Court against a decision of the Commission under this Part to—
+
+- (a) refuse to issue a certification to the person; or
+- (b) impose conditions on the person’s certification or proposed certification or vary, revoke, add to, or substitute any conditions on the person’s certification; or
+- (c) refuse an application to vary the conditions of the person’s certification; or
+- (d) suspend or cancel the person’s certification.
+
+2013 No 69 [s 531](../2013/69-financial-markets-conduct-act-2013.md#DLM4091789)
+
+<details><summary>Amendment history</summary>
+
+- Section 131S: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS502539"></a>
+
+#### 131T Fees, charges, and costs in connection with this subpart
+
+(1) The Commission may refuse to perform or exercise a function, power, or duty until any fee, charge, or cost prescribed under [section 138(1)(hb)](#DLM213530) is paid.
+
+(2) Any fee, charge, or cost payable to the Commission is recoverable by the Commission in any court of competent jurisdiction as a debt due to the Commission.
+
+2011 No 5 [s 67(3), (4)](../2011/5-financial-markets-authority-act-2011.md#DLM3637804)
+
+<details><summary>Amendment history</summary>
+
+- Section 131T: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
 <a id="DLM213522"></a>
 
 ## Part 6 Miscellaneous provisions
@@ -5977,14 +6395,14 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (g) prescribing a procedure or procedures for calculating a reasonable estimate of a creditor's loss arising from full prepayment:
 - (h) prescribing, for the purposes of [section 52](#DLM213104), the procedure for calculating a proportionate rebate of any premium paid for any consumer credit insurance product financed under a consumer credit contract:
 - (ha) prescribing, for the purposes of [section 52A](#DLM6502084) or [52B](#DLM6502085), the procedure for calculating a proportionate rebate of any additional consideration paid for a repayment waiver or extended warranty:
-- (hb) prescribing matters relating to Part 5A (certification and fit and proper person requirements), including—
+- (hb) prescribing matters relating to [Part 5A](#LMS502540) (certification and fit and proper person requirements), including—
   - (i) persons who, or services that, are exempt for the purposes of section 131C:
-  - (ii) matters that the Commission must have regard to for the purposes of section 131H(2):
-  - (iii) conditions that certifications are subject to, the kinds of conditions that the Commission may impose on those certifications, or matters to which conditions imposed by the Commission may relate, for the purposes of sections 131K and 131L:
-  - (iv) persons for the purposes of section 131I (notice of decisions):
-  - (v) information for the purposes of section 131J(2)(c) (Commission must send certification details to Registrar):
-  - (vi) changes in circumstances for the purposes of section 131R(1):
-  - (vii) requiring the payment to the Commission of fees and charges in connection with applications and notices under Part 5A and the amounts of those fees and charges or the manner in which those fees and charges are to be calculated:
+  - (ii) matters that the Commission must have regard to for the purposes of [section 131H(2)](#LMS502521):
+  - (iii) conditions that certifications are subject to, the kinds of conditions that the Commission may impose on those certifications, or matters to which conditions imposed by the Commission may relate, for the purposes of [sections 131K](#LMS502525) and [131L](#LMS502526):
+  - (iv) persons for the purposes of [section 131I](#LMS502522) (notice of decisions):
+  - (v) information for the purposes of [section 131J(2)(c)](#LMS502523) (Commission must send certification details to Registrar):
+  - (vi) changes in circumstances for the purposes of [section 131R(1)](#LMS502536):
+  - (vii) requiring the payment to the Commission of fees and charges in connection with applications and notices under [Part 5A](#LMS502540) and the amounts of those fees and charges or the manner in which those fees and charges are to be calculated:
   - (viii) authorising the Commission to require payment of any costs incurred by the Commission in connection with an application or a notice referred to in subparagraph (vii):
   - (ix) authorising the Commission, in its discretion or on any grounds that are prescribed, to refund or waive all or any part of a prescribed fee, charge, or cost payable in connection with an application or a notice referred to in subparagraph (vii):
 - (i) prescribing the procedure for determining the maximum amount payable by a lessee on the termination of a consumer lease before the end of its term:
@@ -6268,7 +6686,7 @@ In this schedule,—
 
 (2) The existing agreements are those agreements—
 
-- (a) to which Part 3A (as in force immediately before the commencement of the [Regulatory Systems Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548)) would have applied if the agreements had been entered into on or after the date on which [Part 3A](#DLM6501334) came into force; and
+- (a) to which Part 3A (as in force immediately before the commencement of the Regulatory Systems Act 2019) would have applied if the agreements had been entered into on or after the date on which [Part 3A](#DLM6501334) came into force; and
 - (b) in respect of which neither a creditor nor a debtor has taken any action (such as issuing a pre-possession notice) under the principal Act or the Credit (Repossession) Act 1997, as in force immediately before the commencement of [Part 3A](#DLM6501334); and
 - (c) in respect of which any creditor under the agreement has given notice to every debtor under the agreement—
   - (i) stating that [Part 3A](#DLM6501334) will apply to the agreement; and
@@ -6522,21 +6940,21 @@ C starts debt collection on or after commencement. Section 132A will apply to th
 
 #### 12 Creditors registered as financial service providers before commencement and mobile traders
 
-(1) Subclause (2) applies to every creditor that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B and that is required to be certified under Part 5A of this Act.
+(1) Subclause (2) applies to every creditor that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B and that is required to be certified under [Part 5A](#LMS502540) of this Act.
 
 (2) Section 131B does not apply until the first due date on or after commencement of section 131B on which the person must supply to the Registrar its annual confirmation of details under [section 28](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
 (3) Subclause (5) applies to every creditor—
 
-- (a) that has made an application to the Commerce Commission in accordance with section 131F no less than 2 months before the first due date referred to in subclause (2); and
+- (a) that has made an application to the Commerce Commission in accordance with [section 131F](#LMS502518) no less than 2 months before the first due date referred to in subclause (2); and
 - (b) that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B.
 
-(4) Subclause (5) also applies to every mobile trader that has made an application to the Commerce Commission in accordance with section 131F before 2 months before commencement of section 131B.
+(4) Subclause (5) also applies to every mobile trader that has made an application to the Commerce Commission in accordance with [section 131F](#LMS502518) before 2 months before commencement of section 131B.
 
 (5) Section 131B does not apply to that person before the earlier of the following:
 
-- (a) the close of the 20th working day after the person has failed to provide to the Commission any information that the Commission has required under section 131F(3) to assist it in determining the application:
-- (b) the date on which the Commission gives a written notice of decision to the person under section 131I.
+- (a) the close of the 20th working day after the person has failed to provide to the Commission any information that the Commission has required under [section 131F(3)](#LMS502518) to assist it in determining the application:
+- (b) the date on which the Commission gives a written notice of decision to the person under [section 131I](#LMS502522).
 
 <details><summary>Amendment history</summary>
 
