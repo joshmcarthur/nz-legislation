@@ -9,9 +9,9 @@ assent: "2019-12-19"
 
 # Credit Contracts Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 1 June 2021
 
 **Assent:** 19 December 2019
 
@@ -65,6 +65,7 @@ This Act is the Credit Contracts Legislation Amendment Act 2019.
 - Section 2(1A): inserted, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(2): replaced, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(3): section 21 brought into force, on 1 October 2020, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382490) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
+- Section 2(3): sections 33, 36, 40(3), 45, 50 (except new sections 131B and 131C), 64, and 68 brought into force, on 1 June 2021, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382490) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
 - Section 2(4): amended, on 30 April 2020, by [section 33(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
@@ -103,11 +104,17 @@ OIC LI 2020/204 2021-06-01
 
 refer to clause 2(2)(a) of the LI 2020/204. sections 33, 36, 40(3) and 45 comes into force on 1 June 2021.
 
-OIC LI 2020/204 2021-10-01
+OIC LI 2020/204 (as amended by LI 2021/258) 2021-10-01
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
-refer to clause 2(3) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 October 2021.
+refer to clause 2(3) of the LI 2020/204. Sections 5(2) and 50 (to the extent that it inserts new sections 131B and 131C).
+
+OIC LI 2020/204 (as amended by LI 2021/258) 2021-12-01
+
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+refer to clause 2(4) of LI 2020/204. Any remaining provisions are brought into force.
 
 <a id="LMS184174"></a>
 
@@ -1697,11 +1704,11 @@ After [section 36C(2)](../1986/121-fair-trading-act-1986.md#DLM6156623), insert:
 
 This subpart amends the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
 
-OIC LI 2020/204 2021-10-01
+OIC LI 2020/204 (as amended by LI 2021/258) 2021-10-01
 
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-refer to clause 2(3) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 October 2021.
+refer to clause 2(3) of the LI 2020/204. Sections 59 to 63 and 65 to 67 (which includes Schedule 2).
 
 <a id="LMS184325"></a>
 
@@ -1755,7 +1762,7 @@ After [section 18(2)](../2008/97-financial-service-providers-registration-and-di
 
 #### 64 New section 23 and cross-heading inserted
 
-After [section 22](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585420), insert:
+After [section 22D](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464649), insert:
 
 > ### Information-sharing provisions
 >
@@ -1974,11 +1981,11 @@ section 69(4) to the extent that it relates to regulation 6A of the Credit Contr
 
 section 69(4) to the extent that it has not previously been brought into force (see section 2(2)(b))
 
-OIC LI 2020/204 2021-10-01
+OIC LI 2020/204 (as amended by LI 2021/258) 2021-12-01
 
 [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743)
 
-refer to clause 2(3) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 October 2021.
+refer to clause 2(4) of the LI 2020/204. Any provisions not earlier brought into force come into force on 1 December 2021.
 
 <a id="LMS184357"></a>
 
