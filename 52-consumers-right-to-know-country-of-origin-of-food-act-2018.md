@@ -9,9 +9,9 @@ assent: "2018-12-03"
 
 # Consumers’ Right to Know (Country of Origin of Food) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/52/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/52/en/2021-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 4 June 2021
 
 **Assent:** 3 December 2018
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Consumers’ Right to Know (Country of Origin of Food) Act 2018: repealed, on 4 June 2021, by [section 6](#LMS40130).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -133,3 +139,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+
+Consumers’ Right to Know (Country of Origin of Food) Act 2018 (2018 No 52): [section 6](#LMS40130)
