@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2020-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2020
+**Version as at:** 7 June 2021
 
 Silvia Cartwright, Governor-General
 
@@ -52,6 +52,8 @@ These regulations come into force on 25 August 2005.
 
 **Act** means the [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356880)
 
+**call-in regime** means the regime in [Part 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358413) of the Act in relation to call-in transactions to which [subpart 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358449) of that Part applies
+
 **farm land securities** has the meaning given to it by [regulation 4](#DLM341394)
 
 **owner**, in relation to relevant land,—
@@ -90,6 +92,7 @@ These regulations come into force on 25 August 2005.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **call-in regime**: inserted, on 7 June 2021, by [regulation 4](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495278) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 - Regulation 3(1) **certificate of title**: revoked, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Regulation 3(1) **Minister**: revoked, on 1 September 2006, by [regulation 4](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404355) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Regulation 3(1) **permitted security arrangement**: inserted, on 22 October 2018, by [regulation 4](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76978) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
@@ -146,9 +149,21 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 (5) Financial information is not sensitive information unless it is information used to determine an individual’s financial position or credit score.
 
+**Other exclusions**
+
+(6) Publicly available information is not sensitive information.
+
+(7) Information is not sensitive information within paragraph (a) of the definition of that term in [section 6(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356891) of the Act if—
+
+- (a) it is in a form that could not reasonably be expected to identify the individual concerned; or
+- (b) it is information held by a person about that person’s own employees.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3B: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 3B(6) heading: inserted, on 7 June 2021, by [regulation 5](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495279) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+- Regulation 3B(6): inserted, on 7 June 2021, by [regulation 5](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495279) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+- Regulation 3B(7): inserted, on 7 June 2021, by [regulation 5](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495279) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 
 </details>
 
@@ -225,15 +240,15 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="LMS381126"></a>
 
-#### 3E Overseas investments covered by emergency notification regime
+#### 3E Overseas investments covered by call-in regime
 
-(1) This regulation is made under [section 127(1)(d)(iii)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS359910) of the Act for the purposes of [section 82(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358451) of the Act.
+(1) This regulation is made under [section 127(1)(d)(ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS359910) of the Act for the purposes of [section 82(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358451) of the Act.
 
-(2) An overseas investment is not an overseas investment covered by the emergency notification regime if it is the acquisition by an overseas person, or an associate of an overseas person, of rights or interests in securities of an entity (**A**) as a result of the initial issue of those securities on the creation of A.
+(2) An overseas investment is not a call-in transaction if it is the acquisition by an overseas person, or an associate of an overseas person, of rights or interests in securities of an entity (**A**) as a result of the initial issue of those securities on the creation of A.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3E: inserted, on 28 July 2020, by [regulation 4](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS368191) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+- Regulation 3E: replaced, on 7 June 2021, by [regulation 6](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495282) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 
 </details>
 
@@ -2035,18 +2050,6 @@ So, after the acquisition by Overseas Custodian A of the remaining 70% of shares
 
 #### 64A Overseas investment covered by the emergency notification regime
 
-(1) For the purposes of [section 82(2)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358451) of the Act, an acquisition of property used in carrying on a business is of a value that effectively amounts to a change in control of the business if the value of property acquired is more than 25% of the value of all property owned by the person from whom the property was acquired immediately before the acquisition.
-
-(2) In determining the value of property,—
-
-- (a) regard may be had to—
-  - (i) the most recent financial statements of the business or person prepared for the purposes of any enactment:
-  - (ii) the accounting records of the business or person:
-  - (iii) all other circumstances that affect, or may affect, the value of the property:
-- (b) reliance may be placed on valuations of the property that are reasonable in the circumstances.
-
-(3) This clause is repealed when [section 53](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 comes into force.
-
 2021-06-07
 
 [Overseas Investment Regulations 2005](#DLM341365)
@@ -2055,15 +2058,17 @@ subclause (3): See section 2(2)(b) of Overseas Investment (Urgent Measures) Amen
 
 <details><summary>Amendment history</summary>
 
-- Regulation 64A: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 64A: revoked, on 7 June 2021, by regulation 64A(3).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="LMS357485"></a>
 
-#### 64B Exemption from requirements under emergency notification regime
+#### 64B Exemption from requirements under call-in regime
 
-The requirements under the emergency notification regime do not apply in relation to a call-in transaction if—
+The requirements under the call-in regime do not apply in relation to a call-in transaction if—
 
 - (a) the transaction—
   - (i) is a transaction that requires consent; and
@@ -2080,6 +2085,8 @@ The requirements under the emergency notification regime do not apply in relatio
 <details><summary>Amendment history</summary>
 
 - Regulation 64B: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 64B heading: amended, on 7 June 2021, by [regulation 7(1)](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495283) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+- Regulation 64B: amended, on 7 June 2021, by [regulation 7(2)](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495283) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 
 </details>
 
@@ -2087,11 +2094,26 @@ The requirements under the emergency notification regime do not apply in relatio
 
 #### 64C Interim direction orders
 
-For the purposes of [section 91(4)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358773) of the Act, the specified date is the last day of the period (specified in [regulation 69A](#LMS357492)) within which the Minister must take a risk management action in the relation to the transaction.
+(1) For the purposes of [section 91(4)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358773) of the Act, the specified date is the last day of the period (specified in [regulation 69A](#LMS357492)) within which the Minister must take a risk management action in the relation to the transaction.
+
+(2) Subclauses (3) to (5) apply to an interim direction order that is given to a relevant acquirer in relation to a transaction—
+
+- (a) that has not been notified under [section 85](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358555) or [86](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358557) of the Act; and
+- (b) that the Minister has decided to review under [section 84(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358551) of the Act.
+
+(3) The date specified for the purpose of [section 91(4)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358773) of the Act is the close of the 55th working day after the interim direction order is given to the relevant acquirer.
+
+(4) The Minister may extend that date once, for a further period of up to 30 working days.
+
+(5) The Minister must give notice of the extension to the relevant acquirer before the initial time limit expires.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 64C: inserted, on 16 June 2020, by [regulation 6](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345212) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 64C(2): inserted, on 7 June 2021, by [regulation 8](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495284) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+- Regulation 64C(3): inserted, on 7 June 2021, by [regulation 8](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495284) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+- Regulation 64C(4): inserted, on 7 June 2021, by [regulation 8](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495284) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+- Regulation 64C(5): inserted, on 7 June 2021, by [regulation 8](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495284) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 
 </details>
 
@@ -2326,13 +2348,27 @@ A’s consent also relates to other interests in securities.
 
 </details>
 
+<a id="LMS505294"></a>
+
+#### 69AAA Time within which notification may be notified
+
+(1) This regulation applies for the purpose of [section 86(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358557) of the Act, which provides that any overseas person or associate making the overseas investment in SIB assets may notify the regulator of a call-in transaction at any time before the date set out in regulations.
+
+(2) That date is 6 months after the transaction is given effect to.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69AAA: inserted, on 7 June 2021, by [regulation 9](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495286) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+
+</details>
+
 <a id="LMS357492"></a>
 
 #### 69A Time frame for taking risk management action
 
 (1) This regulation sets time frames under [section 37B(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357721) of the Act for the purposes of [section 84](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358551).
 
-(2) The Minister must take a risk management action in relation to a transaction notified to the regulator under [section 85](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358555) no later than 40 working days after the regulator receives the notification.
+(2) The Minister must take a risk management action in relation to a transaction notified to the regulator under [section 85](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358555) or [86](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358557) no later than 55 working days after the regulator receives the notification.
 
 (3) The Minister may extend the time limit under subclause (2), once, for a further period of up to 30 working days.
 
@@ -2343,6 +2379,7 @@ A’s consent also relates to other interests in securities.
 <details><summary>Amendment history</summary>
 
 - Regulation 69A: inserted, on 16 June 2020, by [regulation 7](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345222) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 69A(2): replaced, on 7 June 2021, by [regulation 10](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495287) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 
 </details>
 
@@ -3734,7 +3771,7 @@ In this subpart, **Australian non-government investor**—
 
 **new fees and charges** means the fees and charges set out in [Schedule 2](#DLM341960) as replaced by the [Overseas Investment Amendment Regulations 2016](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845748)
 
-**old fees and charges** means the fees and charges set out in [Schedule 2](#DLM341960) as in force immediately before 4 July 2016.
+**old fees and charges** means the fees and charges set out in Schedule 2 as in force immediately before 4 July 2016.
 
 <details><summary>Amendment history</summary>
 
@@ -3914,6 +3951,49 @@ A fee or charge in [Part 6A](#LMS381201) of Schedule 2 is not payable in relatio
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 9: inserted, on 28 July 2020, by [regulation 9](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353539) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+
+</details>
+
+<a id="LMS505214"></a>
+
+## Part 6 Provisions relating to Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 6: inserted, on 7 June 2021, by [regulation 11(a)](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495288) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+
+</details>
+
+<a id="LMS505212"></a>
+
+#### 10 Commencement of permanent call-in regime: transactions entered into before 7 June 2021
+
+(1) This clause applies, for the purposes of [Part 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358413) of the Act, to transactions entered into before the commencement of [section 53](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020.
+
+(2) The following provisions continue to apply:
+
+- (a) the provisions of the Act that are amended by that [section 53](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569), as they exist immediately before that amendment; and
+- (b) Parts 1AA and 2A, and subpart 3 of Part 3, of these regulations, as they exist immediately before the commencement of the [Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495270).
+
+(3) *See* [clause 24](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360235) of Schedule 1AA of the Act, which provides that the call-in regime enacted by [section 53](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 7 June 2021, by [regulation 11(a)](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495288) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+
+</details>
+
+<a id="LMS505213"></a>
+
+#### 11 Time frame for notifying unpublished critical direct supplier call-in transactions during transitional period
+
+(1) This clause applies if an overseas person or associate invests in an unpublished CDS on or after 7 June 2021 and before the changes to [section 85](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358555) of the Act that are made by the [Overseas Investment Amendment Act 2021](../../../act/public/2021/17-overseas-investment-amendment-act-2021.md#LMS342654) come into force.
+
+(2) For the purpose of [section 85(4)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358555) of the Act, the later date by which a notice under section 85(2) must be given is the date that is as soon as is reasonably practicable after the investor receives a notice under [section 20E(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357525) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 7 June 2021, by [regulation 11(a)](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495288) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 
 </details>
 
@@ -4507,6 +4587,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495270) (LI 2021/116)
+
 [Overseas Investment Amendment Regulations (No 2) 2020](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353098) (LI 2020/162)
 
 [Overseas Investment (Transitional Matters) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) (LI 2020/117)
@@ -4542,3 +4624,5 @@ Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 13
 [Overseas Investment Amendment Regulations (No 2) 2006](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404346) (SR 2006/231)
 
 [Overseas Investment Amendment Regulations 2006](../2006/67-overseas-investment-amendment-regulations-2006.md#DLM374238) (SR 2006/67)
+
+Overseas Investment Regulations 2005 (SR 2005/220): [regulation 64A](#LMS357484)
