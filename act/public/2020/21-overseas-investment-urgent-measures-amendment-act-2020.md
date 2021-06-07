@@ -9,9 +9,9 @@ assent: "2020-06-02"
 
 # Overseas Investment (Urgent Measures) Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/21/en/2021-03-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/21/en/2021-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 March 2021
+**Version as at:** 7 June 2021
 
 **Assent:** 2 June 2020
 
@@ -49,6 +49,7 @@ This Act is the Overseas Investment (Urgent Measures) Amendment Act 2020.
 <details><summary>Amendment history</summary>
 
 - Section 2(2)(a): sections 6(4), 12(7) and (8), 14(2), 15, 16, and 63(2) to (4) brought into force, on 22 March 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/8-overseas-investment-urgent-measures-amendment-act-commencement-order-2021.md#LMS447805) of the Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021 (LI 2021/8).
+- Section 2(2)(b): section 53 brought into force, on 7 June 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/130-overseas-investment-urgent-measures-amendment-act-commencement-order-no-2-2021.md#LMS495018) of the Overseas Investment (Urgent Measures) Amendment Act Commencement Order (No 2) 2021 (LI 2021/130).
 
 </details>
 
@@ -1855,19 +1856,19 @@ After [section 80](../2005/82-overseas-investment-act-2005.md#LMS79532), insert:
 
 **Overview**
 
-(1) This section makes changes to Part 3 (as inserted by [section 52](#LMS342559)).
+(1) This section makes changes to [Part 3](../2005/82-overseas-investment-act-2005.md#LMS358413) (as inserted by [section 52](#LMS342559)).
 
 **Main amendments—Part 3**
 
-(2) Replace section 81(1) with:
+(2) Replace [section 81(1)](../2005/82-overseas-investment-act-2005.md#LMS358415) with:
 
 > (1) The purpose of this Part is to manage significant national security and public order risks associated with transactions by overseas persons.
 
-(3) In Part 3, replace the subpart 1 heading with:
+(3) In [Part 3](../2005/82-overseas-investment-act-2005.md#LMS358413), replace the [subpart 1](../2005/82-overseas-investment-act-2005.md#LMS358449) heading with:
 
 > ### Subpart 1 Call-in transactions
 
-(4) Replace section 82 with:
+(4) Replace [section 82](../2005/82-overseas-investment-act-2005.md#LMS358451) with:
 
 > #### 82 What is call-in transaction and overseas investment in SIB assets
 >
@@ -1913,15 +1914,15 @@ After [section 80](../2005/82-overseas-investment-act-2005.md#LMS79532), insert:
 >   - (ii) the use of, or access to, the assets of A; or
 >   - (iii) the supply of goods or services to an intelligence or security agency.
 
-(5) Replace section 84(1) with:
+(5) Replace [section 84(1)](../2005/82-overseas-investment-act-2005.md#LMS358551) with:
 
 > (1) The Minister must review a call-in transaction that is notified under section 85 or 86.
 
-(6) Replace section 84(3) with:
+(6) Replace [section 84(3)](../2005/82-overseas-investment-act-2005.md#LMS358551) with:
 
 > (3) The Minister may review any other call-in transaction.
 
-(7) Replace section 85 with:
+(7) Replace [section 85](../2005/82-overseas-investment-act-2005.md#LMS358555) with:
 
 > #### 85 Military or dual-use technology and critical direct supplier call-in transactions
 >
@@ -1941,7 +1942,7 @@ After [section 80](../2005/82-overseas-investment-act-2005.md#LMS79532), insert:
 >
 > (5) A person who fails to comply with this section does not commit an offence under section 45.
 
-(8) Replace section 86 with:
+(8) Replace [section 86](../2005/82-overseas-investment-act-2005.md#LMS358557) with:
 
 > #### 86 Other call-in transactions
 >
@@ -1949,11 +1950,11 @@ After [section 80](../2005/82-overseas-investment-act-2005.md#LMS79532), insert:
 >
 > (2) Any overseas person or associate making the overseas investment in SIB assets may notify the regulator of a call-in transaction at any time before the date set out in regulations.
 
-(9) In section 87, replace “section 85” with “section 85 or 86” in each place.
+(9) In [section 87](../2005/82-overseas-investment-act-2005.md#LMS358580), replace “section 85” with “section 85 or 86” in each place.
 
-(10) In section 87(1)(c), replace “section 85(1)” with “section 85(2) or 86(2)”.
+(10) In [section 87(1)(c)](../2005/82-overseas-investment-act-2005.md#LMS358580), replace “section 85(1)” with “section 85(2) or 86(2)”.
 
-(11) Replace section 88(1) to (4) with:
+(11) Replace [section 88(1) to (4)](../2005/82-overseas-investment-act-2005.md#LMS358767) with:
 
 > (1) The Minister may give a direction order to a relevant acquirer, following a review of a call-in transaction, requiring compliance with the conditions of the order if the call-in transaction is or has been given effect to.
 >
@@ -1969,9 +1970,9 @@ After [section 80](../2005/82-overseas-investment-act-2005.md#LMS79532), insert:
 >
 > (5) When imposing other conditions, the Minister must have regard to New Zealand’s international obligations.
 
-(12) In section 90(a), after “section 85”, insert “or 86” in each place.
+(12) In [section 90(a)](../2005/82-overseas-investment-act-2005.md#LMS358771), after “section 85”, insert “or 86” in each place.
 
-(13) Replace section 91(2) with:
+(13) Replace [section 91(2)](../2005/82-overseas-investment-act-2005.md#LMS358773) with:
 
 > (2) Sections 88(2), (3), and (5) and 89 apply to an interim direction order as if it were a direction order.
 
@@ -2379,5 +2380,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Overseas Investment (Urgent Measures) Amendment Act Commencement Order (No 2) 2021](../../../secondary-legislation/pco-drafted/2021/130-overseas-investment-urgent-measures-amendment-act-commencement-order-no-2-2021.md#LMS495014) (LI 2021/130)
 
 [Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/8-overseas-investment-urgent-measures-amendment-act-commencement-order-2021.md#LMS447801) (LI 2021/8)
