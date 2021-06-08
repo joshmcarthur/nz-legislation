@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2021-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 8 June 2021
 
 **Assent:** 24 August 2004
 
@@ -542,7 +542,7 @@ In this Act, unless the context otherwise requires,—
 
 **publicly notify** means publish a notice—
 
-- (a) in 1 or more daily newspapers circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
+- (a) *\[Repealed\]*
 - (b) in the *Gazette*; and
 - (c) on the Internet in an electronic form that is publicly accessible at all reasonable times
 
@@ -690,6 +690,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **prescribed**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **priority building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **publicly notify** paragraph (a): repealed, on 8 June 2021, by [section 6(7)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7 **referable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **residential pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **residential property developer**: repealed, on 1 January 2015, by [section 4(4)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
@@ -958,7 +959,7 @@ Under this Act, a regional authority—
 - (a) [sections 31 to 39](#DLM306362) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority; and
 - (b) [sections 40 to 116](#DLM306376) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 228](#DLM307864), [232](#DLM307883), [276 to 281](#DLM308261), [363A](#DLM309001), [371A to 371C](#DLM5770902), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority were a reference to a regional authority.
 
-(4) For the purposes of subsection (2), [sections 31 to 116](#DLM306362) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 232](#DLM307864), [276 to 281](#DLM308261), [363A](#DLM309001), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority.
+(4) For the purposes of subsection (2), [sections 31 to 116](#DLM306362) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220](#DLM307864) to [228](#DLM307877), [232](#DLM307883), [276 to 281](#DLM308261), [363A](#DLM309001), [371A to 371C](#DLM5770902), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority.
 
 (5) The building consent authority and territorial authority must do everything reasonably practicable to liaise with the regional authority in performing functions or duties, or exercising powers, in relation to a building that includes a dam.
 
@@ -966,6 +967,7 @@ Under this Act, a regional authority—
 
 - Section 14: replaced, on 14 April 2005, by [section 5](../2005/31-building-amendment-act-2005.md#DLM340850) of the Building Amendment Act 2005 (2005 No 31).
 - Section 14(3)(b): amended, on 15 March 2008, by [section 8(1)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
+- Section 14(4): amended, on 8 June 2021, by [section 9](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307754) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 14(4): amended, on 15 March 2008, by [section 8(2)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
@@ -1353,13 +1355,19 @@ The chief executive must ensure that—
 
 (1) A person must not use a building method or product if doing so breaches a ban under [section 26](#DLM306354).
 
-(2) A person commits an offence if the person fails to comply with subsection (1).
+(2) A person who fails to comply with subsection (1)—
 
-(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $300,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $1,500,000.
+
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 27(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27(2): replaced, on 8 June 2021, by [section 16(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307870) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 27(3): repealed, on 8 June 2021, by [section 16(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307870) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -1941,14 +1949,20 @@ If a project information memorandum contains information previously supplied to 
 
 (1) If, in reliance on [section 41(1)(c) or (cb)](#DLM306377), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under [section 96](#DLM306854).
 
-(2) A person commits an offence if the person fails to apply for a certificate of acceptance in accordance with subsection (1).
+(2) A person who fails to comply with subsection (1)—
 
-(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 42(1): amended, on 17 December 2019, by [section 10](../2019/27-building-amendment-act-2019.md#LMS73645) of the Building Amendment Act 2019 (2019 No 27).
-- Section 42(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 42(2): replaced, on 8 June 2021, by [section 21](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307888) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 42(3): repealed, on 8 June 2021, by [section 21](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307888) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -2163,7 +2177,7 @@ If a project information memorandum contains information previously supplied to 
 - (a) grant the application; or
 - (b) refuse the application.
 
-(1A) The time limit is—
+(1A) The time limit is,—
 
 - (a) if the application includes plans and specifications in relation to which a national multiple-use approval has been issued, within 10 working days after receipt by the building consent authority of the application; and
 - (b) in all other cases, within 20 working days after receipt by the building consent authority of the application.
@@ -2183,6 +2197,7 @@ If a project information memorandum contains information previously supplied to 
 
 - Section 48(1): replaced, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 - Section 48(1A): inserted, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
+- Section 48(1A): amended, on 8 June 2021, by [section 23(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307892) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 48(2): amended, on 1 February 2010, by [section 17(2)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 - Section 48(3)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
@@ -2278,7 +2293,16 @@ A building consent lapses and is of no effect if the building work to which it r
 
 #### 53 Applicant for building consent liable to pay levy
 
-(1) An applicant for a building consent is liable to pay to the chief executive a levy for, or in connection with, the performance of the chief executive's functions under this Act if the building consent is granted.
+(1) An applicant for a building consent is liable to pay to the chief executive a levy if the building consent is granted.
+
+(1A) The chief executive may use the levy for, or in connection with, the performance of—
+
+- (a) the chief executive’s functions under this Act:
+- (b) the chief executive’s functions—
+  - (i) under any other Act that relates to the building sector or any part of the sector; and
+  - (ii) that relate to monitoring, overseeing, or improving—
+    - (A) the performance of the building sector or any part of the sector; or
+    - (B) regulatory systems under that other Act.
 
 (2) The levy—
 
@@ -2289,17 +2313,26 @@ A building consent lapses and is of no effect if the building work to which it r
   - (i) to the building consent authority as the agent of the chief executive; and
   - (ii) at the time the building consent is granted.
 
-(3) Subsection (2)(a)(ii) is subject to [section 431](#DLM309314).
+(3) *\[Repealed\]*
 
 (4) The chief executive may, in his or her discretion, refund all or part of the levy if the building consent lapses by paying the refund to the applicant or to the relevant building consent authority.
+
+(5) Subsection (1A)(b) does not confer on the chief executive—
+
+- (a) any function that the chief executive does not already have; or
+- (b) any obligation to use the levy for the purposes mentioned in subsection (1A)(b).
 
 1991 No 150 s 23B(1), (2)
 
 <details><summary>Amendment history</summary>
 
 - Section 53(1): replaced, on 14 April 2005, by [section 7(1)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31).
+- Section 53(1): amended, on 8 June 2021, by [section 24(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307894) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 53(1A): inserted, on 8 June 2021, by [section 24(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307894) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 53(2)(b)(ii): amended, on 14 April 2005, by [section 7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
+- Section 53(3): repealed, on 8 June 2021, by [section 24(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307894) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 53(4): inserted, on 13 March 2012, by [section 20](../2012/23-building-amendment-act-2012.md#DLM3387823) of the Building Amendment Act 2012 (2012 No 23).
+- Section 53(5): inserted, on 8 June 2021, by [section 24(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307894) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -2350,16 +2383,22 @@ If a levy has already been paid for building work for which a building consent i
 
 (2) A building consent authority must pay the levy to the territorial authority at the same time that it provides, under [section 238(2)(d)](#DLM307892), copies of information about the collection of that levy.
 
-(3) A person commits an offence if the person fails to pay the levy in accordance with this section.
+(3) A person who fails to comply with subsection (2)—
 
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(4) *\[Repealed\]*
 
 1991 No 150 s 23C(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 58(1): amended, on 14 April 2005, by [section 7(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
-- Section 58(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 58(3): replaced, on 8 June 2021, by [section 25](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307896) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 58(4): repealed, on 8 June 2021, by [section 25](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307896) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -2437,15 +2476,21 @@ If a levy has already been paid for building work for which a building consent i
 
 (3) An applicant who provides information to the chief executive under subsection (1) may request the chief executive to treat the information as confidential, and, except if compliance with the request would be contrary to any other law, the chief executive must comply with the request to the fullest extent possible.
 
-(4) A person commits an offence if the person fails to comply with a requirement to provide information under subsection (1).
+(4) A person who fails to comply with a requirement to provide information under subsection (1)—
 
-(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(5) *\[Repealed\]*
 
 1991 No 150 s 23F
 
 <details><summary>Amendment history</summary>
 
-- Section 63(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 63(4): replaced, on 8 June 2021, by [section 26](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307898) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 63(5): repealed, on 8 June 2021, by [section 26](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307898) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -2931,11 +2976,12 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (3) Subsection (1) and (2)(a) do not apply to a person to whom the owner-builder exemption applies in respect of the restricted building work in question.
 
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 85: replaced, on 13 March 2012, by [section 23](../2012/23-building-amendment-act-2012.md#DLM3387837) of the Building Amendment Act 2012 (2012 No 23).
+- Section 85(4): amended, on 8 June 2021, by [section 27](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307909) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 85(4): amended, on 1 July 2017, by [section 9](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5719550) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
@@ -2960,14 +3006,17 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (1B) This section does not apply in the case of any unpaid friend or family member of an owner-builder who is engaged to assist the owner-builder in carrying out restricted building work.
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
+(2) A person who commits an offence under this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 86(1): replaced, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
 - Section 86(1A): inserted, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
 - Section 86(1B): inserted, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
-- Section 86(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 86(2): replaced, on 8 June 2021, by [section 28](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307912) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -3020,11 +3069,12 @@ All restricted building work must be carried out or supervised by a licensed bui
   - (i) before the building work begins, if it is a notice required by subsection (2):
   - (ii) as soon as practicable, if it is a notice required by subsection (3).
 
-(5) A person who contravenes this section commits an offence and is liable to a fine not exceeding $20,000.
+(5) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 13 March 2012, by [section 26](../2012/23-building-amendment-act-2012.md#DLM3387841) of the Building Amendment Act 2012 (2012 No 23).
+- Section 87A(5): amended, on 8 June 2021, by [section 29](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307914) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -3667,7 +3717,10 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - (b) displays a false or misleading building warrant of fitness; or
 - (c) displays a building warrant of fitness otherwise than in accordance with this section.
 
-(6) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
+(6) A person who commits an offence under this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 (7) In subsection (3)(d), a reference to an independently qualified person is a reference to the independently qualified person or independently qualified persons who carried out or supervised the inspection, maintenance, and reporting procedures stated in the compliance schedule during the previous 12 months.
 
@@ -3679,7 +3732,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - Section 108(3)(d): amended, on 13 March 2012, by [section 47(1)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 - Section 108(4): amended, on 13 March 2012, by [section 47(2)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 - Section 108(5)(aa): inserted, on 15 March 2008, by [section 24](../2008/4-building-amendment-act-2008.md#DLM1149787) of the Building Amendment Act 2008 (2008 No 4).
-- Section 108(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 108(6): replaced, on 8 June 2021, by [section 33](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307922) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 108(7): replaced, on 13 March 2012, by [section 47(3)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
@@ -3816,15 +3869,21 @@ An owner of a building for which a compliance schedule has been issued must—
 - (b) to extend the life of a building that has a specified intended life; or
 - (c) to subdivide land in a manner that affects a building.
 
-(3) A person commits an offence if the person fails to comply with subsection (2).
+(3) A person who fails to comply with subsection (2)—
 
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $5,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $25,000.
+
+(4) *\[Repealed\]*
 
 1991 No 150 s 46(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 114(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 114(3): replaced, on 8 June 2021, by [section 34](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307924) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 114(4): repealed, on 8 June 2021, by [section 34](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307924) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -3838,7 +3897,7 @@ An owner of a building must not change the use of the building,—
 - (b) in any other case, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use,—
   - (i) will comply, as nearly as is reasonably practicable, with every provision of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relates to the following:
     - (A) means of escape from fire, protection of other property, sanitary facilities, structural performance, and fire-rating performance:
-    - (B) access and facilities for people with disabilities (if this is a requirement under [section 118](#DLM306890)); and
+    - (B) access and facilities for persons with disabilities (if this is a requirement under [section 118](#DLM306890)); and
   - (ii) will,—
     - (A) if it complied with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the change of use, continue to comply with those provisions; or
     - (B) if it did not comply with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the change of use, continue to comply at least to the same extent as it did then comply.
@@ -3848,6 +3907,7 @@ An owner of a building must not change the use of the building,—
 <details><summary>Amendment history</summary>
 
 - Section 115(b): replaced, on 28 November 2013, by [section 24](../2013/100-building-amendment-act-2013.md#DLM4818925) of the Building Amendment Act 2013 (2013 No 100).
+- Section 115(b)(i)(B): amended, on 8 June 2021, by [section 35](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307944) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -4264,7 +4324,9 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 (1) A person who fails to comply with a notice issued under [section 124(2)(c)](#DLM307300) that is given to that person under [section 125(2)](#DLM307301)—
 
 - (a) commits an offence; and
-- (b) is liable to a fine not exceeding $200,000.
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $300,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $1,500,000.
 
 (2) A person who fails to comply with [section 128(2)](#DLM307304)—
 
@@ -4275,6 +4337,7 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 
 - Section 128A: inserted, on 28 November 2013, by [section 35](../2013/100-building-amendment-act-2013.md#DLM3957291) of the Building Amendment Act 2013 (2013 No 100).
 - Section 128A heading: amended, on 1 July 2017, by [section 20](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616121) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 128A(1)(b): replaced, on 8 June 2021, by [section 36](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308170) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -5072,7 +5135,9 @@ If a territorial authority determines that a building meets between 0% and 10% o
 (1) The owner of a building or a part of a building that is subject to an EPB notice who fails to complete seismic work on the building or part by the deadline that applies under [section 133AM](#DLM7333546)—
 
 - (a) commits an offence; and
-- (b) is liable on conviction to a fine not exceeding $200,000.
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $300,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $1,500,000.
 
 **Failures relating to EPB notices and EPB exemption notices**
 
@@ -5088,7 +5153,10 @@ If a territorial authority determines that a building meets between 0% and 10% o
 - (a) the person is required under [section 133AP(2)(a)](#DLM7340996) to notify the territorial authority when an EPB notice or an EPB exemption notice ceases to be attached on or adjacent to a building or becomes illegible; and
 - (b) the person fails to notify the territorial authority in accordance with that section.
 
-(4) A person who commits an offence under subsection (2) or (3) is liable on conviction to a fine not exceeding $20,000.
+(4) A person who commits an offence under subsection (2) or (3) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 **Failure to comply with safety requirements**
 
@@ -5100,6 +5168,8 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AU: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AU(1)(b): replaced, on 8 June 2021, by [section 37(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308172) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 133AU(4): replaced, on 8 June 2021, by [section 37(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308172) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -5400,7 +5470,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 (1) A person who designates an area under [section 133BC](#LMS297695) must, as soon as practicable, notify the public of the designation by publishing the designation on an Internet site that is publicly accessible free of charge.
 
-(2) If it is not practicable to comply with subsection (1), the person must publicly notify the designation by any other means that the person considers appropriate in the circumstances.
+(2) If it is not practicable to comply with subsection (1), the person must notify the public of the designation by any other means that the person considers appropriate in the circumstances.
 
 (3) Notice under this section must—
 
@@ -5413,6 +5483,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133BE: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BE(2): amended, on 8 June 2021, by [section 38](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308174) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -6327,11 +6398,14 @@ A dam that is a canal that must be classified under [section 134B](#DLM5769558) 
 
 #### 134C Offence of failing to classify dam
 
-A person to whom [section 134](#DLM307314) applies who fails to classify the dam in accordance with [section 134B](#DLM5769558) commits an offence and is liable on conviction to a fine not exceeding $20,000.
+A person to whom [section 134](#DLM307314) applies who fails to classify the dam in accordance with [section 134B](#DLM5769558) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 134C: inserted, on 28 November 2013, by [section 39](../2013/100-building-amendment-act-2013.md#DLM3957299) of the Building Amendment Act 2013 (2013 No 100).
+- Section 134C: replaced, on 8 June 2021, by [section 39](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308176) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -6420,11 +6494,14 @@ Despite [sections 134 to 136](#DLM307314),—
 
 (4) A person commits an offence if the person fails to comply with a regional authority's direction under subsection (1)(a).
 
-(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(5) A person who commits an offence under this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $20,000:
+- (b) in the case of a body corporate, to a fine not exceeding $60,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 138(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 138(5): replaced, on 8 June 2021, by [section 40](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308178) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -6462,7 +6539,10 @@ Despite [sections 134 to 136](#DLM307314),—
 
 (3) A person commits an offence if the person fails to comply with subsection (2).
 
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
+(4) A person who commits an offence under this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 (5) To avoid doubt, a person may do both of the following in respect of the same dam if the person is a recognised engineer:
 
@@ -6472,7 +6552,7 @@ Despite [sections 134 to 136](#DLM307314),—
 <details><summary>Amendment history</summary>
 
 - Section 140(1): amended, on 28 November 2013, by [section 41](../2013/100-building-amendment-act-2013.md#DLM3957607) of the Building Amendment Act 2013 (2013 No 100).
-- Section 140(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 140(4): replaced, on 8 June 2021, by [section 41](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308180) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -6551,11 +6631,14 @@ Despite [sections 140 to 143](#DLM307321),—
 
 (4) A person commits an offence if the person fails to comply with a direction under subsection (1)(a).
 
-(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $10,000.
+(5) A person who commits an offence under this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 145(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 145(5): replaced, on 8 June 2021, by [section 42](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308182) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -6703,7 +6786,15 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 - (b) displays a false or misleading dam compliance certificate; or
 - (c) displays a dam compliance certificate otherwise than in accordance with this section.
 
-(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(5) A person who commits an offence under subsection (4)(a) or (c) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $20,000:
+- (b) in the case of a body corporate, to a fine not exceeding $60,000.
+
+(6) A person who commits an offence under subsection (4)(b) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
 1991 No 150 s 45(1), (2)
 
@@ -6711,7 +6802,8 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 
 - Section 150(2)(b): replaced, on 28 November 2013, by [section 46(1)](../2013/100-building-amendment-act-2013.md#DLM3957610) of the Building Amendment Act 2013 (2013 No 100).
 - Section 150(2)(f)(i)(B): replaced, on 28 November 2013, by [section 46(2)](../2013/100-building-amendment-act-2013.md#DLM3957610) of the Building Amendment Act 2013 (2013 No 100).
-- Section 150(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150(5): replaced, on 8 June 2021, by [section 43](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308184) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 150(6): inserted, on 8 June 2021, by [section 43](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308184) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -6823,12 +6915,15 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 
 (3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
 
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
+(4) A person who commits an offence under this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $300,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 154(2): repealed, on 1 July 2017, by [section 25](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717774) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
-- Section 154(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 154(4): replaced, on 8 June 2021, by [section 44](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308186) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -7229,7 +7324,10 @@ In this subpart, unless the context otherwise requires,—
 
 (1AA) A person commits an offence who fails to comply with a notice to fix a means of restricting access to a residential pool.
 
-(1AB) A person who commits an offence against subsection (1AA) is liable on conviction to a fine not exceeding $5,000.
+(1AB) A person who commits an offence against subsection (1AA) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $20,000:
+- (b) in the case of a body corporate, to a fine not exceeding $60,000.
 
 (1) A person commits an offence if the person fails to comply with any other notice to fix under this Act.
 
@@ -7238,7 +7336,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 168(1AA): inserted, on 1 January 2017, by [section 13(1)](../2016/71-building-pools-amendment-act-2016.md#DLM6581349) of the Building (Pools) Amendment Act 2016 (2016 No 71).
-- Section 168(1AB): inserted, on 1 January 2017, by [section 13(1)](../2016/71-building-pools-amendment-act-2016.md#DLM6581349) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 168(1AB): replaced, on 8 June 2021, by [section 45](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307926) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 168(1): amended, on 1 January 2017, by [section 13(2)](../2016/71-building-pools-amendment-act-2016.md#DLM6581349) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 168(2): amended, on 1 January 2017, by [section 13(3)](../2016/71-building-pools-amendment-act-2016.md#DLM6581349) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 168(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -7950,22 +8048,22 @@ The chief executive must, as soon as practicable after receiving an application 
 
 <a id="DLM307817"></a>
 
-#### 199 Offence for person to perform functions of building consent authority or regional authority if person not registered, etc
+#### 199 Offence to perform functions of building consent authority if not authorised
 
-(1) A person commits an offence if the person performs any of the functions of a building consent authority without being registered under [section 191](#DLM307390).
+(1) A person who is not a building consent authority must not perform any of the functions of a building consent authority under this Act.
 
-(2) A person commits an offence if the person—
+(2) A person who is a building consent authority but not a territorial authority or regional authority must not perform any of the functions of a building consent authority under this Act that are not within the person’s scope of accreditation.
 
-- (a) is a building consent authority that is not a territorial authority or a regional authority; and
-- (b) performs any of the functions of a building consent authority that do not correspond with, or are not within, the person's scope of accreditation.
+(3) A person who fails to comply with subsection (1) or (2)—
 
-(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $300,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $1,500,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 199(1): amended, on 14 April 2005, by [section 16(2)(h)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
-- Section 199(2)(a): amended, on 14 April 2005, by [section 3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
-- Section 199(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 199: replaced, on 8 June 2021, by [section 50](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308190) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -8167,7 +8265,7 @@ The power to enter land or buildings under [section 204(2)](#DLM307842) is subje
 
 - (a) a reference to this section; and
 - (b) the full name of the person; and
-- (c) a statement of the powers conferred by this section.
+- (c) a statement of the powers conferred by [section 204](#DLM307842).
 
 (2) A person who does not have a warrant supplied under this section must not represent himself or herself to be the holder of a warrant.
 
@@ -8176,13 +8274,17 @@ The power to enter land or buildings under [section 204(2)](#DLM307842) is subje
 - (a) fails to comply with subsection (2); or
 - (b) impersonates or falsely pretends to be a person named in a warrant supplied under this section.
 
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(4) A person who commits an offence under subsection (3)(a) is liable on conviction to a fine not exceeding $5,000.
+
+(5) A person who commits an offence under subsection (3)(b) is liable on conviction to a fine not exceeding $50,000.
 
 1991 No 150 s 79(4), (6)
 
 <details><summary>Amendment history</summary>
 
-- Section 206(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 206(1)(c): amended, on 8 June 2021, by [section 54(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308212) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 206(4): replaced, on 8 June 2021, by [section 54(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308212) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 206(5): inserted, on 8 June 2021, by [section 54(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308212) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -9058,13 +9160,13 @@ An authorised officer must, on entering private land and when requested at any s
 
 (1) A person commits an offence if the person impersonates or falsely pretends to be an authorised officer named in a warrant referred to in [section 224](#DLM307873).
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $50,000.
 
 1991 No 150 s 80(h)
 
 <details><summary>Amendment history</summary>
 
-- Section 225(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 225(2): amended, on 8 June 2021, by [section 60](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308229) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -10439,15 +10541,21 @@ An application to become licensed under this subpart must be made to the Registr
 
 #### 289 Duty to produce evidence of being licensed
 
-A licensed building practitioner must, if asked by any person, produce for inspection by the person either—
+(1) A licensed building practitioner must, if asked by any person, produce for inspection by the person either—
 
 - (a) the evidence of being licensed sent to the licensed building practitioner under [section 288(1)(b)](#DLM308601); or
 - (b) a copy of that evidence.
 
+(2) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $50,000.
+
 <details><summary>Amendment history</summary>
 
 - Section 289 heading: amended, on 15 March 2008, by [section 60(1)](../2008/4-building-amendment-act-2008.md#DLM1149841) of the Building Amendment Act 2008 (2008 No 4).
-- Section 289(a): amended, on 15 March 2008, by [section 60(2)](../2008/4-building-amendment-act-2008.md#DLM1149841) of the Building Amendment Act 2008 (2008 No 4).
+- Section 289(1)(a): amended, on 15 March 2008, by [section 60(2)](../2008/4-building-amendment-act-2008.md#DLM1149841) of the Building Amendment Act 2008 (2008 No 4).
+- Section 289(2): inserted, on 8 June 2021, by [section 72](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308147) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -10729,9 +10837,15 @@ The purpose of the register is—
 - (a) means any change in the information that the person has provided to the Registrar under this subpart; and
 - (b) includes any change that may be prescribed (if any).
 
+(3) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $5,000.
+
 <details><summary>Amendment history</summary>
 
 - Section 302(1): amended, on 15 March 2008, by [section 74](../2008/4-building-amendment-act-2008.md#DLM1149856) of the Building Amendment Act 2008 (2008 No 4).
+- Section 302(3): inserted, on 8 June 2021, by [section 73](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308149) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -10900,22 +11014,23 @@ The functions of the Registrar are—
 
 #### 314 Offences relating to licensing
 
-(1) A person commits an offence if the person holds himself or herself out as a person who is licensed to carry out or supervise building work or building inspection work, or building work or building inspection work of a certain type, while not being so licensed.
+(1) A person must not hold themselves out as a person who is licensed to carry out or supervise building work or building inspection work, or building work or building inspection work of a certain type, while not being so licensed.
 
-(2) A person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $20,000.
+(2) A person who fails to comply with subsection (1)—
 
-(3) A person commits an offence if the person—
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $50,000.
 
-- (a) fails to produce evidence of being licensed as required by [section 289](#DLM308603); or
-- (b) fails to give written notice of a change in circumstances in accordance with [section 302](#DLM308621).
+(3) *\[Repealed\]*
 
-(4) A person who commits an offence under subsection (3) is liable on conviction to a fine not exceeding $5,000.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 314(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 314(3)(a): amended, on 15 March 2008, by [section 78](../2008/4-building-amendment-act-2008.md#DLM1149860) of the Building Amendment Act 2008 (2008 No 4).
-- Section 314(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 314(1): amended, on 8 June 2021, by [section 74(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308054) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 314(2): replaced, on 8 June 2021, by [section 74(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308054) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 314(3): repealed, on 8 June 2021, by [section 74(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308054) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 314(4): repealed, on 8 June 2021, by [section 74(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308054) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -11177,15 +11292,18 @@ If money payable by a person under [section 318(1)(f) or (4)](#DLM308643) remain
 
 #### 326 Failure to comply with summons
 
-(1) A person summoned under [section 323](#DLM308649) commits an offence if he or she, without sufficient cause,—
+(1) A person summoned under [section 323](#DLM308649) must—
 
-- (a) fails to attend in accordance with the summons; or
-- (b) does not give evidence when required to do so; or
-- (c) does not give evidence under oath when required to do so; or
-- (d) does not answer any question that is lawfully asked by the Board; or
-- (e) does not provide any documents, things, or information that the summons requires the person to provide.
+- (a) attend in accordance with the summons; and
+- (b) give evidence when required to do so; and
+- (c) give evidence under oath when required to do so; and
+- (d) answer any question that is lawfully asked by the Board; and
+- (e) provide any documents, things, or information that the summons requires the person to provide.
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $2,000.
+(2) A person who fails to comply with subsection (1) without sufficient cause—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $5,000.
 
 (3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under [section 325](#DLM308651) have not been paid or tendered to him or her.
 
@@ -11193,7 +11311,17 @@ If money payable by a person under [section 318(1)(f) or (4)](#DLM308643) remain
 
 <details><summary>Amendment history</summary>
 
-- Section 326(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 326(1): amended, on 8 June 2021, by [section 75(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(a): amended, on 8 June 2021, by [section 75(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(a): amended, on 8 June 2021, by [section 75(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(b): amended, on 8 June 2021, by [section 75(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(b): amended, on 8 June 2021, by [section 75(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(c): amended, on 8 June 2021, by [section 75(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(c): amended, on 8 June 2021, by [section 75(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(d): amended, on 8 June 2021, by [section 75(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(d): amended, on 8 June 2021, by [section 75(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(1)(e): amended, on 8 June 2021, by [section 75(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 326(2): replaced, on 8 June 2021, by [section 75(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308267) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -11668,7 +11796,8 @@ This Part protects consumers (referred to in this Part as **clients**) in relati
 **residential building contract**—
 
 - (a) means a contract under which one person (the **building contractor**) agrees with another person (the **client**) to do building work for the client in relation to a household unit; but
-- (b) does not include a subcontracting agreement between a building contractor and a building subcontractor.
+- (b) does not include a subcontracting agreement between a building contractor and a building subcontractor; and
+- (c) does not include an agreement that relates to the purchase from a registered MCM of a modular component that is a household unit where the purchaser of the modular component intends to on-sell it.
 
 (2) On [section 6(8)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 coming into force, and in the following order,—
 
@@ -11681,6 +11810,8 @@ This Part protects consumers (referred to in this Part as **clients**) in relati
 <details><summary>Amendment history</summary>
 
 - Section 362B: inserted, on 1 January 2015, by [section 56](../2013/100-building-amendment-act-2013.md#DLM3957621) of the Building Amendment Act 2013 (2013 No 100).
+- Section 362B(1) **residential building contract** paragraph (b): replaced, on 8 June 2021, by [section 76](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS440971) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362B(1) **residential building contract** paragraph (c): inserted, on 8 June 2021, by [section 76](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS440971) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -11722,13 +11853,21 @@ Nothing in this Part limits or derogates from the provisions of the [Fair Tradin
 
 (4) A person who contravenes subsection (2)(a) or (b) commits an infringement offence and is liable to a fine not exceeding $2,000.
 
-(5) A person commits an offence who, in any communication or document required to be made or given under subsection (2)(a), knowingly makes a statement that is false or misleading in a material particular or knowingly makes a material omission.
+(5) A person must not, in any communication or document required to be made or given under subsection (2)(a), knowingly make a statement that is false or misleading in a material particular or knowingly make a material omission.
 
-(6) A person who commits an offence under subsection (5) is liable on conviction to a fine not exceeding $20,000.
+(6) A person who fails to comply with subsection (5)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $150,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 362D: inserted, on 1 January 2015, by [section 56](../2013/100-building-amendment-act-2013.md#DLM3957621) of the Building Amendment Act 2013 (2013 No 100).
+- Section 362D(5): amended, on 8 June 2021, by [section 77(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308269) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362D(5): amended, on 8 June 2021, by [section 77(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308269) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362D(6): replaced, on 8 June 2021, by [section 77(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308269) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12180,16 +12319,23 @@ The purpose of regulations prescribing information and documentation under [sect
 
 #### 362V Offence for commercial on-seller to transfer household unit without code compliance certificate
 
-(1) A commercial on-seller commits an offence if the commercial on-seller does either or both of the following things before a code compliance certificate is issued in relation to a household unit:
+(1) A commercial on-seller must not do either of the following things before a code compliance certificate is issued in relation to a household unit:
 
-- (a) completes a sale of the household unit:
-- (b) allows a purchaser of the household unit to enter into possession of the household unit.
+- (a) complete a sale of the household unit:
+- (b) allow a purchaser of the household unit to enter into possession of the household unit.
 
 (2) Subsection (1) does not apply if the commercial on-seller and the purchaser of the household unit enter into a written agreement, in the form (if any) prescribed by regulations made under this Act, that the commercial on-seller may do either or both of the things referred to in that subsection before a code compliance certificate is issued in relation to the household unit concerned.
 
-(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
+(3) If a household unit is a modular component manufactured by a registered MCM who is certified to design and manufacture it, subsection (1) does not apply to the sale of the household unit by the manufacturer.
 
 (4) Subsection (1) does not apply if the contract for the sale and purchase of the household unit was entered into before 30 November 2004.
+
+(4A) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $300,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $1,500,000.
 
 (5) In this section, **commercial on-seller** means a person who, in trade, does any of the following things in relation to a household unit for the purpose of selling the household unit:
 
@@ -12208,6 +12354,11 @@ The purpose of regulations prescribing information and documentation under [sect
 <details><summary>Amendment history</summary>
 
 - Section 362V: inserted, on 1 January 2015, by [section 56](../2013/100-building-amendment-act-2013.md#DLM3957621) of the Building Amendment Act 2013 (2013 No 100).
+- Section 362V(1): amended, on 8 June 2021, by [section 83(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362V(1)(a): amended, on 8 June 2021, by [section 83(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362V(1)(b): amended, on 8 June 2021, by [section 83(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362V(3): replaced, on 8 June 2021, by [section 83(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362V(4A): inserted, on 8 June 2021, by [section 83(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12353,7 +12504,7 @@ The purpose of regulations prescribing information and documentation under [sect
 
 #### 365 Offence to fail to comply with direction of authorised person
 
-(1) A person commits an offence if the person intentionally fails to comply with a direction given by a person who is authorised to give the direction by this Act or by the regulations.
+(1) A person must comply with a direction given by a person who is authorised to give the direction by this Act or by the regulations.
 
 (1A) This section does not apply to a failure to comply with a direction that is an offence under—
 
@@ -12362,14 +12513,20 @@ The purpose of regulations prescribing information and documentation under [sect
 - (c) [section 133BW(10)](#LMS297723):
 - (d) [section 133BX(10)](#LMS297724).
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who intentionally fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $20,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $60,000.
 
 1991 No 150 s 80(g)
 
 <details><summary>Amendment history</summary>
 
+- Section 365(1): amended, on 8 June 2021, by [section 85(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308058) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 365(1A): inserted, on 17 December 2019, by [section 21](../2019/27-building-amendment-act-2019.md#LMS73758) of the Building Amendment Act 2019 (2019 No 27).
-- Section 365(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 365(2): replaced, on 8 June 2021, by [section 85(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308058) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12377,18 +12534,24 @@ The purpose of regulations prescribing information and documentation under [sect
 
 #### 366 Offence to impersonate building consent authority or regional authority, etc
 
-(1) A person commits an offence if the person impersonates—
+(1) A person must not impersonate—
 
 - (a) a building consent authority or regional authority; or
 - (b) an officer or employee of a building consent authority or regional authority.
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $150,000.
 
 1991 No 150 s 80(h)
 
 <details><summary>Amendment history</summary>
 
-- Section 366(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 366(1): amended, on 8 June 2021, by [section 86(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308275) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 366(2): replaced, on 8 June 2021, by [section 86(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308275) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12396,18 +12559,24 @@ The purpose of regulations prescribing information and documentation under [sect
 
 #### 367 Offence to obstruct execution of powers under this Act
 
-(1) A person commits an offence if the person wilfully obstructs, hinders, or resists a person in the execution of powers conferred on that person by this Act or by the regulations.
+(1) A person must not wilfully obstruct, hinder, or resist a person in the execution of powers conferred on that person by this Act or by the regulations.
 
 (1A) This section does not apply to conduct that is an offence under [section 207S](#LMS299308).
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $150,000.
 
 1991 No 150 s 80(j)
 
 <details><summary>Amendment history</summary>
 
+- Section 367(1): amended, on 8 June 2021, by [section 87(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308277) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 367(1A): inserted, on 17 December 2019, by [section 22](../2019/27-building-amendment-act-2019.md#LMS73759) of the Building Amendment Act 2019 (2019 No 27).
-- Section 367(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 367(2): replaced, on 8 June 2021, by [section 87(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308277) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12417,21 +12586,29 @@ The purpose of regulations prescribing information and documentation under [sect
 
 #### 368 Offence to remove or deface notices
 
-(1) A person commits an offence if the person—
+(1) A person must not—
 
-- (a) wilfully removes or defaces any notice published under this Act; or
-- (b) incites another person to do so.
+- (a) wilfully remove or deface any notice published under this Act; or
+- (b) incite another person to do so.
 
 (1A) This section does not apply to conduct that is an offence under [section 133BT(6)](#LMS297719).
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $150,000.
 
 1991 No 150 s 80(k)
 
 <details><summary>Amendment history</summary>
 
+- Section 368(1): amended, on 8 June 2021, by [section 88(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308060) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 368(1)(a): amended, on 8 June 2021, by [section 88(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308060) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 368(1)(b): amended, on 8 June 2021, by [section 88(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308060) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 368(1A): inserted, on 17 December 2019, by [section 23](../2019/27-building-amendment-act-2019.md#LMS73760) of the Building Amendment Act 2019 (2019 No 27).
-- Section 368(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 368(2): replaced, on 8 June 2021, by [section 88(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308060) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12439,16 +12616,24 @@ The purpose of regulations prescribing information and documentation under [sect
 
 #### 369 Offence to make false or misleading statement
 
-(1) A person commits an offence if the person, in any communication, application, or document that is required to be made or given under this Act or by the regulations,—
+(1) A person must not, in any communication, application, or document that is required to be made or given under this Act or by the regulations,—
 
-- (a) knowingly makes a written or oral statement that is false or misleading in a material particular; or
-- (b) knowingly makes a material omission.
+- (a) knowingly make a written or oral statement that is false or misleading in a material particular; or
+- (b) knowingly make a material omission.
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $20,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $60,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 369(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 369(1): amended, on 8 June 2021, by [section 89(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308279) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 369(1)(a): amended, on 8 June 2021, by [section 89(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308279) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 369(1)(b): amended, on 8 June 2021, by [section 89(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308279) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 369(2): replaced, on 8 June 2021, by [section 89(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308279) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12551,11 +12736,12 @@ In this section and [sections 371 to 374](#DLM309022),—
 
 (1) A person commits an offence if the person impersonates or falsely pretends to be an enforcement officer named in a warrant issued under [section 371B(3)](#DLM5770904).
 
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 371D: inserted, on 28 November 2013, by [section 62](../2013/100-building-amendment-act-2013.md#DLM3957667) of the Building Amendment Act 2013 (2013 No 100).
+- Section 371D(2): amended, on 8 June 2021, by [section 90](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308281) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
 
@@ -12659,7 +12845,7 @@ Any of the following persons may file a charging document for an offence against
 
 #### 378 Time limit for filing charging document
 
-Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date when the matter giving rise to the charge first became known, or should have become known, to any of the following persons:
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date when the matter giving rise to the charge first became known, or should have become known, to any of the following persons:
 
 - (a) the chief executive; or
 - (b) a territorial authority; or
@@ -12670,6 +12856,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 378: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 378: amended, on 8 June 2021, by [section 91](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308062) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 378(ca): inserted, on 17 December 2019, by [section 25](../2019/27-building-amendment-act-2019.md#LMS73762) of the Building Amendment Act 2019 (2019 No 27).
 
 </details>
@@ -13219,7 +13406,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (iii) the location of, and hours of access to, the register:
   - (iv) search criteria for the register:
 - (h) prescribing the way in which a disciplinary matter must be considered and decided on by the Board, and the way in which decisions on that matter must be implemented:
-- (i) prescribing the manner in which rules are to be made, amended, or revoked, including the requirements for consultation with persons affected by the proposed rules:
+- (i) prescribing the manner in which rules made under [section 353](#DLM308684) are to be made, amended, or revoked, including the requirements for consultation with persons affected by the proposed rules:
 
 **Acceptance of independently qualified pool inspectors:**
 
@@ -13228,7 +13415,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 **General matters:**
 
 - (j) prescribing procedures for regulating and controlling the construction, maintenance, and demolition of buildings:
-- (k) prescribing the form or content of applications, or any other documentation or information required under this Act:
+- (k) prescribing the form or content of applications, or any other documentation or information that is required to accompany applications or is otherwise required under this Act:
 - (ka) prescribing eligibility criteria for national multiple-use approvals:
 - (kb) prescribing the period of time within which the chief executive must decide, under [section 30E(1)](#DLM2719421), whether to issue a national multiple-use approval:
 - (kc) defining the minor customisations that may be made to plans and specifications in relation to which a national multiple-use approval has been issued when incorporating those plans and specifications into a building consent:
@@ -13252,10 +13439,45 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (t) prescribing the criteria and standards that an applicant must meet to be accredited as—
   - (i) a building consent authority; or
   - (ii) *\[Repealed\]*
-  - (iii) a dam owner; or
-  - (iv) a product certification body:
-- (ta) prescribing the fees payable for an audit under [section 249(a)](#DLM308212), [257(a)](#DLM308231), or [262(1)(a)](#DLM308240), or the rate at which, or method by which, those fees are to be calculated:
-- (u) prescribing the criteria and standards that a product certification body must apply in determining applications for a product certificate under [section 269](#DLM308249) (which must include, without limitation, criteria and standards about the effects on human health of particular building methods or products):
+  - (iii) a dam owner:
+  - (iv) *\[Repealed\]*
+- (ta) prescribing the fees payable for an audit under [section 249(a)](#DLM308212) or [257](#DLM308231), or the rate at which, or method by which, those fees are to be calculated:
+- (tb) prescribing, in relation to product certification bodies,—
+  - (i) the fees payable under [section 262A](#DLM1221626) for an audit or the rate at which, or method by which, those fees are to be calculated:
+  - (ii) for the purposes of [section 263(1)](#DLM308242),—
+    - (A) requirements for policies, procedures, and systems:
+    - (B) other criteria and standards for accreditation:
+  - (iii) for the purposes of section 267A,—
+    - (A) requirements to have adequate means to cover civil liabilities:
+    - (B) other criteria and standards for registration:
+- (u) prescribing, in relation to product certification bodies,—
+  - (i) the criteria and standards for certification of a building product or building method for the purposes of [section 269](#DLM308249) (which must include, without limitation, criteria and standards about the effects on human health of the building product or building methods):
+  - (ii) in relation to reviews under [section 270](#DLM308250), matters that a registered PCB must take into account, and requirements that a registered PCB must comply with, in carrying out an audit:
+- (ua) prescribing the kinds of building products that are modular components for the purposes of the definition of modular component in [section 7](#DLM306054):
+- (ub) prescribing, in relation to modular component manufacturer certification bodies,—
+  - (i) for the purposes of section 272J(1),—
+    - (A) requirements for policies, procedures, and systems:
+    - (B) other criteria and standards for accreditation:
+  - (ii) in relation to audits under section 272K,—
+    - (A) the frequency with which audits must be conducted:
+    - (B) matters that an MCMC accreditation body must take into account in carrying out an audit:
+    - (C) other requirements that an MCMC accreditation body must comply with in carrying out an audit:
+    - (D) the fees payable for an audit or the rate at which, or method by which, those fees are to be calculated:
+  - (iii) for the purposes of section 272N,—
+    - (A) requirements to have adequate means to cover civil liabilities:
+    - (B) other criteria and standards for registration:
+- (uc) prescribing, in relation to modular component manufacturers,—
+  - (i) for the purposes of section 272U(1),—
+    - (A) requirements for policies, procedures, and systems:
+    - (B) other criteria and standards for certification:
+  - (ii) in relation to audits under section 272V,—
+    - (A) the frequency with which audits must be conducted:
+    - (B) matters that a registered MCMCB must take into account in carrying out an audit:
+    - (C) other requirements that a registered MCMCB must comply with in carrying out an audit:
+  - (iii) for the purposes of section 272Y,—
+    - (A) requirements to have adequate means to cover civil liabilities:
+    - (B) other criteria and standards for registration:
+- (ud) prescribing the information to be included in, and other requirements for, manufacturers’ certificates for modular components for the purposes of section 272ZF:
 - (v) determining or fixing scales of charges or other criteria for the purpose of fixing charges by the chief executive under [Part 3](#DLM307363):
 - (w) prescribing—
   - (i) the matters in respect of which fees are payable under this Act, and the amount of those fees; or
@@ -13272,6 +13494,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (xd) prescribing the minimum price for building work for the purposes of [section 362F(1)](#DLM6371124) or prescribing the methodology for calculating that minimum price, or both:
 - (xe) prescribing the content of, or information or clauses or terms that must be contained in, a residential building contract for the purposes of [section 362F(2)(c)](#DLM6371124):
 - (xf) prescribing any or all of the information and documentation for the purposes of [section 362T(2)](#DLM6371148):
+- (xg) prescribing information requirements for building products for the purposes of section 362VA:
 - (y) specifying infringement offences for the purposes of this Act:
 - (z) setting the infringement fee for each infringement offence (which may not exceed $20,000):
 - (za) prescribing the forms that must be used for issuing an infringement notice:
@@ -13289,8 +13512,10 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(d)(iii): amended, on 15 March 2008, by [section 87(1)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(da): inserted, on 13 March 2012, by [section 83(2)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
 - Section 402(1)(e): amended, on 13 March 2012, by [section 83(3)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
+- Section 402(1)(i): amended, on 8 June 2021, by [section 95(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(ia) heading: inserted, on 1 January 2017, by [section 16](../2016/71-building-pools-amendment-act-2016.md#DLM6982800) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 402(1)(ia): inserted, on 1 January 2017, by [section 16](../2016/71-building-pools-amendment-act-2016.md#DLM6982800) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 402(1)(k): amended, on 8 June 2021, by [section 95(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(ka): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
 - Section 402(1)(kb): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
 - Section 402(1)(kc): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
@@ -13303,7 +13528,15 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(qa): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(qb): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(t)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
+- Section 402(1)(t)(iv): repealed, on 8 June 2021, by [section 95(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(ta): inserted, on 15 March 2008, by [section 87(4)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+- Section 402(1)(ta): amended, on 8 June 2021, by [section 95(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(tb): inserted, on 8 June 2021, by [section 95(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(u): replaced, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(ua): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(ub): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(uc): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(ud): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(w): replaced, on 15 March 2008, by [section 87(5)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(wa): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(wb): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
@@ -13315,6 +13548,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(xd): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(xe): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(xf): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xg): inserted, on 8 June 2021, by [section 95(7)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(zb): amended, on 1 January 2015, by [section 67(3)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
@@ -15910,6 +16144,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21): [Part 1](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS264849)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
