@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 10 June 2021
 
 Jerry Mateparae, Governor-General
 
@@ -560,7 +560,7 @@ The maximum rate of a dependant’s pension payable under [section 76](../../../
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 7 December 2015, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 20150 (LI 2015/251).
+- Heading: inserted, on 7 December 2015, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
 
 </details>
 
@@ -1558,7 +1558,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 <details><summary>Amendment history</summary>
 
 - Regulation 74: replaced, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
-- Regulation 74: amended, on 1 April 2019, by [regulation 5](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156071) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
+- Regulation 74: amended, on 1 April 2019, by [regulation 5](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156071) of the Veterans' Support Amendment Regulations 2019 (LI 2019/44).
 
 </details>
 
@@ -1582,7 +1582,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | acoustic neuroma | 96/2019 | 97/2019 |
 | acquired cataract | 87/2016 | 88/2016 |
 | acute articular cartilage tear | 21/2019 | 22/2019 |
-| acute infectious mononucleosis | 3/2012 | 4/2012 |
+| acute infectious mononucleosis | 17/2021 | 18/2021 |
 | acute lymphoblastic leukaemia | 75/2012 | 76/2012 |
 | acute meniscal tear of the knee | 25/2019 | 26/2019 |
 | acute myeloid leukaemia | 71/2015 | 72/2015 |
@@ -1590,31 +1590,30 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | acute rheumatic fever | 53/2019 | 54/2019 |
 | acute stress disorder | 41/2014 | 42/2014 |
 | adenocarcinoma of the kidney | 9/2013 | 10/2013 |
-| adhesive capsulitis of the shoulder | 7/2012 | 8/2012 |
+| adhesive capsulitis of the shoulder | 72/2020 | 73/2020 |
 | adjustment disorder | 23/2016 | 24/2016 |
 | adrenal insufficiency | 71/2018 | 72/2018 |
 | albinism | 19/2015 | 20/2015 |
 | alcohol use disorder | 48/2017 | 49/2017 |
-| allergic contact dermatitis | 112/2011 | 113/2011 |
+| allergic contact dermatitis | 1/2021 | 2/2021 |
 | allergic rhinitis | 22/2014 | 23/2014 |
 | alpha-1 antitrypsin deficiency | 29/2015 | 30/2015 |
 | Alzheimer disease | 33/2019 | 34/2019 |
 | anal fissure | 87/2019 | 88/2019 |
 | analgesic nephropathy | 77/2016 | 78/2016 |
-| angle-closure glaucoma | 25/2012 | 26/2012 |
+| angle-closure glaucoma | 5/2021 | 6/2021 |
 | animal envenomation | 81/2016 | 82/2016 |
 | ankylosing spondylitis | 3/2013 | 4/2013 |
-| anosmia | 118/2011 | 119/2011 |
+| anosmia | 19/2021 | 20/2021 |
 | antiphospholipid syndrome | 69/2016 | 70/2016 |
 | anxiety disorder | 102/2014 | 103/2014 |
-| aortic aneurysm | 9/2012 | 10/2012 |
+| aortic aneurysm and aortic wall disorders | 21/2021 | 22/2021 |
 | aortic stenosis | 21/2013 | 22/2013 |
 | aplastic anaemia | 58/2020 | 59/2020 |
 | arachnoid cyst | 91/2015 | 92/2015 |
 | asbestosis | 55/2013 | 56/2013 |
 | ascariasis | 9/2017 | 10/2017 |
 | asthma | 60/2012 | 61/2012 |
-| atherosclerotic peripheral vascular disease | 23/2012 | 24/2012 |
 | atrial fibrillation and atrial flutter | 49/2014 | 50/2014 |
 | autosomal dominant polycystic kidney disease | 39/2015 | 40/2015 |
 | Barrett’s oesophagus | 67/2016 | 68/2016 |
@@ -1650,7 +1649,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chronic pancreatitis | 64/2020 | 65/2020 |
 | chronic pruritus ani | 31/2019 | 32/2019 |
 | chronic solvent encephalopathy | 71/2013 | 72/2013 |
-| chronic venous insufficiency of the lower limb | 29/2012 | 30/2012 |
+| chronic venous insufficiency of the lower limb and varicose veins of the lower limb | 7/2021 | 8/2021 |
 | cirrhosis of the liver | 1/2017 | 2/2017 |
 | clonorchiasis | 47/2016 | 48/2016 |
 | cluster headache | 57/2018 | 58/2018 |
@@ -1659,7 +1658,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | complex regional pain syndrome | 97/2016 | 98/2016 |
 | concussion | 92/2018 | 93/2018 |
 | conductive hearing loss | 81/2019 | 82/2019 |
-| conjunctivitis | 1/2012 | 2/2012 |
+| conjunctivitis | 76/2020 | 77/2020 |
 | coronavirus disease 2019 (COVID-19) | 46/2020 | 47/2020 |
 | Creutzfeldt-Jakob disease | 76/2014 | 77/2014 |
 | Cushing syndrome | 43/2018 | 44/2018 |
@@ -1667,8 +1666,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | de Quervain tendinopathy | 41/2019 | 42/2019 |
 | decompression sickness | 13/2015 | 14/2015 |
 | deep vein thrombosis | 54/2012 | 55/2012 |
-| dementia pugilistica | 11/2012 | 12/2012 |
-| dengue fever | 13/2012 | 14/2012 |
+| dementia pugilistica | 9/2021 | 10/2021 |
+| dengue virus infection | 78/2020 | 79/2020 |
 | dental caries | 122/2015 | 123/2015 |
 | dental malocclusion | 19/2019 | 20/2019 |
 | dental pulp and apical disease | 3/2014 | 4/2014 |
@@ -1702,14 +1701,13 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | gastric ulcer and duodenal ulcer | 61/2015 | 62/2015 |
 | gastro-oesophageal reflux disease | 65/2013 | 66/2013 |
 | Gaucher's disease | 27/2015 | 28/2015 |
-| giant cell arteritis | 71/2012 | 72/2012 |
+| giant cell arteritis | 11/2021 | 12/2021 |
 | gingivitis | 45/2013 | 46/2013 |
 | goitre | 23/2013 | 24/2013 |
 | gout | 59/2019 | 60/2019 |
 | Graves' disease | 33/2013 | 34/2013 |
 | Guillain-Barre syndrome | 23/2018 | 24/2018 |
 | gunshot injury | 23/2020 | 24/2020 |
-| haemochromatosis | 21/2012 | 22/2012 |
 | haemophilia | 23/2015 | 24/2015 |
 | haemorrhoids | 3/2017 | 4/2017 |
 | hallux valgus | 98/2015 | 99/2015 |
@@ -1720,6 +1718,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hepatitis C | 13/2018 | 14/2018 |
 | hepatitis D | 11/2017 | 12/2017 |
 | hepatitis E | 112/2015 | 113/2015 |
+| hereditary haemochromatosis | 23/2021 | 24/2021 |
 | hereditary spherocytosis | 67/2015 | 68/2015 |
 | herpes simplex | 39/2018 | 40/2018 |
 | herpes zoster | 47/2015 | 48/2015 |
@@ -1730,6 +1729,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | human immunodeficiency virus infection | 5/2019 | 6/2019 |
 | human T-cell lymphotropic virus type-1 infection | 96/2018 | 97/2018 |
 | Huntington's chorea | 37/2015 | 38/2015 |
+| hyperacusis | 27/2021 | 28/2021 |
 | hypersensitivity pneumonitis | 7/2020 | 8/2020 |
 | hypertension | 63/2013 | 64/2013 |
 | hyperthyroidism and thyrotoxicosis | 27/2013 | 28/2013 |
@@ -1739,14 +1739,14 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | immersion pulmonary oedema | 34/2017 | 35/2017 |
 | immune thrombocytopaenia | 63/2017 | 64/2017 |
 | incisional hernia | 73/2016 | 74/2016 |
-| inflammatory bowel disease | 19/2012 | 20/2012 |
+| inflammatory bowel disease | 90/2020 | 91/2020 |
 | influenza | 44/2017 | 45/2017 |
 | ingrowing nail | 106/2015 | 107/2015 |
 | inguinal hernia | 5/2013 | 6/2013 |
 | internal derangement of the knee | 7/2019 | 8/2019 |
 | intervertebral disc prolapse | 43/2016 | 44/2016 |
 | irritable bowel syndrome | 65/2019 | 66/2019 |
-| irritant contact dermatitis | 110/2011 | 111/2011 |
+| irritant contact dermatitis | 3/2021 | 4/2021 |
 | ischaemic heart disease | 1/2016 | 2/2016 |
 | joint instability | 57/2019 | 58/2019 |
 | Kaposi sarcoma | 1/2020 | 2/2020 |
@@ -1768,7 +1768,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the brain | 85/2016 | 86/2016 |
 | malignant neoplasm of the breast | 96/2014 | 97/2014 |
 | malignant neoplasm of the cerebral meninges | 3/2018 | 4/2018 |
-| malignant neoplasm of the cervix | 39/2012 | 40/2012 |
+| malignant neoplasm of the cervix | 80/2020 | 81/2020 |
 | malignant neoplasm of the colorectum | 37/2013 | 38/2013 |
 | malignant neoplasm of the endometrium | 11/2016 | 12/2016 |
 | malignant neoplasm of the eye | 27/2018 | 28/2018 |
@@ -1827,8 +1827,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | osteomyelitis | 90/2014 | 91/2014 |
 | osteonecrosis | 13/2020 | 14/2020 |
 | osteoporosis | 98/2014 | 99/2014 |
-| otitic barotrauma | 35/2012 | 36/2012 |
-| otitis externa | 58/2012 | 59/2012 |
+| otitic barotrauma | 86/2020 | 87/2020 |
+| otitis externa | 25/2021 | 26/2021 |
 | otitis media | 51/2014 | 52/2014 |
 | otosclerosis | 61/2016 | 62/2016 |
 | Paget's disease of bone | 49/2015 | 50/2015 |
@@ -1838,11 +1838,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | periodic limb movement disorder | 26/2014 | 27/2014 |
 | periodontal abscess | 49/2013 | 50/2013 |
 | periodontitis | 47/2013 | 48/2013 |
+| peripheral artery disease | 70/2020 | 71/2020 |
 | peripheral neuropathy | 74/2014 | 75/2014 |
 | peritoneal adhesions | 3/2016 | 4/2016 |
 | personality disorder | 17/2018 | 18/2018 |
 | pes planus | 45/2012 | 46/2012 |
-| photocontact dermatitis | 108/2011 | 109/2011 |
+| photocontact dermatitis | 82/2020 | 83/2020 |
 | pilonidal sinus | 27/2019 | 28/2019 |
 | pinguecula | 118/2015 | 119/2015 |
 | plantar fasciitis | 51/2015 | 52/2015 |
@@ -1858,8 +1859,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
 | presbyopia | 22/2017 | 23/2017 |
 | primary myelofibrosis | 17/2013 | 18/2013 |
-| psoriasis | 31/2012 | 32/2012 |
-| psoriatic arthropathy | 5/2012 | 6/2012 |
+| psoriasis | 13/2021 | 14/2021 |
+| psoriatic arthritis | 15/2021 | 16/2021 |
 | pterygium | 116/2015 | 117/2015 |
 | pulmonary barotrauma | 15/2015 | 16/2015 |
 | pulmonary thromboembolism | 56/2012 | 57/2012 |
@@ -1894,7 +1895,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | solar keratosis | 73/2012 | 74/2012 |
 | somatic symptom disorder | 24/2014 | 25/2014 |
 | spasmodic torticollis | 63/2016 | 64/2016 |
-| spinal adhesive arachnoiditis | 116/2011 | 117/2011 |
+| spinal adhesive arachnoiditis | 74/2020 | 75/2020 |
 | spondylolisthesis and spondylolysis | 24/2017 | 25/2017 |
 | sprain and strain | 27/2020 | 28/2020 |
 | steatohepatitis | 79/2013 | 80/2013 |
@@ -1911,9 +1912,10 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | thoracic spondylosis | 64/2014 | 65/2014 |
 | thromboangiitis obliterans | 28/2017 | 29/2017 |
 | tinea | 11/2015 | 12/2015 |
-| tinnitus | 33/2012 | 34/2012 |
+| tinnitus | 84/2020 | 85/2020 |
 | tooth wear | 52/2017 | 53/2017 |
 | toxic retinopathy | 19/2018 | 20/2018 |
+| toxic vestibulopathy | 88/2020 | 89/2020 |
 | trigeminal neuralgia | 77/2015 | 78/2015 |
 | trigeminal neuropathy | 79/2015 | 80/2015 |
 | trigger finger | 39/2019 | 40/2019 |
@@ -1922,7 +1924,6 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | ulnar neuropathy at the elbow | 65/2017 | 66/2017 |
 | umbilical hernia | 93/2016 | 94/2016 |
 | varicocoele | 79/2019 | 80/2019 |
-| varicose veins of the lower limb | 120/2011 | 121/2011 |
 | vascular dementia | 78/2014 | 79/2014 |
 | von Willebrand's disease | 41/2015 | 42/2015 |
 | warts | 70/2014 | 71/2014 |
@@ -1931,6 +1932,49 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(1)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(2)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(3)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(3)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(4)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(4)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(5)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(5)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(6)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(6)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(7)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(7)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(8)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(8)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(9)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(9)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(10)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(10)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(11)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(11)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(12)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(12)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(13)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(13)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(14)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(14)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(15)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(15)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(16)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(16)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(17)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(17)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(18)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(18)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(19)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(19)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(20)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(21)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(21)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(22)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(23)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(23)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
+- Schedule 1: amended, on 10 June 2021, by [regulation 4(24)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
 - Schedule 1: amended, on 5 March 2021, by [regulation 4(1)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
 - Schedule 1: amended, on 5 March 2021, by [regulation 4(2)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
 - Schedule 1: amended, on 5 March 2021, by [regulation 4(2)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
@@ -2537,6 +2581,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Regulations (No 3) 2021](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488180) (LI 2021/106)
 
 [Veterans’ Support Amendment Regulations (No 2) 2021](../2021/27-veterans-support-amendment-regulations-no-2-2021.md#LMS448255) (LI 2021/27)
 
