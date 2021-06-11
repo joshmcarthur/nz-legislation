@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2021-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 11 June 2021
 
 **Assent:** 2 May 1996
 
@@ -3116,6 +3116,8 @@ Hearing Dogs for Deaf People New Zealand
 
 K9 Medical Detection New Zealand
 
+K9 Search Medical Detection
+
 Mobility Assistance Dogs Trust
 
 New Zealand Epilepsy Assist Dogs Trust
@@ -3128,6 +3130,7 @@ Royal New Zealand Foundation of the Blind Incorporated
 
 - Schedule 5 **Assistance Dogs New Zealand**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 - Schedule 5 **K9 Medical Detection New Zealand**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+- Schedule 5 **K9 Search Medical Detection**: inserted, on 11 June 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md#LMS499054) of the Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021 (LI 2021/140).
 - Schedule 5 **Perfect Partners Assistance Dogs Trust**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 - Schedule 5 **Top Dog Companion Trust**: repealed, on 28 June 2019, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 
@@ -3221,6 +3224,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021](../../../secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md#LMS499049) (LI 2021/140)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
