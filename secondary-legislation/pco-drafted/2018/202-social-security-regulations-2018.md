@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 11 June 2021
 
 Patsy Reddy, Governor-General
 
@@ -6698,6 +6698,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 18 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made |  |
 | 19 | Refund of a debt repayment to which [clause 52](#LMS193130) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 20 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 21 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6709,6 +6710,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 18: amended, on 13 March 2020, by [regulation 4(1)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 1 item 19: inserted, on 16 April 2019, by [regulation 4(1)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 1 item 20: inserted, on 17 October 2019, by [regulation 4(1)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
+- Schedule 8 clause 1 item 21: inserted, on 11 June 2021, by [regulation 4(1)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 
 </details>
 
@@ -6746,6 +6748,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 19 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made |  |
 | 20 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 21 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 22 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6757,6 +6760,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 - Schedule 8 clause 2 item 19: amended, on 13 March 2020, by [regulation 4(2)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 2 item 20: inserted, on 16 April 2019, by [regulation 4(2)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 2 item 21: inserted, on 17 October 2019, by [regulation 4(2)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
+- Schedule 8 clause 2 item 22: inserted, on 11 June 2021, by [regulation 4(2)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 
 </details>
 
@@ -6781,6 +6785,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 6 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not chargeable income for the person to whom the payment was made |  |
 | 7 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not chargeable income of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 8 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 10 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6790,6 +6795,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 - Schedule 8 clause 3 item 6: amended, on 13 March 2020, by [regulation 4(3)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 3 item 7: inserted, on 16 April 2019, by [regulation 4(3)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 3 item 8: inserted, on 17 October 2019, by [regulation 4(3)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
+- Schedule 8 clause 3 item 10: inserted, on 11 June 2021, by [regulation 4(3)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 
 </details>
 
@@ -6832,6 +6838,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 24 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not income for the person to whom the payment was made |  |
 | 25 | Refund of a debt repayment and income to which [clause 52](#LMS96336) applies | Not income for the person to whom the refund is made | Only for the first 12 months after the refund is made |
 | 26 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 27 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6843,6 +6850,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 - Schedule 8 clause 4 item 24: amended, on 13 March 2020, by [regulation 4(4)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 4 item 25: inserted, on 16 April 2019, by [regulation 4(4)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 4 item 26: inserted, on 17 October 2019, by [regulation 4(4)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
+- Schedule 8 clause 4 item 27: inserted, on 11 June 2021, by [regulation 4(4)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 
 </details>
 
@@ -7799,6 +7807,52 @@ This clause applies to—
 
 </details>
 
+<a id="LMS505896"></a>
+
+## Part 32 Lump sum residential care subsidy refund
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 32: inserted, on 11 June 2021, by [regulation 4(5)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+
+</details>
+
+<a id="LMS505893"></a>
+
+#### 55 Interpretation
+
+(1) In this Part, **lump sum residential care subsidy refund** means any lump sum payment of all or any of the following, made by MSD on or after 11 June 2021, and arising from a retrospective review of any means assessment (for example, any assessments of cash assets, chargeable income, or income) by MSD following the decision in *Chief Executive of the Ministry of Social Development v Broadbent* \[2019\] NZCA 201:
+
+- (a) a benefit:
+- (b) a residential care subsidy refund:
+- (c) special assistance paid under a programme established under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act.
+
+(2) In this clause,—
+
+- (a) a reference to a benefit, or to special assistance paid under a programme established under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act, includes a reference to a benefit, or to special assistance paid under a programme established, under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+- (b) a reference to a residential care subsidy under the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457) includes a reference to a residential care subsidy under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 55: inserted, on 11 June 2021, by [regulation 4(5)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+
+</details>
+
+<a id="LMS505895"></a>
+
+#### 56 Payments and income
+
+This clause applies to—
+
+- (a) a lump sum residential care subsidy refund made to a person (**A**); and
+- (b) any income derived (directly or indirectly) by A from payment of the refund referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 56: inserted, on 11 June 2021, by [regulation 4(5)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -7820,6 +7874,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138)
 
 [Social Security Amendment Regulations 2021](../2021/17-social-security-amendment-regulations-2021.md#LMS452783) (LI 2021/17)
 
