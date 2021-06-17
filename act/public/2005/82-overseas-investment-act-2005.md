@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2021
+**Version as at:** 17 June 2021
 
 **Assent:** 21 June 2005
 
@@ -5223,25 +5223,6 @@ This Part applies to matters under [sections 56 to 58B](../1996/88-fisheries-act
 
 #### 26 Transitionals, savings, and orderly implementation of 2020 Urgent Act
 
-(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for the purpose of providing that, subject to any conditions stated in the regulations, specified provisions of this Act do not apply, or continue to apply or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on the 1-year date.
-
-(2) The Minister must not recommend the making of regulations under this clause unless the Minister is satisfied that the regulations—
-
-- (a) are necessary or desirable for the orderly implementation of the 2020 Urgent Act; and
-- (b) are consistent with the intended purpose of the specified provisions.
-
-(3) This clause is repealed on the close of the 1-year date.
-
-(4) Any regulations made under this clause that are in force on the 1-year date are revoked on the close of that day.
-
-(5) In this clause,—
-
-**1-year date** means the date that is 1 year after the date on which this clause comes into force
-
-**specified provisions of the Act** means any specified provisions of this Act to the extent that they are inserted, amended, or otherwise affected by the 2020 Urgent Act (including definitions and any transitional provisions in this schedule).
-
-(6) This clause is repealed on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent.
-
 2021-06-17
 
 [Overseas Investment Act 2005](#DLM356880)
@@ -5256,9 +5237,11 @@ See s 26(4).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 26: inserted, on 16 June 2020, by [section 54(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342570) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 1AA clause 26: repealed, on the close of 16 June 2021, by [clause 26(3)](#LMS360240).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS360275"></a>
 
@@ -6554,3 +6537,5 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Overseas Investment Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341357) (SR 2005/219)
+
+Overseas Investment Act 2005 (2005 No 82): Schedule 1AA [clause 26(3)](#LMS360240)
