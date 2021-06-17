@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2021
+**Version as at:** 17 June 2021
 
 Silvia Cartwright, Governor-General
 
@@ -3868,17 +3868,17 @@ The amendments to these regulations made by the [Overseas Investment (CPTPP) Ame
 
 #### 6 Clause 15(2) of Schedule 1AA of the Act applies with additions
 
-(1) [Clause 15(2)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360210) of Schedule 1AA of the Act applies whether or not an application for consent was made before, on, or after commencement.
-
-(2) However, [clause 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360210) of Schedule 1AA of the Act does not apply (and therefore clause 15(4) does apply) to transactions for which consent was given before commencement, even if they are entered into, or given effect to, after commencement.
-
-(3) In this clause, **commencement** has the meaning given in [clause 14](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360207) of Schedule 1AA of the Act.
-
-(4) This clause will be revoked at the close of 16 June 2021, unless revoked sooner (*see* [clause 26(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360240) of Schedule 1AA of the Act).
-
 2021-06-17
 
 [Overseas Investment Regulations 2005](#DLM341365)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: revoked, on the close of 16 June 2021, by [clause 6(4)](#LMS358142).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS381183"></a>
 
@@ -4625,4 +4625,4 @@ Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 13
 
 [Overseas Investment Amendment Regulations 2006](../2006/67-overseas-investment-amendment-regulations-2006.md#DLM374238) (SR 2006/67)
 
-Overseas Investment Regulations 2005 (SR 2005/220): [regulation 64A](#LMS357484)
+Overseas Investment Regulations 2005 (SR 2005/220): [regulation 64A](#LMS357484), Schedule 1AA [clause 6(4)](#LMS358142)
