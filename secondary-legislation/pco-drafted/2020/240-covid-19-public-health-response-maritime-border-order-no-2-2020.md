@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2021
+**Version as at:** 21 June 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -56,7 +56,7 @@ LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 4 Interpretation
 
-In this order, unless the context otherwise requires,—
+(1) In this order, unless the context otherwise requires,—
 
 **Act** means the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
@@ -113,7 +113,7 @@ In this order, unless the context otherwise requires,—
 **isolation or quarantine**, in relation to a person on board a ship to which this order applies, means a requirement that the person—
 
 - (a) remain on the ship; and
-- (b) maintain physical distancing (to the greatest extent practicable) from every person outside the ship
+- (b) maintain physical distancing (to the greatest extent practicable) from every person who did not arrive in New Zealand on the ship
 
 **isolation or quarantine plan** means a document specifying how a ship’s master or its agent proposes that the people on board the ship will remain in isolation or quarantine in a safe and healthy way, including (without limitation)—
 
@@ -123,14 +123,15 @@ In this order, unless the context otherwise requires,—
   - (ii) how people on board the ship will access laundry and other necessary services; and
   - (iii) a process for checking on the welfare of the people on board the ship
 
-**last contact**, in relation to a person not on board a ship,—
+**last contact**—
 
-- (a) means the most recent in-person contact with the person, including (without limitation)—
-  - (i) during a change to the ship's crew; or
+- (a) means the most recent physical contact between a person who arrives in New Zealand on board a ship (**person A**) and any other person not on board the ship when it arrives in New Zealand (**person B**); and
+- (b) includes person A’s most recent physical contact with person B—
+  - (i) during a change to the ship’s crew; or
   - (ii) at an offshore location; but
-- (b) excludes—
-  - (i) a change to the ship's crew, if the new crew member coming on board the ship has completed the period of isolation or quarantine required by New Zealand law as in force at the time at which the person arrived in New Zealand; and
-  - (ii) any in-person contact with a person who undertakes a necessary task
+- (c) excludes—
+  - (i) physical contact between person A and person B during a change to the ship’s crew, if person B is a new crew member coming on board the ship and has completed the period of isolation or quarantine required by New Zealand law as in force at the time person A arrives in New Zealand; and
+  - (ii) physical contact that person A has with person B while person B is a person who undertakes a necessary task
 
 **low-risk indicators**, for a person, means the following indicators:
 
@@ -203,14 +204,19 @@ In this order, unless the context otherwise requires,—
 
 **warship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
 
+(2) For the purposes of the definition of last contact in subclause (1), person A is treated as having physical contact with person B once person B boards the ship while person A is on board, whether or not they have actual physical contact on board.
+
 LI 2020/134 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
 
 <details><summary>Amendment history</summary>
 
-- Clause 4 **Customs officer**: inserted, at 11.59 pm on 23 December 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 4 **exempt crew member**: replaced, at 11.59 pm on 20 December 2020, by [clause 19(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437705) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
-- Clause 4 **person who undertakes a necessary task** paragraph (ca): inserted, at 11.59 pm on 23 December 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 4 **person who undertakes a necessary task** paragraph (d): amended, at 11.59 pm on 23 December 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 4(1) **Customs officer**: inserted, at 11.59 pm on 23 December 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 4(1) **exempt crew member**: replaced, at 11.59 pm on 20 December 2020, by [clause 19(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437705) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **isolation or quarantine** paragraph (b): amended, at 11.59 pm on 21 June 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 4(1) **last contact**: replaced, at 11.59 pm on 21 June 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 4(1) **person who undertakes a necessary task** paragraph (ca): inserted, at 11.59 pm on 23 December 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 4(1) **person who undertakes a necessary task** paragraph (d): amended, at 11.59 pm on 23 December 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 4(2): inserted, at 11.59 pm on 21 June 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 
 </details>
 
@@ -349,7 +355,7 @@ LI 2020/134 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (e) the likely administrative costs (if any) required to carry out activities related to ensuring compliance with the Act and this order; and
 - (f) any other matter that the Director-General considers relevant.
 
-(2) In determining whether to give permission under [clause 11(1)(b)](#LMS403553), the Director-General may take into account the following matters:
+(2) In determining whether to give permission under [clause 11(1)(c)](#LMS403553), the Director-General may take into account the following matters:
 
 - (a) the right of a New Zealand citizen to enter and be in New Zealand at any time under [section 13(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440595) of the Immigration Act 2009; and
 - (b) the welfare of the persons on board the ship; and
@@ -373,6 +379,7 @@ LI 2020/134 [cl 10(2)(e), (f)](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Clause 12(1): replaced, at 11.59 pm on 23 December 2020, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 12(2): amended, at 11.59 pm on 21 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 - Clause 12(2): amended, at 11.59 pm on 23 December 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 - Clause 12(2A): inserted, at 11.59 pm on 23 December 2020, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 
@@ -434,7 +441,7 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (ii) the estimated time and date of arrival in New Zealand; and
   - (iii) the port or other place outside New Zealand that the ship has most recently visited; and
   - (iv) the time at which and date on which the ship departed from that port or other place; and
-  - (v) the last contact any person on board the ship has had since departing from that port or other place; and
+  - (v) whether any person boarded the ship after it departed from that port or other place, whether or not they are on board when the ship arrives in New Zealand; and
 - (c) information about the persons on board the ship, including—
   - (i) the name of the ship’s master; and
   - (ii) the numbers of crew and passengers on board the ship; and
@@ -446,6 +453,12 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) A notice of arrival may contain any other information that the Director-General thinks necessary for the purpose of [clause 14](#LMS403557).
 
 (4) The Director-General must publish the form on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15(2)(b)(v): replaced, at 11.59 pm on 21 June 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+
+</details>
 
 <a id="LMS403576"></a>
 
@@ -466,9 +479,9 @@ The master of any ship intending to arrive in New Zealand must, before the ship 
 (1) A person who arrives in New Zealand on board a ship must remain in isolation or quarantine for at least 14 days—
 
 - (a) on board that ship; or
-- (b) at a place of isolation or quarantine in accordance with [clause 19(2)](#LMS403566).
+- (b) at a place of isolation or quarantine in accordance with this order.
 
-(2) A person who is in isolation or quarantine on board a ship under subsection (1) must remain in isolation or quarantine on board that ship until all the persons who arrived in New Zealand on board that ship (or were transferred to that ship under this order) meet the low-risk indictors.
+(2) A person who is in isolation or quarantine on board a ship under subsection (1) must remain in isolation or quarantine on board that ship until a medical officer of health or health protection officer verifies that all the persons who arrived in New Zealand on board that ship (or were transferred to that ship under this order) meet the low-risk indicators.
 
 (3) For the purposes of subclause (1)(a), the period of 14 days is counted from the most recent of the following:
 
@@ -477,6 +490,12 @@ The master of any ship intending to arrive in New Zealand must, before the ship 
 - (c) the time at which and date on which a new person joins the ship.
 
 (4) For the purposes of subclause (1)(b), if a person is transferred from the ship to a place of isolation and quarantine, the time spent in isolation or quarantine on board the ship, if continuous, may be counted when determining, under any other order, whether the person has been in isolation or quarantine at that place for a period of at least 14 days.
+
+(4A) However, subclause (1) does not apply to a person who arrives in New Zealand on board a ship that, since it last departed from a port or place in New Zealand, travelled only within New Zealand’s exclusive economic zone, if—
+
+- (a) no person on board the ship is otherwise required by a COVID-19 order to be isolated or quarantined on their arrival in New Zealand; and
+- (b) no person on board the ship came into contact with any person who was not part of the voyage, unless the contact was approved in advance (with or without conditions) by the Director-General; and
+- (c) the alert level status for the port or place of the ship’s last departure from a port or place in New Zealand, at the time of departure, was alert level 1.
 
 (5) A person who arrives in New Zealand on board a ship may not disembark the ship except in accordance with this order.
 
@@ -487,6 +506,10 @@ The master of any ship intending to arrive in New Zealand must, before the ship 
 <details><summary>Amendment history</summary>
 
 - Clause 17: replaced, at 11.59 pm on 23 December 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 17(1)(b): amended, at 11.59 pm on 21 June 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 17(2): amended, at 11.59 pm on 21 June 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 17(2): amended, at 11.59 pm on 21 June 2021, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 17(4A): inserted, at 11.59 pm on 21 June 2021, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 
 </details>
 
@@ -521,9 +544,14 @@ LI 2020/134 [cl 12(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="LMS403566"></a>
 
-#### 19 Arrivals must meet low-risk indicators to end period of isolation or quarantine
+#### 19 Requirements for disembarking
 
-(1) A person is permitted to disembark a ship on which they have arrived in New Zealand only if authorised to do so by a medical officer of health or a health protection officer.
+(1) A person who arrives in New Zealand on board a ship ends their period of isolation or quarantine only if a medical officer of health or a health protection officer is satisfied that—
+
+- (a) the person has met the requirements of [clause 17(1)](#LMS403562); and
+- (b) no person on board the ship has, in the previous 14 days, experienced any symptoms that suggest the presence of COVID-19.
+
+(1A) The person need not disembark in order to end their period of isolation or quarantine.
 
 (2) Before authorising a person to disembark a ship, the medical officer of health or the health protection officer must be satisfied that—
 
@@ -539,7 +567,9 @@ LI 2020/134 [cl 12(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
-- Clause 19 heading: amended, at 11.59 pm on 23 December 2020, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 19 heading: replaced, at 11.59 pm on 21 June 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 19(1): replaced, at 11.59 pm on 21 June 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 19(1A): inserted, at 11.59 pm on 21 June 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 - Clause 19(2): replaced, at 11.59 pm on 23 December 2020, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 - Clause 19(4): amended, at 11.59 pm on 23 December 2020, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 
@@ -637,6 +667,27 @@ LI 2020/134 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 </details>
 
+<a id="LMS510859"></a>
+
+#### 22A Testing of crew leaving ship to depart New Zealand by air
+
+(1) A crew member leaving their ship to depart from New Zealand by air must, before departing from New Zealand by air, comply with subclause (2).
+
+(2) The crew member meets the requirement in subclause (1) by undertaking a COVID-19 test in the manner described in [clause 22(3)](#LMS403570) no earlier than 72 hours before the scheduled departure of their flight.
+
+(3) The crew member must produce evidence that they have undergone a COVID-19 Test when requested by 1 or more of the following:
+
+- (a) a health protection officer:
+- (b) a staff member or representative of the relevant air carrier:
+- (c) an immigration officer:
+- (d) an enforcement officer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 22A: inserted, at 11.59 pm on 21 June 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+
+</details>
+
 ### Isolation or quarantine in accordance with Isolation and Quarantine Order
 
 <a id="LMS403572"></a>
@@ -649,11 +700,17 @@ LI 2020/134 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) if [clause 18(1)](#LMS403564), [20(1)(e) or (f)](#LMS403567), [26(3)](#LMS403578), [27(3)](#LMS403580), or [28(2) or (5)](#LMS403581) of this order applies, and the person is in isolation or quarantine immediately before the transfer, the more recent of the following times and dates:
   - (i) the time at which and date on which the ship last departed for New Zealand from a port or other place outside New Zealand:
-  - (ii) the time and date of the person’s last contact for the purpose of [clause 17(2)(b)](#LMS403562):
+  - (ii) the time and date of the person’s last contact:
 - (b) if [clause 19(4)](#LMS403566) of this order applies, the time at which and date on which the person arrives at their place of isolation or quarantine under the Isolation and Quarantine Order:
 - (c) in any other case, the time at which and date on which the person arrives in New Zealand.
 
 LI 2020/134 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(2)(a)(ii): amended, at 11.59 pm on 21 June 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+
+</details>
 
 ### Ships in isolation or quarantine
 
@@ -677,9 +734,12 @@ LI 2020/134 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) carrying a person who undertakes a necessary task:
 - (c) needed for the safe navigation, movement, or operation of the ship referred to in subclause (1).
 
-(4A) The master of the ship must ensure that prescribed isolation or quarantine signage is visible and secure at the place where the ship is berthed.
+(4A) The relevant port company must ensure that prescribed isolation and quarantine signage is visible and secure—
 
-(4B) However, an enforcement officer may exempt the master from the requirement specified in subclause (4A).
+- (a) immediately adjacent to every point of egress between the ship and shore; and
+- (b) in a manner that can be seen easily by anyone intending to use any of those points of egress.
+
+(4B) However, an enforcement officer may exempt the port company from the requirement specified in subclause (4A).
 
 (5) A breach of subclause (2), (4), or (4A) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
@@ -695,8 +755,8 @@ LI 2020/134 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 24(1): replaced, at 11.59 pm on 23 December 2020, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 - Clause 24(3): amended, at 11.59 pm on 23 December 2020, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 - Clause 24(4): replaced, at 11.59 pm on 23 December 2020, by [clause 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 24(4A): inserted, at 11.59 pm on 23 December 2020, by [clause 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 24(4B): inserted, at 11.59 pm on 23 December 2020, by [clause 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 24(4A): replaced, at 11.59 pm on 21 June 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 24(4B): replaced, at 11.59 pm on 21 June 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 - Clause 24(5): amended, at 11.59 pm on 23 December 2020, by [clause 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 - Clause 24(6): inserted, at 11.59 pm on 23 December 2020, by [clause 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 
@@ -709,7 +769,7 @@ LI 2020/134 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) A person who undertakes a necessary task and who boards a ship under [clause 24](#LMS403574) must take reasonable steps to minimise the risk of an outbreak, or the spread, of COVID-19, including by—
 
 - (a) maintaining physical distancing (to the greatest extent practicable) from any person who is in isolation or quarantine on that ship; and
-- (b) minimising (to the greatest extend practicable) the time that the person spends on the ship; and
+- (b) minimising (to the greatest extent practicable) the time that the person spends on the ship; and
 - (c) wearing personal protective equipment of a type, and in a manner, consistent with guidance provided by the regulator for their industry.
 
 (2) In this clause, **regulator** has the same meaning as in [section 16](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015.
@@ -717,6 +777,7 @@ LI 2020/134 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Clause 25: replaced, at 11.59 pm on 23 December 2020, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 25(1)(b): amended, at 11.59 pm on 21 June 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 
 </details>
 
@@ -829,7 +890,7 @@ LI 2020/134 [cl 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) A breach of subclause (1)(a) or (b) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
-LI 2020/134 cl [16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md), [17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md), [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+LI 2020/134 [cl 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md), [17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md), [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
 
 <details><summary>Amendment history</summary>
 
@@ -970,6 +1031,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) (LI 2021/158)
 
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) (LI 2021/32)
 
