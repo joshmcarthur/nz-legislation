@@ -10,9 +10,9 @@ gazetted: "2021-05-09"
 
 # COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/96/en/2021-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/96/en/2021-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2021
+**Version as at:** 22 June 2021
 
 **Former title:** COVID-19 Public Health Response (Exemption and Conditions for Quarantine-free Travel) Notice 2021
 
@@ -186,12 +186,13 @@ The following notices are revoked:
 
 - (a) the prerequisite in [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of Schedule 2 of the Air Border Order (which relates to contact tracing); and
 - (b) the prerequisite in [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of Schedule 2 of that order (which relates to the results of tests for COVID-19), but only if—
-  - (i) the person is an aircrew member to whom the condition in [clause 10B](#LMS504756) applies; and
+  - (i) the person is an aircrew member to whom the condition in [clause 10A](#LMS501063) applies; and
   - (ii) the QFT flight is from Australia.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8(2): replaced, at 11.59 pm on 11 June 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/148-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 5) 2021 (LI 2021/148).
+- Clause 8(2)(b)(i): amended, at 11.59 pm on 22 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
@@ -211,89 +212,60 @@ The following notices are revoked:
 - (a) a suitably qualified health practitioner responsible for the medical examination and testing of persons under [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order; or
 - (b) a medical officer of health.
 
-### Conditions for arrivals on QFT flights relating to State of Victoria, Australia
+### Conditions for arrivals on QFT flights relating to State of New South Wales, Australia
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, at 11.59 pm on 11 June 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/148-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 5) 2021 (LI 2021/148).
+- Heading: replaced, at 11.59 pm on 22 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
 <a id="LMS498986"></a>
 
-#### 10 Person must not have been in Greater Melbourne at or after specified time
+#### 10 Person must not have been in State of New South Wales, Australia at or after specified time
 
 (1) An exemption under [clause 6(1)](#LMS492869) is subject to the condition set out in this clause.
 
-(2) The condition is that the person has not been in Greater Melbourne at or after 11.59 pm on 27 May 2021 (New Zealand time).
+(2) The condition is that the person has not been in the State of New South Wales, Australia at or after 11.59 pm on 22 June 2021 (New Zealand time).
 
-(3) The condition does not apply to a person who—
+(3) The condition does not apply if the person—
 
-- (a) is an aircrew member; or
-- (b) is a New Zealand citizen or the holder of a residence class visa; or
-- (c) last departed from New Zealand after 5 April 2021 and—
-  - (i) is the holder of a temporary visa granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
-  - (ii) is an Australian citizen under Australian law; or
-  - (iii) is the holder of a current permanent residence visa (including a resident return visa) issued by the Government of Australia; or
-- (d) is a relevant family member of a person referred to in paragraph (b) or (c).
-
-(4) The condition applies only in relation to a QFT flight that departs for New Zealand on or after the commencement of this clause.
-
-(5) In this clause,—
-
-**dependent child**, in relation to a person, has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
-
-**Greater Melbourne** means any of the municipal districts in the State of Victoria, Australia specified in [Schedule 2](#LMS504777)
-
-**holder**, in relation to a visa granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300), has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of that Act
-
-**New Zealand citizen** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
-
-**parent**, in relation to a dependent child, means a person on whom the child is dependent
-
-**relevant family member**, in relation to a person, means—
-
-- (a) a spouse, civil union partner, or de facto partner of the person; or
-- (b) a dependent child of the person; or
-- (c) if the person is a dependent child, a parent of the person
-
-**residence class visa** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009.
+- (a) has been at Sydney Kingsford Smith Airport (but nowhere else in the State of New South Wales, Australia and only for the purpose of transiting to or from the Territory of Norfolk Island, Australia); or
+- (b) is an aircrew member.
 
 <details><summary>Amendment history</summary>
 
-- Clause 10: replaced, at 11.59 pm on 8 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/136-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 4) 2021 (LI 2021/136).
+- Clause 10: replaced, at 11.59 pm on 22 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
 <a id="LMS501063"></a>
 
-#### 10A Evidence of qualifying pre-departure test if person has been in State of Victoria, Australia at or after specified time
+#### 10A Aircrew members who have been in State of New South Wales, Australia: pre-departure test
 
 (1) An exemption under [clause 6(1)](#LMS492869) is subject to the condition set out in this clause if the person—
 
-- (a) has been in the relevant State at any time at or after 7.59 pm on 25 May 2021 (New Zealand time); and
-- (b) is not a person to whom the condition in [clause 10](#LMS498986) applies.
+- (a) is an aircrew member; and
+- (b) has been in the relevant State at or after 11.59 pm on 22 June 2021 (New Zealand time).
 
-(2) The condition is that, before the person boarded the aircraft, a statement was made by, or on behalf of, the person that they have evidence of a qualifying pre-departure test.
+(2) The condition is that, before the aircrew member boarded the aircraft, a statement was made by, or on behalf of, the aircrew member that, no more than 7 days immediately before the scheduled departure of the QFT flight and at the direction of their employer, the aircrew member had mouth swabs or nose swabs (or both) taken for an RT-PCR test.
 
-(3) The condition applies only in relation to a relevant flight.
+(3) The condition does not apply to an aircrew member who has already complied with the condition in connection with other relevant flights but only if, after the most recent of those flights, they—
 
-(4) The condition does not apply to—
+- (a) have not returned to the relevant State; or
+- (b) have returned to the relevant State by aircraft and, until departing from there, remained on the airside of the airport at which that aircraft landed.
 
-- (a) an aircrew member; or
-- (b) a person who has already complied with the condition in connection with other relevant flights but only if, after the most recent of those flights, they have not returned to the relevant State; or
-- (c) a person who is younger than 2 years old.
+(4) In this clause,—
 
-(5) In this clause,—
+**employer**, in relation to an aircrew member, means an air carrier for which the aircrew member works (whether or not as an employee)
 
-**relevant flight** means a QFT flight that departs on or after the commencement of this clause
+**relevant flight** means a flight that departed at or after 11.59 pm on 22 June 2021
 
-**relevant State** means the State of Victoria, Australia.
+**relevant State** means the State of New South Wales, Australia.
 
 <details><summary>Amendment history</summary>
 
-- Clause 10A: replaced, at 11.59 pm on 4 June 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/135-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 3) 2021 (LI 2021/135).
-- Clause 10A(1): replaced, at 11.59 pm on 8 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/136-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 4) 2021 (LI 2021/136).
+- Clause 10A: replaced, at 11.59 pm on 22 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
@@ -301,41 +273,19 @@ The following notices are revoked:
 
 #### 10B Aircrew members: pre-departure test
 
-(1) An exemption under [clause 6(1)](#LMS492869) is subject to the condition set out in this clause if the person—
-
-- (a) is an aircrew member; and
-- (b) has been in the relevant State at or after 7.59 pm on 25 May 2021 (New Zealand time).
-
-(2) The condition is that, before the aircrew member boarded the aircraft, a statement was made by, or on behalf of, the aircrew member that, no more than 7 days immediately before the scheduled departure of the QFT flight and at the direction of their employer, they have had mouth swabs or nose swabs (or both) taken for an RT-PCR test.
-
-(3) The condition does not apply to an aircrew member who has already complied with the condition (or the predecessor condition) in connection with other relevant flights but only if, after the most recent of those flights, they—
-
-- (a) have not returned to the relevant State; or
-- (b) have returned to the relevant State by aircraft and, until departing from that State, remained on the airside of the airport at which that aircraft landed in that State.
-
-(4) The condition applies only in relation to a flight that departs on or after the commencement of this clause.
-
-(5) In this clause,—
-
-**employer**, in relation to an aircrew member, means an air carrier for which the aircrew member works (whether or not as an employee)
-
-**predecessor condition** means the condition set out in clause 10B, as in force immediately before the commencement of this clause
-
-**relevant flight** means a flight that departed on or after 11.59 pm on 4 June 2021 (which is when the predecessor condition commenced)
-
-**relevant State** has the meaning given by [clause 10A](#LMS501063).
-
 <details><summary>Amendment history</summary>
 
-- Clause 10B: replaced, at 11.59 pm on 11 June 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/148-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 5) 2021 (LI 2021/148).
+- Clause 10B: revoked, at 11.59 pm on 22 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
-### Exemption relating to State of Victoria, Australia for air carrier of QFT fights
+*\[Revoked\]*
+
+### Exemption relating to State of New South Wales, Australia for air carrier of QFT fights
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 11 June 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/148-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 5) 2021 (LI 2021/148).
+- Heading: replaced, at 11.59 pm on 22 June 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
@@ -348,21 +298,23 @@ The following notices are revoked:
 - (a) only in relation to a QFT flight from Australia; and
 - (b) only to the extent that that provision of the Air Border Order requires the air carrier to take reasonable steps to minimise the risk that a relevant aircrew member on the aircraft did not meet the QFT prerequisite set out in [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of Schedule 2 of that order (which relates to the results of tests for COVID-19).
 
-(2) The exemption applies only in relation to a QFT flight that departs on or after the commencement of this clause.
+(2) *\[Revoked\]*
 
-(3) In this clause, **relevant aircrew member** means an aircrew member to whom the condition set out in [clause 10B](#LMS504756) applies.
+(3) In this clause, **relevant aircrew member** means an aircrew member to whom the condition set out in [clause 10A](#LMS501063) applies.
 
 <details><summary>Amendment history</summary>
 
 - Clause 10C: inserted, at 11.59 pm on 11 June 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/148-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 5) 2021 (LI 2021/148).
+- Clause 10C(2): revoked, at 11.59 pm on 22 June 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
+- Clause 10C(3): amended, at 11.59 pm on 22 June 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
-### Exemptions relating to relocating flights from State of Victoria, Australia
+### Exemptions relating to relocating flights from State of New South Wales, Australia
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 7.59 pm on 25 May 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/115-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice 2021 (LI 2021/115).
+- Heading: replaced, at 11.59 pm on 22 June 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
@@ -372,12 +324,12 @@ The following notices are revoked:
 
 (1) A relevant worker is exempt from [clause 8(2A) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order if—
 
-- (a) they arrive in New Zealand on an aircraft undertaking a flight from the State of Victoria, Australia to New Zealand for the purpose of relocating the aircraft or relevant workers on board (whether or not the aircraft also carries freight) to New Zealand; and
+- (a) they arrive in New Zealand on an aircraft undertaking a flight from the State of New South Wales, Australia to New Zealand for the purpose of relocating the aircraft or relevant workers on board (whether or not the aircraft also carries freight) to New Zealand; and
 - (b) the owner or charterer of the aircraft undertaking the flight is a QFT carrier.
 
 (2) It is a condition of the exemption from [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order that a suitably qualified health practitioner responsible for the medical examination and testing of the relevant worker under [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of that order is satisfied that the worker is at no more than a low risk of having or transmitting COVID-19.
 
-(3) An exemption under this clause applies only in relation to a flight that departs for New Zealand on or after the commencement of this clause.
+(3) *\[Revoked\]*
 
 (4) *See* [clauses 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) and [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order, which set out exemptions for specified aircrew members, including exemptions from [clause 8(2A) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of that order.
 
@@ -393,6 +345,8 @@ The following notices are revoked:
 <details><summary>Amendment history</summary>
 
 - Clause 11: inserted, at 7.59 pm on 25 May 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/115-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice 2021 (LI 2021/115).
+- Clause 11(1)(a): amended, at 11.59 pm on 22 June 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
+- Clause 11(3): revoked, at 11.59 pm on 22 June 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
 
@@ -432,7 +386,7 @@ The notices revoked by [clause 5](#LMS492867) continue to apply, but only in rel
 
 #### 3 QFT flights: condition that person must not have been in Greater Melbourne
 
-(1) [Clause 10](#LMS498986), as in force immediately before the commencement of the Amendment Notice, continues to apply in relation to a QFT flight that departed for New Zealand before that commencement.
+(1) Clause 10, as in force immediately before the commencement of the Amendment Notice, continues to apply in relation to a QFT flight that departed for New Zealand before that commencement.
 
 (2) In this clause, **Amendment Notice** means the [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/136-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md).
 
@@ -500,6 +454,63 @@ Clause 10B, as in force immediately before the commencement of the Amendment Not
 
 </details>
 
+<a id="LMS510534"></a>
+
+## Part 4 Provisions relating to COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, at 11.59 pm on 22 June 2021, by [clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
+
+</details>
+
+<a id="LMS510531"></a>
+
+#### 8 Meaning of Amendment Notice
+
+(1) In this Part, **Amendment Notice** means the [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md).
+
+(2) In this Part,—
+
+- (a) a reference to a **former clause** is a reference to the clause as in force immediately before the commencement of the Amendment Notice; and
+- (b) a reference to a **new clause** is a reference to the clause as in force on the commencement of the Amendment Notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, at 11.59 pm on 22 June 2021, by [clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
+
+</details>
+
+<a id="LMS510532"></a>
+
+#### 9 Flights relating to the State of Victoria, Australia that departed for New Zealand before commencement of Amendment Notice
+
+(1) Former clauses 10, 10A, 10B, 10C, and 11 of this notice continue to apply in relation to a flight that departed for New Zealand before the commencement of the Amendment Notice.
+
+(2) Former clause 8(2)(b) continues to apply in relation to an aircrew member to whom former clause 10B continues to apply.
+
+(3) Former Schedule 2 continues to apply in relation to former clause 10.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, at 11.59 pm on 22 June 2021, by [clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
+
+</details>
+
+<a id="LMS510533"></a>
+
+#### 10 Flights relating to State of New South Wales, Australia that depart for New Zealand on or after commencement of Amendment Notice
+
+(1) New [clauses 10](#LMS498986), [10A](#LMS501063), [10C](#LMS506459), and [11](#LMS498992) of this notice apply only in relation to a QFT flight that departs for New Zealand on or after the commencement of the Amendment Notice.
+
+(2) New [clause 8(2)(b)](#LMS492888) applies only in relation to an aircrew member to whom new [clause 10A](#LMS501063) applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, at 11.59 pm on 22 June 2021, by [clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
+
+</details>
+
 <a id="LMS504777"></a>
 
 ## Schedule 2 Greater Melbourne
@@ -508,71 +519,9 @@ Clause 10B, as in force immediately before the commencement of the Amendment Not
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, at 11.59 pm on 4 June 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/135-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 3) 2021 (LI 2021/135).
+- Schedule 2: revoked, at 11.59 pm on 22 June 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) of the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021 (LI 2021/157).
 
 </details>
-
-Banyule
-
-Bayside
-
-Boroondara
-
-Brimbank
-
-Cardinia
-
-Casey
-
-Darebin
-
-Frankston
-
-Glen Eira
-
-Greater Dandenong
-
-Hobsons Bay
-
-Hume
-
-Kingston
-
-Knox
-
-Manningham
-
-Maribyrnong
-
-Maroondah
-
-Melbourne
-
-Melton
-
-Monash
-
-Moonee Valley
-
-Moreland
-
-Mornington Peninsula
-
-Nillumbik
-
-Port Phillip
-
-Stonnington
-
-Whitehorse
-
-Whittlesea
-
-Wyndham (except Little River)
-
-Yarra
-
-Yarra Ranges
 
 Dated at Wellington this 9th day of May 2021.
 
@@ -597,6 +546,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/157-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) (LI 2021/157)
 
 [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/148-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) (LI 2021/148)
 
