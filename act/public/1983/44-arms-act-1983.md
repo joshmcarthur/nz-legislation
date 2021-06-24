@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2021-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2021-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2021
+**Version as at:** 24 June 2021
 
 **Assent:** 29 November 1983
 
@@ -586,31 +586,89 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM73
 
 #### 5 Dealers to be licensed
 
-(1) No person may, unless they hold a dealer’s licence under this Act issued by a commissioned officer of the Police,—
+(1) A person other than a body corporate must not carry on any of the following activities in relation to a class of arms items without a dealer’s licence that authorises the person to carry on the activity in relation to that class of arms items:
 
-- (a) in the way of business sell any firearm, prohibited magazine, prohibited part, airgun, pistol, or restricted weapon; or
-- (b) manufacture for sale any firearm, prohibited magazine, prohibited part, airgun, pistol, or restricted weapon.
+- (a) the business of selling, hiring, lending, or otherwise supplying a class of arms items:
+- (b) possessing, for the purposes of an auction, a class of arms items:
+- (c) the business of repairing or modifying a class of arms items:
+- (d) displaying, as the director or curator of a bona fide museum, a class of arms items:
+- (e) the business of manufacturing for sale, hire, lending, or other supply a class of arms items:
+- (f) manufacturing (for the purposes of permitted supply (as defined in [section 4A(3)](#LMS187102))) prohibited parts and using prohibited items to test and demonstrate those prohibited parts.
 
-(2) Every application for a dealer's licence shall be made on a form provided by a member of the Police.
+(2) A body corporate must not carry on any of the activities specified in subsection (1) in relation to a class of arms items unless a senior manager of the body corporate has a dealer’s licence authorising the senior manager to carry on the activities in relation to the class of arms items on behalf of the body corporate.
 
-(3) A dealer's licence shall be issued if the commissioned officer of Police to whom the application is made is satisfied that the applicant is a fit and proper person to carry on the business of a dealer in, or manufacturer for sale of, firearms, prohibited magazines, airguns, pistols, and restricted weapons.
+(3) Despite subsections (1) and (2), a dealer’s licence is not required for the following activities:
 
-(3A) Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines or cluster munitions.
+- (a) commercial hunting guide services by a firearms licence holder who during the provision of those services supplies no more than 6 firearms to 1 or more clients:
+- (b) the selling, hiring, lending, or supplying of firearms by a member of a shooting club, if the member—
+  - (i) sells, hires, lends, or supplies firearms to a club member, or on club premises, with the approval of the management committee of the club or a majority vote of club members; and
+  - (ii) the revenue from the sale, hire, lending, or supply of the firearms is used for the benefit of the club.
 
-(3B) Despite subsections (1) to (3), no dealer’s licence may be issued for the manufacture for sale of prohibited items.
+(4) A dealer’s licence may not be issued for the carrying on of any of the activities specified in subsection (1) in relation to—
 
-(4) Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1).
+- (a) anti-personnel mines; or
+- (b) cluster munitions.
 
-1958 No 21 s 3(1), (4)
+(5) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, contravenes this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): replaced, on 12 April 2019, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 5(3): amended, on 12 April 2019, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 5(3A): inserted, on 9 December 1998, by [section 30(1)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 5(3A): amended, on 1 August 2010, by [section 20(4)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
-- Section 5(3B): inserted, on 12 April 2019, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 5(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5: replaced, on 24 June 2021, by [section 12](../2020/23-arms-legislation-act-2020.md#LMS256624) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS510544"></a>
+
+#### 5A Application for dealer’s licence
+
+(1) An application for a dealer’s licence must—
+
+- (a) be made on a form provided by a member of the Police, or in any way approved by a member of the Police; and
+- (b) specify—
+  - (i) the dealer activities for which the dealer’s licence is sought; and
+  - (ii) the class or classes of arms items in respect of which those activities will be carried on; and
+  - (iii) the place of business from which the dealer activities will be carried on; and
+  - (iv) if the dealer intends to operate from 2 or more places of business, the name of the manager of each place of business and the address of each place of business.
+
+(2) An application for a dealer’s licence to carry on or manage the dealer activity specified in [section 5(1)(e)](#DLM72687) in relation to the manufacture of any prohibited items may only be made by a person described in [section 4A(1A)](#LMS187102).
+
+(3) An application for a dealer’s licence to carry on the dealer activity specified in [section 5(1)(f)](#DLM72687) may only be made by a person described in [section 4A(1A)](#LMS187102).
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 24 June 2021, by [section 12](../2020/23-arms-legislation-act-2020.md#LMS256624) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS510545"></a>
+
+#### 5B Issue of dealer’s licence
+
+(1) A commissioned officer of Police may issue a dealer’s licence to an applicant authorising the applicant to carry on 1 or more dealer activities in respect of 1 or more classes of arms items if—
+
+- (a) the applicant holds a firearms licence; and
+- (b) the commissioned officer of Police is satisfied that—
+  - (i) the applicant is a fit and proper person to carry on the dealer activity or activities; and
+  - (ii) in each place of business from which the dealer activity or activities are being carried on there are secure storage facilities appropriate for the class and number of arms items and any ammunition that may be possessed in the course of carrying on the dealer activity or activities.
+
+(2) A dealer’s licence that is issued to an applicant for the carrying on of a dealer activity in respect of any of the following classes of arms items must bear an appropriate endorsement made under [section 30](#DLM72938) or [30B](#DLM72942):
+
+- (a) prohibited firearms:
+- (b) prohibited magazines:
+- (c) pistols:
+- (d) restricted weapons:
+- (e) pistol carbine conversion kits.
+
+(3) A dealer’s licence is personal to the person to whom it is issued, may not be transferred to any other person, and must specify—
+
+- (a) the dealer activity or activities the person may carry on; and
+- (b) the class or classes of arms items in respect of which that activity or those activities may be carried on.
+
+(4) However, if the person to whom a dealer’s licence is issued is a senior manager of a body corporate, the senior manager may, on behalf of the body corporate, carry out the dealer activities specified in the dealer’s licence in relation to the class or classes of arms items specified in the dealer’s licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 24 June 2021, by [section 12](../2020/23-arms-legislation-act-2020.md#LMS256624) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -630,9 +688,26 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM73
 
 <a id="DLM72689"></a>
 
-#### 6 Dealer's licence to be personal to holder
+#### 6 Fit and proper person to hold dealer’s licence
 
-A dealer's licence shall be personal to the person to whom it is issued, and shall not be transferable or vest by operation of law in any person other than the person to whom it is issued.
+In deciding whether, for the purposes of [section 5B(1)(b)(i)](#LMS510545), an applicant is a fit and proper person to hold a dealer’s licence, the commissioned officer of Police—
+
+- (a) must take into account the character and reputation of the applicant, and whether the applicant—
+  - (i) has the competencies and resources to carry on the dealer activity or activities for which the dealer’s licence is sought; and
+  - (ii) has any convictions; and
+  - (iii) has a sound knowledge of firearms; and
+  - (iv) understands the legal obligations of a holder of a dealer’s licence; and
+  - (v) understands the legal obligations of a holder of a firearms licence, including an understanding of the endorsements that may be made on a firearms licence, and is able to provide advice on those obligations; and
+- (b) in the case of an applicant who is a senior manager of a body corporate, and who, in reliance on [section 5(2)](#DLM72687), is applying for a dealer’s licence to enable the body corporate to carry on a dealer activity, the commissioned officer of Police must take into account whether—
+  - (i) the body corporate has appropriate record-keeping systems and other systems to comply with the requirements of this Act and any regulations made under this Act; and
+  - (ii) if the body corporate operates from 2 or more places of business, there will be, at each of those places, a manager who has appropriate oversight and control of the proposed dealer activity or activities to be carried on at that place; and
+- (c) may take into account any other matters the commissioned officer of Police considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: replaced, on 24 June 2021, by [section 12](../2020/23-arms-legislation-act-2020.md#LMS256624) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="LMS187121"></a>
 
@@ -657,6 +732,47 @@ A dealer's licence shall be personal to the person to whom it is issued, and sha
 - Section 6A(1)(b): amended, on 25 June 2020, by [section 13(3)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 6A(2)(a): amended, on 25 June 2020, by [section 13(4)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 6A(2)(b): amended, on 25 June 2020, by [section 13(4)](../2020/23-arms-legislation-act-2020.md#LMS300265) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS511221"></a>
+
+#### 6B Special condition of dealer’s licence relating to manufacture of firearms, etc
+
+(1) Every dealer’s licence issued for the purpose of carrying on a dealer activity relating to the manufacture for sale, hire, lending, or other supply of any of the following classes of items is issued subject to the condition in subsection (2):
+
+- (a) pistols:
+- (b) restricted weapons:
+- (c) pistol carbine conversion kits:
+- (d) air pistol carbine conversion kits.
+
+(2) Before manufacturing any class of items referred to in subsection (1), a dealer must—
+
+- (a) apply to the Commissioner for approval to manufacture that class of item, stating in the application the number of items intended to be manufactured; and
+- (b) obtain the Commissioner’s written approval for the manufacture of that class of item.
+
+(3) The Commissioner, before approving the manufacture of any class of items specified in subsection (1)(a), (b), or (c), must be satisfied that there are special reasons why the items that are proposed to be manufactured should be in New Zealand.
+
+(4) The Commissioner must, before approving the manufacture of air pistol carbine conversion kits, also be satisfied that the kits are for the personal use of a member of an airsoft or paintball club that is affiliated with a national airsoft or paintball organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 6B: inserted, on 24 June 2021, by [section 14](../2020/23-arms-legislation-act-2020.md#LMS256626) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS511224"></a>
+
+#### 6C Breach of conditions to which dealer’s licence is subject
+
+A dealer who breaches a condition that their dealer’s licence is subject to under [section 6A](#LMS187121) or [6B](#LMS511221) may—
+
+- (a) be issued with an improvement notice under [section 60](#LMS440460); or
+- (b) have their dealer’s licence temporarily suspended under [section 60A](#LMS440469) (*see* [section 60C](#LMS440471), which sets out the effect of the temporary suspension of a dealer’s licence).
+
+<details><summary>Amendment history</summary>
+
+- Section 6C: inserted, on 24 June 2021, by [section 14](../2020/23-arms-legislation-act-2020.md#LMS256626) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -733,7 +849,7 @@ A dealer's licence shall be personal to the person to whom it is issued, and sha
 
 (2) An application for renewal of a dealer’s licence must be made before the licence expires.
 
-(3) Sections 5A, 5B, and [6 to 8](#DLM72689) apply to an application for renewal of a dealer’s licence as if the application were an application for a new dealer’s licence.
+(3) [Sections 5A](#LMS510544), [5B](#LMS510545), and [6 to 8](#DLM72689) apply to an application for renewal of a dealer’s licence as if the application were an application for a new dealer’s licence.
 
 (4) If an application for renewal of a dealer’s licence has been made but not determined before the date on which the licence would otherwise expire, the licence continues in force until the application is determined.
 
@@ -837,7 +953,7 @@ A dealer may at any time surrender their dealer’s licence to a member of the P
   - (i) obtains the arms item under—
     - (A) a permit to import issued under [section 18](#DLM72906) or [18AA](#LMS366949); or
     - (B) a permit to possess issued under [section 35](#DLM72961), [35A](#LMS187287), or [35AAA](#LMS367014); or
-  - (ii) manufactures it with the written approval of the Commissioner under section 6B(2).
+  - (ii) manufactures it with the written approval of the Commissioner under [section 6B(2)](#LMS511221).
 
 (2) A licensed dealer may not take a prohibited part into their possession for the purpose of carrying on a dealer activity unless the dealer obtains it—
 
@@ -879,30 +995,48 @@ A dealer may at any time surrender their dealer’s licence to a member of the P
 
 #### 12 Record of dealings by licensed dealers
 
-(1) Every licensed dealer shall keep at the place of business referred to in his licence a book in which he shall record such particulars as may be prescribed by regulations made under this Act, relating to the receipt, sale, or manufacture by him of any firearms, airguns, pistols, prohibited items, or restricted weapons.
+(1) A licensed dealer must keep at the place of business referred to in their licence a book that records the particulars prescribed by regulations made under this Act relating to—
+
+- (a) the transactions conducted in the course of carrying on a dealer activity; and
+- (b) the arms items and ammunition received, sold, supplied, or manufactured in the course of carrying on their business.
+
+(1A) A licensed dealer who keeps their book under subsection (1) in hard copy form must retain the book for at least 10 years from the date of the last entry in the book.
+
+(1B) A licensed dealer who keeps their book under subsection (1) electronically must retain each electronic record for at least 10 years from the date on which the record is entered.
 
 (2) Every licensed dealer shall at all times—
 
 - (a) permit any member of the Police to inspect and make copies of any entries in the book so kept by him pursuant to subsection (1); and
-- (b) afford, on demand, to any member of the Police all further information in his possession with respect to any dealings by him relating to firearms, airguns, pistols, prohibited items, or restricted weapons; and
+- (b) afford, on demand, to any member of the Police all further information in his possession with respect to any dealings by him relating to firearms, airguns, pistols, pistol carbine conversion kits, prohibited items, or restricted weapons; and
 - (c) permit any member of the Police to inspect—
-  - (i) any firearms, airguns, pistols, prohibited items, or restricted weapons in his possession; and
-  - (ii) the premises in which, and the conditions under which, his stock of firearms, airguns, pistols, prohibited items, or restricted weapons is kept.
+  - (i) any firearms, airguns, pistols, pistol carbine conversion kits, prohibited items, or restricted weapons in his possession; and
+  - (ii) the premises in which, and the conditions under which, his stock of firearms, airguns, pistols, pistol carbine conversion kits, prohibited items, or restricted weapons is kept.
 
-(3) Every licensed dealer commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of subsection (1) or subsection (2).
+(3) Despite subsection (1), a licensed dealer need not record particulars under that subsection if—
 
-(4) Subsection (3) is subject to [section 59A(2)](#LMS187501).
+- (a) the particulars are declared by regulations made under [section 74](#DLM73366) to be exempt from the requirement in that subsection; or
+- (b) the dealer provides the particulars to the Police for inclusion in the registry in accordance with the regulations.
+
+(4) A licensed dealer commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the dealer, without reasonable excuse, contravenes this section.
+
+(5) Subsection (4) is subject to [section 59A(2)](#LMS187501).
 
 1958 No 21 s 4; 1968 No 21 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, on 12 April 2019, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 12(1): replaced, on 24 June 2021, by [section 21(1)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 12(1A): inserted, on 24 June 2021, by [section 21(1)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 12(1B): inserted, on 24 June 2021, by [section 21(1)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 12(2)(b): amended, on 24 June 2021, by [section 21(2)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 12(2)(b): amended, on 12 April 2019, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 12(2)(c)(i): amended, on 24 June 2021, by [section 21(2)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 12(2)(c)(i): amended, on 12 April 2019, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 12(2)(c)(ii): amended, on 24 June 2021, by [section 21(2)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 12(2)(c)(ii): amended, on 12 April 2019, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 12(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12(4): inserted, on 12 April 2019, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 12(3): replaced, on 24 June 2021, by [section 21(3)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 12(4): replaced, on 24 June 2021, by [section 21(3)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 12(5): inserted, on 24 June 2021, by [section 21(3)](../2020/23-arms-legislation-act-2020.md#LMS256632) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
