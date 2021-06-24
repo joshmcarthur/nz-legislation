@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2021-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 24 June 2021
 
 Patsy Reddy, Governor-General
 
@@ -3052,7 +3052,7 @@ In this Part, unless the context otherwise requires,—
 
 **explosive** means a class 1 substance, including an article
 
-**firearms dealer’s licence** means a dealer’s licence issued under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
+**firearms dealer’s licence** means a dealer’s licence issued under [section 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
 
 **firearms licence** means a licence issued under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
 
@@ -3104,6 +3104,12 @@ In this Part, unless the context otherwise requires,—
 **salute** means a class 1 category G pyrotechnic designed to produce a loud report.
 
 SR 2001/116 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9.2 **firearms dealer’s licence**: amended, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="DLM7309914"></a>
 
@@ -6611,7 +6617,7 @@ SR 2001/116 [r 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 12.2 General limits on class 5.1.1 and 5.1.2 substances
 
-(1) A PCBU with management or control of a class 5.1.1 or 5.1.2 substance must ensure that it is held at a hazardous substance location or at a transit depot, if the class 5.1.1 or 5.1.2 substance is present at a place within a workplace in an amount that exceeds the quantity specified for that substance in [table 1](#DLM7311247) or [2](#DLM7311279) in Schedule 10 for more than—
+(1) A PCBU with management or control of a class 5.1.1 or 5.1.2 substance must ensure that it is held at a hazardous substance location or at a transit depot, if the class 5.1.1 or 5.1.2 substance is present at a place within a workplace in an amount that exceeds the quantity specified for that substance in [table 1](#DLM7311247) or [2](#DLM7311249) in Schedule 10 for more than—
 
 - (a) 24 hours, in the case of a substance that is not subject to the tracking provisions of [Part 19](#DLM7311086):
 - (b) 24 hours, for oxygen in a discrete cylinder or tank:
@@ -19146,6 +19152,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
+
+Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
 Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
