@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2021-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2021-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2021
+**Version as at:** 24 June 2021
 
 Catherine A Tizard, Governor-General
 
@@ -252,13 +252,13 @@ The following wild animals and animal pests are prescribed for the purposes of [
 (7A) The book may be kept as an electronic record if—
 
 - (a) the integrity of the particulars and the other information that must be entered into that record is maintained in a manner that ensures that the information remains complete and unaltered; and
-- (b) the licensed dealer has in place and maintains the systems and processes necessary to enable the licensed dealer to access and provide to a member of the Police, on request, the particulars and other information entered into that record, at any time during the 5-year period specified in subclause (10).
+- (b) the licensed dealer has in place and maintains the systems and processes necessary to enable the licensed dealer to access and provide to a member of the Police, on request, the particulars and other information entered into that record, at any time during the 10-year period specified in [section 12(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 (8) Each entry must be made at or immediately following the time of the transaction to which it relates.
 
-(9) A licensed dealer who keeps their book under [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act in hard copy form must retain the book for at least 5 years from the date of the last entry in the book.
+(9) *\[Revoked\]*
 
-(10) A licensed dealer who keeps their book as an electronic record must retain each record of the particulars and other information entered into that record in respect of an item to which this regulation applies for at least 5 years from the date on which the record is entered.
+(10) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -270,8 +270,9 @@ The following wild animals and animal pests are prescribed for the purposes of [
 - Regulation 7(4A): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 7(7): amended, on 17 January 2019, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 7(7A): inserted, on 17 January 2019, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 7(9): replaced, on 17 January 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 7(10): inserted, on 17 January 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 7(7A)(b): amended, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 7(9): revoked, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 7(10): revoked, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
