@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fisheries Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2021-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2020
+**Version as at:** 25 June 2021
 
 David Beattie, Governor-General
 
@@ -48,13 +48,7 @@ Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 **Act** means the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609)
 
-**area of jurisdiction of the Fish and Game Council for Auckland** means the area defined as the Auckland Acclimatisation District in a notice published in the *Gazette* of 1925 at page 749
-
-**artificial fly** shall be deemed to include any lure of feather, fur, wool, or other material of any kind customarily used in the making of artificial flies; but shall not include any lure in the tying of which lead or other weight has been incorporated unless the hook incorporated in that lure does not exceed 14 mm in length (exclusive of the eye) and the gape of the hook does not exceed 6 mm
-
-**artificial minnow** shall be deemed to include spoonbait, any feather lure in the tying of which lead or other weight has been incorporated to facilitate the casting or sinking of the lure, and any lure which incorporates a spinning device or a device to impart a wobbling or irregular motion to the lure
-
-**assembled rod** means a rod that is assembled from butt to tip, together with a line and lure attached
+**Auckland/Waikato Rudd Area** means the area defined as the Auckland/Waikato Fish and Game Region in the notice in the *Gazette* dated 24 May 1990, at page 1861, as amended by notices in the *Gazette* dated 29 August 1991, at page 2786, and 28 January 1993, at page 192
 
 **canning**, in relation to fish, includes the preservation by heat or other treatment of fish in sealed cans or jars; and **can** has a corresponding meaning
 
@@ -68,8 +62,6 @@ Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 **diversion structure** means any structure designed to divert or abstract natural water from its natural channel or bed whether permanent or temporary
 
-**Eastern Fish and Game Region** means the region having that name and defined by notice in the *Gazette*, 1990, at page 1861; and includes all alterations to the boundaries of the region that are for the time being in force pursuant to [section 26A(1)(c)](../../../act/public/1987/65-conservation-act-1987.md#DLM104967) of the Act
-
 **electric fishing machine** means any device, engine, or machine designed or used for the taking or killing by means of electric current of any species of fish or for the production of electronarcosis of any species of fish; but does not include any non-movable electrical device erected in any waters for the purpose of preventing or controlling the movement of fish
 
 **fish facility** means any structure or device, including any fish pass or fish screen inserted in or by any water course or lake, to stop, permit, or control the passage of fish through, around, or past any dam or other structure impeding the natural movement of fish upstream or downstream
@@ -80,17 +72,13 @@ Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 **licence** means a licence to take sports fish issued in accordance with these regulations and in accordance with a notice in the *Gazette*
 
-**limit bag** means the maximum number of sports fish which may be taken pursuant to these regulations or any District Anglers Notice by any one person in any 1 day
-
 **officer** means a warranted officer within the meaning of the Act
 
-**open season** means the period from 1 October in any year to 30 April in the year next following (both days inclusive) during which fishing for sports fish is generally permitted, unless otherwise specified in any District Anglers Notice
+**open season** means the period from 1 October in any year to 30 April in the year next following (both days inclusive) during which fishing for sports fish is generally permitted, unless otherwise specified in any Anglers Notice
+
+**region** means a fish and game region defined by notice in the *Gazette* under [section 26A(1)(c)](../../../act/public/1987/65-conservation-act-1987.md#DLM104967)
 
 **remedial works** means any structures, channel modifications, or water flow provided to offset the effect of a dam or diversion structure
-
-**size**, in relation to any fish, means the total length from the tip of the nose to the tip of the tail
-
-**size limit** means the minimum size of fish which may be taken pursuant to these regulations or to any District Anglers Notice
 
 **special Act** means the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921)
 
@@ -98,40 +86,44 @@ Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 **Taupo District** means the district described in the [Taupo District Order 1983](287-taupo-district-order-1983.md#DLM94184), made pursuant to [section 14(8)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the special Act
 
-**tourist fishing licence** means a licence issued pursuant to [regulation 6A](#DLM93201) to a bona fide overseas tourist to fish for sports fish
+(2) For the purposes of these regulations and of any Anglers Notice, a person fishing shall be deemed to be fishing both at the place from where he is fishing and also at any place reached by his line or lure.
 
-**trout** includes char of any species, and any hybrid of any trout or char; and includes any trout whether alive or dead, and any part of a trout
-
-**undersized fish** means a fish of a smaller size than the minimum prescribed by these regulations or by any District Anglers Notice for the taking of fish.
-
-(2) For the purposes of these regulations and of any District Anglers Notice, a person fishing shall be deemed to be fishing both at the place from where he is fishing and also at any place reached by his line or lure.
-
-(3) For the purposes of these regulations, the waters of any district shall be deemed to include the mouth of every river or stream, and the mouth of every river or stream shall be deemed to include every outlet thereof and the seashore between those outlets and the waters of the sea or of any harbour lying within a distance of 500 m from any place where at low tide the waters of a river or stream meet the waters of the sea or of any harbour.
+(3) For the purposes of these regulations, the waters of any region shall be deemed to include the mouth of every river or stream, and the mouth of every river or stream shall be deemed to include every outlet thereof and the seashore between those outlets and the waters of the sea or of any harbour lying within a distance of 500 m from any place where at low tide the waters of a river or stream meet the waters of the sea or of any harbour.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **Act**: substituted, on 27 September 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
 - Regulation 2(1) **acclimatised fish**: revoked, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 2(1) **adult licence**: revoked, on 1 October 1997, by [regulation 2(1)(a)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238828) of the Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176).
-- Regulation 2(1) **area of jurisdiction of the Fish and Game Council for Auckland**: inserted, on 10 April 1990, pursuant to section 39(1)(c) of the Conservation Law Reform Act 1990 ((1990 No 31).
+- Regulation 2(1) **area of jurisdiction of the Fish and Game Council for Auckland**: revoked, on 25 June 2021, by [regulation 4(1)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(1) **artificial fly**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(1) **artificial minnow**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(1) **assembled rod**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **Auckland Acclimatisation District**: revoked, on 10 April 1990, pursuant to section 39(1)(c) of the Conservation Law Reform Act 1990 ((1990 No 31).
+- Regulation 2(1) **Auckland/Waikato Rudd Area**: inserted, on 25 June 2021, by [regulation 4(1)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **commercial freezing chamber**: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 2(1) **commercial smokehouse**: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 2(1) **Eastern Fish and Game Region**: inserted, on 27 September 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 2(1) **Eastern Fish and Game Region**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **Island Council**: revoked, on 27 September 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
 - Regulation 2(1) **junior licence**: revoked, on 1 October 1997, by [regulation 2(1)(b)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238828) of the Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176).
 - Regulation 2(1) **licence**: substituted, on 1 October 1997, by [regulation 2(2)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238828) of the Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176).
-- Regulation 2(1) **limit bag**: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 2(1) **limit bag**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **new participant**: revoked, on 1 October 1997, by [regulation 2(1)(c)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238828) of the Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176).
 - Regulation 2(1) **officer**: substituted, on 27 September 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 2(1) **open season**: amended, on 25 June 2021, by [regulation 4(3)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **open season**: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 2(1) **region**: inserted, on 25 June 2021, by [regulation 4(4)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **Rotorua District**: revoked, on 27 September 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 2(1) **size**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(1) **size limit**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **Southern Lakes District**: revoked, on 27 September 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
 - Regulation 2(1) **sports fish**: inserted, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 2(1) **tourist fishing licence**: substituted, on 19 October 1984, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 1 (SR 1984/259).
-- Regulation 2(1) **tourist fishing licence**: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 2(1) **trout**: substituted, on 19 October 1984, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 1 (SR 1984/259).
+- Regulation 2(1) **tourist fishing licence**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(1) **trout**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(1) **undersized fish**: revoked, on 25 June 2021, by [regulation 4(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 2(1) **young adult**: revoked, on 1 October 1997, by [regulation 2(1)(c)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238828) of the Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176).
+- Regulation 2(2): amended, on 25 June 2021, by [regulation 4(5)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 2(3): amended, on 25 June 2021, by [regulation 4(6)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494097) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -186,7 +178,7 @@ Licences issued to take sports fish must be in the forms and for the classes fix
 (1) The Minister may authorise any Fish and Game Council to issue special licences of the following kinds:
 
 - (a) authorising the holder to take sports fish for education, investigative research, or the carrying out of trials or experiments involving any vessel, gear, or apparatus capable of being used in connection with the taking of sports fish:
-- (b) authorising any disabled person, within the meaning of the Disabled Persons Employment Promotion Act 1960, to take sports fish by any means that would otherwise be unlawful:
+- (b) authorising any disabled person, within the meaning of the [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789), to take sports fish by any means that would otherwise be unlawful:
 - (c) authorising the holder to take sports fish for any other purpose approved by the Minister.
 
 (2) In considering an application to issue a special licence under this regulation, a Council shall have regard to the following:
@@ -206,6 +198,7 @@ Licences issued to take sports fish must be in the forms and for the classes fix
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 27 September 1990, by regulation 3 of the Freshwater Fisheries Regulations 1990, Amendment No 9 (SR 1990/209).
+- Regulation 4A(1)(b): amended, on 25 June 2021, by [regulation 5](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494098) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -261,14 +254,15 @@ Licences issued to take sports fish must be in the forms and for the classes fix
 
 #### 8 Issue of licences
 
-(1) Whole season licences shall be issued upon request being made to any Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) or authorised agent in a district where there is an open season.
+(1) Licences may only be issued by a Fish and Game Council or its authorised agent.
 
-(2) Part season licences may be issued at the discretion of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609).
+(2) A Fish and Game Council or its authorised agent may issue a licence to an applicant who has complied with [regulation 10](#DLM93208).
+
+(3) Licences may be issued in electronic or non-electronic form.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 8(2): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 8: replaced, on 25 June 2021, by [regulation 6](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494100) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -276,36 +270,47 @@ Licences issued to take sports fish must be in the forms and for the classes fix
 
 #### 9 Restrictions on issue of licences
 
-(1) No Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) shall issue or cause to be issued a licence at any place outside the boundaries of its district, and no person shall verify any licence issued in breach of this regulation.
-
-(2) No person shall canvass or seek to induce any person outside the boundaries of any Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) to obtain a licence issued by that Council.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 9(2): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 9: revoked, on 25 June 2021, by [regulation 7](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494101) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM93208"></a>
 
-#### 10 Application for licences
+#### 10 Application for licence
 
-Every applicant for a licence shall furnish his full name, address, and occupation to the person to whom the application is made.
+An applicant for a licence must provide the person issuing the licence with—
+
+- (a) their full name, date of birth, and usual residential address; and
+- (b) a payment of the fee fixed for the licence under [section 48A(2A)](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 25 June 2021, by [regulation 8](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494103) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+
+</details>
 
 <a id="DLM93209"></a>
 
 #### 11 Verification of licences
 
-(1) Every licence shall before issue be verified by the signature of the manager of the Fish and Game Council by which the licence is issued or by the signature of some other person authorised by the Fish and Game Council.
+(1) *\[Revoked\]*
 
 (2) Except as provided in subclause (3), no licence shall have any effect or validity until the holder has verified it by signing the holder’s usual signature legibly and clearly in the space provided for the purpose on the licence.
 
-(3) Where any licence has been issued under subclause (1) but the holder has not yet received the licence, that licence is valid and effective from date of issue for the period specified in the licence, notwithstanding that the holder has not complied with subclause (2).
+(3) Where any licence has been issued under [regulation 8](#DLM93206) but the holder has not yet received the licence, that licence is valid and effective from date of issue for the period specified in the licence, notwithstanding that the holder has not complied with subclause (2).
+
+(4) This regulation does not apply to licences issued in electronic form.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11: substituted, on 1 October 1995, by regulation 3 of the Freshwater Fisheries Regulations 1983, Amendment No 18 (SR 1995/178).
+- Regulation 11(1): revoked, on 25 June 2021, by [regulation 9(1)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494104) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 11(3): amended, on 25 June 2021, by [regulation 9(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494104) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 11(4): inserted, on 25 June 2021, by [regulation 9(3)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494104) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -319,21 +324,31 @@ No licence shall be transferrable.
 
 #### 13 Cancellation of licences
 
-(1) Any society may accept and cancel any licence it has issued, and may refund to the former holder of the licence the whole or any part of the fee paid.
+(1) A Fish and Game Council may accept and cancel any licence it has issued, and may refund to the former holder of the licence the whole or any part of the fee paid.
 
-(2) Any society, which is satisfied that a licence has been lost or mutilated and, in the case of mutilation, on surrender of the licence to the society, may issue in its place a duplicate licence. Every duplicate licence shall have the same force and effect as the original licence.
+(2) A Fish and Game Council may issue a replacement licence if the council is satisfied that,—
+
+- (a) in relation to a licence issued in an electronic form, the licence has been deleted or has otherwise become no longer usable for subsequent reference:
+- (b) in relation to a licence issued in a non-electronic form, the licence has been lost or mutilated or become illegible.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 25 June 2021, by [regulation 10(1)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494105) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 13(2): replaced, on 25 June 2021, by [regulation 10(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494105) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+
+</details>
 
 <a id="DLM93213"></a>
 
 #### 14 Licence fees
 
-The fees fixed by notice in the *Gazette* for a licence must be paid and received for that licence.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14: substituted, on 1 October 1997, by [regulation 4(1)](../1997/176-freshwater-fisheries-amendment-regulations-1997.md#DLM238833) of the Freshwater Fisheries Amendment Regulations 1997 (SR 1997/176).
+- Regulation 14: revoked, on 25 June 2021, by [regulation 11](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494106) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM93216"></a>
 
@@ -364,7 +379,7 @@ Notwithstanding the provisions of a *Gazette* notice fixing fees for different c
 
 #### 16 Expenditure of licence fees
 
-All sums received by a Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in respect of licence fees under these regulations shall be spent within the district of the society receiving them; but nothing in this regulation shall prevent—
+All sums received by a Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in respect of licence fees under these regulations shall be spent within the region of the council receiving them; but nothing in this regulation shall prevent—
 
 - (a) the payment to the New Zealand Fish and Game Council of any levy determined by that Council under [section 26C(1)(f)](../../../act/public/1987/65-conservation-act-1987.md#DLM104974) of the Conservation Act 1987:
 - (b) the making of payments towards the reasonable and proper operation of any regional or national organisation of Fish and Game Councils within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609):
@@ -374,6 +389,7 @@ provided that nothing in this regulation shall apply to licence fees received by
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16: amended, on 25 June 2021, by [regulation 12](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494107) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 16: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 16(a): substituted, on 1 July 1990, by regulation 2 of the Freshwater Fisheries Regulations 1983, Amendment No 8 (SR 1990/136).
 - Regulation 16(b): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -412,20 +428,43 @@ provided that nothing in this regulation shall apply to licence fees received by
 
 No licence shall confer any right of entry upon the land of any person without his consent.
 
+<a id="LMS512620"></a>
+
+#### 19A Falsifying or omitting information relating to licences prohibited
+
+(1) A person, except a Fish and Game Council or its authorised agent, must not issue or amend a licence.
+
+(2) A person must not falsify or omit any information that may, under these regulations,—
+
+- (a) be specified in a licence; or
+- (b) be required to be provided in an application for a licence.
+
+(3) A person who contravenes this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $600; or
+- (b) a fine imposed by a court not exceeding $1,200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 25 June 2021, by [regulation 13](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494109) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+
+</details>
+
 <a id="DLM93228"></a>
 
 ## Part 2 Obligations of persons fishing
 
 <a id="DLM93229"></a>
 
-#### 20 Obligation of anglers to give name and address and to produce licence or identification
+#### 20 Obligations of anglers
 
-(1) Every person taking sports fish or in possession of a rod or gear suitable for taking sports fish shall, on the demand of any officer,—
+(1) Every person taking sports fish or in possession of a rod or gear suitable for taking sports fish must, if required to do so by an officer, do all or any of the following:
 
-- (a) give that person’s true names and place of residence; and
-- (b) produce and show the contents of that person’s creel or container and any live bait in that person’s possession; and
-- (c) where [regulation 11(3)](#DLM93209) applies, produce identification showing that person’s true name, place of residence, and signature; or
-- (d) in any other case, produce that person’s licence and make or give legibly and clearly a specimen signature for comparison with the signature on the licence.
+- (a) give the person’s full name, date of birth, and usual residential address:
+- (b) produce the person’s licence:
+- (c) produce and show the contents of the person’s creel or container and any lure or bait in the person’s possession:
+- (d) produce, within a reasonable period, evidence of the person’s full name, date of birth, and usual residential address:
+- (e) where [regulation 11(2)](#DLM93209) applies, make or give legibly and clearly a specimen signature.
 
 (2) A person who contravenes this regulation commits an infringement offence and is liable to—
 
@@ -434,8 +473,7 @@ No licence shall confer any right of entry upon the land of any person without h
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20: substituted, on 1 October 1995, by regulation 4 of the Freshwater Fisheries Regulations 1983, Amendment No 18 (SR 1995/178).
-- Regulation 20(2): inserted, on 3 February 2020, by [regulation 6](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189952) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 20: replaced, on 25 June 2021, by [regulation 14](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494111) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -475,7 +513,7 @@ any net, trap, pound net, electrical device, or other contrivance erected or pla
 
 #### 22 No unauthorised marking of sports fish
 
-(1) No person shall mark any living sports fish or attach or insert a tag or other distinguishing device or clip or remove a fin or fins, except with the written consent of the Director-General or of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) of the district.
+(1) No person shall mark any living sports fish or attach or insert a tag or other distinguishing device or clip or remove a fin or fins, except with the written consent of the Director-General or of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) of the region.
 
 (2) A person who contravenes this regulation commits an infringement offence and is liable to—
 
@@ -485,6 +523,7 @@ any net, trap, pound net, electrical device, or other contrivance erected or pla
 <details><summary>Amendment history</summary>
 
 - Regulation 22 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 22(1): amended, on 25 June 2021, by [regulation 15](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494112) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 22(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 22(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 22(2): inserted, on 3 February 2020, by [regulation 7](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189953) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
@@ -495,12 +534,18 @@ any net, trap, pound net, electrical device, or other contrivance erected or pla
 
 #### 23 Notifying details of marked fish taken
 
-Any angler taking during the open season any sports fish bearing a tag or distinguishing device shall either cause the fish and tag or device to be delivered to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) of the district in which it was taken or to the nearest office of the Ministry or shall forthwith deliver to that Council or Ministry office full particulars in writing of the tag or distinguishing device, the place where and date when the fish was taken, and, if it is reasonably possible so to do, the weight and length of the fish.
+A person who takes a sports fish bearing a tag or distinguishing device during an open season must—
+
+- (a) deliver the fish and tag or device to—
+  - (i) the Fish and Game Council of the region in which it was taken; or
+  - (ii) the nearest office of the Department of Conservation; or
+- (b) deliver full particulars in writing of the tag or device, the place where and date on which the fish was taken, and, if it is reasonably possible so to do, the weight and length of the fish to—
+  - (i) the Fish and Game Council of the region in which it was taken; or
+  - (ii) the nearest office of the Department of Conservation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 23: amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 23: replaced, on 25 June 2021, by [regulation 16](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494114) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -523,8 +568,8 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 - (a) the date and time of deposit of the fish on the premises:
 - (b) the number and species of fish:
 - (c) the total weight of fish:
-- (d) the name and address of the owner of the fish:
-- (e) the number and the district of issue of the licence (if any) of the owner of the fish:
+- (d) the full name and usual residential address of the owner of the fish:
+- (e) the number and the region of issue of the licence (if any) of the owner of the fish:
 - (f) the address (if any) to which the fish are to be forwarded.
 
 (2) A manager or person in charge of any commercial freezing chamber or commercial smokehouse must retain registers compiled under subclause (1) for at least 6 months after the date of the last entry.
@@ -539,6 +584,8 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 <details><summary>Amendment history</summary>
 
 - Regulation 24: replaced, on 3 February 2020, by [regulation 8](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189955) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 24(1)(d): amended, on 25 June 2021, by [regulation 17(1)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494115) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+- Regulation 24(1)(e): amended, on 25 June 2021, by [regulation 17(2)](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494115) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -691,7 +738,7 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 (1) A person must not can sports fish unless, on the same day, that person marks each can clearly and correctly with—
 
 - (a) the name of the licence holder who caught the fish; and
-- (b) the number and district of issue of their licence; and
+- (b) the number and region of issue of their licence; and
 - (c) the date and place where the fish was caught.
 
 (2) A person who contravenes this regulation commits an infringement offence and is liable to—
@@ -702,6 +749,7 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 <details><summary>Amendment history</summary>
 
 - Regulation 32: replaced, on 3 February 2020, by [regulation 16](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189965) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 32(1)(b): amended, on 25 June 2021, by [regulation 18](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494116) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -777,9 +825,7 @@ Any angler taking during the open season any sports fish bearing a tag or distin
 
 #### 37 Maximum weight of canned sports fish
 
-(1) No person shall have in his possession or at his disposal more than 50 kg gross weight of canned sports fish, the weight to include the weight of cans and their contents:
-
-provided that no more than 23 kg gross weight of canned sports fish may be processed in the Southern Lakes District or the Rotorua District.
+(1) A person must not have in their possession or at their disposal more than 50 kg gross weight of canned sports fish, including the weight of the cans.
 
 (2) A person who contravenes this regulation commits an infringement offence and is liable to—
 
@@ -789,9 +835,7 @@ provided that no more than 23 kg gross weight of canned sports fish may be proce
 <details><summary>Amendment history</summary>
 
 - Regulation 37 heading: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 37(1): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 37(1) proviso: amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 37(1) proviso: amended, on 19 September 1985, by regulation 4 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
+- Regulation 37(1): replaced, on 25 June 2021, by [regulation 19](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494117) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 37(2): inserted, on 3 February 2020, by [regulation 17](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189967) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
 </details>
@@ -1177,7 +1221,7 @@ Any officer may at all reasonable times enter upon any fish facility and upon an
 - (d) the classes, and respective fees (if any), of entry:
 - (e) the categories of competition for which prizes will be offered:
 - (f) the kinds and values of prizes to be offered:
-- (g) details of procedures to be followed by the applicant to ensure that all entrants hold a current fishing licence and are aware of the provisions of the relevant District Anglers Notice:
+- (g) details of procedures to be followed by the applicant to ensure that all entrants hold a current fishing licence and are aware of the provisions of the relevant Anglers Notice:
 - (h) details of the kind of catch or scientific data (if any) to be collected during the competition and provided to the Fish and Game Council:
 - (i) details of proposed actions (if any) to be taken by the applicant to reduce the impact of the competition on fish stocks or the habitat:
 - (j) the rules of the competition:
@@ -1188,6 +1232,7 @@ Any officer may at all reasonable times enter upon any fish facility and upon an
 <details><summary>Amendment history</summary>
 
 - Regulation 57B: inserted, on 27 September 1990, by regulation 5 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
+- Regulation 57B(1)(g): amended, on 25 June 2021, by [regulation 20](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494118) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -1360,7 +1405,7 @@ provided that the Director-General shall not authorise such transfers of fish or
 
 #### 64 No unauthorised catching or keeping of certain fish
 
-(1) No person shall, except with the prior consent in writing of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) for the district within which it is proposed to catch or keep the fish and except in compliance with such conditions as the Council may lay down—
+(1) No person shall, except with the prior consent in writing of the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) for the region within which it is proposed to catch or keep the fish and except in compliance with such conditions as the Council may lay down—
 
 - (a) obtain or keep in captivity any live sports fish.
 - (b) *\[Revoked\]*
@@ -1372,6 +1417,7 @@ provided that the Director-General shall not authorise such transfers of fish or
 
 <details><summary>Amendment history</summary>
 
+- Regulation 64(1): amended, on 25 June 2021, by [regulation 21](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494119) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Regulation 64(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 64(1)(a): amended, on 22 October 2019, by [section 18](../../../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73142) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Regulation 64(1)(a): amended, on 10 April 1990, pursuant to [section 39(1)(a)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -1575,7 +1621,7 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 
 (2) A person who unintentionally kills a grayling or a fish of the genus *Prototroctes* must, as soon as practicable,—
 
-- (a) give the fish to an officer of the Fish and Game Council for the district within which the fish was killed; and
+- (a) give the fish to an officer of the Fish and Game Council for the region within which the fish was killed; and
 - (b) provide the officer with details of when and where the grayling was killed.
 
 (3) A person who contravenes this regulation commits an infringement offence and is liable to—
@@ -1588,6 +1634,7 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 <details><summary>Amendment history</summary>
 
 - Regulation 69: replaced, on 3 February 2020, by [regulation 37](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189991) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 69(2)(a): amended, on 25 June 2021, by [regulation 22](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494120) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -1644,7 +1691,13 @@ Notwithstanding any provision of these regulations, it shall be lawful for any p
 
 (1) It shall be a defence to any person charged with taking or having in possession any fish in breach of these regulations if such person proves that on taking the same, he is in the act of immediately returning it to the water from where it was taken, with as little injury as possible.
 
-(2) Where any person is charged with being unlawfully in possession of more than the maximum number of fish as specified by these regulations or in a District Anglers Notice, it shall be a defence if he shows beyond reasonable doubt that the number of fish in his possession in excess of the maximum permitted number was not taken in breach of these regulations.
+(2) Where any person is charged with being unlawfully in possession of more than the maximum number of fish as specified by these regulations or in a Anglers Notice, it shall be a defence if he shows beyond reasonable doubt that the number of fish in his possession in excess of the maximum permitted number was not taken in breach of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73(2): amended, on 25 June 2021, by [regulation 23](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494121) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
+
+</details>
 
 <a id="DLM93736"></a>
 
@@ -1675,7 +1728,7 @@ For the purposes of the Act and these regulations, **sports fish** means—
 - (g) Sockeye salmon (*Oncorhynchus nerka*):
 - (h) Perch (*Perca fluviatilis*):
 - (i) Tench (*Tinca tinca*):
-- (j) Rudd (*Scardinius erythrophthalmus*) found or taken in the area of jurisdiction of the Fish and Game Council for Auckland—
+- (j) Rudd (*Scardinius erythrophthalmus*) found or taken in the Auckland/Waikato Rudd Area—
 
 and includes any hybrid and the young, fry, ova, and spawn, and any part of any such fish; but does not include salmon preserved in cans and imported into New Zealand.
 
@@ -1685,7 +1738,7 @@ and includes any hybrid and the young, fry, ova, and spawn, and any part of any 
 - Schedule 1: amended, on 19 September 1985, by regulation 11 of the Freshwater Fisheries Regulations 1983, Amendment No 3 (SR 1985/222).
 - Schedule 1 paragraph (b): substituted, on 27 September 1990, by regulation 9 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
 - Schedule 1 paragraph (j): added, on 22 August 1986, by regulation 5(1) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
-- Schedule 1 paragraph (j): amended, on 10 April 1990, pursuant to [section 39(1)(c)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Schedule 1 paragraph (j): amended, on 25 June 2021, by [regulation 24](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494122) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 
 </details>
 
@@ -1715,14 +1768,14 @@ and includes any hybrid and the young, fry, ova, and spawn, and any part of any 
 | *Pygocentrus* spp. | Piranha |
 | *Rooseveltiella* spp. | Piranha |
 | *Serrasalmus* spp. | Piranha |
-| *Scardinius erythrophthalmus* | Rudd (other than within the area of jurisdiction of the Fish and Game Council for Auckland) |
+| *Scardinius erythrophthalmus* | Rudd (other than within the Auckland/Waikato Rudd Area) |
 | *Tilapia* spp. | Tilapia |
 | *Sarotherodon* spp. | Tilapia |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 *Cyprinus carpio*: amended, on 27 September 1990, by regulation 10 of the Freshwater Fisheries Regulations 1983, Amendment No 9 (SR 1990/209).
-- Schedule 3 *Scardinius erythrophthalmus*: amended, on 10 April 1990, pursuant to section 39(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Schedule 3 *Scardinius erythrophthalmus*: amended, on 25 June 2021, by [regulation 25](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494123) of the Freshwater Fisheries Amendment Regulations 2021 (LI 2021/128).
 - Schedule 3 *Scardinius erythrophthalmus*: amended, on 22 August 1986, by regulation 5(2) of the Freshwater Fisheries Regulations 1983, Amendment No 4 (SR 1986/197).
 
 </details>
@@ -1748,6 +1801,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Freshwater Fisheries Amendment Regulations 2021](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494075) (LI 2021/128)
 
 Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 2](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189995)
 
