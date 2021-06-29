@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2021-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 29 June 2021
 
 **Assent:** 28 March 2017
 
@@ -4233,10 +4233,16 @@ In matters relating to functions specified in [section 233](#DLM6921277), the em
 
 A review of the intelligence and security agencies and this Act must, in accordance with the terms of reference specified under [section 236(3)(a)](#DLM6921282), be—
 
-- (a) commenced as soon as practicable after the expiry of the period of 5 years beginning on the commencement of this section; and
+- (a) commenced as soon as practicable on or after 1 July 2021; and
 - (b) afterwards, held at intervals not shorter than 5 years and not longer than 7 years.
 
 1996 No 46 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 235(a): replaced, on 29 June 2021, by [section 4](../2021/24-intelligence-and-security-review-amendment-act-2021.md#LMS497988) of the Intelligence and Security (Review) Amendment Act 2021 (2021 No 24).
+
+</details>
 
 <a id="DLM6921282"></a>
 
@@ -6663,6 +6669,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Intelligence and Security (Review) Amendment Act 2021](../2021/24-intelligence-and-security-review-amendment-act-2021.md#LMS497981) (2021 No 24)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
