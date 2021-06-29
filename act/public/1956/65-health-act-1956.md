@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2021
+**Version as at:** 29 June 2021
 
 **Assent:** 25 October 1956
 
@@ -6841,11 +6841,14 @@ The purpose of this Part is—
 - (a) to reduce the incidence and mortality rate of cervical cancer by providing for the continuation of the NCSP; and
 - (b) to facilitate the operation and evaluation of that national cervical screening programme by—
   - (i) enabling access to information and specimens by the persons operating the programme; and
-  - (ii) enabling access to information and specimens by screening programme evaluators appointed to evaluate that programme.
+  - (ii) enabling access to information and specimens by screening programme evaluators appointed to evaluate that programme; and
+  - (iii) enabling access to information by specified classes of persons for the purpose of providing cervical screening, assessment, and treatment services and by researchers.
 
 <details><summary>Amendment history</summary>
 
 - Section 112A: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112A(b)(ii): amended, on 29 June 2021, by [section 4(1)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13677) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112A(b)(iii): inserted, on 29 June 2021, by [section 4(2)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13677) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 
 </details>
 
@@ -6861,7 +6864,9 @@ In this Part, unless the context otherwise requires,—
 
 **cervical cancer** means any cancer of the cervix
 
-**diagnostic test** means a test taken to determine or confirm the presence of cancer, or a precursor to cancer, in a woman's cervix, and may include—
+**cervical screening service** means any service provided for the purpose of providing cervical screening, assessment, and treatment services in relation to a particular woman as part of the NCSP
+
+**diagnostic test** means a test taken to determine or confirm the presence of cancer, or a precursor to cancer, in a woman's cervix or vagina, and may include—
 
 - (a) a colposcopic procedure:
 - (b) an examination of a histological specimen taken from the woman
@@ -6878,12 +6883,19 @@ In this Part, unless the context otherwise requires,—
 
 **NCSP** means the programme that, at the date of commencement of this section, is operated by the Ministry of Health and known as the National Cervical Screening Programme
 
+**NCSP information** means—
+
+- (a) register information; and
+- (b) information held by the NCSP as a result of an evaluation conducted in accordance with this Part
+
 **NCSP manager** means—
 
 - (a) the person appointed under [section 112C(3)](#DLM307791) as the NCSP manager; or
 - (b) if no person has been appointed as the NCSP manager, the Director-General
 
-**NCSP register** means the National Cervical Screening Programme register maintained by the persons appointed under [section 112C](#DLM307791)
+**NCSP register** means the National Cervical Screening Programme register maintained by the persons appointed under [section 112C](#DLM307791), and includes any part of the register that is replaced
+
+**register information** means information held on the NCSP register
 
 **relevant woman**, for the purposes of [sections 112X](#DLM307936), [112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950), has the meaning set out in [section 112X(1)](#DLM307936)
 
@@ -6891,13 +6903,20 @@ In this Part, unless the context otherwise requires,—
 
 **screening programme evaluator** means a person designated as a screening programme evaluator under [section 112U(1)](#DLM307930)
 
-**screening test** means a routine test, such as a cervical smear test, designed to identify women who may have cervical cancer or a precursor to cervical cancer
+**screening test** means a test, such as a high-risk HPV test or a cervical or vaginal cytology test, designed to identify women who may have, or are at higher risk of developing, cervical cancer or a precursor to cervical cancer
 
-**specimen** means a bodily sample or tissue sample taken from a woman for the purpose of a screening test or a diagnostic test, and includes cervical cytology and histology slides and blocks.
+**specimen** means a bodily sample or tissue sample taken from a woman for the purpose of a screening test or a diagnostic test, and includes cervical and vaginal cytology and histology slides and blocks.
 
 <details><summary>Amendment history</summary>
 
 - Section 112B: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112B **cervical screening service**: inserted, on 29 June 2021, by [section 5(3)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **diagnostic test**: amended, on 29 June 2021, by [section 5(1)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **NCSP information**: inserted, on 29 June 2021, by [section 5(3)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **NCSP register**: amended, on 29 June 2021, by [section 5(2)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **register information**: inserted, on 29 June 2021, by [section 5(3)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **screening test**: replaced, on 29 June 2021, by [section 5(4)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **specimen**: amended, on 29 June 2021, by [section 5(5)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 
 </details>
 
@@ -7065,24 +7084,55 @@ The objectives of the NCSP are to—
 
 <a id="DLM307905"></a>
 
-#### 112J Certain information held by NCSP must not be disclosed
+#### 112J Restriction on access to, and use, retention, and disclosure of, NCSP information
 
-(1) No person may disclose information from the NCSP register, or information that is held by the NCSP as a result of an evaluation, if that information identifies a woman unless that information is disclosed—
+(1) No person may access, use, retain, or disclose NCSP information if that information identifies a woman, except as provided by this section.
 
-- (a) with the consent of the woman or her personal representative; or
-- (b) to a screening programme evaluator under [section 112X(2)(a)](#DLM307936); or
-- (c) to a review committee, in accordance with a request from that committee under [section 112Q(1)](#DLM307921); or
-- (d) to a health practitioner who has been engaged by, or on behalf of, the woman, and the information is disclosed for the purpose of assisting that health practitioner to provide health services to that woman; or
-- (e) for the purpose of enabling results from a screening test or a diagnostic test to be followed up; or
-- (f) for the purpose of enabling notices related to the NCSP to be sent to women who are enrolled in the NCSP, including reminder notices to women who are due for another screening test; or
-- (g) for the purpose of giving access to the NCSP register, in accordance with regulations made under [section 112ZF(1)(a)](#DLM307955), to persons researching cancer; or
-- (h) subject to any regulations made under [section 112ZF(1)(b)](#DLM307955), for the purpose of enabling the compilation and publication of statistics that do not enable the identification of the women to whom those statistics relate.
+(2) The following persons may access register information by directly accessing the NCSP register:
 
-(2) Despite subsection (1), a screening programme evaluator may disclose information in accordance with [section 112Y(2)(a) to (d)](#DLM307939).
+- (a) a health practitioner engaged by or on behalf of a woman to provide cervical screening services to that woman, for the purpose of providing cervical screening services in relation to that woman:
+- (b) a health practitioner engaged to provide cervical screening services in relation to the woman by or on behalf of a health practitioner referred to in paragraph (a), for the purpose of providing cervical screening services in relation to that woman:
+- (c) administrative support staff engaged by a health practitioner referred to in paragraph (a) or (b) who access the information at the direction of the health practitioner, for the purpose of providing cervical screening services in relation to that woman:
+- (d) district health board NCSP team staff performing the functions of NCSP register administrators and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of supporting the operation of the NCSP:
+- (e) a person engaged by the Ministry of Health or a district health board, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of providing support services to women experiencing barriers to accessing cervical screening services:
+- (f) a person authorised by the NCSP manager, for the purpose of providing information to any person authorised to receive it under subsection (3) or (4).
+
+(3) Register information may be disclosed by a person referred to in subsection (2)(f), to—
+
+- (a) a person authorised to access the NCSP register under subsection (2), for the authorised purpose; or
+- (b) a person engaged by the Ministry of Health or a district health board, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of enabling results from a screening test or a diagnostic test to be followed up; or
+- (c) a person engaged by the Ministry of Health or a district health board, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of enabling notices related to the NCSP to be sent to women who are enrolled in the NCSP, including reminder notices to women who are due for another screening test.
+
+(4) NCSP information may be accessed and disclosed by a person authorised for that purpose by the NCSP manager, if the disclosure is—
+
+- (a) to a screening programme evaluator under [section 112X(2)(a)](#DLM307936); or
+- (b) to a review committee, in accordance with a request from that committee under [section 112Q(1)](#DLM307921); or
+- (c) for the purpose of research, in accordance with regulations made under [section 112ZF(1)(a)](#DLM307955); or
+- (d) for the purpose of enabling the compilation and publication of statistics that do not enable the identification of the women to whom those statistics relate, unless the disclosure is prohibited by any regulations made under [section 112ZF(1)(b)](#DLM307955).
+
+(5) Any person who accesses or receives information in accordance with subsection (2), (3), or (4) may use and retain the information for the purpose of that subsection and any directly related purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 112J: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112J: replaced, on 29 June 2021, by [section 6](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13688) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+
+</details>
+
+<a id="LMS514272"></a>
+
+#### 112JA Further provisions relating to NCSP information
+
+(1) Nothing in [section 112J](#DLM307905) prevents any person from accessing, using, retaining, or disclosing NCSP information about a particular woman with the consent of that woman or her personal representative.
+
+(2) Nothing in [section 112J](#DLM307905) prevents any person from accessing, using, retaining, or disclosing NCSP information in accordance with this Part (*see*, for example, [sections 112Q](#DLM307921), [112X](#DLM307936), [112Y](#DLM307939), and [112ZE](#DLM307953)).
+
+(3) Access to the NCSP register is subject to any conditions and procedures that the NCSP manager thinks necessary to impose or establish for the purpose of ensuring privacy and security of the material or information.
+
+(4) No person may amend the information stored on the NCSP register unless authorised for that purpose by the NCSP manager.
+
+<details><summary>Amendment history</summary>
+
+- Section 112JA: inserted, on 29 June 2021, by [section 6](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13688) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 
 </details>
 
@@ -7569,9 +7619,49 @@ Despite [section 112U](#DLM307930), the Director-General must not designate a pe
 - (a) is appointed to operate that programme, or to perform particular functions in relation to the operation of that programme, by the Director-General or the Ministry; or
 - (b) is employed to work in that programme by the Ministry or by the persons appointed to operate the programme.
 
+(3) Despite subsection (1), an employee of the NCSP must obtain any necessary approval under the regulations before—
+
+- (a) disclosing any identifiable protected information to a person who is not an employee of the NCSP performing functions as an employee of the NCSP; or
+- (b) using non-identifiable protected information for the purpose of disclosing it to a person who is not an employee of the NCSP performing functions as an employee of the NCSP.
+
+(4) The actions that an employee of the NCSP may take without obtaining prior approval under the regulations include (without limitation)—
+
+- (a) accessing or using protected information on or from the NCSP register for the purposes of performing, and to the extent necessary to perform, their functions as an employee of the NCSP if that access or use does not involve the publication of protected information (for example, routine internal data analyses, data modelling, and data quality checking):
+- (b) administering automatic electronic uploads, updates, or back-ups with or between NCSP information management systems:
+- (c) administering updates of information to—
+  - (i) any electronic application in existence at the commencement of this subsection that is operated by the NCSP; or
+  - (ii) any electronic application approved by the National Kaitiaki Group:
+- (d) using, disclosing, or publishing non-identifiable protected information that is—
+  - (i) publicly available; or
+  - (ii) provided through any electronic application referred to in paragraph (c).
+
+(5) In subsections (3) and (4),—
+
+**identifiable protected information** means information that—
+
+- (a) is on or from the NCSP register; and
+- (b) enables the identification of the individual or individuals to whom the information relates; and
+- (c) identifies the individual or individuals as being Māori
+
+**National Kaitiaki Group** means the group established under [regulation 6](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md#DLM2195900) of the regulations
+
+**non-identifiable protected information** means information that—
+
+- (a) is on or from the NCSP register; and
+- (b) identifies the individual or individuals to whom the information relates as being Māori; but
+- (c) does not enable the identification of the individual or individuals
+
+**regulations** means the [Health (Cervical Screening (Kaitiaki)) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md#DLM198872).
+
+(6) Subsection (3) is subject to [section 22H](#DLM306672) (which authorises the disclosure of anonymous health information).
+
 <details><summary>Amendment history</summary>
 
 - Section 112ZE: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZE(3): inserted, on 29 June 2021, by [section 7](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS504705) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112ZE(4): inserted, on 29 June 2021, by [section 7](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS504705) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112ZE(5): inserted, on 29 June 2021, by [section 7](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS504705) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112ZE(6): inserted, on 29 June 2021, by [section 7](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS504705) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 
 </details>
 
@@ -7582,7 +7672,7 @@ Despite [section 112U](#DLM307930), the Director-General must not designate a pe
 (1) Regulations may be made under this Part for any 1 or more of the following purposes:
 
 - (a) regulating access to information held by the NCSP by persons researching cancer:
-- (b) prohibiting the disclosure, under [section 112J(1)(h)](#DLM307905), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
+- (b) prohibiting the disclosure, under [section 112J(4)(d)](#DLM307905), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
 - (c) imposing restrictions, in addition to those imposed by this Part, on the use, disclosure, and publication of information held by the NCSP:
 - (d) prohibiting the use, disclosure, and publication of information from the NCSP register, or derived from the operation of the NCSP, if the information relates to any class or classes of person specified in the regulations, including prohibiting the use, disclosure, and publication of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
 - (e) providing for the establishment, appointment, procedures, and powers of any person or group of persons or body or organisation established to perform specific functions or to make specific decisions that relate to the NCSP or to the matters referred to in paragraphs (b) and (d):
@@ -7608,6 +7698,7 @@ Despite [section 112U](#DLM307930), the Director-General must not designate a pe
 <details><summary>Amendment history</summary>
 
 - Section 112ZF: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZF(1)(b): amended, on 29 June 2021, by [section 8](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13689) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 
 </details>
 
@@ -7782,7 +7873,11 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 #### 112ZP Offences
 
-(1) Every person commits an offence against this Act who, without reasonable excuse, fails to comply with the requirements of any of [section 112J(1)](#DLM307905), [section 112Y(1)](#DLM307939), (3)(e), or (4)(b), or [section 112Z](#DLM307941).
+(1) Every person commits an offence against this Act who, without reasonable excuse,—
+
+- (a) fails to comply with the requirements of [section 112Y(3)(e) or (4)(b)](#DLM307939) or [112Z](#DLM307941); or
+- (b) accesses, uses, retains, or discloses any NCSP information or evaluation material in contravention of [section 112J(1)](#DLM307905) or [112Y(1)](#DLM307939); or
+- (c) amends any information stored on the NCSP register, without authority from the NCSP manager under [section 112JA(4)](#LMS514272).
 
 (2) Every person commits an offence against this Act who, without reasonable excuse, fails to make available any information or specimens that the person is required to make available under any of [sections 112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950).
 
@@ -7791,6 +7886,7 @@ Standards incorporated by reference in regulations that expire or that are revok
 <details><summary>Amendment history</summary>
 
 - Section 112ZP: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZP(1): replaced, on 29 June 2021, by [section 9](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13690) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112ZP(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -9754,6 +9850,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health (National Cervical Screening Programme) Amendment Act 2021](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13666) (2021 No 26)
 
 [Infectious and Notifiable Diseases Order 2021](../../../secondary-legislation/pco-drafted/2021/35-infectious-and-notifiable-diseases-order-2021.md#LMS454193) (LI 2021/35)
 
