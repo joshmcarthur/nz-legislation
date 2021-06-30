@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Rating Valuations Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2021-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 June 2021
 
 **Assent:** 23 June 1998
 
@@ -407,21 +407,13 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **record of title** means a r
 
 (3) Any such general revaluation must comply with rules made by the Valuer-General for the purpose.
 
-(4) Despite subsection (1), the Valuer-General may, at the request of the chief executive of a territorial authority,—
+(4) *\[Repealed\]*
 
-- (a) determine, in accordance with subsection (5), that the territorial authority is not required to undertake the general revaluation by the due date; and
-- (b) require the territorial authority to undertake the general revaluation by a date—
-  - (i) agreed to by the chief executive; and
-  - (ii) not later than 1 year after the due date.
+(5) *\[Repealed\]*
 
-(5) The Valuer-General may make a determination under subsection (4)(a) only if satisfied that the territorial authority is unlikely or is not reasonably able to revise its district valuation roll so that it represents values current as at the date of the revaluation because of constraints on—
+(6) *\[Repealed\]*
 
-- (a) the practicality of carrying out physical inspections; or
-- (b) the availability and reliability of market evidence or other information that the Valuer-General may require under [section 10](#DLM427615).
-
-(6) In this section, **due date** means the last day by which a territorial authority must undertake the general revaluation in accordance with the time frame in subsection (1).
-
-(7) Subsections (4) to (6) and this subsection are repealed on 30 June 2021.
+(7) *\[Repealed\]*
 
 1951 No 19 ss 9–11
 
@@ -434,10 +426,10 @@ Section 9(4) to (7) are repealed on 30 June 2021.
 <details><summary>Amendment history</summary>
 
 - Section 9(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 9(4): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 9(5): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 9(6): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 9(7): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 9(4): repealed, on 30 June 2021, by section 9(7).
+- Section 9(5): repealed, on 30 June 2021, by section 9(7).
+- Section 9(6): repealed, on 30 June 2021, by section 9(7).
+- Section 9(7): repealed, on 30 June 2021, by section 9(7).
 
 </details>
 
@@ -1702,8 +1694,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
@@ -1719,5 +1709,7 @@ Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
 Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
+
+Rating Valuations Act 1998 (1998 No 69): [section 9(7)](#DLM427613)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
