@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 26 June 1975
 
@@ -1208,9 +1208,16 @@ Treasury
 | **Departmental agency** | **Host department** |
 | --- | --- |
 | Cancer Control Agency | Ministry of Health |
+| Ministry for Ethnic Communities | Department of Internal Affairs |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
 | Social Wellbeing Agency | Public Service Commission |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474737) of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
+
+</details>
 
 <a id="LMS399493"></a>
 
@@ -2165,6 +2172,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ombudsmen (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474731) (LI 2021/79)
 
 [Ombudsmen (Strategic Planning Reform Board) Order 2021](../../../secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md#LMS464603) (LI 2021/55)
 
