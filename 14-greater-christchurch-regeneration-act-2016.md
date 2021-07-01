@@ -9,9 +9,9 @@ assent: "2016-04-07"
 
 # Greater Christchurch Regeneration Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 7 April 2016
 
@@ -35,9 +35,13 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 
 #### 2 Commencement
 
-(1) This Act comes into force on 19 April 2016.
+<details><summary>Amendment history</summary>
 
-(2) However, [Part 1](#DLM6579207) and [subparts 5](#DLM6607552) and [6](#DLM6616805) of Part 2 come into force on the day after the date on which this Act receives the Royal assent.
+- Section 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579207"></a>
 
@@ -51,8 +55,8 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 
 - (a) enabling a focused and expedited regeneration process:
 - (b) facilitating the ongoing planning and regeneration of greater Christchurch:
-- (c) enabling community input into the development of Regeneration Plans:
-- (d) recognising the local leadership of Canterbury Regional Council, Christchurch City Council, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council and providing them with a role in decision making under this Act:
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) enabling the Crown to efficiently and effectively manage, hold, and dispose of land acquired by the Crown under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act.
 
 (2) In this Act,—
@@ -75,8 +79,8 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1)(c): amended, on 30 June 2020, by [section 4](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312439) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 3(1)(d): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 3(1)(c): repealed, on the close of 30 June 2021, by [section 19](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312455) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 3(1)(d): repealed, on the close of 30 June 2021, by [section 19](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312455) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
 </details>
 
@@ -92,55 +96,21 @@ In this Act, unless the context otherwise requires,—
 
 **Christchurch central city** means the area bounded by Bealey Avenue, Fitzgerald Avenue, Moorhouse Avenue, Deans Avenue, and Harper Avenue
 
-**Christchurch district** means the district of Christchurch City Council
-
 **council** means Canterbury Regional Council, Christchurch City Council, Selwyn District Council, or Waimakariri District Council
 
 **council organisation** has the same meaning as in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
-
-**dangerous building** means a building that is a dangerous building within the meaning of [section 121](../2004/72-building-act-2004.md#DLM306896) of the Building Act 2004 or an earthquake-prone building within the meaning of [section 122](../2004/72-building-act-2004.md#DLM306897) of that Act
 
 **enactment** has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 and includes any plan, programme, bylaw, or rule made under any Act
 
 **greater Christchurch** means the area described in [clause 1](#DLM6610037) of [Schedule 2](#DLM6610036)
 
-**Hagley Park Management Plan** means the management plan adopted for Hagley Park in 2007 under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
-
-**heritage protection authority** has the same meaning as in [section 187](../1991/69-resource-management-act-1991.md#DLM236705) of the Resource Management Act 1991
-
 **land** includes an interest in land
-
-**Lyttelton Port Recovery Plan** means the Lyttelton Port Recovery Plan notified in the *Gazette* on 19 November 2015, 2015-go6780
 
 **Minister** means, in relation to any provision of this Act, the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
-**Plan** means a Regeneration Plan or a Recovery Plan, as relevant
-
-**Recovery Plan**—
-
-- (a) means the following Recovery Plans approved under [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011:
-  - (i) Christchurch Central Recovery Plan notified in the *Gazette* on 31 July 2012, at p 2511:
-  - (ii) Land Use Recovery Plan notified in the *Gazette* on 6 December 2013, at p 4517:
-  - (iii) Residential Red Zone Offer Recovery Plan notified in the *Gazette* on 23 April 2015, 2015-go4483:
-  - (iv) Lyttelton Port Recovery Plan:
-- (b) includes, on and from its notification in the *Gazette* in accordance with [clause 4](#DLM6743959) of Schedule 1, the Waimakariri Residential Red Zone Recovery Plan
-
 **regeneration** has the meaning given to it in [section 3(2)](#DLM6579208)
 
-**Regeneration Plan** means a Regeneration Plan approved under [section 26](#DLM6743924) or [38](#DLM6800117)
-
 **requiring authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
-**RMA document**—
-
-- (a) means any of the following under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-  - (i) a regional policy statement:
-  - (ii) a proposed regional policy statement:
-  - (iii) a proposed plan:
-  - (iv) a plan; and
-- (b) includes a change or variation to any document listed in paragraph (a)
-
-**strategic partners** means Canterbury Regional Council, Christchurch City Council, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council
 
 **urban renewal** has the meaning given to it in [section 3(2)](#DLM6579208)
 
@@ -153,7 +123,17 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **Christchurch district**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **dangerous building**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **Hagley Park Management Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **heritage protection authority**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **Lyttleton Port Recovery Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **Recovery Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 **Regenerate Christchurch**: repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **Regeneration Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **RMA document**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 **strategic partners**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 **successor organisation**: repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
 </details>
@@ -186,16 +166,17 @@ This Act binds the Crown.
 
 #### 8 Geographical application of Act
 
-(1) The powers and functions conferred by or under this Act are conferred in respect of greater Christchurch and do not apply outside of that area.
+(1) *\[Repealed\]*
 
 (2) Between 1 July 2021 and the repeal date determined under [section 151(3)](#DLM6743948), the provisions listed in that subsection apply only in respect of land in the Ōtākaro Avon River Corridor.
 
-(3) In this section, **Ōtākaro Avon River Corridor** means the area described in [Schedule 3A](#LMS370548).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 - Section 8(2): inserted, on 30 June 2020, by [section 21](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312457) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 8(3): inserted, on 30 June 2020, by [section 21](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312457) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 8(3): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
 
@@ -203,9 +184,13 @@ This Act binds the Crown.
 
 #### 9 Effect of Plans on exercise of powers under Act
 
-(1) Unless expressly required in this Act, when exercising a particular power under this Act, the person exercising it need not consider any Recovery Plan or Regeneration Plan relating to the matter.
+<details><summary>Amendment history</summary>
 
-(2) If a Minister or chief executive proposes to exercise a power under this Act and there is no Recovery Plan or Regeneration Plan relating to that matter, it is not necessary, in order for the power to be exercised, for any person to propose, promote, or approve a Regeneration Plan relating to that matter.
+- Section 9: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6610022"></a>
 
@@ -224,9 +209,16 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 (2) A Minister or a chief executive may exercise or claim a power, right, or privilege under this Act where he or she reasonably considers it necessary.
 
-(3) This section is subject to [sections 77](#DLM6579309), [85](#DLM6579315), [91](#DLM6579325), [92](#DLM6579326), [93](#DLM6579314), [94](#DLM6581020), [107](#DLM6579332), [141](#DLM6800134), [142](#DLM6800135), and [143](#DLM6800137).
+(3) This section is subject to [sections 91](#DLM6579325), [92](#DLM6579326), [93](#DLM6579314), [94](#DLM6581020), and [107](#DLM6579332).
 
 2011 No 12 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(3): amended, on the close of 30 June 2021, by [section 22(a)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312458) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 11(3): amended, on the close of 30 June 2021, by [section 22(b)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312458) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6579261"></a>
 
@@ -236,363 +228,251 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 ### Subpart 1 Development and implementation of planning instruments
 
+<details><summary>Amendment history</summary>
+
+- Subpart 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 ### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6743915"></a>
 
 #### 12 Overview
 
-(1) This subpart provides for—
-
-- (a) preliminary matters, including the interpretation of certain terms (*see* [sections 13 to 18](#DLM6743916)):
-- (b) the development and approval of Regeneration Plans and amendments to Plans that relate to an area of greater Christchurch (*see* [sections 19 to 27](#DLM6579279)):
-- (c) the development and approval of Regeneration Plans and amendments to Plans that relate to an area of Christchurch district (and not to any area outside that district) (*see* [sections 28 to 39](#DLM6800107)):
-- (d) minor amendments to Plans (*see* [section 40](#DLM6579286)):
-- (e) the revocation of Plans that relate to an area of greater Christchurch (*see* [sections 41 to 48](#DLM6604613)):
-- (f) the revocation of Plans that relate to an area of Christchurch district (and not to any area outside that district) (*see* [sections 49 to 59](#DLM6800121)):
-- (g) the effect of Plans, which includes—
-  - (i) requiring persons exercising powers or performing functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) not to act inconsistently with a Plan in relation to certain matters under that Act (*see* [section 60](#DLM6579290)); and
-  - (ii) requiring councils to amend RMA documents if a Plan requires it (*see* [section 61](#DLM6579291)):
-- (h) further provisions concerning Plans, their effect, and their status (*see* [sections 62 to 64](#DLM6579292)).
-- (i) *\[Repealed\]*
-
-(2) This section is only a guide to the general scheme and effect of this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 12(1)(i): repealed, on 30 June 2020, by [section 5](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312440) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 12: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6743916"></a>
 
 #### 13 Interpretation in this subpart
 
-In this subpart,—
-
-**proponent** means a party that proposes—
-
-- (a) the development of a Regeneration Plan:
-- (b) the amendment of a Recovery Plan or Regeneration Plan:
-- (c) the revocation of all or part of a Recovery Plan or Regeneration Plan
-- (d) *\[Repealed\]*
-
-**publicly available** means available on an Internet site to which the public has free access
-
-**publish**, in relation to a notice or any other document, means to publish the notice or document—
-
-- (a) in the *Gazette*; and
-- (b) in 1 or more newspapers circulating in greater Christchurch; and
-- (c) on an Internet site to which the public has free access.
-
 <details><summary>Amendment history</summary>
 
-- Section 13 **Christchurch residential red zone**: repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 13 **proponent** paragraph (d): repealed, on 30 June 2020, by [section 6](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312441) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 13: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800104"></a>
 
 #### 14 Who may be proponent
 
-(1) Any of the following parties may be a proponent:
-
-- (a) a strategic partner:
-- (b) *\[Repealed\]*
-- (c) the chief executive.
-
-(2) Subsection (1) is subject to subsections (5) and (6).
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) A territorial authority may not be a proponent in relation to a Plan that relates to more than 1 district unless the territorial authority does so jointly with every other territorial authority to whose district the Plan relates.
-
-(6) If subsection (5) applies,—
-
-- (a) every reference to a proponent in this subpart must be read as a reference to the joint proponents (and the provisions of this subpart apply accordingly, with any necessary modifications); and
-- (b) the joint proponents must agree before taking any step that a proponent may or must take under this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(b): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 14(2): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 14(3): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 14(4): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 14(5): replaced, on 30 June 2020, by [section 7(3)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312442) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800105"></a>
 
 #### 15 Application of provisions of this subpart to Plans
 
-(1) [Sections 19 to 27](#DLM6579279) and [41 to 48](#DLM6604613) apply to a Plan that relates to any area of greater Christchurch.
+<details><summary>Amendment history</summary>
 
-(2) However, in the case of a Plan that relates to any area of Christchurch district and not to any area outside that district,—
+- Section 15: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (a) [sections 28 to 39](#DLM6800107) and [49 to 59](#DLM6800121) apply to the Plan; and
-- (b) [sections 19 to 27](#DLM6579279) and [41 to 48](#DLM6604613) do not apply to the Plan.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6604610"></a>
 
 #### 16 Parties must respond promptly
 
-(1) If a proponent or the Minister seeks the views of another party in accordance with this subpart, the party must provide its views within 30 working days after receiving a request to do so.
+<details><summary>Amendment history</summary>
 
-(2) If a party fails to provide its views in that time, the proponent or the Minister may proceed on the basis that the party has no views on the matter.
+- Section 16: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6604611"></a>
 
 #### 17 Section 32 and Schedule 1 of Resource Management Act 1991 not to apply
 
-Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991 applies to an action taken under this subpart.
+<details><summary>Amendment history</summary>
+
+- Section 17: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6604612"></a>
 
 #### 18 Additional ground for rejecting request for change to RMA document
 
-(1) This section applies if a local authority receives a request under [clause 21](../1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 of the Resource Management Act 1991 to change the RMA document.
+<details><summary>Amendment history</summary>
 
-(2) The local authority may reject the request in whole or in part on the ground that, within the last 2 years, the substance of the request or part of the request has been considered and given effect to, or rejected, under this subpart, under [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of Part 2 of the Canterbury Earthquake Recovery Act 2011, or under the replacement district plan process provided for by the [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md).
+- Section 18: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) The ground specified in subsection (2) is in addition to the grounds specified in [clause 25(4)](../1991/69-resource-management-act-1991.md#DLM241526) of Schedule 1 of the Resource Management Act 1991.
+</details>
+
+*\[Repealed\]*
 
 ### Development and amendment of Plans relating to greater Christchurch
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6579279"></a>
 
 #### 19 Outline for Plan or amendment relating to greater Christchurch
 
-(1) A proponent that proposes the development of a Regeneration Plan or the amendment of a Recovery Plan or Regeneration Plan referred to in [section 15(1)](#DLM6800105) must prepare a concise draft outline.
+<details><summary>Amendment history</summary>
 
-(2) The draft outline must contain the following:
+- Section 19: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (a) an explanation of what the Plan or amendment is intended to achieve; and
-- (b) a description of the proposed scope of the Plan or amendment (that is, the places, things, and time periods to which the Plan or amendment will apply); and
-- (c) an explanation of how the proponent expects the Plan or amendment to meet 1 or more of the purposes of this Act; and
-- (d) the proposed process for the development of the Plan or amendment, including—
-  - (i) the expected time frames for developing the draft Plan or amendment:
-  - (ii) the time frame for the Minister to decide whether to approve the draft Plan or amendment under [section 26](#DLM6743924):
-  - (iii) the opportunities for public engagement in relation to the draft Plan or amendment:
-  - (iv) who will draft the Plan or amendment and carry out public engagement:
-  - (v) how the cost of developing the draft Plan or amendment will be met; and
-- (e) a draft of the notice that would be published under [section 21(3)](#DLM6743921) if the outline were approved.
+</details>
 
-(3) The proposed opportunities for public engagement must include, as a minimum, the requirements set out in [section 24(1)](#DLM6743922).
+*\[Repealed\]*
 
 <a id="DLM6579280"></a>
 
 #### 20 Proponent must seek views and finalise outline
 
-(1) The proponent must provide the draft outline prepared under [section 19](#DLM6579279) to, and seek the views of, each of the following parties that is not the proponent:
-
-- (a) the strategic partners:
-- (b) *\[Repealed\]*
-- (c) the chief executive:
-- (d) in the case of a proposal to amend the Lyttelton Port Recovery Plan, Lyttelton Port Company Limited.
-
-(2) The proponent must—
-
-- (a) finalise the draft outline, making any modifications that the proponent thinks appropriate; and
-- (b) submit the outline to the Minister for approval, together with a concise statement recording the views provided under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 20(1)(b): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 20: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6743921"></a>
 
 #### 21 Minister may approve outline for Plan or amendment
 
-(1) The Minister must approve or decline an outline that has been finalised in accordance with [section 20](#DLM6579280).
-
-(2) In making a decision, the Minister must—
-
-- (a) have particular regard to the views of the strategic partners recorded in the statement provided under [section 20(2)](#DLM6579280); and
-- (b) consider the views of the chief executive and, if [section 20(1)(d)](#DLM6579280) applies, Lyttelton Port Company Limited recorded in that statement.
-
-(3) If the Minister approves the outline, the proponent must publish a notice that—
-
-- (a) summarises the matters contained in the outline; and
-- (b) specifies where the full outline can be inspected.
-
 <details><summary>Amendment history</summary>
 
-- Section 21(2)(a): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 21: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579282"></a>
 
 #### 22 Proponent may modify outline for Plan or amendment if outline declined
 
-(1) If the Minister declines an outline under [section 21](#DLM6743921), the Minister must provide reasons for his or her decision to the proponent.
+<details><summary>Amendment history</summary>
 
-(2) The proponent may make any modifications to the declined outline that the proponent thinks fit.
+- Section 22: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) If the proponent modifies the outline in accordance with subsection (2), [sections 20](#DLM6579280) and [21](#DLM6743921) and this section apply accordingly.
+</details>
 
-(4) However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
+*\[Repealed\]*
 
 <a id="DLM6579283"></a>
 
 #### 23 Development of draft Plan or amendment
 
-(1) If the Minister approves an outline under [section 21](#DLM6743921), the proponent must develop a draft Plan or amendment in accordance with the outline.
-
-(2) The proponent must, in developing the draft Plan or amendment, seek the views of each of the following that is not the proponent:
-
-- (a) the strategic partners:
-- (b) *\[Repealed\]*
-- (c) the chief executive:
-- (d) in the case of a proposal to amend the Lyttelton Port Recovery Plan, Lyttelton Port Company Limited.
-
 <details><summary>Amendment history</summary>
 
-- Section 23(2)(b): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 23: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6743922"></a>
 
 #### 24 Proponent must notify draft Plan or amendment and invite comment
 
-(1) When the proponent has developed the draft Plan or amendment under [section 23](#DLM6579283), the proponent must publish a notice that—
+<details><summary>Amendment history</summary>
 
-- (a) advises where the draft Plan or amendment can be inspected; and
-- (b) invites written comments on the draft Plan or amendment to be provided to the proponent in the manner and by the date specified in the notice.
+- Section 24: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) The notice must also advise of any other opportunity for public engagement in relation to the draft Plan or amendment (including any opportunity identified in the outline approved under [section 21](#DLM6743921)).
+</details>
 
-(3) The proponent must, at the time the proponent publishes the notice, ensure that a concise statement recording the views provided under [section 23](#DLM6579283) is made publicly available.
+*\[Repealed\]*
 
 <a id="DLM6743923"></a>
 
 #### 25 Proponent must finalise and submit draft Plan or amendment
 
-(1) The proponent must—
+<details><summary>Amendment history</summary>
 
-- (a) consider the comments and other input provided under [section 24](#DLM6743922); and
-- (b) finalise the draft Plan or amendment, making any changes that the proponent thinks appropriate; and
-- (c) submit the draft Plan or amendment to the Minister for approval, together with—
-  - (i) advice on whether the draft Plan or amendment has been developed in accordance with the outline approved under [section 21](#DLM6743921); and
-  - (ii) a concise statement summarising the comments and other input provided under [section 24](#DLM6743922); and
-  - (iii) advice on how the views and comments provided under [sections 23 and 24](#DLM6579283) have been considered and, if relevant, addressed.
+- Section 25: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) The proponent must, at the time the proponent submits the draft Plan or amendment, ensure that the statement summarising the comments and other input is made publicly available.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743924"></a>
 
 #### 26 Approval of Plan or amendment relating to greater Christchurch
 
-(1) The Minister must approve or decline a draft Plan or amendment that has been finalised in accordance with [section 25](#DLM6743923).
-
-(2) In making a decision, the Minister must—
-
-- (a) seek and have particular regard to the views of the strategic partners:
-- (b) seek and consider the views of the chief executive and, if [section 23(2)(d)](#DLM6579283) applies, Lyttelton Port Company Limited:
-- (c) consider whether the draft Plan or amendment has been developed in accordance with the outline approved under [section 21](#DLM6743921):
-- (d) consider the advice and the statement provided under [section 25(1)(c)](#DLM6743923):
-- (e) consider the fiscal and financial implications of the draft Plan or amendment:
-- (f) consider whether the draft Plan or amendment is in the public interest.
-
-(3) If the Minister approves the Plan or amendment, the Minister must publish a notice that specifies—
-
-- (a) the approval:
-- (b) the date on which the Plan or amendment takes effect:
-- (c) where the Plan or amended Plan can be inspected.
-
 <details><summary>Amendment history</summary>
 
-- Section 26(2)(a): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 26: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579285"></a>
 
 #### 27 Proponent may modify draft Plan or amendment
 
-(1) If the Minister declines to approve a draft Plan or amendment under [section 26](#DLM6743924), the Minister must provide reasons for his or her decision to the proponent.
+<details><summary>Amendment history</summary>
 
-(2) The proponent may make any modifications to the draft Plan or amendment that the proponent thinks appropriate.
+- Section 27: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) If the proponent modifies the draft Plan or amendment in accordance with subsection (2), [sections 23(2)](#DLM6579283) and [24 to 26](#DLM6743922) and this section apply accordingly.
+</details>
 
-(4) However, if the proponent modifies a discrete part or discrete parts of the draft Plan or amendment, the proponent is not required, in relation to any unmodified part of the draft Plan or amendment, to—
-
-- (a) seek views on the unmodified part under [section 23(2)](#DLM6579283):
-- (b) notify the unmodified part or invite written comment or undertake public engagement on it under [section 24](#DLM6743922).
-
-(5) Subsections (2) and (3) do not apply if the Minister, having declined a modified draft Plan or amendment, indicates that he or she will not consider further modifications of that draft Plan or amendment.
+*\[Repealed\]*
 
 ### Development and amendment of Plans relating to Christchurch district
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6800107"></a>
 
 #### 28 Outline for Plan or amendment relating to Christchurch district
 
-(1) A proponent that proposes the development of a Regeneration Plan or the amendment of a Recovery Plan or Regeneration Plan referred to in [section 15(2)](#DLM6800105) must prepare a concise draft outline.
-
-(2) The draft outline must contain the following:
-
-- (a) an explanation of what the Plan or amendment is intended to achieve; and
-- (b) a description of the proposed scope of the Plan or amendment (that is, the places, things, and time periods to which the Plan or amendment will apply); and
-- (c) an explanation of how the proponent expects the Plan or amendment to meet 1 or more of the purposes of this Act; and
-- (d) the proposed process for the development of the Plan or amendment, including—
-  - (i) the expected time frames for developing the draft Plan or amendment:
-  - (ii) the time frame for the Minister to decide whether to approve the draft Plan or amendment under [section 38](#DLM6800117):
-  - (iii) *\[Repealed\]*
-  - (iv) the opportunities for public engagement in relation to the draft Plan or amendment:
-  - (v) who will draft the Plan or amendment and carry out public engagement:
-  - (vi) how the cost of developing the draft Plan or amendment will be met; and
-- (e) a draft of the notice that would be published under [section 31(3)](#DLM6800110) if the outline were approved.
-
-(3) The proposed opportunities for public engagement specified in the draft outline must include, as a minimum, the requirements set out in [section 34(1)](#DLM6800113).
-
 <details><summary>Amendment history</summary>
 
-- Section 28(2)(d)(iii): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 28: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800108"></a>
 
 #### 29 Proponent must seek views and finalise outline
 
-(1) The proponent must provide the draft outline prepared under [section 28](#DLM6800107) to, and seek the views of, each of the following parties that is not the proponent:
-
-- (a) Christchurch City Council:
-- (b) Canterbury Regional Council:
-- (c) Te Rūnanga o Ngāi Tahu:
-- (d) *\[Repealed\]*
-- (e) Ōtākaro Limited:
-- (f) the chief executive.
-
-(2) The proponent must—
-
-- (a) finalise the draft outline, making any modifications that the proponent thinks appropriate:
-- (b) submit the outline, together with a concise statement recording the views provided under subsection (1),—
-  - (i) to the Minister for approval under [section 31](#DLM6800110).
-  - (ii) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 29(1)(d): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 29(2)(b)(i): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 29(2)(b)(ii): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 29(3): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 29(4): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 29: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800109"></a>
 
@@ -610,112 +490,61 @@ Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or
 
 #### 31 Minister must approve outline for Plan or amendment if conditions in section 11 are met
 
-(1) The Minister must approve or decline an outline that has been submitted in accordance with [section 29(2)](#DLM6800108).
-
-(2) If the Minister considers that approving the outline is an exercise of power permitted by [section 11](#DLM6579265), he or she must approve the outline.
-
-(3) If the Minister approves the outline, the proponent must publish a notice that—
-
-- (a) summarises the matters contained in the outline; and
-- (b) specifies where the full outline can be inspected.
-
-(4) If the Minister declines the outline, the Minister must provide reasons for his or her decision to the proponent.
-
 <details><summary>Amendment history</summary>
 
-- Section 31(1): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 31(3): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 31(4): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 31: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800111"></a>
 
 #### 32 Proponent may modify outline for Plan or amendment if outline declined
 
-(1) Subsections (2) and (3) apply if—
-
-- (a) *\[Repealed\]*
-- (b) the Minister declines an outline under [section 31](#DLM6800110).
-
-(2) The proponent may make any modifications to the outline that the proponent thinks fit.
-
-(3) If the proponent modifies the outline in accordance with subsection (2), [sections 29 to 31](#DLM6800108) and this section apply accordingly.
-
-(4) However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
-
 <details><summary>Amendment history</summary>
 
-- Section 32(1)(a): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 32: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800112"></a>
 
 #### 33 Development of draft Plan or amendment
 
-(1) If the Minister approves an outline under [section 31](#DLM6800110), the proponent must develop a draft Plan or amendment in accordance with the outline.
+<details><summary>Amendment history</summary>
 
-(2) The proponent must, in developing the draft Plan or amendment, seek the views of each party specified in [section 29(1)](#DLM6800108).
+- Section 33: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6800113"></a>
 
 #### 34 Proponent must notify draft Plan or amendment and invite comment
 
-(1) When the proponent has developed the draft Plan or amendment under [section 33](#DLM6800112), the proponent must publish a notice that—
-
-- (a) advises where the draft Plan or amendment can be inspected; and
-- (b) invites written comments on the draft Plan or amendment to be provided to the proponent in the manner and by the date specified in the notice.
-
-(2) The notice must also advise of any other opportunity for public engagement in relation to the draft Plan or amendment (including any opportunity identified in the outline approved under [section 31](#DLM6800110)).
-
-(3) The proponent must, at the time the proponent publishes the notice, ensure that a concise statement recording the views provided under [section 33](#DLM6800112) is made publicly available.
-
 <details><summary>Amendment history</summary>
 
-- Section 34 heading: amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 34(1): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 34(3): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 34: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800114"></a>
 
 #### 35 Proponent must finalise and submit draft Plan or amendment
 
-(1) The proponent must—
-
-- (a) consider the comments and other input provided under [section 34](#DLM6800113); and
-- (b) finalise the draft Plan or amendment, making any changes that the proponent thinks appropriate; and
-- (c) submit the draft Plan or amendment, together with the material specified in subsection (2),—
-  - (i) to the Minister for approval under [section 38](#DLM6800117).
-  - (ii) *\[Repealed\]*
-
-(2) The material referred to in subsection (1)(c) is—
-
-- (a) a concise statement recording the views provided under [section 33](#DLM6800112):
-- (b) a concise statement summarising the comments and other input provided under [section 34](#DLM6800113):
-- (c) the proponent’s advice on—
-  - (i) whether the draft Plan or amendment has been developed in accordance with the outline approved under [section 31](#DLM6800110):
-  - (ii) how the views and comments provided under [sections 33 and 34](#DLM6800112) have been considered and, if relevant, addressed.
-
-(3) The proponent must, at the time the proponent submits the draft Plan or amendment, ensure that the statement summarising the comments and other input is made publicly available.
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 35(1)(c)(i): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 35(1)(c)(ii): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 35(2)(c): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 35(2)(c)(i): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 35(2)(c)(ii): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 35(4): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 35(5): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 35: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800115"></a>
 
@@ -745,242 +574,181 @@ Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or
 
 #### 38 Approval of Plan or amendment relating to Christchurch district
 
-(1) The Minister must approve or decline a draft Plan or amendment that has been submitted to the Minister in accordance with [section 35](#DLM6800114).
-
-(2) In making a decision, the Minister must,—
-
-- (a) have particular regard to the views of each of the following parties that is not the proponent:
-  - (i) Christchurch City Council:
-  - (ii) Canterbury Regional Council:
-  - (iii) Te Rūnanga o Ngāi Tahu:
-- (b) consider the material specified in [section 35(2)](#DLM6800114):
-- (c) consider whether the draft Plan or amendment has been developed in accordance with the outline approved under [section 31](#DLM6800110):
-- (d) consider the fiscal and financial implications of the draft Plan or amendment:
-- (e) consider whether the draft Plan or amendment is in the public interest.
-
-(3) If the Minister approves the Plan or amendment, the Minister must publish a notice that specifies—
-
-- (a) the approval:
-- (b) the date on which the Plan or amendment takes effect:
-- (c) where the Plan or amended Plan can be inspected.
-
 <details><summary>Amendment history</summary>
 
-- Section 38(1): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 38(2)(a): replaced, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 38(2)(b): replaced, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 38: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800118"></a>
 
 #### 39 Proponent may modify draft Plan or amendment
 
-(1) If the Minister declines to approve a draft Plan or amendment under [section 38](#DLM6800117), the Minister must provide reasons for his or her decision to the proponent.
-
-(2) The proponent may make any modifications to the draft Plan or amendment that the proponent thinks appropriate.
-
-(3) If the proponent modifies the draft Plan or amendment in accordance with subsection (2), [sections 33(2)](#DLM6800112) and [34 to 38](#DLM6800113) and this section apply accordingly.
-
-(4) However, if the proponent modifies a discrete part or discrete parts of the draft Plan or amendment, it is not necessary, in relation to any unmodified part of the draft Plan or amendment, to—
-
-- (a) seek views on the unmodified part under [section 33(2)](#DLM6800112):
-- (b) notify the unmodified part or invite written comment or undertake public engagement on it under [section 34](#DLM6800113).
-
-(5) Subsections (2) and (3) do not apply if the Minister, having declined a modified draft Plan or amendment, indicates that he or she will not consider further modifications of that draft Plan or amendment.
-
 <details><summary>Amendment history</summary>
 
-- Section 39(1): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 39: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
 
+*\[Repealed\]*
+
 ### Minor amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6579286"></a>
 
 #### 40 Minor amendments
 
-(1) The Minister may amend a Plan to correct any minor errors, and need not use any formal process when doing so.
+<details><summary>Amendment history</summary>
 
-(2) If the Minister makes an amendment under subsection (1), the Minister must publish a notice specifying the amendment and the date on which the amendment takes effect.
+- Section 40: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) However, despite [section 13](#DLM6743916), the Minister is not required to publish the notice in a newspaper.
+</details>
 
-2011 No 12 [s 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Revocation of Plans relating to greater Christchurch
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6604613"></a>
 
 #### 41 Outline for revocation of Plan relating to greater Christchurch
 
-(1) A proponent that proposes the revocation of all or part of a Plan referred to in [section 15(1)](#DLM6800105) must prepare a concise draft outline.
+<details><summary>Amendment history</summary>
 
-(2) The draft outline must contain the following:
+- Section 41: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (a) a description of the Plan or the parts of a Plan that the proponent proposes be revoked; and
-- (b) an explanation of what the revocation is intended to achieve; and
-- (c) an explanation of how the proponent expects the revocation to meet 1 or more of the purposes of this Act; and
-- (d) the time frame for the Minister to decide whether to approve the revocation under [section 47](#DLM6743927).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6618609"></a>
 
 #### 42 Proponent must seek views and finalise outline
 
-(1) The proponent must provide the draft outline prepared under [section 41](#DLM6604613) to, and seek the views of, each of the following parties that is not the proponent:
-
-- (a) the strategic partners:
-- (b) *\[Repealed\]*
-- (c) the chief executive:
-- (d) in the case of a proposal to revoke all or part of the Lyttelton Port Recovery Plan, Lyttelton Port Company Limited.
-
-(2) The proponent must—
-
-- (a) finalise the draft outline, making any modifications that the proponent thinks appropriate; and
-- (b) submit the outline to the Minister for approval, together with a concise statement recording the views provided under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 42(1)(b): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 42: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6743925"></a>
 
 #### 43 Minister may approve outline for revocation
 
-(1) The Minister must approve or decline an outline that has been finalised in accordance with [section 42](#DLM6618609).
-
-(2) In making a decision, the Minister must—
-
-- (a) have particular regard to the views of the strategic partners recorded in the statement provided under [section 42(2)](#DLM6618609); and
-- (b) consider the views of the chief executive and, if [section 42(1)(d)](#DLM6618609) applies, Lyttelton Port Company Limited recorded in that statement.
-
 <details><summary>Amendment history</summary>
 
-- Section 43(2)(a): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 43: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6618611"></a>
 
 #### 44 Proponent may modify outline for revocation if outline declined
 
-(1) If the Minister declines an outline under [section 43](#DLM6743925), the Minister must provide reasons for his or her decision to the proponent.
+<details><summary>Amendment history</summary>
 
-(2) The proponent may make any modifications to the declined outline that the proponent thinks fit.
+- Section 44: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) If the proponent modifies the outline in accordance with subsection (2), [sections 42](#DLM6618609) and [43](#DLM6743925) and this section apply accordingly.
+</details>
 
-(4) However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
+*\[Repealed\]*
 
 <a id="DLM6618612"></a>
 
 #### 45 Development of proposed revocation
 
-If the Minister approves an outline under [section 43](#DLM6743925), the proponent must publish a notice that—
+<details><summary>Amendment history</summary>
 
-- (a) describes the Plan or the parts of a Plan that the proponent proposes be revoked; and
-- (b) invites written comments on the proposed revocation to be provided to the proponent in the manner and by the date specified in the notice.
+- Section 45: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743926"></a>
 
 #### 46 Proponent must finalise and submit proposed revocation
 
-(1) The proponent must—
+<details><summary>Amendment history</summary>
 
-- (a) consider the comments provided under [section 45](#DLM6618612); and
-- (b) finalise the proposed revocation, making any modifications to the proposed revocation that the proponent thinks appropriate; and
-- (c) submit the proposed revocation to the Minister for approval, together with—
-  - (i) advice on whether the proposed revocation has been developed in accordance with the outline approved under [section 43](#DLM6743925); and
-  - (ii) a concise statement summarising the comments provided under [section 45](#DLM6618612); and
-  - (iii) advice on how the comments provided under [section 45](#DLM6618612) have been considered and, if relevant, addressed.
+- Section 46: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) The proponent must, at the time the proponent submits the proposed revocation, ensure that the statement summarising the comments is made publicly available.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743927"></a>
 
 #### 47 Approval of revocation of Plan relating to greater Christchurch
 
-(1) The Minister must approve or decline a proposed revocation that has been finalised in accordance with [section 46](#DLM6743926).
-
-(2) In making a decision, the Minister must—
-
-- (a) seek and have particular regard to the views of the strategic partners:
-- (b) seek and consider the views of the chief executive and, if [section 42(1)(d)](#DLM6618609) applies, Lyttelton Port Company Limited:
-- (c) consider whether the proposed revocation has been developed in accordance with the outline approved under [section 43](#DLM6743925):
-- (d) consider the advice and the statement provided under [section 46(1)(c)](#DLM6743926):
-- (e) consider the fiscal and financial implications of the proposed revocation:
-- (f) consider whether the proposed revocation is in the public interest.
-
-(3) If the Minister approves a revocation, the Minister must publish a notice that specifies—
-
-- (a) the revocation:
-- (b) the date on which the revocation takes effect:
-- (c) in the case of the revocation of part of a Plan, where the amended Plan can be inspected.
-
 <details><summary>Amendment history</summary>
 
-- Section 47(2)(a): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 47: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6604615"></a>
 
 #### 48 Minister must provide reasons for declining proposed revocation
 
-If the Minister declines to approve a proposed revocation, the Minister must provide reasons for his or her decision to the proponent.
+<details><summary>Amendment history</summary>
+
+- Section 48: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 ### Revocation of Plans relating to Christchurch district
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6800121"></a>
 
 #### 49 Outline for revocation of Plan relating to Christchurch district
 
-(1) A proponent that proposes the revocation of all or part of a Plan referred to in [section 15(2)](#DLM6800105) must prepare a concise draft outline.
-
-(2) The draft outline must contain the following:
-
-- (a) a description of the Plan or the parts of a Plan that the proponent proposes be revoked; and
-- (b) an explanation of what the revocation is intended to achieve; and
-- (c) an explanation of how the proponent expects the revocation to meet 1 or more of the purposes of this Act; and
-- (d) the time frame for the Minister to decide whether to approve the revocation under [section 58](#DLM6800130).
-- (e) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 49(2)(e): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 49: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800122"></a>
 
 #### 50 Proponent must seek views and finalise outline
 
-(1) The proponent must provide the draft outline prepared under [section 49](#DLM6800121) to, and seek the views of, each of the following parties that is not the proponent:
-
-- (a) Christchurch City Council:
-- (b) Canterbury Regional Council:
-- (c) Te Rūnanga o Ngāi Tahu:
-- (d) *\[Repealed\]*
-- (e) Ōtākaro Limited:
-- (f) the chief executive.
-
-(2) The proponent must—
-
-- (a) finalise the draft outline, making any modifications that the proponent thinks appropriate; and
-- (b) submit the outline, together with a concise statement recording the views provided under subsection (1),—
-  - (i) to the Minister for approval under [section 52](#DLM6800124).
-  - (ii) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 50(1)(d): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 50(2)(b)(i): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 50(2)(b)(ii): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 50: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800123"></a>
 
@@ -998,79 +766,49 @@ If the Minister declines to approve a proposed revocation, the Minister must pro
 
 #### 52 Minister must approve outline for revocation if conditions in section 11 are met
 
-(1) The Minister must approve or decline an outline that has been submitted in accordance with [section 50(2)](#DLM6800122).
-
-(2) If the Minister considers that approving the outline is an exercise of power permitted by [section 11](#DLM6579265), he or she must approve the outline.
-
-(3) If the Minister declines the outline, the Minister must provide reasons for his or her decision to the proponent.
-
 <details><summary>Amendment history</summary>
 
-- Section 52(1): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 52(3): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 52: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800125"></a>
 
 #### 53 Proponent may modify outline for revocation if outline declined
 
-(1) Subsections (2) and (3) apply if—
-
-- (a) *\[Repealed\]*
-- (b) the Minister declines an outline under [section 52](#DLM6800124).
-
-(2) The proponent may make any modifications to the outline that the proponent thinks fit.
-
-(3) If the proponent modifies the outline in accordance with subsection (2), [sections 50 to 52](#DLM6800122) and this section apply accordingly.
-
-(4) However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
-
 <details><summary>Amendment history</summary>
 
-- Section 53(1)(a): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 53: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800126"></a>
 
 #### 54 Development of proposed revocation
 
-If the Minister approves the outline under [section 52](#DLM6800124), the proponent must publish a notice that—
+<details><summary>Amendment history</summary>
 
-- (a) describes the Plan or the parts of a Plan that the proponent proposes be revoked; and
-- (b) invites written comments on the proposed revocation to be provided to the proponent in the manner and by the date specified in the notice.
+- Section 54: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6800127"></a>
 
 #### 55 Proponent must finalise and submit proposed revocation
 
-(1) The proponent must—
-
-- (a) consider the comments provided under [section 54](#DLM6800126); and
-- (b) finalise the proposed revocation, making any modifications to the proposed revocation that the proponent thinks appropriate; and
-- (c) submit the proposed revocation, together with the material specified in subsection (2),—
-  - (i) to the Minister for approval under [section 58](#DLM6800130).
-  - (ii) *\[Repealed\]*
-
-(2) The material referred to in subsection (1) is,—
-
-- (a) a concise statement summarising the comments provided under [section 54](#DLM6800126); and
-- (b) the proponent’s advice on—
-  - (i) whether the proposed revocation has been developed in accordance with the outline approved under [section 52](#DLM6800124); and
-  - (ii) how the comments received under [section 54](#DLM6800126) have been considered and, if relevant, addressed.
-
-(3) The proponent must, at the time the proponent submits the proposed revocation, ensure that the statement summarising the comments is made publicly available.
-
 <details><summary>Amendment history</summary>
 
-- Section 55(1)(c)(i): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 55(1)(c)(ii): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 55(2)(b): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 55(2)(b)(i): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 55(2)(b)(ii): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 55: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800128"></a>
 
@@ -1100,146 +838,93 @@ If the Minister approves the outline under [section 52](#DLM6800124), the propon
 
 #### 58 Approval of revocation of Plan relating to Christchurch district
 
-(1) The Minister must approve or decline a proposed revocation that has been submitted to the Minister in accordance with [section 55](#DLM6800127).
-
-(2) In making a decision, the Minister must,—
-
-- (a) have particular regard to the views of each of the following parties that is not the proponent:
-  - (i) Christchurch City Council:
-  - (ii) Canterbury Regional Council:
-  - (iii) Te Rūnanga o Ngāi Tahu:
-- (b) consider the material specified in [section 55(2)](#DLM6800127):
-- (c) consider whether the proposed revocation has been developed in accordance with the outline approved under [section 52](#DLM6800124):
-- (d) consider the fiscal and financial implications of the proposed revocation:
-- (e) consider whether the proposed revocation is in the public interest.
-
-(3) If the Minister approves the revocation, the Minister must publish a notice that specifies—
-
-- (a) the revocation:
-- (b) the date on which the revocation takes effect:
-- (c) in the case of the revocation of part of a Plan, where the amended Plan can be inspected.
-
 <details><summary>Amendment history</summary>
 
-- Section 58(1): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 58(2)(a): replaced, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 58(2)(b): replaced, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 58: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800131"></a>
 
 #### 59 Minister must provide reasons for declining proposed revocation
 
-If the Minister declines to approve a proposed revocation, the Minister must provide reasons for his or her decision to the proponent.
-
 <details><summary>Amendment history</summary>
 
-- Section 59: amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 59: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
 
+*\[Repealed\]*
+
 ### Effect of Plans
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6579290"></a>
 
 #### 60 Councils, etc, not to act inconsistently with Plan
 
-(1) Subsection (2) applies,—
+<details><summary>Amendment history</summary>
 
-- (a) in relation to a Plan or an amendment to a Plan notified in the *Gazette* after the commencement of this Part, on and from the date specified in the *Gazette* notice; and
-- (b) in relation to a Recovery Plan notified in the *Gazette* before the commencement of this Part, on and from the commencement of this Part.
+- Section 60: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) Any person exercising powers or performing functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) must not make a decision or recommendation relating to all or part of greater Christchurch that is inconsistent with the Plan on any of the following matters under the Resource Management Act 1991:
+</details>
 
-- (a) an application for a resource consent for a restricted discretionary, discretionary, or non-complying activity (whether or not the application was first lodged after the Plan was gazetted):
-- (b) a notice of requirement (whether or not notice was given after the Plan was gazetted):
-- (c) an application to transfer a resource consent under [section 135](#DLM6743936), [136](#DLM6579404), or [137](#DLM6616806):
-- (d) an application to change or cancel the conditions of a resource consent under [section 127](#DLM6579375):
-- (e) a review of a resource consent under [section 128](#DLM6743933):
-- (f) the preparation, change, variation, or review of an RMA document under Schedule 1.
-
-(3) A council, requiring authority, or heritage protection authority may—
-
-- (a) request the Minister to consider and decide whether a decision or recommendation referred to in subsection (2) would be inconsistent with a Plan:
-- (b) appeal in accordance with [section 119](#DLM6579346) against a decision under paragraph (a).
-
-(4) Lyttelton Port Company Limited may—
-
-- (a) request the Minister to consider and decide whether a decision or recommendation referred to in subsection (2) that relates to the Lyttelton Port Recovery Plan would be inconsistent with that Plan:
-- (b) appeal in accordance with [section 119](#DLM6579346) against a decision under paragraph (a).
-
-(5) For the purposes of an application for a resource consent for a restricted discretionary activity, the Plan is a matter over which discretion is restricted and [section 87A(3)](../1991/69-resource-management-act-1991.md#DLM2414711) of the Resource Management Act 1991 applies accordingly.
-
-2011 No 12 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579291"></a>
 
 #### 61 Councils to amend documents if required
 
-(1) Despite anything to the contrary in [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991, a council must amend an RMA document (to the extent that it relates to greater Christchurch), if a Plan directs so,—
+<details><summary>Amendment history</summary>
 
-- (a) to include any matter that the Plan identifies for inclusion; or
-- (b) to remove any matter in the document that the Plan identifies for deletion; or
-- (c) to change or vary any matter in the document to give effect to provisions of the Plan.
+- Section 61: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) A council must make the amendments referred to in subsection (1)(a) and (b) as soon as practicable after the Plan comes into effect without using the process in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991 or any other formal public process.
+</details>
 
-(3) A council must make the amendments referred to in subsection (1)(c) within the time specified in the Plan or (if not specified) as soon as practicable after the Plan comes into effect, in accordance with a public process determined by the Minister.
-
-(4) Despite [clause 21](../1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 of the Resource Management Act 1991, only the Minister may request a change or variation to any amendment made under subsection (1).
-
-(5) Nothing in [section 85(2) to (7)](../1991/69-resource-management-act-1991.md#DLM233831) of the Resource Management Act 1991 applies in respect of any amendment to an RMA document under this section.
-
-2011 No 12 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579292"></a>
 
 #### 62 Section 88A(1A) of Resource Management Act 1991 not to apply
 
-(1) Nothing in [section 88A(1A)](../1991/69-resource-management-act-1991.md#DLM233863) of the Resource Management Act 1991 applies in respect of any application for a resource consent for any activity altered as a consequence of a Plan.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), an activity is **altered as a consequence of a Plan** if the type of the activity (being controlled, restricted, discretionary, or non-complying) is altered as a consequence of an amendment made under [section 61(1)](#DLM6579291).
+- Section 62: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) To avoid doubt, this section applies in relation to any matter before the Environment Court and any further appeals while this Act is in force.
+</details>
 
-2011 No 12 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579294"></a>
 
 #### 63 Relationship to other instruments
 
-(1) The following instruments, so far as they relate to greater Christchurch, must not be inconsistent with a Plan:
+<details><summary>Amendment history</summary>
 
-- (a) annual plans, long-term plans, and triennial agreements under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), except a funding impact statement in an annual plan or a long-term plan:
-- (b) regional land transport plans under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
-- (c) the New Zealand Transport Agency's recommendations under [section 18I](../2003/118-land-transport-management-act-2003.md#DLM1471094) of the Land Transport Management Act 2003:
-- (d) regional public transport plans adopted under [section 119](../2003/118-land-transport-management-act-2003.md#DLM5285418) of the Land Transport Management Act 2003:
-- (e) all or any of the following:
-  - (i) general policies approved under [section 17C](../1987/65-conservation-act-1987.md#DLM104297) of the Conservation Act 1987 and general policies approved under [section 15A](../1977/66-reserves-act-1977.md#DLM444488) of the Reserves Act 1977:
-  - (ii) conservation management strategies approved under [section 17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987:
-  - (iii) conservation management plans approved under [section 17G](../1987/65-conservation-act-1987.md#DLM104611) of the Conservation Act 1987, or under [section 40B](../1977/66-reserves-act-1977.md#DLM444677) of the Reserves Act 1977, or under [section 14E](../1953/31-wildlife-act-1953.md#DLM277277) of the Wildlife Act 1953:
-  - (iv) management plans approved under [section 41](../1977/66-reserves-act-1977.md#DLM444680) of the Reserves Act 1977 (with the exception of the Hagley Park Management Plan):
-  - (v) any other management plan for a reserve under any other enactment.
+- Section 63: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) A Plan—
+</details>
 
-- (a) is to be read together with and forms part of the instruments specified in subsection (1); and
-- (b) prevails where there is any inconsistency between it and an instrument specified in subsection (1).
-
-(3) If required by a Plan, an entity that is responsible for an instrument specified in subsection (1) must amend the instrument to give effect to the provisions of the Plan.
-
-(4) An entity must make the amendments referred to in subsection (3) in accordance with a process (if any) determined by the Minister.
-
-(5) The Hagley Park Management Plan prevails where there is any inconsistency between it and a Regeneration Plan.
-
-2011 No 12 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6743928"></a>
 
 #### 64 Status of Plans under Legislation Act 2012
 
-A Plan is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 64: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 ### Suspension, amendment, or revocation of RMA document, council plan, etc
 
@@ -1363,43 +1048,35 @@ A Plan is a disallowable instrument, but not a legislative instrument, for the p
 
 ### Surveys
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579305"></a>
 
 #### 74 Approval of cadastral survey datasets
 
-(1) The chief executive may—
+<details><summary>Amendment history</summary>
 
-- (a) approve a cadastral survey dataset under [section 9(a)](../2002/12-cadastral-survey-act-2002.md#DLM142453) of the Cadastral Survey Act 2002; or
-- (b) direct the Surveyor-General to approve any survey plan referred to in [section 69(3)](../2002/12-cadastral-survey-act-2002.md#DLM142639) of the Cadastral Survey Act 2002.
+- Section 74: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) Subsection (1) applies even if a cadastral survey dataset does not comply with standards set under [section 49](../2002/12-cadastral-survey-act-2002.md#DLM142600) of the Cadastral Survey Act 2002.
+</details>
 
-(3) Subsection (1)(b) applies even if the survey plan does not comply with standards for survey that the Surveyor-General would otherwise apply under the enactment that refers to the survey plan.
-
-(4) Before acting under subsection (1), the chief executive must consult the Surveyor-General.
-
-(5) If the chief executive has approved a cadastral survey dataset under subsection (1)(a), the cadastral survey dataset is to be regarded for all purposes as if the chief executive had determined under [section 9(a)](../2002/12-cadastral-survey-act-2002.md#DLM142453) of the Cadastral Survey Act 2002 that it complied with standards set under [section 49](../2002/12-cadastral-survey-act-2002.md#DLM142600) of that Act.
-
-(6) If the chief executive has given a direction under subsection (1)(b), the survey plan is to be regarded for all purposes as having been approved under any enactment that requires it to be approved by the Surveyor-General.
-
-(7) A cadastral surveyor carrying out work for a cadastral survey dataset or survey plan to which subsection (1) applies is not liable for any non-compliance with standards referred to in subsection (2) or (3) to the extent that the non-compliance was necessary for the purposes of this Act.
-
-2011 No 12 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579306"></a>
 
 #### 75 New surveys
 
-(1) This section applies if—
-
-- (a) the chief executive approves a cadastral survey dataset or directs the Surveyor-General to approve a survey plan under [section 74(1)](#DLM6579305); or
-- (b) in any other case, there is a legal requirement to notify any adjoining owners that a cadastral survey dataset is to be deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+(1) This section applies if there is a legal requirement to notify any adjoining owners that a cadastral survey dataset is to be deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (2) The chief executive may direct the Registrar-General of Land to seek the consent of the adjoining owners to the new survey definition.
 
-(3) If the adjoining owners give their consent, the Registrar-General of Land may deposit the cadastral survey dataset or survey plan and issue new records of title accordingly.
+(3) If the adjoining owners give their consent, the Registrar-General of Land may deposit the cadastral survey dataset and issue new records of title accordingly.
 
-(4) If an adjoining owner fails to respond within 10 working days (or any further period allowed by the chief executive) after the date of service of the request for consent or refuses to consent, the chief executive may direct the Registrar-General of Land, upon deposit of the cadastral survey dataset or survey plan, to issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
+(4) If an adjoining owner fails to respond within 10 working days (or any further period allowed by the chief executive) after the date of service of the request for consent or refuses to consent, the chief executive may direct the Registrar-General of Land, upon deposit of the cadastral survey dataset, to issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
 (5) The chief executive may direct the Registrar-General of Land to disapply the application of [section 207](../2017/30-land-transfer-act-2017.md#DLM6731403) of the Land Transfer Act 2017 in respect of any qualified record of title issued in accordance with subsection (4), and the Registrar-General of Land must remove the qualification as to title.
 
@@ -1411,8 +1088,10 @@ A Plan is a disallowable instrument, but not a legislative instrument, for the p
 
 <details><summary>Amendment history</summary>
 
-- Section 75(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(1): replaced, on the close of 30 June 2021, by [section 23(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312459) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 75(3): amended, on the close of 30 June 2021, by [section 23(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312459) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 75(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(4): amended, on the close of 30 June 2021, by [section 23(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312459) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 75(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 75(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 75(6): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -1439,176 +1118,147 @@ A Plan is a disallowable instrument, but not a legislative instrument, for the p
 
 ### Building works, etc
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579309"></a>
 
 #### 77 Works
 
-(1) The chief executive may carry out or commission works.
+<details><summary>Amendment history</summary>
 
-(2) The works include (without limitation)—
+- Section 77: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (a) the erection, reconstruction, placement, alteration, or extension of all or any part of any building on or under land:
-- (b) the demolition of all or any part of any building on or under land (**demolition work**):
-- (c) the removal and disposal of any building on or under land, or material.
+</details>
 
-(3) The chief executive may remove fixtures and fittings from any building.
-
-(4) Works under this section may be undertaken on or under public or private land and with or without the consent of the owner.
-
-(5) To avoid doubt, this section does not override any requirements for resource consents or building consents that may apply to works under this section.
-
-(6) Nothing in [section 11(2)](#DLM6579265) applies to the carrying out or commissioning of works under this section on land or buildings owned by the Crown.
-
-(7) In this section, **building** includes any structure or other erection.
-
-2011 No 12 [s 38(1)–(3), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6621707"></a>
 
 #### 78 First notice requirement for work carried out on private land
 
-(1) This section and [section 80](#DLM6743930) apply if the chief executive proposes to carry out or commission works under [section 77](#DLM6579309) on or under private land.
-
-(2) The chief executive must give written notice to the owner and, if the owner is not the occupier, the occupier of the private land specifying—
-
-- (a) the nature of the work that will be carried out; and
-- (b) the date when the work will begin, or is expected to begin if it is not possible to specify a definite date.
-
-(3) If it is necessary for the land or buildings, or both, to be vacated either wholly or partly to enable the works to be carried out, the notice under this section must also direct the owner or occupier to leave the land or buildings, as the case may be, for a specified period, or from a specified date until further notice.
-
-(4) If practicable, a copy of the notice must be given to—
-
-- (a) every person who has an interest in the land on which the works are situated that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
-- (b) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017.
-
-(5) A notice under this section is sufficiently served if it is delivered personally to the person or sent to the person at the person's usual or last known place of residence or business.
-
-(6) If a notice or other document is to be served on a body (whether incorporated or not), service on an officer of the body in accordance with subsection (5) is taken to be service on the body.
-
-(7) A notice or other document sent by post to a person in accordance with subsection (5) or (6) must be treated as having been received by that person on the fourth day after it was posted.
-
-(8) A notice under this section must be given at least 1 month in advance, but there is no right of appeal or objection against the notice.
-
 <details><summary>Amendment history</summary>
 
-- Section 78(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 78(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 78: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6621708"></a>
 
 #### 79 Additional requirements for demolition work carried out under section 77
 
-(1) This section applies if the chief executive gives notice under [section 78](#DLM6621707) to an owner of a building on or under land that demolition work under [section 77](#DLM6579309) is to be carried out there.
+<details><summary>Amendment history</summary>
 
-(2) The owner must give notice to the chief executive within 10 working days after the chief executive's notice is given stating whether or not the owner intends to carry out the works and, if the owner intends to do so, specifying the method by which, and the time within which, the works will be carried out.
+- Section 79: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) If the owner fails to give notice under subsection (2), or the chief executive is not satisfied with the time or method specified, or the works are not carried out in the time or by the method specified or otherwise agreed, then—
+</details>
 
-- (a) the chief executive may commission the carrying out of the works and must give the notice required by [section 80](#DLM6743930); and
-- (b) in the case of the demolition of a building to which [section 83(1) or (3)](#DLM6621710) refers, the chief executive may recover the costs of carrying out the work from the owner of the dangerous building in question; and
-- (c) the amount recoverable becomes a charge on the land on which the work was carried out.
-
-2011 No 12 [s 38(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6743930"></a>
 
 #### 80 Second notice requirement for work carried out on private land
 
-(1) Not less than 24 hours before the beginning of the works under [section 77](#DLM6579309) on or under private land, the chief executive must give written notice to the owner and, if the owner is not the occupier, the occupier of the private land specifying—
+<details><summary>Amendment history</summary>
 
-- (a) the nature of the work that will be carried out; and
-- (b) the date on which the work will begin; and
-- (c) if applicable, the direction described in [section 78(3)](#DLM6621707).
+- Section 80: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) A notice under this section is sufficiently served if it is delivered personally to the person or sent to the person at the person's usual or last known place of residence or business.
+</details>
 
-(3) If a notice or other document is to be served on a body (whether incorporated or not), service on an officer of the body in accordance with subsection (2) is taken to be service on the body.
-
-(4) A notice or other document sent by post to a person in accordance with subsection (2) or (3) must be treated as having been received by that person on the fourth day after it was posted.
-
-(5) There is no right of appeal or objection against the notice.
+*\[Repealed\]*
 
 <a id="DLM6621709"></a>
 
 #### 81 Chief executive may apply to High Court for order that owner or occupier vacate land or building
 
-If the owner or occupier fails to comply with a notice given under [section 78](#DLM6621707) or [80](#DLM6743930), the chief executive may seek an order from the High Court directing the owner or occupier to comply with the notice.
+<details><summary>Amendment history</summary>
+
+- Section 81: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743931"></a>
 
 #### 82 Authorised persons may enter private land to carry out work under section 77
 
-(1) To permit or facilitate the carrying out of work under [section 77](#DLM6579309) on or under private land in respect of which notice has been given under [sections 78](#DLM6621707) and [80](#DLM6743930), the chief executive or any person acting under the authority of the chief executive may enter on the land or any building on or under the land.
+<details><summary>Amendment history</summary>
 
-(2) A person authorised to enter on land or any building under subsection (1) must produce evidence of the authorisation if requested to do so.
+- Section 82: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) An error in any notice given under [section 78](#DLM6621707) or [80](#DLM6743930) does not of itself affect the ability to exercise power, or the validity of an exercise of power, under this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6621710"></a>
 
 #### 83 Compensation for demolition of buildings
 
-(1) If the chief executive demolishes a dangerous building,—
+<details><summary>Amendment history</summary>
 
-- (a) the Crown is not liable to compensate the owner or other occupier of the building; and
-- (b) the chief executive may recover the cost of demolition works from the owner.
+- Section 83: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) If the amount of the costs recoverable from the owner has been established by agreement between the chief executive and the owner in advance of the demolition, that amount may be treated as the cost of demolition works for the purpose of subsection (1)(b).
+</details>
 
-(3) If the chief executive demolishes a non-dangerous building in order to demolish a dangerous building or for any other reason, and the Crown has not acquired the land on which the non-dangerous building is situated, the Crown is liable to compensate the owner of the non-dangerous building for a loss resulting from the demolition of the non-dangerous building whether or not the loss is insured in whole or in part.
-
-(4) Claims under this section must be made and determined in accordance with this section and [subpart 3](#DLM6579334).
-
-2011 No 12 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579313"></a>
 
 #### 84 Compensation for damage to other property caused by demolition of building
 
-(1) The Crown is liable to pay compensation for negligent physical loss or damage caused to other property that results directly from the demolition of a building by the chief executive, except for damage to property that is in or on or under or part of a dangerous building.
+<details><summary>Amendment history</summary>
 
-(2) Claims under this section must be made and determined in accordance with this section and [subpart 3](#DLM6579334).
+- Section 84: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-2011 No 12 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579315"></a>
 
 #### 85 Temporary buildings
 
-(1) Despite any other enactment, the chief executive may erect or authorise the erection and use of temporary buildings on any land including any public reserve, private land, road, or street and provide for their removal.
+<details><summary>Amendment history</summary>
 
-(2) No building consent or resource consent is required for the erection or use of any temporary building under subsection (1).
+- Section 85: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) If practicable, the chief executive must consult the relevant road controlling authority before exercising a power under this section in relation to a road.
+</details>
 
-(4) Temporary buildings may be erected under this section on private land with or without the consent of the owner.
-
-(5) Nothing in [section 11(2)](#DLM6579265) applies to the erection of a temporary building under this section on land owned by the Crown.
-
-2011 No 12 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Access and roads
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6579316"></a>
 
 #### 86 Access to areas or buildings
 
-The chief executive may restrict or prohibit access by any person or specified class of persons to any specified area, or to any specified building, within greater Christchurch.
+<details><summary>Amendment history</summary>
 
-2011 No 12 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- Section 86: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579317"></a>
 
 #### 87 Prohibiting and restricting public access, closing and stopping roads, etc
 
-(1) The chief executive may, for such period as he or she considers necessary, totally or partially prohibit or restrict public access, with or without vehicles, to any road or public place within greater Christchurch.
+(1) *\[Repealed\]*
 
-(2) The chief executive may close a road or divert or control the traffic on any road for any reason, including (without limitation)—
-
-- (a) to facilitate any work or investigation affecting the road or land near the road:
-- (b) for the protection of public safety.
+(2) *\[Repealed\]*
 
 (3) The chief executive may, by giving notice in the *Gazette* and in a newspaper circulating in greater Christchurch, stop any road or part of a road in greater Christchurch.
 
@@ -1626,46 +1276,56 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 2011 No 12 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 87(1): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+- Section 87(2): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579318"></a>
 
 #### 88 Offences relating to access and roads
 
-(1) A person commits an offence if the person intentionally contravenes a restriction or prohibition imposed under [section 86](#DLM6579316) or [87](#DLM6579317).
+<details><summary>Amendment history</summary>
 
-(2) A person who commits an offence under this section is liable on conviction,—
+- Section 88: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or both:
-- (b) in the case of a body corporate, to a fine not exceeding $50,000.
+</details>
 
-2011 No 12 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Power to direct owner to act
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6604620"></a>
 
 #### 89 Power to direct owner to act for benefit of adjoining or adjacent owners
 
-(1) This section applies if the chief executive considers that it is desirable that the owner of a property (the **property owner**) act for the benefit of 1 or more owners of properties that are adjoining or adjacent to the property owner’s property in relation to rebuilding because—
+<details><summary>Amendment history</summary>
 
-- (a) it would assist the implementation of a Plan; or
-- (b) the owners have sufficiently linked interests in relation to those properties.
+- Section 89: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) The chief executive may direct the property owner to act for the benefit of the owners of the adjoining or adjacent properties in the manner specified by the chief executive, which may include conditions on any or all of those owners.
+</details>
 
-(3) Before giving the direction under subsection (2), the chief executive must give the property owner and each other affected owner of adjoining or adjacent property a reasonable opportunity to be heard, either personally or through a representative.
-
-2011 No 12 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6604622"></a>
 
 #### 90 Offence to fail to comply with direction
 
-(1) A person commits an offence if the person, without reasonable excuse, intentionally fails to comply with a direction given under [section 89](#DLM6604620).
+<details><summary>Amendment history</summary>
 
-(2) A person who commits an offence under this section is liable on conviction,—
+- Section 90: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or both:
-- (b) in the case of a body corporate, to a fine not exceeding $50,000.
+</details>
+
+*\[Repealed\]*
 
 ### Acquisition and other dealing with property
 
@@ -1813,94 +1473,57 @@ The Minister may publish the information required by [sections 96](#DLM6581022) 
 
 ### Compulsory acquisition of land
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6607550"></a>
 
 #### 102 Preconditions to exercise of power in sections 103 to 106
 
-The Minister may exercise the power under [sections 103 to 106](#DLM6579328) only if, in addition to meeting the requirements of [section 11](#DLM6579265),—
+<details><summary>Amendment history</summary>
 
-- (a) the chief executive has made reasonable endeavours to acquire the land by agreement with the owner of the land but has been unsuccessful, and the chief executive has advised the Minister accordingly; and
-- (b) either—
-  - (i) there is an applicable Plan and the Minister is satisfied that the acquisition is not inconsistent with the Plan; or
-  - (ii) if there is no applicable Plan, the territorial authority in whose district the land is situated has agreed in writing that the land be compulsorily acquired by the Crown.
+- Section 102: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579328"></a>
 
 #### 103 Notice of intention to take land
 
-(1) The Minister may acquire land compulsorily by publishing a notice of intention to take land in the name of the Crown in the *Gazette* and in a newspaper circulating in the area to which the notice relates, which notice must give—
-
-- (a) a general description of the land required to be taken (including the name of and number in the road or some other readily identifiable description of the place where the land is situated); and
-- (b) a description of the purpose for which the land is to be used.
-
-(2) The Minister must serve on the owner of, and persons with a registered interest in, the land a notice of intention to take the land in the form set out in [Schedule 4](#DLM6579413), unless it is impracticable to do so.
-
-(3) The Minister must lodge a copy of the *Gazette* notice published under subsection (1) with the Registrar-General of Land, who must register it without fee against the record of title affected.
-
-(4) Any notice under this section may be withdrawn by the Minister, and, if it is withdrawn, a notice to that effect must be lodged with the Registrar-General of Land, who must register it without fee against the record of title to the land.
-
-(5) To avoid doubt, there is no right of objection to a notice of intention to take land.
-
-(6) A notice of intention to take land under this section ceases to have effect 3 years after the date of the publication of that notice in the *Gazette* unless, on or before the expiration of that period,—
-
-- (a) a Proclamation taking the land has been published in the *Gazette*; or
-- (b) the Minister has, by further notice in writing served on the owner of the land intended to be taken, and persons with a registered interest in the land, confirmed the intention of taking the land.
-
-(7) If the Minister has confirmed the intention of taking the land, the notice of intention so confirmed ceases to have effect unless, on or before the expiration of 2 years after the date of that confirmation, a Proclamation taking the land has been published in the *Gazette*.
-
-2011 No 12 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 103(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 103(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 103: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579329"></a>
 
 #### 104 Proclamation
 
-(1) If the Minister considers that land should be taken in the name of the Crown, the land intended to be taken may be taken in accordance with this section.
+<details><summary>Amendment history</summary>
 
-(2) If necessary, a cadastral survey dataset showing accurately the position and extent of the land to be taken must be prepared and be lodged with the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) for the purposes of that Act.
+- Section 104: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) So long as the *Gazette* notice has been registered in accordance with [section 103(3)](#DLM6579328), the Minister may recommend that the Governor-General issue a Proclamation taking the land.
+</details>
 
-(4) The Governor-General may, on the recommendation of the Minister, by Proclamation declare that the land described in it is taken in the name of the Crown.
-
-(5) Every Proclamation under this section must be published in the *Gazette* and in a newspaper circulating in the area to which the notice relates within 1 month after the date of its making, together with some readily identifiable description of the land taken, but a Proclamation is not invalidated by any error, defect, or delay in its publication under this section.
-
-(6) Unless otherwise provided in the Proclamation or in this Act or in any other Act, the land specified in a Proclamation under this section becomes absolutely vested in fee simple in the Crown and freed and discharged from all mortgages, charges, claims, estates, or interests of whatever kind, on the 14th day after the day on which the Proclamation is published in the *Gazette*.
-
-(7) If land is compulsorily acquired under this section, the Crown succeeds to all rights, entitlements, and benefits that the owner has or may have against—
-
-- (a) the insurer of the land; or
-- (b) the insurer of any building or other property on the land.
-
-2011 No 12 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579330"></a>
 
 #### 105 Proclamation to be registered
 
-(1) The Minister must lodge every Proclamation with the Registrar-General of Land, who must register it without fee against the record of title to the land.
-
-(2) If the land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must enter the Proclamation in the index book of the Deeds Register Office and upon such registration the land becomes subject to the Land Transfer Act 2017.
-
-(3) An error in any Proclamation does not of itself prevent registration in respect of titles to land validly affected.
-
-(4) If land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and dealings with it are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Proclamation must be lodged with the Surveyor-General to be recorded in the cadastre.
-
-(5) To avoid doubt, the registration of a Proclamation does not result in the cancellation of the title affected.
-
 2011 No 12 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 105(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 105(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 105(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 105: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
 
@@ -1908,9 +1531,13 @@ The Minister may exercise the power under [sections 103 to 106](#DLM6579328) onl
 
 #### 106 Vacant possession
 
-If the owner or occupier fails to give vacant possession of the land specified in a Proclamation under [section 104](#DLM6579329) within 1 month following the publication of the Proclamation in the *Gazette*, the Minister may seek an order from the High Court directing the owner or occupier to give vacant possession.
+<details><summary>Amendment history</summary>
 
-2011 No 12 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- Section 106: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 ### Disposal of land
 
@@ -1920,7 +1547,7 @@ If the owner or occupier fails to give vacant possession of the land specified i
 
 (1) Subject to the Minister’s approval, the chief executive may, if he or she thinks fit, in accordance with [sections 108](#DLM6601207) and [109](#DLM6579333) if applicable, dispose of land held by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
 
-(2) When making a decision on the disposal of land under this section, the chief executive must have regard to any applicable Plan or the fact that a Regeneration Plan that may be applicable has been proposed.
+(2) *\[Repealed\]*
 
 (3) To avoid doubt, except as provided in [sections 108](#DLM6601207) and [109](#DLM6579333), nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the disposal of the land.
 
@@ -1929,6 +1556,12 @@ If the owner or occupier fails to give vacant possession of the land specified i
 (5) This section and [sections 108](#DLM6601207) and [109](#DLM6579333) are subject to [section 7(2)](#DLM6579260).
 
 (6) In this section and [sections 108 and 109](#DLM6601207), the granting of a lease of land that, including rights of renewal, is or could be for a term of more than 35 years is a disposal of the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(2): repealed, on the close of 30 June 2021, by [section 24](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312460) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6601207"></a>
 
@@ -1973,105 +1606,107 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 
 ### Subpart 3 Compensation under this Act
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579335"></a>
 
 #### 110 When this subpart applies
 
-(1) This subpart applies in respect of—
+<details><summary>Amendment history</summary>
 
-- (a) land compulsorily acquired under this Act or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md); and
-- (b) compensation payable under [section 83](#DLM6621710) or [84](#DLM6579313) of this Act or [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011.
+- Section 110: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) This section is subject to [clause 9](#DLM6743965) of Schedule 1.
+</details>
 
-2011 No 12 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579336"></a>
 
 #### 111 Meaning of compensation
 
-In this subpart, **compensation**—
+<details><summary>Amendment history</summary>
 
-- (a) means compensation for actual loss; but
-- (b) except as provided by this Act, does not include compensation for—
-  - (i) a loss by an insurer arising from a liability to indemnify:
-  - (ii) any part of a loss that is insured:
-  - (iii) a consequence of regulatory change arising from the operation of this Act causing loss:
-  - (iv) economic or consequential loss:
-  - (v) loss of personal property exceeding $20,000 in value:
-  - (vi) business interruption:
-  - (vii) any other loss that the Minister reasonably considers is unwarranted and unjustified.
+- Section 111: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-2011 No 12 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579338"></a>
 
 #### 112 Entitlement to compensation
 
-A person who suffers loss resulting from a matter referred to in [section 110](#DLM6579335) is entitled to compensation from the Crown.
+<details><summary>Amendment history</summary>
 
-2011 No 12 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- Section 112: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579339"></a>
 
 #### 113 Procedure for claiming compensation
 
-(1) A claim for compensation under this subpart must be lodged by sending or delivering to the chief executive a properly completed claim in a form provided by the chief executive.
+<details><summary>Amendment history</summary>
 
-(2) The claim must be lodged within 2 years after the exercise of the power in question.
+- Section 113: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-2011 No 12 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579340"></a>
 
 #### 114 Minister determines compensation
 
-(1) The Minister must determine—
+<details><summary>Amendment history</summary>
 
-- (a) whether compensation is payable; and
-- (b) the amount of compensation to be paid.
+- Section 114: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) Compensation is determined,—
+</details>
 
-- (a) in the case of the compulsory acquisition of land, as at the date of the compulsory acquisition; and
-- (b) in any other case, as at the date of the notice of demolition or the date of the loss or damage, as the case may be.
-
-(3) When determining the amount of compensation for the compulsory acquisition of land, the Minister must have regard to the matters in subsection (4), but is not limited to determining the amount of compensation on that basis alone.
-
-(4) The matters referred to in subsection (3) are—
-
-- (a) the current market value of the land as determined by a valuation carried out by a registered valuer; and
-- (b) the relevant provisions of [Part 5](../1981/35-public-works-act-1981.md#DLM46329) of the Public Works Act 1981.
-
-(5) Before making a final determination under subsection (1), the Minister must give a claimant a reasonable opportunity to appear before the Minister to make representations as to the nature of the claim and the amount of compensation payable.
-
-(6) A claimant may make representations under subsection (5) personally or through a representative (including a lawyer, accountant, or other expert).
-
-2011 No 12 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579341"></a>
 
 #### 115 Time for making determination
 
-The Minister must ensure that any claim for compensation is determined within a reasonable time after the date on which the claim is lodged under section [113](#DLM6579339).
+<details><summary>Amendment history</summary>
 
-2011 No 12 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- Section 115: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579342"></a>
 
 #### 116 Exercise of power unaffected by claim for compensation
 
-The exercise of the power giving rise to a claim for compensation under this subpart is unaffected by the making and determination of the claim and, in particular, must not be subject to any delay or other impediment dependent on resolution of the claim.
+<details><summary>Amendment history</summary>
 
-2011 No 12 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- Section 116: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579343"></a>
 
 #### 117 No compensation except as provided by this Act
 
-Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84](#DLM6579313), confers any right to compensation or is to be relied on in any proceedings as a basis for any claim to compensation.
+<details><summary>Amendment history</summary>
 
-2011 No 12 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+- Section 117: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579344"></a>
 
@@ -2085,13 +1720,13 @@ Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84
 
 (2) A proceeding must not be brought, and a court must not hear any proceeding, that is in breach of this section.
 
-(3) To avoid doubt, there is no right of appeal, whether under this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), against any decision under [section 21](#DLM6743921), [26](#DLM6743924), [31](#DLM6800110), [38](#DLM6800117), [43](#DLM6743925), [47](#DLM6743927), [52](#DLM6800124), [58](#DLM6800130), [93](#DLM6579314), or [94](#DLM6581020).
+(3) To avoid doubt, there is no right of appeal, whether under this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), against any decision under [section 93](#DLM6579314) or [94](#DLM6581020).
 
 2011 No 12 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 118(3): amended, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 118(3): amended, on the close of 30 June 2021, by [section 25](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312461) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
 </details>
 
@@ -2101,19 +1736,19 @@ Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84
 
 (1) Any person referred to in subsection (2) may appeal to the High Court—
 
-- (a) against a decision of a Minister under [section 60(3)](#DLM6579290); or
-- (b) against a decision of a Minister under [section 60(4)](#DLM6579290); or
-- (c) in respect of any dispute referred to in [section 76](#DLM6579307); or
-- (d) against a direction, or conditions given in relation to a direction, given under [section 89(2)](#DLM6604620); or
-- (e) against a determination of compensation under [section 114](#DLM6579340).
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) in respect of any dispute referred to in [section 76](#DLM6579307).
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 
 (2) The persons who may appeal under subsection (1) are,—
 
-- (a) in the case of an appeal under subsection (1)(a), the council, requiring authority, or heritage protection authority concerned:
-- (b) in the case of an appeal under subsection (1)(b), Lyttelton Port Company Limited:
-- (c) in the case of an appeal under subsection (1)(c), any adjoining owner who disputes the survey concerned or the lodgement of the caveat:
-- (d) in the case of an appeal under subsection (1)(d), the property owner directed to act or the owner of an adjoining or adjacent property:
-- (e) in the case of an appeal under subsection (1)(e), the claimant.
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) in the case of an appeal under subsection (1)(c), any adjoining owner who disputes the survey concerned or the lodgement of the caveat.
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 
 (3) For the purposes of hearing an appeal under subsection (1), the court may appoint 1 or more suitably qualified persons (including an Environment Commissioner or other expert) to assist it by giving advice if the court considers that it is desirable to have expert assistance.
 
@@ -2125,21 +1760,35 @@ Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84
 
 2011 No 12 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 119(1)(a): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(1)(b): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(1)(d): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(1)(e): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)(a): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)(b): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)(d): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)(e): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
 <a id="DLM6579347"></a>
 
 #### 120 Appeal from High Court and in some cases from Court of Appeal
 
 (1) An appeal to the Court of Appeal may, with the leave of that court, be brought against a decision of the High Court in a case referred to in section [119](#DLM6579346) on a question of law or on any other question.
 
-(2) The decision of the Court of Appeal is final in the case of any appeal referred to in [section 119(1)(a) to (d)](#DLM6579346).
+(2) The decision of the Court of Appeal is final.
 
-(3) In the case of an appeal referred to in [section 119(1)(e)](#DLM6579346), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the [Senior Courts Act 2016](48-senior-courts-act-2016.md#DLM5759202).
+(3) *\[Repealed\]*
 
 2011 No 12 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 120(3): amended, on 1 March 2017, by [section 183(b)](48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 120(2): amended, on the close of 30 June 2021, by [section 27(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312463) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 120(3): repealed, on the close of 30 June 2021, by [section 27(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312463) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
 </details>
 
@@ -2536,68 +2185,67 @@ Nothing effected or authorised by a transfer under this subpart—
 
 ### Repeal of Canterbury Earthquake Recovery Act 2011 and related matters
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579355"></a>
 
 #### 146 Repeal, revocations, and validation
-
-(1) The [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (2011 No 12) is repealed.
-
-(2) Each Order in Council specified in [Schedule 6](#DLM6579415) and made under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act or continued by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act is revoked.
-
-(3) The following are revoked:
-
-- (a) Recovery Strategy for Greater Christchurch, Mahere Haumanutanga o Waitaha (published in the *Gazette* 2012 at p 1746):
-- (b) Transition Recovery Plan (notified in the *Gazette* on 22 October 2015, 2015-go6191).
-
-2011 No 12 [s 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 2016-04-19
 
 [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) [Canterbury Earthquake (Accident Compensation Act 2001) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/37-canterbury-earthquake-accident-compensation-act-2001-order-2011.md) [Canterbury Earthquake (Building Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) [Canterbury Earthquake (Building Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) [Canterbury Earthquake (Canterbury DHB Land Exchange) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/107-canterbury-earthquake-canterbury-dhb-land-exchange-order-2014.md) [Canterbury Earthquake (Civil Defence Emergency Management Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/316-canterbury-earthquake-civil-defence-emergency-management-act-order-2010.md) [Canterbury Earthquake (Civil Defence Emergency Management Act) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/482-canterbury-earthquake-civil-defence-emergency-management-act-order-no-2-2010.md) [Canterbury Earthquake (Education Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/38-canterbury-earthquake-education-act-order-2011.md) [Canterbury Earthquake (Energy Companies Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/215-canterbury-earthquake-energy-companies-act-order-2011.md) [Canterbury Earthquake (Financial Advisers Legislation) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/74-canterbury-earthquake-financial-advisers-legislation-order-2011.md) [Canterbury Earthquake (Inland Revenue Acts) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/80-canterbury-earthquake-inland-revenue-acts-order-2011.md) [Canterbury Earthquake (Land Transport Rule: Operator Licensing) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/153-canterbury-earthquake-land-transport-rule-operator-licensing-order-2011.md) [Canterbury Earthquake (Local Government Act 2002) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) [Canterbury Earthquake (Local Government Act 2002) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/219-canterbury-earthquake-local-government-act-2002-order-2011.md) [Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/402-canterbury-earthquake-local-government-act-2002-order-no-2-2011.md) [Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/350-canterbury-earthquake-local-government-official-information-and-meetings-act.md) [Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/43-canterbury-earthquake-local-government-official-information-and-meetings-act.md) [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) [Canterbury Earthquake (Rating Valuations Act—Selwyn District Council) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/217-canterbury-earthquake-rating-valuations-actselwyn-district-council-order-2011.md) [Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/218-canterbury-earthquake-rating-valuations-actwaimakariri-district-council-order.md) [Canterbury Earthquake (Reserves Act—Electricity Network Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/308-canterbury-earthquake-reserves-actelectricity-network-recovery-order-2011.md) [Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) [Canterbury Earthquake (Resource Management Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/318-canterbury-earthquake-resource-management-act-order-2010.md) [Canterbury Earthquake (Resource Management Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) [Canterbury Earthquake (Road User Charges Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/427-canterbury-earthquake-road-user-charges-act-order-2010.md) [Canterbury Earthquake (Social Security Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/331-canterbury-earthquake-social-security-act-order-2010.md) [Canterbury Earthquake (Social Security Act) Order (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/484-canterbury-earthquake-social-security-act-order-no-3-2010.md) [Canterbury Earthquake (Social Security Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/40-canterbury-earthquake-social-security-act-order-2011.md) [Canterbury Earthquake (Tax Administration Act) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/375-canterbury-earthquake-tax-administration-act-order-no-2-2011.md) [Canterbury Earthquake (Transport Legislation—Canterbury Regional Transport Planning) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/345-canterbury-earthquake-transport-legislationcanterbury-regional-transport.md) [Canterbury Earthquake (Transport Legislation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/319-canterbury-earthquake-transport-legislation-order-2010.md) [Canterbury Earthquake (Transport Legislation) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 146: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM6579356"></a>
 
 #### 147 Continuation, amendment, and validation of certain Orders in Council
-
-(1) Each Order in Council specified in [Schedule 7](#DLM6579447) and made under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 or continued by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act—
-
-- (a) continues in force:
-- (b) is amended in the manner specified in [Schedule 7](#DLM6579447):
-- (c) may be revoked in accordance with [section 148](#DLM6579358).
-
-(2) Despite [section 8](#DLM6604600),—
-
-- (a) the [Canterbury Earthquake (Social Security Act) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) continues to apply to the specified area (within the meaning of [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) of that order):
-- (b) the [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) continues to apply to the Christchurch district (within the meaning of [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) of that order).
-
-(3) An order continued by subsection (1)—
-
-- (a) is declared to have been lawfully made and to be and always have been valid; and
-- (b) must not be held invalid because—
-  - (i) it is, or authorises any act or omission that is, inconsistent with any other Act; or
-  - (ii) it confers any discretion on, or allows any matter to be determined or approved by, any person.
-
-(4) An order continued by subsection (1) has the force of law as if it were enacted as a provision of this Act.
 
 2016-04-19
 
 [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) [Canterbury Earthquake (Earthquake Commission Act) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) [Canterbury Earthquake (Historic Places Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) [Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) [Canterbury Earthquake (Rating) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) [Canterbury Earthquake (Reserves Legislation) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md) [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) [Canterbury Earthquake (Resource Management Act Permitted Activities) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md) [Canterbury Earthquake (Social Security Act) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 147: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM6579358"></a>
 
 #### 148 Power to revoke Orders in Council continued by section 147
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, revoke an Order in Council continued by [section 147](#DLM6579356).
+<details><summary>Amendment history</summary>
 
-(2) Before making a recommendation under subsection (1), the Minister must, in addition to meeting the requirements of [section 11](#DLM6579265), have regard to the views of the strategic partners.
+- Section 148: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579359"></a>
 
 #### 149 Application of Legislation Act 2012
 
-(1) Despite [section 147(4)](#DLM6579356), an Order in Council continued by section 147 or made under [section 148](#DLM6579358) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+<details><summary>Amendment history</summary>
 
-(2) An Order in Council made under [section 148](#DLM6579358) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- Section 149: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 ### Annual review
 
@@ -2620,6 +2268,12 @@ Nothing effected or authorised by a transfer under this subpart—
 *\[Repealed\]*
 
 ### Repeal, amendments, and revocations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6743948"></a>
 
@@ -2664,13 +2318,17 @@ refer s 151(3); earlier date can be set by Order in Council
 
 #### 152 Consequential amendments and revocation
 
-(1) Amend the enactments specified in [Part 1](#DLM6607566) of Schedule 8 as set out in that schedule.
-
-(2) The order specified in [Part 2](#DLM6607567) of Schedule 8 is revoked.
-
 2016-04-19
 
 [Christchurch City (Reserves) Empowering Act 1971](../../local/1971/8-christchurch-city-reserves-empowering-act-1971.md#DLM68256) [Christchurch Hospital Act 1887](../../local/1887/10-christchurch-hospital-act-1887.md#DLM20617) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 152: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579405"></a>
 
@@ -2682,106 +2340,269 @@ refer s 151(3); earlier date can be set by Order in Council
 
 ## Part 1 Provisions relating to Act as enacted
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6743949"></a>
 
 ### Subpart 1 Provisions having effect on and from day after Royal assent
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 subpart 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 <a id="DLM6743950"></a>
 
 #### 1 Authorities granted under Canterbury Earthquake (Historic Places Act) Order 2011
 
-(1) In this clause,—
+<details><summary>Amendment history</summary>
 
-**authority** means an emergency authority or a general emergency authority granted under the HPA Order
+- Schedule 1 clause 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-**HPA Order** means the [Canterbury Earthquake (Historic Places Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md).
+</details>
 
-(2) An authority that is granted before the commencement of this clause, and that has not expired on the commencement of this clause, expires on the close of 30 June 2021.
-
-(3) An authority that is granted after the commencement of this clause expires on the close of 30 June 2021, unless an earlier date is specified by the authority.
-
-(4) Subclauses (2) and (3) apply—
-
-- (a) despite [clause 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) of the HPA Order; and
-- (b) subject to the outcome of any appeal lodged in accordance with [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) of the HPA Order.
-
-(5) An authority to which subclause (2) or (3) applies that is granted in respect of a site that is outside greater Christchurch (as that term is defined in [section 4](#DLM6579209) of this Act) continues to apply to that site until the authority expires in accordance with this clause.
-
-(6) Subclause (5) applies despite [section 8](#DLM6604600) of this Act.
+*\[Repealed\]*
 
 <a id="DLM6743955"></a>
 
 ### Subpart 2 Provisions having effect on and from 19 April 2016
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 subpart 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6743956"></a>
 
 #### 2 Provisions in this subpart have effect on and from 19 April 2016
 
-The provisions of this subpart have effect on and from 19 April 2016.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743957"></a>
 
 #### 3 Recovery Strategy
 
-(1) Despite the revocation of the Canterbury Earthquake (Recovery Strategy Approval) Order 2012 (*Gazette* 2012, p 1745) and the Recovery Strategy for Greater Christchurch, Mahere Haumanutanga o Waitaha (*Gazette* 2012, p 1746) (the **recovery strategy**), the recovery strategy is to be treated as remaining in force for the purposes of—
+<details><summary>Amendment history</summary>
 
-- (a) the [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md):
-- (b) the Waimakariri Residential Red Zone Recovery Plan.
+- Schedule 1 clause 3: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(2) The following must not be inconsistent with the recovery strategy:
+</details>
 
-- (a) the replacement district plan prepared under the [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md):
-- (b) the Waimakariri Residential Red Zone Recovery Plan.
+*\[Repealed\]*
 
 <a id="DLM6743959"></a>
 
 #### 4 Recovery Plan
 
-Despite the repeal of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), and [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act are to be treated as remaining in force for the purposes of the development of the Waimakariri Residential Red Zone Recovery Plan.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743961"></a>
 
 #### 5 Recovery of costs of, and claims in respect of, demolition of buildings
 
-The repeal of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) does not limit or affect the recovery of costs under [section 40(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act or the bringing or completion of any claim under section 40(2) or (3) of that Act.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743962"></a>
 
 #### 6 Temporary buildings
 
-Any temporary building erected under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 (including any temporary building treated under section 44(1)(b) as authorised by that section) must be treated as if it had been erected under [section 85](#DLM6579315) of this Act.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743963"></a>
 
 #### 7 Restrictions and prohibitions on access
 
-Any restrictions or prohibitions on access imposed under [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 are treated as having been imposed under [section 86](#DLM6579316) or [87](#DLM6579317) of this Act.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743964"></a>
 
 #### 8 Compulsory acquisition of land
 
-(1) Any notice of intention published under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 that, as at the commencement of [subpart 2](#DLM6579298) of Part 2, has not expired or been withdrawn is to be treated for the purpose of this Act as having been published under [section 103](#DLM6579328) of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Any proclamation made under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 is, for the purpose of [section 105](#DLM6579330) (if it is not yet registered) and [sections 106](#DLM6579331) and [109](#DLM6579333) and all other provisions of this Act, to be treated as if it had been made under [section 104](#DLM6579329) of this Act.
+- Schedule 1 clause 8: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-(3) A notice or proclamation to which this clause applies is treated as if it had been published in the *Gazette* on the date on which it was in fact published under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743965"></a>
 
 #### 9 Compensation claims to be continued under Canterbury Earthquake Recovery Act 2011
 
-Any claim for compensation made under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 that, as at the commencement of [subpart 3](#DLM6579334) of Part 2, has been made but not completed must be completed as if this Act had not been enacted.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6743966"></a>
 
 ### Subpart 3 Application of Interpretation Act 1999
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 subpart 3: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6743967"></a>
 
 #### 10 Application of Interpretation Act 1999
 
-Nothing in this Part affects or limits the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS520446"></a>
+
+## Part 2 Provisions relating to Greater Christchurch Regeneration Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on the close of 30 June 2021, by [section 29](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312466) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS520441"></a>
+
+#### 11 Plans relating to greater Christchurch or Christchurch district
+
+(1) This clause applies to the following submissions to the Minister:
+
+- (a) a draft Plan or amendment submitted to the Minister,—
+  - (i) in relation to greater Christchurch, under [section 25(1)(c)](#DLM6743923); or
+  - (ii) in relation to Christchurch district, under [section 35(1)(c)(i)](#DLM6800114):
+- (b) a modified draft Plan or amendment submitted to the Minister,—
+  - (i) in relation to greater Christchurch, under [sections 25(1)(c)](#DLM6743923) and [27(3)](#DLM6579285); or
+  - (ii) in relation to Christchurch district, under [sections 35(1)(c)(i)](#DLM6800114) and [39(3)](#DLM6800118):
+- (c) a proposed revocation submitted to the Minister,—
+  - (i) in relation to greater Christchurch, under [section 46(1)(c)](#DLM6743926); or
+  - (ii) in relation to Christchurch district, under [section 55(1)(c)(i)](#DLM6800127).
+
+(2) If the Minister receives a submission listed in subclause (1) but does not make a final decision on the submission before the close of 30 June 2021, the Minister must approve or decline the submission—
+
+- (a) in accordance with this Act as it read immediately before the repeal of certain provisions by [section 151(1)](#DLM6743948), as replaced by [section 28](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312465) of the Greater Christchurch Regeneration Amendment Act 2020; but
+- (b) with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on the close of 30 June 2021, by [section 29](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312466) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS520442"></a>
+
+#### 12 Council amending RMA document
+
+(1) This clause applies if—
+
+- (a) a council is directed to amend an RMA document in accordance with [section 61](#DLM6579291); and
+- (b) the council has not made the amendments by the close of 30 June 2021.
+
+(2) The council must make the amendments in accordance with [section 61](#DLM6579291), as if that section were still in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on the close of 30 June 2021, by [section 29](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312466) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS520443"></a>
+
+#### 13 Minister exercising power under section 71
+
+(1) This clause applies if—
+
+- (a) a proponent has submitted a proposal to the Minister under [section 66(2)(b)](#DLM6583403) before the day after the date on which the [Greater Christchurch Regeneration Amendment Act 2020](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312429) receives the Royal assent; but
+- (b) the Minister, before that date,—
+  - (i) has not decided whether to proceed with the proposal; or
+  - (ii) has not decided whether to exercise the power in [section 71](#DLM6579297).
+
+(2) The Minister must decide whether to proceed with the proposal and whether to exercise the power in [section 71](#DLM6579297)—
+
+- (a) in accordance with this Act, as if it had not been amended by the [Greater Christchurch Regeneration Amendment Act 2020](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312429); but
+- (b) with all necessary modifications.
+
+(3) However, if Regenerate Christchurch was the proponent, the Minister—
+
+- (a) must provide the reasons for his or her decision under [section 67(3)](#DLM6583404) or [70](#DLM6604617) to the strategic partners and the chief executive; and
+- (b) need not provide the reasons to Regenerate Christchurch.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on the close of 30 June 2021, by [section 29](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312466) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS520444"></a>
+
+#### 14 Prohibiting and restricting public access, closing and stopping roads
+
+A prohibition or restriction of public access under [section 87(1)](#DLM6579317), or a closure, diversion, or control of traffic under section 87(2), that commenced before the close of 30 June 2021—
+
+- (a) continues to apply until the repeal date determined under [section 151(3)](#DLM6743948), despite the repeal of [section 87(1) and (2)](#DLM6579317) by section 151, as inserted by [section 28](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312465) of the Greater Christchurch Regeneration Amendment Act 2020; and
+- (b) may be revoked before the repeal date determined under [section 151(3)](#DLM6743948), despite the repeal of [section 87(1) and (2)](#DLM6579317).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on the close of 30 June 2021, by [section 29](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312466) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
+
+<a id="LMS520445"></a>
+
+#### 15 Offences under section 88
+
+Despite its repeal by [section 151](#DLM6743948), as inserted by [section 28](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312465) of the Greater Christchurch Regeneration Amendment Act 2020, [section 88](#DLM6579318) continues to apply in respect of a restriction or prohibition imposed under [section 87(1) or (2)](#DLM6579317) that continues to apply under [clause 14](#LMS520444).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on the close of 30 June 2021, by [section 29](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312466) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+</details>
 
 <a id="DLM6610036"></a>
 
@@ -2789,76 +2610,47 @@ Nothing in this Part affects or limits the application of the [Interpretation Ac
 
 [s 4](#DLM6579209)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6610037"></a>
 
 #### 1 Description of greater Christchurch
 
-The area of greater Christchurch comprises—
+<details><summary>Amendment history</summary>
 
-- (a) the following wards:
-  - (i) Rangiora Ward (5903):
-  - (ii) Kaiapoi Ward (5904):
-  - (iii) Shirley–Papanui Ward (6001):
-  - (iv) Fendalton–Waimairi Ward (6002):
-  - (v) Burwood–Pegasus Ward (6003):
-  - (vi) Riccarton–Wigram Ward (6004):
-  - (vii) Hagley–Ferrymead Ward (6005):
-  - (viii) Spreydon–Heathcote Ward (6006):
-  - (ix) Selwyn Central Ward (6202):
-  - (x) Springs Ward (Excludes all of Lake Ellesmere) (6204):
-- (b) the following area units:
-  - (i) Mandeville (586603):
-  - (ii) Ohoka (586604):
-  - (iii) Waikuku (586112):
-  - (iv) Woodend (586120):
-  - (v) Pegasus (586124):
-  - (vi) Woodend Beach (586126):
-  - (vii) Coldstream (586127):
-  - (viii) Ravenswood (586128):
-  - (ix) Tuahiwi (586129):
-  - (x) Woodend West (586130):
-  - (xi) Lyttelton (596400):
-  - (xii) Governors Bay (596503):
-  - (xiii) Quail Island (596504):
-  - (xiv) Inlet–Port Lyttelton (625101):
-- (c) the following meshblocks:
-  - (i) 2711101:
-  - (ii) 2711102:
-  - (iii) 2711200:
-  - (iv) 2711301:
-  - (v) 2711302:
-  - (vi) 2711900:
-  - (vii) 2712001:
-  - (viii) 2712002:
-  - (ix) 2712003:
-  - (x) 2712004:
-  - (xi) 2712005:
-  - (xii) 2712410:
-  - (xiii) 2712415:
-  - (xiv) 2712419:
-  - (xv) 2712420:
-  - (xvi) 2712421:
-  - (xvii) 2712422:
-  - (xviii) 2712425:
-- (d) that part of meshblock 2712426 that is north of a line—
-  - (i) commencing at a point on the boundary of that meshblock at Adderley Head (at −43.604, 172.826); then
-  - (ii) proceeding in a straight line in a north-easterly direction to a point on the outer limit of the territorial sea (at −43.424, 172.989).
+- Schedule 2 clause 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6610038"></a>
 
 #### 2 Meaning of ward, area unit, and meshblock
 
-In [clause 1](#DLM6610037), a reference to a ward, area unit, or meshblock is a reference to a ward, area unit, or meshblock determined by Statistics New Zealand and described in the 2013 Census meshblock dataset.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6610039"></a>
 
 #### 3 Map of greater Christchurch
 
-(1) The following map is indicative only, and if there is any inconsistency between the map, subclause (2), and the description in [clause 1](#DLM6610037), the description in clause 1 prevails.
+<details><summary>Amendment history</summary>
 
-(2) The area of greater Christchurch is the area of the map that is shaded dark grey and bordered by a thick black line, and includes the adjacent coastal marine area within that line.
+- Schedule 2 clause 3: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-![Map of greater Christchurch](14-greater-christchurch-regeneration-act-2016/greaterchchsch2cl3g1v1.jpg)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6800147"></a>
 
@@ -2904,7 +2696,7 @@ In [clause 1](#DLM6610037), a reference to a ward, area unit, or meshblock is a 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3A: inserted, on 30 June 2020, by [section 30](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS344763) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Schedule 3A: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
 
@@ -2912,32 +2704,25 @@ In [clause 1](#DLM6610037), a reference to a ward, area unit, or meshblock is a 
 
 #### 1 Description of Ōtākaro Avon River Corridor
 
-For the purposes of [section 8](#DLM6604600), the Ōtākaro Avon River Corridor comprises all land that, on 1 July 2021,—
-
-- (a) is held by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md); or
-- (b) is owned by a council, and adjoins or is adjacent to land described in paragraph (a).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 1: inserted, on 30 June 2020, by [section 30](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS344763) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Schedule 3A clause 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS370547"></a>
 
 #### 2 Map of Ōtākaro Avon River Corridor
 
-(1) The map in subclause (2) is indicative only, and if there is any inconsistency between the map, subclause (2), and the description in [clause 1](#LMS370545), the description in clause 1 prevails.
-
-(2) The area of the Ōtākaro Avon River Corridor is the area shaded dark grey in the following map.
-
-![Map of Otakaro Avon River Corridor](14-greater-christchurch-regeneration-act-2016/gcrsched3acl2g1v3.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 2: inserted, on 30 June 2020, by [section 30](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS344763) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Schedule 3A clause 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579413"></a>
 
@@ -2945,43 +2730,21 @@ For the purposes of [section 8](#DLM6604600), the Ōtākaro Avon River Corridor 
 
 [s 103](#DLM6579328)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579414"></a>
 
 ### Form Notice of intention to take land for \[*description of purpose*\] in \[*name of district*\]
 
-**To** \[*full name, address*\]
+<details><summary>Amendment history</summary>
 
-Take notice that—
+- Schedule 4 form: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-- (1) The Minister \[*describe portfolio*\] proposes to take under the [Greater Christchurch Regeneration Act 2016](#DLM6579200) your interest in the land described in the Schedule of this notice.
-- (2) The land is required for \[*describe purpose*\] and it is intended to use the land for \[*describe purposes for which the land is to be used*\].
-- (3) A plan of the land intended to be taken is attached.
-
-###### Reasons for taking land
-
-- (4) The reasons why the Minister \[*describe portfolio*\] considers it necessary to take your interest in the land are as follows: \[*state reasons*\].
-
-###### Your right to compensation
-
-- (5) This notice relates to the taking of your interest in the land and not to your right to compensation. Under the [Greater Christchurch Regeneration Act 2016](#DLM6579200), you are entitled to compensation if your interest in the land is taken. You have the opportunity to make representations as to the nature of the claim for compensation and the amount of compensation payable.
-
-###### Warning
-
-This notice concerns your rights over the land referred to. If you are in any doubt about its effect, you should obtain legal advice immediately.
-
-**Do not delay**.
-
-###### Schedule
-
-###### \[*Name*\] Land district
-
-\[*Describe the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated. Add legal description of land.*\]
-
-Date:
-
-\[*Signature*\]
-
-(for Minister \[*specify portfolio*\])
+</details>
 
 <a id="DLM6610439"></a>
 
@@ -4001,137 +3764,11 @@ Date:
 
 [s 146(2)](#DLM6579355)
 
-<a id="DLM6579416"></a>
+<details><summary>Amendment history</summary>
 
-#### Canterbury Earthquake (Accident Compensation Act 2001) Order 2011 (SR 2011/37)
+- Schedule 6: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-<a id="DLM6579417"></a>
-
-#### Canterbury Earthquake (Building Act) Order 2010 (SR 2010/315)
-
-<a id="DLM6579418"></a>
-
-#### Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311)
-
-<a id="DLM6743981"></a>
-
-#### Canterbury Earthquake (Canterbury DHB Land Exchange) Order 2014 (LI 2014/107)
-
-<a id="DLM6579419"></a>
-
-#### Canterbury Earthquake (Civil Defence Emergency Management Act) Order 2010 (SR 2010/316)
-
-<a id="DLM6579420"></a>
-
-#### Canterbury Earthquake (Civil Defence Emergency Management Act) Order (No 2) 2010 (SR 2010/482)
-
-<a id="DLM6579421"></a>
-
-#### Canterbury Earthquake (Education Act) Order 2011 (SR 2011/38)
-
-<a id="DLM6579422"></a>
-
-#### Canterbury Earthquake (Energy Companies Act) Order 2011 (SR 2011/215)
-
-<a id="DLM6579423"></a>
-
-#### Canterbury Earthquake (Financial Advisers Legislation) Order 2011 (SR 2011/74)
-
-<a id="DLM6579424"></a>
-
-#### Canterbury Earthquake (Inland Revenue Acts) Order 2011 (SR 2011/80)
-
-<a id="DLM6579425"></a>
-
-#### Canterbury Earthquake (Land Transport Rule: Operator Licensing) Order 2011 (SR 2011/153)
-
-<a id="DLM6579426"></a>
-
-#### Canterbury Earthquake (Local Government Act 2002) Order 2010 (SR 2010/317)
-
-<a id="DLM6579427"></a>
-
-#### Canterbury Earthquake (Local Government Act 2002) Order 2011 (SR 2011/219)
-
-<a id="DLM6579428"></a>
-
-#### Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011 (SR 2011/402)
-
-<a id="DLM6579429"></a>
-
-#### Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2010 (SR 2010/350)
-
-<a id="DLM6579430"></a>
-
-#### Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2011 (SR 2011/43)
-
-<a id="DLM6743982"></a>
-
-#### Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013 (SR 2013/396)
-
-<a id="DLM6579431"></a>
-
-#### Canterbury Earthquake (Rating Valuations Act—Selwyn District Council) Order 2011 (SR 2011/217)
-
-<a id="DLM6579432"></a>
-
-#### Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Order 2011 (SR 2011/218)
-
-<a id="DLM6604700"></a>
-
-#### Canterbury Earthquake (Recovery Strategy Approval) Order 2012 (*Gazette* 2012, p 1745)
-
-<a id="DLM6579433"></a>
-
-#### Canterbury Earthquake (Reserves Act—Electricity Network Recovery) Order 2011 (SR 2011/308)
-
-<a id="DLM6579435"></a>
-
-#### Canterbury Earthquake (Resource Management Act—Electricity Network Recovery) Order 2011 (SR 2011/309)
-
-<a id="DLM6579436"></a>
-
-#### Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011 (SR 2011/148)
-
-<a id="DLM6579437"></a>
-
-#### Canterbury Earthquake (Resource Management Act) Order 2010 (SR 2010/318)
-
-<a id="DLM6579438"></a>
-
-#### Canterbury Earthquake (Resource Management Act) Order 2011 (SR 2011/34)
-
-<a id="DLM6579439"></a>
-
-#### Canterbury Earthquake (Road User Charges Act) Order 2010 (SR 2010/427)
-
-<a id="DLM6579440"></a>
-
-#### Canterbury Earthquake (Social Security Act) Order 2010 (SR 2010/331)
-
-<a id="DLM6579441"></a>
-
-#### Canterbury Earthquake (Social Security Act) Order (No 3) 2010 (SR 2010/484)
-
-<a id="DLM6579442"></a>
-
-#### Canterbury Earthquake (Social Security Act) Order 2011 (SR 2011/40)
-
-<a id="DLM6579443"></a>
-
-#### Canterbury Earthquake (Tax Administration Act) Order (No 2) 2011 (SR 2011/375)
-
-<a id="DLM6579444"></a>
-
-#### Canterbury Earthquake (Transport Legislation—Canterbury Regional Transport Planning) Order 2011 (SR 2011/345)
-
-<a id="DLM6579445"></a>
-
-#### Canterbury Earthquake (Transport Legislation) Order 2010 (SR 2010/319)
-
-<a id="DLM6579446"></a>
-
-#### Canterbury Earthquake (Transport Legislation) Order 2011 (SR 2011/39)
+</details>
 
 <a id="DLM6579447"></a>
 
@@ -4139,189 +3776,11 @@ Date:
 
 [s 147](#DLM6579356)
 
-<a id="DLM6579448"></a>
+<details><summary>Amendment history</summary>
 
-#### Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014 (LI 2014/228)
+- Schedule 7: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-After [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md), insert:
-
-> #### 2A Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-In [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md), after “clause 9”, insert “and in any case not later than 16 December 2016”.
-
-Replace [clause 21(5)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) with:
-
-> - (i) it would be unable to make a decision on the proposal by 16 December 2016; or
-
-<a id="DLM6579463"></a>
-
-#### Canterbury Earthquake (Earthquake Commission Act) Order 2012 (SR 2012/63)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-Revoke [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md).
-
-<a id="DLM6579465"></a>
-
-#### Canterbury Earthquake (Historic Places Act) Order 2011 (SR 2011/231)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-In [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), insert in its appropriate alphabetical order:
-
-> **building** has the meaning given in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-In [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), replace the definition of **emergency authority** with:
-
-> **emergency authority** means an authority that may be granted under clause 10 to do anything in relation to an archaeological site that—
->
-> - (a) would, but for this order, require an authority under section 42 of the Heritage New Zealand Pouhere Taonga Act 2014; and
-> - (b) is, directly or indirectly, necessary or desirable to promote any of the purposes of the Canterbury Earthquake Recovery Act 2011
-
-In [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), replace the definition of **general emergency authority** with:
-
-> **general emergency authority** means an authority that may be granted under clause 10 to do anything in relation to archaeological sites within a specified area that—
->
-> - (a) would, but for this order, require an authority under section 42 of the Heritage New Zealand Pouhere Taonga Act 2014; and
-> - (b) is, directly or indirectly, necessary or desirable to promote any of the purposes of the Canterbury Earthquake Recovery Act 2011
-
-In [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), definition of **greater Christchurch**, replace “section 4(1) of the Canterbury Earthquake Recovery Act 2011” with “section 4 of the Greater Christchurch Regeneration Act 2016”.
-
-After [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), insert:
-
-> (4) To avoid doubt, a reference to the purposes of the Canterbury Earthquake Recovery Act 2011 applies, despite the repeal of that Act.
-
-Replace [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) with:
-
-> (1) Without limiting the powers of Heritage New Zealand Pouhere Taonga under section 14 of the Heritage New Zealand Pouhere Taonga Act 2014, Heritage New Zealand Pouhere Taonga may appoint 1 or more of its employees to be an archaeological officer.
-
-Revoke [clause 6(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md).
-
-Replace [clause 6(4)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) with:
-
-> - (ii) any functions that Heritage New Zealand Pouhere Taonga delegates to the officer under the Heritage New Zealand Pouhere Taonga Act 2014.
-
-Revoke [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md).
-
-Replace [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) with:
-
-> #### 7 Archaeological sites not to be modified or destroyed
->
-> (1) This clause applies instead of section 42(1) of the Heritage New Zealand Pouhere Taonga Act 2014 in relation to archaeological sites within greater Christchurch.
->
-> (2) No person may modify or destroy, or cause to be modified or destroyed, the whole or any part of an archaeological site if that person knows, or ought reasonably to have suspected, that the site is an archaeological site, unless—
->
-> - (a) an authority has been granted under section 48, 56(1)(b), or 62 of the Heritage New Zealand Pouhere Taonga Act 2014 in respect of that site; or
-> - (b) an emergency authority or general emergency authority has been granted under this order.
-
-After [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), insert:
-
-> #### 7A Application of Historic Places Act 1993
->
-> The Historic Places Act 1993 applies to archaeological sites within greater Christchurch only to the extent necessary for the purposes of—
->
-> - (a) emergency authorities and general emergency authorities granted under this order; and
-> - (b) clauses 8 to 16 of this order.
-
-After [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), insert:
-
-> (4) Despite subclause (1), an emergency authority is not required to permit work on a building that is an archaeological site unless the work will result in the demolition of the whole of the building.
-
-After [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), insert:
-
-> (5) Despite subclause (1), a general emergency authority is not required to permit work on a building that is an archaeological site unless the work will result in the demolition of the whole of the building.
-
-In [clause 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md), replace “the expiry of the Canterbury Earthquake Recovery Act 2011” with “the close of 30 June 2021”.
-
-<a id="DLM6579450"></a>
-
-#### Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013 (SR 2013/33)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-In [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md), replace the modification of section 181(1B) with:
-
-> (1B) In this subsection and in subsections (1A) and (4A),—
->
-> **greater Christchurch** has the same meaning as in section 4 of the Greater Christchurch Regeneration Act 2016
->
-> **private land** means private land situated within greater Christchurch
->
-> **public infrastructure** means community infrastructure or network infrastructure
->
-> **public land** means land owned or controlled by the Crown (within the meaning of section 2(1) of the Public Finance Act 1989) or by a local authority.
-
-<a id="DLM6616820"></a>
-
-#### Canterbury Earthquake (Rating) Order 2012 (SR 2012/147)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on 1 July 2018.
-
-<a id="DLM6579460"></a>
-
-#### Canterbury Earthquake (Reserves Legislation) Order (No 2) 2011 (SR 2011/368)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-In [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md), definition of **reserve**, paragraph (a), after “any land”, insert “situated in greater Christchurch (within the meaning of section 4 of the Greater Christchurch Regeneration Act 2016) that is”.
-
-<a id="DLM6743983"></a>
-
-#### Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011 (SR 2011/254)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-<a id="DLM6579472"></a>
-
-#### Canterbury Earthquake (Resource Management Act Permitted Activities) Order 2011 (SR 2011/36)
-
-Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md) with:
-
-> #### 3 Revocation of this order
->
-> This order is revoked on the close of 30 June 2021.
-
-In [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md), definition of **specified location**, after “area of land”, insert “situated in greater Christchurch (within the meaning of section 4 of the Greater Christchurch Regeneration Act 2016)”.
-
-In [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md), definition of **specified location**, after “area of land”, insert “situated in greater Christchurch (within the meaning of section 4 of the Greater Christchurch Regeneration Act 2016)”.
-
-In [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md), definition of **temporary depots and storage facilities**, paragraph (a), replace “Canterbury Earthquake Response and Recovery Act 2010” with “Greater Christchurch Regeneration Act 2016”.
-
-<a id="DLM6579477"></a>
-
-#### Canterbury Earthquake (Social Security Act) Order (No 2) 2010 (SR 2010/483)
-
-In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md), replace “the close of 19 April 2016” with “the close of 30 June 2021”.
-
-In [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md), replace “Canterbury Earthquake Response and Recovery Act 2010” with “Greater Christchurch Regeneration Act 2016”.
-
-In [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md), replace “Canterbury Earthquake Response and Recovery Act 2010” with “Greater Christchurch Regeneration Act 2016”.
+</details>
 
 <a id="DLM6579478"></a>
 
@@ -4329,57 +3788,31 @@ In [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondar
 
 [s 152](#DLM6579365)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
+
 <a id="DLM6607566"></a>
 
 ### Part 1 Consequential amendments
 
-<a id="DLM6579479"></a>
+<details><summary>Amendment history</summary>
 
-#### Christchurch City (Reserves) Empowering Act 1971 (1971 No 8 (L))
+- Schedule 8 Part 1: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
 
-In [Schedule 2](../../local/1971/8-christchurch-city-reserves-empowering-act-1971.md#DLM68285), item 1, after “comprised in K 772554”, insert “, but excluding that piece of land being 7 025 square metres more or less, being Section 1 Survey Office plan 467852, comprised in computer freehold register 657422”.
-
-In [Schedule 2](../../local/1971/8-christchurch-city-reserves-empowering-act-1971.md#DLM68285), after item 3, insert:
-
-> - (4) 7 025 square metres, more or less, being Section 2 Survey Office plan 467852, comprised in computer freehold register 658884.
-
-<a id="DLM6579480"></a>
-
-#### Christchurch Hospital Act 1887 (1887 No 10)
-
-In [Schedule 1](../../local/1887/10-christchurch-hospital-act-1887.md#DLM20628), after “District Survey Office, Christchurch”, insert “(but excluding all that land being 1 016 square metres, more or less, being Section 5 on Survey Office plan 467852, comprised in computer freehold register 657424)”.
-
-In [Schedule 4](../../local/1887/10-christchurch-hospital-act-1887.md#DLM20631), after “Survey Office, Christchurch”, insert “(but excluding all that land being 7 025 square metres, more or less, being Section 2 on Survey Office plan 467852, comprised in computer freehold register 658884; and all that land being 9 190 square metres, more or less, being Section 3 Survey Office plan 467852, comprised in computer freehold register 658885)”.
-
-<a id="DLM6579481"></a>
-
-#### Ombudsmen Act 1975 (1975 No 9)
-
-In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in its appropriate alphabetical order:
-
-> Regenerate Christchurch
-
-<a id="DLM6579482"></a>
-
-#### Public Audit Act 2001 (2001 No 10)
-
-In [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987), insert in its appropriate alphabetical order:
-
-> Regenerate Christchurch
-
-<a id="DLM6579483"></a>
-
-#### State Sector Act 1988 (1988 No 20)
-
-In [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), delete “Canterbury Earthquake Recovery Authority” and “Department of the Prime Minister and Cabinet”.
+</details>
 
 <a id="DLM6607567"></a>
 
 ### Part 2 Consequential revocation
 
-<a id="DLM6579484"></a>
+<details><summary>Amendment history</summary>
 
-#### State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014 (LI 2014/372)
+- Schedule 8 Part 2: repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+
+</details>
 
 **Reprints notes**
 
@@ -4399,6 +3832,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Greater Christchurch Regeneration Amendment Act 2020](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312429) (2020 No 27)
 
-Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 151(1)](#DLM6743948)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(b)](48-senior-courts-act-2016.md#DLM5759564)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
