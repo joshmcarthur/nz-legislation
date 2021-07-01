@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2021
+**Version as at:** 1 July 2021
 
 Patsy Reddy, Governor-General
 
@@ -481,10 +481,14 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (a) in [regulations 30 to 37](#LMS96309) means a child for whom a childcare subsidy may be paid by virtue of [regulation 30](#LMS96309); and
 - (b) in [regulations 38 to 44](#LMS96318) means a child for whom an OSCAR subsidy may be paid by virtue of [regulation 38](#LMS96318)
 
-**household income**, in relation to a child or the child’s principal caregiver, means the sum of—
+**household income**—
 
-- (a) the total income of the child’s principal caregiver; and
-- (b) the total income of the spouse or partner (if any) of the child’s principal caregiver (whether or not that spouse or partner is also the child’s other caregiver)
+- (a) in relation to a child or the child’s principal caregiver, means the sum of—
+  - (i) the total income of the child’s principal caregiver; and
+  - (ii) the total income of the spouse or partner (if any) of the child’s principal caregiver (whether or not that spouse or partner is also the child’s other caregiver); or
+- (b) in relation to a child or the child’s temporary OB or UCB caregiver, means the sum of—
+  - (i) the total income of the child’s temporary OB or UCB caregiver; and
+  - (ii) the total income of the spouse or partner (if any) of the child’s temporary OB or UCB caregiver (whether or not that spouse or partner is also the child’s other caregiver)
 
 **OSCAR programme**—
 
@@ -495,7 +499,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 **other caregiver**, in relation to a child, means a person who—
 
-- (a) lives together with the child’s principal caregiver; and
+- (a) lives together with the child’s principal caregiver or temporary OB or UCB caregiver; and
 - (b) is a parent, step-parent, or person having the responsibilities of a parent, of the child
 
 **serious disability or illness**,—
@@ -510,8 +514,13 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 **total income**, in relation to a child’s caregiver, means the sum of—
 
 - (a) the caregiver’s income; and
-- (b) the amount of any benefit received by the caregiver (other than childcare assistance, a child disability allowance, an orphan’s benefit, an unsupported child’s benefit, or a winter energy payment, and each of those exemptions has effect in respect of those specified benefits as received by the caregiver on or after 26 November 2017); and
-- (c) the amount of any child support received under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) by the caregiver
+- (b) the amount of any benefit received by the caregiver other than any of the following:
+  - (i) any benefit received by the caregiver on or after 26 November 2017 that is childcare assistance, a child disability allowance, an orphan’s benefit, an unsupported child’s benefit, or a winter energy payment:
+  - (ii) any benefit received by the caregiver on or after 1 July 2021 that is an accommodation supplement, temporary additional support, a special benefit, a disability allowance, a special disability allowance, or an incentive payment; and
+- (c) the amount of any child support received under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) by the caregiver; but
+- (d) does not include the following allowances under [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act:
+  - (i) a clothing allowance received by the caregiver on or after 1 July 2018; or
+  - (ii) a holiday allowance or birthday allowance received by the caregiver on or after 1 December 2021
 
 **week** means a period of 7 days commencing at midnight on a Sunday.
 
@@ -524,7 +533,12 @@ SR 2004/268 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 20(1) **approved early childhood education programme** paragraph (a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 20(1) **approved early childhood education programme** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 20(1) **cohort entry policy**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **household income**: replaced, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 20(1) **other caregiver** paragraph (a): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 20(1) **tertiary educational institution**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **total income** paragraph (b): replaced, on 1 July 2021, by [regulation 4](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486921) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+- Regulation 20(1) **total income** paragraph (c): amended, on 1 July 2021, by [section 10(1)](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 20(1) **total income** paragraph (d): inserted, on 1 July 2021, by [section 10(2)](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 </details>
 
@@ -579,12 +593,18 @@ SR 2004/268 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 25 Assistance may continue if caregiver not working because of health condition, injury, or disability
 
-Childcare assistance may continue to be paid for up to 12 weeks of any period when the principal caregiver of the child concerned (or, if applicable, the child’s other caregiver) is not working if—
+Childcare assistance may continue to be paid for up to 12 weeks of any period when the principal caregiver or temporary OB or UCB caregiver of the child concerned (or, if applicable, the child’s other caregiver) is not working if—
 
 - (a) the assistance would not otherwise be payable because the caregiver is not working; but
 - (b) the caregiver is unable to work because of a health condition, an injury, or a disability.
 
 SR 2004/268 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
 
 <a id="LMS96304"></a>
 
@@ -592,10 +612,16 @@ SR 2004/268 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 Childcare assistance may continue to be paid for up to 10 working days before the start of the new employment concerned if—
 
-- (a) the assistance has been granted on the basis of the employment of the principal caregiver of the child concerned (or, if applicable, of the child’s other caregiver); and
+- (a) the assistance has been granted on the basis of the employment of the principal caregiver or temporary OB or UCB caregiver of the child concerned (or, if applicable, of the child’s other caregiver); and
 - (b) the employment has ended but the caregiver has arranged new employment.
 
 SR 2004/268 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(a): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
 
 <a id="LMS96305"></a>
 
@@ -667,7 +693,7 @@ SR 2004/268 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) A childcare subsidy may be paid for a child only if the child is a dependent child—
 
 - (a) who is no older than 5 years and 28 days, and is not yet attending school; or
-- (b) who is 5 years old, whose parent, principal caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 64(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS204304) of the Education and Training Act 2020) may be enrolled in that school not earlier than the child’s fifth birthday on a date that is a term start date or a mid-term start date; or
+- (b) who is 5 years old, whose parent, principal caregiver, temporary OB or UCB caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 64(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS204304) of the Education and Training Act 2020) may be enrolled in that school not earlier than the child’s fifth birthday on a date that is a term start date or a mid-term start date; or
 - (c) who is under 6 years old, and for whom a child disability allowance is payable.
 
 (2) Eligibility under subclause (1)(b) ends on the first term start date or mid-term start date to occur on or after the child’s fifth birthday.
@@ -678,6 +704,7 @@ SR 2004/268 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(1)(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 30(1)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 30(1)(b): amended, on 1 January 2020, by [regulation 4(1)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
 - Regulation 30(2): replaced, on 1 January 2020, by [regulation 4(2)](../2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md#LMS274694) of the Social Security (Childcare Assistance—Cohort Entry Policy) Amendment Regulations 2019 (LI 2019/264).
@@ -695,13 +722,14 @@ SR 2004/268 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="LMS96311"></a>
 
-#### 32 Payment of childcare subsidy if principal caregiver engaged in approved activity
+#### 32 Payment of childcare subsidy if caregiver engaged in approved activity
 
 (1) A childcare subsidy for an eligible child’s participation in approved early childhood education programmes is payable for periods of a total of up to 50 hours a week if the child is participating in (or will participate in) 1 or more approved early childhood education programmes for a total of 3 or more hours a week, and—
 
 - (a) subclause (2) applies to the child, and either subclause (3) or (4) applies to each of those periods; or
 - (b) a child disability allowance is payable for the child; or
-- (c) the child’s principal caregiver is also the principal caregiver of some other child, who is either in hospital or is a child for whom a child disability allowance is payable.
+- (c) the child’s principal caregiver is also the principal caregiver or temporary OB or UCB caregiver of some other child, who is either in hospital or is a child for whom a child disability allowance is payable; or
+- (d) the child’s temporary OB or UCB caregiver is also the principal caregiver or temporary OB or UCB caregiver of some other child, who is either in hospital or is a child for whom a child disability allowance is payable.
 
 (2) This subclause applies to a child if at least 1 of the following applies:
 
@@ -712,9 +740,9 @@ SR 2004/268 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) This subclause applies to a period if, during that period,—
 
 - (a) the child is participating in an approved early childhood education programme; and
-- (b) the child’s principal caregiver is engaged in an approved activity or travelling between the place where the programme is provided and the place where the activity is engaged in.
+- (b) the child’s principal caregiver or temporary OB or UCB caregiver is engaged in an approved activity or travelling between the place where the programme is provided and the place where the activity is engaged in.
 
-(4) This subclause applies to a period if the child’s principal caregiver is engaged in shift employment and (whether the child is participating in an approved early childhood education programme then, or participates in such a programme at other times when the caregiver usually sleeps), during that period, the child’s principal caregiver—
+(4) This subclause applies to a period if the child’s principal caregiver or temporary OB or UCB caregiver is engaged in shift employment and (whether the child is participating in an approved early childhood education programme then, or participates in such a programme at other times when the caregiver usually sleeps), during that period, the child’s principal caregiver or temporary OB or UCB caregiver—
 
 - (a) is undertaking that employment; or
 - (b) is travelling between the place where that employment is engaged in and—
@@ -723,11 +751,21 @@ SR 2004/268 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2004/268 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 32 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 32(1)(c): replaced, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 32(1)(d): inserted, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 32(3)(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 32(4): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
 <a id="LMS96312"></a>
 
 #### 33 Activities in respect of which childcare subsidy available under regulation 32
 
-A childcare subsidy for a child is available under [regulation 32](#LMS96311) only to enable the child’s principal caregiver or other caregiver to undertake one of the following:
+A childcare subsidy for a child is available under [regulation 32](#LMS96311) only to enable the child’s principal caregiver or temporary OB or UCB caregiver or other caregiver to undertake one of the following:
 
 - (a) employment (whether full-time or part-time, and whether permanent, temporary, or casual):
 - (b) a rehabilitation programme approved by MSD:
@@ -740,18 +778,19 @@ SR 2004/268 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 33(f): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
 <a id="LMS96313"></a>
 
-#### 34 Payment of childcare subsidy if principal caregiver not engaged in approved activity but has serious disability or illness
+#### 34 Payment of childcare subsidy if caregiver not engaged in approved activity but has serious disability or illness
 
 A childcare subsidy for a child’s participation in approved early childhood education programmes is payable for up to 50 hours a week if—
 
 - (a) the child is participating in (or will participate in) 1 or more approved early childhood education programmes for a total of 3 or more hours a week; and
-- (b) MSD is satisfied, in the light of a certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver—
+- (b) MSD is satisfied, in the light of a certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver or temporary OB or UCB caregiver—
   - (i) has a serious disability or illness; and
   - (ii) needs childcare for the child for more than 9 hours a week; and
 - (c) at least 1 of the following applies:
@@ -762,17 +801,31 @@ A childcare subsidy for a child’s participation in approved early childhood ed
 
 SR 2004/268 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 34 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 34(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
 <a id="LMS96314"></a>
 
-#### 35 Payment of childcare subsidy if principal caregiver neither engaged in approved activity nor has serious disability or illness
+#### 35 Payment of childcare subsidy if caregiver neither engaged in approved activity nor has serious disability or illness
 
 A childcare subsidy for an eligible child’s participation in approved early childhood education programmes is payable for up to 9 hours a week if—
 
 - (a) the child is participating in (or will participate in) 1 or more approved early childhood education programmes for a total of 3 or more hours a week; and
-- (b) the child’s principal caregiver is not engaged in an approved activity; and
+- (b) the child’s principal caregiver or temporary OB or UCB caregiver is not engaged in an approved activity; and
 - (c) [regulation 34](#LMS96313) does not apply.
 
 SR 2004/268 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 35(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
 
 <a id="LMS96315"></a>
 
@@ -793,12 +846,18 @@ SR 2004/268 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the service providing the programme; or
 - (b) the service that arranged the scheme under which the programme is provided.
 
-(2) Subclause (1) does not prevent MSD from paying a lump sum of childcare subsidy directly to a child’s principal caregiver if—
+(2) Subclause (1) does not prevent MSD from paying a lump sum of childcare subsidy directly to a child’s principal caregiver or temporary OB or UCB caregiver if—
 
 - (a) the sum represents an underpayment of the amounts that should have been paid to a provider of a licensed home-based education and care service in respect of the child’s participation in that service; and
 - (b) the caregiver has already paid to the service or arranger the amount of the underpayment.
 
 SR 2004/268 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(2): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
 
 ### Out-of-school care and recreation subsidy—OSCAR subsidy
 
@@ -835,7 +894,7 @@ SR 2004/268 [r 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 40 Activities in respect of which OSCAR subsidy available under regulation 41
 
-An OSCAR subsidy for a child is available under [regulation 41](#LMS96321) only to enable the child’s principal caregiver to undertake one of the following:
+An OSCAR subsidy for a child is available under [regulation 41](#LMS96321) only to enable the child’s principal caregiver or temporary OB or UCB caregiver to undertake one of the following:
 
 - (a) employment (whether full-time or part-time, and whether permanent, temporary, or casual):
 - (b) any activity specified in [section 146(1)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783387) of the Act that the caregiver is required to undertake under that section or is undertaking under [section 324](../../../act/public/2018/32-social-security-act-2018.md#DLM6783799) of the Act:
@@ -846,19 +905,21 @@ SR 2004/268 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 40: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 40(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
 <a id="LMS96321"></a>
 
-#### 41 Payment of OSCAR subsidy if principal caregiver engaged in approved activity
+#### 41 Payment of OSCAR subsidy if caregiver engaged in approved activity
 
 (1) An OSCAR subsidy for an eligible child’s participation in OSCAR programmes is payable for periods of a total of up to 20 hours a week during the school term, or up to 50 hours a week during the school holidays, if, and only if,—
 
 - (a) subclause (2) applies to the child, and either subclause (3) or (4) applies to each of those periods; or
 - (b) a child disability allowance is payable for the child; or
-- (c) the child’s principal caregiver is also the principal caregiver of some other child who is either in hospital or is a child for whom a child disability allowance is payable.
+- (c) the child’s principal caregiver is also the principal caregiver or temporary OB or UCB caregiver of some other child, who is either in hospital or is a child for whom a child disability allowance is payable; or
+- (d) the child’s temporary OB or UCB caregiver is also the principal caregiver or temporary OB or UCB caregiver of some other child, who is either in hospital or is a child for whom a child disability allowance is payable.
 
 (2) This subclause applies to a child if at least 1 of the following applies:
 
@@ -869,9 +930,9 @@ SR 2004/268 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) This subclause applies to a period if, during that period,—
 
 - (a) the child is participating in an OSCAR programme; and
-- (b) the child’s principal caregiver is engaged in an approved activity or travelling between the place where the programme is participated in and the place where the activity is engaged in.
+- (b) the child’s principal caregiver or temporary OB or UCB caregiver is engaged in an approved activity or travelling between the place where the programme is participated in and the place where the activity is engaged in.
 
-(4) This subclause applies to a period if the child’s principal caregiver is engaged in shift employment and (whether the child is participating in an OSCAR programme then, or participates in such a programme at other times when the caregiver usually sleeps), during that period, the child’s principal caregiver—
+(4) This subclause applies to a period if the child’s principal caregiver or temporary OB or UCB caregiver is engaged in shift employment and (whether the child is participating in an OSCAR programme then, or participates in such a programme at other times when the caregiver usually sleeps), during that period, the child’s principal caregiver or temporary OB or UCB caregiver—
 
 - (a) is undertaking that employment; or
 - (b) is travelling between the place where that employment is engaged in and—
@@ -880,14 +941,24 @@ SR 2004/268 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2004/268 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 41 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 41(1)(c): replaced, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 41(1)(d): inserted, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 41(3)(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 41(4): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
 <a id="LMS96322"></a>
 
-#### 42 Payment of OSCAR subsidy if principal caregiver has serious disability or illness
+#### 42 Payment of OSCAR subsidy if caregiver has serious disability or illness
 
 An OSCAR subsidy for a child’s participation in an OSCAR programme is payable for up to 20 hours a week during the school term, or up to 50 hours a week during the school holidays, if—
 
 - (a) the child is participating in (or will participate in) 1 or more OSCAR programmes for a total of 3 or more hours a week; and
-- (b) MSD is satisfied, in the light of a certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver—
+- (b) MSD is satisfied, in the light of a certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver or temporary OB or UCB caregiver—
   - (i) has a serious disability or illness; and
   - (ii) needs an OSCAR programme for the child for more than 3 hours a week; and
 - (c) at least 1 of the following applies:
@@ -898,13 +969,27 @@ An OSCAR subsidy for a child’s participation in an OSCAR programme is payable 
 
 SR 2004/268 [r 22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 42 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 42(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
 <a id="LMS96323"></a>
 
-#### 43 OSCAR subsidy payable to provider or principal caregiver
+#### 43 OSCAR subsidy payable to provider or caregiver
 
-An OSCAR subsidy may be paid to the provider of the OSCAR programme concerned, or to the principal caregiver of the child concerned.
+An OSCAR subsidy may be paid to the provider of the OSCAR programme concerned, or to the principal caregiver or temporary OB or UCB caregiver of the child concerned.
 
 SR 2004/268 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 43: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
 
 <a id="LMS96324"></a>
 
@@ -1193,8 +1278,8 @@ SR 2005/334 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A child who is a dependent child or a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid is ineligible for temporary additional support; but neither of the following is ineligible to be granted temporary additional support in respect of the child:
 
-- (a) the child’s principal caregiver; and
-- (b) a spouse or partner of the child’s principal caregiver.
+- (a) the child’s principal caregiver or temporary OB or UCB caregiver; and
+- (b) a spouse or partner of the child’s principal caregiver or temporary OB or UCB caregiver.
 
 (2) A person is ineligible for temporary additional support if a member of the person’s family has applied for and been granted temporary additional support.
 
@@ -1205,7 +1290,7 @@ SR 2005/334 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) a person to whom a special benefit continues to be payable under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as saved by [clause 19 of Schedule 1](#LMS96266) of the Act) and that person’s spouse or partner:
 - (d) a person who is a full-time student unless—
   - (i) the person is a beneficiary; or
-  - (ii) the person, or the person’s spouse or partner, is the principal caregiver of 1 or more dependent children; or
+  - (ii) the person, or the person’s spouse or partner, is the principal caregiver or temporary OB or UCB caregiver of 1 or more dependent children; or
   - (iii) the person, or a member of the person’s family, has disability costs (as defined in [regulation 57](#LMS96392))—
     - (A) in respect of which a disability allowance under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act has been granted; but
     - (B) that are in excess of the maximum amount of a disability allowance under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act:
@@ -1214,6 +1299,14 @@ SR 2005/334 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) for a person who is in a relationship, or a sole parent, the amount in clause 2 of [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act.
 
 SR 2005/334 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1)(a): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 59(1)(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 59(3)(d)(ii): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
 
 <a id="LMS96399"></a>
 
@@ -1307,14 +1400,22 @@ SR 2005/334 [r 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 64 Disability exception amount
 
-(1) The **disability exception amount**—
+(1) The disability exception amount is available to the applicant only if—
 
-- (a) is available to the applicant only if—
-  - (i) the deficiency exceeds the upper limit; and
-  - (ii) the applicant’s allowable costs include an **excess disability costs total** (as defined in subclause (2)); and
-- (b) if available to the applicant, is 30% of the **excess disability costs total** (as so defined).
+- (a) the deficiency exceeds the upper limit; and
+- (b) the applicant’s allowable costs include an excess disability costs total.
+
+(1A) The disability exception amount is,—
+
+- (a) if the applicable excess costs are $100 or less, the amount of the applicable excess costs; or
+- (b) if the applicable excess costs are greater than $100, $100 plus 30% of the balance of the applicable excess costs greater than $100.
 
 (2) In this subpart,—
+
+**applicable excess costs** are the lesser of—
+
+- (a) the deficiency minus the upper limit:
+- (b) the excess disability costs total
 
 **excess disability costs**, in respect of a person, means disability costs (as defined in [regulation 57](#LMS96392)) that—
 
@@ -1329,6 +1430,14 @@ SR 2005/334 [r 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (c) a child for whom an orphan’s benefit or an unsupported child’s benefit is being paid.
 
 SR 2005/334 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64(1): replaced, on 1 July 2021, by [regulation 5(1)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486930) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+- Regulation 64(1A): inserted, on 1 July 2021, by [regulation 5(1)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486930) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+- Regulation 64(2) **applicable excess costs**: inserted, on 1 July 2021, by [regulation 5(2)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486930) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+
+</details>
 
 <a id="LMS96415"></a>
 
@@ -1408,14 +1517,17 @@ S is a married jobseeker support beneficiary with 3 dependent children, all of w
 |  | $206.88 | 70% of family tax credit. |
 | 5 | S’s standard costs, $476.03, exceed S’s disposable income, $347.43, by $128.60. The deficiency is therefore $128.60. |  |
 | 6 | The upper limit is $115.35 (which is 30% of the net jobseeker support). |  |
-| 7 | The disability exception amount is $47.60 (which is 30% of the excess disability costs total). |  |
+| 7 | The applicable excess costs are $13.25, which are the lesser of— |  |
+|  | $13.25 | the deficiency minus the upper limit (\$128.60–\$115.35); and |
+|  | $158.66 | the excess disability costs total |
+| 8 | The disability exception amount is $13.25 (which is the full amount of the applicable excess costs, as it is less than $100). |  |
 
-If S is eligible for temporary additional support under regulations 58 to 60, and an application form for that support is completed as required by regulation 61, then the amount of that support that S may be granted per week, under regulations 62 and 64, is $162.95.
+If S is eligible for temporary additional support under regulations 58 to 60, and an application form for that support is completed as required by regulation 61, then the amount of that support that S may be granted per week, under regulations 62 and 64, is $128.60.
 
-That amount, $162.95, is the sum of—
+That amount, $128.60, is the sum of—
 
 - (a) $115.35, which is the lesser of the deficiency, $128.60, and the upper limit, $115.35 (*see* regulation 62(1)(a)); and
-- (b) $47.60, which is the disability exception amount available to S under regulation 64 (*see* regulation 62(1)(b)).
+- (b) $13.25, which is the disability exception amount available to S under regulation 64 (*see* regulation 62(1)(b)).
 
 **Note:** This example is based on rates of benefits and WFF tax credits as at 26 November 2018. When using this example, readers should check the most recent rates of benefits and WFF tax credits.
 
@@ -1446,6 +1558,14 @@ If X is eligible for temporary additional support under regulations 58 to 60, an
 **Note:** This example is based on rates of benefits and WFF tax credits as at 26 November 2018. When using this example, readers should check the most recent rates of benefits and WFF tax credits.
 
 SR 2005/334 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66 example 2: amended, on 1 July 2021, by [regulation 6(1)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS492666) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+- Regulation 66 example 2: amended, on 1 July 2021, by [regulation 6(2)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS492666) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+- Regulation 66 example 2: amended, on 1 July 2021, by [regulation 6(3)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS492666) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+
+</details>
 
 <a id="LMS96420"></a>
 
@@ -1576,7 +1696,8 @@ SR 2005/334 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (f) the Families Package (Transitional Assistance) Programme:
 - (g) the Employment Readiness and Work Assistance Programme:
 - (h) the Income Support Package (Transitional Assistance) Programme:
-- (i) the Abatement Threshold Increase (Transitional Assistance) Programme 2021.
+- (i) the Abatement Threshold Increase (Transitional Assistance) Programme 2021:
+- (j) the Benefit Rate Increase (Transitional Assistance) Programme 2021.
 
 (6) In calculating the amount of a person’s chargeable income, MSD must disregard any deduction or reduction of the amount of any item of that income made or imposed by or under any statutory power, or under any deduction notice or attachment order or otherwise, on account of any debt, liability, sanction, penalty, child support payment, or student loan repayment.
 
@@ -1588,6 +1709,7 @@ SR 2005/334 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 - Regulation 69(5)(h): inserted, on 1 April 2020, by [regulation 5](../2020/15-social-security-amendment-regulations-2020.md#LMS312260) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 - Regulation 69(5)(i): inserted, on 1 April 2021, by [regulation 5](../2021/17-social-security-amendment-regulations-2021.md#LMS452791) of the Social Security Amendment Regulations 2021 (LI 2021/17).
+- Regulation 69(5)(j): inserted, on 1 July 2021, by [regulation 7](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486931) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
 
 </details>
 
@@ -4435,6 +4557,10 @@ The following sums are debts due to the Crown:
 
   An amount the person participating in approved activities is liable to repay under section 324 of the Act (effect of participation in certain activities on non-entitlement period).
 
+  An amount repayable under clause 8 of Part 4 or 5 of Schedule 4 of the Act (holiday allowance paid before 25 December to a person not entitled to it on 25 December).
+
+  An amount repayable under clause 13 of Part 4 or 5 of Schedule 4 of the Act (birthday allowance paid before the entitlement date to a person not entitled to it on that date).
+
 - (c) an advance payment of all or part of 1 or more instalments of a benefit made to a person under [section 347](../../../act/public/2018/32-social-security-act-2018.md#DLM6783833) of the Act:
 - (d) any money paid to or for the credit of a person as a grant of special assistance under a programme approved under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act that is—
   - (i) paid as a recoverable grant of assistance; or
@@ -4471,6 +4597,7 @@ The following sums are debts due to the Crown:
 
 <details><summary>Amendment history</summary>
 
+- Regulation 206(b) example: amended, on 1 July 2021, by [section 11](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS486260) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 206(g): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -6497,6 +6624,46 @@ The revocation of [regulation 189(f)](#LMS96728) on 30 March 2021 does not affec
 
 </details>
 
+<a id="LMS518540"></a>
+
+## Part 7 Provisions relating to Social Security (Financial Assistance for Caregivers) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, on 1 July 2021, by [section 16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
+<a id="LMS518538"></a>
+
+#### 11 Transitional provision relating to eligibility criteria for childcare assistance
+
+The amendments to [subpart 6](#LMS96331) of Part 2 and [Schedule 2](#LMS96977) that are made by the [Social Security (Financial Assistance for Caregivers) Amendment Act 2021](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS376678) apply to a person—
+
+- (a) who makes an application for childcare assistance for a child on or after 1 July 2021; or
+- (b) whose application for childcare assistance for a child was made, but not decided under [section 301](../../../act/public/2018/32-social-security-act-2018.md#DLM6783770) of the Act, before 1 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 1 July 2021, by [section 16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
+<a id="LMS518539"></a>
+
+#### 12 Transitional provision relating to eligibility criteria for temporary additional support
+
+The amendments to [subpart 10](#LMS96442) of Part 2 that are made by the [Social Security (Financial Assistance for Caregivers) Amendment Act 2021](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS376678) apply to a person—
+
+- (a) who makes an application for temporary additional support for a child on or after 1 July 2021; or
+- (b) whose application for temporary additional support for a child was made, but not decided under [section 301](../../../act/public/2018/32-social-security-act-2018.md#DLM6783770) of the Act, before 1 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 1 July 2021, by [section 16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -6506,19 +6673,19 @@ The revocation of [regulation 189(f)](#LMS96728) on 30 March 2021 does not affec
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Item** | **Caregiver** |  | **Rate** |
-| 1 | For a principal caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
+| 1 | For a principal caregiver or temporary OB or UCB caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
 |  | (a) | less than $800 a week | $5.37 per hour |
 |  | (b) | $800 or more but less than $1,200 a week | $4.28 per hour |
 |  | (c) | $1,200 or more but less than $1,300 a week | $2.99 per hour |
 |  | (d) | $1,300 or more but less than $1,400 a week | $1.67 per hour |
 |  | (e) | $1,400 or more a week | Nil |
-| 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
+| 2 | For a principal caregiver or temporary OB or UCB caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
 |  | (a) | less than $920 a week | $5.37 per hour |
 |  | (b) | $920 or more but less than $1,380 a week | $4.28 per hour |
 |  | (c) | $1,380 or more but less than $1,490 a week | $2.99 per hour |
 |  | (d) | $1,490 or more but less than $1,600 a week | $1.67 per hour |
 |  | (e) | $1,600 or more a week | Nil |
-| 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
+| 3 | For a principal caregiver or temporary OB or UCB caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
 |  | (a) | less than $1,030 a week | $5.37 per hour |
 |  | (b) | $1,030 or more but less than $1,540 a week | $4.28 per hour |
 |  | (c) | $1,540 or more but less than $1,670 a week | $2.99 per hour |
@@ -6527,14 +6694,17 @@ The revocation of [regulation 189(f)](#LMS96728) on 30 March 2021 does not affec
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item 1: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 item 1(a): amended, on 1 April 2021, by [regulation 7(1)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 1(b): amended, on 1 April 2021, by [regulation 7(2)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 1(c): amended, on 1 April 2021, by [regulation 7(3)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 1(d): amended, on 1 April 2021, by [regulation 7(4)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
+- Schedule 2 item 2: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 item 2(a): amended, on 1 April 2021, by [regulation 7(1)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 2(b): amended, on 1 April 2021, by [regulation 7(2)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 2(c): amended, on 1 April 2021, by [regulation 7(3)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 2(d): amended, on 1 April 2021, by [regulation 7(4)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
+- Schedule 2 item 3: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 item 3(a): amended, on 1 April 2021, by [regulation 7(1)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 3(b): amended, on 1 April 2021, by [regulation 7(2)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 2 item 3(c): amended, on 1 April 2021, by [regulation 7(3)](../2021/17-social-security-amendment-regulations-2021.md#LMS452794) of the Social Security Amendment Regulations 2021 (LI 2021/17).
@@ -6785,6 +6955,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 6 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not chargeable income for the person to whom the payment was made |  |
 | 7 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not chargeable income of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 8 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 9 | A clothing, holiday, and birthday allowance to which [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act applies | Not chargeable income for the person to whom the payment was made |  |
 | 10 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
@@ -6795,6 +6966,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 - Schedule 8 clause 3 item 6: amended, on 13 March 2020, by [regulation 4(3)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
 - Schedule 8 clause 3 item 7: inserted, on 16 April 2019, by [regulation 4(3)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 3 item 8: inserted, on 17 October 2019, by [regulation 4(3)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
+- Schedule 8 clause 3 item 9: inserted, on 1 July 2021, by [section 12](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489678) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 8 clause 3 item 10: inserted, on 11 June 2021, by [regulation 4(3)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 
 </details>
@@ -7875,7 +8047,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): [sections 10–13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726), [16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709)
+
 Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138)
+
+[Social Security Amendment Regulations (No 2) 2021](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486914) (LI 2021/121)
 
 [Social Security Amendment Regulations 2021](../2021/17-social-security-amendment-regulations-2021.md#LMS452783) (LI 2021/17)
 
