@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 29 August 2011
 
@@ -281,15 +281,6 @@ Freedom camping is permitted in any local authority area unless it is restricted
 
 #### 13A Bylaw revocation postponed as result of outbreak of COVID-19
 
-(1) Subsection (2) applies instead of [section 13(6)](#DLM3886707) during the period starting on the date on which this section comes into force and ending on 30 June 2021.
-
-(2) A bylaw that is not reviewed as required by [section 13](#DLM3886707), and that is not earlier revoked by the local authority concerned, is revoked on the later of—
-
-- (a) the date that is 2 years after the last date on which the bylaw should have been reviewed under that section; and
-- (b) 30 June 2021.
-
-(3) This section is repealed on 1 July 2021.
-
 2021-07-01
 
 [Freedom Camping Act 2011](#DLM3742803)
@@ -298,9 +289,11 @@ Repeal of section 13A
 
 <details><summary>Amendment history</summary>
 
-- Section 13A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 13A: repealed, on 1 July 2021, by section 13A(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3886708"></a>
 
@@ -1275,12 +1268,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
-Freedom Camping Act 2011 (2011 No 61): [sections 8](#DLM3742859), [9](#DLM3742860)
+Freedom Camping Act 2011 (2011 No 61): [sections 8](#DLM3742859), [9](#DLM3742860), [13A(3)](#LMS351119)
