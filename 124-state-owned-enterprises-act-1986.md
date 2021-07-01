@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 18 December 1986
 
@@ -372,10 +372,6 @@ S 14A repealed by s 14A(4).
 
 #### 15A Extension of time limit for 2019/20 financial year reports and audits: COVID-19
 
-(1) Despite the time limit in [section 15(1)](#DLM98052), in relation to the financial year ending with 30 June 2020, the information specified in section 15(1) must be delivered to the shareholding Ministers before the close of 30 November 2020.
-
-(2) This section is repealed at the close of 30 June 2021.
-
 2021-07-01
 
 [State-Owned Enterprises Act 1986](#DLM97376)
@@ -384,9 +380,11 @@ See s 15A(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 15A: inserted, on 7 August 2020, by Schedule 4 [clause 9](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS365047) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 15A: repealed, on the close of 30 June 2021, by section 15A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM98053"></a>
 
@@ -2391,8 +2389,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): Schedule 4 [Part 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS365048)
-
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 41](../2019/56-statutes-amendment-act-2019.md#LMS59114)
@@ -2521,4 +2517,4 @@ State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
 Post Office Bank Act 1987 (1987 No 114): [section 7(2)](../1987/114-post-office-bank-act-1987.md#DLM118785)
 
-State-Owned Enterprises Act 1986 (1986 No 124): [section 14A(4)](#LMS345134)
+State-Owned Enterprises Act 1986 (1986 No 124): [sections 14A(4)](#LMS345134), [15A(2)](#LMS399116)
