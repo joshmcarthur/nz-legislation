@@ -10,9 +10,17 @@ gazetted: "2013-08-22"
 
 # Lawyers and Conveyancers Act (Lawyers: Ongoing Legal Education—Continuing Professional Development) Rules 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/320-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/320-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/320-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/320/en/2013-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/320-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/320-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/320-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/320/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 97(1)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366125) of the Lawyers and Conveyancers Act 2006, the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
+**Version as at:** 1 July 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
+
+Pursuant to [section 97(1)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366125) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
 
 **Rules**
 
@@ -35,11 +43,12 @@ These rules come into force on 1 October 2013.
 (3.1) In these rules, unless the context otherwise requires,—
 
 - (a) **Act** means the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
-- (b) **activities** means learning which—
-  - is structured with identifiable aims and with outcomes relevant to a lawyer's identified learning needs as contained in his or her continuing professional development plan and record;
+- (b) **activities** means learning that—
+  - is structured with identifiable aims and with outcomes relevant to a lawyer's identified learning needs as contained in the lawyer’s continuing professional development plan and record;
   - provides an opportunity for interaction and feedback;
-  - is verifiable by documentation; and
-  - is not part of a lawyer's usual day-to-day work
+  - is verifiable by documentation;
+  - is not part of a lawyer's usual day-to-day work; and
+  - includes any mandatory component required by the New Zealand Law Society
 - (c) **CPD** or **continuing professional development** may be used in the alternative
 - (d) **CPDPR** or **continuing professional development plan and record** means the plan and record of a lawyer, as required by rule 5
 - (e) **continuing professional development requirements** or **CPD requirements** has the meaning given to it by [rule 4](#DLM5542519)
@@ -54,6 +63,12 @@ These rules come into force on 1 October 2013.
 
 (3.2) Any term that is defined in the Act and used, but not defined, in these rules has the meaning given in the Act.
 
+<details><summary>Amendment history</summary>
+
+- Rule 3.1(b): replaced, on 1 July 2021, by [rule 4](../2021/60-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md#LMS413250) of the Lawyers and Conveyancers Act (Lawyers: Ongoing Legal Education—Continuing Professional Development) Amendment Rules 2021 (LI 2021/60).
+
+</details>
+
 <a id="DLM5542519"></a>
 
 #### 4 Continuing professional development requirements
@@ -61,7 +76,13 @@ These rules come into force on 1 October 2013.
 (4.1) A lawyer must comply with the following CPD requirements:
 
 - (a) to develop and maintain a written CPDPR in accordance with [rule 5](#DLM5542520); and
-- (b) to undertake the required hours of CPD activities specified in [rule 6](#DLM5542521).
+- (b) to undertake the required hours of CPD activities specified in [rule 6](#DLM5542521), including any mandatory component required by the New Zealand Law Society.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.1(b): amended, on 1 July 2021, by [rule 5](../2021/60-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md#LMS413251) of the Lawyers and Conveyancers Act (Lawyers: Ongoing Legal Education—Continuing Professional Development) Amendment Rules 2021 (LI 2021/60).
+
+</details>
 
 <a id="DLM5542520"></a>
 
@@ -88,12 +109,18 @@ These rules come into force on 1 October 2013.
 
 (6.1) The following are the minimum number of hours of activities required to meet the obligations set by [rule 4.1(b)](#DLM5542519):
 
-- (a) for a lawyer providing regulated services in either a full-time or part-time capacity, a minimum of ten hours of activities each yearly period; and
+- (a) for a lawyer providing regulated services in either a full-time or part-time capacity, a minimum of ten hours of activities each yearly period, including any mandatory component required by the New Zealand Law Society; and
 - (b) for a lawyer not providing regulated services for the whole of a yearly period, the minimum number of hours of activities is adjusted in accordance with [Schedule 1](#DLM5542527).
 
 (6.2) If a lawyer providing regulated services completes more than the minimum of ten hours of activities in a yearly period, otherwise than as the result of a deferment granted by the Law Society under [rule 7.4](#DLM5542522), he or she may carry forward and attribute up to five of those hours of activities into the next yearly period and may record those hours in the CPDPR for the next yearly period.
 
 (6.3) Despite [rule 6.2](#DLM5542521), a lawyer providing regulated services may only attribute his or her hours of activities to one yearly period.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.1(a): amended, on 1 July 2021, by [rule 6](../2021/60-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md#LMS413252) of the Lawyers and Conveyancers Act (Lawyers: Ongoing Legal Education—Continuing Professional Development) Amendment Rules 2021 (LI 2021/60).
+
+</details>
 
 <a id="DLM5542522"></a>
 
@@ -213,8 +240,24 @@ The table below sets out the hours of activities which must be completed by a la
 
 These rules were made by the New Zealand Law Society on 4 July 2013. They come into force on 1 October 2013, and require lawyers to undertake ongoing legal education relating to the law or the practice of law. Under [section 107(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366135) of the Lawyers and Conveyancers Act 2006, they are binding on all lawyers and former lawyers, whether or not they are members of the New Zealand Law Society, and on all incorporated law firms and former incorporated law firms, but are not binding on other persons. These rules are published in the Statutory Regulations series in accordance with the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 August 2013.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Ongoing Legal Education—Continuing Professional Development) Rules 2013 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Lawyers and Conveyancers Act (Lawyers: Ongoing Legal Education—Continuing Professional Development) Amendment Rules 2021](../2021/60-lawyers-and-conveyancers-act-lawyers-ongoing-legal-educationcontinuing.md#LMS413242) (LI 2021/60)
