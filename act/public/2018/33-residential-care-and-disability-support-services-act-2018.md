@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 28 September 2018
 
@@ -282,7 +282,7 @@ A **qualifying person** is a person who—
 
 #### 13 Funding eligible
 
-A person is **funding eligible** if the person is eligible for publicly funded health and disability services under an eligibility direction issued under [section 32](#LMS41591), or continued under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), of the New Zealand Public Health and Disability Act 2000.
+A person is **funding eligible** if the person is eligible for publicly funded health and disability services under an eligibility direction issued under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), or continued under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), of the New Zealand Public Health and Disability Act 2000.
 
 1964 No 136 [s 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -1355,21 +1355,21 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 - (a) the year 1 July 2018 to 30 June 2019; and
 - (b) all later years beginning on 1 July.
 
-(2) Threshold A is $236,336 and applies to every qualifying person or special case person (**P**)—
+(2) Threshold A is $239,930 and applies to every qualifying person or special case person (**P**)—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a qualifying person or special case person; or
 - (c) whose spouse or partner is not a qualifying person or special case person but who has elected, under [clause 2](#LMS41704), to have Threshold A apply to P rather than Threshold B.
 
-(3) Threshold B is $129,423 and applies to every qualifying person or special case person (**P**)—
+(3) Threshold B is $131,391 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
 - (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(2): amended, on 1 July 2020, by [regulation 3(1)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
-- Schedule 2 clause 1(3): amended, on 1 July 2020, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 1(2): amended, on 1 July 2021, by [regulation 3(1)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
+- Schedule 2 clause 1(3): amended, on 1 July 2021, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
 
 </details>
 
@@ -1443,15 +1443,15 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under [section 74](#LMS41682)):
 
-- (a) $1,027, if the person is single; or
-- (b) $2,054, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $3,081 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $1,042, if the person is single; or
+- (b) $2,083, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $3,125 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2020, by [regulation 3(3)(a)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2020, by [regulation 3(3)(b)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2020, by [regulation 3(3)(c)](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343110) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2021, by [regulation 3(3)(a)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2021, by [regulation 3(3)(b)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2021, by [regulation 3(3)(c)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
 
 </details>
 
@@ -1543,6 +1543,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494254) (LI 2021/122)
 
-[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343104) (LI 2020/93)
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
