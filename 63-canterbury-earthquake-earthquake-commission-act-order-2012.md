@@ -10,9 +10,9 @@ gazetted: "2012-04-05"
 
 # Canterbury Earthquake (Earthquake Commission Act) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/63/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/63/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 1 July 2021
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Treasury.
 
-Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Earthquake Commission Act) Order 2012: revoked, on the close of 30 June 2021, by [clause 3](#DLM4365606).
+
+</details>
+
+Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the relevant Minister following the Canterbury Earthquake Recovery Review Panel's review of a draft of the order.
@@ -71,9 +77,9 @@ This order is revoked on the close of 30 June 2021.
 
 **Act** means the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md)
 
-**Commission** means the Earthquake Commission constituted under the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md).
+**Commission** means the Earthquake Commission constituted under the Act.
 
-(2) A term used but not defined in this order that is defined in the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) has the meaning given by the relevant Act.
+(2) A term used but not defined in this order that is defined in the Act or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) has the meaning given by the relevant Act.
 
 <a id="DLM4365612"></a>
 
@@ -110,7 +116,7 @@ This order is made for the purposes stated in [section 3(d) and (f)](https://git
 
 #### 8 Order does not limit Commission's discretion as to settlement of claims
 
-This order does not limit the Commission's discretion under the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) to settle any claim by payment, replacement, or reinstatement.
+This order does not limit the Commission's discretion under the Act to settle any claim by payment, replacement, or reinstatement.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -135,3 +141,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
+
+Canterbury Earthquake (Earthquake Commission Act) Order 2012 (SR 2012/63): [clause 3](#DLM4365606)
