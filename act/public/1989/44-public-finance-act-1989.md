@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 26 July 1989
 
@@ -1429,14 +1429,6 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 #### 19BA Extension of time limits for 2019/20 financial year information: COVID-19
 
-(1) Despite the time limits in [section 19B](#DLM6184289), in relation to the financial year ending with 30 June 2020, the information specified in section 19B(2) must be—
-
-- (a) prepared as required by [section 19B(2)(a)](#DLM6184289) no later than the close of 21 December 2020; and
-- (b) presented as required by [section 19B(2)(b)](#DLM6184289) no later than the close of 21 December 2020 or a later date allowed under section 19B(3); and
-- (c) published as required by [section 19B(4)](#DLM6184289) as soon as practicable after it is presented, or, if [section 19(3)](#DLM161631) applies, not later than the close of 21 December 2020.
-
-(2) This section is repealed at the close of 30 June 2021.
-
 2021-07-01
 
 [Public Finance Act 1989](#DLM160808)
@@ -1445,9 +1437,11 @@ Section 19BA is repealed at the close of 30 June 2021
 
 <details><summary>Amendment history</summary>
 
-- Section 19BA: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 19BA: repealed, on the close of 30 June 2021, by section 19BA(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6184290"></a>
 
@@ -3282,10 +3276,6 @@ The chief executive of a department is responsible for—
 
 #### 44A Extension of time limits for 2019/20 financial year: COVID-19
 
-(1) Despite the time limit in paragraph (b) of the definition of specified date in [section 44(6)](#DLM162468), in relation to the financial year ending with 30 June 2020, the specified date for a department to which that paragraph applies is 31 October 2020.
-
-(2) This section is repealed at the close of 30 June 2021.
-
 2021-07-01
 
 [Public Finance Act 1989](#DLM160808)
@@ -3294,9 +3284,11 @@ Section 44A is repealed at the close of 30 June 2021
 
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 44A: repealed, on the close of 30 June 2021, by section 44A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162472"></a>
 
@@ -3583,13 +3575,6 @@ A department's annual report must include—
 
 #### 45DA Extension of time limits for 2019/20 financial year reports and audits: COVID-19
 
-(1) Despite the time limits in [section 45D](#DLM162497), in relation to the financial year ending with 30 June 2020,—
-
-- (a) the statements and information specified in [section 45D(1)(a) and (1A)](#DLM162497) must be forwarded to the Auditor-General not later than the close of 31 October 2020; and
-- (b) the audit report referred to in [section 45D(2)(b)](#DLM162497) must be provided by the Auditor-General not later than the close of 30 November 2020.
-
-(2) This section is repealed at the close of 30 June 2021.
-
 2021-07-01
 
 [Public Finance Act 1989](#DLM160808)
@@ -3598,9 +3583,11 @@ Section 45DA is repealed at the close of 30 June 2021
 
 <details><summary>Amendment history</summary>
 
-- Section 45DA: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 45DA: repealed, on the close of 30 June 2021, by section 45DA(2).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
@@ -6220,7 +6207,7 @@ those provisions shall continue to apply to—
 <details><summary>Amendment history</summary>
 
 - Section 88: replaced, on 18 July 2013, by [section 52](../2013/50-public-finance-amendment-act-2013.md#DLM5326327) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 88(2): inserted, on 4 September 2013, by [section 12](#DLM161601) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 88(2): inserted, on 4 September 2013, by [section 12](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560300) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -6325,26 +6312,19 @@ Despite [clause 2](#DLM5472754), old section 45 must be read as if it included a
 
 #### 7 Exception to section 45OA(1)(g) for Crown Fibre Holdings Limited in respect of certain subsidiaries
 
-(1) Despite [section 45OA(1)(g)](#DLM5471101), [section 97](../2004/115-crown-entities-act-2004.md#DLM330342) of the Crown Entities Act 2004 (which sets out rules that apply to a parent Crown entity in respect of its subsidiaries) does not apply to Crown Fibre Holdings Limited in respect of a specified subsidiary.
-
-(2) For the purposes of subclause (1), **specified subsidiary** means a subsidiary that, on the commencement date, is a company with no shareholders other than—
-
-- (a) Crown Fibre Holdings Limited; and
-- (b) the Crown; and
-- (c) 1 of the following:
-  - (i) Chorus Limited:
-  - (ii) Enable Services Limited:
-  - (iii) Northpower Limited:
-  - (iv) Waikato Networks Limited:
-  - (v) a wholly owned subsidiary of Chorus Limited, Enable Services Limited, Northpower Limited, or Waikato Networks Limited.
-
-(3) This clause is repealed on the close of 30 June 2021.
-
 2021-07-01
 
 [Public Finance Act 1989](#DLM160808)
 
 see (3) above
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: repealed, on the close of 30 June 2021, by clause 7(3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5472763"></a>
 
@@ -6383,7 +6363,7 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 9: repealed, on 4 September 2017, by [clause 9(4)](#DLM5603321).
+- Schedule 1 clause 9: repealed, on 4 September 2017, by clause 9(4).
 
 </details>
 
@@ -6829,4 +6809,4 @@ Public Finance Amendment Act 1991 (1991 No 6)
 
 Acts and Regulations Publication Act 1989 (1989 No 142): [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
-Public Finance Act 1989 (1989 No 44): [section 41AA(5)](#LMS344085), Schedule 1 [clause 9(4)](#DLM5603321)
+Public Finance Act 1989 (1989 No 44): [sections 19BA(2)](#LMS401992), [41AA(5)](#LMS344085), [44A(2)](#LMS401998), [45DA(2)](#LMS402001), Schedule 1 [clauses 7(3)](#DLM5472761), [9(4)](#DLM5603321)
