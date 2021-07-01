@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 30 March 2002
 
@@ -140,6 +140,11 @@ In this Act, unless the context otherwise requires,—
 
 **due date**, in relation to a rate or part of a rate, means the last day for payment of the rate, or part of the rate, that is set out in the rates assessment
 
+**dwelling** means a building or part of a building occupied as residential accommodation and includes—
+
+- (a) a garage, a shed, and any other building used in connection with the dwelling; and
+- (b) the land attached or appurtenant to the dwelling and commonly used in connection with the dwelling
+
 **early payment policy** means a policy for the early payment of rates under [section 55](#DLM132708) or [section 56](#DLM132710)
 
 **financial year** means a period of 12 months beginning on 1 July
@@ -169,7 +174,14 @@ In this Act, unless the context otherwise requires,—
 
 **owner** means the person who, whether jointly or separately, is seized or possessed of, or entitled to, any estate or interest in land constituting a rating unit
 
-**person actually using land** has the meaning given to it in [section 96](#DLM132782)
+**person actually using land** or **person actually using a rating unit** means a person who, alone or with others,—
+
+- (a) leases the land; or
+- (b) does 1 or more of the following things on the land for profit or other benefit:
+  - (i) resides on the land:
+  - (ii) depastures or maintains livestock on the land:
+  - (iii) stores anything on the land:
+  - (iv) uses the land in any other way
 
 **postponed rates** means rates for which the requirement to pay is postponed
 
@@ -190,9 +202,9 @@ In this Act, unless the context otherwise requires,—
 
 **rateable value** means the rateable value of land under [section 13(3)](#DLM132218)
 
-**rates assessment** means the document that gives notice of the ratepayer’s liability to pay rates on a rating unit
+**rates assessment** means the document that gives notice of the ratepayer’s liability to pay rates on a rating unit or separate rating area
 
-**rates invoice** means the document that notifies a ratepayer of the amount of rates that are payable for a rating unit under [section 46](#DLM132297)
+**rates invoice** means the document that notifies a ratepayer of the amount of rates that are payable for a rating unit or separate rating area under [section 46](#DLM132297)
 
 **rates record** means the record maintained by a local authority under [section 37](#DLM132276)
 
@@ -208,7 +220,11 @@ In this Act, unless the context otherwise requires,—
 
 **remitted rates** means rates for which the requirement to pay is remitted
 
+**residual rating area** means the part of a rating unit (if any) that remains after 1 or more separate rating areas are divided from the rating unit
+
 **sale** includes a sale under an agreement for sale and purchase
+
+**separate rating area** means land that has become a separate rating area under [section 98A](#LMS515807)
 
 **sewage disposal** includes sewage collection and sewage treatment
 
@@ -222,6 +238,8 @@ In this Act, unless the context otherwise requires,—
 
 **Te Urewera Board** and **trustees** have the meanings given in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
 
+**underlying rating unit** means a rating unit which has been divided into separate rating areas under [section 98A](#LMS515807)
+
 **uniform annual general charge** means a rate set under [section 15](#DLM132223).
 
 1988 No 97 s 2
@@ -233,6 +251,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 **district**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5 **dwelling**: inserted, on 1 July 2021, by [section 6(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 **funding impact statement**: inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **funding impact statement** paragraph (a): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **funding impact statement** paragraph (b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -240,15 +259,34 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **long-term council community plan**: repealed, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **long-term plan**: inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **lump sum contribution**: inserted, on 28 June 2006, by [section 4(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5 **person actually using land**: repealed, on 1 July 2021, pursuant to [section 45(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290570) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 5 **person actually using land** or **person actually using a rating unit**: inserted, on 1 July 2021, by [section 6(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 **postponement policy**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **rate** paragraph (b): amended, on 28 June 2006, by [section 4(2)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 **rate** paragraph (c): added, on 28 June 2006, by [section 4(2)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5 **rates assessment**: amended, on 1 July 2021, by [section 6(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 5 **rates invoice**: amended, on 1 July 2021, by [section 6(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 **regional council**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **remission policy**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5 **residual rating area**: inserted, on 1 July 2021, by [section 6(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 5 **separate rating area**: inserted, on 1 July 2021, by [section 6(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 **special consultative procedure**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **structure**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 **territorial authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **Te Urewera Board** and **trustees**: inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Section 5 **underlying rating unit**: inserted, on 1 July 2021, by [section 6(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515223"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS485555) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 July 2021, by [section 7](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290551) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
@@ -327,7 +365,16 @@ Land to which [section 8](#DLM132208) applies is rateable for the purpose of set
 
 #### 10 Who is ratepayer?
 
-For the purposes of this Act, a ratepayer is the person who is named as a ratepayer in the rating information database and the district valuation roll.
+For the purposes of this Act, a **ratepayer** is,—
+
+- (a) in relation to a rating unit, the person who is named as a ratepayer in the rating information database and the district valuation roll for the rating unit:
+- (b) in relation to a separate rating area, the person who is named as the ratepayer in the rating information database for the separate rating area.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 1 July 2021, by [section 8](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294218) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM132213"></a>
 
@@ -378,12 +425,15 @@ For the purposes of this Act, a ratepayer is the person who is named as a ratepa
 
 (1) The ratepayer for a rating unit is liable to pay the rates that are due on the unit.
 
+(1A) The ratepayer for a separate rating area is liable to pay the rates that are due on the separate rating area.
+
 (2) However, a person other than the ratepayer may become liable to pay the rates in the circumstances set out in [sections 61 to 62A](#DLM132719).
 
 1988 No 97 s 121
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1A): inserted, on 1 July 2021, by [section 9(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS304403) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 12(2): amended, on 13 April 2021, by [section 9(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS304403) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
@@ -577,6 +627,32 @@ Two or more rating units must be treated as 1 unit for assessing a rate if those
 
 </details>
 
+<a id="LMS515228"></a>
+
+#### 20A Rating units of Māori freehold land used as a single unit
+
+(1) A person actually using 2 or more rating units of Māori freehold land may apply to the local authority for 2 or more of the rating units to be treated as 1 unit for the purposes of a rates assessment.
+
+(2) The local authority must treat the rating units as 1 unit for assessing a rate if—
+
+- (a) the units are used jointly as a single unit by the person; and
+- (b) the local authority is satisfied the units are derived from, or are likely to have been derived from, the same original block of Māori freehold land, meaning the first Māori land block that was held in an instrument of title and that included the land that became the rating units.
+
+(3) For the purposes of subsection (2)(b), it is sufficient evidence that 2 or more rating units of Māori freehold land are derived from the same original block of Māori freehold land if the rating units share a name in common according to the permanent record of the Māori Land Court.
+
+(4) If a local authority is not satisfied that the units are derived from, or are likely to have been derived from, the same block of Māori freehold land, the local authority—
+
+- (a) may apply to the Registrar of the Māori Land Court for a determination as to whether the rating units are derived from the same original block of Māori freehold land; and
+- (b) must do so on the request of the person actually using the units.
+
+(5) In this section, **block** has the meaning set out in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 1 July 2021, by [section 11](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290555) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 ### Maximum revenue from certain rates
 
 <a id="DLM132235"></a>
@@ -737,12 +813,13 @@ A report complies with this section if—
 
 - (a) the inclusion of different parts in different categories under subsection (4)(b)(i) or (ii):
 - (b) the application of [Part 1](#DLM133513) or [Part 2](#DLM133531) of Schedule 1 to one or more parts of the rating unit:
-- (c) the application of a remission policy, a postponement policy, or a rates relief policy for Māori freehold land to 1 or more parts of the rating unit.
+- (c) the application of a remission policy, a postponement policy, or a rates relief policy for Māori freehold land to 1 or more parts of the rating unit:
+- (d) 1 or more separate rating areas being divided from a rating unit under [section 98A](#LMS515807).
 
 (6) The rating information database must be maintained so that it may be searched according to—
 
-- (a) the reference number of the unit; or
-- (b) the address of the unit.
+- (a) the reference number of the unit or a separate rating area; or
+- (b) the address of the unit or a separate rating area.
 - (c) *\[Repealed\]*
 
 (7) This section does not prevent a regional council from—
@@ -757,6 +834,9 @@ A report complies with this section if—
 - Section 27(4)(b)(iii): amended, on 28 June 2006, by [section 5](../2006/28-local-government-rating-amendment-act-2006.md#DLM374308) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)(c): added, on 28 June 2006, by [section 5](../2006/28-local-government-rating-amendment-act-2006.md#DLM374308) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)(d): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 27(5)(d): inserted, on 1 July 2021, by [section 12(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290556) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 27(6)(a): amended, on 1 July 2021, by [section 12(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290556) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 27(6)(b): amended, on 1 July 2021, by [section 12(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290556) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 27(6)(c): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -770,7 +850,7 @@ A report complies with this section if—
 - (a) at the principal public office of the local authority and any other place that the local authority considers necessary in order to provide reasonable access to all ratepayers and residents of the district; and
 - (b) during ordinary office hours or the hours at which the place is open to the public.
 
-(2) The copy of the rating information database that is made available for inspection must not include the name of any person (unless it is necessary to identify the rating unit) or any address other than the street address of the rating unit.
+(2) The copy of the rating information database that is made available for inspection must not include the name of any person (unless it is necessary to identify the rating unit or separate rating area) or any address other than the street address of the rating unit or separate rating area.
 
 (3) No fee is payable for inspecting the rating information database, but a person may be charged a reasonable fee for being supplied with a copy of the particulars.
 
@@ -779,6 +859,12 @@ A report complies with this section if—
 (5) In addition to the notice required under subsection (4), a local authority may notify ratepayers at any other time it considers appropriate and by any means it thinks fit.
 
 1988 No 97 ss 108, 110(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): amended, on 1 July 2021, by [section 13](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293456) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM132256"></a>
 
@@ -789,7 +875,7 @@ A report complies with this section if—
 - (a) that the local authority must make available under subsection (2); and
 - (b) that contains the information required under subsection (3).
 
-(2) For the purpose of inspecting any information in relation to a particular rating unit, a copy of the local authority’s complete rating information database must be—
+(2) For the purpose of inspecting any information in relation to a particular rating unit or separate rating area, a copy of the local authority’s complete rating information database must be—
 
 - (a) available to any person—
   - (i) at the principal public office of the local authority; and
@@ -798,16 +884,16 @@ A report complies with this section if—
   - (i) accessing the database by himself or herself; or
   - (ii) requesting an officer of the local authority to provide the information.
 
-(3) The rating information database made available under subsection (2) must include, for each rating unit in the district, all the information that the local authority holds in its rating information database in relation to that rating unit, including—
+(3) The rating information database made available under subsection (2) must include, for each rating unit or separate rating area in the district, all the information that the local authority holds in its rating information database in relation to that rating unit or separate rating area, including—
 
-- (a) the name of the owner of the rating unit; and
-- (b) the postal address of the owner of the rating unit.
+- (a) the name of the owner of the rating unit or separate rating area; and
+- (b) the postal address of the owner of the rating unit or separate rating area.
 
 (4) The local authority may make the database or any part of it available at any other office of the local authority, but only in the same manner as it is accessible by people at the principal public office.
 
 (5) No fee is payable for inspecting any database made available under this section, but a person may be charged a reasonable fee for being supplied with a copy of the particulars.
 
-(6) For the avoidance of doubt, a person may make, at the same inspection of the database, a series of requests about particular rating units, as long as the requests are—
+(6) For the avoidance of doubt, a person may make, at the same inspection of the database, a series of requests about particular rating units or separate rating areas, as long as the requests are—
 
 - (a) related; and
 - (b) for purposes other than for the bulk collection of the names or postal addresses (or both) of people included in the database.
@@ -820,31 +906,38 @@ A report complies with this section if—
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 7 July 2004, by [section 4](../2004/66-local-government-rating-amendment-act-2004.md#DLM304034) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 28A(2): amended, on 1 July 2021, by [section 14(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293459) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28A(3): amended, on 1 July 2021, by [section 14(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293459) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28A(3)(a): amended, on 1 July 2021, by [section 14(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293459) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28A(3)(b): amended, on 1 July 2021, by [section 14(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293459) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28A(6): amended, on 1 July 2021, by [section 14(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293459) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
 <a id="DLM132258"></a>
 
-#### 28B Local authority must inform owners of right to withhold certain information from database
+#### 28B Local authority must inform owners of rating units and ratepayers for separate rating areas of right to withhold certain information from database
 
 The local authority—
 
-- (a) must, by written notice, inform every owner included in its rating information database, annually, that he or she has the right under [section 28C](#DLM132260) to request the local authority to withhold his or her name or postal address (or both) from the database; and
+- (a) must, by written notice, inform every owner of a rating unit and ratepayer for a separate rating area included in its rating information database, annually, that he or she has the right under [section 28C](#DLM132260) to request the local authority to withhold his or her name or postal address (or both) from the database; and
 - (b) may give the written notice in conjunction with any other rates information the local authority is required to provide.
 
 <details><summary>Amendment history</summary>
 
 - Sections 28B: inserted, on 7 July 2004, by [section 4](../2004/66-local-government-rating-amendment-act-2004.md#DLM304034) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 28B heading: amended, on 1 July 2021, by [section 15(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293460) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28B(a): amended, on 1 July 2021, by [section 15(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293460) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
 <a id="DLM132260"></a>
 
-#### 28C Owner entered on database may require local authority to withhold information from database
+#### 28C Owner of rating unit and ratepayer for separate rating area entered on database may require local authority to withhold information from database
 
-(1) An owner whose particulars are included on the database may request the local authority to withhold his or her name or postal address (or both) from the database.
+(1) An owner of a rating unit or ratepayer for a separate rating area whose particulars are included on the database may request the local authority to withhold his or her name or postal address (or both) from the database.
 
-(2) An owner who makes a request under subsection (1)—
+(2) An owner or ratepayer who makes a request under subsection (1)—
 
 - (a) must make the request in writing; but
 - (b) is not required to provide reasons for the request.
@@ -852,13 +945,18 @@ The local authority—
 (3) On receipt of a request, the local authority must, as soon as practicable,—
 
 - (a) remove the relevant particulars from the database; and
-- (b) notify the owner who made the request of the removal of his or her particulars.
+- (b) notify the owner or ratepayer who made the request of the removal of his or her particulars.
 
-(4) An owner whose particulars have been removed from the database may, at any time by written notice, revoke the request. The local authority must then, as soon as practicable, restore those particulars to the database.
+(4) An owner or ratepayer whose particulars have been removed from the database may, at any time by written notice, revoke the request. The local authority must then, as soon as practicable, restore those particulars to the database.
 
 <details><summary>Amendment history</summary>
 
 - Section 28C: inserted, on 7 July 2004, by [section 4](../2004/66-local-government-rating-amendment-act-2004.md#DLM304034) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 28C heading: amended, on 1 July 2021, by [section 16(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293609) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28C(1): amended, on 1 July 2021, by [section 16(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293609) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28C(2): amended, on 1 July 2021, by [section 16(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293609) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28C(3)(b): amended, on 1 July 2021, by [section 16(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293609) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 28C(4): amended, on 1 July 2021, by [section 16(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293609) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
@@ -866,21 +964,13 @@ The local authority—
 
 #### 28D Transitional provision for local authority to establish database
 
-(1) Every local authority must make available for inspection its first database before 31 December 2005.
-
-(2) For the purposes of this section, each local authority must inform every owner included in its rating information database of the right of the owner to request the withholding of his or her name or postal address (or both) from the database.
-
-(3) The notice under subsection (2)—
-
-- (a) must be in writing; and
-- (b) must be made before 31 October 2005; and
-- (c) may be made in conjunction with any other rates information the local authority is required to provide.
-
 <details><summary>Amendment history</summary>
 
-- Sections 28D: inserted, on 7 July 2004, by [section 4](../2004/66-local-government-rating-amendment-act-2004.md#DLM304034) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 28D: repealed, on 1 July 2021, by [section 17](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS299073) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM132264"></a>
 
@@ -892,6 +982,8 @@ The local authority—
 - (b) that information included in the district valuation roll has been omitted from, or inaccurately entered in, the database:
 - (c) that information included in the database, other than information entered from the district valuation roll, is incorrect:
 - (d) that there has been a failure to enter a lawful amendment to the district valuation roll into the database.
+
+(1A) A person who is named in the rating information database as the ratepayer for a separate rating area or its underlying rating unit may also object to the information contained in the database on the ground that the apportionment of rates fails to comply with [section 98B](#LMS515808).
 
 (2) Objections must be lodged with the local authority.
 
@@ -908,6 +1000,7 @@ The local authority—
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1A): inserted, on 1 July 2021, by [section 18](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290557) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 29(4): added, on 28 June 2006, by [section 6](../2006/28-local-government-rating-amendment-act-2006.md#DLM374309) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 29(5): added, on 28 June 2006, by [section 6](../2006/28-local-government-rating-amendment-act-2006.md#DLM374309) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 
@@ -1008,22 +1101,26 @@ The name of a person who is entered as a ratepayer in the rating information dat
 
 #### 37 Rates records
 
-(1) A local authority must keep and maintain a rates record for each rating unit in its district that clearly shows—
+(1) A local authority must keep and maintain a rates record for each rating unit and separate rating area in its district that clearly shows—
 
-- (a) the amount of the ratepayer’s liability for rates in respect of that unit; and
-- (b) any information required under [section 117K(2)](#DLM133153) that relates to the unit; and
+- (a) the amount of the ratepayer’s liability for rates in respect of that unit or separate rating area; and
+- (b) any information required under [section 117K(2)](#DLM133153) that relates to the unit or separate rating area; and
 - (c) if the unit is subject to targeted rates under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693), the information required under [section 213](../2020/42-urban-development-act-2020.md#LMS291341) of that Act.
 
 (2) Rates records may be kept and maintained in written or electronic form, or both.
 
-(3) If a rates record includes any information that is referred to in [section 27(4)](#DLM132252), the local authority must ensure that the information is consistent with the current entry in the rating information database for the unit.
+(3) If a rates record includes any information that is referred to in [section 27(4)](#DLM132252), the local authority must ensure that the information is consistent with the current entry in the rating information database for the unit or separate rating area.
 
 1988 No 97 s 113
 
 <details><summary>Amendment history</summary>
 
 - Section 37(1): substituted, on 28 June 2006, by [section 7](../2006/28-local-government-rating-amendment-act-2006.md#DLM374310) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 37(1): amended, on 1 July 2021, by [section 19(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293316) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 37(1)(a): amended, on 1 July 2021, by [section 19(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293316) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 37(1)(b): amended, on 1 July 2021, by [section 19(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293316) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 37(1)(c): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 37(3): amended, on 1 July 2021, by [section 19(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293316) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
@@ -1031,13 +1128,13 @@ The name of a person who is entered as a ratepayer in the rating information dat
 
 #### 38 Inspection of rates records
 
-(1) The following persons may inspect the rates record for a rating unit:
+(1) The following persons may inspect the rates record for a rating unit or separate rating area:
 
 - (a) the ratepayer:
 - (b) a person who is authorised by the ratepayer to do so:
 - (c) a person who has become liable to pay the rates in respect of the unit under [section 61](#DLM132719) or [section 62](#DLM132720):
 - (d) a solicitor, a person (not being a lawyer) who provides conveyancing services, a real estate agent, or any other person, who—
-  - (i) is a party to (or acting as an agent for a party to) a transaction relating to the rating unit; and
+  - (i) is a party to (or acting as an agent for a party to) a transaction relating to the rating unit or separate rating area; and
   - (ii) reasonably requires the information in the rates record for the purposes of the transaction:
 - (e) any member of the public with respect to rates assessed, but not including arrears, remissions, or postponed rates.
 
@@ -1055,7 +1152,9 @@ The name of a person who is entered as a ratepayer in the rating information dat
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1): amended, on 1 July 2021, by [section 20(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293317) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 38(1)(d): substituted, on 7 July 2004, by [section 5(1)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304039) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 38(1)(d)(i): amended, on 1 July 2021, by [section 20(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293317) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 38(3): added, on 7 July 2004, by [section 5(2)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304039) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
@@ -1067,13 +1166,19 @@ The name of a person who is entered as a ratepayer in the rating information dat
 (1) A ratepayer, or a person who has become liable to pay rates under [section 61](#DLM132719) or [section 62](#DLM132720), may object to the information contained in the rates records on either or both of the following grounds:
 
 - (a) that the rates are incorrectly calculated:
-- (b) that the rates balance shown in respect of the rating unit is incorrect.
+- (b) that the rates balance shown in respect of the rating unit or separate rating area is incorrect.
 
 (2) Objections must be lodged with the local authority.
 
 (3) A local authority must notify the ratepayer in writing of its decision on an objection and, if the objection is upheld, correct the entry in the rates record accordingly.
 
 1988 No 97 s 116
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1)(b): amended, on 1 July 2021, by [section 21](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS304129) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM132282"></a>
 
@@ -1089,7 +1194,7 @@ A local authority may correct an error in the rating information database or rat
 
 (1) A local authority must issue an amended rates assessment in substitution for the original assessment if it has delivered a rates assessment for a financial year and, within 5 years after the last day of that year,—
 
-- (a) an error in the rating information database or rates record in respect of the rating unit concerned is corrected in accordance with [section 29](#DLM132264), [section 39](#DLM132281), or [section 40](#DLM132282); and
+- (a) an error in the rating information database or rates record in respect of the rating unit or separate rating area concerned is corrected in accordance with [section 29](#DLM132264), [section 39](#DLM132281), or [section 40](#DLM132282); and
 - (b) the correction gives rise to a difference between the amount of rates that was originally assessed and the amount that would have been payable if the information entered in the rating information database or on the rates assessment had been correct.
 
 (2) If the amended rates assessment under subsection (1) is for an amount of rates that is less than the amount originally assessed, the local authority must refund to the person who paid the rates any rates paid in excess of the amount payable on the amended assessment.
@@ -1100,16 +1205,22 @@ A local authority may correct an error in the rating information database or rat
 
 1988 No 97 s 118
 
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(a): amended, on 1 July 2021, by [section 22](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS304147) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="DLM132284"></a>
 
 #### 41A Amended assessment to give effect to objection to valuation under Rating Valuations Act 1998
 
-(1) A local authority must issue an amended rates assessment for a rating unit if—
+(1) A local authority must issue an amended rates assessment for a rating unit or separate rating area if—
 
-- (a) it has issued a rates assessment in respect of the rating unit for a financial year; and
+- (a) it has issued a rates assessment in respect of the rating unit or separate rating area for a financial year; and
 - (b) after issuing the assessment, it has—
-  - (i) altered the information in relation to the rating unit in its district valuation roll under [section 39](../1998/69-rating-valuations-act-1998.md#DLM427687) of the Rating Valuations Act 1998 for that year; and
-  - (ii) consequentially altered the information in relation to the rating unit in its rating information database for that year; and
+  - (i) altered information in its district valuation roll under [section 39](../1998/69-rating-valuations-act-1998.md#DLM427687) of the Rating Valuations Act 1998 for that year; and
+  - (ii) consequentially altered the information in relation to the rating unit or separate rating area in its rating information database for that year; and
 - (c) the alteration in the database gives rise to a difference between the amount of rates that was originally assessed and the amount that would have been payable for that year if the information entered in the database had been the information referred to in paragraph (b)(ii).
 
 (2) An amended assessment must be issued—
@@ -1128,6 +1239,10 @@ A local authority may correct an error in the rating information database or rat
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 28 June 2006, by [section 8](../2006/28-local-government-rating-amendment-act-2006.md#DLM374311) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 41A(1): amended, on 1 July 2021, by [section 23(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293784) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 41A(1)(a): amended, on 1 July 2021, by [section 23(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293784) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 41A(1)(b)(i): amended, on 1 July 2021, by [section 23(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293784) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 41A(1)(b)(ii): amended, on 1 July 2021, by [section 23(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293784) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
@@ -1192,9 +1307,9 @@ where—
 
 #### 44 Notice of rates assessment
 
-(1) A local authority must deliver a rates assessment to a ratepayer to give notice of the ratepayer’s liability for rates on a rating unit.
+(1) A local authority must deliver a rates assessment to a ratepayer to give notice of the ratepayer’s liability for rates on a rating unit or separate rating area.
 
-(2) A ratepayer is liable for rates on a rating unit when the local authority delivers the rates assessment for that unit to the ratepayer.
+(2) A ratepayer is liable for rates on a rating unit or separate rating area when the local authority delivers the rates assessment for that unit or separate rating area to the ratepayer.
 
 (3) *See* [section 201](../2020/42-urban-development-act-2020.md#LMS291327) of the Urban Development Act 2020 if the rating unit is also subject to targeted rates under that Act.
 
@@ -1202,6 +1317,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1): amended, on 1 July 2021, by [section 25(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293785) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 44(2): amended, on 1 July 2021, by [section 25(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS293785) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 44(3): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -1249,6 +1366,11 @@ where—
 - (a) the information required under subsection (1) must be given for each part of the assessment as if each part were a separate assessment; and
 - (b) each part must state that it is part of the rates assessment for the rating unit and identify the number of other parts that are included in the assessment.
 
+(4A) If subsection (3) applies because 1 or more separate rating areas have been divided from a rating unit,—
+
+- (a) the information required by subsection (1) must be provided for the residual rating area (if any) of the rating unit; and
+- (b) a separate rates assessment must be provided for each separate rating area in the rating unit in accordance with [section 98C](#LMS515809).
+
 (5) *See* [section 202](../2020/42-urban-development-act-2020.md#LMS291328) of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
 
 1988 No 97 s 122(1)
@@ -1257,6 +1379,7 @@ where—
 
 - Section 45(1)(g): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): inserted, on 28 June 2006, by [section 9](../2006/28-local-government-rating-amendment-act-2006.md#DLM374313) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 45(4A): inserted, on 1 July 2021, by [section 26](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294780) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 45(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -1265,22 +1388,22 @@ where—
 
 #### 46 Rates invoice
 
-(1) If a rates payment is due for a particular period, the local authority must deliver to the ratepayer a rates invoice for the rating unit for that period.
+(1) If a rates payment is due for a particular period, the local authority must deliver to the ratepayer a rates invoice for the rating unit or separate rating area for that period.
 
 (2) A rates invoice must clearly identify all of the following:
 
 - (a) the name and address of the local authority:
 - (b) the name and address of the ratepayer:
-- (c) the legal description and location of the rating unit:
-- (d) the total amount of rates payable for the financial year for the rating unit:
+- (c) the legal description and location of the rating unit or separate rating area:
+- (d) the total amount of rates payable for the financial year for the rating unit or separate rating area:
 - (e) the amount of rates that have been paid to date for the financial year:
 - (f) the amount payable on the current rates invoice:
 - (g) the date on which the payment is due on the current rates invoice:
 - (h) where the rates may be paid:
 - (i) if the local authority has a penalty regime,—
   - (i) a warning that, if the rates are not paid on time, a penalty may be added; and
-  - (ii) if a penalty has been added in the current financial year, the amount of the penalty on any unpaid rates for the rating unit:
-- (j) the amount of any unpaid rates owing from a previous financial year for the rating unit.
+  - (ii) if a penalty has been added in the current financial year, the amount of the penalty on any unpaid rates for the rating unit or separate rating area:
+- (j) the amount of any unpaid rates owing from a previous financial year for the rating unit or separate rating area.
 
 (3) A rates invoice may include any other information that the local authority thinks fit.
 
@@ -1292,11 +1415,17 @@ where—
 - (b) specify the rate covered by the invoice; and
 - (c) if the invoice covers a rate set under [section 43(1)(c)](#DLM132291), the invoice must specify the basis of that assessment and the period for which the assessment applies.
 
-(6) *See* [section 203](../2020/42-urban-development-act-2020.md#LMS291329) of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
+(6) *See* [section 203](../2020/42-urban-development-act-2020.md#LMS291329) of the Urban Development Act 2020 if a rating unit or separate rating area is also subject to targeted rates under that Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 46(1): amended, on 1 July 2021, by [section 27](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 46(2)(c): amended, on 1 July 2021, by [section 27](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 46(2)(d): amended, on 1 July 2021, by [section 27](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 46(2)(i)(ii): amended, on 1 July 2021, by [section 27](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 46(2)(j): amended, on 1 July 2021, by [section 27](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 46(6): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 46(6): amended, on 1 July 2021, by [section 27](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
@@ -1304,7 +1433,7 @@ where—
 
 #### 47 Issue of amended rates invoice
 
-(1) If a rates invoice is incorrect as to the amount of rates payable by a ratepayer in respect of a rating unit, an amended invoice must be delivered to the ratepayer in accordance with [section 46](#DLM132297) setting out the correct liability of the ratepayer as to the amount of rates due for the rating unit.
+(1) If a rates invoice is incorrect as to the amount of rates payable by a ratepayer in respect of a rating unit or separate rating area, an amended invoice must be delivered to the ratepayer in accordance with [section 46](#DLM132297) setting out the correct liability of the ratepayer as to the amount of rates due for the rating unit or separate rating area.
 
 (2) The ratepayer’s liability to pay is not affected by the fact that correction of the rates invoice is required.
 
@@ -1313,25 +1442,44 @@ where—
 - (a) there is no limit as to the time by which delivery must be made:
 - (b) penalties must not be charged on the difference between the amount stated on the incorrect rates invoice and the amount stated on the amended invoice before a date 14 days after delivery of the amended invoice.
 
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 1 July 2021, by [section 28](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291728) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="DLM132299"></a>
 
 #### 48 Delivery of rates assessment and rates invoice
 
-(1) The rates assessment for a rating unit must be delivered to the ratepayer of the unit in accordance with [section 136](#DLM133198) before the rates invoice for any particular rates is delivered.
+(1) The rates assessment for a rating unit or separate rating area must be delivered to the ratepayer of the unit or separate rating area in accordance with [section 136](#DLM133198) before the rates invoice for any particular rates is delivered.
 
 (2) However, a local authority may deliver the rates invoice with the rates assessment, and is not required to deliver a separate rates invoice, if the rates assessment includes all the information required by [section 46](#DLM132297).
 
-(3) A rates invoice must be delivered to the ratepayer of the rating unit at least 14 days before the date on which a rates payment is due.
+(3) A rates invoice must be delivered to the ratepayer of a rating unit or separate rating area at least 14 days before the date on which a rates payment is due.
 
 1988 No 97 s 122(4)–(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 1 July 2021, by [section 29(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294789) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 48(3): amended, on 1 July 2021, by [section 29(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294789) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM132700"></a>
 
 #### 49 Late delivery of rates invoice
 
-If the rates invoice is not delivered at least 14 days before the due date, the rates payment is not due until 14 days after the rates invoice has been delivered to the ratepayer of the rating unit.
+If the rates invoice is not delivered at least 14 days before the due date, the rates payment is not due until 14 days after the rates invoice has been delivered to the ratepayer of the rating unit or separate rating area.
 
 1988 No 97 s 153(a)
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 1 July 2021, by [section 30](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291729) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM132701"></a>
 
@@ -1348,13 +1496,21 @@ If the rates invoice is not delivered at least 14 days before the due date, the 
 
 #### 51 Combined rates assessment and rates invoice
 
-(1) If a ratepayer is liable for the payment of rates on 2 or more rating units within the same district or region, the local authority may deliver a combined rates assessment and a combined rates invoice for those rating units.
+(1) If a ratepayer is liable for the payment of rates on 2 or more rating units or separate rating areas within the same district or region, the local authority may deliver a combined rates assessment and a combined rates invoice for those rating units or separate rating areas.
 
-(2) The combined rates assessment must clearly set out all the information required by [section 45](#DLM132294) as it relates to each rating unit.
+(2) The combined rates assessment must clearly set out all the information required by [section 45](#DLM132294) as it relates to each rating unit or separate rating area.
 
-(3) The combined rates invoice must clearly distinguish the rates for each rating unit, and set out all the information required by [section 46](#DLM132297) as it relates to each unit.
+(3) The combined rates invoice must clearly distinguish the rates for each rating unit or separate rating area, and set out all the information required by [section 46](#DLM132297) as it relates to each unit or separate rating area.
 
 1988 No 97 s 125
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 July 2021, by [section 31(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS299223) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(2): amended, on 1 July 2021, by [section 31(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS299223) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(3): amended, on 1 July 2021, by [section 31(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS299223) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Collection of rates
 
@@ -1395,21 +1551,29 @@ If the rates invoice is not delivered at least 14 days before the due date, the 
 
 #### 54 Power not to collect small amounts
 
-(1) Despite the other provisions of this Act, if the rates payable on a rating unit in a financial year are, in the opinion of a local authority, uneconomic to collect, it may decide not to collect them.
+(1) Despite the other provisions of this Act, if the rates payable on a rating unit or separate rating area in a financial year are, in the opinion of a local authority, uneconomic to collect, it may decide not to collect them.
 
 (2) If a local authority decides, under subsection (1), not to collect the rates,—
 
-- (a) the ratepayer of the rating unit is not liable to pay the rates; and
+- (a) the ratepayer of the rating unit or separate rating area is not liable to pay the rates; and
 - (b) no penalties may be added to the unpaid rates.
 
 (3) If subsection (1) applies, the local authority—
 
 - (a) must notify the ratepayer that the local authority has decided not to collect the rates; and
-- (b) may, if a rates assessment for that rating unit has not been delivered,—
+- (b) may, if a rates assessment for the rating unit or separate rating area has not been delivered,—
   - (i) include the notice under paragraph (a) with the rates assessment; or
   - (ii) omit to deliver the rates assessment.
 
 1988 No 97 s 109(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 1 July 2021, by [section 32(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294793) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 54(2)(a): amended, on 1 July 2021, by [section 32(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294793) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 54(3)(b): amended, on 1 July 2021, by [section 32(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294793) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Provision for early payment of rates
 
@@ -1597,7 +1761,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 
 (1) A local authority may commence proceedings in a court of competent jurisdiction to recover as a debt rates unpaid for 4 months after the due date for payment.
 
-(2) In any proceedings under subsection (1), the local authority may recover any other unpaid rates in respect of the same rating unit if the rates became due not earlier than 1 month before the proceedings were commenced.
+(2) In any proceedings under subsection (1), the local authority may recover any other unpaid rates in respect of the same rating unit or separate rating area if the rates became due not earlier than 1 month before the proceedings were commenced.
 
 (3) A court constituted under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) has jurisdiction to hear and determine proceedings under this Act for the recovery of rates, whatever the amount of the debt involved.
 
@@ -1605,6 +1769,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 
 <details><summary>Amendment history</summary>
 
+- Section 63(2): amended, on 1 July 2021, by [section 34](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294807) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 63(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -2370,6 +2535,8 @@ Except where this Part otherwise provides, Māori freehold land is liable for ra
 - (a) for Māori freehold land owned by more than 2 persons who are not trustees, the words “the owners”:
 - (b) for Māori freehold land vested in trustees, the names and designations of the trustees.
 
+(4A) If a separate rating area is divided from a rating unit under [section 98A](#LMS515807), the person actually using the separate rating area must be entered as the ratepayer in the rating information database for the separate rating area.
+
 (5) For the purposes of this Part,—
 
 **lease** includes a tenancy at will, and any other tenancy that confers a leasehold interest upon the tenant, whether at law or in equity
@@ -2378,7 +2545,14 @@ Except where this Part otherwise provides, Māori freehold land is liable for ra
 
 (6) Subsection (1) is subject to [section 11](#DLM132213).
 
-(7) Subsections (2), (3), and (4) override [section 11](#DLM132213).
+(7) Subsections (2), (3), (4), and (4A) override [section 11](#DLM132213).
+
+<details><summary>Amendment history</summary>
+
+- Section 92(4A): inserted, on 1 July 2021, by [section 42(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290568) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 92(7): amended, on 1 July 2021, by [section 42(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290568) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Land vested in trustees
 
@@ -2386,12 +2560,20 @@ Except where this Part otherwise provides, Māori freehold land is liable for ra
 
 #### 93 Limitation on trustee liability
 
-If trustees are liable to pay the rates on rateable Māori freehold land,—
+(1) If trustees are liable to pay the rates on rateable Māori freehold land,—
 
 - (a) the rates must be paid out of income derived from the land and received by the trustees for the beneficial owners of the land; and
 - (b) the trustees are liable for rates only to the extent of the money derived from the land and received by the trustees on behalf of the beneficial owner or owners.
 
+(2) Trustees seeking to rely on [section 93(1)(b)](#DLM132777) must, on request by a local authority, provide copies of any annual financial statements provided to the beneficial owners by the trustees.
+
 1988 No 97 s 184
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2): inserted, on 1 July 2021, by [section 43](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290569) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Māori freehold land in multiple ownership
 
@@ -2421,22 +2603,24 @@ If trustees are liable to pay the rates on rateable Māori freehold land,—
 
 1988 No 97 s 183(1)–(7)
 
-### Person actually using Māori freehold land in multiple ownership
+### Person actually using Māori freehold land in multiple ownership or separate rating areas
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2021, by [section 44](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS294838) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM132782"></a>
 
 #### 96 Person actually using land liable for rates
 
-(1) A person actually using Māori freehold land in multiple ownership that is not vested in a trustee is liable for the rates on that land.
+(1) A person actually using land is liable for the rates on that land if the land is Māori freehold land—
 
-(2) For the purposes of this Part, **person actually using land** means a person who, alone or with others,—
+- (a) in a rating unit in multiple ownership that is not vested in a trustee; or
+- (b) in a separate rating area.
 
-- (a) leases the land; or
-- (b) does 1 or more of the following things on the land for profit or other benefit:
-  - (i) resides on the land:
-  - (ii) depastures or maintains livestock on the land:
-  - (iii) stores anything on the land:
-  - (iv) uses the land in any other way.
+(2) *\[Repealed\]*
 
 (3) If there is a person actually using the land, subsection (1) applies whether or not—
 
@@ -2447,30 +2631,187 @@ If trustees are liable to pay the rates on rateable Māori freehold land,—
 
 1988 No 97 s 185(1), (4)
 
+<details><summary>Amendment history</summary>
+
+- Section 96(1): replaced, on 1 July 2021, by [section 45(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290570) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 96(2): repealed, on 1 July 2021, by [section 45(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290570) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="DLM132784"></a>
 
 #### 97 Rates assessment delivered to person actually using land
 
 (1) If [section 96](#DLM132782) applies, the rates assessment and rates invoice must be delivered to the person actually using the rateable Māori freehold land.
 
-(2) A person to whom [section 96](#DLM132782) applies and who is actually using part of the rateable Māori freehold land during a financial year must be treated as having used the whole of that land for the whole of that financial year unless that person establishes otherwise.
+(2) A person who is actually using land described in [section 96(1)(a)](#DLM132782) (other than land in a separate rating area) and who is using only part of the rateable Māori freehold land during a financial year must be treated as having used the whole of that land for the whole of that financial year unless that person establishes otherwise.
 
 (3) This section overrides [sections 44](#DLM132293) and [46](#DLM132297).
 
 1988 No 97 s 185(1)–(4)
 
+<details><summary>Amendment history</summary>
+
+- Section 97(2): amended, on 1 July 2021, by [section 46](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291704) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="DLM132785"></a>
 
-#### 98 Recovery of unpaid rates from person actually using land
+#### 98 Ratepayer of underlying rating unit not liable for rates on separate rating area
 
-In proceedings under [section 63](#DLM132722) for the recovery of unpaid rates against a person to whom [section 96](#DLM132782) applies, the court may give judgment for a proportion of the unpaid rates if the court—
+(1) The ratepayer for a rating unit is not liable for any rates due on any separate rating area in the rating unit.
 
-- (a) considers that in the circumstances it is reasonable to do so; and
-- (b) is satisfied that—
-  - (i) the person did not actually use the whole of the rating unit for which the rates are claimed for the relevant financial year; and
-  - (ii) the amount of the rates payable is disproportionately large compared to a reasonable rental or payment for the use.
+(2) [Sections 99 to 113](#DLM132787) (which relate to charging orders on Māori freehold land) do not apply in respect of any rates due on the separate rating area.
 
-1988 No 97 s 185(5)
+<details><summary>Amendment history</summary>
+
+- Section 98: replaced, on 1 July 2021, by [section 47](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS296403) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+### Separate rating areas on Māori freehold land
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515807"></a>
+
+#### 98A How rating unit on Māori freehold land divided into separate rating areas
+
+(1) A local authority may divide a separate rating area from a rating unit on Māori freehold land on the request of a person in accordance with this section.
+
+(2) A local authority must determine a part of a rating unit to be a separate rating area if the identified part of the rating unit—
+
+- (a) comprises a dwelling; and
+- (b) is used separately from the other land in the rating unit.
+
+(3) If the rating unit is managed by a trustee, the request for a separate rating area—
+
+- (a) must be made by the trustee with the consent of the person actually using the identified part of the rating unit; and
+- (b) must include the full name and postal address of the person actually using the identified part of the rating unit and evidence that they consent to the request.
+
+(4) If the rating unit is not managed by a trustee, the request for a separate rating area may be made by the person actually using the identified part of the rating unit.
+
+(5) On receiving a request under subsection (4), a local authority must notify the ratepayer or ratepayers for the rating unit of the request.
+
+(6) Requests for separate rating areas may be made at any time during the financial year.
+
+(7) The division of a separate rating area from a rating unit under this section does not create any right of occupancy or interest in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515808"></a>
+
+#### 98B Apportionment of rates for separate rating areas
+
+The local authority must apportion the rates assessed for the underlying rating unit between each separate rating area and any residual rating area in the unit as follows:
+
+- (a) the apportionment of any rate must be assessed in accordance with the same values and factors that were used to assess the total rates for the underlying rating unit under [section 43](#DLM132291); and
+- (b) any general rate must be apportioned between separate rating areas and any residual rating area by apportioning the rateable valuation of the underlying rating unit between each separate rating area and any residual rating area, but always using the same category of rateable land under [section 14](#DLM132221) that applies to the underlying rating unit; and
+- (c) any uniform annual general charge set under [section 15(1)(a)](#DLM132223) for the underlying rating unit must be apportioned equally between each separate rating area and any residual rating area in the underlying rating unit; and
+- (d) any uniform annual general charge set under [section 15(1)(b)](#DLM132223) for the underlying rating unit must be apportioned equally between each separate rating area and any residual rating area in the underlying rating unit that is a separately used or inhabited part of the rating unit according to the local authority’s definition (*see* [clauses 15](84-local-government-act-2002.md#DLM3419224) and [20](84-local-government-act-2002.md#DLM3419230) of Schedule 10 of the Local Government Act 2002); and
+- (e) any targeted rate must be apportioned between each separate rating area and any residual rating area in the underlying rating unit by apportioning the factors under [section 18](#DLM132229) that apply to the underlying rating unit between each separate rating area and any residual rating area, but always using the same category of rateable land under [section 17](#DLM132227) that applies to the underlying rating unit; and
+- (f) to avoid doubt, the sum of the apportionments of all rates for the separate rating areas and any residual rating area must equal the sum of all rates that would apply to the underlying rating unit without apportionment.
+
+<details><summary>Amendment history</summary>
+
+- Section 98B: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515809"></a>
+
+#### 98C Contents of rates assessment for separate rating area
+
+(1) A rates assessment for a separate rating area must clearly identify all of the following:
+
+- (a) the name and address of the local authority:
+- (b) the name and address of the ratepayer:
+- (c) the number on the district valuation roll of the underlying rating unit:
+- (d) the legal description of the underlying rating unit:
+- (e) the location of the separate rating area:
+- (f) the rateable value of the separate rating area:
+- (g) the amount and description of each rate:
+- (h) the activities or groups of activities of the local authority that will be funded from each rate:
+- (i) the relevant matters in [Schedule 2](#DLM133536) that are required to determine—
+  - (i) the category (if any) to which the separate rating area belongs for the purposes of setting general rates differentially under [section 13(2)(b)](#DLM132218):
+  - (ii) the category (if any) to which the separate rating area belongs for the purposes of setting a targeted rate under [section 16(3)(b) or (4)(b)](#DLM132224):
+- (j) the information on the factors used to calculate the amount of the liability of the separate rating area in respect of each targeted rate:
+- (k) the total amount of rates payable on the separate rating area for the financial year:
+- (l) the information set out in [section 45(1)(l) to (p)](#DLM132294).
+
+(2) If the ratepayer has elected to make a lump sum contribution to a local authority’s capital project, the rates assessment must also identify the target rates for the financial year for which, as a result of the election, no liability attaches to the separate rating area.
+
+<details><summary>Amendment history</summary>
+
+- Section 98C: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515810"></a>
+
+#### 98D When separate rating area divided from rating area
+
+(1) A determination by a local authority that a part of a rating unit is a separate rating area applies on and from the commencement of—
+
+- (a) the financial year following the financial year in which the request for the determination is made; or
+- (b) if the requestor and the local authority agree, the financial year in which the request is made.
+
+(2) Subsection (3) applies if, before a rating unit is divided or ceases to be divided into separate rating areas for a financial year, a local authority has sent a notice, a ratepayer has made a payment, or either has done anything else that affects who is liable for rates (or apportionments of rates) under this Act for that financial year.
+
+(3) The local authority may do anything required to adjust who is liable for rates (or apportionments of rates), and anything required to adjust any related matters, under this Act for that financial year to reflect the division or removal of the division.
+
+<details><summary>Amendment history</summary>
+
+- Section 98D: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515811"></a>
+
+#### 98E How separate rating area ceases to be a separate rating area
+
+(1) A local authority may determine that a separate rating area divided from a rating unit is no longer a separate rating area—
+
+- (a) on the request of the trustee of the rating unit; or
+- (b) if the rating unit is not managed by a trustee, on the request of the person actually using the separate rating area; or
+- (c) on its own initiative if—
+  - (i) the dwelling on the separate rating area has been removed or demolished, or is no longer habitable; or
+  - (ii) there is no person actually using the separate rating area.
+
+(2) A determination by a local authority that a separate rating area is no longer a separate rating area applies on and from the commencement of—
+
+- (a) the financial year following the financial year in which an application is made by the trustee of the underlying rating unit:
+- (b) if the trustee and the local authority agree, the financial year in which the request is made:
+- (c) if the local authority makes the determination on its own initiative, the financial year following the financial year in which the determination is made.
+
+(3) The local authority must write off any rates outstanding in respect of a separate rating area when the local authority ceases to apportion the rates between separate rating areas under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 98E: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515812"></a>
+
+#### 98F Election to make lump sum contributions must be made on behalf of underlying rating unit
+
+If [Part 4A](#DLM133114) applies to a rating unit that has been divided into separate rating areas, the eligible ratepayer is the ratepayer for the underlying rating unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 98F: inserted, on 1 July 2021, by [section 48](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290585) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Charging orders
 
@@ -3807,6 +4148,18 @@ Land forming part of—
 - (c) a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
 - (d) a wildlife management reserve, wildlife refuge, or wildlife sanctuary under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
+<a id="LMS515913"></a>
+
+#### 1A
+
+Land that is subject to a Ngā Whenua Rāhui kawenata under [section 77A](../1977/66-reserves-act-1977.md#DLM444916) of the Reserves Act 1977 or [section 27A](../1987/65-conservation-act-1987.md#DLM106607) of the Conservation Act 1987.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 1A: inserted, on 1 July 2021, by [section 52(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="DLM1733706"></a>
 
 #### 2
@@ -3912,10 +4265,16 @@ Land used solely or principally—
 
 #### 10
 
-Land that does not exceed 2 hectares and that is used as—
+Land that is used as—
 
 - (a) a cemetery, crematorium, or burial ground, within the meaning of [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964 (except a burial ground or crematorium that is owned and conducted for private pecuniary profit):
 - (b) a Māori burial ground.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 10: amended, on 1 July 2021, by [section 52(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM1733716"></a>
 
@@ -3927,22 +4286,76 @@ Māori customary land.
 
 #### 12
 
-Land that is set apart under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993 or any corresponding former provision of that Act and—
+Land that is used for the purposes of a marae, excluding any land used—
 
-- (a) that is used for the purposes of a marae or meeting place and that does not exceed 2 hectares; or
-- (b) that is a Māori reservation under [section 340](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292890) of that Act.
+- (a) primarily for commercial or agricultural activity; or
+- (b) as residential accommodation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 12: replaced, on 1 July 2021, by [section 52(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM1733718"></a>
 
 #### 13
 
-Māori freehold land that does not exceed 2 hectares and on which a Māori meeting house is erected.
+Land that is set apart under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993 or any corresponding former provision of that Act and used for the purposes of a meeting place, excluding any land used—
+
+- (a) primarily for commercial or agricultural activity; or
+- (b) as residential accommodation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 13: replaced, on 1 July 2021, by [section 52(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515931"></a>
+
+#### 13A
+
+Māori freehold land on which a meeting house is erected, excluding any land used—
+
+- (a) primarily for commercial or agricultural activity; or
+- (b) as residential accommodation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 13A: inserted, on 1 July 2021, by [section 52(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS515934"></a>
+
+#### 13B
+
+Land that is a Māori reservation held for the common use and benefit of the people of New Zealand under [section 340](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292890) of Te Ture Whenua Maori Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 13B: inserted, on 1 July 2021, by [section 52(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM1733719"></a>
 
 #### 14
 
 Māori freehold land that is, for the time being, non-rateable by virtue of an Order in Council made under [section 116](#DLM133111) of this Act, to the extent specified in the order.
+
+<a id="LMS515935"></a>
+
+#### 14A
+
+An unused rating unit of Māori freehold land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 14A: inserted, on 1 July 2021, by [section 52(4)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="DLM1733720"></a>
 
@@ -4052,6 +4465,8 @@ Structures that are—
 
   **airport authority** has the same meaning as in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966
 
+  **meeting place** means any church, meeting house, hall, dining hall, kitchen, or other building (other than a dwelling) used as a meeting place and includes any land attached or appurtenant to and commonly used in connection with any such building
+
   **persons in need** means persons in New Zealand who need care, support, or assistance because they are orphaned, aged, infirm, disabled, sick, or needy
 
   **railway line** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
@@ -4069,6 +4484,14 @@ Structures that are—
 - (4) For the purposes of [clause 6](#DLM1733711), land must be treated as being used for the purposes of a school, institution, or centre described in that clause if—
   - (a) it is used solely or predominantly as residential accommodation for any principal, teacher, or caretaker; and
   - (b) it is let at a discounted or subsidised rent.
+- (4A) For the purposes of [clause 14A](#LMS515935),—
+  - (a) a rating unit is **unused** if—
+    - (i) there is no person actually using any part of the rating unit; or
+    - (ii) the entire rating unit is used in a similar manner to a reserve or conservation area and no part of the rating unit is—
+      - (A) leased by any person; or
+      - (B) used as residential accommodation; or
+      - (C) used for any activity (whether commercial or agricultural) other than for personal visits to the land or personal collections of kai or cultural or medicinal material from the land; and
+  - (b) a rating unit must not be treated as being used solely because a person is a participant under the [Climate Change Response Act 2002](40-climate-change-response-act-2002.md#DLM158583) in respect of an activity relating to the rating unit.
 - (5) For the purposes of [clauses 18 to 20](#DLM1733723), **land** does not include land that is used—
   - (a) for administrative purposes; or
   - (b) for the purposes of parking, the storage of freight or machinery, maintenance, cleaning, freight consolidation, passenger waiting areas, and the buying and selling of tickets.
@@ -4078,7 +4501,9 @@ Structures that are—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 note 1 **meeting place**: inserted, on 1 July 2021, by [section 52(5)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Schedule 1 Part 1 note 1 **railway line**: substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Schedule 1 Part 1 note 4A: inserted, on 1 July 2021, by [section 52(6)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
