@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 25 September 2008
 
@@ -1104,12 +1104,6 @@ A territorial authority that provides a service that collects waste, or any pers
 
 #### 58A Temporary bylaw review process as result of outbreak of COVID-19
 
-(1) Subsection (2) applies instead of [section 58(3)](#DLM1154635) during the period starting on the date on which this section comes into force and ending on 30 June 2021.
-
-(2) For the purposes of [section 58(1) and (2)](#DLM1154635), [sections 160](../2002/84-local-government-act-2002.md#DLM173414) and [160B](../2002/84-local-government-act-2002.md#LMS350266) of the Local Government Act 2002 apply, with all necessary modifications.
-
-(3) This section is repealed on 1 July 2021.
-
 2021-07-01
 
 [Waste Minimisation Act 2008](#DLM999800)
@@ -1118,9 +1112,11 @@ Section 58A is repealed on 1 July 2021.
 
 <details><summary>Amendment history</summary>
 
-- Section 58A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 58A: repealed, on 1 July 2021, by section 58A(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1154636"></a>
 
@@ -1897,8 +1893,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -1908,5 +1902,7 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 Search and Surveillance Act 2012 (2012 No 24): [sections 306](../2012/24-search-and-surveillance-act-2012.md#DLM4356909), [307](../2012/24-search-and-surveillance-act-2012.md#DLM4356910)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Waste Minimisation Act 2008 (2008 No 89): [section 58A(3)](#LMS351276)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349)
