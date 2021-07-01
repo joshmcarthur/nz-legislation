@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # Social Security (Support for Children in Hardship—Transitional Subsidy) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/52/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/52/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 July 2021
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Support for Children in Hardship—Transitional Subsidy) Regulations 2016: revoked, on the close of 30 June 2021, by [regulation 4](#DLM6754301).
+
+</details>
 
 These regulations are made under [clause 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the advice and with the consent of the Executive Council.
 
@@ -360,3 +366,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+Social Security (Support for Children in Hardship—Transitional Subsidy) Regulations 2016 (LI 2016/52): [regulation 4](#DLM6754301)
