@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 1 November 2007
 
@@ -2194,8 +2194,8 @@ amount, association, income, income year, member
 
 <details><summary>Amendment history</summary>
 
-- Section CB 33(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 33(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 33(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 33(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -63811,6 +63811,158 @@ financial arrangement, income year, loan, return of income
 
 </details>
 
+### Purchase price allocation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2021, by [section 83(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) (and see [section 83(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS519816"></a>
+
+#### GC 20 Effect of purchase price allocation agreement
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) for consideration, a person (**person A**) disposes (the **disposal**), to another person (**person B**), items of property (the **purchased property**) that, for person A or for person B, fall into 2 or more of the following classes (the **classes of purchased property**)—
+  - (i) trading stock, other than timber or a right to take timber:
+  - (ii) timber or a right to take timber:
+  - (iii) depreciable property, other than buildings:
+  - (iv) buildings that are depreciable property:
+  - (v) financial arrangements:
+  - (vi) purchased property for which the disposal does not give rise to assessable income for person A or deductions for person B; and
+- (b) person A and person B have agreed, and recorded in a document, amounts of the total consideration allocated to any of the classes of purchased property before the earlier of—
+  - (i) the day person A files a return of income in relation to their tax position for the purchased property:
+  - (ii) the day person B files a return of income in relation to their tax position for the purchased property.
+
+**Agreed amount enforced, at market**
+
+(2) A class of purchased property—
+
+- (a) is treated as disposed of and acquired for the relevant allocated amount; or
+- (b) may be treated by the Commissioner as disposed of and acquired for an amount that reflects the relative market value of the class of purchased property, proportional to the other classes of purchased property, if the Commissioner considers the allocated amount does not reflect that value.
+
+**Exception: low value depreciable property**
+
+(3) Subsection (2)(b) does not apply to an item of purchased property that is an item of depreciable property, if—
+
+- (a) the original cost of the item for person A is less than $10,000; and
+- (b) the total allocated amount for the item and for any identical property is less than $1 million; and
+- (c) the allocated amount for the item is—
+  - (i) no greater than its original cost for person A; and
+  - (ii) no less than its tax book value as described in [section GC 21(13)(c)](#LMS519623).
+
+adjusted tax value, Commissioner, deduction, depreciable property, depreciation loss, dispose, financial arrangement, income, return of income, revenue account property, tax position, trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section GC 20: inserted, on 1 July 2021, by [section 83(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) (and see [section 83(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS519623"></a>
+
+#### GC 21 Purchase price allocation required: no agreement
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) for consideration, a person (**person A**) disposes (the **disposal**), to another person (**person B**), items of property (the **purchased property**) that, for person A or for person B, fall into 2 or more of the following classes (the **classes of purchased property**) and the relevant person uses different income tax treatments for 2 or more of the classes of purchased property:
+  - (i) trading stock, other than timber or a right to take timber:
+  - (ii) timber or a right to take timber:
+  - (iii) depreciable property, other than buildings:
+  - (iv) buildings that are depreciable property:
+  - (v) financial arrangements:
+  - (vi) purchased property for which the disposal does not give rise to assessable income for person A or deductions for person B; and
+- (b) person A and person B have not agreed, and have not recorded in a document, amounts of the total consideration allocated to any of the classes of purchased property before the earlier of—
+  - (i) the day person A files a return of income in relation to their tax position for the purchased property:
+  - (ii) the day person B files a return of income in relation to their tax position for the purchased property.
+
+**When this section does not apply**
+
+(2) This section does not apply if—
+
+- (a) the total consideration for the purchased property in the disposal is less than $1 million; or
+- (b) the only purchased property in the disposal is residential land together with its chattels, and the total consideration for them is less than $7.5 million.
+
+**Allocated amount: person A**
+
+(3) If subsection (1)(a) applies for person A, person A may notify both the Commissioner and person B of the amounts (the **allocated amounts**) allocated by person A to the classes of purchased property within 3 months of the change in ownership of the purchased property. An allocated amount must reflect the greater of—
+
+- (a) the relative market value of the relevant class of purchased property proportional to the other classes of purchased property; and
+- (b) person A’s tax book value for the relevant class of property described in subsection (1)(a)(i) to (v).
+
+**Allocated amount: person A: excess allocation**
+
+(4) If the total amounts that would be allocated by subsection (3) exceed the consideration payable for all of the classes of purchased property, then the excess is applied—
+
+- (a) first, to reduce any amount allocated to the class of property described in subsection (1)(a)(vi):
+- (b) second, to reduce, pro rata, any amounts allocated to the classes of property described in subsection (1)(a)(i) to (v).
+
+**Allocated amount: person B**
+
+(5) If person A does not notify person B as provided for in subsection (3), person B may notify the Commissioner and person A of the amounts (the **allocated amounts**) allocated by person B to the classes of purchased property within 6 months of the change in ownership of the purchased property. An allocated amount must reflect the relative market value of the relevant class of purchased property proportional to the other classes of purchased property.
+
+**Non-compliance**
+
+(6) If person A and person B do not notify the relevant people in accordance with subsection (3) or (5), the Commissioner may allocate, to the relevant classes of purchased property (the **allocated amounts**),—
+
+- (a) the amounts allocated by person A to the classes of purchased property:
+- (b) the amounts allocated by person B to the classes of purchased property:
+- (c) amounts that reflect the relative market value of the relevant class of purchased property, proportional to the other classes of purchased property.
+
+**Allocated amounts enforced, at market**
+
+(7) A class of purchased property is treated as disposed of and acquired for the relevant allocated amount provided by subsections (3) to (6).
+
+**No deduction until allocation**
+
+(8) Person B’s deductions in relation to consideration for purchased property are not allocated to an income year, and are not included in person B’s annual total deductions for any tax year, except to the extent provided by this section.
+
+**Allocation when allocation notice timely**
+
+(9) Person B’s deductions in relation to consideration for purchased property are allocated to income years in accordance with [section BD 4](#DLM1512373) (Allocation of deductions to particular income years), if allocation notification occurs in the income year that the purchased property is disposed of (the **purchase year**) or if the deductions are not pre-allocation deductions.
+
+**Allocation when allocation notice not timely**
+
+(10) If subsections (1)(a) and (5) apply to person B and if allocation notification occurs in an income year after the purchase year, then pre-allocation deductions are allocated to the earliest year (the **allocation year**) for which person B’s return of income is not filed or due at the time of allocation notification. The allocation year may correspond to the purchase year, but the allocation year must not be earlier than the purchase year. *Example:* the purchase year for purchased property is 2025–26. 2027–28 is the income year that allocation notification occurs. At the time of allocation notification, person B’s return of income for 2026–27 is not filed or due. Consequently, pre-allocation deductions are allocated to the 2026–27 income year.
+
+**Exception: low value depreciable property**
+
+(11) Subsection (6)(c) does not apply to an item of purchased property that is an item of depreciable property, if—
+
+- (a) the original cost of the item for person A is less than $10,000; and
+- (b) the total allocated amount for the item and for any identical property is less than $1 million; and
+- (c) the allocated amount for the item is—
+  - (i) no greater than its original cost for person A; and
+  - (ii) no less than its tax book value.
+
+**Relationship with subject matter**
+
+(12) This section overrides a provision of this Act that expressly requires the use of the market value for purchased property, to the extent to which subsection (7) treats the relevant class of purchased property as disposed of and acquired for an amount that is provided by this section.
+
+**Definitions**
+
+(13) In this section and [section GC 20](#LMS519816),—
+
+- (a) **allocation notification** means the earliest of the following:
+  - (i) the time when person B’s notification of person B’s allocation is provided to the Commissioner in the form prescribed by the Commissioner:
+  - (ii) the time when the Commissioner’s notification of the Commissioner’s allocation under subsection (6) is provided to person B:
+- (b) **pre-allocation deduction** means person B’s deductions in relation to consideration for purchased property that, ignoring this section, would be allocated to an income year before the income year that allocation notification occurs:
+- (c) **tax book value**, for a class of property, means the total amount that person A uses or would use, for purchased property in the class of property, in calculating person A’s tax position for their income year in which the change in ownership of the purchased property occurs. The tax book value is adjusted, part-year, for a change in ownership that occurs part-year. *Example:* the tax book value of a financial arrangement is the consideration that would give an amount of income or expenditure under [section EW 31](#DLM1515304) (Base price adjustment formula) equal to the income or expenditure that person A would have for the purchased property in the year of disposal for the period before the change in ownership of the purchased property (the **part-year period**) using the relevant spreading method for the purchased property for the part-year period, pro rata.
+
+adjusted tax value, Commissioner, deduction, diminished value, depreciable property, depreciation loss, dispose, financial arrangement, income, residential land, return of income, revenue account property, tax position, trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section GC 21: inserted, on 1 July 2021, by [section 83(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) (and see [section 83(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM1517122"></a>
 
 ### Subpart GZ Terminating provisions
@@ -84294,7 +84446,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $30,576:
+- (a) **prescribed amount** is $31,096:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -84318,7 +84470,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2021, by [section 10(1)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452953) (and see [section 10(2)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452953) for application) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section ME 1(3)(a): amended, on 1 July 2021, by [section 4](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496033) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -108158,6 +108310,7 @@ In this Act, unless the context requires otherwise,—
 - (h) for a partner,—
   - (i) includes surrendering or extinguishing some or all of their partner’s interests:
   - (ii) does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless [section HG 4](#DLM1185062) (Disposal upon final dissolution) applies
+- (i) in [sections GC 20](#LMS519816) and [GC 21](#LMS519623) (which relate to purchase price allocation) includes all events in paragraphs (a) to (h) of this definition and the grant, amendment, or transfer of a property right or interest
 
 **disposition of property** in the trust rules, and in the definition of **superannuation contribution**, but not for a unit trust,—
 
@@ -112406,7 +112559,7 @@ In this Act, unless the context requires otherwise,—
 - (ab) in [sections CB 2](#DLM1512401), [FE 16](#DLM1516455), and [FO 10](#DLM1516801) (which apply to livestock), means property that is—
   - (i) trading stock under [section EB 2](#DLM1514284):
   - (ii) livestock:
-- (b) in [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock), [EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock), [FB 13](#DLM1516353) (Trading stock), and [GC 1 to GC 3](#DLM1517069) (which relate to the disposal of trading stock for inadequate consideration),—
+- (b) in [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock), [EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock), [FB 13](#DLM1516353) (Trading stock),  [GC 1 to GC 3](#DLM1517069) (which relate to the disposal of trading stock for inadequate consideration), and [GC 20](#LMS519816) and [GC 21](#LMS519623) (which relate to purchase price allocation),—
   - (i) includes anything produced or manufactured:
   - (ii) includes anything acquired for the purposes of manufacture or disposal:
   - (iii) includes livestock:
@@ -112955,6 +113108,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dispose** paragraph (f)(ib): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(11)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **dispose** paragraph (g): amended, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **dispose** paragraph (h): added, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **dispose** paragraph (i): inserted, on 1 July 2021, by [section 135(19)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **distant workplace**: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(9)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **distant workplace**: amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(21)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **distant workplace**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(19)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -113988,7 +114142,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **trading stock** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by [section 288(113)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (ab): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 288(114)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (ab): amended (with effect on 1 July 2009 and applying for income years beginning on or after 1 July 2009), on 30 March 2017, by [section 288(115)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **trading stock** paragraph (b): amended, on 1 July 2021, by [section 135(42)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(44)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(14)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
@@ -136766,7 +136920,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496541) (LI 2021/154)
 
-Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [sections 5](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496034), [6](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496041)
+Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 1](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496042)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [Part 2](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352697)
 
