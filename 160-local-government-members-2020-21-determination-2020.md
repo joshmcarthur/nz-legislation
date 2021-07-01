@@ -10,13 +10,19 @@ gazetted: "2020-07-16"
 
 # Local Government Members (2020/21) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/160/en/2021-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/160/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 April 2021
+**Version as at:** 1 July 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Members (2020/21) Determination 2020: expired, on the close of 30 June 2021, by [clause 3](#LMS372804).
+
+</details>
 
 Pursuant to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and to [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A(1) and (5)](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2866,3 +2872,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Government Members (2020/21) Amendment Determination (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) (LI 2020/292)
 
 [Local Government Members (2020/21) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) (LI 2020/237)
+
+Local Government Members (2020/21) Determination 2020 (LI 2020/160): [clause 3](#LMS372804)
