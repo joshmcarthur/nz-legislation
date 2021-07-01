@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2021
+**Version as at:** 1 July 2021
 
 Anand Satyanand, Governor-General
 
@@ -2582,11 +2582,36 @@ A person who is—
 
 #### 9
 
-A person who is applying for a visa under the Special Category for Victims of Domestic Violence immigration instructions.
+A person who is applying for a visa under the Special Category for Victims of Family Violence immigration instructions.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 9: inserted, on 1 July 2019, by [regulation 27(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210077) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 5 clause 9: amended, on 1 July 2021, by [regulation 9(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503654) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+
+</details>
+
+<a id="LMS517704"></a>
+
+#### 10
+
+A person who is applying for a visa under the Migrant Exploitation Protection Visa immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 10: inserted, on 1 July 2021, by [regulation 9(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503654) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+
+</details>
+
+<a id="LMS517705"></a>
+
+#### 11
+
+A person who is applying for a visa on the basis of being the spouse, the partner, or a dependent child of a person who holds or is applying for a visa under the Migrant Exploitation Protection Visa immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 11: inserted, on 1 July 2021, by [regulation 9(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503654) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
 </details>
 
@@ -2645,6 +2670,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155): [regulation 9](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503654)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations 2021](../2021/71-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS469970) (LI 2021/71)
 
