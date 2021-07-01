@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 24 December 2002
 
@@ -4030,6 +4030,11 @@ Section 98A is repealed on 1 February 2021.
 - (a) a rates remission policy:
 - (b) a rates postponement policy.
 
+(3A) The following policies must also support the principles set out in the [Preamble](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289885) to Te Ture Whenua Maori Act 1993:
+
+- (a) the revenue and financing policy, the policy on development contributions or financial contributions, and the policy on the remission and postponement of rates on Māori freehold land adopted under subsection (1):
+- (b) any rates remission policy or rates postponement policy adopted under subsection (3).
+
 (4) A local authority—
 
 - (a) must consult on a draft policy in a manner that gives effect to the requirements of [section 82](#DLM172327) before adopting a policy under this section:
@@ -4045,6 +4050,7 @@ Section 98A is repealed on 1 February 2021.
 - Section 102: substituted, on 27 November 2010, by [section 19](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922440) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 102(2)(e): amended, on 8 August 2014, by [section 37(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 102(2)(f): inserted, on 8 August 2014, by [section 37(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 102(3A): inserted, on 1 July 2021, by [section 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 102(4): replaced, on 8 August 2014, by [section 37(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -5682,15 +5688,6 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 
 #### 160B Bylaw revocation postponed as result of outbreak of COVID-19
 
-(1) Subsection (2) applies instead of [section 160A](#DLM173416) during the period starting on the date on which this section comes into force and ending on 30 June 2021.
-
-(2) A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159](#DLM173412), and that is not earlier revoked by the relevant local authority, is revoked on the later of—
-
-- (a) the date that is 2 years after the last date on which the bylaw should have been reviewed under [section 158](#DLM173410) or [159](#DLM173412); and
-- (b) 30 June 2021.
-
-(3) This section is repealed on 1 July 2021.
-
 2021-07-01
 
 [Local Government Act 2002](#DLM170872)
@@ -5699,9 +5696,11 @@ Section 160B repealed
 
 <details><summary>Amendment history</summary>
 
-- Section 160B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 160B: repealed, on 1 July 2021, by section 160B(3).
 
 </details>
+
+*\[Repealed\]*
 
 ### Transfer of bylaw-making power
 
@@ -20917,7 +20916,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2), (3) *Amendment(s) incorporated in the Act(s).*
 
-(4) The amendments made by subsections (2) and (3) do not limit the power of a District Court under clause 2 of Schedule 7 of the Local Government Act 2002.
+(4) The amendments made by subsections (2) and (3) do not limit the power of the District Court under clause 2 of Schedule 7 of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 **Local Government Act 2002 Amendment Act 2010**
 
@@ -21116,7 +21121,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [section 78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598), [78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
@@ -21127,8 +21132,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
-
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 3](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327133)
 
@@ -21234,6 +21237,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), and Schedule 1AA [clause 24](#LMS350281)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), [160B(3)](#LMS350266), and Schedule 1AA [clause 24](#LMS350281)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
