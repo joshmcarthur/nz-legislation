@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 6 August 2020
 
@@ -3669,7 +3669,7 @@ On and from the establishment date for a specified development project, a bylaw-
 
 **service connection** means a physical connection to a service provided by, or on behalf of, Kāinga Ora, a Crown entity subsidiary of Kāinga Ora, or another person undertaking the development
 
-**subpart**, in relation to [subpart 2](#LMS291348) of this Part, includes the provisions of the Local Government (Rating) Act 2002 to the extent they are applied by that subpart to targeted rates
+**subpart**, in relation to [subpart 2](#LMS291348) of this Part, includes the provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) to the extent they are applied by that subpart to targeted rates
 
 **targeted rate** means a rate set under [section 189](#LMS291317)
 
@@ -3688,7 +3688,7 @@ On and from the establishment date for a specified development project, a bylaw-
 
 #### 183 General modifications to Local Government (Rating) Act 2002 when applied
 
-When a section in this subpart applies 1 or more provisions of the Local Government (Rating) Act 2002 to targeted rates under this Act, the specified provisions of that Act apply with all necessary modifications, including the following:
+When a section in this subpart applies 1 or more provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) to targeted rates under this Act, the specified provisions of that Act apply with all necessary modifications, including the following:
 
 - (a) a reference to a rate must be read as a reference to a targeted rate under this Act:
 - (b) a reference to a local authority must be read as a reference to a relevant territorial authority:
@@ -3704,11 +3704,18 @@ Land in a project area is rateable for targeted rates under this Act to the exte
 
 #### 185 Who must pay rates?
 
-(1) The ratepayer for a rating unit is liable to pay any targeted rates that are due on the rating unit.
+(1) The ratepayer for a rating unit or separate rating area is liable to pay any targeted rates that are due on the rating unit or separate rating area.
 
-(2) However, a person other than the ratepayer may become liable to pay the rates in the circumstances set out in [section 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), or [96](../2002/6-local-government-rating-act-2002.md#DLM132782) of the Local Government (Rating) Act 2002 (*see* [sections 206](#LMS291331) and [211](#LMS291338)).
+(2) However, a person other than the ratepayer may become liable to pay the rates in the circumstances set out in [section 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), [62A](../2002/6-local-government-rating-act-2002.md#LMS483982), or [96](../2002/6-local-government-rating-act-2002.md#DLM132782) of the Local Government (Rating) Act 2002 (*see* [sections 206](#LMS291331) and [211](#LMS291338)).
 
 2002 No 6 [s 12](../2002/6-local-government-rating-act-2002.md#DLM132216)
+
+<details><summary>Amendment history</summary>
+
+- Section 185(1): amended, on 1 July 2021, by [section 85(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464738) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 185(2): amended, on 1 July 2021, by [section 85(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464738) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### How are rates authorised?
 
@@ -3805,7 +3812,7 @@ A targeted rates order must specify—
 
 (5) The following provisions apply for the purposes of setting a rate under subsection (1):
 
-- (a) [sections 20](../2002/6-local-government-rating-act-2002.md#DLM132233) and [22](../2002/6-local-government-rating-act-2002.md#DLM132236) of the Local Government (Rating) Act 2002 (rating units in common ownership and defence land):
+- (a) [sections 20](../2002/6-local-government-rating-act-2002.md#DLM132233) (rating units in common ownership), [20A](../2002/6-local-government-rating-act-2002.md#LMS515228) (rating units of Māori freehold land used as a single unit), and [22](../2002/6-local-government-rating-act-2002.md#DLM132236) (defence land) of the Local Government (Rating) Act 2002:
 - (b) [section 73](../2009/32-local-government-auckland-council-act-2009.md#DLM3338651) of the Local Government (Auckland Council) Act 2009 (rating of land and assets owned by Auckland water organisation).
 
 (6) For the purposes of subsection (5)(a), [section 22](../2002/6-local-government-rating-act-2002.md#DLM132236) of the Local Government (Rating) Act 2002 applies as if—
@@ -3814,6 +3821,12 @@ A targeted rates order must specify—
 - (b) the project area were a district.
 
 (7) For the purposes of subsection (5)(b), [section 73](../2009/32-local-government-auckland-council-act-2009.md#DLM3338651) of the Local Government (Auckland Council) Act 2009 applies as if a targeted rate set under this section were set under [section 16](../2002/6-local-government-rating-act-2002.md#DLM132224) of the Local Government (Rating) Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 189(5)(a): replaced, on 1 July 2021, by [section 86](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464739) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291318"></a>
 
@@ -3825,19 +3838,27 @@ A targeted rates order must specify—
   - (i) an irregularity in setting the rate; or
   - (ii) a mistake in calculating the rate; or
   - (iii) a relevant change in circumstances; and
-- (b) setting the rate again will not increase the amount of rates calculated for any rating unit; and
+- (b) setting the rate again will not increase the amount of rates calculated for any rating unit or separate rating area; and
 - (c) Kāinga Ora has had regard to the extent to which it will be reasonably practicable, if the rate is set again, for each relevant territorial authority to carry out its functions under this subpart in relation to the rate.
 
 (2) Kāinga Ora may set a rate again only if it has given 14 days' public notice of its intention to set the rate again.
 
 (3) The notice must include a statement of the reason why Kāinga Ora has determined that it is desirable to set the rate again.
 
-(4) If setting the rate again results in a change to the amount of rates to be calculated for any rating unit,—
+(4) If setting the rate again results in a change to the amount of rates to be calculated for any rating unit or separate rating area,—
 
-- (a) the relevant territorial authority must correct the rates record for the rating unit as soon as practicable; and
+- (a) the relevant territorial authority must correct the rates record for the rating unit or separate rating area as soon as practicable; and
 - (b) [section 41](../2002/6-local-government-rating-act-2002.md#DLM132283) of the Local Government (Rating) Act 2002 applies.
 
 2002 No 6 [s 119](../2002/6-local-government-rating-act-2002.md#DLM133172)
+
+<details><summary>Amendment history</summary>
+
+- Section 190(1)(b): amended, on 1 July 2021, by [section 87(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464740) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 190(4): amended, on 1 July 2021, by [section 87(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464740) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 190(4)(a): amended, on 1 July 2021, by [section 87(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464740) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291320"></a>
 
@@ -3854,7 +3875,14 @@ A targeted rates order must specify—
 
 #### 192 Due date or dates for payment
 
-The date or dates for payment of targeted rates under this Act on a rating unit are the same as the date or dates for payment of the local government rates owed to the relevant territorial authority whose district includes that unit.
+The date or dates for payment of targeted rates under this Act on a rating unit or separate rating area are the same as the date or dates for payment of the local government rates owed to the relevant territorial authority whose district includes that unit or area.
+
+<details><summary>Amendment history</summary>
+
+- Section 192: amended, on 1 July 2021, by [section 88(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464741) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 192: amended, on 1 July 2021, by [section 88(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464741) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### How are rates spent?
 
@@ -3886,10 +3914,17 @@ The date or dates for payment of targeted rates under this Act on a rating unit 
 
 (3) The relevant territorial authority must—
 
-- (a) credit to the rates records of affected rating units the excess revenue that the authority receives from Kāinga Ora or that it has retained; and
-- (b) in apportioning the excess revenue between each affected rating unit, apply the same method as was most recently used to assess ratepayers’ liability for the targeted rate.
+- (a) credit to the rates records of affected rating units or separate rating areas the excess revenue that the authority receives from Kāinga Ora or that it has retained; and
+- (b) in apportioning the excess revenue between each affected rating unit or separate rating area, apply the same method as was most recently used to assess ratepayers’ liability for the targeted rate.
 
 (4) However, the relevant territorial authority may retain an amount of the excess revenue to cover the reasonable costs of the authority incurred in complying with subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 194(3)(a): amended, on 1 July 2021, by [section 89(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464742) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 194(3)(b): amended, on 1 July 2021, by [section 89(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464742) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Territorial authorities to collect rates for Kāinga Ora
 
@@ -3963,14 +3998,21 @@ A relevant territorial authority must—
 
 #### 201 Notice of rates assessment
 
-(1) If a rating unit is subject to targeted rates under this Act, the relevant territorial authority must deliver a rates assessment to the ratepayer to give notice of the ratepayer’s liability for the targeted rates on the rating unit.
+(1) If a rating unit or separate rating area is subject to targeted rates under this Act, the relevant territorial authority must deliver a rates assessment to the ratepayer to give notice of the ratepayer’s liability for the targeted rates on the rating unit or separate rating area.
 
 (2) The authority may deliver the rates assessment for the targeted rates—
 
 - (a) by delivering it as a separate document; or
 - (b) by including it in a rates assessment for local government rates that is delivered under [section 44](../2002/6-local-government-rating-act-2002.md#DLM132293) of the Local Government (Rating) Act 2002.
 
-(3) A ratepayer is liable for the targeted rates on a rating unit when the relevant territorial authority delivers the rates assessment for the targeted rates to the ratepayer.
+(3) A ratepayer is liable for the targeted rates on a rating unit or separate rating area when the relevant territorial authority delivers the rates assessment for the targeted rates to the ratepayer.
+
+<details><summary>Amendment history</summary>
+
+- Section 201(1): amended, on 1 July 2021, by [section 90](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464743) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 201(3): amended, on 1 July 2021, by [section 90](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464743) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291328"></a>
 
@@ -3980,8 +4022,8 @@ A relevant territorial authority must—
 
 - (a) the amount of each targeted rate:
 - (b) the activity or group of activities that will be funded from each rate:
-- (c) if applicable, the relevant matters that are required to determine the category to which the rating unit belongs for the purposes of setting a targeted rate differentially:
-- (d) information on the factors used to calculate the amount of the liability of a rating unit for each targeted rate:
+- (c) if applicable, the relevant matters that are required to determine the category to which the rating unit or separate rating area belongs for the purposes of setting a targeted rate differentially:
+- (d) information on the factors used to calculate the amount of the liability of a rating unit or separate rating area for each targeted rate:
 - (e) a brief description of the criteria for rates relief under—
   - (i) the relevant rates remission policy and the relevant rates postponement policy; and
   - (ii) if there is one, the relevant policy on the remission and postponement of rates on Māori freehold land.
@@ -3993,11 +4035,18 @@ A relevant territorial authority must—
 
 (3) If the rates assessment is included in a rates assessment for local government rates, the assessment may present a combined total of the ratepayer's liability for targeted rates under this Act and local government rates, but must also clearly set out the ratepayer's liability for each of those rates.
 
+<details><summary>Amendment history</summary>
+
+- Section 202(1)(c): amended, on 1 July 2021, by [section 91](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464744) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 202(1)(d): amended, on 1 July 2021, by [section 91](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464744) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS291329"></a>
 
 #### 203 Rates invoice
 
-(1) If payment of targeted rates under this Act for a rating unit is due for a particular period, the relevant territorial authority must deliver to the ratepayer a rates invoice for the targeted rates on the rating unit for that period.
+(1) If payment of targeted rates under this Act for a rating unit or separate rating area is due for a particular period, the relevant territorial authority must deliver to the ratepayer a rates invoice for the targeted rates on the rating unit or separate rating area for that period.
 
 (2) The authority may deliver the invoice for the targeted rates—
 
@@ -4006,10 +4055,10 @@ A relevant territorial authority must—
 
 (3) The invoice for the targeted rates must clearly identify the amount of—
 
-- (a) targeted rates payable for the financial year for the rating unit; and
+- (a) targeted rates payable for the financial year for the rating unit or separate rating area; and
 - (b) targeted rates that have been paid to date for the financial year; and
 - (c) targeted rates payable on the current rates invoice; and
-- (d) any unpaid targeted rates owing from a previous financial year for the rating unit.
+- (d) any unpaid targeted rates owing from a previous financial year for the rating unit or separate rating area.
 
 (4) If the invoice is delivered as a separate document,—
 
@@ -4017,6 +4066,14 @@ A relevant territorial authority must—
 - (b) [section 46(3)](../2002/6-local-government-rating-act-2002.md#DLM132297) of that Act applies to the assessment.
 
 (5) If the invoice is included in an invoice for local government rates, the invoice may present a combined total of the ratepayer's liability for targeted rates under this Act and local government rates, but must also clearly set out the ratepayer's liability for each of those rates.
+
+<details><summary>Amendment history</summary>
+
+- Section 203(1): amended, on 1 July 2021, by [section 92(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464745) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 203(3)(a): amended, on 1 July 2021, by [section 92(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464745) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 203(3)(d): amended, on 1 July 2021, by [section 92(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464745) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291330"></a>
 
@@ -4032,8 +4089,8 @@ A relevant territorial authority must—
 
 (1) This section applies if—
 
-- (a) there is an amount of targeted rates under this Act that is unpaid for a rating unit; and
-- (b) the local government rates for the unit have been paid.
+- (a) there is an amount of targeted rates under this Act that is unpaid for a rating unit or separate rating area; and
+- (b) the local government rates for the rating unit or separate rating area have been paid.
 
 (2) The relevant territorial authority—
 
@@ -4043,7 +4100,15 @@ A relevant territorial authority must—
 (3) On receiving the notice, Kāinga Ora may recover the unpaid targeted rate in accordance with the provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that are applied by—
 
 - (a) [section 206(1)(i) to (n)](#LMS291331); or
-- (b) if the rating unit is Māori freehold land, [section 211](#LMS291338).
+- (b) if the rating unit or separate rating area is Māori freehold land, [section 211](#LMS291338).
+
+<details><summary>Amendment history</summary>
+
+- Section 205(1)(a): amended, on 1 July 2021, by [section 93(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464746) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 205(1)(b): amended, on 1 July 2021, by [section 93(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464746) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 205(3)(b): amended, on 1 July 2021, by [section 93(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464746) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291331"></a>
 
@@ -4100,7 +4165,7 @@ A relevant territorial authority must—
 
 #### 207 Remission of rates
 
-(1) A relevant territorial authority must remit all or part of the targeted rates under this Act on a rating unit in its district if the authority is satisfied that the conditions and criteria in the relevant rates remission policy are met.
+(1) A relevant territorial authority must remit all or part of the targeted rates under this Act on a rating unit or separate rating area in its district if the authority is satisfied that the conditions and criteria in the relevant rates remission policy are met.
 
 (2) The relevant territorial authority must give notice to an affected ratepayer identifying any remitted targeted rates.
 
@@ -4108,22 +4173,34 @@ A relevant territorial authority must—
 
 2002 No 6 [s 85](../2002/6-local-government-rating-act-2002.md#DLM132755)
 
+<details><summary>Amendment history</summary>
+
+- Section 207(1): amended, on 1 July 2021, by [section 95](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464748) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS291334"></a>
 
 #### 208 Recording remitted rates
 
 A relevant territorial authority must record targeted rates that are remitted under [section 207](#LMS291333)—
 
-- (a) on the rates record for the rating unit as paid on the due date; and
+- (a) on the rates record for the rating unit or separate rating area as paid on the due date; and
 - (b) in accounting documents as paid by Kāinga Ora on behalf of the ratepayer in accordance with the relevant rates remission policy.
 
 2002 No 6 [s 86](../2002/6-local-government-rating-act-2002.md#DLM132757)
+
+<details><summary>Amendment history</summary>
+
+- Section 208(a): amended, on 1 July 2021, by [section 96](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464749) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291335"></a>
 
 #### 209 Postponement of requirement to pay rates
 
-(1) A relevant territorial authority must postpone the requirement to pay all or part of the targeted rates under this Act on a rating unit in its district if—
+(1) A relevant territorial authority must postpone the requirement to pay all or part of the targeted rates under this Act on a rating unit or separate rating area in its district if—
 
 - (a) the ratepayer has applied in writing for a postponement; and
 - (b) the authority is satisfied that the conditions and criteria in the relevant rates postponement policy are met.
@@ -4137,6 +4214,12 @@ A relevant territorial authority must record targeted rates that are remitted un
 
 2002 No 6 [s 87](../2002/6-local-government-rating-act-2002.md#DLM132760)
 
+<details><summary>Amendment history</summary>
+
+- Section 209(1): amended, on 1 July 2021, by [section 97](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464750) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS291336"></a>
 
 #### 210 Application of Local Government (Rating) Act 2002: postponed rates
@@ -4148,6 +4231,44 @@ A relevant territorial authority must record targeted rates that are remitted un
 - (c) [section 90](../2002/6-local-government-rating-act-2002.md#DLM132765) (postponed rates may be registered as charge on rating unit).
 
 (2) In applying the provisions listed in subsection (1), a reference to a local authority's rates postponement policy must be read as a reference to the relevant rates postponement policy.
+
+### Write-off of rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2021, by [section 98](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464753) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS517214"></a>
+
+#### 210A When Kāinga Ora may write off targeted rates
+
+(1) This section applies if—
+
+- (a) there is an amount of targeted rates under this Act that is unpaid for a rating unit or separate rating area; and
+- (b) the chief executive of the relevant territorial authority intends to write off rates in respect of that unit under [section 90A](../2002/6-local-government-rating-act-2002.md#LMS485650) or [90B](../2002/6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002.
+
+(2) The relevant territorial authority must notify Kāinga Ora—
+
+- (a) that the chief executive will write off the rates; and
+- (b) whether the chief executive is doing so on an application under [section 90A(2)(b)](../2002/6-local-government-rating-act-2002.md#LMS485650) of the Local Government (Rating) Act 2002.
+
+(3) On receiving the notice, Kāinga Ora may write off any unpaid targeted rates—
+
+- (a) that Kāinga Ora considers cannot reasonably be recovered; or
+- (b) to which [section 90B(1)(a) and (b)](../2002/6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002 applies.
+
+(4) Kāinga Ora must—
+
+- (a) notify a ratepayer of any write-off of the ratepayer’s targeted rates under this section; and
+- (b) within 30 days of receiving a notice under subsection (2)(b) that the chief executive will write off rates on the application of a ratepayer under [section 90A(2)(b)](../2002/6-local-government-rating-act-2002.md#LMS485650), provide written reasons to the ratepayer for the decision to write off, or not to write off, the ratepayer’s targeted rates.
+
+<details><summary>Amendment history</summary>
+
+- Section 210A: inserted, on 1 July 2021, by [section 98](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464753) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Rating of Māori freehold land
 
@@ -4189,16 +4310,31 @@ A relevant territorial authority must record targeted rates that are remitted un
 
 #### 212 Rating information database to include information on targeted rates
 
-A relevant territorial authority must record in its rating information database, in relation to each rating unit in its district that is subject to targeted rates under this Act, all information that relates to the unit that is required to—
+A relevant territorial authority must record in its rating information database, in relation to each rating unit or separate rating area in its district that is subject to targeted rates under this Act, all information that relates to the rating unit or separate rating area that is required to—
 
-- (a) determine the category (if any) to which the unit belongs for the purposes of setting targeted rates in accordance with [section 189](#LMS291317); and
+- (a) determine the category (if any) to which the rating unit or separate rating area belongs for the purposes of setting targeted rates in accordance with [section 189](#LMS291317); and
 - (b) calculate the amount of liability for targeted rates in accordance with [section 200](#LMS291326).
+
+<details><summary>Amendment history</summary>
+
+- Section 212: amended, on 1 July 2021, by [section 100(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464755) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 212: amended, on 1 July 2021, by [section 100(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464755) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 212(a): amended, on 1 July 2021, by [section 100(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464755) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291341"></a>
 
 #### 213 Rates records to include information on targeted rates
 
-A relevant territorial authority must record in its rates record for a rating unit in its district the amount of the ratepayer's liability, in respect of that unit, for targeted rates under this Act.
+A relevant territorial authority must record in its rates record for a rating unit or separate rating area in its district the amount of the ratepayer's liability, in respect of the rating unit or separate rating area, for targeted rates under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 213: amended, on 1 July 2021, by [section 101(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464756) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 213: amended, on 1 July 2021, by [section 101(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464756) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS291342"></a>
 
@@ -5299,7 +5435,7 @@ The actual and reasonable costs and expenses incurred by the Minister for Land I
 - (a) is no longer required for a specified work; and
 - (b) is not subject to [section 273](#LMS291438) or [275](#LMS291442).
 
-(2) If the land is owned by Kāinga Ora, the chief executive under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) must, at the request of Kāinga Ora, dispose of the land in accordance with sections 40 and 42 of that Act.
+(2) If the land is owned by Kāinga Ora, the chief executive under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) must, at the request of Kāinga Ora, dispose of the land in accordance with [sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [42](../1981/35-public-works-act-1981.md#DLM46073) of that Act.
 
 (3) For the purposes of subsection (2), the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) applies with all necessary modifications, including that—
 
@@ -5952,7 +6088,7 @@ A specified development project lapses and is disestablished if a draft developm
 
 (1) An IHP must comprise not fewer than 3 members, 1 of whom must be an Environment Judge or alternate Environment Judge, or a former Environment Judge or former alternate Environment Judge, to act as the chairperson of the IHP.
 
-(2) At least 1 member of an IHP who is an accredited person in accordance with section 39A of the Resource Management Act 1991 must be given hearing authority under section 39B of that Act, but more than 1 member who is accredited may be given hearing authority.
+(2) At least 1 member of an IHP who is an accredited person in accordance with [section 39A](../1991/69-resource-management-act-1991.md#DLM233070) of the Resource Management Act 1991 must be given hearing authority under [section 39B](../1991/69-resource-management-act-1991.md#DLM233072) of that Act, but more than 1 member who is accredited may be given hearing authority.
 
 (3) Before making appointments to an IHP, the responsible Minister must—
 
@@ -6205,9 +6341,9 @@ The IHP must give not less than 10 working days’ notice of the dates, times, a
 - (c) must receive evidence written or spoken in Māori, subject to subclause (4); and
 - (d) must permit the use of New Zealand sign language, subject to subclause (5).
 
-(4) If evidence is given in [Māori, Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) applies as if the hearing under this Act were legal proceedings before a tribunal named in [Schedule 2](../../../secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6728505) of that Act.
+(4) If evidence is given in Māori, [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) applies as if the hearing under this Act were legal proceedings before a tribunal named in [Schedule 2](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174626) of that Act.
 
-(5) If evidence is given using New Zealand sign language, the New Zealand Sign Language Act 2006 applies as if the hearing were legal proceedings before a court or tribunal named in the Schedule of that Act.
+(5) If evidence is given using New Zealand sign language, the [New Zealand Sign Language Act 2006](../2006/18-new-zealand-sign-language-act-2006.md#DLM372753) applies as if the hearing were legal proceedings before a court or tribunal named in the Schedule of that Act.
 
 (6) Except as provided in subclauses (4) and (5), the IHP must establish a procedure for the hearing that—
 
@@ -6627,6 +6763,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 94](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464747) and [99](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464754)
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 85–101](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464738)
 
 Urban Development Act 2020 (2020 No 42): [section 298](#LMS376985)
