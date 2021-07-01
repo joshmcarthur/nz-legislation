@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2020
+**Version as at:** 1 July 2021
 
 Michael Hardie Boys, Governor General
 
@@ -108,32 +108,27 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 4 Charges for attendance of Customs officers outside working hours of Customs
 
-(1) Whenever, for the purpose of carrying out any provision of the Act, any Customs officer is required to attend at any time outside the working hours of the Customs, the person in charge of or owner of any craft (or the agent of such a person), or the importer, or exporter, or licensee of a Customs-controlled area, or other person concerned, in respect of whom or in respect of whose business such attendance is, in the opinion of the chief executive, necessary, shall pay a charge calculated in accordance with the following rates in respect of that attendance:
+(1) This regulation applies if the chief executive is of the opinion that it is necessary for a Customs officer to attend at any time outside Customs working hours for the purposes of this Act.
 
-- (a) for attendance on any day that is—
-  - (i) a working day (except the day after New Year's Day, or the day on which the anniversary of the province is observed in any particular place); or
-  - (ii) a Saturday,—
+(1A) The charge for the officer’s attendance is—
 
-  $74.21 per hour or portion of an hour:
+- (a) $399; plus
+- (b) $133 per hour or portion of an hour that is in excess of 3 hours.
 
-- (b) for attendance on any other day (including the day after New Year's Day or the day on which the anniversary of the province is observed in any particular place), $83.62 per hour or portion of an hour.
+(1B) The charge is payable by any person in respect of whom, or in respect of whose business, the attendance is required.
 
 (2) The chief executive may exempt any person or class of persons from the requirement to pay a charge under subclause (1).
 
-(3) A minimum charge of $250.85 shall be payable for the attendance of any officer on any day that is—
-
-- (a) the day after New Year's day or the day on which the anniversary of the province is observed in any particular place; or
-- (b) not a working day; or
-- (c) not a Saturday.
+(3) *\[Revoked\]*
 
 (4) The charges prescribed by this regulation are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
-- Regulation 4(1)(a): amended, on 22 February 2013, by [regulation 4(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
-- Regulation 4(1)(b): amended, on 22 February 2013, by [regulation 4(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
-- Regulation 4(3): amended, on 22 February 2013, by [regulation 4(3)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 4(1): replaced, on 1 July 2021, by [regulation 4(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476416) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 4(1A): inserted, on 1 July 2021, by [regulation 4(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476416) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 4(1B): inserted, on 1 July 2021, by [regulation 4(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476416) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 4(3): revoked, on 1 July 2021, by [regulation 4(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476416) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 
 </details>
 
@@ -412,25 +407,26 @@ The deadline for an inward cargo report required by [section 14](../../../act/pu
 
 (1) The following persons must pay an inward cargo transaction fee:
 
-- (a) every person who gives the Customs an inward cargo report under [section 14](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039205) of the Act:
-- (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
-  - (i) that document relates to goods on a craft being imported by 1 or more importers; and
-  - (ii) in relation to any one importer's goods, no duty is payable or the goods have a Customs value equal to or less than $1,000.
+- (a) every person who gives Customs an inward cargo report under [section 14](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039205) of the Act:
+- (b) every person who lodges a document containing 1 or more inward cargo report write-off requests under [regulation 26(2)(b)(iii)](#DLM220504) if—
+  - (i) all of the requests relate to goods on a craft being imported by 1 or more importers; and
+  - (ii) in relation to any one importer’s goods, no duty is payable or the goods have a Customs value equal to or less than $1,000.
 
 (2) The inward cargo transaction fee is,—
 
-- (a) if the report or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $359.82; or
-- (b) if the report or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.66.
+- (a) if the report or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $520; or
+- (b) if the report or document described in subclause (1) relates to cargo or goods carried on an air-craft, $77.
 
-(3) The inward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
+(3) The inward cargo transaction fee is payable to Customs to assist in meeting costs and expenses incurred by Customs in undertaking the following functions and duties relating to the importation of goods:
 
 - (a) processing the information contained in the report or document described in subclause (1):
 - (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo or goods to which the report or document described in subclause (1) relates:
-- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk:
+- (d) investigating, detaining, or seizing cargo or goods to which the report or document described in subclause (1) relates.
 
 (4) The inward cargo transaction fee is payable no later than the following date:
 
-- (a) if, on the last day of the month in which the report or document described in subclause (1) is given to the Customs (**month A**) the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of $50 or more in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
+- (a) if, on the last day of the month in which the report or document described in subclause (1) is given to Customs (**month A**) the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of $50 or more in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
 - (b) if, on the last day of month A the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of less than $50 in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the earlier of the 2 following dates:
   - (i) the 20th day of the month following the month in which the total of inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees incurred by the person becomes $50 or more:
   - (ii) the 20th day of the third month following month A.
@@ -442,15 +438,19 @@ The deadline for an inward cargo report required by [section 14](../../../act/pu
 <details><summary>Amendment history</summary>
 
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 13A(1)(a): amended, on 1 July 2021, by [regulation 5(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 13A(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 13A(1)(a): amended, on 24 June 2014, by [regulation 9(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
-- Regulation 13A(1)(b)(ii): amended, on 1 December 2019, by [regulation 4](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264666) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 13A(1)(b): replaced, on 1 July 2021, by [regulation 5(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 13A(2)(a): amended, on 1 July 2021, by [regulation 5(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 13A(2)(a): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
-- Regulation 13A(2)(a): amended, on 22 February 2013, by [regulation 5(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 13A(2)(b): amended, on 1 July 2021, by [regulation 5(4)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 13A(2)(b): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
-- Regulation 13A(2)(b): amended, on 1 August 2013, by [regulation 5(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 13A(3): amended, on 1 July 2021, by [regulation 5(5)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 13A(3)(a): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(3)(b): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 13A(3)(d): inserted, on 1 July 2021, by [regulation 5(6)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 13A(4)(a): amended, on 1 July 2021, by [regulation 5(7)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 13A(4)(a): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(5): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
@@ -712,17 +712,18 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 
 #### 24A Import entry transaction fee
 
-(1) An import entry transaction fee of $29.26 must be paid in relation to goods that have a Customs value of more than $1,000 by every person—
+(1) An import entry transaction fee of $33.03 must be paid in relation to goods that have a Customs value of more than $1,000 by every person—
 
 - (a) who makes (whether voluntarily or in compliance with the Act) an import entry for the goods under [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
-- (b) in respect of whom a requirement under [regulation 25(1)(i)(iii)](#DLM220503) to lodge a document for the goods is complied with:
+- (b) in respect of whom a requirement under [regulation 25(1)(i)(iv)](#DLM220503) to lodge a document for the goods is complied with:
 - (c) who gives security for the goods because the chief executive is satisfied that the goods have been temporarily imported in accordance with [section 136(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
 - (a) processing the information contained in an import entry or document described in subclause (1):
 - (b) identifying and assessing the nature of any risk associated with, or arising from, the goods to which an import entry or document described in subclause (1) relates:
-- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk:
+- (d) investigating, detaining, or seizing goods to which an import entry or document described in subclause (1) relates.
 
 (3) The import entry transaction fee is payable with the duty payable on the goods in relation to which the import entry or the document described in subclause (1) is made or lodged.
 
@@ -750,6 +751,9 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 24A(1): replaced, on 1 December 2019, by [regulation 5](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264667) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 24A(1): amended, on 1 July 2021, by [regulation 6(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476418) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 24A(1)(b): amended, on 1 July 2021, by [regulation 6(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476418) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 24A(2)(d): inserted, on 1 July 2021, by [regulation 6(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476418) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 - Regulation 24A(4)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 24A(5)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -797,7 +801,8 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
-  - (iii) any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods is complied with:
+  - (iii) any duty payable in respect of the goods has been paid; and
+  - (iv) any document (other than an entry) required by the chief executive in respect of the goods has been lodged, and processed by Customs:
 - (j) human remains being imported for burial or cremation, on condition that a bill of lading, air consignment note, or air waybill for the remains is presented to a Customs officer.
 
 (2) However, goods cease to be exempt under subclause (1) if any of the following occurs:
@@ -822,7 +827,8 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - Regulation 25(1)(h)(iii): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 25(1)(ha): inserted, on 24 June 2014, by [regulation 14](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089857) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 25(1)(ha): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 25(1)(i)(iii): replaced, on 1 December 2019, by [regulation 6](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264668) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
+- Regulation 25(1)(i)(iii): replaced, on 1 July 2021, by [regulation 7](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476419) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 25(1)(i)(iv): inserted, on 1 July 2021, by [regulation 7](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476419) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 25(1)(j): inserted, on 1 October 2018, by [regulation 7(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 25(2): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 25(3): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
@@ -843,7 +849,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
     - (A) the passenger or crew member; and
     - (B) the passenger’s or crew member’s personal baggage or household or other effects; or
   - (ii) the exempt goods are lawfully removed from a Customs-controlled area:
-- (c) goods the total value of which is equal to or less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
+- (c) goods the total value of which is equal to or less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail consignment.
 
 (1A) In subclause (1)(b),—
 
@@ -865,7 +871,13 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 
 (1C) In subclause (1B)(c), **cash** has the meaning given in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
 
-(2) Notwithstanding paragraph (c) of subclause (1), where the chief executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph (c), the goods will not be deemed to be entered until the document has been lodged and accepted by the chief executive.
+(2) Goods described in subclause (1)(c) are not deemed to be entered until—
+
+- (a) any duty payable in respect of the goods has been paid; and
+- (b) one of the following documents has been lodged, and processed by Customs:
+  - (i) any document (other than an entry) required by the chief executive in respect of the goods:
+  - (ii) a simplified import entry or declaration, in the form prescribed by the chief executive’s rules:
+  - (iii) an inward cargo report write-off request, in the form prescribed by the chief executive’s rules.
 
 (3) In this regulation and [regulation 29(1)(ba)](#DLM220514), **carnet** means—
 
@@ -877,10 +889,12 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - Regulation 26(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 26(1)(a): replaced, on 1 February 2013, by [regulation 5(1)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 26(1)(b): replaced, on 1 October 2018, by [regulation 8(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(1)(c): amended, on 1 July 2021, by [regulation 8(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476420) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 26(1)(c): amended, on 1 December 2019, by [regulation 7](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264669) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 26(1A): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 26(1B): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 26(1C): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(2): replaced, on 1 July 2021, by [regulation 8(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476420) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 26(3): inserted, on 1 February 2013, by [regulation 5(2)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 
 </details>
@@ -934,14 +948,15 @@ The deadline before which an entry of goods to which [section 89(1)](../../../ac
 
 (1) Every person who makes an export entry under [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act must,—
 
-- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $12.01; or
-- (b) in any other case, pay an export entry transaction fee of $17.94.
+- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $3.27; or
+- (b) in any other case, pay an export entry transaction fee of $6.82.
 
 (2) The export entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
 - (a) processing the information contained in an export entry:
 - (b) identifying and assessing the nature of any risk associated with, or arising from, the goods to which an export entry relates:
-- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk:
+- (d) investigating, detaining, or seizing goods to which an export entry relates.
 
 (3) The export entry transaction fee is payable no later than the following date:
 
@@ -958,8 +973,9 @@ The deadline before which an entry of goods to which [section 89(1)](../../../ac
 
 - Regulation 28A: inserted, on 1 December 2004, by [regulation 5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 28A(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 28A(1)(a): amended, on 1 August 2013, by [regulation 7(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992407) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
-- Regulation 28A(1)(b): amended, on 1 August 2013, by [regulation 7(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992407) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 28A(1)(a): amended, on 1 July 2021, by [regulation 9(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476421) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 28A(1)(b): amended, on 1 July 2021, by [regulation 9(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476421) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 28A(2)(d): inserted, on 1 July 2021, by [regulation 9(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476421) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 28A(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -981,7 +997,12 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 
 #### 29 Goods for export exempt from entry
 
-(1) The following goods or classes of goods are exempt from the requirements of [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act:
+(1AAA) Goods or classes of goods listed in subclause (1) are exempt from the requirements in [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act if,—
+
+- (a) for goods consigned as cargo, other than postal articles to which paragraph (b) applies, any document (other than an entry) required by the chief executive to be processed by Customs has been lodged, and processed by Customs; or
+- (b) for postal articles accepted by New Zealand Post Limited, any document (other than an entry) required by the chief executive has been processed by Customs.
+
+(1) The goods or classes of goods for the purposes of subclause (1AAA) are the following:
 
 - (a) bona fide gifts to persons resident outside New Zealand:
 - (b) trade samples supplied without charge to persons resident outside New Zealand:
@@ -1009,11 +1030,12 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
   - (ii) goods subject to a claim for a drawback of duty:
 - (k) human remains being exported for burial or cremation.
 
-(2) Any goods to which subclause (1) applies shall be deemed to have been entered when the bill of lading or air consignment note or air waybill, as the case may be, is presented to a Customs officer, or accepted for posting by New Zealand Post Limited.
+(2) A document required by subclause (1AAA)(a) must be lodged in the form prescribed by the chief executive’s rules.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 29(1AAA): inserted, on 1 July 2021, by [regulation 10(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476422) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 29(1): amended, on 1 July 2021, by [regulation 10(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476422) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 29(1)(ba): inserted, on 1 February 2013, by [regulation 6](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909410) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 29(1)(c)(i): amended, on 1 October 2018, by [regulation 9(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 29(1)(c)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -1024,7 +1046,7 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 - Regulation 29(1)(j)(i): amended, on 1 October 2018, by [regulation 9(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 29(1)(j)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 29(1)(k): inserted, on 1 October 2018, by [regulation 9(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
-- Regulation 29(2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 29(2): replaced, on 1 July 2021, by [regulation 10(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476422) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 
 </details>
 
@@ -1037,18 +1059,23 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 (2) The document is—
 
 - (a) an outward cargo report required by [section 45](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039243) of the Act; or
-- (b) a document of the kind referred to in [regulation 29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
+- (b) a document of the kind referred to in [regulation 29(1AAA)(a)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
 
 (3) The outward cargo transaction fee is,—
 
-- (a) if a document described in subclause (2) relates to cargo carried on a ship or boat, $28.83; or
-- (b) if a document described in subclause (2) relates to cargo carried on an aircraft, $11.51.
+- (a) for a document described in subclause (2)(a) that relates to cargo carried on—
+  - (i) a ship or boat, $18.58; or
+  - (ii) an aircraft, $14.35; or
+- (b) for a document described in subclause (2)(b) that relates to cargo carried on—
+  - (i) a ship or boat, $5.57; or
+  - (ii) an aircraft, $40.00.
 
 (4) The outward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
 - (a) processing the information contained in a document described in subclause (2):
 - (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo to which a document described in subclause (2) relates:
-- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk:
+- (d) investigating, detaining, or seizing cargo to which a document described in subclause (2) relates.
 
 (5) The outward cargo transaction fee is payable no later than the following date:
 
@@ -1066,8 +1093,9 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 - Regulation 29A: inserted, on 1 December 2004, by [regulation 6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 29A(2)(a): replaced, on 24 June 2014, by [regulation 17](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089861) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 29A(2)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 29A(3)(a): amended, on 1 August 2013, by [regulation 8(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
-- Regulation 29A(3)(b): amended, on 1 August 2013, by [regulation 8(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 29A(2)(b): amended, on 1 July 2021, by [regulation 11(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476423) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 29A(3): replaced, on 1 July 2021, by [regulation 11(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476423) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 29A(4)(d): inserted, on 1 July 2021, by [regulation 11(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476423) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 
 </details>
 
@@ -6643,6 +6671,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise Amendment Regulations 2021](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476409) (LI 2021/90)
 
 [Customs and Excise (Rules of Origin for PACER Plus Goods) Amendment Regulations 2020](../2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md#LMS425324) (LI 2020/291)
 
