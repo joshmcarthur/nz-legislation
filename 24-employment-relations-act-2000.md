@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 July 2021
 
 **Assent:** 19 August 2000
 
@@ -11940,12 +11940,32 @@ Employees who provide the following services in the specified sectors, facilitie
 - (c) cleaning services, food catering services, orderly services, or laundry services in the age-related residential care sector:
 - (d) cleaning services or food catering services in the public service (as defined in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020) or local government sector:
 - (e) cleaning services or food catering services in relation to any airport facility or for the aviation sector:
-- (f) cleaning services or food catering services in relation to any other workplace.
+- (f) cleaning services or food catering services in relation to any other workplace:
+- (g) services in the security sector,—
+  - (i) including any 1 or more of the following in any workplace:
+    - (A) guarding real or personal property belonging to another person:
+    - (B) monitoring in real time, from any part of a premises, images from a camera or similar device on the same premises:
+    - (C) services provided by a crowd controller employee (as defined in [section 19](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840725) of the Private Security Personnel and Private Investigators Act 2010):
+    - (D) escort duty and courtroom custodial duty as those terms are defined in [section 3](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
+    - (E) mobile security patrols:
+    - (F) collecting cash from any premises; but
+  - (ii) excluding services of the type described in the following sections of the [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400):
+    - (A) [section 13](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840713) (meaning of private investigator employee):
+    - (B) [section 14](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840715) (meaning of security technician employee):
+    - (C) [section 15](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840717) (meaning of security consultant employee):
+    - (D) [section 16](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840719) (meaning of confidential document destruction agent employee):
+    - (E) [section 16A](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM6400920) (meaning of repossession employee):
+    - (F) [section 18](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840723) (meaning of personal guard employee); and
+  - (iii) excluding services carried out by any of the following persons:
+    - (A) an appointed court security officer (as defined in [section 2](../1999/115-courts-security-act-1999.md#DLM43069) of the Courts Security Act 1999):
+    - (B) an officer (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004) other than a person appointed or engaged under [section 17(2)](../2004/50-corrections-act-2004.md#DLM295415) of that Act to undertake escort duties or courtroom custodial duties:
+    - (C) a Police employee (as defined in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1A paragraph (d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1A paragraph (f): amended, on 4 April 2016, by [section 12](../2015/73-employment-relations-amendment-act-2015.md#DLM6565321) of the Employment Relations Amendment Act 2015 (2015 No 73).
+- Schedule 1A paragraph (g): inserted, on 1 July 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md#LMS465052) (and see [clause 3](../../../secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md#LMS465051) for transitional provisions) of the Employment Relations (Extending Part 6A Protections to Security Officers) Order 2021 (LI 2021/58).
 
 </details>
 
@@ -13922,6 +13942,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Employment Relations (Extending Part 6A Protections to Security Officers) Order 2021](../../../secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md#LMS465046) (LI 2021/58)
 
 Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50): [section 23](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725)
 
