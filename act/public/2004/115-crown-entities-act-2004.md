@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2021-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 21 December 2004
 
@@ -3342,14 +3342,9 @@ The statement of responsibility must—
 - (a) audit the statements and information referred to in subsection (1)(a); and
 - (b) provide an audit report to the Crown entity within 4 months after the end of each financial year.
 
-**Extension of time limits for 2019/20 financial year reports and audits: COVID-19**
+(3) *\[Repealed\]*
 
-(3) Despite the time limits in subsections (1)(a) and (2)(b), in relation to the financial year ending with 30 June 2020,—
-
-- (a) the information specified in subsection (1)(a) must be forwarded to the Auditor-General no later than the close of 20 November 2020; and
-- (b) the audit report referred to in subsection (2)(b) must be provided by the Auditor-General no later than the close of 18 December 2020.
-
-(4) Subsection (3), the heading above it, and this subsection are repealed at the close of 30 June 2021.
+(4) *\[Repealed\]*
 
 2021-07-01
 
@@ -3360,9 +3355,9 @@ See s 156(4)
 <details><summary>Amendment history</summary>
 
 - Section 156: replaced, on 1 July 2014, by [section 66](../2013/51-crown-entities-amendment-act-2013.md#DLM5327140) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 156(3) heading: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
-- Section 156(3): inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
-- Section 156(4): inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 156(3) heading: repealed, at the close of 30 June 2021, by section 156(4).
+- Section 156(3): repealed, at the close of 30 June 2021, by section 156(4).
+- Section 156(4): repealed, at the close of 30 June 2021, by section 156(4).
 
 </details>
 
@@ -5215,8 +5210,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
-
 Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): [section 21](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294399)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -5325,4 +5318,4 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 
 Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(1)(a)](98-maritime-transport-amendment-act-2004.md#DLM322600)
 
-Crown Entities Act 2004 (2004 No 15): [sections 139C(4)](#LMS344095), [149CA(4)](#LMS344097)
+Crown Entities Act 2004 (2004 No 15): [sections 139C(4)](#LMS344095), [149CA(4)](#LMS344097), [156(4)](#DLM330558)
