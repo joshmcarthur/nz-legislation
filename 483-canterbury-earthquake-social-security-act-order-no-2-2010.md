@@ -10,9 +10,9 @@ gazetted: "2010-12-23"
 
 # Canterbury Earthquake (Social Security Act) Order (No 2) 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/483/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/483/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 1 July 2021
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Social Development.
 
-Pursuant to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md) of the Canterbury Earthquake Response and Recovery Act 2010, His Excellency the Governor-General makes the following order acting—
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Social Security Act) Order (No 2) 2010: revoked, on the close of 30 June 2021, by [clause 3](#DLM3445306).
+
+</details>
+
+Pursuant to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md) of the [Canterbury Earthquake Response and Recovery Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md), His Excellency the Governor-General makes the following order acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the relevant Minister made in accordance with [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md) of that Act.
@@ -137,3 +143,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
 
 [Canterbury Earthquake (Social Security Act) Order (No 2) 2010 Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/108-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2014.md) (LI 2014/108)
+
+Canterbury Earthquake (Social Security Act) Order (No 2) 2010 (SR 2010/483): [clause 3](#DLM3445306)
