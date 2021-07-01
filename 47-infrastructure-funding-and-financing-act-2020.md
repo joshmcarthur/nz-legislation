@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2021
+**Version as at:** 1 July 2021
 
 **Assent:** 6 August 2020
 
@@ -142,7 +142,7 @@ This Act binds the Crown.
 
 **levy year**, in a levy period, means a period of 12 months within the levy period, beginning on 1 July
 
-**levypayer** means the person who is liable under [section 37](#LMS246637) to pay any levy that is due on a rating unit
+**levypayer** means the person who is liable under [section 37](#LMS246637) to pay any levy that is due on a rating unit or separate rating area
 
 **maximum levy revenue** means the amount of levy revenue that a levy order specifies as the maximum amount of levy that may be collected over the levy period (or that amount as later reduced under [section 52](#LMS284587))
 
@@ -191,6 +191,8 @@ This Act binds the Crown.
 - (a) if 1 SPV is named in a levy order, that SPV; or
 - (b) if 2 or more SPVs are named in a levy order, the SPV identified in the order as being responsible for the function to which the reference relates
 
+**separate rating area** means land that has become a separate rating area under [section 98A](../2002/6-local-government-rating-act-2002.md#LMS515807) of the Local Government (Rating) Act 2002
+
 **significant problem**, in relation to a responsible SPV, means a failure by the SPV to comply with this Act or a levy order that could have adverse consequences for 1 or more levypayers
 
 **SPV** (or **special purpose vehicle**) means a company, limited partnership, Crown entity, or other person that—
@@ -207,6 +209,13 @@ This Act binds the Crown.
 **vesting agreement** means an agreement under [section 90](#LMS240369).
 
 (2) For the purposes of paragraph (b) of the definition of responsible levy authority in subsection (1), each responsible levy authority’s responsibility under this Act relates only to that part of the levy area that is in the authority’s district.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1) **levypayer**: amended, on 1 July 2021, by [section 54(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 7(1) **separate rating area**: inserted, on 1 July 2021, by [section 54(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS235115"></a>
 
@@ -791,12 +800,23 @@ Land within a levy area is leviable under this Act to the extent that it is rate
 
 (1) The ratepayer for a rating unit is liable to pay all levy that is due on the unit.
 
+(1A) The ratepayer for a separate rating area is liable to pay all levy that is due on the separate rating area.
+
 (2) However,—
 
-- (a) a person other than the ratepayer may become liable to pay the levy in the circumstances set out in [section 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), or [96](../2002/6-local-government-rating-act-2002.md#DLM132782) of the Local Government (Rating) Act 2002; and
-- (b) the levy liability of trustees in whom Māori freehold land is vested is limited in accordance with [section 93](../2002/6-local-government-rating-act-2002.md#DLM132777) of the Local Government (Rating) Act 2002, which applies subject to subsection (3) and with all other necessary modifications.
+- (a) a person other than the ratepayer may become liable to pay the levy in the circumstances set out in [section 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), [62A](../2002/6-local-government-rating-act-2002.md#LMS483982), or [96](../2002/6-local-government-rating-act-2002.md#DLM132782) of the Local Government (Rating) Act 2002; and
+- (b) the levy liability of trustees in whom Māori freehold land is vested is limited in accordance with [section 93](../2002/6-local-government-rating-act-2002.md#DLM132777) of the Local Government (Rating) Act 2002, which applies subject to subsection (3) and with all other necessary modifications; and
+- (c) the ratepayer for a rating unit is not liable for any levy due on any separate rating area in the rating unit.
 
 (3) In any calculation of the levy liability of trustees under [section 93](../2002/6-local-government-rating-act-2002.md#DLM132777) of the Local Government (Rating) Act 2002, any rates assessed under that Act must first be deducted from the income referred to in that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1A): inserted, on 1 July 2021, by [section 55(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464713) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 37(2)(a): amended, on 1 July 2021, by [section 55(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464713) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 37(2)(c): inserted, on 1 July 2021, by [section 55(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464713) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS277130"></a>
 
@@ -941,7 +961,7 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
   - (i) an irregularity in setting the levy:
   - (ii) a mistake in calculating the levy:
   - (iii) a relevant change in circumstances; and
-- (b) correcting the levy will not increase the amount of levy assessed for any rating unit.
+- (b) correcting the levy will not increase the amount of levy assessed for any rating unit or separate rating area.
 
 (2) The responsible SPV may correct the annual levy only if—
 
@@ -950,14 +970,22 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 (3) The notice must include the reason why the SPV has determined that it is desirable to correct the annual levy.
 
-(4) If correcting the annual levy results in a change to the amount of levy to be assessed for any rating unit,—
+(4) If correcting the annual levy results in a change to the amount of levy to be assessed for any rating unit or separate rating area,—
 
-- (a) the responsible levy authority must correct the levy-related information in the rates record for the rating unit as soon as practicable; and
+- (a) the responsible levy authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
 - (b) [section 41](../2002/6-local-government-rating-act-2002.md#DLM132283) of the Local Government (Rating) Act 2002 applies.
 
-(5) In this section, **public notice** has the same meaning as in section 5 of the Local Government (Rating) Act 2002.
+(5) In this section, **public notice** has the same meaning as in [section 5](../2002/6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002.
 
 2002 No 6 [s 119](../2002/6-local-government-rating-act-2002.md#DLM133172)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(b): amended, on 1 July 2021, by [section 56(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4): amended, on 1 July 2021, by [section 56(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4)(a): amended, on 1 July 2021, by [section 56(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Maximum levy revenue can be reduced
 
@@ -1035,29 +1063,50 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 (1) This section applies if—
 
-- (a) there is an amount of levy unpaid for a rating unit; and
-- (b) rates for that rating unit have been paid.
+- (a) there is an amount of levy unpaid for a rating unit or separate rating area; and
+- (b) rates for that rating unit or separate rating area have been paid.
 
 (2) The responsible levy authority—
 
 - (a) may notify the responsible SPV that the authority will not recover the unpaid levy; and
 - (b) on notifying the responsible SPV under paragraph (a), is not required to recover that unpaid levy on behalf of the SPV.
 
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(a): amended, on 1 July 2021, by [section 57](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464715) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 57(1)(b): amended, on 1 July 2021, by [section 57](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464715) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS272985"></a>
 
 #### 58 Levy is charge against rating unit
 
-A levy assessed in respect of a rating unit is a charge against that unit.
+(1) A levy assessed in respect of a rating unit is a charge against that unit.
+
+(2) Subsection (1) does not apply in respect of a levy due on a separate rating area.
 
 2002 No 6 [s 59](../2002/6-local-government-rating-act-2002.md#DLM132716)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(2): inserted, on 1 July 2021, by [section 58](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464716) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS272986"></a>
 
 #### 59 Invalidity of levy not ground for refusal to pay levy
 
-A person must not refuse to pay a levy on the ground that the levy is invalid unless the person brings proceedings to challenge the validity of the levy on the ground that the responsible levy authority or the responsible SPV is not empowered to set or assess the levy on the particular rating unit.
+A person must not refuse to pay a levy on the ground that the levy is invalid unless the person brings proceedings to challenge the validity of the levy on the ground that the responsible levy authority or the responsible SPV is not empowered to set or assess the levy on the particular rating unit or separate rating area.
 
 2002 No 6 [s 60](../2002/6-local-government-rating-act-2002.md#DLM132717)
+
+<details><summary>Amendment history</summary>
+
+- Section 59: amended, on 1 July 2021, by [section 59](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464717) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS242040"></a>
 
@@ -1079,9 +1128,9 @@ A person must not refuse to pay a levy on the ground that the levy is invalid un
 
 #### 61 Rating information database
 
-(1) The responsible levy authority must include in its rating information database levy-related information about rating units in the levy area, including all information that relates to the unit that is required to—
+(1) The responsible levy authority must include in its rating information database levy-related information about rating units and separate rating areas in the levy area, including all information that relates to any rating unit or separate rating area that is required to—
 
-- (a) determine the category (if any) to which the unit belongs for setting a levy; and
+- (a) determine the category (if any) to which any rating unit or separate rating area belongs for setting a levy; and
 - (b) calculate the liability for a levy.
 
 (2) The sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that are set out in subsection (3) apply to the inclusion of that information in the database, except that any reference in—
@@ -1097,6 +1146,14 @@ A person must not refuse to pay a levy on the ground that the levy is invalid un
 - (d) [section 28B](../2002/6-local-government-rating-act-2002.md#DLM132258) (local authority must inform owners of right to withhold certain information from database):
 - (e) [section 28C](../2002/6-local-government-rating-act-2002.md#DLM132260) (owner entered on database may require local authority to withhold information from database):
 - (f) [section 29](../2002/6-local-government-rating-act-2002.md#DLM132264) (objections to rating information database).
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 1 July 2021, by [section 60(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464718) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 61(1): amended, on 1 July 2021, by [section 60(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464718) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 61(1)(a): amended, on 1 July 2021, by [section 60(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464718) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS284590"></a>
 
@@ -1148,7 +1205,7 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 65 Rates records and objections, etc, to rates records
 
-(1) The responsible levy authority must include information relating to levy liability in the rates record for each rating unit in the levy area.
+(1) The responsible levy authority must include information relating to levy liability in the rates record for each rating unit and separate rating area in the levy area.
 
 (2) The sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that are set out in subsection (7) apply to that levy-related information (except that, in [section 37(3)](../2002/6-local-government-rating-act-2002.md#DLM132276) of that Act, the reference to [section 27(4)](../2002/6-local-government-rating-act-2002.md#DLM132252) must be read as a reference to that provision as applied by [section 61(2)(a)](#LMS250474) of this Act).
 
@@ -1172,6 +1229,12 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 - (a) [section 37](../2002/6-local-government-rating-act-2002.md#DLM132276) (rates records):
 - (b) [section 38](../2002/6-local-government-rating-act-2002.md#DLM132278) (inspection of rates records):
 - (c) [section 39](../2002/6-local-government-rating-act-2002.md#DLM132281) (objection to rates records).
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 1 July 2021, by [section 61](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464719) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS272956"></a>
 
@@ -1213,30 +1276,44 @@ The responsible levy authority, whether or not an objection has been made, may c
   - (i) the annual levy resolution for the levy year:
   - (ii) levy-related information in the authority’s rating information database, corrected as at the end of the levy year immediately before the levy year for which the levy is assessed.
 
-(2) The levy liability of a rating unit is not affected by a change to any factor (listed in [Schedule 3](../2002/6-local-government-rating-act-2002.md#DLM133537) of the Local Government (Rating) Act 2002, as applied by [section 33(5)](#LMS263964) of this Act) in relation to that unit during the levy year for which the levy is assessed.
+(2) The levy liability of a rating unit or separate rating area is not affected by a change to any factor (listed in [Schedule 3](../2002/6-local-government-rating-act-2002.md#DLM133537) of the Local Government (Rating) Act 2002, as applied by [section 33(5)](#LMS263964) of this Act) in relation to the rating unit or separate rating area during the levy year for which the levy is assessed.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2): amended, on 1 July 2021, by [section 62(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464720) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 68(2): amended, on 1 July 2021, by [section 62(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464720) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS341009"></a>
 
-#### 69 Rating units in common ownership
+#### 69 When responsible levy authority must treat 2 or more rating units as 1 unit for assessing levy
 
-The responsible SPV must treat 2 or more rating units as 1 unit for assessing levy if those units are—
+The responsible levy authority must treat 2 or more rating units as 1 unit for assessing levy if the rating units are treated as 1 unit under [section 20](../2002/6-local-government-rating-act-2002.md#DLM132233) or [20A](../2002/6-local-government-rating-act-2002.md#LMS515228) of the Local Government (Rating) Act 2002.
 
-- (a) owned by the same person or persons; and
-- (b) used jointly as a single unit; and
-- (c) contiguous or separated only by a road, railway, drain, water race, river, or stream.
+<details><summary>Amendment history</summary>
 
-2002 No 6 s 20
+- Section 69: replaced, on 1 July 2021, by [section 63](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464722) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS251863"></a>
 
 #### 70 Levy assessment notified to levypayer
 
-(1) A responsible levy authority must give to a levypayer in the levy area notice of the levypayer’s liability for a levy on a rating unit—
+(1) A responsible levy authority must give to a levypayer in the levy area notice of the levypayer’s liability for a levy on a rating unit or separate rating area—
 
 - (a) by including it in a rates assessment delivered under [section 44](../2002/6-local-government-rating-act-2002.md#DLM132293) of the Local Government (Rating) Act 2002; or
 - (b) by agreement with the responsible SPV, as a separate notice of assessment.
 
-(2) A levypayer is liable for the levy on a rating unit when the responsible levy authority delivers the notice of levy liability to the levypayer.
+(2) A levypayer is liable for the levy on a rating unit or separate rating area when the responsible levy authority delivers the notice of levy liability to the levypayer.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 1 July 2021, by [section 64](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464723) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 70(2): amended, on 1 July 2021, by [section 64](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464723) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS251864"></a>
 
@@ -1244,7 +1321,16 @@ The responsible SPV must treat 2 or more rating units as 1 unit for assessing le
 
 (1) This section sets out the levy liability information that the responsible levy authority must include in a levy assessment.
 
-(2) [Section 45](../2002/6-local-government-rating-act-2002.md#DLM132294) (contents of rates assessment) of the Local Government (Rating) Act 2002 applies to a rates assessment that includes levy liability.
+(2) The following sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) apply to a rates assessment that includes levy liability:
+
+- (a) [section 45](../2002/6-local-government-rating-act-2002.md#DLM132294) (contents of rates assessment): and
+- (b) [section 98C](../2002/6-local-government-rating-act-2002.md#LMS515809) (contents of rates assessment for separate rating area).
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): replaced, on 1 July 2021, by [section 65](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464724) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS251865"></a>
 
@@ -1270,7 +1356,18 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 - (a) [section 47](../2002/6-local-government-rating-act-2002.md#DLM132298) (issue of amended rates invoice):
 - (b) [section 48](../2002/6-local-government-rating-act-2002.md#DLM132299) (delivery of rates assessment and rates invoice):
 - (c) [section 49](../2002/6-local-government-rating-act-2002.md#DLM132700) (late delivery of rates invoice):
-- (d) [section 51](../2002/6-local-government-rating-act-2002.md#DLM132702) (combined rates assessment and rates invoice).
+- (d) [section 51](../2002/6-local-government-rating-act-2002.md#DLM132702) (combined rates assessment and rates invoice):
+- (e) [section 98B](../2002/6-local-government-rating-act-2002.md#LMS515808) (apportionment of rates for separate rating areas):
+- (f) [section 98D](../2002/6-local-government-rating-act-2002.md#LMS515810) (when separate rating area divided from rating area):
+- (g) [section 98E](../2002/6-local-government-rating-act-2002.md#LMS515811) (how separate rating area ceases to be a separate rating area).
+
+<details><summary>Amendment history</summary>
+
+- Section 73(e): inserted, on 1 July 2021, by [section 66](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464725) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 73(f): inserted, on 1 July 2021, by [section 66](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464725) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 73(g): inserted, on 1 July 2021, by [section 66](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464725) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Collection of levy
 
@@ -1322,7 +1419,7 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 77 Levy remission and levy postponement policies relating to Maori freehold land
 
-(1) For the purpose of agreeing on the terms of a levy remission policy or a levy postponement policy (or agreeing not to have 1 or either of those policies) in relation to rating units located on Maori freehold land, the responsible SPV and the responsible levy authority must have regard to the matters and objectives set out in [Schedule 11](../2002/84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002, which applies with all necessary modifications.
+(1) For the purpose of agreeing on the terms of a levy remission policy or a levy postponement policy (or agreeing not to have 1 or either of those policies) in relation to rating units or separate rating areas located on Maori freehold land, the responsible SPV and the responsible levy authority must have regard to the matters and objectives set out in [Schedule 11](../2002/84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002, which applies with all necessary modifications.
 
 (1A) [Section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 (remission of rates for Maori freehold land under development) applies to a levy under this Act.
 
@@ -1332,6 +1429,7 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1): amended, on 1 July 2021, by [section 67(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 77(1A): inserted, on 13 April 2021, by [section 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 77(1B): inserted, on 13 April 2021, by [section 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
@@ -1341,14 +1439,21 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 78 Remission of levy
 
-(1) The responsible levy authority must remit all or part of the levy on a rating unit in accordance with the levy remission policy agreed under [section 76](#LMS271619).
+(1) The responsible levy authority must remit all or part of the levy on a rating unit or separate rating area in accordance with the levy remission policy agreed under [section 76](#LMS271619).
 
 (2) The authority must give notice to the levypayer identifying the remitted levy.
 
 (3) The authority must record the remitted levy—
 
-- (a) on the rates record for the rating unit as paid on the due date; and
+- (a) on the rates record for the rating unit or separate rating area as paid on the due date; and
 - (b) in accounting documents as paid by the responsible SPV on behalf of the levypayer in accordance with the relevant objective in the remission policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1): amended, on 1 July 2021, by [section 68](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 78(3)(a): amended, on 1 July 2021, by [section 68](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS252590"></a>
 
@@ -1368,6 +1473,44 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 - (a) [section 88](../2002/6-local-government-rating-act-2002.md#DLM132762) (postponement fee may be added to postponed rates):
 - (b) [section 89](../2002/6-local-government-rating-act-2002.md#DLM132763) (recording postponed rates):
 - (c) [section 90](../2002/6-local-government-rating-act-2002.md#DLM132765) (postponed rates may be registered as charge on rating unit), except that section 90(3)(a) applies as if it referred to the chief executive or other authorised officer of the responsible SPV.
+
+### Write-off of levy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2021, by [section 69](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464730) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
+<a id="LMS517149"></a>
+
+#### 79A Write-off of levy
+
+(1) This section applies if—
+
+- (a) there is an unpaid levy under this Act in respect of a rating unit or separate rating area; and
+- (b) the chief executive of the responsible levy authority intends to write off rates in respect of that unit or separate rating area under [section 90A](../2002/6-local-government-rating-act-2002.md#LMS485650) or [90B](../2002/6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002.
+
+(2) The responsible levy authority must notify the responsible SPV—
+
+- (a) that the chief executive will write off the rates; and
+- (b) whether the chief executive is doing so on an application under [section 90A(2)(b)](../2002/6-local-government-rating-act-2002.md#LMS485650) of the Local Government (Rating) Act 2002.
+
+(3) On receiving the notice, the responsible SPV may write off any unpaid levy—
+
+- (a) that the responsible SPV considers cannot reasonably be recovered; or
+- (b) to which [section 90B(1)(a) and (b)](../2002/6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002 applies.
+
+(4) The responsible SPV must—
+
+- (a) notify a levypayer of any write-off of the levypayer’s levy under this section; and
+- (b) within 30 days of receiving a notice under subsection (2)(b) that the chief executive will write off rates on the application of a ratepayer under [section 90A(2)(b)](../2002/6-local-government-rating-act-2002.md#LMS485650), provide written reasons to the levypayer for the decision to write off, or not to write off, the levypayer’s levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 1 July 2021, by [section 69](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464730) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 ### Recovery of unpaid levy
 
@@ -1524,10 +1667,16 @@ A responsible SPV may apply levy revenue only to pay eligible costs authorised b
 
 (2) If the total amount of excess levy is equal to or greater than the excess levy threshold under [section 92](#LMS284199) at the end of the levy period, the responsible levy authority must—
 
-- (a) credit the rates record of each affected rating unit with the amount that reflects the amount of excess levy; and
+- (a) credit the rates record of each affected rating unit or separate rating area with the amount that reflects the amount of excess levy; and
 - (b) in apportioning the amount to be credited to rates records, apply the same method as was most recently used to assess levypayers’ levy liability under the levy order.
 
 (3) If the total amount of excess levy is less than the excess levy threshold under [section 92](#LMS284199), the responsible levy authority may retain the excess levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 91(2)(a): amended, on 1 July 2021, by [section 72](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464733) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS284199"></a>
 
@@ -1588,7 +1737,13 @@ where—
 
 - (a) identify the eligible infrastructure to which contributions relate; and
 - (b) identify amounts or proportions of each contribution that relate to eligible infrastructure and other infrastructure; and
-- (c) identify amounts or proportions of each contribution that relate to specific rating units.
+- (c) identify amounts or proportions of each contribution that relate to specific rating units or separate rating areas.
+
+<details><summary>Amendment history</summary>
+
+- Section 95(2)(c): amended, on 1 July 2021, by [section 73](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464734) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS354426"></a>
 
@@ -1597,7 +1752,7 @@ where—
 (1) The responsible SPV may, by written notice sent within 60 days after receiving a list of previous contributions, direct the responsible levy authority—
 
 - (a) to transfer the total amount of previous contributions to the responsible SPV as a contribution to the construction costs of eligible infrastructure; and
-- (b) to remit some or all of the levies on a rating unit so that the levy payable (if any) is the proportion of levy, calculated in accordance with the formula in subsection (3), that remains payable after taking account of those previous contributions.
+- (b) to remit some or all of the levies on a rating unit or separate rating area so that the levy payable (if any) is the proportion of levy, calculated in accordance with the formula in subsection (3), that remains payable after taking account of those previous contributions.
 
 (2) The responsible levy authority must comply with those directions, and [sections 85(2)](../2002/6-local-government-rating-act-2002.md#DLM132755) and [86](../2002/6-local-government-rating-act-2002.md#DLM132757) of the Local Government (Rating) Act 2002 apply to the remission of the levy.
 
@@ -1619,11 +1774,23 @@ where—
 
 (4) In this section, **costs of construction**, in relation to eligible infrastructure, means the costs of the construction of that infrastructure that are set out in [section 9(3)](#LMS235114).
 
+<details><summary>Amendment history</summary>
+
+- Section 96(1)(b): amended, on 1 July 2021, by [section 74](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464735) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
+
 <a id="LMS280224"></a>
 
 #### 97 Responsible levy authority must refund or return previous contributions if no direction
 
-If the responsible SPV does not make a direction under [section 96](#LMS354426), the responsible levy authority must refund or return the amount of the previous contribution identified in respect of each rating unit in the list of previous contributions to the current ratepayer for that rating unit.
+If the responsible SPV does not make a direction under [section 96](#LMS354426), the responsible levy authority must refund or return the amount of the previous contribution identified in respect of each rating unit or separate rating area in the list of previous contributions to the current ratepayer for that rating unit or separate rating area.
+
+<details><summary>Amendment history</summary>
+
+- Section 97: amended, on 1 July 2021, by [section 75](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464736) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+</details>
 
 <a id="LMS284892"></a>
 
@@ -2894,4 +3061,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726), [70](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464731), [71](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464732)
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 54–75](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712)
