@@ -9,9 +9,9 @@ assent: "2016-12-12"
 
 # Hurunui/Kaikōura Earthquakes Recovery Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/102/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/102/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 July 2021
 
 **Assent:** 12 December 2016
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of the Prime Minister and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Hurunui/Kaikōura Earthquakes Recovery Act 2016: repealed, on 1 July 2021, by [section 23(2)](#DLM7054163).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -435,4 +441,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Hurunui/Kaikōura Earthquakes Recovery Act 2016 (2016 No 102): [section 23(1)](#DLM7054163)
+Hurunui/Kaikōura Earthquakes Recovery Act 2016 (2016 No 102): [section 23](#DLM7054163)
