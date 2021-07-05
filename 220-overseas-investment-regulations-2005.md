@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2021
+**Version as at:** 5 July 2021
 
 Silvia Cartwright, Governor-General
 
@@ -916,11 +916,11 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 
 (1) The requirement for consent does not apply to the extent that giving effect to a transaction has any of the following effects:
 
-**Transactions within group where 1 overseas person owns 95% of group**
+**Transactions within group where 1 overseas person owns 75% of group**
 
 - (a) the acquisition by an overseas person of property—
-  - (i) from another member of the same group, being a group that comprises an overseas person and persons that are directly or indirectly at least 95% owned by that overseas person, as part of a reconstruction or reorganisation of that group; or
-  - (ii) from an overseas person that directly or indirectly owns at least 95% of that overseas person:
+  - (i) from another member of the same group, being a group that comprises an overseas person and persons that are 75% or more owned by that overseas person, as part of a reconstruction or reorganisation of that group; or
+  - (ii) from an overseas person that owns 75% or more of that overseas person:
 
 **Other acquisitions if no increase in ultimate ownership and control by overseas persons**
 
@@ -930,9 +930,20 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
   - (iii) another person (**C**)—
     - (A) owns 100% of the securities in A and in B that are owned by overseas persons; and
     - (B) owns a proportion of the total securities in A that is no greater than the proportion of the total securities that C owns in B; or
-  - (iv) 2 or more persons own in the same proportions 100% of the securities in A and in B that are owned by overseas persons,—
+  - (iv) 2 or more persons own in the same proportions 100% of the securities in A and in B that are owned by overseas persons:
+- (ba) the acquisition by an overseas person that is a body corporate (**A**) of property from 2 or more overseas persons (**B**) where,—
+  - (i) after the acquisition, each B owns the same proportion of the total securities in A as the proportion that the B owned (before the acquisition) of the property that is being acquired by A; and
+  - (ii) before the acquisition,—
+    - (A) to the extent that the property is securities in a person (**C**), no overseas person (or their associate) other than a B owns any of the securities in C; and
+    - (B) to the extent that the property is not securities, no overseas person (or their associate) other than a B owns any of the property.
 
-    where **owns** means directly or indirectly owns:
+    **Example**
+
+    **Example**
+
+    Five persons own sensitive land in equal shares. Three of the 5 are overseas persons. The 5 owners set up a holding company and sell the land to the holding company ready to list it. The holding company is 60%-owned by overseas persons, so is an overseas person. So the sale of the land to the holding company requires consent.
+
+    This exemption applies if the 3 existing overseas owners each have the same percentage interest in the holding company as they had in the sensitive land, ie, 20% each.
 
 **Company acquiring own shares**
 
@@ -944,91 +955,54 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 
 - (d) the acquisition by an overseas person of securities or property in an amalgamated company under an amalgamation effected under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) if the overseas person has the same direct or indirect interest in or rights to the assets of that amalgamated company as that overseas person had in relation to those assets prior to the amalgamation.
 
-(2) If relying on an exemption in subclause (1)(a), (b), or (d), *see also* [subpart 1](#LMS109719) of Part 3.
+(1A) In this regulation, **own**,—
+
+- (a) in relation to securities, means to have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, the securities:
+- (b) in relation to other property, means to have any direct or indirect interest in the property.
+
+(2) If relying on an exemption in subclause (1)(a), (b), (ba), or (d), *see also* [subpart 1](#LMS109719) of Part 3.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 37: replaced, on 22 October 2018, by [regulation 10](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77052) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 37 regulation number: replaced, on 22 October 2018, by [regulation 10](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77052) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 37(1)(a): replaced, on 16 June 2020, by [regulation 5](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345190) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 37(1)(a) heading: amended, on 5 July 2021, by [regulation 15(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 37(1)(a)(i): amended, on 5 July 2021, by [regulation 15(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 37(1)(a)(ii): amended, on 5 July 2021, by [regulation 15(3)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 37(1)(b) proviso: revoked, on 5 July 2021, by [regulation 15(4)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 37(1)(ba): inserted, on 5 July 2021, by [regulation 15(5)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 37(1A): inserted, on 5 July 2021, by [regulation 15(6)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 37(2): amended, on 5 July 2021, by [regulation 15(7)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500847) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
 <a id="LMS109658"></a>
 
-#### 38 Exemptions for shareholding creep by consent holder
+#### 38 Exemptions for minor increases if ownership or control has dipped below consented level
 
-(1) This regulation applies if the relevant Minister or Ministers have previously granted consent to an overseas person (**A**) (**A’s consent**) for the acquisition of securities or rights or interests in securities of another person (**B**) (the **initial consented securities**).
+(1) The purpose of this regulation is to provide exemptions in respect of minor increases in ultimate ownership and control by overseas persons or associates of overseas persons if consent has already been granted for those overseas persons to own or control sensitive assets.
 
-**Exemption 1**
+(2) This regulation applies if—
 
-(2) The requirement for consent does not apply to the extent that giving effect to a transaction has the effect of an acquisition by A of securities or rights or interests in securities of B (the **further securities**) if—
+- (a) the relevant Minister or Ministers have previously granted consent (the **consent**) for the acquisition of securities or rights or interests in securities of another person (**B**) (the **consented securities**); and
+- (b) the consent holder or an associate of the consent holder (**A**) acquired some or all of the consented securities in accordance with the Act but, since that acquisition, A has disposed of some, but not all, of the consented securities and, as a result, A’s ownership or control interest limit (*see* [section 12(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act) is less than the consented ownership or control interest limit.
 
-- (a) the further securities and the initial consented securities are securities of the same class; and
-- (b) the further securities are acquired by A in 1 or more transactions, all of which are completed within 5 years of the date of A’s consent; and
-- (c) the following equation is true:
+(3) The requirement for consent does not apply to the extent that giving effect to a transaction results in an acquisition by A of securities or rights or interests in securities of B (the **further securities**) if—
 
-  t \< (c × 1.05) − q
+- (a) A (either alone or together with its associates) does not have an increase in an existing ownership or control interest in B that results in an ownership or control interest in B that equals or exceeds the consented ownership or control interest limit; and
+- (b) the further securities and the consented securities are securities of the same class; and
+- (c) the acquisition does not give A (either alone or together with its associates) any or more disproportionate access to or control of a strategically important business.
 
-  where—
+(4) However, subclause (3)(a) does not apply if the acquisition of the consented securities resulted, or would have resulted if acquired, in A (either alone or together with its associates) having a 100% ownership or control interest in B.
 
-  *t* is the number of initial consented securities plus the number of further securities held by A
+(5) If A relies on an exemption in this regulation, the conditions of the consent continue in effect as conditions of the consent as if the further securities were covered by the consent.
 
-  *c* is the number of securities that are initial consented securities
-
-  *q* is the number of securities of that class that—<br>- (a) are held by A and its associates, immediately after the acquisition of the further securities, that are not further securities; and<br>- (b) were acquired without consent in reliance on any exemption.
-
-**Exemption 2**
-
-(3) The requirement for consent does not apply to the extent that giving effect to a transaction has the effect of an acquisition by A of securities or rights or interests in securities of B (the **further securities**) if—
-
-- (a) the further securities and the initial consented securities are securities of the same class (**class Z securities**); and
-- (b) the further securities are acquired by A in 1 or more transactions; and
-- (c) on completion of each acquisition of further securities, both of the following are true:
-  - (i) the resulting percentage of class Z securities that A or an associate of A (either alone or together with its associates) holds or controls, or has consent to hold or control, (directly or indirectly) does not exceed by more than 10 percentage points the percentage of class Z securities that A or an associate of A (either alone or together with its associates) held or controlled, or had consent to hold or control, (directly or indirectly) at the relevant time; and
-  - (ii) the level of control in B is less than the control limit.
-
-**Example**
-
-**Example**
-
-A has consent to acquire 60% of company B’s class Z shares. There are 100 class Z shares.
-
-A wants to acquire 20 further shares. A cannot do so under this exemption.
-
-Under subclause (2), A would be able to acquire 2 further class Z shares (that is, less than 5% of 60).
-
-Under subclause (3), A may be able to acquire up to 10 further shares (that is, 60% plus 10 percentage points for a total of 70%). However, the number of shares A could acquire may be limited because A’s level of control in B, after the acquisition, must be less than A’s control limit.
-
-**Interpretation**
-
-(4) In this regulation, unless the context otherwise requires,—
-
-**control limit** is defined in relation to the level of control in B as follows:
-
-- (a) if the level of control in B at the relevant time amounted to 25% or less, the control limit is 25%:
-- (b) if the level of control in B at the relevant time amounted to more than 25%, but less than 50%, the control limit is 50%:
-- (c) if the level of control in B at the relevant time amounted to 50% or more, but less than 75%, the control limit is 75%:
-- (d) if the level of control in B at the relevant time amounted to 75% or more, the control limit is 100%
-
-**hold** includes to have a beneficial entitlement to or a beneficial interest in
-
-**level of control in B**, expressed as a percentage, is the higher of the following:
-
-- (a) the proportion of the governing body of B of which A and its associates (either alone or together with their associates) have power to control the composition:
-- (b) the proportion of the voting power at a meeting of B that A and its associates have the right to exercise, or of which A and its associates have the right to control the exercise, (either alone or together with their associates)
-
-**relevant time** means immediately after A’s consent was granted
-
-**securities of the same class** means securities that have attached to them identical rights, privileges, limitations, and conditions.
-
-**Conditions**
-
-(5) If A relies on an exemption in this regulation, the conditions of A’s consent continue in effect as conditions of the consent as if the further securities were covered by the consent.
+(6) In this regulation, the **consented ownership or control interest limit** must be calculated under [section 12(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act using the existing ownership or control interest that A had before disposing of consented securities.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 38: replaced, on 28 July 2020, by [regulation 6](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353111) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+- Regulation 38: replaced, on 5 July 2021, by [regulation 16](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500855) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -1036,68 +1010,19 @@ Under subclause (3), A may be able to acquire up to 10 further shares (that is, 
 
 #### 38A Exemptions for shareholding creep by persons other than consent holder
 
-(1) Subclause (3) applies to a person (**E**) if—
-
-- (a) E has (either alone or together with its associates) an existing more than 25% ownership or control interest in another person (**P**) (the **existing interest**); and
-- (b) the relevant Minister or Ministers have not previously granted consent to E for the acquisition of securities or rights or interests in securities of P.
-
-(2) However, subclause (3) does not apply if any of the existing interest in P was acquired in contravention of the Act.
-
-(3) The requirement for consent under [section 12(b)(ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) or [13(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act or [section 57D](../../../act/public/1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996 in respect of an increase in the existing interest does not apply to the extent that giving effect to a transaction has the effect of an acquisition by E of securities or rights or interests in securities of P (the **further securities**) if—
-
-- (a) the further securities are securities of the same class as any of the securities that form part of the existing interest; and
-- (b) on completion of each acquisition of further securities, both of the following are true:
-  - (i) the resulting percentage of securities of P of any class that E or an associate of E (either alone or together with its associates) holds or controls (directly or indirectly) does not exceed by more than 10 percentage points the percentage of securities of that class that were held or controlled (directly or indirectly) by E or an associate of E (either alone or together with its associates) at the relevant time; and
-  - (ii) the level of control in P is less than the control limit.
-
-(4) In this regulation, unless the context otherwise requires,—
-
-**control limit** is defined in relation to the level of control in P as follows:
-
-- (a) if the level of control in P at the relevant time amounted to 25% or less, the control limit is 25%:
-- (b) if the level of control in P at the relevant time amounted to more than 25%, but less than 50%, the control limit is 50%:
-- (c) if the level of control in P at the relevant time amounted to 50% or more, but less than 75%, the control limit is 75%:
-- (d) if the level of control in P at the relevant time amounted to 75% or more, the control limit is 100%
-
-**level of control in P**, expressed as a percentage, is the higher of the following:
-
-- (a) the proportion of the governing body of P of which E and its associates (either alone or together with their associates) have power to control the composition:
-- (b) the proportion of the voting power at a meeting of P that E and its associates have the right to exercise, or of which E and its associates have the right to control the exercise, (either alone or together with their associates)
-
-**relevant time** means,—
-
-- (a) if the relevant Minister or Ministers have previously granted 1 or more consents for the acquisition by an associate of E of securities or rights or interests in securities of P, immediately after the grant of the most recent of those consents:
-- (b) in any other case, immediately before E or any associate of E first relies on this regulation to acquire securities of P.
-
-(5) Other terms have the same meaning as in [regulation 38(4)](#LMS109658).
-
-(6) This regulation will be revoked on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent (*see* [section 61(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358084) of the Act).
-
-**Example**
-
-**Example**
-
-E has owned and controlled 30% of A and 30% of P since 2017. E, A, and P are all overseas persons.
-
-B is a New Zealand company that owns residential land. A obtained consent to acquire 30% of B. P acquired 30% of B in 2017 before its residential land assets became sensitive.
-
-A and P are associates. For the purposes of the exemption in this regulation, the level of control in B held by A and P is aggregated, in this case to 60%, giving a control limit of 75%.
-
-If A has used the exemption in regulation 38 to acquire the maximum shares in B permitted under that exemption, P cannot use the exemption in this regulation to acquire further shares in B. Otherwise, P may be able to use the exemption in this regulation to acquire further shares in B.
-
-E may be able to acquire up to 10% further shares in both A and P using the exemption in this regulation (subject to the control limit in each case).
-
 2021-07-05
 
 [Overseas Investment Regulations 2005](#DLM341365)
 
-Clause 38A is repealed on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent (24 May 2021)
+Clause 38A is repealed on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent (24 May 2021). (The 2020 Overseas Investment Amendment Bill (No 3) became the Overseas Investment Act 2021 (2021 No 17). See https://legislation.govt.nz/bill/government/2020/0265/latest/LMS342668.html, and https://legislation.govt.nz/act/public/2005/0082/latest/DLM356891.html where the Overseas Investment Amendment Act (No 3) 2020 is defined.)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 38A: inserted, on 28 July 2020, by [regulation 6](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353111) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+- Regulation 38A: revoked, on 5 July 2021, by regulation 38A(6).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS109731"></a>
 
@@ -1118,6 +1043,7 @@ The requirement for consent does not apply to the extent that giving effect to a
 (1) The requirement for consent does not apply to the extent that giving effect to a transaction has any of the following effects:
 
 - (a) the transfer of property from a trustee to an overseas person who is a trustee of the same trust on the appointment of a new trustee or the retirement of a trustee or on the resettlement of a trust if that appointment, retirement, or resettlement does not result in the trust becoming an overseas person:
+- (aa) the transfer of property to a trustee, executor, or administrator of the will or of the estate of a deceased person, on appointment as such under that will or estate or under a trust established by that will or estate:
 - (b) the transfer by a trustee, executor, or administrator of the will or of the estate of a deceased person to an overseas person who is a beneficiary of property under that will or estate or under a trust established by that will or estate:
 - (c) the transfer by a trustee of a trust to an overseas person who is a beneficiary of property under that trust if—
   - (i) the trust is an overseas person; and
@@ -1129,6 +1055,7 @@ The requirement for consent does not apply to the extent that giving effect to a
 <details><summary>Amendment history</summary>
 
 - Regulation 40: inserted, on 22 October 2018, by [regulation 10](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77052) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 40(1)(aa): inserted, on 5 July 2021, by [regulation 17](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500856) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -1175,6 +1102,44 @@ The requirement for consent does not apply to a transaction to the extent that�
 - Regulation 42: amended, on 28 July 2020, by [regulation 7(2)](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353126) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
 - Regulation 42(a)(iaaa): inserted, on 28 July 2020, by [regulation 7(3)](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353126) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
 - Regulation 42(c): amended, on 28 July 2020, by [regulation 7(4)](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353126) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+
+</details>
+
+<a id="LMS518702"></a>
+
+#### 42A Further exemption related to certain rights or interests that are ancillary to permitted security arrangements
+
+(1) This regulation applies if a person (**A**) acquires a permitted security arrangement and at the same time, as an ancillary part of that arrangement, acquires an interest or a right under an insurance contract.
+
+(2) The requirement for consent does not apply to the extent that giving effect to a transaction results in the acquisition by A of an interest or a right under the insurance contract if—
+
+- (a) the insurance contract relates to the same property as the permitted security arrangement; and
+- (b) the contract is a contract of insurance against physical loss or damage of that property; and
+- (c) the acquisition is in good faith and in the ordinary course of business; and
+- (d) the transaction is not entered into with the intention of using the acquisition to make an overseas investment in sensitive land or an overseas investment in significant business assets or an overseas investment in fishing quota without consent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42A: inserted, on 5 July 2021, by [regulation 18](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500860) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518703"></a>
+
+#### 42B Exemption for transfer of certain debt obligations
+
+The requirement for consent does not apply to a transaction to the extent that—
+
+- (a) giving effect to the transaction results in a transfer of an interest or right that is solely an interest in or right to be paid money that has been deposited with or lent to, or is otherwise (actually or contingently) owing by, any person (whether or not the interest or right arises under a financing transaction); and
+- (b) the interest or right is not convertible into a security within paragraphs (a) to (d) of the definition of security in [section 6(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356891) of the Act; and
+- (c) the transaction is entered into by the parties in good faith and in the ordinary course of business; and
+- (d) the transaction is not entered into with the intention of using the transfer to make an overseas investment in sensitive land or an overseas investment in significant business assets or an overseas investment in fishing quota without consent.
+
+2005 No 82 Schedule 1AA [cl 33](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360401)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42B: inserted, on 5 July 2021, by [regulation 18](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500860) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -1239,7 +1204,7 @@ The requirement for consent does not apply to the extent that giving effect to a
 
 #### 46 Exemption for underwriting
 
-The requirement for consent does not apply to the extent that giving effect to a transaction has the effect of the underwriting by an overseas person of an issue of securities if that person—
+The requirement for consent does not apply to the extent that giving effect to a transaction has the effect of the underwriting by an overseas person of an issue or sale of securities if that person—
 
 - (a) is a person whose ordinary business includes entering into bona fide underwriting or subunderwriting contracts with respect to offers of securities; and
 - (b) acquires the securities as a result of entering into a bona fide underwriting or subunderwriting contract in the course of that person’s ordinary business; and
@@ -1249,6 +1214,7 @@ The requirement for consent does not apply to the extent that giving effect to a
 <details><summary>Amendment history</summary>
 
 - Regulation 46: inserted, on 22 October 2018, by [regulation 10](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77052) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 46: amended, on 5 July 2021, by [regulation 19](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500861) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -1770,6 +1736,33 @@ The requirement to obtain consent under [section 10(1)(a)](../../../act/public/2
 
 </details>
 
+<a id="LMS518712"></a>
+
+#### 55A Exemption for covenants
+
+(1) The requirement for consent under [section 10(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act does not apply to a transaction to the extent that giving effect to the transaction results in the acquisition, by an overseas person or an associate of an overseas person (**A**), of a section 12 interest if the estate or interest in land described in [section 12(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act is a benefit that A can enforce under—
+
+- (a) a covenant (whether a positive or restrictive covenant); or
+- (b) a covenant in gross.
+
+(2) However, the exemption under subclause (1) does not apply if giving effect to the transaction would have the same effect as, or a similar effect to, A acquiring (directly or indirectly) any of the following in relation to the sensitive land to which the section 12 interest relates:
+
+- (a) a freehold or leasehold estate or other right to occupy the land:
+- (b) a mortgage or charge on the land:
+- (c) a *profit à prendre* or other right to take resources from the land.
+
+(3) In this regulation,—
+
+**covenant** has the same meaning as in [section 4](../../../act/public/2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007
+
+**covenant in gross** has the same meaning as in [section 307A](../../../act/public/2007/91-property-law-act-2007.md#LMS120037) of the Property Law Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55A: inserted, on 5 July 2021, by [regulation 20](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500868) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
 <a id="LMS109763"></a>
 
 #### 56 Exemption for freeholder who acquires another interest in land included in freehold
@@ -1897,11 +1890,12 @@ A transaction does not require consent for the purposes of [section 10(1)(a)](..
 
 *\[Revoked\]*
 
-### Exemption from definition of overseas person
+### Exemptions from definition of overseas person
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 February 2017, by [regulation 6](../2016/302-overseas-investment-amendment-regulations-no-2-2016.md#DLM7059275) of the Overseas Investment Amendment Regulations (No 2) 2016 (LI 2016/302).
+- Heading: amended, on 5 July 2021, by [regulation 21](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500869) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -1995,6 +1989,23 @@ So, after the acquisition by Overseas Custodian A of the remaining 70% of shares
 <details><summary>Amendment history</summary>
 
 - Regulation 63: inserted, on 28 July 2020, by [regulation 8](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353128) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+
+</details>
+
+<a id="LMS518717"></a>
+
+#### 63A Further exemption for redeemable preference shares
+
+(1) This regulation applies to an entity incorporated in New Zealand if—
+
+- (a) the entity issues redeemable preference shares that are redeemable only in cash and that do not entitle the holder to exercise voting rights (except if payment of a dividend is in arrears); and
+- (b) but for this regulation, the entity would be an overseas person as a result only of the ownership or control of those redeemable preference shares.
+
+(2) The entity is exempt from the definition of overseas person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63A: inserted, on 5 July 2021, by [regulation 22](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500871) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -2117,6 +2128,39 @@ The requirements under the call-in regime do not apply in relation to a call-in 
 
 </details>
 
+### Exemptions for transactions that are transactions of national interest
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 July 2021, by [regulation 23](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500876) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518723"></a>
+
+#### 64D Criteria for section 20AA exemptions
+
+(1) This regulation prescribes the criteria relating to control and influence by government that relevant government enterprises must meet for the purpose of an exemption under [section 20AA](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518903) of the Act (which allows for exemptions for transactions that are transactions of national interest only because the relevant estate or interest in land, property, or fishing quota is acquired by a relevant government enterprise).
+
+(2) The criteria that a relevant government enterprise (**R**) must meet for the purpose of [section 20AA(2)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518903) of the Act are as follows:
+
+- (a) the government of any 1 country must not have the right to exercise or control the exercise of more than 25% of the voting power at a meeting of R; and
+- (b) there must be appropriate limitations on any government’s ability to control or influence R’s investment or management decisions that ensure that no government is able to influence any individual investment decisions, or the management of any individual investments, other than on a commercial basis; and
+- (c) any earlier use of influence by a government (for example, any previous strategic directives to R, or to any member of R’s governing body) was not contrary to New Zealand’s national interest (for example, the directives were only to pursue environmental objectives that were shared by New Zealand).
+
+(3) In this regulation, **government** means all of the following:
+
+- (a) the government or any part of the government (including regional or local government) of a country or territory, or a part of a country or territory, other than New Zealand:
+- (b) a person who is acting as an agent, a trustee, or a representative of a person described in paragraph (a):
+- (c) a person who is acting in any way on behalf of a person described in paragraph (a):
+- (d) a person who is acting subject to the direction, control, or influence of a person described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64D: inserted, on 5 July 2021, by [regulation 23](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500876) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
 <a id="LMS109725"></a>
 
 ## Part 3 Miscellaneous
@@ -2149,10 +2193,10 @@ The requirements under the call-in regime do not apply in relation to a call-in 
 (2) The listed exemptions are as follows:
 
 - (a) [regulation 37(1)(a)](#DLM341945) (which relates to transactions within a group where 1 overseas person owns 95% of the group):
-- (b) [regulation 37(1)(b)](#DLM341945) (which relates to acquisitions if no increase in ultimate ownership and control by overseas persons):
+- (b) [regulation 37(1)(b) and (ba)](#DLM341945) (which relates to acquisitions if no increase in ultimate ownership and control by overseas persons):
 - (c) [regulation 37(1)(d)](#DLM341945) (which relates to amalgamations):
 - (d) [regulation 40(1)(a)](#LMS109732) (which relates to changes of trustees):
-- (e) [regulation 40(1)(b)](#LMS109732) (which relates to estates of deceased persons):
+- (e) [regulation 40(1)(aa) and (b)](#LMS109732) (which relates to estates of deceased persons):
 - (f) [regulation 40(1)(c)](#LMS109732) (which relates to transfers by trusts to an overseas person who is a beneficiary).
 
 **Example**
@@ -2188,6 +2232,8 @@ So this subpart applies.
 <details><summary>Amendment history</summary>
 
 - Regulation 65: inserted, on 22 October 2018, by [regulation 18](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77223) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 65(2)(b): amended, on 5 July 2021, by [regulation 24(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500877) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 65(2)(e): amended, on 5 July 2021, by [regulation 24(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500877) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -2387,10 +2433,7 @@ A’s consent also relates to other interests in securities.
 
 #### 69B Land owned or managed by governance entity of collective group of Māori
 
-(1) This regulation prescribes enactments for the purposes of—
-
-- (a) table 2 in Part 1 of [Schedule 1](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358552) of the Act (as amended by the Overseas Investment Amendment Act (No 3) 2020) (**Table 2**); and
-- (b) the standing consent in clause 32 of [Schedule 1AA](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111985) of the Act.
+(1) This regulation prescribes enactments for the purposes of table 2 in [Part 1](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358553) of Schedule 1 of the Act.
 
 **Land owned by governance entity of collective group of Māori under specified enactments**
 
@@ -2423,6 +2466,74 @@ A’s consent also relates to other interests in securities.
 <details><summary>Amendment history</summary>
 
 - Regulation 69B: inserted, on 16 June 2020, by [regulation 7](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345222) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 69B(1): replaced, on 5 July 2021, by [regulation 25](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500879) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518732"></a>
+
+### Subpart 4 Information for tax purposes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 5 July 2021, by [regulation 26](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500885) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518730"></a>
+
+#### 69C Requirements imposed if overseas investment in significant business assets
+
+(1) This regulation applies for the purpose of [section 38A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS519035) of the Act.
+
+(2) Every person that must apply for consent to make an overseas investment in significant business assets under [section 10(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act (an **investor**) must provide to the regulator the information listed in [regulation 69D](#LMS518731) (**tax information**).
+
+(3) The tax information must be accurate at the time it is provided.
+
+(4) The tax information must be provided as a separate tax section of the application for consent, at the time the application is made.
+
+(5) Without limiting [subpart 2](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358032) of Part 2 of the Act, the tax information must be accompanied by a signed statement by the investor or their duly authorised representative verifying that, to the best of their knowledge, the tax information provided is accurate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69C: inserted, on 5 July 2021, by [regulation 26](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500885) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518731"></a>
+
+#### 69D What tax information must be provided
+
+(1) The tax information that must be provided under [regulation 69C](#LMS518730) is all of the following:
+
+**Description of activities**
+
+- (a) a short description of the investor’s plan for the significant business assets over the 3-year period that starts when the investment will be given effect to, including details of any significant capital expenditure likely to be made or required over that period:
+- (b) the tax residence of the investor:
+- (c) if relevant, the tax residence of the investor’s holding company and any ultimate holding company:
+
+**Capital structure for investment**
+
+- (d) the likely level of equity funding for the investment:
+- (e) the likely level of debt funding for the investment:
+- (f) whether the investment is likely to involve the use of a hybrid arrangement or entity covered by [subpart FH](../../../act/public/2007/97-income-tax-act-2007.md#LMS65879) of the Income Tax Act 2007:
+
+**Transfer pricing arrangements**
+
+- (g) the likely nature and extent of any arrangements likely to be covered by the rules relating to transfer pricing arrangement in [sections GC 6 to GC 14](../../../act/public/2007/97-income-tax-act-2007.md#DLM1517090) of the Income Tax Act 2007, including—
+  - (i) any likely transfer pricing arrangements that are likely to involve a supply by a New Zealand tax resident to a non-New Zealand tax resident:
+  - (ii) any likely transfer pricing arrangements that are likely to involve an acquisition by a New Zealand tax resident from a non-New Zealand tax resident:
+
+**Other**
+
+- (h) any relevant double tax agreements:
+- (i) whether an application is likely to be made to the Commissioner of Inland Revenue for a ruling or advance pricing agreement in respect of any aspect of the investment.
+
+(2) Unless the context otherwise requires, terms used in this regulation have the same meanings as in the Inland Revenue Acts (within the meaning of [section 3(1)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69D: inserted, on 5 July 2021, by [regulation 26](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500885) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -3997,6 +4108,79 @@ A fee or charge in [Part 6A](#LMS381201) of Schedule 2 is not payable in relatio
 
 </details>
 
+<a id="LMS518747"></a>
+
+## Part 7 Provisions relating to Overseas Investment Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 5 July 2021, by [regulation 27(a)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500886) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518740"></a>
+
+#### 12 Application of new exemptions
+
+(1) On and after 5 July 2021, for the purpose of determining whether consent for a transaction is required, the new exemptions apply—
+
+- (a) regardless of when the transaction is entered into and when the application for consent is made; and
+- (b) even if, under [clause 36](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360409) of Schedule 1AA of the Act, the old Act applies to the transaction.
+
+(2) However, the new exemptions do not apply if—
+
+- (a) the transaction was entered into, and given effect to, before 5 July 2021 (even if an application for consent is made, or consent is given, after that date); or
+- (b) consent for the transaction was given before 5 July 2021 (even if it is entered into, or given effect to, after that date).
+
+(3) In this clause,—
+
+**new exemption** means an exemption provided under these regulations as amended by the [Overseas Investment Amendment Regulations 2021](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500816), for a transaction that would not have been exempt before 5 July 2021
+
+**old Act** means the Act immediately before 5 July 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 5 July 2021, by [regulation 27(a)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500886) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518741"></a>
+
+#### 13 Change to classes of strategically important business: registered banks and financial market infrastructure
+
+[Clause 36](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS360409) of Schedule 1AA of the Act applies, with necessary modifications, for the purposes of determining whether an overseas investment transaction is a transaction of national interest under [section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) of the Act, in relation to the commencement of [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) (strategically important businesses) of the Overseas Investment Amendment Regulations 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 5 July 2021, by [regulation 27(a)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500886) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+<a id="LMS518746"></a>
+
+#### 14 Permanent call-in regime: transactions entered into before commencement
+
+(1) The purpose of this clause is to apply amendments to the call-in regime made by the [Overseas Investment Amendment Act 2021](../../../act/public/2021/17-overseas-investment-amendment-act-2021.md#LMS342654) and the [Overseas Investment Amendment Regulations 2021](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500816) to transactions entered into on or after commencement.
+
+(2) For the purposes of [Part 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358413) of the Act, the following provisions continue to apply to transactions entered into before commencement:
+
+- (a) the Act as it exists immediately before commencement; and
+- (b) these regulations as they exist immediately before commencement.
+
+(3) In the case of transactions entered into on or after commencement, the new provisions apply.
+
+(4) In this clause,—
+
+**commencement** means commencement of the relevant provision
+
+**new provisions** means the provisions immediately after the amendments referred to in subclause (1) are made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 5 July 2021, by [regulation 27(a)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500886) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
 <a id="DLM341958"></a>
 
 ## Schedule 1 Form of advertisement
@@ -4169,6 +4353,13 @@ The fee in this Part applies to transactions of national interest. It is payable
 |  | **Application** | **($)** |
 | --- | --- | --- |
 | 34A | For consent for a transaction of national interest | 52,000 |
+| 34B | For each application under [section 20AA(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518903) of the Act (exemptions from definition) | 25,500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 34B: inserted, on 5 July 2021, by [regulation 29(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="LMS110456"></a>
 
@@ -4176,9 +4367,22 @@ The fee in this Part applies to transactions of national interest. It is payable
 
 |  | **Application** | **($)** |
 | --- | --- | --- |
+| 34C | For each application under [section 20(5)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act (exemptions from farm land offer criterion) | 13,000 |
+| 34D | For each application under [section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act if a person or persons (**A**) have previously met the investor test (whether under [section 18A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) or section 29A(1)) and the application is for either or both of the following:<br>- (a) a reassessment of A because of a change in the extent to which investor test factors were established or not established since the investor test was last met:<br>- (b) an assessment of persons that could apply under [section 29A(7)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) with A | 13,000 |
+| 34E | For any other application under [section 29A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act | 25,500 |
+| 34F | Discount to be deducted from fees in this schedule for any application—<br>- (a) in respect of which all of the persons that are required to meet the investor test in respect of the overseas investment (*see* [section 18A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) of the Act) have previously met the investor test; and<br>- (b) to which [section 29A(3) and (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act applies | 12,500 |
 | 35 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) by addition to [Schedule 3](#DLM341972) (which relates to portfolio investors) or [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons),— |  |
 |  | - (a) application for exemption | $560 per hour |
 |  | - (b) monitoring compliance with conditions of exemption | $560 per hour |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 34C: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Schedule 2 item 34D: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Schedule 2 item 34E: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Schedule 2 item 34F: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="LMS110458"></a>
 
@@ -4587,6 +4791,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Overseas Investment Amendment Regulations 2021](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500816) (LI 2021/170)
+
 [Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495270) (LI 2021/116)
 
 [Overseas Investment Amendment Regulations (No 2) 2020](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353098) (LI 2020/162)
@@ -4625,4 +4831,4 @@ Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 13
 
 [Overseas Investment Amendment Regulations 2006](../2006/67-overseas-investment-amendment-regulations-2006.md#DLM374238) (SR 2006/67)
 
-Overseas Investment Regulations 2005 (SR 2005/220): [regulation 64A](#LMS357484), Schedule 1AA [clause 6(4)](#LMS358142)
+Overseas Investment Regulations 2005 (SR 2005/220): [regulation 38A(6)](#LMS381158), [regulation 64A](#LMS357484), Schedule 1AA [clause 6(4)](#LMS358142)
