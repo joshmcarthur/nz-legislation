@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 5 July 2021
 
 **Assent:** 20 December 1994
 
@@ -568,7 +568,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
   - (i) a New Zealand citizen who is outside New Zealand and has not been in New Zealand within the last 3 years:
   - (ii) a person who holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), and who is outside New Zealand and has not been in New Zealand within the last 12 months:
   - (iii) a person who is not a New Zealand citizen and who does not hold a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
-- (b) for a body corporate or an unincorporated body of persons, including a trust or a unit trust, a person who would be an overseas person under [section 7(2)(b) to (f)](../2005/82-overseas-investment-act-2005.md#DLM357794) of the Overseas Investment Act 2005, treating references to an overseas person or persons in that section as including a person or persons described in paragraph (a) of this definition
+- (b) for a body corporate or an unincorporated body of persons, including a trust or a unit trust, a person who would be an overseas person under [section 7(2)(b) to (k)](../2005/82-overseas-investment-act-2005.md#DLM357794) of the Overseas Investment Act 2005, treating references to an overseas person or persons in that section as including a person or persons described in paragraph (a) of this definition
 
 **on time**, for the purposes of performing a tax obligation, means—
 
@@ -1249,6 +1249,7 @@ under the tax law
 - Section 3(1) **officer**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(37)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **offshore payment**: amended, on 18 March 2019, by [section 5(37)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **offshore person**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
+- Section 3(1) **offshore person**: amended, on 5 July 2021, by [section 40](../2021/17-overseas-investment-amendment-act-2021.md#LMS343215) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 3(1) **on time**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(38)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **original return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **other income**: inserted, on 1 April 2019, by [section 5(38)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -28707,6 +28708,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Overseas Investment Amendment Act 2021 (2021 No 17): [section 40](../2021/17-overseas-investment-amendment-act-2021.md#LMS343215)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696), [144–180](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703)
 
