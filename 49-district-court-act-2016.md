@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2021-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 6 July 2021
 
 **Assent:** 17 October 2016
 
@@ -2820,13 +2820,27 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 - (a) the goods of the judgment debtor, except—
   - (i) his or her tools of trade to a value not exceeding $5,000; and
   - (ii) his or her necessary household furniture and effects, including clothing for the judgment debtor and his or her family, to a value not exceeding $10,000; and
+  - (iii) if the judgment debtor is a disabled person or is a principal caregiver for a disabled person, any item that is necessary for the care, support, or independence of, or to promote the inclusion and participation in society of, the judgment debtor who is the disabled person or, as the case may be, the disabled person for whom the judgment debtor is the principal caregiver (for example, without limitation, any mobility device, specially adapted motor vehicle, or medical equipment); and
 - (b) money, bank notes, and securities (that is, bills of exchange, promissory notes, bonds, specialties, or other securities for money).
 
 (3) The warrant must be in a form approved by the chief executive.
 
 (4) The Governor-General may from time to time, by Order in Council, amend subsection (2) by increasing any amount specified in that subsection.
 
+(5) In this section,—
+
+**disabled person** includes a person who has long-term physical, mental, intellectual, or sensory impairments that, in interaction with various barriers, may hinder their full and effective participation in society on an equal basis with others
+
+**mobility device** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
 1947 No 16 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 167(2)(a)(iii): inserted, on 6 July 2021, by [section 4(1)](../2021/27-district-court-protection-of-judgment-debtors-with-disabilities-amendment-act.md#LMS358432) of the District Court (Protection of Judgment Debtors with Disabilities) Amendment Act 2021 (2021 No 27).
+- Section 167(5): inserted, on 6 July 2021, by [section 4(2)](../2021/27-district-court-protection-of-judgment-debtors-with-disabilities-amendment-act.md#LMS358432) of the District Court (Protection of Judgment Debtors with Disabilities) Amendment Act 2021 (2021 No 27).
+
+</details>
 
 <a id="DLM6942523"></a>
 
@@ -2838,6 +2852,8 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 
 - (a) is on private property; or
 - (b) is in a public place and the bailiff or constable is satisfied that immobilising the vehicle will not cause undue inconvenience to other persons.
+
+(2A) A motor vehicle to which [section 167(2)(a)(iii)](#DLM6942522) applies may not be immobilised under this section.
 
 (3) If a motor vehicle is immobilised under this section, a bailiff or constable—
 
@@ -2855,6 +2871,12 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 (5) A person who commits an offence under subsection (4) is liable on conviction to a fine not exceeding $1,000.
 
 1947 No 16 [s 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 168(2A): inserted, on 6 July 2021, by [section 5](../2021/27-district-court-protection-of-judgment-debtors-with-disabilities-amendment-act.md#LMS358433) of the District Court (Protection of Judgment Debtors with Disabilities) Amendment Act 2021 (2021 No 27).
+
+</details>
 
 <a id="DLM6942524"></a>
 
@@ -9617,6 +9639,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Court (Protection of Judgment Debtors with Disabilities) Amendment Act 2021](../2021/27-district-court-protection-of-judgment-debtors-with-disabilities-amendment-act.md#LMS358418) (2021 No 27)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
