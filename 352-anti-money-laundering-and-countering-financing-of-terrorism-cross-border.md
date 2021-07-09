@@ -10,9 +10,9 @@ gazetted: "2010-10-07"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2021-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2018
+**Version as at:** 9 July 2021
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [sections 70(a), (b), and (c)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935), [153(c) and (j)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, His Excellency the Administrator of the Government makes the following regulations acting—
+Pursuant to [sections 70(a), (b), and (c)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935), [153(c) and (j)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), His Excellency the Administrator of the Government makes the following regulations acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) insofar as the regulations, under [section 154(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of that Act, prescribe a threshold value and its application, on the recommendation of the Minister of Justice made after compliance with section 154(2) and (3) of that Act (which impose substantive and procedural preconditions for the making of any such recommendation).
@@ -96,17 +96,13 @@ In these regulations, unless the context otherwise requires, the **Act** means t
 
 <a id="DLM3160910"></a>
 
-#### 6 Form of cash report prescribed
+#### 6 Prescribed information to be included in border cash report
 
-The form set out in the [Schedule](#DLM3160918) is prescribed by this regulation for a report—
-
-- (a) under [subpart 6](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 of the Act; and
-- (b) that, in accordance with [section 70(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, must be in writing in the appropriate prescribed form.
+A report under [subpart 6](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 of the Act must contain the information set out in the [Schedule](#LMS520287).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6: replaced, on 16 October 2015, by [regulation 6](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620410) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
-- Regulation 6(b): amended, on 18 January 2018, by [regulation 6](../2017/304-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM7498725) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2017 (LI 2017/304).
+- Regulation 6: replaced, on 9 July 2021, by [regulation 4](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499312) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
 
 </details>
 
@@ -114,28 +110,13 @@ The form set out in the [Schedule](#DLM3160918) is prescribed by this regulation
 
 #### 7 Information cash report must contain prescribed
 
-(1) The following information is prescribed by this regulation for the purposes of [section 70(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act (which requires a cash report to contain the prescribed information):
+<details><summary>Amendment history</summary>
 
-- (a) if the cash to which the report relates is cash of 2 or more different types, the nature and amount (in the 1 or more currencies in which those types are denominated) of each of those types:
-- (b) the total amount of the type or, as the case requires, each of the 2 or more different types, of the cash to which the report relates (in the 1 or more currencies in which that type is, or those types are, denominated):
-- (c) the full name, occupation, and permanent physical (not PO Box) address in New Zealand or abroad of—
-  - (i) the person required to give the report (**A**); and
-  - (ii) any other person (**B**) completing the report on A's behalf:
-- (d) the signature of the person (either A or B) completing the report (and, if it is completed by B on A's behalf, the reason why, and the capacity in which, B is completing the report on A's behalf):
-- (e) if A is moving or receiving the cash on behalf of 1 or more other persons, the full name, permanent physical (not PO Box) address in New Zealand or abroad of the residence or business, and occupation or main activity, of each of those other persons:
-- (f) if the cash to which the report relates is being delivered to 1 or more other persons, the full name, permanent physical (not PO Box) address in New Zealand or abroad of the residence or business, and occupation or main activity, of each of those other persons.
+- Regulation 7: revoked, on 9 July 2021, by [regulation 5](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499313) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
 
-**Example**
+</details>
 
-**Examples of cash of different types**
-
-Cash that is in part physical currency, and in part a kind of bearer-negotiable instrument (such as a cheque).
-
-Cash that is in part one kind of bearer-negotiable instrument (such as a promissory note) and in part another kind of bearer-negotiable instrument (such as an instrument that is a bearer-negotiable instrument under paragraph (g) of the definition of that term in section 5 of the Act because the instrument is one, or is one of a class or kind, prescribed by regulations under the Act).
-
-(2) An example used in these regulations is only illustrative of the provisions to which it relates. It does not limit those provisions.
-
-(3) If an example and a provision to which it relates are inconsistent, the provision prevails.
+*\[Revoked\]*
 
 <a id="DLM3160914"></a>
 
@@ -146,19 +127,211 @@ If a person required to give a cash report (**A**) is (for example, because of m
 - (a) if A is competent to manage A's own affairs in relation to A's property, by a person (**B**) authorised by A to act on A's behalf; and
 - (b) in every other case, by a person (**B**) responsible for A’s personal care and welfare or for property of A that is or includes the cash to which the report relates.
 
-<a id="DLM3160918"></a>
+<a id="LMS520287"></a>
 
-## Schedule Prescribed form
+## Schedule Border cash report
 
 [r 6](#DLM3160910)
 
-![Prescribed cash report form](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg1v4.jpg)
+<details><summary>Amendment history</summary>
 
-![Prescribed cash report form continued](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg2v4.jpg)
+- Schedule: replaced, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
 
-![Prescribed cash report form continued](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg3v4.jpg)
+</details>
 
-![Prescribed cash report form continued](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg4v4.jpg)
+<a id="LMS520277"></a>
+
+#### 1
+
+The following information about the person’s (**A**’s) requirement to give a report:
+
+- (a) whether they are moving cash of NZ$10,000 or more (or foreign equivalent) into New Zealand:
+- (b) whether they are moving cash of NZ$10,000 or more (or foreign equivalent) out of New Zealand:
+- (c) whether they are receiving cash of NZ$10,000 or more (or foreign equivalent) from outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520278"></a>
+
+#### 2
+
+The following information about A’s arrival in or departure from New Zealand:
+
+- (a) the flight or name of ship or craft, and flight number (if applicable):
+- (b) if A is arriving in New Zealand,—
+  - (i) their place of arrival in New Zealand; and
+  - (ii) their date of arrival; and
+  - (iii) the place or places from which A departed to come to New Zealand (transit point or points); and
+  - (iv) if not already provided, the place from which A commenced travel:
+- (c) if A is departing from New Zealand,—
+  - (i) their place of departure from New Zealand; and
+  - (ii) their date of departure; and
+  - (iii) the place or places to which they are travelling (transit point or points).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520279"></a>
+
+#### 3
+
+The following information about A’s nationality, travel documents, identity, and residence:
+
+- (a) their country of citizenship:
+- (b) their passport number:
+- (c) whether they are a New Zealand resident:
+- (d) their full name:
+- (e) their date of birth:
+- (f) their gender:
+- (g) their email address:
+- (h) their occupation:
+- (i) if A is resident in New Zealand,—
+  - (i) their full address; and
+  - (ii) their home, work, and mobile phone numbers:
+- (j) if A is not resident in New Zealand,—
+  - (i) their full address; and
+  - (ii) their phone number (best contact).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520280"></a>
+
+#### 4
+
+If A is carrying all or some of the threshold amount in cash,—
+
+- (a) the total estimated value of all cash they are carrying in NZD; and
+- (b) for each currency being carried,—
+  - (i) the type of currency; and
+  - (ii) the amount; and
+  - (iii) the approximate current NZD exchange rate; and
+  - (iv) the estimated value in NZD; and
+  - (v) the overseas location (including the location and country) from which, or to which, cash is being moved.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 4: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520281"></a>
+
+#### 5
+
+If A is carrying all or some of the threshold amount in bearer negotiable instruments (**BNIs**),—
+
+- (a) the total estimated value of all BNIs they are carrying in NZD; and
+- (b) for each type of BNI being carried,—
+  - (i) the type of BNI; and
+  - (ii) the currency the BNI is denoted in; and
+  - (iii) the value of the BNI in NZD using the current (approximate) exchange rate; and
+  - (iv) the issuer or drawer of the BNI, and the location (including the location and country) of the issuer or drawer; and
+  - (v) the payee or beneficiary of the BNI, and the location (including the location and country) of the payee or beneficiary (if specified); and
+  - (vi) the overseas location (including the location and country) from which, or to which, the BNI is being moved.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520282"></a>
+
+#### 6
+
+If A is carrying cash or BNIs (or both) above the threshold amount,—
+
+- (a) where the funds came from; and
+- (b) the reason A is carrying the funds into or out of New Zealand; and
+- (c) what A plans to do with the funds.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520283"></a>
+
+#### 7
+
+If A is moving cash or BNIs on behalf of a person, business, or organisation, the following information in respect of that person, business, or organisation:
+
+- (a) their full name:
+- (b) their permanent physical address (not PO Box) in New Zealand or in their country of residence or business:
+- (c) their home, work, and mobile phone numbers:
+- (d) whether A is acting on behalf of a financial institution:
+- (e) their business identification number (if applicable):
+- (f) their occupation, business, or main activity:
+- (g) A’s relationship to the person, business, or organisation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520284"></a>
+
+#### 8
+
+If A will deliver cash or BNIs to a person, business, or organisation, the following information in respect of that person, business, or organisation:
+
+- (a) their full name:
+- (b) their permanent physical address (not PO Box) in New Zealand or in their country of residence or business:
+- (c) their home, work, and mobile phone numbers:
+- (d) their business identification number (if applicable):
+- (e) their occupation, business, or main activity:
+- (f) A’s relationship to the person, business, or organisation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 8: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520285"></a>
+
+#### 9
+
+If a person (**B**) is completing the form on A’s behalf, the following information about B:
+
+- (a) their full name:
+- (b) their permanent physical address (not PO Box) in New Zealand or in their country of residence or business:
+- (c) their home, work, and mobile phone numbers:
+- (d) their email address:
+- (e) their occupation, business, or main activity:
+- (f) the reason why B is completing the report on A’s behalf:
+- (g) the relationship between B and A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 9: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
+
+<a id="LMS520286"></a>
+
+#### 10
+
+A declaration by A (or, if B is completing the form on behalf of A, by B) by written or electronic signature, or by electronic attestation, declaration, or affirmation, that they are satisfied that, to the best of their knowledge, all answers are true and correct.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -181,6 +354,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499305) (LI 2021/144)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2017](../2017/304-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM7498715) (LI 2017/304)
 
