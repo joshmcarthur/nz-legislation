@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2021-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 9 July 2021
 
 Anand Satyanand, Governor-General
 
@@ -48,7 +48,24 @@ These regulations come into force on 30 June 2013.
 
 #### 3 Interpretation
 
-In these regulations, unless the context otherwise requires, **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
+
+**nominee director** means an individual who is a director of a company within the meaning of [section 126](../../../act/public/1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 and who is required to carry out or accustomed to carrying out the role of director in accordance with the directions or instructions of another person who is not a director of the company
+
+**nominee general partner** means a person who is a general partner of a limited partnership within the meaning of [section 19](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139160) of the Limited Partnerships Act 2008 and who is required to carry out or accustomed to carrying out the role of general partner in accordance with the directions or instructions of another person who is not a general partner of the limited partnership
+
+**nominee shareholder** means a person who is a shareholder of a company within the meaning of [section 96](../../../act/public/1993/105-companies-act-1993.md#DLM320461) of the Companies Act 1993 and who is required to carry out or accustomed to carrying out the role of shareholder in accordance with the directions or instructions of another person who is not a shareholder of the company, but does not include—
+
+- (a) a shareholder of a customer listed in [section 18(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act; or
+- (b) a shareholder who is a trustee of an employee share purchase scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 9 July 2021, by [regulation 4](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499132) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+
+</details>
 
 <a id="LMS6365"></a>
 
@@ -182,6 +199,62 @@ Every formal warning issued under [section 80](../../../act/public/2009/35-anti-
 <details><summary>Amendment history</summary>
 
 - Regulation 10: inserted, on 30 June 2013, by [regulation 6](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211029) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
+
+</details>
+
+<a id="LMS521740"></a>
+
+#### 11 Information requirement for standard customer due diligence: existence of nominee directors or shareholders
+
+(1) The following are prescribed under [section 15(f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140853) of the Act as identity information a reporting entity must obtain in relation to the persons referred to in [section 11(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) of the Act:
+
+- (a) whether the person is a company, and, if so, the existence and name of any of the following:
+  - (i) nominee director:
+  - (ii) nominee shareholder:
+- (b) whether the person is a limited partnership or overseas limited partnership, and, if so, the existence and name of any nominee general partner.
+
+(2) Verification of the identity information provided under subclause (1) may be undertaken on the following bases prescribed under [sections 13(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140850) and [16(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) of the Act:
+
+- (a) in relation to the information provided under subclause (1)(a), the reporting entity—
+  - (i) must, according to the level of risk involved, take reasonable steps to verify the existence and name of any nominee director or nominee shareholder so that the reporting entity is satisfied that it knows that information; but
+  - (ii) is not required to verify this information on the basis of documents, data, or information issued by a reliable and independent source:
+- (b) in relation to the information provided under subclause (1)(b), the reporting entity—
+  - (i) must, according to the level of risk involved, take reasonable steps to verify the existence and name of any nominee general partner so that the reporting entity is satisfied that it knows that information; but
+  - (ii) is not required to verify this information on the basis of documents, data, or information issued by a reliable and independent source.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: inserted, on 9 July 2021, by [regulation 5](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499136) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+
+</details>
+
+<a id="LMS521741"></a>
+
+#### 12 Enhanced customer due diligence required for companies with nominee directors
+
+A reporting entity must conduct enhanced customer due diligence in accordance with [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act if the reporting entity establishes a business relationship with a customer that is—
+
+- (a) a company with 1 or more nominee directors; or
+- (b) a nominee general partner of a limited partnership or overseas limited partnership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: inserted, on 9 July 2021, by [regulation 5](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499136) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+
+</details>
+
+<a id="LMS521742"></a>
+
+#### 13 Time period for audit of risk assessment and AML/CFT programme
+
+For the purposes of [section 59(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140917) of the Act, the time period during which a reporting entity (other than a high-value dealer) must ensure that its risk assessment and AML/CFT programme are audited is—
+
+- (a) every 4 years, if the reporting entity’s AML/CFT supervisor notifies the reporting entity that a 4-year period applies; or
+- (b) in any other case, every 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: inserted, on 9 July 2021, by [regulation 5](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499136) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
 
 </details>
 
@@ -1771,6 +1844,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499117) (LI 2021/147)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2018](../2018/201-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS95145) (LI 2018/201)
 
