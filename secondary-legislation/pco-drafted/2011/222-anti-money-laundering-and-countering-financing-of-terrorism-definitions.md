@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2021-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 9 July 2021
 
 Anand Satyanand, Governor-General
 
@@ -59,8 +59,6 @@ These regulations are the Anti-Money Laundering and Countering Financing of Terr
 
 #### 3 Expiry
 
-[Regulations 11 to 24](#DLM3845805) (as replaced by the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) on 27 July 2016) expire on 27 July 2021.
-
 2021-07-27
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](#DLM3845895)
@@ -69,10 +67,11 @@ Regulations 11 to 24 expire on 27 July 2021. If new regulations added, check app
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3: replaced, on 27 July 2016, by [regulation 5](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864824) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
-- Regulation 3: amended, on 18 January 2018, by [regulation 4](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502001) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 3: revoked, on 9 July 2021, by [regulation 4](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499217) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3845871"></a>
 
@@ -162,15 +161,21 @@ For the purposes of the definition of high-value dealer in [section 5(1)](../../
 
 #### 5B Definition of customer
 
-For the purposes of paragraph (c) of the definition of customer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a **customer**, in relation to a real estate agent (as defined in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008)—
+(1) For the purposes of paragraph (c) of the definition of customer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a **customer**, in relation to a real estate agent (as defined in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008)—
 
 - (a) means a client (as defined in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008) of that real estate agent; and
 - (b) does not include any party to a real estate transaction on whose behalf the real estate agent is not carrying out real estate agency work; but
 - (c) despite paragraph (b), includes a person who conducts an occasional transaction with a real estate agent.
 
+(2) For the purposes of paragraph (b)(iv) of the definition of customer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a **customer**,—
+
+- (a) in relation to a liquidator appointed under [section 241(2)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993, means the company in liquidation; and
+- (b) in relation to the provision of relevant services to an executor or administrator of an estate, means that executor or administrator.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 5B: inserted, on 1 January 2019, by [regulation 4](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69017) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+- Regulation 5B(2): inserted, on 9 July 2021, by [regulation 5](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499219) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
 
@@ -223,6 +228,20 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 - Regulation 7(1): amended, on 18 January 2018, by [regulation 8(1)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502006) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 - Regulation 7(2): revoked, on 18 January 2018, by [regulation 8(2)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502006) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
+
+<a id="LMS520397"></a>
+
+#### 7A Prescribed member: limited partnerships
+
+(1) A related limited partnership is an entity for the purposes of paragraph (d)(xiii) of the definition of designated business group in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act.
+
+(2) For the purposes of this regulation, **limited partnership** has the meaning set out in [section 6](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139138) of the Limited Partnerships Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 9 July 2021, by [regulation 6](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499222) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
 
@@ -323,16 +342,20 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 #### 13A Inclusion: wire transfers of more than $1,000
 
-(1) This regulation applies to every transaction that—
+(1) This regulation applies to every transaction—
 
-- (a) occurs outside of a business relationship; and
-- (b) involves the receipt of a wire transfer by a beneficiary institution for an amount of more than $1,000 (whether the transaction is carried out in a single operation or several operations that appear to be linked).
+- (a) that is a wire transfer; and
+- (b) that involves an amount of more than $1,000 (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
+- (c) that—
+  - (i) is carried out by a reporting entity that is an ordering institution and occurs outside of a business relationship with the originator; or
+  - (ii) involves the receipt of funds by a reporting entity that is a beneficiary institution and occurs outside of a business relationship with the beneficiary.
 
 (2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 13A(1): replaced, on 9 July 2021, by [regulation 7](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499223) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
 
@@ -358,7 +381,7 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 #### 15 Inclusion: transactions involving certain stored value instruments
 
-(1) This regulation applies to every transaction that occurs outside of a business relationship and that involves the issuing or provision of a stored value instrument that—
+(1) This regulation applies to every transaction (whether the transaction is carried out in a single operation or several operations that appear to be linked) that occurs outside of a business relationship and that involves the issuing or provision of a stored value instrument that—
 
 - (a) has a maximum possible value at any one time of,—
   - (i) if the stored value instrument is redeemable for cash, $1,000 or more:
@@ -368,6 +391,8 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 - (c) is capable of being reloaded directly through transfer from an account held at a financial institution that is—
   - (i) unregulated for AML/CFT purposes; or
   - (ii) located in a country with insufficient money laundering and countering financing of terrorism systems and measures.
+
+(1A) Where the transaction under subclause (1) involves several operations that appear to be linked, the maximum possible value thresholds in subclauses (1)(a) and (b) apply to the combined total maximum value of all of the stored value instruments issued that are of the same kind (for example, all of the instruments are redeemable for cash or all of the instruments are not redeemable for cash).
 
 (2) This regulation does not apply to a stored value instrument that—
 
@@ -381,9 +406,11 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 (4) For the purposes of this regulation,—
 
-**debit card** means an instrument that can be used to withdraw cash or make payments by debiting an account held at a financial institution
+**debit card** means an instrument that can be used to withdraw cash or make payments by debiting an account held at a financial institution that is not a non-finance business
 
 **gift facility** has the same meaning as in [regulation 9(2)](../2010/423-financial-service-providers-exemptions-regulations-2010.md#DLM3362954) of the Financial Service Providers (Exemptions) Regulations 2010
+
+**non-finance business** means a person whose only or principal business is the provision of goods or services that are not relevant services
 
 **stored value instrument**—
 
@@ -401,8 +428,12 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 <details><summary>Amendment history</summary>
 
 - Regulation 15: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 15(1): amended, on 9 July 2021, by [regulation 8(1)](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499226) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 - Regulation 15(1)(a)(iii): inserted, on 1 August 2019, by [regulation 4(1)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
 - Regulation 15(1)(a)(iii): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 15(1A): inserted, on 9 July 2021, by [regulation 8(2)](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499226) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
+- Regulation 15(4) **debit card**: amended, on 9 July 2021, by [regulation 8(3)](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499226) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
+- Regulation 15(4) **non-finance business**: inserted, on 9 July 2021, by [regulation 8(4)](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499226) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 - Regulation 15(4) **stored value instrument** paragraph (a): amended, on 1 August 2019, by [regulation 4(2)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
 - Regulation 15(4) **voucher**: inserted, on 1 August 2019, by [regulation 4(3)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
 - Regulation 15(4) **voucher**: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
@@ -535,16 +566,13 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 #### 20 Exclusion: lawyers, etc
 
-(1) A person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person’s business as an executor, an administrator, or a trustee in respect of services provided in the administration of an estate or, in the case of a trustee, in respect of services provided to beneficiaries of a family trust.
-
-(2) If subclause (1) applies to a person (**A**), it applies equally to any director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 20: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
-- Regulation 20(1): replaced, on 1 August 2019, by [section 69(3)](../../../act/public/2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161356) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Regulation 20: revoked, on 9 July 2021, by [regulation 9](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499227) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3845878"></a>
 
@@ -609,9 +637,9 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 
 <a id="LMS152431"></a>
 
-#### 21B Exclusion: persons carrying out property management activities
+#### 21B Exclusion: property management activities
 
-(1) For the purposes of the definition of reporting entity in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a person who carries out any property management activity is not a reporting entity by reason only that the person carries out property management activities.
+(1) For the purposes of the definition of designated non-financial business or profession in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act (and the associated definition of reporting entity), a person who carries out any property management activity is not managing client funds, accounts, securities, or other assets.
 
 (2) In this regulation, **property management activity**—
 
@@ -629,6 +657,8 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 <details><summary>Amendment history</summary>
 
 - Regulation 21B: inserted, on 1 January 2019, by [regulation 6](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69021) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+- Regulation 21B heading: amended, on 9 July 2021, by [regulation 10(1)](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499228) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
+- Regulation 21B(1): replaced, on 9 July 2021, by [regulation 10(2)](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499228) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
 
@@ -686,11 +716,16 @@ The Reserve Bank of New Zealand is declared not to be a reporting entity for the
 
 #### 24A Time at which real estate agents must conduct customer due diligence
 
-For the purpose of [sections 14(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [18(3A)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), and [22(6)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, a real estate agent must conduct customer due diligence before the real estate agent enters into an agency agreement (within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008) with a customer.
+(1) For the purpose of [sections 14(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [18(3A)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), and [22(6)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, a real estate agent who carries out real estate agency work,—
+
+- (a) in relation to a commercial lease transaction, must conduct customer due diligence before the real estate agent presents an offer of lease to the landlord of the commercial property to which the transaction relates; and
+- (b) in relation to any other real estate transaction, must conduct customer due diligence before the real estate agent enters into an agency agreement (within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008) with a customer.
+
+(2) For the purposes of this regulation, **commercial lease transaction** means a transaction included in paragraph (b) of the definition of transaction in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24A: inserted, on 1 January 2019, by [regulation 7](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69024) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+- Regulation 24A: replaced, on 9 July 2021, by [regulation 11](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499231) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
 
@@ -698,7 +733,7 @@ For the purpose of [sections 14(3)](../../../act/public/2009/35-anti-money-laund
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 January 2018, by [regulation 14](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502011) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Heading: revoked, on 9 July 2021, by [regulation 12](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499232) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
 
@@ -706,13 +741,13 @@ For the purpose of [sections 14(3)](../../../act/public/2009/35-anti-money-laund
 
 #### 25 Financial Service Providers (Registration and Dispute Resolution) Act 2008 prescribed for certain purposes
 
-The [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) is prescribed, in accordance with [section 140(2)(x)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, as a listed enactment within the meaning of section 140(1) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 25: inserted, on 18 January 2018, by [regulation 14](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502011) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 25: revoked, on 9 July 2021, by [regulation 12](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499232) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021 (LI 2021/145).
 
 </details>
+
+*\[Revoked\]*
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -735,6 +770,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2021](../2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS499211) (LI 2021/145)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431395) (LI 2020/311)
 
