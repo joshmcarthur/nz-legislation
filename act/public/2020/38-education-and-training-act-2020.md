@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2021-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 13 July 2021
 
 **Assent:** 31 July 2020
 
@@ -11195,8 +11195,6 @@ out of the general revenue of the council (not being funds provided under [secti
 
 1989 No 80 [s 235E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-###
-
 <a id="LMS267266"></a>
 
 ### Subpart 7 Pastoral care of students
@@ -11557,12 +11555,29 @@ A person who intentionally contravenes [section 455(1)](#LMS260409) commits an o
 - (b) may be paid to be used for any purpose the service provider thinks fit, or for only the purposes that the Minister specifies in writing when the grant is paid or earlier; and
 - (c) may be withheld in whole or in part if the service provider fails to comply with any regulations made under [section 636](#LMS171321) or [637](#LMS171328) or any conditions of the licence or certificate.
 
+(5A) Subsections (5B) and (5C) apply to conditions or purposes—
+
+- (a) specified under subsection (5)(a) or (b); and
+- (b) that relate to employment matters (for example, remuneration).
+
+(5B) Those conditions or purposes may be specified by the Minister to help achieve aims that are, or include, employment relations aims.
+
+(5C) Those aims may, but need not, also be specified by the Minister.
+
 (6) The service provider must ensure that,—
 
 - (a) where a grant has been paid subject to conditions, the conditions are complied with; and
 - (b) if a grant has been paid to be used only for purposes specified by the Minister under subsection (5)(b), the grant is used only for those purposes.
 
 1989 No 80 [s 311](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 548(5A): inserted, on 13 July 2021, by [section 4](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496600) of the Education and Training (Grants—Budget Measures) Amendment Act 2021 (2021 No 28).
+- Section 548(5B): inserted, on 13 July 2021, by [section 4](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496600) of the Education and Training (Grants—Budget Measures) Amendment Act 2021 (2021 No 28).
+- Section 548(5C): inserted, on 13 July 2021, by [section 4](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496600) of the Education and Training (Grants—Budget Measures) Amendment Act 2021 (2021 No 28).
+
+</details>
 
 <a id="LMS267826"></a>
 
@@ -15354,6 +15369,28 @@ The requirement for a person to meet criteria issued by the Minister under [sect
 (2) The national student number continues to apply in respect of the person as if it were assigned under [clause 3](#LMS267885) of Schedule 24.
 
 1989 No 80 [s 343(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<a id="LMS522287"></a>
+
+## Part 2 Provision relating to Education and Training (Grants—Budget Measures) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 13 July 2021, by [section 5(a)](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496602) of the Education and Training (Grants—Budget Measures) Amendment Act 2021 (2021 No 28).
+
+</details>
+
+<a id="LMS522286"></a>
+
+#### 72 Application of section 548(5A) to (5C)
+
+[Section 548(5A) to (5C)](#LMS267825) (as inserted by [section 4](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496600) of the Education and Training (Grants—Budget Measures) Amendment Act 2021) applies to a grant paid under section 548, and to a condition or purpose specified under section 548(5)(a) or (b) for that grant, after the commencement of that Act (whether that grant was determined before or after that commencement).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 72: inserted, on 13 July 2021, by [section 5(a)](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496602) of the Education and Training (Grants—Budget Measures) Amendment Act 2021 (2021 No 28).
+
+</details>
 
 <a id="LMS172610"></a>
 
@@ -24020,6 +24057,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education and Training (Grants—Budget Measures) Amendment Act 2021](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496591) (2021 No 28)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
