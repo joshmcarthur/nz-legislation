@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 13 July 2021
 
 **Assent:** 24 December 2002
 
@@ -2697,12 +2697,30 @@ A local authority must not lend money, or provide any other financial accommodat
 
 (4) Each local authority that receives an annual report under this section must publish the annual report on an Internet site maintained by or on behalf of the local authority within 1 month of receiving it, and must maintain the report on that site for a period of no less than 7 years.
 
+**Extension of time limits for 2020/21 and 2021/22 reports**
+
+(5) Despite the time limit in subsection (1),—
+
+- (a) in relation to the financial year ending with 30 June 2021, the report referred to in that subsection must be delivered in accordance with subsection (1)(b), and made available in accordance with subsection (1)(c), no later than the close of 30 November 2021; and
+- (b) in relation to the financial year ending with 30 June 2022, the report referred to in that subsection must be delivered in accordance with subsection (1)(b), and made available in accordance with subsection (1)(c), no later than the close of 30 November 2022.
+
+(6) Subsection (5), the heading above it, and this subsection are repealed at the close of 31 December 2022.
+
+2023-01-01
+
+[Local Government Act 2002](#DLM170872)
+
+See section 67(6) (inserted on 13 July 2021).
+
 <details><summary>Amendment history</summary>
 
 - Section 67(1): replaced, on 22 October 2019, by [section 25(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246168) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 67(3): repealed, on 7 July 2004, by [section 6](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303197) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 67(3): inserted, on 22 October 2019, by [section 25(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246168) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 67(4): inserted, on 22 October 2019, by [section 25(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246168) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 67(5) heading: inserted, on 13 July 2021, by [section 6](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517872) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 67(5): inserted, on 13 July 2021, by [section 6](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517872) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 67(6): inserted, on 13 July 2021, by [section 6](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517872) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
 
 </details>
 
@@ -3801,12 +3819,30 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 (6) A local authority must, within 1 month after the adoption of its annual report, make the report and the summary prepared under subsection (4)(b) publicly available.
 
+**Extension of time limits for 2020/21 and 2021/22 reports**
+
+(7) Despite the time limit in subsection (3),—
+
+- (a) in relation to the financial year ending with 30 June 2021, the report referred to in that subsection must be completed and adopted no later than the close of 31 December 2021; and
+- (b) in relation to the financial year ending with 30 June 2022, the report referred to in that subsection must be completed and adopted no later than the close of 31 December 2022.
+
+(8) Subsection (7), the heading above it, and this subsection are repealed at the close of 31 January 2023.
+
 1974 No 66 [s 223E(1), (2), (14), (15)(c)](../1974/66-local-government-act-1974.md#DLM419610)
+
+2023-02-01
+
+[Local Government Act 2002](#DLM170872)
+
+See section 98(8) (inserted on 13 July 2021).
 
 <details><summary>Amendment history</summary>
 
 - Section 98(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 98(6): replaced, on 21 March 2019, by [section 20](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49065) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 98(7) heading: inserted, on 13 July 2021, by [section 7](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517873) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 98(7): inserted, on 13 July 2021, by [section 7](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517873) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 98(8): inserted, on 13 July 2021, by [section 7](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517873) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
 
 </details>
 
@@ -8476,7 +8512,7 @@ In this Part,—
   - (ii) a potential problem within the meaning of paragraph (a)(i) or (ii); and
   - (iii) to avoid doubt, 2 or more problems within the meaning of paragraph (a) or subparagraph (i) or (ii) of this paragraph
 
-**public notice**, in relation to notice given by the Minister,
+**public notice**, in relation to notice given by the Minister,—
 
 - (a) means a notice published—
   - (i) in a newspaper circulating in the district or region of the local authority; and
@@ -14310,11 +14346,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-09-20
+2021-12-19
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2021-go2283) now expires on 20 September 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2021-go3885) now expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -21120,6 +21156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29): [Part 2](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517874)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598), [78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
 
