@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 15 July 2021
 
 Anand Satyanand, Governor-General
 
@@ -651,21 +651,53 @@ Revocation of regulation 9A. See regulation 9A(4).
 
 #### 14 Applications for reconsideration of decision to decline further temporary visa
 
-(1) An application for reconsideration of a decision to decline a further temporary visa must be—
+(1AAA) Subclause (1) applies to a reconsideration application, unless the reconsideration application is made online under subclauses (2) to (4).
+
+(1AAB) Subclauses (5) and (6) apply to any reconsideration application made under this regulation.
+
+(1) A reconsideration application must be—
 
 - (a) completed in English; and
 - (b) signed by the applicant (unless the applicant is less than 18 years old, in which case it must be signed by a parent or guardian of the applicant); and
 - (c) given to an immigration officer at an office of the Department together with the following material:
   - (i) the applicant's passport or certificate of identity; and
-  - (ii) a full explanation of the matters that the applicant wishes to be taken into consideration by the immigration officer (or the Minister, as the case may be) responsible for reconsidering the declined application to which this application relates; and
-  - (iii) the prescribed fee for the application.
+  - (ii) a full explanation of the matters that the applicant wishes to be taken into consideration by the immigration officer (or the Minister, as the case may be) responsible for determining the reconsideration application; and
+  - (iii) the prescribed fee.
 
-(2) The immigration officer (or the Minister) responsible for reconsidering the declined application to which this application relates may, before determining the application, require the applicant to produce further information or evidence (including photographs) that the officer (or the Minister) thinks necessary for him or her to determine the application.
+(2) A reconsideration application may be made online if an electronic form has been provided for the purpose on an Internet site maintained by or on behalf of the Department.
+
+(3) A reconsideration application made online must be made—
+
+- (a) on an Internet site maintained by or on behalf of the Department; and
+- (b) using the electronic form provided on the site for the purpose.
+
+(4) Without limiting subclause (3)(b), the electronic form must require the applicant to—
+
+- (a) complete the form in English; and
+- (b) provide a full explanation of the matters that the applicant wishes to be taken into consideration by the immigration officer or the Minister responsible for determining the reconsideration application; and
+- (c) pay the prescribed fee.
+
+(5) The immigration officer or Minister responsible for determining a reconsideration application may require the applicant to produce further information or evidence (including photographs) that the immigration officer or Minister thinks necessary to determine the application.
+
+(6) If an applicant is required to produce information or evidence under subclause (5), that information or evidence must be produced in the manner (if any) specified by the immigration officer or Minister.
+
+(7) In this regulation, **reconsideration application** means an application for reconsideration of a decision to decline a further temporary visa.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14(1AAA): inserted, on 15 July 2021, by [regulation 5(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(1AAB): inserted, on 15 July 2021, by [regulation 5(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(1): amended, on 15 July 2021, by [regulation 5(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(1)(c)(ii): amended, on 15 July 2021, by [regulation 5(3)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 14(1)(c)(ii): amended, at 2 am on 29 November 2010, by [regulation 15](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317328) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 14(1)(c)(iii): added, at 2 am on 29 November 2010, by [regulation 15](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317328) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 14(1)(c)(iii): amended, on 15 July 2021, by [regulation 5(4)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(2): replaced, on 15 July 2021, by [regulation 5(5)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(3): inserted, on 15 July 2021, by [regulation 5(5)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(4): inserted, on 15 July 2021, by [regulation 5(5)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(5): inserted, on 15 July 2021, by [regulation 5(5)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(6): inserted, on 15 July 2021, by [regulation 5(5)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 14(7): inserted, on 15 July 2021, by [regulation 5(5)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503650) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
 </details>
 
@@ -995,31 +1027,38 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (a) online on an Internet site maintained by or on behalf of the Department; and
 - (b) using the electronic form provided on the site for the purpose.
 
-(5) Without limiting subclause (4)(b), the applicant must—
+(5) Without limiting subclause (4)(b), the electronic form must require the applicant to—
 
-- (a) complete the electronic form in English and include—
-  - (i) his or her full name; and
-  - (ii) his or her date of birth; and
-  - (iii) the details of his or her passport or other certificate of identity and, if applicable, confirm that he or she has the appropriate status for the visa category under which the application is being made; and
-- (b) produce the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories under which the application is being made; and
-- (c) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
-- (d) agree that, if the applicant’s circumstances change before any visa is granted, the applicant will notify an immigration officer of the change in circumstances; and
-- (e) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
-- (f) pay the immigration levy that is payable (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
-- (g) pay the IVL that is payable (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
+- (a) complete the form in English; and
+- (b) state the applicant’s full name; and
+- (c) state the applicant’s date and place of birth; and
+- (d) state the details of the applicant’s passport or certificate of identity; and
+- (e) if applicable, upload a photograph of the applicant’s head and shoulders that complies with the standards specified for the purpose by the Department; and
+- (f) produce the information and evidence required by immigration instructions to demonstrate that the applicant fits the category under which the applicant is applying; and
+- (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
+- (h) agree that, if the applicant’s circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
+- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to an immigration officer; and
+- (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer; and
+- (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer.
 
-(6) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
+(6) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
 
 - (a) be interviewed by an immigration officer:
-- (b) produce his or her passport or other certificate of identity:
-- (c) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
-- (d) produce travel tickets to a country that the applicant has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application:
-- (e) produce evidence of the applicant’s funds for maintenance while in New Zealand or evidence of the applicant’s sponsorship that the officer thinks necessary for him or her to determine the application.
+- (b) produce the applicant’s passport or other certificate of identity:
+- (c) produce further information or evidence, including—
+  - (i) photographs:
+  - (ii) travel tickets to a country that the applicant has right of entry to, or other evidence of the applicant’s onward travel arrangements:
+  - (iii) evidence of the applicant’s funds for maintenance while in New Zealand, or evidence of sponsorship of the applicant.
+
+(7) If an applicant is required to produce information or evidence under subclause (6)(b) or (c), that information or evidence must be produced in the manner (if any) specified by the immigration officer or automated electronic system.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23AA: inserted, on 7 December 2015, by [regulation 16](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651151) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
-- Regulation 23AA(5)(g): inserted, on 1 July 2019, by [regulation 19](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210066) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 23AA(4): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23AA(5): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23AA(6): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23AA(7): inserted, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
 </details>
 
@@ -1038,36 +1077,43 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 (2) Subclauses (3) to (5) apply to an application made online in accordance with subclause (1).
 
-(3) The application must be made using the electronic form provided.
+(3) The application must be made—
 
-(4) Without limiting subclause (3), the electronic form must require the applicant to—
+- (a) online on an Internet site maintained by or on behalf of the Department; and
+- (b) using the electronic form provided on the site for the purpose.
+
+(4) Without limiting subclause (3)(b), the electronic form must require the applicant to—
 
 - (a) complete the form in English; and
-- (b) state his or her full name; and
-- (c) state his or her date and place of birth; and
-- (d) state the details of his or her passport or certificate of identity; and
-- (e) upload a photograph of the applicant's head and shoulders that complies with the standards specified for the purpose by the Department (unless the form relates to an application referred to in subclause (1)(e) or (f)); and
-- (f) produce the information and evidence required by immigration instructions to demonstrate he or she fits the category under which he or she is applying; and
-- (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
-- (h) agree that, if his or her circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
-- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
-- (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
-- (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
+- (b) state the applicant’s full name; and
+- (c) state the applicant’s date and place of birth; and
+- (d) state the details of the applicant’s passport or certificate of identity; and
+- (e) if applicable, upload a photograph of the applicant’s head and shoulders that complies with the standards specified for the purpose by the Department (unless the form relates to an application referred to in subclause (1)(e) or (f)); and
+- (f) produce the information and evidence required by immigration instructions to demonstrate that the applicant fits the category under which the applicant is applying; and
+- (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
+- (h) agree that, if the applicant’s circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
+- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to an immigration officer; and
+- (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer; and
+- (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer.
 
-(5) The immigration officer processing the application may require the applicant to do 1 or more of the following before the immigration officer determines the application:
+(5) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
 
 - (a) be interviewed by an immigration officer:
-- (b) produce his or her passport or other certificate of identity:
-- (c) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
-- (d) produce travel tickets to a country that the applicant has right of entry to, or other evidence of the applicant's onward travel arrangements, that the officer thinks necessary for the officer to determine the application:
-- (e) produce evidence of the applicant's funds for maintenance while in New Zealand, or evidence of sponsorship of the applicant, that the officer thinks necessary for the officer to determine the application.
+- (b) produce the applicant’s passport or other certificate of identity:
+- (c) produce further information or evidence, including—
+  - (i) photographs:
+  - (ii) travel tickets to a country that the applicant has right of entry to, or other evidence of the applicant’s onward travel arrangements:
+  - (iii) evidence of the applicant’s funds for maintenance while in New Zealand, or evidence of sponsorship of the applicant.
+
+(6) If an applicant is required to produce information or evidence under subclause (5)(b) or (c), that information or evidence must be produced in the manner (if any) specified by the immigration officer or automated electronic system.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23A: inserted, on 18 April 2014, by [regulation 11](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975256) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 23A(4)(i): amended, on 7 December 2015, by [regulation 17(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651153) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
-- Regulation 23A(4)(j): inserted, on 7 December 2015, by [regulation 17(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651153) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
-- Regulation 23A(4)(k): inserted, on 1 July 2019, by [regulation 20](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210067) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 23A(3): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23A(4): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23A(5): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23A(6): inserted, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
 </details>
 
@@ -2441,10 +2487,10 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa | 250 | 200 | 270 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (submitted by education provider) | 110 | - | - |
 | *Temporary visa—work visa* |  |  |  |  |
-| [10(1)(a)](#DLM3148131), [23AA(1) and (5)(e)](#DLM6682179) | Temporary visa application—work visa under Silver Fern Job Search immigration instructions | 410 | 410 | 410 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under Silver Fern Job Search immigration instructions | 410 | 410 | 410 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence | 580 | 580 | 580 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 3,310 | 2,800 | 3,310 |
-| [10(1)(a)](#DLM3148131), [23AA(1) and (5)(e)](#DLM6682179) | Temporary visa application—work visa under working holiday scheme | 190 | - | 190 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holiday scheme | 190 | - | 190 |
 |  | Temporary visa application—work visa under working holidaymaker extension | 190 | - | 190 |
 |  | Temporary visa application—work visa under any other category of immigration instruction | 440 | 370 | 440 |
 | *Temporary visa—related matters* |  |  |  |  |
@@ -2492,6 +2538,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 15 July 2021, by [regulation 8(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Schedule 4: amended, on 15 July 2021, by [regulation 8(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Schedule 4: amended, on 10 August 2020, by [regulation 10(1)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
 - Schedule 4: amended, on 10 August 2020, by [regulation 10(2)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
 - Schedule 4: amended, on 10 August 2020, by [regulation 10(3)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
@@ -2671,7 +2719,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155): [regulation 9](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503654)
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503643) (LI 2021/155)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations 2021](../2021/71-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS469970) (LI 2021/71)
 
