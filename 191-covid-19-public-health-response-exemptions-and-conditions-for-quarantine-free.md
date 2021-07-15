@@ -1,0 +1,109 @@
+---
+title: "COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 11) 2021"
+work: "secondary-legislation/pco-drafted/2021/191"
+number: "LI 2021/191"
+made: "2021-07-15"
+gazetted: "2021-07-15"
+---
+
+<a id="LMS523080"></a>
+
+# COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 11) 2021
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/191-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/191-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/191-covid-19-public-health-response-exemptions-and-conditions-for-quarantine-free.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/191/en/2021-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Pursuant to [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md), the Minister for COVID-19 Response gives the following notice after complying with that clause.
+
+**Notice**
+
+<a id="LMS523083"></a>
+
+#### 1 Title
+
+This notice is the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 11) 2021.
+
+<a id="LMS523084"></a>
+
+#### 2 Commencement
+
+This notice comes into force at 1.59 am on 16 July 2021.
+
+<a id="LMS523085"></a>
+
+#### 3 Principal notice
+
+This notice amends the [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md).
+
+2021-07-16
+
+[COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md)
+
+At 1.59 am (see clause 2).
+
+<a id="LMS523087"></a>
+
+#### 4 Clause 3 amended (Interpretation)
+
+In [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md), definition of **affected Australian State**, after paragraph (a), insert:
+
+> - (b) the State of Victoria
+
+<a id="LMS523088"></a>
+
+#### 5 Clause 10 amended (Person must not have been in affected Australian State at or after specified time)
+
+Replace [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) with:
+
+> (2) The condition is that the person was not in—
+>
+> - (a) the State of New South Wales at or after 10.30 pm on 26 June 2021 (New Zealand time); or
+> - (b) the State of Victoria at or after 1.59 am on 16 July 2021 (New Zealand time).
+
+<a id="LMS523089"></a>
+
+#### 6 Schedule 1 amended
+
+In [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md),—
+
+- (a) insert the Part set out in the [Schedule](#LMS523097) of this notice as the last Part; and
+- (b) make all necessary consequential amendments.
+
+<a id="LMS523097"></a>
+
+## Schedule New Part 9 inserted into Schedule 1
+
+[cl 6](#LMS523089)
+
+> ## Part 9 Provision relating to COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 11) 2021
+>
+> #### 15 QFT flights departing before commencement of Amendment Notice
+>
+> (1) Former clause 10(2) continues to apply in relation to a QFT flight that departed for New Zealand before the commencement of the Amendment Notice.
+>
+> (2) In this clause,—
+>
+> **Amendment Notice** means the COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Amendment Notice (No 11) 2021
+>
+> **former clause 10(2)** means clause 10(2) of this notice as in force immediately before the commencement of the Amendment Notice.
+
+Dated at Wellington this 15th day of July 2021.
+
+Hon Chris Hipkins,<br>Minister for COVID-19 Response.
+
+<a id="LMS523099"></a>
+
+## Explanatory note
+
+**This note is not part of the notice, but is intended to indicate its general effect.**
+
+This notice amends the [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md) (the **principal notice**). It comes into force at 1.59 am on 16 July 2021.
+
+The principal notice exempts a person who arrives in New Zealand on an aircraft undertaking a quarantine-free travel flight (or QFT flight) from the requirement in the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) for isolation or quarantine after that arrival. The exemption is subject to certain conditions.
+
+One condition is that a person must not have been in the State of New South Wales at or after 10.30 pm on 26 June 2021 (New Zealand time). This notice expands that condition so that a person also must not have been in the State of Victoria at or after 1.59 am on 16 July 2021 (New Zealand time).
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 15 July 2021.
+
+This notice is administered by the Ministry of Health.
