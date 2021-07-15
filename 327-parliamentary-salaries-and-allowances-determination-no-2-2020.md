@@ -10,7 +10,13 @@ gazetted: "2020-12-18"
 
 # Parliamentary Salaries and Allowances Determination (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/327/en/2020-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/327/en/2021-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 July 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -34,7 +40,7 @@ This determination is deemed to have come into force on 18 October 2020.
 
 This determination expires at the end of the polling day for the next general election.
 
-This determination expires at the end of the polling day for the next general election. Put in 1 September 2023 as approximate time an election might happen in 3 years time. 2023-09-01
+This determination expires at the end of the polling day for the next general election. Polling day is 14 October 2023 (see https://vote.nz/2023-general-election/about/2023-general-election/). 2023-10-15
 
 [Parliamentary Salaries and Allowances Determination (No 2) 2020](#LMS438236)
 
@@ -130,18 +136,29 @@ For the period beginning on 18 October 2020 and ending on 6 January 2021, this d
 |  |  | For each member of the party in the House of Representatives over 24 up to a maximum of 35 | 709 |
 |  |  | *plus* |  |
 |  |  | For each member of the party in the House of Representatives over 35 up to a maximum of 45 | 410 |
+|  |  | *plus* |  |
+|  |  | For each member of the party in the House of Representatives over 45 | 200 |
 |  | *Senior Government Whip* |  |  |
 |  | If a Whip referred to in one of the provisions under the heading *Whips* is also the Senior Government Whip, an additional sum is added |  | 5,108 |
 | In respect of each party whose members in the House of Representatives number not less than 25— |  |  |  |
 |  | One Junior Whip (separate from, and additional to, that party's One Whip) |  | 179,713 |
 | In respect of each party whose members in the House of Representatives number not less than 45— |  |  |  |
 |  | One Additional Junior Whip |  | 179,713 |
+| In respect of each party whose members in the House of Representatives number not less than 65— |  |  |  |
+|  | One further Additional Junior Whip |  | 179,713 |
 | *Chairpersons of select committees* |  |  |  |
 |  | Each member of Parliament who is the chairperson of a select committee |  | 179,713 |
 | *Deputy chairpersons of select committees* |  |  |  |
 |  | Each member of Parliament who is the deputy chairperson of a select committee |  | 168,992 |
 | *Other members of Parliament* |  |  |  |
 | Each other member of Parliament |  |  | 163,961 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended (with effect on 7 January 2021), on 15 July 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/190-parliamentary-salaries-and-allowances-determination-no-2-2020-amendment.md) of the Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021 (LI 2021/190).
+- Schedule 1: amended (with effect on 7 January 2021), on 15 July 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/190-parliamentary-salaries-and-allowances-determination-no-2-2020-amendment.md) of the Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021 (LI 2021/190).
+
+</details>
 
 <a id="LMS438254"></a>
 
@@ -166,6 +183,10 @@ Len Cook,<br>Member.
 <a id="LMS438259"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -225,6 +246,28 @@ No change has been made to this allowance for the entire period of this determin
 
 This determination is effective from 18 October 2020 and expires at the end of polling day for the next general election.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 December 2020.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Parliamentary Salaries and Allowances Determination (No 2) 2020 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/190-parliamentary-salaries-and-allowances-determination-no-2-2020-amendment.md) (LI 2021/190)
