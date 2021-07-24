@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2021-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2021-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2021
+**Version as at:** 24 July 2021
 
 **Assent:** 17 December 2003
 
@@ -1687,11 +1687,12 @@ An employee who intends to take sick leave or bereavement leave must notify the 
 - (b) the employee’s spouse or partner is sick or injured; or
 - (c) a person who depends on the employee for care is sick or injured.
 
-(2) An employee is entitled to 5 days’ sick leave for each of the 12-month periods specified in [section 63(2)](#DLM237158).
+(2) An employee is entitled to 10 days’ sick leave for each of the 12-month periods specified in [section 63(2)](#DLM237158).
 
 <details><summary>Amendment history</summary>
 
 - Section 65(1)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 65(2): amended, on 24 July 2021, by [section 4](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430537) of the Holidays (Increasing Sick Leave) Amendment Act 2021 (2021 No 18).
 
 </details>
 
@@ -1701,11 +1702,17 @@ An employee who intends to take sick leave or bereavement leave must notify the 
 
 (1) An employee may carry over, to any subsequent 12-month period of employment, any sick leave that has not been taken by the end of the period to which the leave relates.
 
-(2) For the purposes of subsection (1), an employee may carry over up to 15 days’ sick leave to a maximum of 20 days’ current entitlement in any year.
+(2) For the purposes of subsection (1), an employee may carry over up to 10 days’ sick leave to a maximum of 20 days’ current entitlement in any year.
 
 (3) To avoid doubt, subsection (2) does not prevent an employer from allowing an employee to carry over any enhanced or additional sick leave entitlement.
 
 1981 No 15 s 30A(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): amended, on 24 July 2021, by [section 5](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430538) of the Holidays (Increasing Sick Leave) Amendment Act 2021 (2021 No 18).
+
+</details>
 
 <a id="DLM237164"></a>
 
@@ -2595,6 +2602,41 @@ In this Part, **2018 Part** means [Part 2](../2018/21-domestic-violencevictims-p
 
 </details>
 
+<a id="LMS525329"></a>
+
+## Part 3 Provisions relating to Holidays (Increasing Sick Leave) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 24 July 2021, by [section 6(a)](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430539) of the Holidays (Increasing Sick Leave) Amendment Act 2021 (2021 No 18).
+
+</details>
+
+<a id="LMS525328"></a>
+
+#### 5 Transitional provision for existing employees
+
+(1) The amendments to [sections 65](#DLM237161) and [66](#DLM237163) in the [Holidays (Increasing Sick Leave) Amendment Act 2021](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430529) apply to existing employees as provided in this clause.
+
+(2) On and from the commencement date, when an existing employee next becomes entitled to sick leave for a 12-month period specified in [section 63(2)](#DLM237158), the employee’s entitlement under [section 65(2)](#DLM237161) for that period is 10 days’ sick leave.
+
+(3) On and from the commencement date, when an existing employee next may carry over sick leave under [section 66(1)](#DLM237163),—
+
+- (a) the employee may carry over up to 10 days’ sick leave; and
+- (b) the employee’s maximum current entitlement under [section 66(2)](#DLM237163) is 20 days.
+
+(4) In this clause,—
+
+**commencement date** means the date on which the [Holidays (Increasing Sick Leave) Amendment Act 2021](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430529) comes into force
+
+**existing employee** means an employee who is employed by the relevant employer on and from the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 24 July 2021, by [section 6(a)](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430539) of the Holidays (Increasing Sick Leave) Amendment Act 2021 (2021 No 18).
+
+</details>
+
 <a id="DLM237503"></a>
 
 ## Schedule 1 Modifications to subpart 1 of Part 2 to increase minimum entitlement to annual holidays from 1 April 2007
@@ -2838,6 +2880,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Holidays (Increasing Sick Leave) Amendment Act 2021](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430529) (2021 No 18)
 
 [Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220703) (2021 No 10)
 
