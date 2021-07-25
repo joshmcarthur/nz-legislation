@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 25 July 2021
 
 Patsy Reddy, Governor-General
 
@@ -3937,37 +3937,13 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 
 #### 179B Exemptions from stand down: COVID-19 recovery
 
-(1) This regulation applies to a benefit if the later of the following dates occurs on or after 23 November 2020 and before 25 July 2021:
-
-- (a) the date the applicant became entitled to receive the benefit; and
-- (b) the date the application for the benefit was received.
-
-(2) The benefit commences under subclause (3) only if the application for the benefit was received within 28 days after the date on which the applicant became entitled to receive it and the benefit is—
-
-- (a) sole parent support; or
-- (b) a supported living payment; or
-- (c) jobseeker support granted on the ground of health condition, injury, or disability; or
-- (d) jobseeker support granted to a sole parent, or to a person to whom [section 30(1)(e)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783167) of the Act (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
-- (e) jobseeker support granted to a person who has recently lost the financial support of the person’s spouse or partner because of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
-- (f) a youth payment; or
-- (g) a young parent payment.
-
-(3) The benefit commences on whichever of the following occurs later:
-
-- (a) the date on which the applicant became entitled to receive it:
-- (b) the day after the date on which the applicant’s employment ceased.
-
-(4) If the benefit does not commence under subclause (3), the benefit commences on whichever of the following occurs last:
-
-- (a) the date on which the applicant became entitled to receive it:
-- (b) the day after the date on which the applicant’s employment ceased:
-- (c) the date on which the application for it was received.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 179B: inserted, on 10 August 2020, by [regulation 4](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379815) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+- Regulation 179B: revoked, on 25 July 2021, by [regulation 5](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379816) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS96697"></a>
 
@@ -8049,7 +8025,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): [sections 10–13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726), [16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709)
 
-Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138)
+[Social Security (Income and Assets Exemption) Amendment Regulations 2021](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501526) (LI 2021/138)
 
 [Social Security Amendment Regulations (No 2) 2021](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486914) (LI 2021/121)
 
