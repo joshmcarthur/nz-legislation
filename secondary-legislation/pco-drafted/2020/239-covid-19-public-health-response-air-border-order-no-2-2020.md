@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2021
+**Version as at:** 26 July 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -344,9 +344,12 @@ Nothing in this order limits or affects the immunities of any foreign military a
 - (a) the certificate was obtained from the suitably qualified health practitioner at the airport from which the aircraft departed; and
 - (b) a declaration was made by, or on behalf of, the passenger that the symptoms concerned developed less than 12 hours before the scheduled time of that departure.
 
+(4) Nothing in subclause (1)(a)(ii) or (b)(ii) applies in relation to a person who is exempted from [clause 8](#LMS403374) by an exemption under [clause 11](#LMS439166).
+
 <details><summary>Amendment history</summary>
 
 - Clause 7D: inserted, at 11.59 pm on 18 April 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+- Clause 7D(4): inserted, at 11.59 pm on 26 July 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
 
 </details>
 
@@ -508,6 +511,10 @@ Nothing in this order limits or affects the immunities of any foreign military a
 
 (5) A failure to comply with subclause (1AAA), (1), (2), or (4) is an infringement offence (*see* [section 26(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
 
+**Exclusion for diplomatic and consular officials, etc**
+
+(5A) Nothing in subclause (1AAA) or (4) applies in relation to a person who is exempted from [clause 8](#LMS403374) by an exemption under [clause 11](#LMS439166).
+
 **Definitions**
 
 (6) In this clause,—
@@ -530,6 +537,8 @@ Nothing in this order limits or affects the immunities of any foreign military a
 - Clause 8B(1AAA): inserted, at 11.59 pm on 25 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
 - Clause 8B(4): replaced, at 11.59 pm on 25 July 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
 - Clause 8B(5): amended, at 11.59 pm on 25 July 2021, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
+- Clause 8B(5A) heading: inserted, at 11.59 pm on 26 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
+- Clause 8B(5A): inserted, at 11.59 pm on 26 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
 - Clause 8B(6) **relevant official** paragraph (d): inserted, at 11.59 pm on 25 July 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
 
 </details>
@@ -1843,6 +1852,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) (LI 2021/197)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) (LI 2021/196)
 
