@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2021
+**Version as at:** 29 July 2021
 
 Silvia Cartwright, Governor-General
 
@@ -196,6 +196,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 (5) A business that is involved in telecommunications infrastructure or services is a SIB if it provides telecommunications services (as defined in [section 3](../../../act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013).
 
+**Financial institutions and financial market infrastructure**
+
+(5A) A business that is a financial institution or is involved in financial market infrastructure is a SIB if the business—
+
+- (a) is carried on by a registered bank (as defined in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989) and the value of the bank’s assets is at least $80 billion; or
+- (b) operates an FMI that is designated under [section 20](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS155985) of the Financial Market Infrastructures Act 2021 by a designation notice that specifies that the FMI is systemically important (within the meaning of those terms in that Act).
+
 **Irrigation**
 
 (6) A business that is involved in an irrigation scheme is a SIB if—
@@ -218,6 +225,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Regulation 3C: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 3C(5A) heading: inserted, on 29 July 2021, by [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 3C(5A): inserted, on 29 July 2021, by [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 
 </details>
 
@@ -2437,7 +2446,7 @@ A’s consent also relates to other interests in securities.
 
 **Land owned by governance entity of collective group of Māori under specified enactments**
 
-(2) The following enactments are specified for the purposes of row 10 of Table 2:
+(2) The following enactments are specified for the purposes of row 10 of table 2:
 
 - (a) [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md#DLM210308):
 - (b) [Maori Purposes Act 1934](../../../act/public/1934/37-native-purposes-act-1934.md#DLM217510):
@@ -2451,7 +2460,7 @@ A’s consent also relates to other interests in securities.
 
 **Reserves managed by governance entity of collective group of Māori under specified enactments**
 
-(3) The following enactments are specified for the purposes of row 11 of Table 2:
+(3) The following enactments are specified for the purposes of row 11 of table 2:
 
 - (a) [Maori Purposes Act 1934](../../../act/public/1934/37-native-purposes-act-1934.md#DLM217510):
 - (b) [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md#DLM210308):
