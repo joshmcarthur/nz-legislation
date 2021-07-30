@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2021-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 July 2021
 
 Anand Satyanand, Governor-General
 
@@ -163,12 +163,24 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM1412558"></a>
 
-#### 5 Applications for licences
+#### 5 Applications for licences and application fees
 
-Every application for a licence must be made, on a form provided by the Secretary for the purpose,—
+(1) Every application for a licence must be made, on a form provided by the Secretary for the purpose,—
 
 - (a) by the service provider, where the service provider is 1 individual person; and
 - (b) by 1 individual person on behalf of the service provider, where the service provider is a body corporate or body of persons.
+
+(2) The application must be accompanied by an application fee of $2,817.50.
+
+(3) The fee is inclusive of goods and services tax and is non-refundable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: amended, on 30 July 2021, by [regulation 4(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 5(2): inserted, on 30 July 2021, by [regulation 4(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 5(3): inserted, on 30 July 2021, by [regulation 4(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+
+</details>
 
 <a id="DLM1412559"></a>
 
@@ -203,13 +215,14 @@ Every application must be accompanied by a declaration made by the applicant set
 - (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
 - (e) any prohibition issued under any enactment on acting as a company director:
 - (f) any previous involvement in the provision of education and care services in respect of which—
-  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act has been refused; or
+  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (as it read immediately before its repeal) has been refused; or
   - (ii) a licence issued under any of those regulations has been suspended or cancelled:
 - (g) any other matter the Secretary considers relevant and in respect of which the Secretary requires a declaration.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7(c): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Regulation 7(f)(i): amended, on 30 July 2021, by [regulation 5](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510065) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 
 </details>
 
@@ -229,13 +242,14 @@ For the purpose of determining whether the individual who is the applicant and e
 - (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
 - (e) any prohibition issued under any enactment on acting as a company director:
 - (f) any previous involvement in the provision of education and care services in respect of which—
-  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act has been refused; or
+  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (as it read immediately before its repeal) has been refused; or
   - (ii) a licence issued under any of these regulations has been suspended or cancelled:
 - (g) any other matter that the Secretary considers relevant.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(c) amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Regulation 8(c): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Regulation 8(f)(i): amended, on 30 July 2021, by [regulation 6](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510066) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 
 </details>
 
@@ -369,12 +383,11 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 - (a) the early childhood service for which the licence was issued does not comply with these regulations; or
 - (b) the early childhood service for which the licence was issued does not comply with all the conditions subject to which its licence was issued; or
 - (c) a complaint has been lodged against the service provider alleging non-compliance with these regulations, and the Secretary considers that the complaint warrants investigation; or
-- (d) within a reasonable time after getting a written direction from the Secretary under these regulations, the service provider for a licensed early childhood service has not complied with it.
+- (ca) an incident involving a child has occurred at the early childhood service for which the licence was issued, and the Secretary considers that the incident warrants investigation; or
+- (d) the service provider for a licensed early childhood service has not complied with a written direction from the Secretary under these regulations (other than a written direction issued under [regulation 54A](#LMS528223)) within a reasonable time; or
+- (e) the service provider for a licensed early childhood service has not complied with a written direction from the Secretary under [regulation 54A](#LMS528223) within the time specified in that direction.
 
-(2) If the Secretary reclassifies a licence under subclause (1),—
-
-- (a) the service provider must give the Secretary the licence immediately on receipt of the notice from the Secretary under subclause (1) (except where the reclassification is in respect of a suspended licence); and
-- (b) the Secretary must immediately forward to the service provider a provisional licence.
+(2) If the Secretary reclassifies a licence under subclause (1), the Secretary must immediately forward to the service provider a provisional licence.
 
 (3) A written notice of reclassification may be given under subclause (1) at any time until the licence being reclassified has expired (including during any period while the licence remains in force after an application for renewing that licence has been made under [regulation 37](#DLM1412600)).
 
@@ -382,6 +395,10 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(1)(ca): inserted, on 30 July 2021, by [regulation 8(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(1)(d): replaced, on 30 July 2021, by [regulation 8(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(1)(e): inserted, on 30 July 2021, by [regulation 8(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(2): replaced, on 30 July 2021, by [regulation 8(3)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 15(4): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -651,18 +668,13 @@ Every licence must be—
 
 #### 25 Licensing fee
 
-(1) The Secretary must not issue a licence unless the service provider has paid the Secretary a fee of $2,756.25.
-
-(2) The fee is inclusive of goods and services tax.
-
-(3) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 25: substituted, on 24 September 2009, by [regulation 4(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284426) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
-- Regulation 25(3): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 25: revoked, on 30 July 2021, by [regulation 9](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510069) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1412587"></a>
 
@@ -784,15 +796,21 @@ Every licence must be—
 
 (2) If satisfied that a licensed early childhood service is no longer under the control of its licensed service provider, the Secretary may, by written notice to the licensed service provider, suspend the service’s licence.
 
-(3) If satisfied that the service provider for a licensed early childhood service has not given the service’s licence to the Secretary after it has been reclassified as a provisional licence (as required by [regulation 15(2)(a)](#DLM1412573)), the Secretary may, by written notice to the service provider, suspend the service’s licence.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(3): revoked, on 30 July 2021, by [regulation 10](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510070) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+
+</details>
 
 <a id="DLM1412593"></a>
 
 #### 31 Effect and consequences of suspension
 
-(1) A suspension under [regulation 30(1)](#DLM1412592) takes effect on a day specified in the notice effecting it, and may be immediate.
+(1) A suspension under [regulation 30](#DLM1412592) takes effect on a day specified in the notice effecting it, and may be immediate.
 
-(2) A suspension under [regulation 30(2)](#DLM1412592) or (3) takes effect on a day (at least 21 days after the day on which the notice effecting it is given) specified in that notice.
+(2) *\[Revoked\]*
 
 (3) A notice suspending a licence must specify the conditions under which the suspension will be revoked.
 
@@ -802,6 +820,13 @@ Every licence must be—
 
 - (a) revoke the suspension and (if the Secretary has custody of the licence) return the licence to the service provider; or
 - (b) revoke the suspension and reclassify the licence as a provisional licence under [regulation 15](#DLM1412573).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 30 July 2021, by [regulation 11(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510071) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 31(2): revoked, on 30 July 2021, by [regulation 11(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510071) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+
+</details>
 
 ### Cancellation
 
@@ -1331,6 +1356,29 @@ This subpart applies to each licensed service provider.
 
 </details>
 
+<a id="LMS528223"></a>
+
+#### 54A Secretary may direct service provider to remedy immediate health and safety risk
+
+(1) The Secretary may, in writing, direct the service provider of a licensed service to remedy any thing or activity that is an immediate risk to the health and safety of any person (an **immediate health and safety risk**) and that, in the opinion of the Secretary,—
+
+- (a) is, or is likely to be, a breach of these regulations; and
+- (b) is capable of being remedied safely while the relevant early childhood service continues to operate.
+
+(2) In directing the service provider of a licensed service to remedy an immediate health and safety risk, the Secretary may impose any conditions that the Secretary thinks fit relating to the risk and the continued operation of the service.
+
+(3) The direction must include the date by which the service provider is to have remedied the immediate health and safety risk, which must be a date no later than 10 working days after the date of the direction.
+
+(4) For the avoidance of doubt, a failure to comply with a written direction under this regulation may result in the reclassification of the service’s licence as a provisional licence under [regulation 15](#DLM1412573) or the suspension of the service’s licence under [regulation 30](#DLM1412592).
+
+(5) This regulation does not limit the powers of the Secretary to reclassify a licence as a provisional licence under [regulation 15](#DLM1412573) or suspend a licence under [regulation 30](#DLM1412592).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54A: inserted, on 30 July 2021, by [regulation 14](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510076) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+
+</details>
+
 <a id="DLM1412630"></a>
 
 #### 55 Secretary may request health reports
@@ -1399,18 +1447,18 @@ The service provider for a licensed hospital-based education and care service mu
 
 [r 44(1)(a)](#DLM1412611)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 30 July 2021, by [regulation 15](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510077) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+
+</details>
+
 |  |  |
 | --- | --- |
 | **Service** | **Requirement** |
-| All services | Person responsible must hold recognised qualification |
-| All services recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) | 50% of required staff must hold recognised qualification |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1: amended, on 9 January 2020, by [regulation 6](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288083) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
-- Schedule 1: amended, on 1 February 2009, by [regulation 26](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808330) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-
-</details>
+| Licensed education and care centres affiliated with Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa<br>Licensed education and care centres affiliated with Te Kōhanga Reo National Trust | Person responsible must hold recognised qualification |
+| Licensed home-based education and care services<br>Licensed hospital-based education and care services<br>Licensed education and care centres not affiliated with either of the following:<br>- Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa:<br>- Te Kōhanga Reo National Trust | Person responsible must hold recognised qualification and practising certificate |
+| All services recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) | Fifty percent of required staff must hold recognised qualification |
 
 <a id="DLM1412637"></a>
 
@@ -1625,6 +1673,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Early Childhood Services) Amendment Regulations 2021](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510058) (LI 2021/169)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
