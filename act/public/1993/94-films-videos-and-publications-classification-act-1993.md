@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2020-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 August 2020
+**Version as at:** 1 August 2021
 
 **Assent:** 26 August 1993
 
@@ -53,7 +53,7 @@ In this Act, unless the context otherwise requires,—
 
 **advertising poster** means any poster, placard, photograph, or other printed pictorial matter that is intended for use in the advertising of any publication (other than a film) to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster
 
-**approved self-rating system** means a system approved by the Chief Censor under section 46G for use by a specified CVoD provider to rate and label the provider’s commercial video on-demand content
+**approved self-rating system** means a system approved by the Chief Censor under [section 46G](#LMS528802) for use by a specified CVoD provider to rate and label the provider’s commercial video on-demand content
 
 **authorised distributor**, in relation to a publication, means—
 
@@ -122,9 +122,15 @@ A short film made available to a person who has been given access to a catalogue
 
 and **public exhibition** has a corresponding meaning
 
-**film** means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images; and includes any part of any film, and any copy or part of a copy of the whole or any part of a film
+**film**—
 
-**film poster** means any poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use in the advertising or exhibition of any film to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster
+- (a) means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images, and includes any part of any film, and any copy or part of a copy of the whole or any part of a film; and
+- (b) includes video on-demand content
+
+**film poster**—
+
+- (a) means any poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use in the advertising or exhibition of any film to the public, and includes a miniature representation of the whole or part of any such poster, and also includes any enlarged representation of the whole or any part of any such poster; but
+- (b) does not include a poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use to advertise commercial video on-demand content
 
 **Information Unit** means the Information Unit established under [section 88](#DLM313869)
 
@@ -230,6 +236,8 @@ and **public supply** has a corresponding meaning
 
 - Section 2 **approved self-rating system**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **commercial video on-demand content**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 **film**: replaced, on 1 August 2021, by [section 4(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 **film poster**: replaced, on 1 August 2021, by [section 4(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **Inspector**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2 **label**: amended, on 21 May 2005, by [section 3(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **newspaper**: substituted, on 27 April 1995, by [section 3](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359360) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
@@ -420,12 +428,15 @@ This Act binds the Crown.
 - (a) a label has been issued in respect of that film; and
 - (b) the requirements of this Act and of any regulations made under this Act with respect to the display and advertising of the contents of that label are complied with.
 
+(3) Subsections (1) and (2) do not apply to a film that is commercial video on-demand content offered by a specified CVoD provider, and [section 46C](#LMS528798) applies instead.
+
 1983 No 130 ss 7, 8; 1987 No 85 s 5
 
 <details><summary>Amendment history</summary>
 
 - Section 6(1)(b): replaced, on 1 October 2012, by [section 5(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444209) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 6(2)(b): replaced, on 1 October 2012, by [section 5(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444209) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 6(3): inserted, on 1 August 2021, by [section 11](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294287) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 
 </details>
 
@@ -447,7 +458,7 @@ This Act binds the Crown.
 
 #### 8 Films exempt from labelling requirements
 
-(1) Subject to subsections (2) and (3), [section 6](#DLM313425) does not apply in respect of any of the following films:
+(1) Subject to subsections (2) and (3), [sections 6](#DLM313425) and [46C](#LMS528798) do not apply in respect of any of the following films:
 
 - (a) any film owned, produced, or sponsored by, and relating to the policy, functions, or operations of,—
   - (i) any government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
@@ -468,16 +479,31 @@ This Act binds the Crown.
 - (n) any film depicting wholly or mainly travel:
 - (o) any film depicting wholly or mainly cultural activities:
 - (p) any film intended for supply or exhibition solely to ethnic organisations:
-- (q) any video game.
+- (q) any video game:
+- (r) any video on-demand content made available by a person who is not a specified CVoD provider:
+- (s) any video on-demand content made available by a specified CVoD provider that was uploaded by a user to the provider’s platform, and that was not commissioned by the provider.
 
-(2) The Chief Censor may, at any time, require any person who proposes to exhibit to the public or supply to the public any film of a class mentioned in subsection (1), or who has exhibited to the public or supplied to the public any such film, to make an application under [section 9](#DLM313429) for the issue of a label in respect of that film.
+(2) The Chief Censor may, at any time, require any person to make an application under [section 9](#DLM313429) for the issue of a label in respect of a film of a class mentioned in subsection (1) if,—
 
-(3) Nothing in subsection (1) exempts any film from the requirements of [section 6](#DLM313425) if—
+- (a) in the case of video on-demand content, the person has made the content available to persons in New Zealand, or proposes to do so; or
+- (b) in any other case, the person has exhibited or supplied the film to the public, or proposes to do so.
+
+(3) Nothing in subsection (1) exempts any film from the requirements of [section 6](#DLM313425) or [46C](#LMS528798) if—
 
 - (a) the film is a restricted publication; or
 - (b) the Chief Censor has required the film to be submitted to the labelling body under subsection (2).
 
 1983 No 130 ss 9–12; 1987 No 85 s 6; 1990 No 58 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 1 August 2021, by [section 6(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294272) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(1)(r): inserted, on 1 August 2021, by [section 6(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294272) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(1)(s): inserted, on 1 August 2021, by [section 6(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294272) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(2): replaced, on 1 August 2021, by [section 6(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294272) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(3): amended, on 1 August 2021, by [section 6(4)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294272) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
 
 ### Issue of labels
 
@@ -488,12 +514,13 @@ This Act binds the Crown.
 (1) Subject to subsection (2), the following persons may apply to the labelling body for the issue of a label in respect of a film:
 
 - (a) any person who is engaged in the production, distribution, public supply, or public exhibition of films:
-- (b) any person who proposes to supply to the public or exhibit to the public the film in respect of which the application is made.
+- (b) any person who proposes to supply to the public or exhibit to the public the film in respect of which the application is made:
+- (c) any specified CVoD provider.
 
-(2) Subsection (1) does not apply to any film—
+(2) Subsection (1) does not apply to—
 
-- (a) in respect of which a label has already been issued under this Act; or
-- (b) that has been classified under this Act as objectionable.
+- (a) any film in respect of which a label has already been issued under this Act (except any film for which a label has been issued by a specified CVoD provider using an approved self-rating system); or
+- (b) any film that has been classified under this Act as objectionable.
 
 (3) Subject to subsection (4), every application under subsection (1) shall be accompanied by—
 
@@ -503,6 +530,13 @@ This Act binds the Crown.
 (4) The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection (3)(a).
 
 1983 No 130 s 8; 1987 No 85 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(c): inserted, on 1 August 2021, by [section 12(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294288) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 9(2): replaced, on 1 August 2021, by [section 12(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294288) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
 
 <a id="DLM313430"></a>
 
@@ -526,6 +560,20 @@ This Act binds the Crown.
 For the purposes of this Part, the rating and description (if any) assigned to any film under [section 10](#DLM313430) shall apply to every copy of that film that is identical in content with it, whether or not the copy is in a different gauge or a different technical form.
 
 1983 No 130 s 8(5)–(8); 1987 No 85 s 13(3)
+
+<a id="LMS528825"></a>
+
+#### 11A Classification Office must provide film database
+
+(1) The Classification Office must provide and maintain a database of films that have been labelled under this Act and that includes the prescribed information in respect of each film.
+
+(2) The Classification Office must make the database available for public inspection at all reasonable times, free of charge, by publishing it on an Internet site maintained by, or on behalf of, the Classification Office.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 August 2021, by [section 13](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS346865) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
 
 <a id="DLM313432"></a>
 
@@ -819,7 +867,7 @@ For the purposes of this Act, the classification given to a publication under [s
 
   or both, must not be publicly displayed in any place in which the publication is available for supply, and must be shown in that place only to persons who make a direct request for the publication or, as the case requires, the poster.
 
-(5) The conditions that may be imposed pursuant to this section in respect of the public display of a film are as follows:
+(5) The conditions that may be imposed pursuant to this section in respect of the public display of a film (other than a film that is video on-demand content) are as follows:
 
 - (a) that—
   - (i) the film; or
@@ -834,10 +882,21 @@ For the purposes of this Act, the classification given to a publication under [s
 
   or both, must not be publicly displayed in any place in which the film is available for supply, and must be shown in that place only to persons who make a direct request for the film or, as the case requires, the poster.
 
+(6) The conditions that may be imposed pursuant to this section in respect of the display of advertising material for video on-demand content that has a restricted classification are as follows:
+
+- (a) that the advertisement must indicate the classification and any description assigned to the content by way of a label displayed in a manner specified by the Classification Office:
+- (b) that the advertisement may only be displayed, broadcast, or otherwise published, or must not be displayed, broadcast, or published—
+  - (i) in places or media specified by the Classification Office:
+  - (ii) at or between times specified by the Classification Office:
+  - (iii) in association with other advertising or media content of a type specified by the Classification Office:
+  - (iv) in circumstances specified by the Classification Office.
+
 <details><summary>Amendment history</summary>
 
 - Section 27(4)(a): substituted, on 21 May 2005, by [section 12(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333275) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 27(4)(a)(ii): amended, on 1 October 2012, by [section 6](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444210) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 27(5): amended, on 1 August 2021, by [section 14(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343505) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 27(6): inserted, on 1 August 2021, by [section 14(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343505) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 
 </details>
 
@@ -977,9 +1036,16 @@ Where, pursuant to subsection (2) or subsection (4) of [section 33](#DLM313469),
 
 (1) Where the Classification Office has examined and classified a film submitted to it pursuant to [section 12](#DLM313434), the Classification Office shall, subject to subsection (4) and to [section 34(b)](#DLM313470), direct the labelling body to issue a label in respect of that film.
 
-(2) Where the Classification Office has examined and classified a film submitted to it under [section 13](#DLM313436) or [section 42](#DLM313486), or referred to it pursuant to [section 29(1)](#DLM313463) or [section 41(3)](#DLM313484), the Classification Office may, subject to [section 34(b)](#DLM313470), if the Classification Office is satisfied that the film is available for public supply or public exhibition, or is intended to be made available for public supply or public exhibition, direct the labelling body to issue a label in respect of that film.
+(1A) If the Classification Office has examined and classified commercial video on-demand content referred to it by a specified CVoD provider pursuant to [section 46E(3)](#LMS528800), the Classification Office must, subject to subsection (4) and to [section 34(b)](#DLM313470), direct the specified CVoD provider to issue a label in respect of the content.
 
-(3) Every direction under subsection (1) or subsection (2) shall specify, in respect of the film,—
+(2) If the Classification Office has examined and classified a film submitted to it under [section 13](#DLM313436) or [42](#DLM313486), or referred to it under [section 29(1)](#DLM313463) or [41(3)](#DLM313484), the Classification Office may,—
+
+- (a) in the case of commercial video on-demand content made available, or intended to be made available, by a specified CVoD provider, direct the provider to issue a label in respect of that content; or
+- (b) in any other case, if the Classification Office is satisfied that the film is available for public supply or public exhibition, or is intended to be made available for public supply or public exhibition, direct the labelling body to issue a label in respect of that film.
+
+(2A) Subsection (2) is subject to subsection (4) and [section 34(b)](#DLM313470).
+
+(3) Every direction under subsection (1), (1A), or (2) shall specify, in respect of the film,—
 
 - (a) either,—
   - (i) where the Classification Office has classified the film as unrestricted, the rating to be assigned to that film; or
@@ -987,11 +1053,22 @@ Where, pursuant to subsection (2) or subsection (4) of [section 33](#DLM313469),
 - (b) where appropriate, the description to be assigned to that film; and
 - (c) where, pursuant to [section 27](#DLM313459), the Classification Office has imposed conditions on the public display of the film, or any film poster relating to the film, or both, those conditions.
 
-(4) The Classification Office shall not direct the labelling body to issue a label in respect of any film that the Classification Office has classified as objectionable.
+(4) The Classification Office shall not direct the labelling body or a specified CVoD provider to issue a label in respect of any film that the Classification Office has classified as objectionable.
 
-(5) Where, under subsection (2), the Classification Office directs the labelling body to issue a label in respect of any film, any label previously issued in respect of that film by the labelling body, and any previous direction by the Classification Office to the labelling body to issue a label in respect of that film, shall, for the purposes of this Act, be deemed to be cancelled.
+(5) If, under subsection (2), the Classification Office directs the labelling body or a specified CVoD provider to issue a label in respect of any film, any label previously issued in respect of that film by the labelling body or specified CVoD provider, and any previous direction by the Classification Office to the labelling body or specified CVoD provider to issue a label in respect of that film, must, for the purposes of this Act, be deemed to be cancelled.
 
 1987 No 85 s 25(2)–(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1A): inserted, on 1 August 2021, by [section 15(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294289) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 36(2): replaced, on 1 August 2021, by [section 15(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294289) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 36(2A): inserted, on 1 August 2021, by [section 15(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294289) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 36(3): amended, on 1 August 2021, by [section 15(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294289) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 36(4): amended, on 1 August 2021, by [section 15(4)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294289) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 36(5): replaced, on 1 August 2021, by [section 15(5)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294289) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
 
 <a id="DLM313474"></a>
 
@@ -1073,7 +1150,7 @@ the Classification Office may include, as part of the terms of that order, such 
 - (a) the reasons for the decision; and
 - (b) the classification given to the publication; and
 - (c) where, pursuant to [section 27](#DLM313459), the Classification Office has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions; and
-- (d) in the case of a film, the terms of any direction given to the labelling body under [section 36](#DLM313473) to issue a label in respect of that film:
+- (d) in the case of a film, the terms of any direction given to the labelling body or a specified CVoD provider under [section 36](#DLM313473) to issue a label in respect of that film:
 - (e) in the case of a publication (other than a film) that is the subject of a condition imposed pursuant to [section 27(4)(a)](#DLM313459), the terms of any direction given to the labelling body under [section 36A(2)](#DLM313474) to issue a label in respect of that publication.
 
 (3) Every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of any notice given pursuant to this section.
@@ -1083,6 +1160,7 @@ the Classification Office may include, as part of the terms of that order, such 
 <details><summary>Amendment history</summary>
 
 - Section 38(2)(d): substituted, on 21 May 2005, by [section 14](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333278) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 38(2)(d): amended, on 1 August 2021, by [section 16](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343389) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 38(2)(e): added, on 21 May 2005, by [section 14](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333278) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
 </details>
@@ -1306,6 +1384,200 @@ may exempt that class of persons or that person from the provisions of this Act 
 In any prosecution for an offence against this Act, the burden of proving that the defendant was exempted under [section 44](#DLM313491) and was acting in accordance with the terms of the exemption shall be on the defendant.
 
 1963 No 22 s 31(2); 1987 No 85 s 64(2)
+
+<a id="LMS528806"></a>
+
+## Part 3A Labelling requirements for specified CVoD providers’ commercial video on-demand content
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528796"></a>
+
+#### 46A Purpose of Part
+
+The purpose of this Part is to reduce the risk of psychological and physical harm to people who view commercial video on-demand content, particularly vulnerable people and children, by enabling informed viewing decisions through requiring consistent and informative content labelling by specified CVoD providers.
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528797"></a>
+
+#### 46B Extraterritorial application to specified CVoD providers
+
+This Act, and any regulations made under it, apply in respect of commercial video on-demand content that is made available in New Zealand by a specified CVoD provider, regardless of whether the provider is resident or incorporated in New Zealand or outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 46B: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528798"></a>
+
+#### 46C Duty to label commercial video on-demand content
+
+(1) Before making commercial video on-demand content available to persons in New Zealand, a specified CVoD provider must ensure that the content has been labelled in accordance with this Act.
+
+(2) The label must be displayed in the prescribed manner and must include any classification or rating assigned to the content and any description assigned to the content.
+
+(3) This section is subject to [section 8](#DLM313427).
+
+<details><summary>Amendment history</summary>
+
+- Section 46C: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528799"></a>
+
+#### 46D Content previously labelled or classified
+
+(1) If a specified CVoD provider intends to make commercial video on-demand content available to persons in New Zealand and a label for that content has previously been issued under this Act, the provider must issue a label that contains the same classification or rating and the same description (if any) that was contained in the label that was previously issued.
+
+(2) If a specified CVoD provider intends to make commercial video on-demand content available to persons in New Zealand and that content has previously been classified under this Act, but no label has been issued for that content, the provider must refer that content to the Classification Office for a direction under [section 36](#DLM313473).
+
+(3) Subsections (1) and (2) apply irrespective of whether the content is in the same technical form or a different technical form.
+
+<details><summary>Amendment history</summary>
+
+- Section 46D: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528800"></a>
+
+#### 46E Content not previously labelled or classified
+
+(1) If a specified CVoD provider intends to make available to persons in New Zealand commercial video on-demand content to which a label has not been assigned under this Act, the provider must label the commercial video on-demand content by—
+
+- (a) using an approved self-rating system; or
+- (b) applying to the labelling body under [section 9(1)](#DLM313429) for the issue of a label in respect of that content.
+
+(2) Unless the approved self-rating system used by the provider identifies the commercial video on-demand content as potentially being objectionable, the provider must apply the label generated by the approved self-rating system.
+
+(3) If the approved self-rating system used by the provider identifies the commercial video on-demand content as potentially being objectionable, the provider must refer that content to the Classification Office for classification.
+
+<details><summary>Amendment history</summary>
+
+- Section 46E: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528801"></a>
+
+#### 46F How ratings and descriptions must be determined
+
+(1) The rating and description assigned to commercial video on-demand content by a specified CVoD provider using an approved self-rating system must be consistent with the purpose of this Part, taking into account all of the following factors:
+
+- (a) the dominant effect of the content as a whole:
+- (b) the persons, classes of persons, or age groups of the persons to whom the content is intended or is likely to be made accessible:
+- (c) the extent to which, and the manner in which, the content deals with sex, horror, crime, terrorism, cruelty, violence, torture, sexual violence, sexualisation of children, self-harm, or offensive language or behaviour:
+- (d) whether and how the content—
+  - (i) degrades or dehumanises or demeans any person:
+  - (ii) represents (whether directly or by implication) that members of any particular class of the public are inherently inferior to other members of the public by reason of any characteristic of members of that class, being a characteristic that is a prohibited ground of discrimination specified in [section 21(1)](82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993:
+- (e) any other aspect of the content which is likely to be of concern to parents and young people or to cause harm to persons who view that content:
+- (f) any literary, artistic, social, cultural, educational, or scientific importance, merit, or value of the content:
+- (g) any other factors prescribed in regulations.
+
+(2) The rating must indicate whether the content is—
+
+- (a) suitable for all audiences; or
+- (b) suitable for all audiences with parental guidance for children; or
+- (c) suitable for mature audiences; or
+- (d) unsuitable for audiences under a specified age.
+
+(3) The description, if applicable, must—
+
+- (a) be in the prescribed form; and
+- (b) describe those aspects of the content that are likely to be of concern to parents and young people or to cause harm to persons who view it.
+
+<details><summary>Amendment history</summary>
+
+- Section 46F: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528802"></a>
+
+#### 46G Approval of providers’ self-rating systems
+
+(1) A specified CVoD provider may apply to the Chief Censor for approval of a system to be used by the provider to rate and label the provider’s commercial video on-demand content.
+
+(2) Every application must contain the prescribed information and be accompanied by the prescribed fee (if any).
+
+(3) The Chief Censor may approve the self-rating system for use by the provider if the Chief Censor is satisfied that use of the system will enable the provider to meet the requirements of [section 46F](#LMS528801).
+
+(4) The Chief Censor’s approval may be subject to any terms and conditions that the Chief Censor considers are necessary for the purposes of subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 46G: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528803"></a>
+
+#### 46H Chief Censor must annually review approved self-rating systems
+
+(1) The Chief Censor must annually review each approved self-rating system used by a specified CVoD provider.
+
+(2) A specified CVoD provider must pay the prescribed fee (if any) for the annual review.
+
+<details><summary>Amendment history</summary>
+
+- Section 46H: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528804"></a>
+
+#### 46I Suspension and cancellation of approvals
+
+(1) The Chief Censor may, at any time, give notice to a specified CVoD provider that the approval of the self-rating system used by the provider is suspended if the Chief Censor considers that the provider is not using the self-rating system in accordance with any terms and conditions of the approval.
+
+(2) A notice under subsection (1) must specify the reasons for the suspension.
+
+(3) The Chief Censor may cancel the approval if—
+
+- (a) the Chief Censor has notified the specified CVoD provider of a suspension in accordance with subsections (1) and (2) and given the provider a reasonable opportunity to address the Chief Censor’s concerns; and
+- (b) the provider has failed to address those concerns.
+
+(4) If an approval is suspended under this section, during the period of suspension, the system to which the approval relates is not an approved self-rating system.
+
+(5) If an approval is cancelled under this section, the system to which the approval relates is not an approved self-rating system from the date of the cancellation.
+
+<details><summary>Amendment history</summary>
+
+- Section 46I: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
+
+<a id="LMS528805"></a>
+
+#### 46J Complaints process
+
+(1) Any person may complain to the Chief Censor about the rating or description assigned by a specified CVoD provider to commercial video on-demand content.
+
+(2) After receiving a complaint, the Chief Censor may—
+
+- (a) refer the complaint to the provider, along with any comment or recommendation the Chief Censor considers appropriate, and require the provider to consider the complaint and respond to the complainant; or
+- (b) classify the content under [section 13(3)](#DLM313436); or
+- (c) decline to take further action, if the Chief Censor considers that the content has been correctly labelled.
+
+(3) After making a decision in accordance with subsection (2), the Chief Censor must advise the person who made the complaint of the decision and the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 46J: inserted, on 1 August 2021, by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+</details>
 
 <a id="DLM313494"></a>
 
@@ -1899,7 +2171,7 @@ The functions of the labelling body are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 74(2): substituted, on 3 June 1998, by [section 2](../1998/45-films-videos-and-publications-classification-amendment-act-1998.md#DLM426607) of the Films, Videos, and Publications Classifications Amendment Act 1998 (1998 No 45).
+- Section 74(2): substituted, on 3 June 1998, by [section 2](../1998/45-films-videos-and-publications-classification-amendment-act-1998.md#DLM426607) of the Films, Videos, and Publications Classification Amendment Act 1998 (1998 No 45).
 
 </details>
 
@@ -1944,9 +2216,9 @@ The functions of the labelling body are as follows:
 
 - (a) to determine the classification of any publication submitted to it under this Act:
 - (aa) to support and facilitate the development by specified CVoD providers of approved self-rating systems:
-- (ab) to provide and maintain a database of films (*see* section 11A):
-- (ac) to support the Chief Censor to approve self-rating systems developed by specified CVoD providers for their use to label commercial video on-demand content (*see* section 46G) and to monitor the operation of, and results of the use of, those approved self-rating systems:
-- (ad) to support the Chief Censor to review approved self-rating systems used by specified CVoD providers (*see* section 46H):
+- (ab) to provide and maintain a database of films (*see* [section 11A](#LMS528825)):
+- (ac) to support the Chief Censor to approve self-rating systems developed by specified CVoD providers for their use to label commercial video on-demand content (*see* [section 46G](#LMS528802)) and to monitor the operation of, and results of the use of, those approved self-rating systems:
+- (ad) to support the Chief Censor to review approved self-rating systems used by specified CVoD providers (*see* [section 46H](#LMS528803)):
 - (b) to determine any question relating to the character of a publication referred to it by a court pursuant to [section 29(1)](#DLM313463) or [section 41(3)](#DLM313484) in any civil or criminal proceedings (including proceedings under [section 116](#DLM314114)):
 - (c) to determine, in accordance with [section 27](#DLM313459), whether or not, in the case of any publication classified as a restricted publication, conditions should be imposed in respect of the public display of that publication, or any advertising poster or, as the case requires, any film poster relating to the publication, or both, and if so, what conditions:
 - (d) to examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film submitted to the Classification Office under [section 12](#DLM313434) or [section 13](#DLM313436):
@@ -2740,14 +3012,14 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 (2) Every person commits an offence against this Act who—
 
-- (a) exhibits to the public any film in respect of which no label has been issued under this Act; or
+- (a) exhibits to the public or makes available any film in respect of which no label has been issued under this Act; or
 - (b) in contravention of regulations made under this Act,—
   - (i) fails to display, in the prescribed form and manner, the contents of any label issued under this Act in respect of a film; or
   - (ii) fails to advertise, in the prescribed form and manner, the contents of any such label.
 
 (3) Every person commits an offence against this Act who supplies to the public or offers for supply to the public any film at a time when that film, or the cassette, case, or other container in or on which that film is supplied to the public or offered for supply to the public, has displayed on it, otherwise than in accordance with regulations made under this Act, the label issued under this Act in respect of that film.
 
-(4) Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by [section 7](#DLM313426) or [section 8](#DLM313427) from the requirements of [section 6](#DLM313425).
+(4) Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by [section 7](#DLM313426) or [section 8](#DLM313427) from the requirements of [section 6](#DLM313425) and [section 46C](#LMS528798).
 
 (5) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable on conviction to a fine not exceeding,—
 
@@ -2759,7 +3031,9 @@ No action shall lie against any person for any act done in good faith in pursuan
 <details><summary>Amendment history</summary>
 
 - Section 120(1)(b): amended, on 1 October 2012, by [section 21(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444233) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 120(2)(a): amended, on 1 August 2021, by [section 18(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343402) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 120(3): amended, on 1 October 2012, by [section 21(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444233) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 120(4): amended, on 1 August 2021, by [section 18(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343402) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 120(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2768,7 +3042,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 #### 121 Unlawful issue of labels
 
-(1) Every person commits an offence against this Act who, not being the labelling body, issues or purports to issue any label that is intended or is likely, by reason of its wording or appearance, or in any other manner, to cause any person to believe, contrary to the fact, that the label was issued under this Act.
+(1) Every person commits an offence against this Act who, not being the labelling body or a specified CVoD provider using an approved self-rating system issues or purports to issue any label that is intended or is likely, by reason of its wording or appearance, or in any other manner, to cause any person to believe, contrary to the fact, that the label was issued under this Act.
 
 (2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding,—
 
@@ -2779,6 +3053,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 <details><summary>Amendment history</summary>
 
+- Section 121(1): amended, on 1 August 2021, by [section 19](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294291) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 121(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2792,7 +3067,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 (1) In [sections 123 to 132](#DLM314143), unless the context otherwise requires, **distribute**, in relation to a publication, means—
 
 - (a) to deliver, give, or offer the publication; or
-- (b) to provide access to the publication (for example, to provide access by means of a public data network to digital content that is or includes the publication).
+- (b) to provide access to the publication (for example, to make available digital content that is or includes the publication by means of a public data network).
 
 (2) However, a person does not distribute a publication unless the person—
 
@@ -2812,6 +3087,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 <details><summary>Amendment history</summary>
 
 - Section 122: substituted, on 22 February 2005, by [section 25](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333295) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 122(1)(b): amended, on 1 August 2021, by [section 20](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294292) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 
 </details>
 
@@ -3123,7 +3399,11 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - (c) for the purpose of giving legal advice in relation to the publication; or
 - (d) for the purposes of giving legal advice, or making representations, in relation to any proceedings; or
 - (e) in accordance with, or for the purpose of, complying with any decision or order made in relation to the publication by the Chief Censor, the Classification Office, the Board, or any court, Judge, Justice, or Community Magistrate; or
-- (f) in connection with the delivery of the publication to the National Librarian in accordance with [Part 4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the National Library of New Zealand (Te Puna Matāuranga o Aotearoa) Act 2003.
+- (f) in connection with the delivery of the publication to the National Librarian in accordance with [Part 4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the National Library of New Zealand (Te Puna Matāuranga o Aotearoa) Act 2003; or
+- (g) for the purposes of rating and labelling the publication, if—
+  - (i) the publication is video on-demand content; and
+  - (ii) the defendant is a specified CVoD provider; and
+  - (iii) the defendant assesses the content as soon as is reasonably practicable after it comes into the defendant’s possession, using the defendant's approved self-rating system, and refers the content to the Classification Office for classification in accordance with [section 46E(3)](#LMS528800) as soon as is reasonably practicable after the approved self-rating system identifies the content as potentially being objectionable.
 
 (6) Nothing in subsection (5) shall prejudice any defence that it is open to a person charged with an offence against this section to raise apart from that subsection.
 
@@ -3143,6 +3423,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - Section 131(4)(k): amended, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 - Section 131(5)(e): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(5)(f): amended, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+- Section 131(5)(g): inserted, on 1 August 2021, by [section 21](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343507) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 
 </details>
 
@@ -3639,8 +3920,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (j) requiring the display, on premises where films are supplied to the public, offered for supply to the public, or exhibited to the public, of posters and advertising material explaining the ratings and classifications assigned to films under this Act:
 - (ja) requiring the display, on premises where films to which regulations made under paragraph (nd) apply are supplied to the public or offered for supply to the public, of posters and advertising material explaining the ratings and classifications under the Video Recordings Act 1987, and their equivalent ratings and classifications under this Act:
 - (k) prescribing the procedures relating to the examination and approval of film posters by the labelling body and the Classification Office:
-- (ka) prescribing factors that must be taken into account when the rating to be applied to commercial video on-demand content is determined by use of an approved self-rating system (*see* section 46F(1)(g)):
-- (kb) prescribing information to be included in the film database maintained by the Classification Office under section 11A:
+- (ka) prescribing factors that must be taken into account when the rating to be applied to commercial video on-demand content is determined by use of an approved self-rating system (*see* [section 46F(1)(g)](#LMS528801)):
+- (kb) prescribing information to be included in the film database maintained by the Classification Office under [section 11A](#LMS528825):
 - (l) prescribing information to be included in the register of classification decisions:
 - (m) *\[Repealed\]*
 - (n) providing for the dissemination, by the labelling body, of notice of the rating and description (if any) assigned by it to any film, and for the labelling body to charge a reasonable fee for supplying to any person a copy of any such notice:
@@ -3694,7 +3975,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (1) A specified CVoD provider must pay to the Classification Office an annual levy prescribed by, or calculated in accordance with, regulations made under [section 149B](#LMS408285).
 
-(2) The levy is payable to the Classification Office to fund the costs of its activities in support of the purpose of Part 3A.
+(2) The levy is payable to the Classification Office to fund the costs of its activities in support of the purpose of [Part 3A](#LMS528806).
 
 (3) A provider must pay the levy for each financial year beginning on 1 July (or part of the year) during which the provider is listed in [Schedule 4](#LMS408255).
 
@@ -3725,7 +4006,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (3) A levy imposed by regulations made under this section must be reasonable, having regard to—
 
-- (a) the costs projected to be incurred by the Classification Office carrying out its activities in support of the purpose of Part 3A; and
+- (a) the costs projected to be incurred by the Classification Office carrying out its activities in support of the purpose of [Part 3A](#LMS528806); and
 - (b) the amount of any income that could be applied to meet those costs and that is projected to be received by the Classification Office from any other source.
 
 (4) The regulations may prescribe the amount or rate of the levy, or prescribe the methods of calculating or ascertaining amounts or rates of the levy,—
@@ -4289,9 +4570,9 @@ Where, at the commencement of this section, any decision made under the Cinemato
 
 #### 1 Content classified under broadcasting code before 10 August 2020
 
-(1) If, before 10 August 2020, a specified CVoD provider classified commercial video on-demand content in accordance with a code of broadcasting practice issued or approved by the Broadcasting Standards Authority under [section 21(1)](../1989/25-broadcasting-act-1989.md#DLM157457) of the Broadcasting Act 1989, the specified CVoD provider is not required to issue a label for that content under section 46C(1).
+(1) If, before 10 August 2020, a specified CVoD provider classified commercial video on-demand content in accordance with a code of broadcasting practice issued or approved by the Broadcasting Standards Authority under [section 21(1)](../1989/25-broadcasting-act-1989.md#DLM157457) of the Broadcasting Act 1989, the specified CVoD provider is not required to issue a label for that content under [section 46C(1)](#LMS528798).
 
-(2) If subclause (1) applies, section 46C(2) applies as if the classification referred to in subclause (1), and any associated advisory or warning material, were a label issued under this Act.
+(2) If subclause (1) applies, [section 46C(2)](#LMS528798) applies as if the classification referred to in subclause (1), and any associated advisory or warning material, were a label issued under this Act.
 
 (3) Nothing in this clause affects the obligations of any other specified CVoD provider in relation to labelling the same content.
 
@@ -4305,7 +4586,7 @@ Where, at the commencement of this section, any decision made under the Cinemato
 
 #### 2 Time when labelling requirements commence
 
-For the purposes of [clauses 3](#LMS408244) and [4](#LMS408245), the labelling requirements commence when section 46C (as inserted by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020) comes into force.
+For the purposes of [clauses 3](#LMS408244) and [4](#LMS408245), the labelling requirements commence when [section 46C](#LMS528798) (as inserted by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020) comes into force.
 
 <details><summary>Amendment history</summary>
 
@@ -4322,7 +4603,7 @@ For the purposes of [clauses 3](#LMS408244) and [4](#LMS408245), the labelling r
 - (a) a label issued under this Act; or
 - (b) a classification determined in accordance with a code of broadcasting practice issued or approved by the Broadcasting Standards Authority under [section 21(1)](../1989/25-broadcasting-act-1989.md#DLM157457) of the Broadcasting Act 1989.
 
-(2) The requirements in [sections 6](#DLM313425) and 46C to rate and label commercial video on-demand content do not apply to commercial video on-demand content referred to in subclause (1) until 6 months after the labelling requirements commence.
+(2) The requirements in [sections 6](#DLM313425) and [46C](#LMS528798) to rate and label commercial video on-demand content do not apply to commercial video on-demand content referred to in subclause (1) until 6 months after the labelling requirements commence.
 
 (3) However, despite subclause (2), the Chief Censor may require a specified CVoD provider to issue a label in respect of commercial video on-demand content referred to in subclause (1) before the date referred to in subclause (2).
 
@@ -4339,13 +4620,13 @@ For the purposes of [clauses 3](#LMS408244) and [4](#LMS408245), the labelling r
 (1) Before the labelling requirements commence,—
 
 - (a) a specified CVoD provider may apply to the Chief Censor for approval of a system to be used to rate and label the provider’s commercial video on-demand content; and
-- (b) the Chief Censor may approve the self-rating system for use by the provider if the Chief Censor is satisfied that use of the system will enable the provider to meet the requirements of section 46F (as inserted by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020) when that section commences.
+- (b) the Chief Censor may approve the self-rating system for use by the provider if the Chief Censor is satisfied that use of the system will enable the provider to meet the requirements of [section 46F](#LMS528801) (as inserted by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020) when that section commences.
 
 (2) The Chief Censor may approve a self-rating system for use by a provider subject to any terms and conditions that the Chief Censor considers are necessary for the purposes of subclause (1)(b).
 
-(3) If regulations have been made that prescribe the information that must be contained in an application for approval of a self-rating system under section 46G, or the fee that is payable when making an application, the application under subclause (1)(a) must contain the information and be accompanied by the fee.
+(3) If regulations have been made that prescribe the information that must be contained in an application for approval of a self-rating system under [section 46G](#LMS528802), or the fee that is payable when making an application, the application under subclause (1)(a) must contain the information and be accompanied by the fee.
 
-(4) An approval given in accordance with this clause must be treated as an approval under section 46G (as inserted by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020) from the date on which that section comes into force.
+(4) An approval given in accordance with this clause must be treated as an approval under [section 46G](#LMS528802) (as inserted by [section 7](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294281) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020) from the date on which that section comes into force.
 
 <details><summary>Amendment history</summary>
 
