@@ -10,9 +10,9 @@ gazetted: "1994-09-01"
 
 # Films, Videos, and Publications Classification Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 August 2021
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of August 1994
 
 Present:<br>The Hon Doug Kidd presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -52,9 +52,17 @@ Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publicat
 
 **the Act** means the [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)
 
+**ancillary content** means video on-demand content that—
+
+- (a) provides information about or supports a main feature that is commercial video on-demand content (for example, content previews, cast interviews, and deleted scenes); and
+- (b) is accessed from the title page for that main feature
+
 **cassette**, in relation to a video recording, means any case in which the video recording is kept and from which the video recording need not be removed in order for the video recording to be viewed
 
-**classification symbol** means a symbol appearing on a label to indicate the classification of a film that is a restricted publication
+**classification symbol**,—
+
+- (a) in relation to commercial video on-demand content, means a symbol specified in [regulation 18AAE](#LMS529300); and
+- (b) in all other cases, means a symbol appearing on a label to indicate the classification of a film that is a restricted publication
 
 **display case**, in relation to a film, means any case or other container (other than a case or container that is not intended to be displayed to the public)—
 
@@ -64,10 +72,19 @@ Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publicat
 
 **film slick**, in relation to a film, means any leaflet or notice (whether with or without illustrations or photographs) that contains information about the film and is intended to be affixed to, or inserted inside any sleeve of, any display case
 
-**main feature**, in relation to a film,—
+**issue a label**,—
 
-- (a) means the item on that film whose title is the title under which the film is solely or mainly marketed; but
-- (b) if there is a series of items on that film with the same running time (or very similar running times) and the same general title, and that title is the title under which the film is solely or mainly marketed, means the first of those items
+- (a) in the case of a label issued by the labelling body,—
+  - (i) if the label is for a film that is not commercial video on-demand content, means to issue a physical label for display on the film; or
+  - (ii) if the label is for commercial video on-demand content, means to notify the provider of the commercial video on-demand content of the rating or classification, and the description (if any), that is assigned to that content; and
+- (b) in the case of a label issued by a specified CVoD provider, means to apply to commercial video on-demand content the rating or classification, and the description (if any), that is assigned to it
+
+**main feature**,—
+
+- (a) in the case of commercial video on-demand content, means the substantive commercial video on-demand content that is made available for a fee or other consideration; and
+- (b) in relation to any other film,—
+  - (i) means the item on that film whose title is the title under which the film is solely or mainly marketed; but
+  - (ii) if there is a series of items on that film with the same running time (or very similar running times) and the same general title, and that title is the title under which the film is solely or mainly marketed, means the first of those items
 
 **occupier** in relation to any premises,—
 
@@ -80,12 +97,14 @@ Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publicat
 
 **public display**, in relation to a film poster, means the display of the poster in a public place in circumstances that may reasonably be taken to indicate that the film to which the poster relates is available for public supply or public exhibition
 
-**rating symbol** means a symbol specified in [regulation 13](#DLM194189)
+**rating symbol** means a symbol that indicates the rating of a film (*see* [regulation 11D](#LMS529085))
 
 **running time**,—
 
-- (a) in relation to a film intended to be made available for public supply, means the time required for the viewing of the film:
+- (a) in relation to commercial video on-demand content and any film intended to be made available for public supply, means the time required for the viewing of that commercial video on-demand content or that film:
 - (b) in relation to a film intended to be made available for public exhibition, means the time required for the exhibition of the film
+
+**title page**, in relation to particular commercial video on-demand content, means a screen page on a specified CVoD provider’s platform on which a person chooses to view, purchase, or hire that content
 
 **trailer** means any material that is—
 
@@ -98,7 +117,13 @@ Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publicat
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(1) **main feature**: substituted, on 7 April 2005, by [regulation 3](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314901) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 2(1) **ancillary content**: inserted, on 1 August 2021, by [regulation 4(5)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 2(1) **classification symbol**: replaced, on 1 August 2021, by [regulation 4(1)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 2(1) **issue a label**: inserted, on 1 August 2021, by [regulation 4(5)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 2(1) **main feature**: replaced, on 1 August 2021, by [regulation 4(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 2(1) **rating symbol**: replaced, on 1 August 2021, by [regulation 4(3)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 2(1) **running time** paragraph (a): replaced, on 1 August 2021, by [regulation 4(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 2(1) **title page**: inserted, on 1 August 2021, by [regulation 4(5)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495051) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 2(1) **trailer**: substituted, on 7 April 2005, by [regulation 3](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314901) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
 
 </details>
@@ -121,13 +146,19 @@ Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publicat
 
 (1) For the purposes of these regulations, the following authorities are hereby declared to be overseas classification authorities:
 
-- (a) the Films Censorship Board of Australia:
+- (a) the Australian Classification Board:
 - (b) the British Board of Film Classification.
 
 (2) Where, pursuant to [regulation 9](#DLM194176) or [regulation 12](#DLM194188), the labelling body is required to refer to classifications issued by overseas classification authorities, the labelling body—
 
 - (a) shall refer first to classifications issued by the overseas classification authority specified in paragraph (a) of subclause (1); and
 - (b) shall not refer to classifications issued by the overseas classification authority specified in paragraph (b) of subclause (1) unless no relevant classification has been issued by the overseas classification authority specified in paragraph (a) of that subclause.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(a): replaced, on 1 August 2021, by [regulation 5](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495052) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
 
 <a id="DLM194169"></a>
 
@@ -190,6 +221,17 @@ Every application under [section 9(1)](../../../act/public/1993/94-films-videos-
 - (a) treat the application as an application under [regulation 18](#DLM194196) for the issue of a copy of that label, and deal with the application accordingly; or
 - (b) reject the application on the grounds that [section 9(2)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313429) of the Act does not permit the making of the application.
 
+(4) Subclause (3) does not apply if—
+
+- (a) the film in respect of which the application under [section 9(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313429) of the Act is made is commercial video on-demand content; or
+- (b) the label that has already been issued was issued in respect of commercial video on-demand content.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(4): inserted, on 1 August 2021, by [regulation 6](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495053) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
 <a id="DLM194176"></a>
 
 #### 9 Films with main feature not identical in content with main feature on film with rating or classification
@@ -250,9 +292,12 @@ the labelling body is satisfied that if that film were submitted to the Classifi
 
 (4) This regulation overrides [regulations 8 to 10](#DLM194175).
 
+(5) This regulation does not apply to a film that is commercial video on-demand content.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 11: substituted, on 7 April 2005, by [regulation 5(1)](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314908) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 11(5): inserted, on 1 August 2021, by [regulation 7](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495054) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -300,20 +345,63 @@ The table referred to in [regulation 11(3)](#DLM194178) is as follows:
 
 #### 11C Symbols used in table in regulation 11B
 
-(1) The rating symbols in [regulation 11B](#DLM194182) represent (as provided by [regulation 13](#DLM194189)) the ratings specified in [regulation 12(1)](#DLM194188), and those symbols apply regardless of the description (if any) that has been, or would be, assigned under [regulation 14](#DLM194190) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act.
+(1) The rating symbols in [regulation 11B](#DLM194182) represent (as provided by [regulation 11D](#LMS529085)) the ratings specified in [regulation 12(1)](#DLM194188) or [15A(2)](#LMS529099), and those symbols apply regardless of the description (if any) that has been, or would be, assigned under [regulation 14](#DLM194190) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) or [46F(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528801) of the Act.
 
-(2) The symbol “R” in [regulation 11B](#DLM194182) represents every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review), and that symbol applies regardless of—
+(2) The symbol “R” in [regulation 11B](#DLM194182) represents—
 
-- (a) the description (if any) that has been or would be assigned under [regulation 15(2)(b)(i) and (4)](#DLM194191) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act; and
-- (b) the conditions (if any) that have been or would be imposed pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
+- (a) every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review); and
+- (b) any rating under [regulation 15A(2)(d) to (f)](#LMS529099) (which are ratings that indicate that commercial video on-demand content is unsuitable for audiences under a specified age).
+
+(2A) The symbol “R” in [regulation 11B](#DLM194182) applies regardless of—
+
+- (a) the description (if any) that has been or would be assigned under [regulation 15(2)(b)(i) and (4)](#DLM194191) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) or [46F(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528801) of the Act; and
+- (b) the conditions (if any) that have been or would be imposed under [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11C: inserted, on 7 April 2005, by [regulation 5(1)](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314908) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 11C(1): amended, on 1 August 2021, by [regulation 8(1)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 11C(1): amended, on 1 August 2021, by [regulation 8(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 11C(1): amended, on 1 August 2021, by [regulation 8(3)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 11C(2): replaced, on 1 August 2021, by [regulation 8(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 11C(2A): inserted, on 1 August 2021, by [regulation 8(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
-### Assigning of ratings and descriptions
+### Rating symbols
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2021, by [regulation 9](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495058) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529085"></a>
+
+#### 11D Rating symbols
+
+The following symbols must be used on labels issued in respect of films that are assigned the ratings specified in [regulations 12(1)](#DLM194188) and [15A(2)](#LMS529099):
+
+- (a) in the case of the rating “suitable for general audiences”, the symbol “G” in black inside a green circle:
+- (b) in the case of the rating “parental guidance recommended for younger viewers”, the symbol “PG” in black inside a yellow circle:
+- (c) in the case of the rating “suitable for mature audiences”, or the rating “suitable for mature audiences 16 years of age and over”, the symbol “M” in black inside a yellow circle:
+- (d) in the case of the rating “unsuitable for audiences under 13 years of age”, the symbol “13” in black inside a red square:
+- (e) in the case of the rating “unsuitable for audiences under 16 years of age”, the symbol “16” in black inside a red square:
+- (f) in the case of the rating “unsuitable for audiences under 18 years of age”, the symbol “18” in black inside a red square.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11D: inserted, on 1 August 2021, by [regulation 9](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495058) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+### Assigning of ratings and descriptions by labelling body
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2021, by [regulation 10](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495059) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
 
 <a id="DLM194188"></a>
 
@@ -323,9 +411,20 @@ The table referred to in [regulation 11(3)](#DLM194178) is as follows:
 
 - (a) suitable for general audiences:
 - (b) parental guidance recommended for younger viewers:
-- (c) suitable for mature audiences 16 years of age and over.
+- (c) either:
+  - (i) suitable for mature audiences (in the case of commercial video on-demand content); or
+  - (ii) suitable for mature audiences 16 years of age and over (in all other cases).
 
-(2) Where the labelling body is required by these regulations to assign a rating to a film, and the labelling body is satisfied that the main feature on that film is identical in content with the main feature on a film to which a rating has been assigned under the Act, the labelling body shall assign to that film that rating.
+(2) If the labelling body is required by these regulations to assign a rating to a film, and the labelling body is satisfied that the main feature on that film is identical in content to the main feature on a film to which a rating set out in subclause (1)(a) or (b) or [regulation 15A(2)(a) or (b)](#LMS529099) has been assigned, the labelling body must assign to that film that same rating.
+
+(2A) If the labelling body is required by these regulations to assign a rating to a film, and the labelling body is satisfied that the main feature on that film is identical in content to the main feature on a film to which a rating set out in subclause (1)(c) or [regulation 15A(2)(c)](#LMS529099) has been assigned, the labelling body must assign to that film—
+
+- (a) the rating in subclause (1)(c)(i) (in the case of commercial video on-demand content); or
+- (b) the rating in subclause (1)(c)(ii) (in any other case).
+
+(2B) If the labelling body is required by these regulations to assign a rating to a film, and the labelling body is satisfied that the main feature on that film is identical in content to the main feature on a film to which a rating set out in [regulation 15A(2)(d), (e), or (f)](#LMS529099) has been assigned, the labelling body must treat the film as if no rating has previously been assigned and subclauses (1) and (3) to (5), and [regulations 9 to 11](#DLM194176), apply accordingly.
+
+(2C) If the labelling body issues a label in respect of a film to which subclause (2B) applies, any label previously issued in respect of that film by the labelling body or a specified CVoD provider, and any previous direction by the Classification Office to the labelling body or a specified CVoD provider to issue a label in respect of that film, is deemed to be cancelled.
 
 (3) Subject to [section 12](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act, where the labelling body is required by these regulations to assign a rating to a film, and the labelling body is satisfied that the main feature on that film is identical in content with any film that has been classified by an overseas classification authority as approved for supply or exhibition to persons of all ages, the labelling body shall assign to that film the rating specified in subclause (1)(a).
 
@@ -333,15 +432,27 @@ The table referred to in [regulation 11(3)](#DLM194178) is as follows:
 
 (5) Subject to [section 12](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act, where the labelling body is required by these regulations to assign a rating to a film, and the labelling body is satisfied that the main feature on that film is identical in content with any film that has been classified by an overseas classification authority as suitable for supply or exhibition to persons of or over a specified age (the specified age being 14 years of age or 15 years of age), the labelling body shall assign to that film the rating specified in subclause (1)(c).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(c): replaced, on 1 August 2021, by [regulation 11(1)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495060) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 12(2): replaced, on 1 August 2021, by [regulation 11(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495060) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 12(2A): inserted, on 1 August 2021, by [regulation 11(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495060) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 12(2B): inserted, on 1 August 2021, by [regulation 11(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495060) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 12(2C): inserted, on 1 August 2021, by [regulation 11(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495060) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
 <a id="DLM194189"></a>
 
 #### 13 Rating symbols
 
-For the purposes of these regulations, the ratings specified in [regulation 12(1)](#DLM194188) shall be represented by the following symbols:
+<details><summary>Amendment history</summary>
 
-- (a) in the case of the rating “Suitable for general audiences”, by the symbol “G”:
-- (b) in the case of the rating “Parental guidance recommended for younger viewers”, by the symbol “PG”:
-- (c) in the case of the rating “Suitable for mature audiences 16 years of age and over”, by the symbol “M”.
+- Regulation 13: revoked, on 1 August 2021, by [regulation 12](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495061) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM194190"></a>
 
@@ -377,11 +488,76 @@ the labelling body shall seek the advice of the Classification Office, and shall
 
 (5) Notwithstanding that the main feature on a film to which subclause (2)(b) applies has already been classified under the Act, the labelling body shall also assess, in accordance with [regulation 11](#DLM194178), every trailer included on that film, and that regulation shall apply in relation to that film accordingly.
 
-### Issue of labels in respect of films
+### Assigning of ratings and descriptions by specified CVoD provider using approved self-rating system
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 22 May 2005, by [regulation 6](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314914) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Heading: inserted, on 1 August 2021, by [regulation 13](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495066) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529099"></a>
+
+#### 15A Assigning of ratings
+
+(1) This regulation sets out the ratings that must be assigned by a specified CVoD provider using an approved self-rating system to indicate the suitability of commercial video on-demand content for particular audiences in accordance with [section 46F(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528801) of the Act.
+
+(2) The ratings are as follows:
+
+- (a) if the content is suitable for all audiences, “suitable for general audiences”; and
+- (b) if the content is suitable for all audiences with parental guidance for children, “parental guidance recommended for younger viewers”; and
+- (c) if the content is suitable for mature audiences, “suitable for mature audiences”; and
+- (d) if the content is unsuitable for audiences under the age of 13, “unsuitable for audiences under 13 years of age”; and
+- (e) if the content is unsuitable for audiences under the age of 16, “unsuitable for audiences under 16 years of age”; and
+- (f) if the content is unsuitable for audiences under the age of 18, “unsuitable for audiences under 18 years of age”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 August 2021, by [regulation 13](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495066) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529101"></a>
+
+#### 15B Descriptions assigned using approved self-rating systems
+
+(1) A specified CVoD provider must assign a description to commercial video on-demand content if the approved self-rating system identifies any aspects of the content as likely to be of concern to parents and young people or to cause harm to persons who view it.
+
+(2) The description must consist of the content warnings that are specified in [Schedule 1B](#LMS530589) that refer to the aspects of the content that the approved self-rating system indicates are most likely to be of concern or to cause harm.
+
+(3) The number of content warnings included in a description under subclause (2) must be determined by consideration of—
+
+- (a) the likelihood that any aspect of the content will be of concern or cause harm, and the potential degree of concern or harm; and
+- (b) the number of content warnings that can be reasonably expected to convey an effective communication to parents and potential audiences; and
+- (c) any guidance issued by the Chief Censor about the number of warnings that it is appropriate to include in a description.
+
+(4) Despite subclause (2), a specified CVoD provider may, with the agreement of the Chief Censor, include in a description a content warning that is not listed in [Schedule 1B](#LMS530589).
+
+(5) Nothing in this regulation prevents a specified CVoD provider alerting consumers to any other feature of the content of commercial video on-demand outside of the prescribed description.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15B: inserted, on 1 August 2021, by [regulation 13](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495066) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529103"></a>
+
+#### 15C Audio content to be considered
+
+The rating and description assigned to commercial video on-demand content by a specified CVoD provider using an approved self-rating system must, in addition to the factors listed in [section 46F(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528801) of the Act, take into account the audio content associated with the commercial video on-demand content and its relationship to that content.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15C: inserted, on 1 August 2021, by [regulation 13](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495066) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+### Issue of labels by labelling body in respect of films other than commercial video on-demand content
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 August 2021, by [regulation 14](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495068) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -389,7 +565,7 @@ the labelling body shall seek the advice of the Classification Office, and shall
 
 #### 16 Issue of labels by labelling body
 
-(1) Where, in accordance with [regulation 12](#DLM194188), the labelling body assigns a rating to any film, the labelling body shall issue in respect of that film a label containing—
+(1) Where, in accordance with [regulation 12](#DLM194188), the labelling body assigns a rating to a film (other than commercial video on-demand content), the labelling body shall issue in respect of that film a label containing—
 
 - (a) the rating assigned to that film by the labelling body; and
 - (b) the rating symbol for that rating; and
@@ -401,11 +577,20 @@ the labelling body shall seek the advice of the Classification Office, and shall
 - (b) a label issued in respect of a film to which the rating specified in [regulation 12(1)(b)](#DLM194188) has been assigned shall be in the form of, and coloured the same as, diagram B in Schedule 1:
 - (c) a label issued in respect of a film to which the rating specified in [regulation 12(1)(c)](#DLM194188) has been assigned shall be in the form of, and coloured the same as, diagram C in Schedule 1.
 
+(3) As soon as is reasonably practicable after issuing a label in accordance with subclause (1), the labelling body must notify the Classification Office of the issue of the label and provide the relevant information that the Classification Office is required to include in the database of films under [regulation 35A(1)](#LMS529508).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 1 August 2021, by [regulation 15(1)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495069) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 16(3): inserted, on 1 August 2021, by [regulation 15(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495069) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
 <a id="DLM194195"></a>
 
 #### 17 Labels issued at direction of Classification Office or Board of Review
 
-(1) Where, under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, the Classification Office directs the labelling body to issue a label in respect of a film, the labelling body shall issue in respect of that film a label containing,—
+(1) Where, under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, the Classification Office directs the labelling body to issue a label in respect of a film (other than commercial video on-demand content), the labelling body shall issue in respect of that film a label containing,—
 
 - (a) where the Classification Office or the Board of Review has classified the film as unrestricted,—
   - (i) the rating that the Classification Office has directed the labelling body to assign to that film; and
@@ -427,11 +612,17 @@ the labelling body shall seek the advice of the Classification Office, and shall
 
   be in the form of, and coloured the same as, diagram E in Schedule 1.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 1 August 2021, by [regulation 16](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495070) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
 <a id="DLM194196"></a>
 
 #### 18 Issue of additional labels
 
-(1) Where, in accordance with these regulations, the labelling body has issued a label in respect of any film, any person who distributes films or supplies or exhibits films to the public may apply to the labelling body for the issue of copies of that label for the purpose of labelling any copy of the film in respect of which the original label was issued.
+(1) Where, in accordance with these regulations, the labelling body has issued a label in respect of a film (other than commercial video on-demand content), any person who distributes films or supplies or exhibits films to the public may apply to the labelling body for the issue of copies of that label for the purpose of labelling any copy of the film in respect of which the original label was issued.
 
 (2) The labelling body must issue the appropriate number (as defined in subclause (3)) of copies of a label if it—
 
@@ -443,8 +634,141 @@ the labelling body shall seek the advice of the Classification Office, and shall
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(1): amended, on 1 August 2021, by [regulation 17](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495071) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 18(2): substituted, on 11 March 2005, by [regulation 7](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314916) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
 - Regulation 18(3): added, on 11 March 2005, by [regulation 7](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314916) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+
+</details>
+
+### Issue of labels by labelling body in respect of commercial video on-demand content
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529233"></a>
+
+#### 18AA Issue of label by labelling body by notification to specified CVoD provider
+
+(1) If, in accordance with [regulation 12](#DLM194188), the labelling body assigns a rating to commercial video on-demand content, the labelling body must notify the specified CVoD provider of—
+
+- (a) the rating assigned to the commercial video on-demand content by the labelling body; and
+- (b) the description (if any) assigned to the commercial video on-demand content by the labelling body.
+
+(2) A specified CVoD provider who receives a notification under subclause (1) must issue a label for that content by applying to the content—
+
+- (a) the rating assigned to the content by the labelling body; and
+- (b) the rating symbol for that rating; and
+- (c) the description (if any) assigned to the content by the labelling body.
+
+(3) As soon as is reasonably practicable after issuing a label in accordance with subclause (2), the specified CVoD provider must notify the Classification Office of the issue of the label and provide the relevant information that the Classification Office is required to include in the database of films under [regulation 35A(1)](#LMS529508).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18AA: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+### Issue of labels by specified CVoD provider
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529239"></a>
+
+#### 18AAB Assessment of whether commercial video on-demand content previously labelled
+
+(1) In determining, under [section 46D(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528799) of the Act, whether a label has previously been issued for commercial video on-demand content, a specified CVoD provider must assess whether the commercial video on-demand content is identical to the main feature on any film that has been classified under the Act as a restricted publication or to which a rating has been assigned (an **other film**).
+
+(2) In making an assessment under subclause (1), the specified CVoD provider must take into account the following matters:
+
+- (a) the titles of the commercial video on-demand content and the other film:
+- (b) the names of the makers of the commercial video on-demand content and the other film:
+- (c) the countries of origin of the commercial video on-demand content and the other film:
+- (d) the year of release of the commercial video on-demand content and the other film:
+- (e) the running times of the main features of the commercial video on-demand content and the other film:
+- (f) the nature and extent of any excisions made to the other film.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18AAB: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529241"></a>
+
+#### 18AAC Labelling of commercial video on-demand content previously labelled
+
+(1) A specified CVoD provider who determines, under [regulation 18AAB](#LMS529239), that commercial video on-demand content is identical to the main feature on any film that has been classified under the Act as a restricted publication, or to which the labelling body has assigned a rating set out in [regulation 12(1)(a) or (b)](#DLM194188), or to which a specified CVoD provider has assigned a rating set out in [regulation 15A(2)(a), (b), or (d) to (f)](#LMS529099), must assign to the commercial video on-demand content—
+
+- (a) the same rating or classification that was previously assigned; and
+- (b) the same description (if any) that was previously assigned.
+
+(2) A specified CVoD provider who determines, under [regulation 18AAB](#LMS529239), that commercial video on-demand content is identical to the main feature on any film to which the labelling body has assigned a rating set out in [regulation 12(1)(c)(i) or (ii)](#DLM194188), or to which a specified CVoD provider has assigned the rating set out in [regulation 15A(2)(c)](#LMS529099), must assign to the commercial video on-demand content—
+
+- (a) the rating set out in [regulation 15A(2)(c)](#LMS529099); and
+- (b) the same description (if any) that was previously assigned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18AAC: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529297"></a>
+
+#### 18AAD Issue of labels by specified CVoD provider using approved self-rating system
+
+(1) If a specified CVoD provider uses an approved self-rating system to assign a rating to any commercial video on-demand content, the specified CVoD provider must issue a label for the content by applying to the content—
+
+- (a) the rating assigned to the content, as generated by the approved self-rating system; and
+- (b) the rating symbol for that rating; and
+- (c) the description (if any) assigned to the content, as generated by the approved self-rating system.
+
+(2) As soon as is reasonably practicable after issuing a label in accordance with subclause (1), the specified CVoD provider must notify the Classification Office of the issue of the label and provide the relevant information that the Classification Office is required to include in the database of films under [regulation 35A(1)](#LMS529508).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18AAD: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529300"></a>
+
+#### 18AAE Classification symbols for commercial video on-demand content
+
+(1) The following symbols must be used for labels issued in respect of commercial video on-demand content that is classified as a restricted publication:
+
+- (a) in the case of content that the Classification Office or the Board of Review has classified as objectionable except if the availability of the content is restricted to persons who have attained a specified age,—
+  - (i) the numeral representing that age preceded by the symbol “R” in black inside a red square; or
+  - (ii) the numeral representing that age in black inside a red square, preceded by the symbol “R” in clearly legible text; or
+  - (iii) the numeral representing that age in black inside a red square, accompanied by the word “RESTRICTED” in prominent and clearly legible text:
+- (b) in all other cases,—
+  - (i) the symbol “R” in black inside a red square; or
+  - (ii) the word “RESTRICTED” in prominent and clearly legible text.
+
+(2) Despite subclause (1), if commercial video on-demand content is identical to the main feature on a film that was classified under the Act as a restricted publication before 1 August 2021, a classification symbol included on the label issued in respect of that film may be used on the label issued for identical commercial video on-demand content, instead of a symbol specified in subclause (1), but only if the symbol is visibly distinct from any rating symbol prescribed in [regulation 11D](#LMS529085).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18AAE: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529311"></a>
+
+#### 18AAF Commercial video on-demand labels issued at direction of Classification Office
+
+Where, under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, the Classification Office directs a specified CVoD provider to issue a label in respect of commercial video on-demand content, the provider must apply to the commercial video on-demand content the rating or classification and the description (if any) that the Classification Office directs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18AAF: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -496,11 +820,11 @@ the labelling body shall seek the advice of the Classification Office, and shall
 
 </details>
 
-### Films labels
+### Display of labels on films other than commercial video on-demand content
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Heading: replaced, on 1 August 2021, by [regulation 19](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495083) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -562,6 +886,85 @@ the label issued under the Act in respect of that film must be displayed on that
 - Regulation 20(3): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 20(3)(a): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 20(5): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+### Display of information on commercial video on-demand content
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2021, by [regulation 20](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495088) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529473"></a>
+
+#### 20AA Information to be displayed on commercial video on-demand content
+
+(1) The rating symbol or classification symbol, or the full text of the rating or classification, and the description (if any) that have been assigned to commercial video on-demand content must be—
+
+- (a) displayed at the beginning of the content when the content is accessed by a viewer; and
+- (b) displayed in a manner that ensures that it is clearly legible to the viewer; and
+- (c) displayed for a period of at least 5 seconds, unless the viewer takes an action that stops the display.
+
+(2) If commercial video on-demand content is made available in separate episodes, chapters, or other parts, subclause (1) applies to each episode, chapter, or part.
+
+(3) However, a specified CVoD provider is not required to comply with subclauses (1) and (2) if—
+
+- (a) a viewer can only access the commercial video on-demand content from the title page; and
+- (b) the requirements in [regulation 20AAB(1)(a) and (b)(i)](#LMS529481) are complied with; and
+- (c) the cost or effort involved in complying with subclauses (1) and (2) would be, in the view of the provider, substantial and unreasonable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20AA: inserted, on 1 August 2021, by [regulation 20](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495088) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529481"></a>
+
+#### 20AAB Label must be displayed on title page
+
+(1) A specified CVoD provider must apply a label to commercial video on-demand content by—
+
+- (a) clearly displaying the rating symbol or classification symbol, or the full text of the rating or classification, that is assigned to the content on the title page of the content in close proximity to—
+  - (i) the title; or
+  - (ii) the place on the title page where a person chooses to view the content; and
+- (b) clearly displaying the description that is assigned to the content (if any)—
+  - (i) on the title page of the content in close proximity to the rating symbol or classification symbol, or the full text of the rating or classification; or
+  - (ii) elsewhere on the title page, together with other detailed information about the content.
+
+(2) However, a specified CVoD provider is not required to comply with subclause (1) if—
+
+- (a) a viewer is not required to purchase or hire the content before accessing it; and
+- (b) the requirements in [regulation 20AA(1) and (2)](#LMS529473) are complied with; and
+- (c) the cost or effort involved in complying with subclause (1) would be, in the view of the provider, substantial and unreasonable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20AAB: inserted, on 1 August 2021, by [regulation 20](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495088) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529490"></a>
+
+#### 20AAC Information about ancillary content
+
+(1) Subclause (2) applies if a specified CVoD provider makes ancillary content available from the title page of the main feature to which it relates and—
+
+- (a) the ancillary content is suitable for a narrower audience than that indicated by the classification or rating that applies to the main feature; or
+- (b) the content warnings that apply to the ancillary content are different to those included in the description that applies to the main feature.
+
+(2) If this subclause applies,—
+
+- (a) a rating symbol appropriate to the ancillary content, or the full text of the rating, must be clearly displayed—
+  - (i) on the title page, in close proximity to the position on the title page at which a person chooses to view the ancillary content; or
+  - (ii) at the beginning of the ancillary content for a period of at least 5 seconds, unless the viewer takes an action that stops the display; and
+- (b) a description appropriate to the ancillary content must be clearly displayed in close proximity to the rating symbol or text referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20AAC: inserted, on 1 August 2021, by [regulation 20](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495088) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -831,6 +1234,7 @@ the Classification Office shall give the person who submitted the film poster to
 
 - (a) the name of the person or court submitting or referring the publication to the Classification Office for examination or, as the case may be, to the Board of Review for review:
 - (b) where the publication is a film submitted to the Classification Office pursuant to [section 12](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act, the name of the person who applied to the labelling body for the issue of a label in respect of the film:
+- (ba) where the publication is commercial video on-demand content referred to the Classification Office under [section 46E(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528800) of the Act, the name of the person who referred that content to the Classification Office for classification:
 - (c) the number of the submission:
 - (d) the title of the publication and, in the case of a film, every trailer included on the film:
 - (e) the name of the maker of the publication and its country of origin:
@@ -848,9 +1252,77 @@ the Classification Office shall give the person who submitted the film poster to
 <details><summary>Amendment history</summary>
 
 - Regulation 35(1): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 35(1)(ba): inserted, on 1 August 2021, by [regulation 21](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495089) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 35(1)(h): revoked, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 35(1)(k): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 35(2): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+<a id="LMS529508"></a>
+
+#### 35A Film database
+
+(1) The Classification Office must include, in the database of films required by [section 11A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528825) of the Act, the following details in respect of each film in relation to which a label is issued:
+
+- (a) the title under which the film has been exhibited, offered for supply, or made available in New Zealand:
+- (b) the year in which the film was first released:
+- (c) the name of the makers of the film:
+- (d) the country or countries of origin of the film:
+- (e) the running times of the main feature of the film:
+- (f) the running times of any trailers included on the film:
+- (g) the content of the label that is currently in force and that was issued by the labelling body or a specified CVoD provider:
+- (h) the date on which the label was first issued:
+- (i) the name of the person or agency that first issued the label:
+- (j) the content of any previous label issued in respect of the film that is deemed to have been cancelled under [regulation 12(2C)](#DLM194188) or [section 36(5)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, and the person or agency that issued the label and the date on which it was issued.
+
+(2) The Classification Office must add or update the details in the database of films as soon as is reasonably practicable after receiving a notice under [regulation 16(3)](#DLM194194), [18AA(3)](#LMS529233), or [18AAD(2)](#LMS529297) or issuing a direction under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act.
+
+(3) The Chief Censor may, in terms and conditions set under [section 46G(4)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528802) of the Act, specify how a specified CVoD provider who uses an approved self-rating system must comply with the requirements to provide information for inclusion in the film database set out in [regulations 18AA(3)](#LMS529233) and [18AAD(2)](#LMS529297).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35A: inserted, on 1 August 2021, by [regulation 22](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495093) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529623"></a>
+
+#### 35B Search criteria
+
+(1) The film database must be established and maintained so that it may be searched by reference to all or any 1 or more of the following criteria:
+
+- (a) the title under which the film has been exhibited, offered for supply, or made available in New Zealand:
+- (b) the date on which the current label was issued:
+- (c) the person or agency that issued the label:
+- (d) the rating or classification symbol included in the label.
+
+(2) The database may be established and maintained so that it may be searched by reference to any criteria additional to the criteria in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35B: inserted, on 1 August 2021, by [regulation 22](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495093) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+<a id="LMS529625"></a>
+
+#### 35C Cancellation and replacement of label
+
+(1) This regulation applies if a label is deemed to be cancelled—
+
+- (a) by [regulation 12(2C)](#DLM194188), after the issue of a new label by the labelling body; or
+- (b) by [section 36(5)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, after the issue of a direction by the Classification Office to issue a new label.
+
+(2) The Classification Office must ensure that each specified CVoD provider is notified of the cancellation and of the content of the new label.
+
+(3) The notice under subclause (2) must be given as soon as is reasonably practicable after the Classification Office receives the information from the labelling body under [regulation 16(3)](#DLM194194) that relates to the deemed cancellation, or issues the direction under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act.
+
+(4) A specified CVoD provider who is notified under subclause (2) that a label assigned to commercial video on-demand content is deemed to be cancelled must, within 20 working days of receipt of the notice, apply the rating or classification and the description (if any) contained in the new label to any identical commercial video on-demand content that the specified CVoD provider makes available.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35C: inserted, on 1 August 2021, by [regulation 22](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495093) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -928,7 +1400,14 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 
 - (a) any film slick that is affixed to, or inserted inside any sleeve of, any display case:
 - (b) any trailer:
-- (c) any radio or television advertising.
+- (c) any radio or television advertising:
+- (d) any poster or other advertising material that advertises commercial video on-demand content.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(4)(d): inserted, on 1 August 2021, by [regulation 23](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495094) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
 
 <a id="DLM194639"></a>
 
@@ -948,6 +1427,14 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 
 (2) Notwithstanding anything in subclause (1), on any specified occasion or occasions when for technical or other reasons it is not possible to comply with the requirements of that subclause, the information specified in that subclause may be shown by means of a lantern slide or such other method or methods as the Chief Censor may from time to time approve, either generally or in a particular case.
 
+(3) Nothing in this regulation applies to trailers that advertise commercial video on-demand content.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(3): inserted, on 1 August 2021, by [regulation 24](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495095) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
 <a id="DLM194640"></a>
 
 #### 40 On radio advertisements
@@ -962,6 +1449,14 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
   - (ii) any description assigned to the film.
 
 (2) In every case the statement required by subclause (1) shall come at the end of the advertisement.
+
+(3) Nothing in this regulation applies to radio advertisements that advertise commercial video on-demand content.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(3): inserted, on 1 August 2021, by [regulation 25](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495096) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
 
 <a id="DLM194641"></a>
 
@@ -980,6 +1475,14 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 
 (2) In every case the information required by subclause (1) shall be displayed legibly on the screen for at least 5 seconds.
 
+(3) Nothing in this regulation applies to television advertisements that advertise commercial video on-demand content.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(3): inserted, on 1 August 2021, by [regulation 26](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495097) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
 <a id="DLM194642"></a>
 
 #### 42 Display of explanatory material in premises where films supplied, etc
@@ -987,7 +1490,7 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 (1) Every occupier of premises (not being a private residence) where films are supplied to the public, offered for supply to the public, or exhibited to the public shall, in accordance with subclause (2), publicly display on those premises a notice showing—
 
 - (a) the ratings specified in [regulation 12(1)](#DLM194188); and
-- (b) the rating symbols specified in [regulation 13](#DLM194189); and
+- (b) the rating symbols specified in [regulation 11D](#LMS529085); and
 - (c) the symbols that may appear on labels issued under [regulation 17(1)(b)](#DLM194195), and an explanation of their meaning.
 
 (1A) Every occupier of premises (not being a private residence) where films to which [regulation 65](#DLM194686) applies are supplied to the public or offered for supply to the public must, in accordance with subclause (2), publicly display on those premises a notice showing—
@@ -1006,6 +1509,7 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 
 <details><summary>Amendment history</summary>
 
+- Regulation 42(1)(b): amended, on 1 August 2021, by [regulation 27](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495098) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 42(1A): inserted, on 1 May 1999, by [section 5(1)](../../../act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20883) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
 
 </details>
@@ -1079,7 +1583,7 @@ The Classification Office may refuse to examine any publication whose condition 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 46(2A): inserted, on 1 May 1999, by [section 5(1)](../../../act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20883) of the Films, Videos, and Publication Classification Amendment Act 1999 (1999 No 13).
+- Regulation 46(2A): inserted, on 1 May 1999, by [section 5(1)](../../../act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20883) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
 - Regulation 46(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1330,16 +1834,26 @@ The table referred to in [regulation 61(4)](#DLM194671) is as follows:
 
 #### 61C Symbols used in table in regulation 61B
 
-(1) The rating symbols in [regulation 61B](#DLM194675) represent (as provided by [regulation 13](#DLM194189)) the ratings specified in [regulation 12(1)](#DLM194188), and those symbols apply regardless of the description (if any) that would be assigned under [regulation 14](#DLM194190) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act.
+(1) The rating symbols in [regulation 61B](#DLM194675) represent (as provided by [regulation 11D](#LMS529085)) the ratings specified in [regulation 12(1)](#DLM194188) or [15A(2)](#LMS529099), and those symbols apply regardless of the description (if any) that would be assigned under [regulation 14](#DLM194190) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) or [46F(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528801) of the Act.
 
-(2) The symbol “R” in [regulation 61B](#DLM194675) represents every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review), and that symbol applies regardless of—
+(2) The symbol “R” in [regulation 61B](#DLM194675) represents—
 
-- (a) the description (if any) that would be assigned under [regulation 15(2)(b)(i) and (4)](#DLM194191) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act; and
-- (b) the conditions (if any) that would be imposed pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
+- (a) every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review); and
+- (b) any rating under [regulation 15A(2)(d), (e), or (f)](#LMS529099) (which is a rating that indicates that commercial video on-demand content is unsuitable for audiences under a specified age).
+
+(2A) The symbol “R” in [regulation 61B](#DLM194675) applies regardless of—
+
+- (a) the description (if any) that has been or would be assigned under [regulation 15(2)(b)(i) and (4)](#DLM194191) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) or [46F(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528801) of the Act; and
+- (b) the conditions (if any) that have been or would be imposed under [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 61C: inserted, on 7 April 2005, by [regulation 12](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314928) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 61C(1): amended, on 1 August 2021, by [regulation 28(1)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 61C(1): amended, on 1 August 2021, by [regulation 28(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 61C(1): amended, on 1 August 2021, by [regulation 28(3)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 61C(2): replaced, on 1 August 2021, by [regulation 28(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 61C(2A): inserted, on 1 August 2021, by [regulation 28(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
 
@@ -1482,6 +1996,70 @@ Where the labelling body issues a label in respect of a film to which this Part 
 
 - (1) Insert the restriction imposed by the Office of Film and Literature Classification or the Film and Literature Board of Review
 
+<a id="LMS530589"></a>
+
+## Schedule 1B Content warnings for commercial video on-demand
+
+[r 15B](#LMS529101)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B: inserted, on 1 August 2021, by [regulation 29](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495100) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+
+</details>
+
+Adult themes
+
+Animal cruelty
+
+Bullying
+
+Coarse language
+
+Content that may disturb
+
+Cruelty
+
+Dangerous behaviour
+
+Domestic violence
+
+Drug references
+
+Drug use
+
+Explicit sex scenes
+
+Graphic violence
+
+Horror
+
+Nudity
+
+Offensive language
+
+Rape
+
+Scary scenes
+
+Self-harm
+
+Sex scenes
+
+Sexual themes
+
+Sexual violence
+
+Sexual violence themes
+
+Suicide
+
+Suicide themes
+
+Supernatural themes
+
+Violence
+
 <a id="DLM195108"></a>
 
 ## Schedule 2 Forms
@@ -1603,54 +2181,27 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 September 1994.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Films, Videos, and Publications Classification Regulations 1994 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495029) (LI 2021/127)
 
 Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62): [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239)
 
