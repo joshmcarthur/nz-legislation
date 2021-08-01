@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 1 August 2021
 
 **Assent:** 30 June 2020
 
@@ -2790,15 +2790,17 @@ TAB NZ must perform the duties of the Agency under [sections 13](https://github.
 
 #### 23 Calculation of penalty payable for contravening betting information use agreement during first 12 months
 
-(1) This clause applies during the period beginning on the commencement of this clause and ending on the close of 31 July 2021.
-
-(2) Despite [section 112(2)](#LMS326488), the designated authority may issue a penalty notice to an offshore betting operator that is contravening, or has contravened, [section 110](#LMS292203) that requires the operator to pay 3 times the average amount specified in the relevant betting information use agreement between the Agency and the operator that was in force immediately before the commencement of this clause.
-
-(3) This clause is repealed on the close of 31 July 2021.
-
 2021-08-01
 
 [Racing Industry Act 2020](#LMS291909)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23: repealed, on the close of 31 July 2021, by clause 23(3).
+
+</details>
+
+*\[Repealed\]*
 
 ### Temporary provisions relating to TAB NZ
 
@@ -2817,24 +2819,17 @@ TAB NZ must perform the duties of the Agency under [sections 13](https://github.
 
 #### 25 Minister may exercise temporary powers in relation to TAB NZ
 
-(1) During the period beginning on the commencement of this clause and ending on the close of 31 July 2021, the Minister may—
-
-- (a) provide a letter of expectations to TAB NZ that sets out the Minister’s expectations regarding TAB NZ’s strategic direction; and
-- (b) give written directions to TAB NZ—
-  - (i) to use, or improve, its resources (whether physical, financial, or human) in a manner that will benefit New Zealand racing:
-  - (ii) to secure economies or efficiencies:
-  - (iii) to develop expertise and capability:
-  - (iv) to ensure business change or continuity:
-  - (v) to manage risks to its financial position; and
-- (c) require TAB NZ to report to the Minister, at the intervals and in the manner required by the Minister, in relation to the performance of its functions under this Act.
-
-(2) To avoid doubt, nothing in this clause limits the Minister’s other powers under this Act or any other Act.
-
-(3) This clause is repealed on the close of 31 July 2021.
-
 2021-08-01
 
 [Racing Industry Act 2020](#LMS291909)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25: repealed, on the close of 31 July 2021, by clause 25(3).
+
+</details>
+
+*\[Repealed\]*
 
 ### Distribution to racing codes
 
@@ -3702,3 +3697,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Racing Industry Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/117-racing-industry-act-commencement-order-2021.md#LMS494712) (LI 2021/117)
+
+Racing Industry Act 2020 (2020 No 28): Schedule 1 [clauses 23(3)](#LMS358755), [25(3)](#LMS354255)
