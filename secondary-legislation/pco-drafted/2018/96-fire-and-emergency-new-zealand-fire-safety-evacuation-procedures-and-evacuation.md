@@ -10,9 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2021-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2021
+**Version as at:** 1 August 2021
 
 Patsy Reddy, Governor-General
 
@@ -423,14 +423,36 @@ The quantities of hazardous substances specified in [Schedule 3](#LMS46433) are 
 
 - (a) satisfies [sections 105](../../../act/public/2004/72-building-act-2004.md#DLM306866) and [108](../../../act/public/2004/72-building-act-2004.md#DLM306870) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) (in relation to the sprinkler system); and
 - (b) is appropriate for the use and occupancy of the building; and
-- (c) complies with subclause (2).
+- (c) satisfies subclause (2); and
+- (d) if subclause (2)(c) is relied on, also satisfies subclause (3).
 
-(2) A sprinkler system must comply, at the time that it was installed, with at least one of the following standards:
+(2) The system must comply with at least 1 of the following standards:
 
 - (a) NZS 4541:2007—Automatic fire sprinkler systems:
 - (b) NZS 4541:2013—Automatic fire sprinkler systems:
-- (c) NZS 4515:2003—Fire sprinkler systems for residential occupancies:
-- (d) NZS 4515:2009—Fire sprinkler systems for life safety in sleeping occupancies (up to 2000 square metres).
+- (c) NZS 4541:2020—Automatic fire sprinkler systems:
+- (d) NZS 4515:2003—Fire sprinkler systems for residential occupancies:
+- (e) NZS 4515:2009—Fire sprinkler systems for life safety in sleeping occupancies (up to 2000 square metres).
+
+(3) If subclause (2)(c) is relied on, the system must be complemented by hand-operated fire-fighting equipment that complies with NZS 4503:2005—Hand operated fire-fighting equipment.
+
+(4) Subclause (3) is in addition to (and does not affect) any other requirement for hand-operated fire-fighting equipment to be provided in a building.
+
+(5) An automatic sprinkler system or hand-operated fire-fighting equipment complies with a standard referred to in subclause (2) or (3) if it complies with that standard—
+
+- (a) as the standard was when the system or equipment was installed; or
+- (b) as the standard was, or is, at any later date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(c): replaced, on 1 August 2021, by [regulation 4(1)](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503763) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021 (LI 2021/156).
+- Regulation 24(1)(d): inserted, on 1 August 2021, by [regulation 4(1)](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503763) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021 (LI 2021/156).
+- Regulation 24(2): replaced, on 1 August 2021, by [regulation 4(2)](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503763) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021 (LI 2021/156).
+- Regulation 24(3): inserted, on 1 August 2021, by [regulation 4(2)](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503763) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021 (LI 2021/156).
+- Regulation 24(4): inserted, on 1 August 2021, by [regulation 4(2)](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503763) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021 (LI 2021/156).
+- Regulation 24(5): inserted, on 1 August 2021, by [regulation 4(2)](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503763) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021 (LI 2021/156).
+
+</details>
 
 ### Requirements for evacuation schemes
 
@@ -526,11 +548,11 @@ An evacuation scheme for a building must—
 
 **physical distancing requirements** means any requirements imposed under an enactment for people to stay physically distant from other people to prevent the outbreak or spread of COVID-19.
 
-2022-03-20
+2023-04-20
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (5) to (9) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
+Subclauses (5) to (9) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), this date is subject to change: That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -617,11 +639,11 @@ In a trial evacuation, persons who require particular assistance and persons und
 
 **physical distancing requirements** means any requirements imposed under an enactment for people to stay physically distant from other people to prevent the outbreak or spread of COVID-19.
 
-2022-03-20
+2023-04-20
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (3) to (7) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
+Subclauses (3) to (7) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), this date is subject to change: That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -673,11 +695,11 @@ Subclauses (3) to (7) are revoked 6 months after the expiry or revocation of the
 
 **physical distancing requirements** means any requirements imposed under an enactment for people to stay physically distant from other people to prevent the outbreak or spread of COVID-19.
 
-2022-03-20
+2023-04-20
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (4) to (8) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
+Subclauses (4) to (8) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), this date is subject to change: That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -901,6 +923,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503757) (LI 2021/156)
 
 [Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432685) (LI 2020/312)
 
