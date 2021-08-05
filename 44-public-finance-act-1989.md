@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 5 August 2021
 
 **Assent:** 26 July 1989
 
@@ -6501,13 +6501,13 @@ This Part is repealed 4 years after the commencement date.
 | City Rail Link Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Infrastructure Partners Limited |  |  |  |  |  |
+| Crown Regional Holdings Limited |  | ✓ |  | ✓ |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | New Zealand Green Investment Finance Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Ngāpuhi Investment Fund Limited |  | ✓ | ✓ | ✓ |  |
 | Ōtākaro Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Predator Free 2050 Limited | ✓ | ✓ | ✓ | ✓ |  |
-| Provincial Growth Fund Limited |  | ✓ |  | ✓ |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
 | Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6515,8 +6515,9 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A: amended, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
+- Schedule 4A: amended, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
 - Schedule 4A: amended, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433776) of the Public Finance (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/304).
-- Schedule 4A: amended, on 4 October 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md#LMS259614) of the Public Finance (Provincial Growth Fund Limited) Order 2019 (LI 2019/239).
 - Schedule 4A: amended, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200644) of the Public Finance (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/106).
 - Schedule 4A: amended, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
 - Schedule 4A: amended, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
@@ -6683,6 +6684,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Public Finance (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511923) (LI 2021/177)
+
 [Public Finance (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433771) (LI 2020/304)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
@@ -6694,8 +6697,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 [Public Finance (Wellbeing) Amendment Act 2020](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254595) (2020 No 29)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 33](../2019/56-statutes-amendment-act-2019.md#LMS59065)
-
-[Public Finance (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md#LMS259609) (LI 2019/239)
 
 [Public Finance (New Zealand Green Investment Finance Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200639) (LI 2019/106)
 
