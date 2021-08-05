@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 5 August 2021
 
 **Assent:** 1 November 2007
 
@@ -120324,6 +120324,8 @@ Crown Asset Management Limited
 
 Crown Infrastructure Partners Limited
 
+Crown Regional Holdings Limited
+
 Education Payroll Limited
 
 New Zealand Green Investment Finance Limited
@@ -120331,8 +120333,6 @@ New Zealand Green Investment Finance Limited
 Ngāpuhi Investment Fund Limited
 
 Ōtākaro Limited
-
-Provincial Growth Fund Limited
 
 Research and Education Advanced Network New Zealand Limited
 
@@ -120346,9 +120346,10 @@ The Network for Learning Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 35 Crown Regional Holdings Limited: inserted, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511595) of the Income Tax (Crown Regional Holdings Limited) Order 2021 (LI 2021/178).
 - Schedule 35 New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200712) of the Income Tax (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/119).
 - Schedule 35 Ngāpuhi Investment Fund Limited: inserted, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md#LMS433603) of the Income Tax (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/308).
-- Schedule 35 Provincial Growth Fund Limited: inserted, on 4 October 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md#LMS259364) of the Income Tax (Provincial Growth Fund Limited) Order 2019 (LI 2019/240).
+- Schedule 35 Provincial Growth Fund Limited: repealed, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511595) of the Income Tax (Crown Regional Holdings Limited) Order 2021 (LI 2021/178).
 
 </details>
 
@@ -136918,6 +136919,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
+
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496541) (LI 2021/154)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 1](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496042)
@@ -136955,8 +136958,6 @@ Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
-
-[Income Tax (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md#LMS259359) (LI 2019/240)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
