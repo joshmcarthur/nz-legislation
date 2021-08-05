@@ -10,9 +10,9 @@ gazetted: "2018-11-12"
 
 # Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2020-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2020
+**Version as at:** 5 August 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -25,10 +25,10 @@ Elizabeth the Second, by the Grace of God Queen of New Zealand and her Other Rea
 To—
 
 - Ali’imuamua Sandra Alofivae, MNZM, of South Auckland, lawyer, former Families Commissioner, and Pacific community leader,
-- Dr Andrew Erueti, of Auckland, lawyer and senior lecturer at the University of Auckland Law School,
+- Dr Andrew Erueti, of Auckland, Associate Professor at the University of Auckland Law School,
 - Paul Gibson, of Wellington, disability adviser, advocate, and community leader, and former Human Rights (Disability Rights) Commissioner,
 - Her Honour Judge Coral Shaw, of Te Awamutu, former lawyer, District Court Judge, Employment Court Judge, and Judge of the United Nations Dispute Tribunal, and
-- Julia Anne Steenson, of Whangamatā, lawyer, director and elected leader of Ngāti Whātua Ōrākei:
+- Julia Anne Steenson, of Auckland, director and elected leader of Ngāti Whātua Ōrākei:
 
 Greeting!
 
@@ -61,7 +61,8 @@ It is declared that this Order in Council constituting Our Commission is made—
 
 <details><summary>Amendment history</summary>
 
-- Preamble: amended, on 18 June 2020, by [clause 4](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354412) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020 (LI 2020/118).
+- Preamble: amended, on 5 August 2021, by [clause 4(1)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511788) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+- Preamble: amended, on 5 August 2021, by [clause 4(2)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511788) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
 - Preamble: amended, on 15 November 2019, by [clause 4](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265390) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019 (LI 2019/268).
 
 </details>
@@ -208,9 +209,17 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 - (9.) The matter of public importance which the inquiry is directed to examine is the historical abuse of children, young persons, and vulnerable adults in State care and in the care of faith-based institutions.
 - (10.) The purpose of the inquiry is to identify, examine, and report on the matters in scope. For matters that require consideration of structural, systemic, or practical issues, the inquiry’s work will be informed not only by its own analysis and review but also by the feedback of victims/survivors and others who share their experiences. The matters in scope are:
   - (10.1) The nature and extent of abuse that occurred in State care and in the care of faith-based institutions during the relevant period (as described immediately below):
-    - (a) the inquiry will consider the experiences of children, young persons, and vulnerable adults who were in care between 1 January 1950 and 31 December 1999 inclusive:
-    - (b) the inquiry may, at its discretion, consider issues and experiences prior to 1950. In order to inform its recommendations for the future, the inquiry may also consider issues and experiences after 1999:
-    - (c) for the avoidance of doubt, the discretion in paragraph (b) means the inquiry may hear from people who were in care at any point after 1999 or are currently in care (whether or not they were also in care before 1999). Further guidance on principles and methods of work relating to the inquiry’s engagement with people currently in care is provided in clauses 21 and 22.
+    - (a) the inquiry will consider the experiences of children, young persons, and vulnerable adults who were in care between 1 January 1950 and 31 December 1999 inclusive.
+    - (b) *\[Revoked\]*
+    - (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10.1(b): revoked, on 5 August 2021, by [clause 5(1)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+- Schedule clause 10.1(c): revoked, on 5 August 2021, by [clause 5(1)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
   - (10.2) The factors, including structural, systemic, or practical factors, that caused or contributed to the abuse of individuals in State care and in the care of faith-based institutions during the relevant period. The factors may include, but are not limited to:
     - (a) the vetting, recruitment, training and development, performance management, and supervision of staff and others involved in the provision of care:
     - (b) the processes available to raise concerns or make complaints about abuse in care:
@@ -219,14 +228,80 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
   - (10.3) The impact of the abuse on individuals and their families, whānau, hapū, iwi, and communities, including immediate, longer-term, and intergenerational impacts.
   - (10.4) The circumstances that led to individuals being taken into, or placed into, care and the appropriateness of such placements. This includes any factors that contributed, or may have contributed, to the decision-making process. Such factors may include, for example, discrimination, arbitrary decisions, or otherwise unreasonable conduct.
     - (a) With regard to court processes, the inquiry will not review the correctness of individual court decisions. It may, however, consider broader systemic questions, including the availability of information to support judicial decision making, and the relevant policy and legislative settings.
-  - (10.5) What lessons were learned; what changes were made to legislation, policy, rules, standards, and practices to prevent and respond to abuse in care; and what gaps, if any, remain and need addressing.
-  - (10.6) The current frameworks to prevent and respond to abuse in care; and any changes to legislation, policies, rules, standards, and practices, including oversight mechanisms, that will protect children, young persons, and vulnerable adults in the future.
-  - (10.7) The redress and rehabilitation processes for individuals who claim, or have claimed, abuse while in care, including improvements to those processes.
+  - (10.5) During the relevant period, what lessons were learned and what changes were made to legislation, policy, rules, standards, and practices to prevent and respond to abuse in care.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10.5: replaced, on 5 August 2021, by [clause 5(2)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+  - (10.6)
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10.6: revoked, on 5 August 2021, by [clause 5(3)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+  - (10.7) The redress processes for individuals who claim, or have claimed, abuse while in care, including improvements to those processes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10.7: amended, on 5 August 2021, by [clause 5(4)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
 - (11.) As part of its interim or final reports, the inquiry will present comments, findings, and recommendations as described in clauses 31 and 32.
 - (12.) In considering the matters in scope, the inquiry shall give particular consideration to any people or groups where differential impact is evident.
 - (13.) Available guidance, both in New Zealand and internationally, recognises the general vulnerability of a person who is under the responsibility of another person or entity. Vulnerability may also arise in relation to a person’s nationality; race; ethnicity; religious belief; age; gender; gender identity; sexual orientation; or physical, intellectual, disability, or mental health status. The inquiry will give particular consideration to these vulnerabilities in the course of its work.
 - (14.) The inquiry may consider other matters that come to its notice in the course of its work, if it considers this would assist the inquiry in carrying out its functions and in delivering on its stated purpose.
 - (15.) For the avoidance of doubt, existing feedback, complaints, review, claims, settlement, or similar processes will continue to operate during the course of the inquiry’s work. As provided in clauses 31 and 32, the inquiry may make interim or final recommendations on improvements to these processes.
+
+**Discretion**
+
+<details><summary>Amendment history</summary>
+
+- Schedule heading: inserted, on 5 August 2021, by [clause 5(5)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (15A.) In addition to the matters that are in scope, the inquiry may also, at its discretion,—
+  - (a) consider issues and experiences prior to 1950:
+  - (b) for the purpose of informing any recommendations made under clause 32A or clause 37A(a), consider issues and experiences after 1999.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 15A: inserted, on 5 August 2021, by [clause 5(5)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (15B.) To avoid doubt, the discretion in clause 15A means the inquiry may hear from people who—
+  - (a) were in care at any point before 1950:
+  - (b) were in care at any point after 1999:
+  - (c) are currently in care (whether or not they were also in care before 2000).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 15B: inserted, on 5 August 2021, by [clause 5(5)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (15C.) For the purpose of the inquiry’s engagement with people currently in care, further guidance on principles and methods of work is provided in clauses 21 and 22.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 15C: inserted, on 5 August 2021, by [clause 5(5)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (15D.) Despite the discretion in clause 15A, the inquiry is not permitted to examine or make findings about current care settings and current frameworks to prevent and respond to abuse in care, including current legislation, policy, rules, standards, and practices.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 15D: inserted, on 5 August 2021, by [clause 5(5)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
 
 **Definitions**
 
@@ -277,8 +352,17 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
     - (e) for the avoidance of doubt, ‘abuse in faith-based care’ means abuse that occurred in New Zealand.
   - (17.5) **Relevant period** means the period described in clause 10.1(a) above.
   - (17.6) **Redress processes** includes monetary processes (for example, historic claims and compensation or settlement processes), as well as non-monetary processes (for example, rehabilitation and counselling).
-  - (17.7) **Relevant department** means the Department of Internal Affairs, in accordance with section 4 of the Act.
-  - (17.8) **Appropriate Minister** means the Minister of Internal Affairs, in accordance with section 4 of the Act.
+  - (17.7) **Relevant department** means the Department of Internal Affairs, in accordance with [section 4](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566113) of the Act.
+  - (17.8) **Appropriate Minister** means the Minister of Internal Affairs, in accordance with [section 4](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566113) of the Act.
+  - (17.9) **Care settings** means settings in which an individual is in—
+    - (a) State care (including the settings listed in clause 17.3(c)); or
+    - (b) the care of faith-based institutions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 17.9: inserted, on 5 August 2021, by [clause 5(6)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
 
 **Principles and methods of work**
 
@@ -292,8 +376,25 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
   - (f) facilitate the meaningful participation of those with disabilities, mental illness, or both:
   - (g) respond to differential impacts on any particular individuals or groups:
   - (h) be sensitive to the different types of vulnerability that arise for people in care:
-  - (i) ensure fair and reasonable processes for individuals and organisations associated with providing care:
-  - (j) avoid an overly legalistic approach.
+  - (i) ensure fair and reasonable processes for individuals and organisations associated with providing care.
+  - (j) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 19(j): revoked, on 5 August 2021, by [clause 5(7)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (19A.) In addition to operating as required by clause 19, the inquiry must operate in a way that, to the extent practicable,—
+  - (a) avoids taking a legalistic approach:
+  - (b) uses less formal procedures in addition to, or as an alternative to, public hearings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 19A: inserted, on 5 August 2021, by [clause 5(8)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
 - (20.) To ensure a sound foundation for its work, the inquiry will implement clear policies and methods of work. These include, but are not limited to, policies or methods of work to—
   - (a) facilitate the timely receipt of information, the production of documents, or other things, in accordance with the inquiry’s powers under the Act:
   - (b) identify and engage specialist investigative, advisory, or research functions to support the inquiry:
@@ -307,13 +408,51 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
   - (b) agencies/institutions will also ensure that the inquiry is able to undertake its work independently and with due regard to the importance of confidentiality:
   - (c) a person in care who shares their experience with the inquiry in good faith will (in relation to the sharing of that information) not be subject to disciplinary action, a change in care conditions, or other disadvantage or prejudice of any kind:
   - (d) agencies/institutions will ensure that those who are currently in care and who engage with the inquiry have appropriate supports in place, given the sensitivity of the issues being discussed. This does not limit the application of clause 24.
-- (22.) Without limiting section 16 of the Act, and for the avoidance of doubt, there is no requirement or expectation that those who share their experience with the inquiry (whether currently in care or not) must first make use of feedback, complaints, review, claims, settlement, or similar processes. There is also no limitation on people engaging with the inquiry if they have already gone through these processes, are currently going through them, or may go through them in the future. This recognises that the inquiry and other processes exist for similar but distinct purposes, and that the inquiry may recommend improvements to these processes as part of its work.
+- (22.) Without limiting [section 16](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566151) of the Act, and for the avoidance of doubt, there is no requirement or expectation that those who share their experience with the inquiry (whether currently in care or not) must first make use of feedback, complaints, review, claims, settlement, or similar processes. There is also no limitation on people engaging with the inquiry if they have already gone through these processes, are currently going through them, or may go through them in the future. This recognises that the inquiry and other processes exist for similar but distinct purposes, and that the inquiry may recommend improvements to these processes as part of its work.
 - (23.) The inquiry will establish an advisory group or groups comprising survivors of abuse in State care and in the care of faith-based institutions that, from time to time, will provide assistance to inquiry members. These groups will help the inquiry focus on victims and survivors by ensuring the voices of survivors are heard and recognised by the inquiry. At the inquiry’s request, the groups may be asked to provide feedback on matters the inquiry is considering. The advisory groups will not have a decision-making function. The inquiry will also, as appropriate, engage specialist advisors (for example, cultural advisors) to strengthen the inquiry’s work and fulfil the principles listed in clause 19(a) to (j).
 - (24.) The inquiry will establish and implement a detailed plan for the provision of counselling or other support to those who are affected by the issue of abuse in State care or abuse in the care of faith-based institutions. To ensure a victim/survivor-centred approach based on good practice and informed consent, the inquiry may make use of in-house counselling services or partnership or similar arrangements with other specialist providers. The inquiry will apply the dedicated funds that have been set aside for this purpose in a sensitive and appropriate manner.
-- (25.) In discharging its functions, the inquiry will operate effectively and efficiently and ensure transparency and accountability in its use of public funds. To meet these standards, and to ensure that the relevant department meets all of its statutory and reporting obligations, the relevant department will finalise administrative and financial reporting requirements in consultation with the inquiry. Such reporting requirements may involve, for example, bi-annual or quarterly reporting of financial and administrative matters.
-- (26.) The inquiry will undertake two key strands of work:
-  - (26.1) **Strand 1—Looking Back**: this strand will map the nature and extent of abuse in State care and faith-based institutions, the impact of that abuse and the factors which caused or contributed to the abuse. The principal question for this strand will be to establish what happened and why.
-  - (26.2) **Strand 2—Looking Forward**: this strand will review the current systems for preventing and responding to abuse, to test whether these are fit-for-purpose and identify what changes need to be made as a result. The principal question for this strand is how to ensure that what occurred cannot happen again.
+- (25.) In discharging its functions, the inquiry will operate effectively and efficiently and ensure transparency and accountability in its use of public funds.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 25: replaced, on 5 August 2021, by [clause 5(9)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (25A.) The inquiry must—
+  - (a) support the relevant department to comply with the department’s administrative and financial planning (relevant to the inquiry) by providing regular information and reporting on administrative and financial matters; and
+  - (b) for the purpose of assuring the Minister that the inquiry is on track to deliver the reports and recommendations required under these terms of reference, provide a quarterly report to the Minister that—
+    - (i) sets out the critical activities the inquiry needs to complete under these terms of reference; and
+    - (ii) reports on—
+      - (A) the expected cost of completing the activities; and
+      - (B) the expected timing for completing the activities; and
+      - (C) the progress towards completing the activities (including in terms of cost); and
+    - (iii) explains what steps the inquiry is taking, or proposing to take, to mitigate any risk to completing the activities in accordance with these terms of reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 25A: inserted, on 5 August 2021, by [clause 5(9)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (25B.) The inquiry must—
+  - (a) prepare the form of the quarterly report following consultation with the relevant department; and
+  - (b) provide the form to the appropriate Minister for approval by 31 August 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 25B: inserted, on 5 August 2021, by [clause 5(9)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (26.) The inquiry will map the nature and extent of abuse in State care and faith-based institutions, the impact of that abuse, and the factors that caused or contributed to the abuse. The principal question for this work will be to establish what happened during the relevant period and why.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 26: replaced, on 5 August 2021, by [clause 5(10)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
 - (27.) The inquiry has the power to determine its own procedure, unless otherwise guided by the Act or these terms of reference. The inquiry may advance its work using a range of methods and settings. The inquiry will determine the appropriate way to manage its work. For example, the inquiry may determine whether all inquiry members need to be present in a particular setting, or whether work can proceed with a smaller number of inquiry members present. The inquiry will ensure its procedures are clear, readily available, and can be understood by the public and participants.
 - (28.) The inquiry will be based in New Zealand, where almost all of its work will be undertaken. The inquiry will use, wherever possible and appropriate, modern technology to communicate with participants or others who are based overseas (for example, by video link).
   - (28.1) From time to time, and only where the inquiry determines that it is necessary to gather information or evidence from participants or others who are based overseas, the chairperson, members, or nominated Secretariat staff may travel outside New Zealand. The inquiry will ensure that it has all relevant legal or other permissions (as the case may be) to undertake investigative work outside New Zealand. It will also ensure that it conducts this work in an appropriate, effective, and efficient manner in accordance with the principles and standards contained in clauses 18, 19, 20, and 25.
@@ -329,9 +468,25 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
   - (d) the circumstances that led to individuals being taken into, or placed into care (as described in clause 10.4 above):
   - (e) the lessons learned and what changes were made to prevent and respond to abuse (as described in clause 10.5 above).
 - (32.) The inquiry will report and make recommendations, which may concern legislation, policy, rules, standards, and practices, on—
-  - (a) any gaps and areas for future changes to the frameworks to prevent and respond to abuse in State care and faith-based institutions, including oversight mechanisms (as described in clause 10.6 above):
-  - (b) any appropriate changes to the existing processes for redress, rehabilitation, and compensation processes for individuals who claim, or have claimed, to have suffered abuse while in State care and faith-based institutions (as described in clause 10.7 above):
+  - (a) *\[Revoked\]*
+  - (b) any appropriate changes to the existing redress processes for individuals who claim, or have claimed, to have suffered abuse while in State care and faith-based institutions (as described in clause 10.7 above):
   - (c) any other appropriate steps the State or faith-based institutions should take to address the harm caused, taking into account all of the inquiry’s analysis, comments, findings and recommendations. This includes whether there should be an apology by the State and faith-based institutions for the abuse of individuals during the relevant period, or any other action that may be needed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 32(a): revoked, on 5 August 2021, by [clause 5(11)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+- Schedule clause 32(b): amended, on 5 August 2021, by [clause 5(12)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (32A.) The inquiry may make recommendations for changes to be made in the future to ensure that the factors that allowed abuse to occur during the relevant period in State care and in faith-based institutions do not persist.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 32A: inserted, on 5 August 2021, by [clause 5(13)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
 - (33.) In accordance with the Act, the inquiry does not have the power to determine the civil, criminal, or disciplinary liability of any person. However, it may make findings of fault, that relevant standards have been breached, or both, and may make recommendations that further steps be taken to determine liability.
 
 **Commencement, reporting, and conclusion of work**
@@ -347,14 +502,78 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
     - (b) a detailed assessment of any additional budget required to complete the next phase of the inquiry.
 - (36.) The substantive interim report (*see* clause 35.1) is to be presented by the inquiry in writing to the Governor-General, who will provide the report to the appropriate Minister. As soon as practicable after receiving the report, the Minister will table the report in the House of Representatives. Once tabled, the inquiry may also publish the substantive interim report on its website.
 - (37.) The administrative interim report (*see* clause 35.2) is to be presented by the inquiry in writing to the appropriate Minister. As soon as practicable after receiving the report, the Minister will report to Cabinet to consider any revision to the inquiry’s budget and any other matters as appropriate. The administrative interim report will not be tabled in Parliament, but may be released by the Minister.
-- (38.) In addition to the two-part interim report referred to in clauses 35 to 37, the inquiry may issue a further interim report, or reports. In these reports, the inquiry may also issue interim findings and recommendations. The process for tabling interim reports, and their later publication, will follow the same process as for the substantive interim report (*see* clause 36). Any further interim reports issued under this clause will also be issued in writing and to the Governor-General.
-- (39.) The inquiry is to issue its final report, in writing and containing its final findings and recommendations on the matters in clauses 31 and 32, to the Governor-General by 3 January 2023. The process for tabling the final report will follow the process provided in section 12 of the Act. Once tabled in the House of Representatives, the inquiry may also publish the final report on its website.
-- (40.) If the inquiry identifies any issue that may affect its ability to deliver the final report by the date notified in the *Gazette*, it will notify the appropriate Minister as soon as possible with a view to identifying an appropriate solution. The solution may include, but is not limited to, an extension of time.
+- (37A.) In addition to the two-part interim report referred to in clauses 35 to 37, the inquiry is to provide—
+  - (a) recommendations on redress processes; and
+  - (b) an interim report on redress processes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 37A: inserted, on 5 August 2021, by [clause 5(14)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (37B.) The inquiry is to present the recommendations on redress processes (*see* clause 37A(a)) in writing to the appropriate Minister by 1 October 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 37B: inserted, on 5 August 2021, by [clause 5(14)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (37C.) The inquiry is to present the interim report on redress processes (*see* clause 37A(b)), which will include the recommendations on redress processes (*see* clause 37A(a)), in writing to the Governor-General by 1 December 2021. The Governor-General will provide the report to the appropriate Minister. As soon as practicable after receiving the report, the Minister will table the report in the House of Representatives. Once tabled, the inquiry may also publish the report on its website.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 37C: inserted, on 5 August 2021, by [clause 5(14)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (37D.) If the recommendations on redress processes included in the interim report on redress processes are not the same as the recommendations presented to the appropriate Minister under clause 37B, the inquiry must ensure that the interim report includes—
+  - (a) an explanation of the changes made to the recommendations; and
+  - (b) the reasons for the changes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 37D: inserted, on 5 August 2021, by [clause 5(14)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (38.) In addition to the two-part interim report referred to in clauses 35 to 37 and the recommendations and interim report referred to in clauses 37A to 37D, the inquiry may issue a further interim report, or reports. In these reports, the inquiry may also issue interim findings and recommendations. The process for tabling interim reports, and their later publication, will follow the same process as for the substantive interim report (*see* clause 36). Any further interim reports issued under this clause will also be issued in writing and to the Governor-General.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 38: amended, on 5 August 2021, by [clause 5(15)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (39.) The inquiry is to issue its final report, in writing and containing its final findings and recommendations on the matters in clauses 31 and 32, to the Governor-General by 30 June 2023. The process for tabling the final report will follow the process provided in [section 12](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566145) of the Act. Once tabled in the House of Representatives, the final report may also be published on the inquiry’s website.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 39: amended, on 5 August 2021, by [clause 5(16)(a)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+- Schedule clause 39: amended, on 5 August 2021, by [clause 5(16)(b)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (40.)
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 40: revoked, on 5 August 2021, by [clause 5(17)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
 - (41.) In addition to issuing its final report, the inquiry will find other ways to ensure that the public understands and has access to its work, whether by public statements, events, videos, research reports, issues papers, or similar documents.
 
 **Amendments**
 
-- (42.) The appropriate Minister may amend these terms of reference in accordance with the Act. The inquiry may also request amendment of these terms of reference at any time prior to the final reporting date described in clause 39 above. Any request for amendment by the inquiry will be made formally and in writing to the Minister.
+- (42.) The appropriate Minister may amend these terms of reference in accordance with the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 42: amended, on 5 August 2021, by [clause 5(18)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
 
 In witness whereof We have caused this Our Commission to be issued and the Seal of New Zealand to be hereunto affixed at Wellington this 12th day of November 2018.
 
@@ -389,6 +608,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511781) (LI 2021/179)
 
 [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354404) (LI 2020/118)
 
