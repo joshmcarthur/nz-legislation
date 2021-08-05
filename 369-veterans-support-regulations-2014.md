@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 June 2021
+**Version as at:** 5 August 2021
 
 Jerry Mateparae, Governor-General
 
@@ -1583,13 +1583,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | acquired cataract | 87/2016 | 88/2016 |
 | acute articular cartilage tear | 21/2019 | 22/2019 |
 | acute infectious mononucleosis | 17/2021 | 18/2021 |
-| acute lymphoblastic leukaemia | 75/2012 | 76/2012 |
+| acute lymphoblastic leukaemia/lymphoblastic lymphoma | 33/2021 | 34/2021 |
 | acute meniscal tear of the knee | 25/2019 | 26/2019 |
 | acute myeloid leukaemia | 71/2015 | 72/2015 |
 | acute pancreatitis | 5/2020 | 6/2020 |
 | acute rheumatic fever | 53/2019 | 54/2019 |
 | acute stress disorder | 41/2014 | 42/2014 |
-| adenocarcinoma of the kidney | 9/2013 | 10/2013 |
 | adhesive capsulitis of the shoulder | 72/2020 | 73/2020 |
 | adjustment disorder | 23/2016 | 24/2016 |
 | adrenal insufficiency | 71/2018 | 72/2018 |
@@ -1603,7 +1602,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | analgesic nephropathy | 77/2016 | 78/2016 |
 | angle-closure glaucoma | 5/2021 | 6/2021 |
 | animal envenomation | 81/2016 | 82/2016 |
-| ankylosing spondylitis | 3/2013 | 4/2013 |
+| ankylosing spondylitis | 39/2021 | 40/2021 |
 | anosmia | 19/2021 | 20/2021 |
 | antiphospholipid syndrome | 69/2016 | 70/2016 |
 | anxiety disorder | 102/2014 | 103/2014 |
@@ -1613,7 +1612,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | arachnoid cyst | 91/2015 | 92/2015 |
 | asbestosis | 55/2013 | 56/2013 |
 | ascariasis | 9/2017 | 10/2017 |
-| asthma | 60/2012 | 61/2012 |
+| asthma | 31/2021 | 32/2021 |
 | atrial fibrillation and atrial flutter | 49/2014 | 50/2014 |
 | autosomal dominant polycystic kidney disease | 39/2015 | 40/2015 |
 | Barrett’s oesophagus | 67/2016 | 68/2016 |
@@ -1665,7 +1664,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | cut, stab, abrasion and laceration | 53/2016 | 54/2016 |
 | de Quervain tendinopathy | 41/2019 | 42/2019 |
 | decompression sickness | 13/2015 | 14/2015 |
-| deep vein thrombosis | 54/2012 | 55/2012 |
+| deep vein thrombosis | 35/2021 | 36/2021 |
 | dementia pugilistica | 9/2021 | 10/2021 |
 | dengue virus infection | 78/2020 | 79/2020 |
 | dental caries | 122/2015 | 123/2015 |
@@ -1773,6 +1772,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the endometrium | 11/2016 | 12/2016 |
 | malignant neoplasm of the eye | 27/2018 | 28/2018 |
 | malignant neoplasm of the gallbladder | 89/2015 | 90/2015 |
+| malignant neoplasm of the kidney | 41/2021 | 42/2021 |
 | malignant neoplasm of the larynx | 61/2013 | 62/2013 |
 | malignant neoplasm of the liver | 31/2020 | 32/2020 |
 | malignant neoplasm of the lung | 92/2014 | 93/2014 |
@@ -1856,6 +1856,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | popliteal entrapment syndrome | 54/2017 | 55/2017 |
 | porphyria cutanea tarda | 43/2012 | 44/2012 |
 | posterior adventitial heel bursitis | 47/2019 | 48/2019 |
+| posterior tibialis tendinopathy | 45/2021 | 46/2021 |
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
 | presbyopia | 22/2017 | 23/2017 |
 | primary myelofibrosis | 17/2013 | 18/2013 |
@@ -1863,7 +1864,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | psoriatic arthritis | 15/2021 | 16/2021 |
 | pterygium | 116/2015 | 117/2015 |
 | pulmonary barotrauma | 15/2015 | 16/2015 |
-| pulmonary thromboembolism | 56/2012 | 57/2012 |
+| pulmonary thromboembolism | 37/2021 | 38/2021 |
 | pure red cell aplasia | 60/2020 | 61/2020 |
 | rapidly progressive crescentic glomerulonephritis | 45/2019 | 46/2019 |
 | reactive arthritis | 75/2018 | 76/2018 |
@@ -1881,7 +1882,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | schistosomiasis | 61/2019 | 62/2019 |
 | schizophrenia | 83/2016 | 84/2016 |
 | scrub typhus | 77/2018 | 78/2018 |
-| seborrhoeic dermatitis | 13/2013 | 14/2013 |
+| seborrhoeic dermatitis | 43/2021 | 44/2021 |
 | seborrhoeic keratosis | 55/2015 | 56/2015 |
 | sensorineural hearing loss | 98/2019 | 99/2019 |
 | shin splints | 9/2015 | 10/2015 |
@@ -1932,6 +1933,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 5 August 2021, by [regulation 4](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510605) of the Veterans' Support Amendment Regulations (No 4) 2021 (LI 2021/181).
 - Schedule 1: amended, on 10 June 2021, by [regulation 4(1)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
 - Schedule 1: amended, on 10 June 2021, by [regulation 4(2)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
 - Schedule 1: amended, on 10 June 2021, by [regulation 4(3)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
@@ -2252,21 +2254,20 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | --- |
 | acoustic neuroma |
 | acute infectious mononucleosis |
-| acute lymphoblastic leukaemia |
+| acute lymphoblastic leukaemia/lymphoblastic lymphoma |
 | acute myeloid leukaemia |
 | acute pancreatitis |
 | acute rheumatic fever |
 | acute stress disorder |
-| adenocarcinoma of the kidney |
 | adjustment disorder |
 | adrenal insufficiency |
 | alcohol use disorder |
 | alpha-1 antitrypsin deficiency |
-| alzheimer-type dementia |
+| Alzheimer disease |
 | analgesic nephropathy |
 | animal envenomation |
 | anxiety disorder |
-| aortic aneurysm |
+| aortic aneurysm and aortic wall disorders |
 | aortic stenosis |
 | aplastic anaemia |
 | asbestosis |
@@ -2279,7 +2280,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | bronchiectasis |
 | cardiac myxoma |
 | cardiomyopathy |
-| carotid arterial disease |
+| carotid artery disease |
 | cerebral meningioma |
 | cerebrovascular accident |
 | Charcot-Marie-Tooth disease |
@@ -2295,12 +2296,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | coeliac disease |
 | colorectal adenoma |
 | Creutzfeldt-Jakob disease |
-| Cushing's syndrome |
-| Cut, stab, abrasion and laceration |
+| Cushing syndrome |
+| cut, stab, abrasion and laceration |
 | decompression sickness |
 | deep vein thrombosis |
 | dementia pugilistica |
-| dengue fever |
+| dengue virus infection |
 | depressive disorder |
 | dermatomyositis |
 | diabetes mellitus |
@@ -2310,10 +2311,9 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | epilepsy |
 | epileptic seizure |
 | essential thrombocythaemia |
+| explosive blast injury |
 | external burn |
-| extrinsic allergic alveolitis |
 | familial adenomatous polyposis |
-| familial hypertrophic cardiomyopathy |
 | fibromuscular dysplasia |
 | fibrosing interstitial lung disease |
 | gastric ulcer and duodenal ulcer |
@@ -2321,7 +2321,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | giant cell arteritis |
 | Graves' disease |
 | Guillain-Barre syndrome |
-| haemochromatosis |
+| gunshot injury |
 | haemophilia |
 | Hashimoto's thyroiditis |
 | heart block |
@@ -2330,22 +2330,24 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hepatitis C |
 | hepatitis D |
 | hepatitis E |
+| hereditary haemochromatosis |
 | hereditary spherocytosis |
 | herpes simplex |
 | herpes zoster |
 | Hodgkin's lymphoma |
 | hookworm disease |
-| human immunodeficiency virus |
-| human T-cell lymphotropic virus type 1 |
+| human immunodeficiency virus infection |
+| human T-cell lymphotropic virus type-1 infection |
 | Huntington's chorea |
+| hypersensitivity pneumonitis |
 | hyperthyroidism and thyrotoxicosis |
 | hypopituitarism |
 | hypothyroidism |
-| immune thrombocytopaenic purpura |
+| immune thrombocytopaenia |
 | inflammatory bowel disease |
 | inguinal hernia |
 | ischaemic heart disease |
-| Kaposi's sarcoma |
+| Kaposi sarcoma |
 | leptospirosis |
 | localised sclerosis |
 | malaria |
@@ -2362,6 +2364,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the endometrium |
 | malignant neoplasm of the eye |
 | malignant neoplasm of the gallbladder |
+| malignant neoplasm of the kidney |
 | malignant neoplasm of the larynx |
 | malignant neoplasm of the liver |
 | malignant neoplasm of the lung |
@@ -2375,46 +2378,46 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the salivary gland |
 | malignant neoplasm of the small intestine |
 | malignant neoplasm of the stomach |
-| malignant neoplasm of the testis and paratesticular tissue |
+| malignant neoplasm of the testis and paratesticular tissues |
 | malignant neoplasm of the thyroid gland |
 | malignant neoplasm of the urethra |
 | malignant neoplasm of unknown primary site |
 | Marfan syndrome |
-| meliodosis |
+| melioidosis |
 | mesangial IgA glomerulonephritis |
 | mesothelioma |
 | methaemoglobinaemia |
-| microscopic polyantiitis |
+| microscopic polyangiitis |
 | moderate to severe traumatic brain injury |
 | motor neurone disease |
 | multiple osteochondromatosis |
 | multiple sclerosis |
 | myasthenia gravis |
-| myelodysplastic disorder |
+| myelodysplastic syndrome |
 | myeloma |
 | neoplasm of the pituitary gland |
+| neurocognitive disorder with Lewy bodies |
 | non-aneurysmal aortic atherosclerotic disease |
-| non-Hodgkin's lymphoma |
+| non-Hodgkin lymphoma |
 | non-melanotic malignant neoplasm of the skin |
 | obstructive and reflux neophropathy |
 | opisthorchiasis |
-| osteogensis imperfecta |
+| osteogenesis imperfecta |
 | osteomyelitis |
 | panic disorder |
-| Parkinson's disease and parkinsonism |
-| peritonal adhesions |
+| Parkinson’s disease and secondary parkinsonism |
+| peritoneal adhesions |
 | personality disorder |
-| physical injury due to munitions discharge |
-| poisoning and toxic reaction from plants and fungi |
+| poisoning from plants or fungi |
 | polyarteritis nodosa |
 | polycythaemia vera |
 | porphyria cutanea tarda |
-| post-traumatic stress disorder |
+| posttraumatic stress disorder |
 | primary myelofibrosis |
 | psoriasis |
 | pulmonary barotrauma |
 | pulmonary thromboembolism |
-| rapidly progressing crescentic glomerulonephritis |
+| rapidly progressive crescentic glomerulonephritis |
 | relapsing polychondritis |
 | renal artery atherosclerotic disease |
 | renal stone disease |
@@ -2422,7 +2425,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | rheumatoid arthritis |
 | Ross River virus infection |
 | sarcoidosis |
-| schistomosomiasis |
+| schistosomiasis |
 | schizophrenia |
 | scrub typhus |
 | sick sinus syndrome |
@@ -2440,12 +2443,18 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | suicide and attempted suicide |
 | systemic lupus erythematosus |
 | systemic sclerosis |
-| thromboagniitis obliterans |
 | tinnitus |
+| thromboangiitis obliterans |
 | tuberculosis |
 | vascular dementia |
 | von Willebrand's disease |
 | Wilson's disease |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: amended, on 5 August 2021, by [regulation 5](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510606) of the Veterans' Support Amendment Regulations (No 4) 2021 (LI 2021/181).
+
+</details>
 
 <a id="DLM6689103"></a>
 
@@ -2581,6 +2590,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Regulations (No 4) 2021](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510599) (LI 2021/181)
 
 [Veterans' Support Amendment Regulations (No 3) 2021](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488180) (LI 2021/106)
 
