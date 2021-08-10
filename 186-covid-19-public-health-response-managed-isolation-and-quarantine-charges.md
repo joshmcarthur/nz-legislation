@@ -10,9 +10,9 @@ gazetted: "2020-08-10"
 
 # COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 10 August 2021
 
 Patsy Reddy, Governor-General
 
@@ -338,6 +338,56 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 </details>
 
+<a id="LMS533387"></a>
+
+#### 10A Relevant Minister may waive charges when exemption from requirement to stay at MIQF is suspended
+
+(1) This regulation applies if—
+
+- (a) a class of persons is exempted by or under a COVID-19 order from a requirement to stay at an MIQF; and
+- (b) the exemption is removed by or under a COVID-19 order by any means that has the effect of reinstating the requirement for that class of persons to stay at an MIQF (including, for example, by making the exemption subject to a condition that the class of persons cannot comply with).
+
+(2) The relevant Minister may waive, in whole or in part, the payment of charges payable by that class of persons if that Minister is satisfied that—
+
+- (a) the removal of the exemption is likely to be temporary; and
+- (b) the waiver is appropriate.
+
+(3) The relevant Minister may impose conditions on the waiver as they consider necessary.
+
+(4) The waiver must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 10 August 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
+
+</details>
+
+<a id="LMS533395"></a>
+
+#### 10B Relevant Minister may waive charges for persons arriving from Australia
+
+(1) This regulation applies to any class of persons, excluding transit passengers, who arrive in New Zealand from Australia and are required to stay at an MIQF.
+
+(2) The relevant Minister may waive, in whole or in part, the payment of charges payable by that class of persons if that Minister is satisfied that the waiver is appropriate.
+
+(3) The relevant Minister may impose conditions on the waiver as they consider necessary.
+
+(4) The waiver must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+(5) In subclause (1), **transit passenger** means a person who arrives in Australia from another country while in transit to New Zealand, not intending to enter or remain in Australia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 10 August 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
+
+</details>
+
 ### How charges are paid
 
 <a id="LMS389356"></a>
@@ -349,6 +399,8 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 - (a) the amount of charges they are liable to pay; and
 - (b) the due date for the charges (which may be no later than 90 days after the date of issue).
 
+(1A) The chief executive need not issue an invoice or a notice if the amount of charges the person is liable to pay is zero.
+
 (2) Charges are payable on or before the due date.
 
 (3) However, the chief executive may agree to defer the time for payment if the chief executive considers that a deferment is appropriate in the circumstances.
@@ -358,6 +410,7 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 11 heading: replaced, on 1 January 2021, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 11(1A): inserted, on 10 August 2021, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
 
 </details>
 
@@ -369,6 +422,8 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 - (a) the amount of charges they are liable to pay; and
 - (b) the date by which the charges must be paid.
+
+(1A) The chief executive need not issue an invoice or a notice if the amount of charges the person is liable to pay is zero.
 
 (2) The chief executive may—
 
@@ -382,6 +437,7 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 11A: inserted, on 1 January 2021, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 11A(1A): inserted, on 10 August 2021, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
 
 </details>
 
@@ -529,6 +585,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) (LI 2021/203)
 
 COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md)
 
