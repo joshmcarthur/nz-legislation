@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2021
+**Version as at:** 11 August 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -108,7 +108,7 @@ In this order, unless the context otherwise requires,—
 
 **health practitioner** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
-**health worker** means a person who tests or examines an affected person who is required to undergo testing and medical examination under [clause 7](#LMS400344)
+**health worker** means a person who tests or examines a person for COVID-19
 
 **landside**, in relation to an affected airport, means any part of the affected airport that is not airside
 
@@ -158,6 +158,7 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **excluded airport person** (previously **excluded airside person**): replaced, at 11.59 pm on 25 November 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
 - Clause 4 **have contact with**: inserted, at 11.59 pm on 21 April 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/65-covid-19-public-health-response-required-testing-amendment-order-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
 - Clause 4 **health worker**: inserted, at 11.59 pm on 7 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/134-covid-19-public-health-response-required-testing-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2021 (LI 2021/134).
+- Clause 4 **health worker**: amended, at 11.59 pm on 11 August 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
 - Clause 4 **landside**: inserted, at 11.59 pm on 4 October 2020, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4 **physical distancing**: inserted, at 11.59 pm on 25 November 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
 - Clause 4 **port**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
@@ -183,11 +184,21 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 This order applies to the whole of New Zealand.
 
+<a id="LMS533722"></a>
+
+## Part 1 Testing and medical examination requirements
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, at 11.59 pm on 11 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+
+</details>
+
 ### Testing and medical examination requirements
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 25 November 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
+- Heading: revoked, at 11.59 pm on 11 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
 
 </details>
 
@@ -288,12 +299,14 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 - (a) must notify each affected person employed or engaged by the relevant PCBU of—
   - (i) the requirement to undergo testing and medical examination under [clause 7](#LMS400344); and
+  - (ia) the option of undergoing recurring saliva testing under [clause 13](#LMS533783) instead of undergoing testing and medical examination under [clause 7](#LMS400344); and
   - (ii) the testing period that applies to the affected person; and
 - (b) must not prevent the affected person from reporting for, and undergoing, testing and medical examination during their working hours, if testing and medical examination are available during those hours.
 
 <details><summary>Amendment history</summary>
 
 - Clause 10: replaced, at 11.59 pm on 25 November 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
+- Clause 10(a)(ia): inserted, at 11.59 pm on 11 August 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
 
 </details>
 
@@ -304,20 +317,21 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 (1) A relevant PCBU must, for each affected person employed or engaged by the relevant PCBU, keep and maintain a record of the following information:
 
 - (a) the affected person’s full legal name and date of birth:
-- (b) a telephone number by which the affected person may be reached:
+- (b) a telephone number and an email address by which the affected person may be reached:
 - (c) the testing period that applies to the affected person:
 - (d) the dates on which the affected person has undergone testing and medical examination in accordance with the testing period that applies to the affected person:
-- (e) if the affected person is exempt from testing and medical examination under [clause 8](#LMS400345), the testing period to which the exemption relates.
+- (e) if the affected person is exempt from testing and medical examination under [clause 8](#LMS400345), the testing period to which the exemption relates:
+- (f) the testing option that the affected person has chosen.
 
-(2) The record must—
-
-- (a) be entered on a register kept, maintained, and monitored by, or on behalf of, the Ministry of Health; and
-- (b) be made available as soon as practicable to an enforcement officer who requests access to the record.
+(2) The record must be entered on a register kept, maintained, and monitored by, or on behalf of, the Ministry of Health under [clause 12](#LMS429796).
 
 (3) For the purpose of this clause, the affected person must—
 
 - (a) provide the relevant PCBU with (or give the relevant PCBU access to) the information specified in subclause (1)(a) to (e) as soon as practicable; and
-- (b) ensure that the information is updated as soon as practicable after it changes.
+- (b) ensure that the information is updated as soon as practicable after it changes; and
+- (c) if an exemption under [clause 8](#LMS400345) applies to the affected person, provide written confirmation of the exemption to the Ministry of Health on request.
+
+(4) A relevant PCBU must update the record kept under this clause for each affected person that it employs or engages.
 
 2020-08-29
 
@@ -328,8 +342,11 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 <details><summary>Amendment history</summary>
 
 - Clause 11: replaced, at 11.59 pm on 25 November 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
-- Clause 11(2)(a): replaced, on 27 April 2021, by clause 7(1) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
-- Clause 11(2)(b): amended, on 27 April 2021, by clause 7(2) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
+- Clause 11(1)(b): amended, at 11.59 pm on 11 August 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 11(1)(f): inserted, at 11.59 pm on 11 August 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 11(2): replaced, at 11.59 pm on 11 August 2021, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 11(3)(c): inserted, at 11.59 pm on 11 August 2021, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 11(4): inserted, at 11.59 pm on 11 August 2021, by [clause 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
 
 </details>
 
@@ -337,19 +354,105 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 25 November 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
+- Heading: revoked, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
 
 </details>
 
 <a id="LMS429796"></a>
 
-#### 12 Infringement offences
+#### 12 Duties regarding COVID-19 testing register
 
-A breach of [clause 7](#LMS400344), [10](#LMS400347), or [11](#LMS400348) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+(1) The Director-General must ensure that—
+
+- (a) a register that records COVID-19 testing of affected persons under this order is kept, maintained, and monitored; and
+- (b) a system is in place by which non-compliance may be reported to an enforcement officer.
+
+(2) The Ministry of Health must provide a relevant PCBU with access to the register to enable the relevant PCBU to keep and maintain, for each affected person employed or engaged by the relevant PCBU, the record specified in [clause 11(1)](#LMS400348).
 
 <details><summary>Amendment history</summary>
 
-- Clause 12: inserted, at 11.59 pm on 25 November 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
+- Clause 12: replaced, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+
+</details>
+
+<a id="LMS533785"></a>
+
+## Part 2 Requirements in relation to recurring saliva testing for COVID-19
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+
+</details>
+
+<a id="LMS533783"></a>
+
+#### 13 Affected persons may choose recurring saliva testing for COVID-19
+
+(1) Despite anything in [Part 1](#LMS533722), an affected person may choose to undergo recurring saliva testing for COVID-19 as an alternative to undergoing testing and medical examination under [clause 7](#LMS400344).
+
+(2) If an affected person chooses to undergo recurring saliva testing for COVID-19,—
+
+- (a) the affected person must, at least twice within a period of 7 days,—
+  - (i) produce a sample of their saliva; and
+  - (ii) submit the sample to a designated testing place:
+- (b) the interval between the production and submission of one saliva sample and the production and submission of the next saliva sample must be at least 2 days.
+
+**Example**
+
+**Example**
+
+If an affected person chooses to undergo recurring saliva testing for COVID-19 and produces and submits their first saliva sample to a designated testing place on 12 August, the second saliva sample must be produced and submitted no earlier than 14 August and no later than 18 August.
+
+(3) In this clause, **designated testing place** means a place for testing saliva for COVID-19 that the Director-General has approved in a notice published—
+
+- (a) on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+
+</details>
+
+<a id="LMS533784"></a>
+
+#### 14 Duties of affected persons choosing to comply with clause 13
+
+(1) An affected person who chooses to undergo recurring saliva testing for COVID-19 under [clause 13](#LMS533783) must, as part of their duties under [clause 11(3)](#LMS400348), notify their relevant PCBU that they have chosen to comply with the requirements in clause 13 instead of the requirements in [clause 7](#LMS400344).
+
+(2) An affected person may choose to discontinue undergoing recurring saliva testing for COVID-19 if they have produced and submitted at least 2 consecutive saliva samples to a designated testing place in accordance with [clause 13(2)](#LMS533783).
+
+(3) If an affected person chooses to discontinue undergoing recurring saliva testing for COVID-19, the affected person must—
+
+- (a) comply with the requirements in [clause 7](#LMS400344); and
+- (b) notify their relevant PCBU as soon as practicable that they have chosen to comply with the requirements specified in [clause 7](#LMS400344) instead of the requirements specified in [clause 13](#LMS533783).
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+
+</details>
+
+<a id="LMS533810"></a>
+
+## Part 3 Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 3: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+
+</details>
+
+<a id="LMS533809"></a>
+
+#### 15 Infringement offences
+
+A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [13](#LMS533783), or [14](#LMS533784) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
 
 </details>
 
@@ -479,6 +582,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) (LI 2021/202)
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/134-covid-19-public-health-response-required-testing-amendment-order-no-2-2021.md) (LI 2021/134)
 
