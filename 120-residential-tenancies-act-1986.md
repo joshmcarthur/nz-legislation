@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2021-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2021
+**Version as at:** 11 August 2021
 
 **Assent:** 17 December 1986
 
@@ -2559,9 +2559,10 @@ In [sections 49A to 49D](#LMS245568), unless the context otherwise requires, **p
 
 (1) Subject in the case of a subtenancy to [section 57](#DLM95524), no tenancy to which this Act applies shall terminate or be terminated otherwise than as follows:
 
-- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 56A(1)](#LMS245603), [58(1)(d)](#DLM95526), (da), [59](#DLM95528), [59A](#DLM3292150), or [59B](#LMS447155) apply, by giving notice in accordance with the applicable section:
+- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(d)](#DLM95526), (da), [59](#DLM95528), [59A](#DLM3292150), or [59B](#LMS447155) apply, by giving notice in accordance with the applicable section:
 - (ab) on the death of a sole tenant under a tenancy agreement or a sole tenant under a boarding house tenancy agreement, in accordance with [section 50A](#DLM3280824) or [66W](#DLM3283927), as the case requires:
-- (b) in the case of a periodic tenancy to which a right of termination under any of [sections 51 to 53B](#DLM95514), [56A(1)](#LMS245603), [58(1)(c)](#DLM95526), and [59 to 59B](#DLM95528) applies, by giving notice in accordance with the applicable section:
+- (ac) by the sole tenant under a fixed-term tenancy or periodic tenancy giving notice of withdrawal under [section 56B](#LMS533544):
+- (b) in the case of a periodic tenancy to which a right of termination under any of [sections 51 to 53B](#DLM95514), [55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(c)](#DLM95526), and [59 to 59B](#DLM95528) applies, by giving notice in accordance with the applicable section:
 - (ba) in the case of a boarding house tenancy to which a right of termination under any of [sections 52 to 53A](#DLM95515), [58(1)(c)](#DLM95526), [59 to 59B](#DLM95528), [66U](#DLM3283925), [66V](#DLM3283926), and [66X](#DLM3283929) applies, by giving notice in accordance with the applicable section:
 - (c) where the tenant acquires the landlord's interest in the premises:
 - (d) where the tenant surrenders the tenancy, or delivers up vacant possession of the premises, to the landlord with the landlord's written consent:
@@ -2575,10 +2576,13 @@ Residential Tenancies Act 1978–1981 s 61(1) (SA)
 <details><summary>Amendment history</summary>
 
 - Section 50(1)(a): replaced, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 50(1)(a): amended, on 11 August 2021, by [section 31(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(1)(a): amended, on 30 January 2021, by [section 31](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231185) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 50(1)(a): amended, on 27 August 2019, by [section 9](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247540) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 50(1)(ab): inserted, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 50(1)(ac): inserted, on 11 August 2021, by [section 31(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(1)(b): replaced, on 11 February 2021, by [section 31(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 50(1)(b): amended, on 11 August 2021, by [section 31(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(1)(ba): inserted, on 11 February 2021, by [section 31(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(2): inserted, on 11 February 2021, by [section 31(5)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
@@ -2858,6 +2862,45 @@ Residential Tenancies Act 1978–1981 ss 66 (SA)
 
 </details>
 
+<a id="LMS533527"></a>
+
+#### 55AA Termination by notice for physical assault by tenant
+
+(1) A landlord may terminate a fixed-term or periodic tenancy by giving at least 14 days’ notice to the tenant if—
+
+- (a) the tenant has physically assaulted the landlord, the owner, a member of the landlord’s or owner’s family, or the landlord’s agent; and
+- (b) a charge has been filed in respect of the physical assault against the tenant by or on behalf of the Crown.
+
+(2) For the purpose of subsection (1)(b), a charge has been filed in respect of a physical assault if the particulars of the charge describe a physical assault against a person referred to in subsection (1)(a), regardless of the offence that is specified in the charge.
+
+(3) A notice to terminate a tenancy under this section must—
+
+- (a) be in the approved form and include the prescribed information; and
+- (b) be accompanied by qualifying evidence of the matters in subsection (1)(b); and
+- (c) advise the tenant of the tenant’s right to make an application to the Tribunal challenging the notice (*see* [sections 77(1)](#DLM95578) and [78(1)(a)](#DLM95580) regarding the Tribunal); and
+- (d) be signed by the landlord or the landlord’s agent.
+
+(4) If the tenant makes an application to the Tribunal challenging the notice, it is for the landlord to prove that the physical assault occurred and that the notice met the requirements of subsection (3).
+
+(5) If the tenant makes an application to the Tribunal challenging the notice before the tenancy is terminated, the tenancy does not terminate under this section except in accordance with an order of the Tribunal.
+
+(6) In this section,—
+
+**charge** means a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011
+
+**physical assault** means the act of intentionally applying force to the person of another, directly or indirectly
+
+**qualifying evidence** means—
+
+- (a) a declaration in the approved form made by a person who is prescribed, or is of a class prescribed, for the purposes of this subsection; or
+- (b) evidence, in the approved form, of a prescribed type.
+
+<details><summary>Amendment history</summary>
+
+- Section 55AA: inserted, on 11 August 2021, by [section 37](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385746) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
 <a id="LMS451920"></a>
 
 #### 55A Termination for anti-social behaviour
@@ -2953,6 +2996,134 @@ Residential Tenancies Act 1978–1981 ss 66 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 56A: inserted, on 27 August 2019, by [section 12](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247543) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS533544"></a>
+
+#### 56B Withdrawal from tenancy following family violence
+
+(1) A tenant under a fixed-term or periodic tenancy may withdraw from the tenancy by giving at least 2 days’ notice to the landlord if—
+
+- (a) the notice is accompanied by qualifying evidence that the tenant has been a victim of family violence while a tenant of the premises; and
+- (b) the notice is in the approved form and includes the prescribed information.
+
+(2) If there are no other tenants under the tenancy at the time of the withdrawal, the tenancy terminates.
+
+(3) If there are other tenants (**remaining tenants**) under the tenancy at the time of the withdrawal,—
+
+- (a) the tenant withdrawing from the tenancy (the **withdrawing tenant**) ceases to be responsible to the landlord for obligations under the tenancy agreement and this Act, except in respect of any liability for anything done or omitted to be done before the withdrawal; and
+- (b) the tenancy continues in relation to the remaining tenants only; and
+- (c) the withdrawing tenant must give each remaining tenant notice of the withdrawal no later than the close of the day that is 2 days after the date of the withdrawal; and
+- (d) the amount of rent for which the remaining tenants are liable is reduced as set out in subsection (5) (unless subsection (6) applies).
+
+(4) A failure to comply with subsection (3)(c) does not affect the validity of the withdrawal.
+
+(5) For the period of 2 weeks beginning with the day after the date of the withdrawal, the rent payable for the premises is reduced to an amount calculated in accordance with the following formula:
+
+a = b ÷ c × d
+
+where—
+
+*a* is the rent payable for the 2-week period
+
+*b* is the rent that would otherwise have been payable for the 2-week period
+
+*c* is the number of tenants immediately before the withdrawal
+
+*d* is the number of remaining tenants.
+
+(6) However, the amount of rent is not reduced under subsection (5) if—
+
+- (a) the rent payable under the tenancy by the remaining tenants is income-related rent; or
+- (b) the tenancy is a PACHMA tenancy prescribed, or of a class prescribed, for the purposes of this subsection; or
+- (c) the tenancy, or the landlord under the tenancy, is prescribed, or of a class prescribed, for the purposes of this subsection.
+
+(7) Neither a rent reduction under subsection (5), nor the reinstatement from the end of the 2-week period of the rent previously payable, is a variation of the tenancy agreement for the purposes of [sections 13B](#DLM95026) and [13C](#DLM95028), and the reinstatement does not constitute a rent increase.
+
+(8) In this section,—
+
+**family violence** has the meaning given to it by [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
+
+**income-related rent**, **Kāinga Ora housing**, and **social housing** have the meanings given to them by [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
+**PACHMA tenancy** means a tenancy that—
+
+- (a) was granted before 14 April 2014 and is a tenancy of Kāinga Ora housing; or
+- (b) was granted as a tenancy of social housing to a tenant assessed under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) as eligible to be allocated social housing
+
+**qualifying evidence** means—
+
+- (a) a declaration in the approved form made by a person who is prescribed, or is of a class prescribed, for the purposes of this subsection; or
+- (b) evidence, in the approved form, of a prescribed type.
+
+<details><summary>Amendment history</summary>
+
+- Section 56B: inserted, on 11 August 2021, by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS533563"></a>
+
+#### 56C Service of notices of withdrawal and accompanying evidence
+
+(1) Despite [section 136(6)](#DLM96407),—
+
+- (a) if a notice of withdrawal under [section 56B(1)](#LMS533544) and accompanying qualifying evidence under section 56B(1)(a) are sent by post in accordance with [section 136](#DLM96407), they are to be treated as given to the landlord on the date on which they are posted, and, in proving that the notice and evidence were given, it is sufficient to prove that the letter was properly addressed and posted:
+- (b) if a notice of withdrawal under [section 56B(3)(c)](#LMS533544) is sent by post in accordance with [section 136](#DLM96407), it is to be treated as given to the tenant on the date on which it is posted, and, in proving that the notice was given, it is sufficient to prove that the letter was properly addressed and posted.
+
+(2) Despite [section 136(7)](#DLM96407),—
+
+- (a) if a notice of withdrawal under [section 56B(1)](#LMS533544) and accompanying qualifying evidence under section 56B(1)(a) are delivered to an address in accordance with [section 136](#DLM96407), they are to be treated as given to the landlord on the date on which they are delivered, and, in proving that the notice and evidence were given, it is sufficient to prove that the letter was properly addressed and delivered:
+- (b) if a notice of withdrawal under [section 56B(3)(c)](#LMS533544) is delivered to an address in accordance with [section 136](#DLM96407), it is to be treated as given to the tenant on the date on which it is delivered, and, in proving that the notice was given, it is sufficient to prove that the letter was properly addressed and delivered.
+
+<details><summary>Amendment history</summary>
+
+- Section 56C: inserted, on 11 August 2021, by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS533566"></a>
+
+#### 56D Termination where it would be unreasonable to require remaining tenant to continue with tenancy
+
+(1) A tenant under a fixed-term tenancy from which another tenant withdraws under [section 56B](#LMS533544) may apply to the Tribunal for an order terminating the tenancy on the ground of hardship.
+
+(2) The Tribunal may make the order only if satisfied that,—
+
+- (a) as a result of the withdrawal, the tenant who made the application is suffering, or will suffer, hardship; and
+- (b) that hardship is or will be greater than the hardship that the landlord would suffer if the tenancy were terminated; and
+- (c) because of the hardship, it would be unreasonable to require the tenant to continue with the tenancy.
+
+(3) Any application under this section must be made before the end of the period of 60 days beginning with the day after the date of the withdrawal.
+
+(4) Any order under this section must specify a date for the termination.
+
+<details><summary>Amendment history</summary>
+
+- Section 56D: inserted, on 11 August 2021, by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS533569"></a>
+
+#### 56E Disclosure of notice of withdrawal or accompanying evidence
+
+(1) A landlord, or a person or class of person prescribed for the purposes of [section 56B(8)](#LMS533544), must not disclose the whole or part of a notice of withdrawal under section 56B(1), or any of the accompanying qualifying evidence, unless the disclosure is permitted by subsection (2).
+
+(2) The disclosure is permitted if it—
+
+- (a) is with the consent of the tenant who gave the notice; or
+- (b) is for the purpose of seeking legal advice; or
+- (c) is for the purposes of, or in connection with, any legal proceedings or procedure under this or any other Act to settle a dispute between the landlord and the tenant, or between the landlord and a guarantor of the tenant, in relation to the tenancy; or
+- (d) is of a type, or in circumstances, prescribed by regulations for the purposes of this section; or
+- (e) is otherwise authorised or required by or under any enactment or rule of law.
+
+(3) A person who contravenes subsection (1) commits an unlawful act.
+
+<details><summary>Amendment history</summary>
+
+- Section 56E: inserted, on 11 August 2021, by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -4656,6 +4827,8 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (7A) The Tribunal does not have jurisdiction to consent to a person charging a tenant a letting fee.
 
+(7B) The Tribunal does not have jurisdiction to determine a dispute so far as it raises a question as to whether a tenant of premises who gave notice accompanied by qualifying evidence under [section 56B](#LMS533544) was in fact a victim of family violence while a tenant of the premises.
+
 (8) A cause of action shall not be divided into 2 or more claims for the purpose of bringing it within the jurisdiction of the Tribunal.
 
 <details><summary>Amendment history</summary>
@@ -4690,6 +4863,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(7): replaced, on 1 October 2010, by [section 57(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(7): amended, on 11 February 2021, by [section 50(6)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298921) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 77(7A): inserted, on 12 December 2018, by [section 8](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24566) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
+- Section 77(7B): inserted, on 11 August 2021, by [section 50(7)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298921) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -5367,9 +5541,11 @@ and also includes any order made in any such proceedings.
 
 #### 95 Proceedings usually to be in public
 
-(1) Except as provided in subsection (2), the proceedings of the Tribunal shall be conducted in public.
+(1) Except as provided in subsections (1A) and (2), the proceedings of the Tribunal shall be conducted in public.
 
-(2) The Tribunal may, on the application of any party to the proceedings or on its own initiative, and after having due regard to the interests of the parties and to the public interest, order that the whole or any part of the hearing shall be held in private.
+(1A) If the proceedings relate to withdrawal from a tenancy under [section 56B](#LMS533544), the Tribunal must order that the whole of the hearing be held in private.
+
+(2) In any other case, the Tribunal may, on the application of any party to the proceedings or on its own initiative, and after having due regard to the interests of the parties and to the public interest, order that the whole or any part of the hearing shall be held in private.
 
 (3) *\[Repealed\]*
 
@@ -5377,6 +5553,9 @@ and also includes any order made in any such proceedings.
 
 <details><summary>Amendment history</summary>
 
+- Section 95(1): amended, on 11 August 2021, by [section 53(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385770) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 95(1A): inserted, on 11 August 2021, by [section 53(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385770) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 95(2): amended, on 11 August 2021, by [section 53(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385770) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 95(2): amended, on 1 October 2010, by [section 66](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991416) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 95(3): repealed, on 11 February 2021, by [section 53(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385770) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 95(4): repealed, on 11 February 2021, by [section 53(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385770) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -5389,19 +5568,24 @@ and also includes any order made in any such proceedings.
 
 (1) The Tribunal must, on the application of a party that has wholly or substantially succeeded in proceedings, order that the party’s name or identifying particulars not be published, unless the Tribunal considers that publication is in the public interest or is justified because of the party’s conduct or any other circumstances of the case.
 
+(1A) The Tribunal must, in any proceedings that relate to withdrawal from a tenancy under [section 56B](#LMS533544), order that the name and any identifying particulars of the parties not be published.
+
 (2) The Tribunal must, if the chief executive acts in the place of a party under [section 124A](#DLM6895271), order that the name and any identifying particulars of that party not be published.
 
-(3) Subsection (4) applies to proceedings whether or not subsection (1) or (2) also applies to the proceedings.
+(3) Subsection (4) applies to proceedings whether or not any of subsections (1) to (2) also applies to the proceedings.
 
 (4) The Tribunal may, on the application of any party to proceedings or on its own initiative, having regard to the interests of the parties and to the public interest, order that all or part of the evidence given or the name or any identifying particulars of any witness or party not be published.
 
 (5) An order under subsection (4) may be made subject to any conditions that the Tribunal considers appropriate.
 
-(6) An order under subsection (4), or a condition under subsection (5), must not be inconsistent with subsection (1) or (2) (to the extent that those subsections also apply to the proceedings).
+(6) An order under subsection (4), or a condition under subsection (5), must not be inconsistent with any of subsections (1) to (2) (to the extent that those subsections also apply to the proceedings).
 
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 11 February 2021, by [section 54(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385774) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 95A(1A): inserted, on 11 August 2021, by [section 54(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385774) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 95A(3): amended, on 11 August 2021, by [section 54(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385774) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 95A(6): amended, on 11 August 2021, by [section 54(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385774) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -5420,7 +5604,15 @@ prescribed by or under this Act and relating to the proceedings.
 
 (3) The Tribunal may extend any such time limit notwithstanding that the application for the extension is not made until after the expiration of the time appointed or fixed.
 
-(3A) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Tenancy Adjudicator conducting the hearing considers it appropriate and the necessary facilities are available.
+(3AA) The Tribunal must, on the application of any party to proceedings before it relating to withdrawal from a tenancy under [section 56B](#LMS533544), permit the party’s evidence to be given remotely if the necessary facilities are available.
+
+(3AB) If evidence is to be given remotely under subsection (3AA), the Tenancy Adjudicator conducting the hearing or a Registrar of the Tribunal may determine which 1 or more of the following are to be used:
+
+- (a) telephone:
+- (b) audiovisual link:
+- (c) any other remote access facility that the Tenancy Adjudicator or Registrar considers appropriate.
+
+(3A) The hearing of any other matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Tenancy Adjudicator conducting the hearing considers it appropriate and the necessary facilities are available.
 
 (4) Except as expressly provided in this Act or in any regulations made under this Act, the Tribunal may regulate its own procedure in such manner as it thinks fit.
 
@@ -5428,7 +5620,10 @@ prescribed by or under this Act and relating to the proceedings.
 
 <details><summary>Amendment history</summary>
 
+- Section 96(3AA): inserted, on 11 August 2021, by [section 55(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385775) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 96(3AB): inserted, on 11 August 2021, by [section 55(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385775) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 96(3A): inserted, on 14 November 2018, by [section 261(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374579) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 96(3A): amended, on 11 August 2021, by [section 55(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385775) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 96(5): amended, on 14 November 2018, by [section 261(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374579) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -7288,6 +7483,8 @@ Residential Tenancies Act 1978–1981 s 90 (SA)
 
 (7) Where any document is delivered to any address in accordance with any of the foregoing provisions of this section, it shall be deemed, in the absence of evidence to the contrary, to have been given or served on the second working day after the date on which it was delivered; and, in proving service, it shall be sufficient to prove that the letter was properly addressed and delivered.
 
+(7A) [Section 56C](#LMS533563) overrides subsections (6) and (7) in relation to the giving of a notice of withdrawal under [section 56B(1) and (3)(c)](#LMS533544) and accompanying qualifying evidence under section 56B(1)(a).
+
 (8) Where any document is transmitted by facsimile in accordance with this section after 5 pm on any day, it shall be deemed, in the absence of evidence to the contrary, to have been given or served on the next working day after the date on which it was transmitted; and, in proving service, it shall be sufficient to prove that the document was properly transmitted by facsimile machine to the person concerned.
 
 (9) Where any document is transmitted by email in accordance with this section after 5 pm on any day, it is to be treated, in the absence of evidence to the contrary, to have been given or served on the next working day after the date on which it was transmitted.
@@ -7314,6 +7511,7 @@ Residential Tenancies Act 1978–1981 s 93 (SA)
 - Section 136(3): amended, on 1 May 1996, by [section 50(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(4): amended, on 1 May 1996, by [section 50(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(7): amended, on 1 May 1996, by [section 50(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 136(7A): inserted, on 11 August 2021, by [section 72(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385778) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 136(8): inserted, on 1 May 1996, by [section 50(7)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(9): inserted, on 1 July 2016, by [section 42(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 136(10): inserted, on 1 July 2016, by [section 42(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -7529,9 +7727,9 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing all or any of the following matters:
 
-- (a) information to be included in a notice under section 55AA(3)(a):
-- (b) persons, or classes of persons, whose declarations are qualifying evidence for the purposes of section 55AA(6):
-- (c) types of qualifying evidence for the purposes of section 55AA(6).
+- (a) information to be included in a notice under [section 55AA(3)(a)](#LMS533527):
+- (b) persons, or classes of persons, whose declarations are qualifying evidence for the purposes of [section 55AA(6)](#LMS533527):
+- (c) types of qualifying evidence for the purposes of [section 55AA(6)](#LMS533527).
 
 (2) The Minister must consult the Minister of Justice before recommending the making of regulations under this section.
 
@@ -7547,29 +7745,29 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing all or any of the following matters:
 
-- (a) information to be included in a notice under section 56B(1)(b):
-- (b) persons, or classes of persons, whose declarations are qualifying evidence for the purposes of section 56B(8):
-- (c) types of qualifying evidence under section 56B(8):
-- (d) PACHMA tenancies, or classes of PACHMA tenancies, in relation to which rent is not to be reduced under section 56B(3)(d) and (5):
-- (e) other tenancies, or other classes of tenancies, in relation to which rent is not to be reduced under section 56B(3)(d) and (5):
-- (f) landlords, or classes of landlords, in relation to whose tenancies rent is not to be reduced under section 56B(3)(d) and (5):
-- (g) types of permitted disclosure, or circumstances in which disclosure is permitted, under section 56E.
+- (a) information to be included in a notice under [section 56B(1)(b)](#LMS533544):
+- (b) persons, or classes of persons, whose declarations are qualifying evidence for the purposes of [section 56B(8)](#LMS533544):
+- (c) types of qualifying evidence under [section 56B(8)](#LMS533544):
+- (d) PACHMA tenancies, or classes of PACHMA tenancies, in relation to which rent is not to be reduced under [section 56B(3)(d) and (5)](#LMS533544):
+- (e) other tenancies, or other classes of tenancies, in relation to which rent is not to be reduced under [section 56B(3)(d) and (5)](#LMS533544):
+- (f) landlords, or classes of landlords, in relation to whose tenancies rent is not to be reduced under [section 56B(3)(d) and (5)](#LMS533544):
+- (g) types of permitted disclosure, or circumstances in which disclosure is permitted, under [section 56E](#LMS533569).
 
 (2) The Minister must consult the Minister of Justice before recommending the making of regulations under this section.
 
-(3) The Minister must not recommend the making of regulations under subsection (1)(e) unless satisfied that, following any withdrawal under section 56B from tenancies, or classes of tenancies, prescribed by those regulations,—
+(3) The Minister must not recommend the making of regulations under subsection (1)(e) unless satisfied that, following any withdrawal under [section 56B](#LMS533544) from tenancies, or classes of tenancies, prescribed by those regulations,—
 
 - (a) the landlords of those tenancies will reduce the rent for which any remaining tenants under that section are liable; and
-- (b) the reduction will be the same or substantially the same as, or greater than, the reduction that would otherwise have applied under section 56B(3)(d) and (5).
+- (b) the reduction will be the same or substantially the same as, or greater than, the reduction that would otherwise have applied under [section 56B(3)(d) and (5)](#LMS533544).
 
-(4) The Minister must not recommend the making of regulations under subsection (1)(f) unless satisfied that, following any withdrawal under section 56B from tenancies of the landlords, or classes of landlords, prescribed by those regulations,—
+(4) The Minister must not recommend the making of regulations under subsection (1)(f) unless satisfied that, following any withdrawal under [section 56B](#LMS533544) from tenancies of the landlords, or classes of landlords, prescribed by those regulations,—
 
 - (a) those landlords, or classes of landlords, will reduce the rent for which any remaining tenants under that section are liable; and
-- (b) the reduction will be the same or substantially the same as, or greater than, the reduction that would otherwise have applied under section 56B(3)(d) and (5).
+- (b) the reduction will be the same or substantially the same as, or greater than, the reduction that would otherwise have applied under [section 56B(3)(d) and (5)](#LMS533544).
 
 (5) Regulations under this section may make different provision for different classes of persons, premises, or tenancies.
 
-(6) In this section, **PACHMA tenancy** has the meaning given to it by section 56B(8).
+(6) In this section, **PACHMA tenancy** has the meaning given to it by [section 56B(8)](#LMS533544).
 
 <details><summary>Amendment history</summary>
 
@@ -8351,6 +8549,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [48(4)(c)](#DLM95504) | Landlord failing to notify tenant of results of contamination test | 1,000 |
 | [49D](#LMS245571) | Unlawful acts of landlord related to tenant’s liability under [section 49B](#LMS245569) | 1,800 |
 | [54(3)](#DLM95517) | Landlord giving retaliatory notice of termination | 6,500 |
+| [56E(3)](#LMS533569) | Disclosing notice of withdrawal or accompanying qualifying evidence of family violence | 3,000 |
 | [60AA](#LMS451926) | Landlord acting to terminate tenancy without grounds | 6,500 |
 | [61(5)](#DLM95530) | Tenant abandoning premises without reasonable excuse | 1,500 |
 | [66G(4)](#DLM3283908) | Harassment of tenant in boarding house | 3,000 |
@@ -8373,6 +8572,12 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [126J(1)](#LMS453516) | Failing to comply with improvement notice | 3,000 |
 | [126P(2)](#LMS453525) | Breaching an enforceable undertaking | 1,000 |
 | [137(2)](#DLM96415) | Contracting to contravene or evade the provisions of this Act | 1,800 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, on 11 August 2021, by [section 79(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385788) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
 
 <a id="LMS454331"></a>
 
@@ -8868,7 +9073,7 @@ This schedule applies—
 
 (1) [Clause 15(1) and (2)](#LMS328970) applies for a period of 12 months starting on the commencement date (the **12-month period**).
 
-(2) [Clause 15(3) to (6)](#LMS328970) applies for the part (if any) of the 12-month period during which section 56B (as inserted by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020) is in force.
+(2) [Clause 15(3) to (6)](#LMS328970) applies for the part (if any) of the 12-month period during which [section 56B](#LMS533544) (as inserted by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020) is in force.
 
 <details><summary>Amendment history</summary>
 
@@ -8884,7 +9089,7 @@ This schedule applies—
 
 (2) If the Tribunal decides to hold a hearing, it may hold the hearing in any manner that the Tribunal thinks fit (including by telephone or video conference).
 
-(3) In relation to any proceedings that relate to withdrawal from a tenancy under section 56B, subclauses (1) and (2) are subject to subclauses (4) to (6).
+(3) In relation to any proceedings that relate to withdrawal from a tenancy under [section 56B](#LMS533544), subclauses (1) and (2) are subject to subclauses (4) to (6).
 
 (4) If the Tribunal decides to hold a hearing, it must order that the whole of the hearing be held in private.
 
