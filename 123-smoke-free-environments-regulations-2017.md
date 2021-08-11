@@ -10,7 +10,9 @@ gazetted: "2017-06-08"
 
 # Smoke-free Environments Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/123/en/2017-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/123/en/2021-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 August 2021
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,19 @@ At Wellington this 6th day of June 2017
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-These regulations are made under [sections 39](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224397) and 39A of the Smoke-free Environments Act 1990, on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Smoke-free Environments Regulations 2017: revoked, on 11 August 2021, by [regulation 85](../2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525176) of the Smokefree Environments and Regulated Products Regulations 2021 (LI 2021/204).
+
+</details>
+
+These regulations are made under [sections 39](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224397) and [39A](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS22393) of the [Smoke-free Environments Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190), on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -63,7 +77,7 @@ In these regulations, unless the context otherwise requires,—
 **cigarette**—
 
 - (a) means a tobacco product comprising a roll of cut tobacco enclosed in paper; and
-- (b) does not include a cigarillo except as provided in [regulation 44](#DLM7282764)
+- (b) does not include a cigarillo except as provided in [regulation 44](#DLM7282807)
 
 **cylindrical** means having a circular or elliptical cross-section
 
@@ -159,7 +173,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (i) by retailers; and
   - (ii) in any offer of a tobacco product for Internet sale; and
   - (iii) on the outside of an automatic vending machine (*see* [Part 3](#DLM7094161)):
-- (f) provide for infringement offences (*see* [Part 4](#DLM7094171) and [Schedules 5](#DLM7282887) and [6](#DLM7282889)) and other matters (*see* [Part 5](#DLM7282743) and [Schedules 7](#DLM7282892) and [8](#DLM7282894)).
+- (f) provide for infringement offences (*see* [Part 4](#DLM7094171) and [Schedules 5](#DLM7282887) and [6](#DLM7282889)) and other matters (*see* [Part 5](#DLM7094177) and [Schedules 7](#DLM7282892) and [8](#DLM7282894)).
 
 (2) This regulation is intended only as a guide to the general scheme and effect of these regulations.
 
@@ -1089,7 +1103,7 @@ The [Smoke-free Environments Regulations 2007](https://github.com/joshmcarthur/n
 
 #### 1 Transitional provisions in Schedule of Act apply
 
-The transitional provisions set out in the Schedule of the Act (as inserted by the [Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016](../../../act/public/2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821003)) apply.
+The transitional provisions set out in the [Schedule](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS24296) of the Act (as inserted by the [Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016](../../../act/public/2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821003)) apply.
 
 <a id="DLM7282827"></a>
 
@@ -1345,7 +1359,7 @@ The transitional provisions set out in the Schedule of the Act (as inserted by t
 |  |  | 500 (in any other case) |  |
 | [36(6A)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 30(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224315) by selling, or after selling them, delivering or arranging for the delivery of, herbal smoking products to people younger than 18 years |  | 200 |
 | [36(7A)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 30A(3)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224324), which imposes restrictions on the sale of certain tobacco products in small quantities |  | 200 |
-| 36AA(2) | Contravening section 31A, which requires tobacco products and packages to comply with certain standardised packaging requirements |  | 1,000 (in the case of a body corporate)<br>500 (in any other case) |
+| [36AA(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS22233) | Contravening [section 31A](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS21954), which requires tobacco products and packages to comply with certain standardised packaging requirements |  | 1,000 (in the case of a body corporate)<br>500 (in any other case) |
 | [36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391) | Contravening [section 36A(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391), which prohibits sale of a toy tobacco product to a person younger than 18 years |  | 200 |
 
 <a id="DLM7282889"></a>
@@ -1392,7 +1406,7 @@ Details of offence:
 
 \_\_\_\_
 
-which is in breach of [section 36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380)/36(5A)/36(5B)/36(6)/36(6A)/36(7A)/36AA(2)/[36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391)\* of the Smoke-free Environments Act 1990.
+which is in breach of [section 36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380)/36(5A)/36(5B)/36(6)/36(6A)/36(7A)/[36AA(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS22233)/[36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391)\* of the Smoke-free Environments Act 1990.
 
 |  |
 | --- |
@@ -1513,7 +1527,7 @@ Details of offence:
 
 \_\_\_\_
 
-which is in breach of [section 36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380)/36(5A)/36(5B)/36(6)/36(6A)/36(7A)/36AA(2)/[36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391)\* of the Smoke-free Environments Act 1990.
+which is in breach of [section 36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380)/36(5A)/36(5B)/36(6)/36(6A)/36(7A)/[36AA(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS22233)/[36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391)\* of the Smoke-free Environments Act 1990.
 
 |  |
 | --- |
@@ -1708,8 +1722,8 @@ These regulations also—
 - provide for the content of the required message (*see [subpart 1](#DLM7282750) of Part 1 and [Schedule 2](#DLM7282827)*, which contains new warnings and graphics):
 - provide for the display of the required message and the rotation of those messages (in specified periods) (*see [Part 1](#DLM7282749) and [Schedules 2 to 4](#DLM7282827)*):
 - specify how information about tobacco products must be provided in offers of tobacco products for Internet sale, on automatic vending machines, and by retailers in their place of business:
-- provide for infringement offences (including a new infringement offence relating to the contravention of section 31A of the Smoke-free Environments Act 1990):
-- provide for other matters set out in *[Part 5](#DLM7282743)* (carried over from the previous regulations).
+- provide for infringement offences (including a new infringement offence relating to the contravention of [section 31A](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS21954) of the Smoke-free Environments Act 1990):
+- provide for other matters set out in *[Part 5](#DLM7094177)* (carried over from the previous regulations).
 
 The transitional provisions inserted by the [Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016](../../../act/public/2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821003) apply in respect of the changes imposed by these regulations.
 
@@ -1726,4 +1740,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 8 June 2017.
 
-These regulations are administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Smoke-free Environments Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Smokefree Environments and Regulated Products Regulations 2021 (LI 2021/204): [regulation 85](../2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525176)
