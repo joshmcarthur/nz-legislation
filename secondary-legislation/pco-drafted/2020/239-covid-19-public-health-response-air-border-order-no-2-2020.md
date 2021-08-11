@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 July 2021
+**Version as at:** 11 August 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -127,7 +127,6 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **QFT place** means any of the following countries:
 
-- (a) Australia:
 - (a) *\[Revoked\]*
 - (b) the Cook Islands:
 - (c) Niue
@@ -167,8 +166,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - Clause 4(1) **QFT flight**: inserted, at 11.59 pm on 18 April 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4(1) **QFT person**: inserted, at 11.59 pm on 18 April 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4(1) **QFT place**: inserted, at 11.59 pm on 18 April 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
-- Clause 4(1) **QFT place** paragraph (a): inserted, at 11.59 pm on 4 July 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 6) 2021 (LI 2021/172).
-- Clause 4(1) **QFT place** paragraph (a): revoked, at 10.30 pm on 26 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/162-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 5) 2021 (LI 2021/162).
+- Clause 4(1) **QFT place** paragraph (a): revoked, at 11.59 pm on 11 August 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/200-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-9-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 9) 2021 (LI 2021/200).
 - Clause 4(1) **QFT prerequisite**: inserted, at 11.59 pm on 18 April 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4(1) **security designated aerodrome**: revoked, at 11.59 pm on 4 October 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **specified aircrew member**: inserted, at 11.59 pm on 20 December 2020, by [clause 4(5)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
@@ -198,11 +196,6 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **QFT carrier** means,—
 
-- (a) if the QFT place concerned is Australia,—
-  - (i) Air New Zealand Limited; or
-  - (ii) Qantas Airways Limited; or
-  - (iii) Jetstar Airways Proprietary Limited; or
-  - (iv) Air Chathams Limited; or
 - (a) *\[Revoked\]*
 - (b) if the QFT place concerned is the Cook Islands or Niue, Air New Zealand Limited
 
@@ -218,8 +211,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 <details><summary>Amendment history</summary>
 
 - Clause 4A: inserted, at 11.59 pm on 18 April 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
-- Clause 4A(2) **QFT carrier** paragraph (a): inserted, at 11.59 pm on 4 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 6) 2021 (LI 2021/172).
-- Clause 4A(2) **QFT carrier** paragraph (a): revoked, at 10.30 pm on 26 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/162-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 5) 2021 (LI 2021/162).
+- Clause 4A(2) **QFT carrier** paragraph (a): revoked, at 11.59 pm on 11 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/200-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-9-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 9) 2021 (LI 2021/200).
 
 </details>
 
@@ -1853,11 +1845,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 9) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/200-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-9-2021.md) (LI 2021/200)
+
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) (LI 2021/197)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) (LI 2021/196)
-
-[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) (LI 2021/172)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/162-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-5-2021.md) (LI 2021/162)
 
