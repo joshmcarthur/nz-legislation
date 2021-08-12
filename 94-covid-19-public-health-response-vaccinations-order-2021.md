@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2021
+**Version as at:** 12 August 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -353,6 +353,53 @@ An affected person who carries out certain work for a relevant PCBU—
 <details><summary>Amendment history</summary>
 
 - Clause 12: replaced, at 11.59 pm on 14 July 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 August 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+
+</details>
+
+<a id="LMS534056"></a>
+
+#### 12A Power of Minister to grant exemptions
+
+(1) A relevant PCBU may, by notice in writing to the Minister, apply for an exemption for a person specified in the application from any other provision of this order.
+
+(2) The relevant PCBU must, in writing, inform the person specified in the application of the application.
+
+(3) If the Minister receives an application, the Minister may ask the relevant PCBU to provide any evidence or other information that the Minister reasonably requires for the purposes of deciding whether to grant the exemption.
+
+(4) The Minister may exempt the person specified in the application from any provision of this order for a specified period if satisfied, on the basis of the evidence or other information provided, that—
+
+- (a) the exemption is necessary or desirable—
+  - (i) to promote the purposes of the Act; and
+  - (ii) to prevent significant disruption to essential supply chains; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
+
+(5) Before granting an exemption, the Minister must take into account—
+
+- (a) the potential for significant supply chain disruption if the work carried out by a particular person does not occur, including the extent of the risk to the public interest if the work does not occur; and
+- (b) the extent to which the work is necessary, including whether it could reasonably be—
+  - (i) delayed to facilitate the vaccination of the persons needed to carry out work; or
+  - (ii) performed by other persons who have been vaccinated; and
+- (c) the public health risk associated with the work.
+
+(6) The Minister may impose conditions on the exemption as the Minister considers necessary.
+
+(7) The Minister must, in writing, inform the relevant PCBU and the person specified in the application of the outcome of the application and, if the exemption is granted, when the exemption expires.
+
+(8) If an exemption is granted under this clause, the relevant PCBU must provide the person exempted with written notice of the exemption that states when the exemption expires.
+
+LI 2021/6 [cl 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 12A: inserted, on 12 August 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 
 </details>
 
