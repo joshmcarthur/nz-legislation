@@ -10,9 +10,9 @@ gazetted: "1994-04-28"
 
 # Whitebait Fishing (West Coast) Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/66/en/2020-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/66/en/2021-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2020
+**Version as at:** 15 August 2021
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Whitebait Fishing (West Coast) Regulations 1994: revoked, on 15 August 2021, by [regulation 24(2)](../2021/180-whitebait-fishing-regulations-2021.md#LMS513962) of the Whitebait Fishing Regulations 2021 (LI 2021/180).
+
+</details>
 
 Pursuant to [sections 48](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) and [48A](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -611,6 +617,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Whitebait Fishing Regulations 2021 (LI 2021/180): [regulation 24(2)](../2021/180-whitebait-fishing-regulations-2021.md#LMS513962)
 
 Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326): [Part 5](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190039)
 
