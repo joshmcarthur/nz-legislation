@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2021-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2021
+**Version as at:** 17 August 2021
 
 **Assent:** 17 December 1986
 
@@ -2177,7 +2177,9 @@ In this subpart,—
   - (iii) is legible; and
   - (iv) is presented clearly; and
   - (v) complies with the requirements of subsection (2); and
-- (b) a copy of the agreement is given to the consumer at the time the consumer purchases the extended warranty.
+- (b) a copy of the agreement is given to the consumer—
+  - (i) at the time the agreement is entered into; or
+  - (ii) in the case of an agreement entered into over the telephone, within 5 working days after the date on which the agreement was entered into.
 
 (2) The requirements referred to in subsection (1)(a)(v) are that—
 
@@ -2194,12 +2196,14 @@ In this subpart,—
 
 (3) In addition to the requirements for written disclosure under subsections (1) and (2), the warrantor must, where reasonably practicable (for example, where the agreement is entered into between a warrantor and consumer in each other's presence or by telephone), give the consumer oral notice, before the agreement is entered into, of—
 
-- (a) the consumer's right to cancel the agreement within 5 working days; and
+- (a) the consumer's right to cancel the agreement within 5 working days after the date on which the consumer receives a copy of the agreement; and
 - (b) how the consumer may cancel the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 36U: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36U(1)(b): replaced, on 17 August 2021, by [section 10(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297924) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 36U(3)(a): amended, on 17 August 2021, by [section 10(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297924) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -2460,7 +2464,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 
 #### 37 Jurisdiction of High Court
 
-In accordance with this Part, the High Court shall hear and determine the following matters—
+(1) In accordance with this Part, the High Court shall hear and determine the following matters—
 
 - (a) appeals from criminal proceedings in the District Court for offences against [sections 40](#DLM96990) and [47J](#DLM97343):
 - (ab) appeals from proceedings in the District Court for orders under [section 40A](#DLM96996):
@@ -2471,18 +2475,21 @@ In accordance with this Part, the High Court shall hear and determine the follow
 - (f) appeals from any order or decision of the District Court under [section 46C](#DLM5838505) or [46G](#DLM5838509):
 - (g) applications by the Commission for a declaration under [section 46I](#DLM6410738).
 
+(2) *See also* [section 100A](5-commerce-act-1986.md#DLM89946) of the Commerce Act 1986, under which the Commission may state a case for the opinion of the High Court on any question of law arising in any matter before it under this Act.
+
 <details><summary>Amendment history</summary>
 
-- Section 37(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 37(a): amended, on 8 July 2003, by [section 6(1)](../2003/31-fair-trading-amendment-act-2003.md#DLM198380) of the Fair Trading Amendment Act 2003 (2003 No 31).
-- Section 37(ab): inserted, on 8 July 2003, by [section 6(2)](../2003/31-fair-trading-amendment-act-2003.md#DLM198380) of the Fair Trading Amendment Act 2003 (2003 No 31).
-- Section 37(ab): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 37(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 37(e): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 37(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 37(f): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 37(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 37(g): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(1)(a): amended, on 8 July 2003, by [section 6(1)](../2003/31-fair-trading-amendment-act-2003.md#DLM198380) of the Fair Trading Amendment Act 2003 (2003 No 31).
+- Section 37(1)(ab): inserted, on 8 July 2003, by [section 6(2)](../2003/31-fair-trading-amendment-act-2003.md#DLM198380) of the Fair Trading Amendment Act 2003 (2003 No 31).
+- Section 37(1)(ab): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(1)(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(1)(e): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(1)(f): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(1)(g): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(2): inserted, on 17 August 2021, by [section 11](../2021/32-fair-trading-amendment-act-2021.md#LMS297925) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -3001,6 +3008,34 @@ Trade Practices Act 1974 s 83 (Aust)
 
 </details>
 
+<a id="LMS537027"></a>
+
+#### 46AA Matters included in undertakings
+
+(1) An undertaking under [section 46A](#DLM5838502) may, without limitation, include either or both of the following:
+
+- (a) an undertaking to pay compensation to any person or otherwise take action to avoid, remedy, or mitigate any actual or likely adverse effects arising from a contravention, or possible contravention, of this Act:
+- (b) an undertaking to pay to the Commission all or part of the Commission’s costs incurred in investigating, or bringing proceedings in relation to, a contravention, or possible contravention, of this Act.
+
+(2) If the Commission accepts an undertaking that involves payment of compensation to any person, or payment of the Commission’s costs, the Commission must make the following information publicly available:
+
+- (a) the amount of the compensation, or of the Commission’s costs, that has been undertaken to be paid; and
+- (b) a brief description of the circumstances and nature of the contravention, or possible contravention, of this Act to which the undertaking relates.
+
+(3) In this section, **contravention** means any of the following:
+
+- (a) an actual contravention:
+- (b) aiding, abetting, counselling, or procuring a contravention:
+- (c) inducing a contravention, whether by threats, promises, or otherwise:
+- (d) being in any way, directly or indirectly, knowingly concerned in, or party to, a contravention:
+- (e) conspiring with any other person in a contravention.
+
+<details><summary>Amendment history</summary>
+
+- Section 46AA: inserted, on 17 August 2021, by [section 13](../2021/32-fair-trading-amendment-act-2021.md#LMS297929) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
 <a id="DLM5838503"></a>
 
 #### 46B Enforcement of undertakings
@@ -3036,8 +3071,10 @@ Trade Practices Act 1974 s 83 (Aust)
 
 (1) The District Court may make a management banning order against an individual who—
 
-- (a) has, on at least 2 separate occasions within a 10-year period (whether before or after this section comes into force), committed an offence against [section 40(1) or (1A)](#DLM96990); or
-- (b) is, or was at the time of the commission of the offence, a director of, or concerned in the management of, an incorporated or unincorporated body that has, on at least 2 separate occasions within a 10-year period (whether before or after this section comes into force), committed an offence against [section 40(1) or (1A)](#DLM96990); or
+- (a) has, on at least 2 separate occasions within a 10-year period (whether before or after this section comes into force or is amended), done either or both of the following:
+  - (i) committed an offence against [section 40(1) or (1A)](#DLM96990):
+  - (ii) been a director of, or concerned in the management of, an incorporated or unincorporated body when it committed an offence against [section 40(1) or (1A)](#DLM96990); or
+- (b) *\[Repealed\]*
 - (c) has been prohibited by an overseas jurisdiction, in connection with the contravention of any law relating to fair trading, from carrying on activities that are substantially similar to those referred to in [section 46D](#DLM5838506).
 
 (2) The court may make the order only if it is satisfied that the order is necessary to protect the public from the risk that the person, or any incorporated or unincorporated body of which the person is a director, or the management of which the person is concerned in, will commit further offences against [section 40(1) or (1A)](#DLM96990).
@@ -3046,6 +3083,8 @@ Trade Practices Act 1974 s 83 (Aust)
 
 - Section 46C: inserted, on 18 December 2013, by [section 35](../2013/143-fair-trading-amendment-act-2013.md#DLM3673085) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 46C(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46C(1)(a): replaced, on 17 August 2021, by [section 14](../2021/32-fair-trading-amendment-act-2021.md#LMS297930) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46C(1)(b): repealed, on 17 August 2021, by [section 14](../2021/32-fair-trading-amendment-act-2021.md#LMS297930) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -4001,6 +4040,18 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 </details>
 
+<a id="LMS537294"></a>
+
+#### 48T Powers of Commission to prohibit disclosure of information, documents, and evidence
+
+[Section 100](5-commerce-act-1986.md#DLM89944) of the Commerce Act 1986 (powers of Commission to prohibit disclosure of information, documents, and evidence) applies, with all necessary modifications, in relation to an investigation or inquiry by the Commission under this Act as it applies in relation to an investigation or inquiry under the [Commerce Act 1986](5-commerce-act-1986.md#DLM87622).
+
+<details><summary>Amendment history</summary>
+
+- Section 48T: inserted, on 17 August 2021, by [section 20](../2021/32-fair-trading-amendment-act-2021.md#LMS297937) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
 <a id="DLM97350"></a>
 
 #### 49 Repeals and consequential amendments
@@ -4224,6 +4275,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2021 (2021 No 32): [sections 10](../2021/32-fair-trading-amendment-act-2021.md#LMS297924), [11](../2021/32-fair-trading-amendment-act-2021.md#LMS297925), [13](../2021/32-fair-trading-amendment-act-2021.md#LMS297929), [14](../2021/32-fair-trading-amendment-act-2021.md#LMS297930), [20](../2021/32-fair-trading-amendment-act-2021.md#LMS297937)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
