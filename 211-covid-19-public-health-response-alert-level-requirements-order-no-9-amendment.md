@@ -10,7 +10,7 @@ gazetted: "2021-08-18"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/211/en/2021-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/211/en/2021-08-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister for COVID-19 Response under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -20,7 +20,7 @@ This order is made by the Minister for COVID-19 Response under [section 11](http
 
 #### 1 Title
 
-This order is the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021
+This order is the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021.
 
 <a id="LMS537263"></a>
 
@@ -33,6 +33,12 @@ This order comes into force at 11.59 pm on 18 August 2021.
 #### 3 Principal order
 
 This order amends the [COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md).
+
+2021-08-18
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md)
+
+At 11.59 pm.
 
 <a id="LMS537265"></a>
 
