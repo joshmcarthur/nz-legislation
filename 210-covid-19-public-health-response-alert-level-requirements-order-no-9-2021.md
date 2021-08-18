@@ -10,7 +10,15 @@ gazetted: "2021-08-17"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/210/en/2021-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/210/en/2021-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 August 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -311,7 +319,7 @@ This order applies to the whole of New Zealand.
 
 (2) However, subclause (1) does not apply—
 
-- (a) to a person who is a passenger on a small passenger service vehicle; or
+- (a) *\[Revoked\]*
 - (b) to a ferry service carrying passengers between the North Island and the South Island; or
 - (c) to a ship that has no enclosed space for passengers; or
 - (d) to air transport; or
@@ -319,6 +327,12 @@ This order applies to the whole of New Zealand.
 - (f) in the circumstances set out in [clause 13](#LMS536765).
 
 (3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(2)(a): revoked, at 11.59 pm on 18 August 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+
+</details>
 
 <a id="LMS536764"></a>
 
@@ -436,6 +450,9 @@ A person is permitted to do any of the following as **essential personal movemen
 **Care of children and others and visiting residential disability care**
 
 - (i) leave their home or place of residence to provide urgent care for a child, or to provide care or support to a person in a critical or terminal condition:
+- (ia) leave their home or place of residence to provide childcare for a person described in paragraph (c) or (d) if—
+  - (i) the person described in paragraph (c) or (d) has to leave their home or place of residence to work and has no one in their shared bubble arrangement who is able to provide childcare; and
+  - (ii) the person to provide childcare joins the shared bubble arrangement of the person described in paragraph (c) or (d) and does not join another shared bubble arrangement:
 
 **Accessing health services**
 
@@ -482,7 +499,19 @@ A person is permitted to do any of the following as **essential personal movemen
 
 - (s) leave their home or place of residence to assist a fellow resident to carry out essential personal movement or to accompany a fellow resident carrying out essential personal movement, but only to the extent permitted for that fellow resident under this clause.
 
-### Physical distancing requirements for individuals
+<details><summary>Amendment history</summary>
+
+- Clause 16(ia): inserted, at 11.59 pm on 18 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+
+</details>
+
+### Physical distancing and face covering requirements for individuals
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, at 11.59 pm on 18 August 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+
+</details>
 
 <a id="LMS536776"></a>
 
@@ -507,6 +536,60 @@ A person is permitted to do any of the following as **essential personal movemen
 (6) The 2-metre physical distancing rule and the 1-metre physical distancing rule do not apply to a school transport service.
 
 (7) A breach of subclause (1), (3), (4), or (5) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<a id="LMS537517"></a>
+
+#### 17A Face covering requirements for individuals in alert level 4 businesses and services
+
+(1) Every person must wear a face covering when on the premises of the following alert level 4 businesses or services:
+
+- (a) supermarkets and dairies:
+- (b) petrol stations, including any stores operating as part of the petrol station:
+- (c) licensing trusts:
+- (d) pharmacies:
+- (e) food banks:
+- (f) self-service laundries:
+- (g) hardware and do-it-yourself stores:
+- (h) public areas of courts and tribunals, except that—
+  - (i) a judicial officer may exercise discretion regarding the use of face coverings in a courtroom:
+  - (ii) this does not affect the exclusion from the closure of premises in [clause 18(2)(b)](#LMS536778):
+- (i) social and community based services provided to support persons to maintain critical well-being or as crisis support for people who are unsafe or homeless.
+
+(2) Every person must wear a face covering at arrival and departure points for public transport services (for example, bus stops, train stations, and airports).
+
+(3) Every person must wear a face covering when visiting a health service.
+
+(4) However, subclauses (1), (2) and (3) do not apply in the circumstances set out in [clause 17B](#LMS537520).
+
+(5) A breach of subclause (1), (2), or (3) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17A: inserted, at 11.59 pm on 18 August 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+
+</details>
+
+<a id="LMS537520"></a>
+
+#### 17B Exemptions from face covering requirements in clause 17A
+
+[Clause 17A](#LMS537517) does not apply if—
+
+- (a) there is an emergency; or
+- (b) wearing a face covering is not safe in all of the circumstances; or
+- (c) the person is communicating with a person who is deaf or hard of hearing and visibility of the mouth is essential for communication; or
+- (d) the person is asked to remove the face covering to ascertain identity; or
+- (e) removal of, or not wearing, the face covering is otherwise required or authorised by law; or
+- (f) the person is under the age of 12 years; or
+- (g) the person has a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; or
+- (h) the person needs to remove the face covering to take medicine; or
+- (i) the person needs to remove the face covering to eat or drink.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17B: inserted, at 11.59 pm on 18 August 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+
+</details>
 
 ### Workplace requirements
 
@@ -607,8 +690,17 @@ Nothing in this order applies—
 - (o) to managed isolation or quarantine services for COVID-19 or to people while they are required to be in isolation or quarantine in accordance with either of the following:
   - (i) the Isolation and Quarantine Order:
   - (ii) the Maritime Border Order:
+- (oa) to Parliament, including members of Parliament, parliamentary staff, and any officer of Parliament:
+- (ob) to Ministers of the Crown and ministerial staff, in relation to Government business:
 - (p) to workers carrying out any business or service referred to in any of paragraphs (a) to (o):
 - (q) to people who are enforcement officers carrying out their functions and exercising their powers under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(oa): inserted, at 11.59 pm on 18 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+- Clause 23(ob): inserted, at 11.59 pm on 18 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+
+</details>
 
 <a id="LMS536786"></a>
 
@@ -739,39 +831,24 @@ Dated at Wellington this 17th day of August 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS536805"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force at 11.59 pm on 17 August 2021, is made under the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md). It moves New Zealand from alert level 1 to alert level 4.
-
-This order applies in addition to the public health guidance and other requirements that can be applied under the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839).
-
-*[Part 1](#LMS536752)* of this order sets out the purpose of this order and other preliminary provisions.
-
-The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19.
-
-*[Part 2](#LMS536770)* of this order sets out requirements in relation to—
-
-- the display of QR codes:
-- contact tracing records in workplaces:
-- face covering requirements:
-- physical distancing requirements.
-
-*[Part 3](#LMS536783)* of this order sets out the alert level 4 requirements to prevent the outbreak or spread of COVID-19.
-
-The primary requirement for individuals is that all persons must remain at their current home or place of residence, except for essential person movement permitted under *[clause 16](#LMS536774)*.
-
-The primary requirement for workplaces is that all persons in control of premises most close those premises unless the person is carrying out an alert level 4 business or service, and that business or service is operating in compliance with the alert level 4 requirements set out in the order. *[Schedule 2](#LMS536804)* of the order sets out alert level 4 businesses and services at alert level 4.
-
-At alert level 4, people must not (with very limited exceptions) attend or organise a gathering in any outdoor place.
-
-*[Part 4](#LMS536789)* of the order sets out miscellaneous provisions, primarily concerning exemptions from this order, as well as a power for the Director-General of Health to grant exemptions from this order.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 August 2021.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) 2021 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) (LI 2021/211)
