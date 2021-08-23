@@ -10,9 +10,9 @@ gazetted: "2021-08-17"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/210/en/2021-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/210-covid-19-public-health-response-alert-level-requirements-order-no-9-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/210/en/2021-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 August 2021
+**Version as at:** 23 August 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -419,11 +419,11 @@ This order applies to the whole of New Zealand.
 
 #### 16 Permissions for essential personal movement within alert level 4 area
 
-A person is permitted to do any of the following as **essential personal movement**:
+A person is permitted to leave their home or place of residence to do any of the following as **essential personal movement** (and then return to their home or place of residence afterwards):
 
 **Accessing alert level 4 businesses or services**
 
-- (a) leave their home or place of residence to access any alert level 4 business or service if—
+- (a) to access any alert level 4 business or service if—
   - (i) the access is for their own needs or on behalf of a fellow resident, a vulnerable person, or a high-risk person; and
   - (ii) the alert level 4 business or service—
     - (A) is within the same district or is the nearest alert level 4 business or service of a particular kind; and
@@ -431,20 +431,20 @@ A person is permitted to do any of the following as **essential personal movemen
 
 **Accessing exempt businesses or services**
 
-- (b) leave their home or place of residence to access any exempt business or service if—
+- (b) to access any exempt business or service if—
   - (i) the access is for their own needs or on behalf of a fellow resident, a vulnerable person, or a high-risk person; and
   - (ii) the exempt business or service is within the same district or is the nearest exempt business or service of a particular kind:
 
 **Working**
 
-- (c) leave their home or place of residence (which travel may be between regions within the alert level 4 area) to—
-  - (i) provide an alert level 4 business or service operating in compliance with the alert level 4 requirements; or
-  - (ii) do necessary work at any premises under [clause 18(2)](#LMS536778):
-- (d) if they are a worker referred to in [clause 23(p) or (q)](#LMS536785), leave their home or place of residence to go to, or return from, work (which travel may be between regions within the alert level 4 area):
+- (c) to do either of the following (which may include travel between regions within the alert level 4 area):
+  - (i) to provide an alert level 4 business or service operating in compliance with the alert level 4 requirements; or
+  - (ii) to do necessary work at any premises under [clause 18(2)](#LMS536778):
+- (d) if they are a worker referred to in [clause 23(p) or (q)](#LMS536785), to work (which may include travel between regions within the alert level 4 area):
 
 **Limited recreation purposes**
 
-- (e) leave their home or place of residence for exercise or other recreation if—
+- (e) to undertake exercise or other recreation if—
   - (i) it is done in an outdoor place appropriate for that kind of exercise or recreation that is readily accessible (including by using their vehicle) from their home or place of residence; and
   - (ii) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 17](#LMS536776)) and the prohibition against gathering in outdoor places (*see* [clause 21](#LMS536782)); and
   - (iii) it does not involve swimming, surfing, scuba-diving, water-based activities involving boating, sailing boats, motorised craft, or motorised equipment, hunting in motorised vehicles, tramping, or flying manned aircraft; and
@@ -452,7 +452,7 @@ A person is permitted to do any of the following as **essential personal movemen
 
 **Limited customary purposes**
 
-- (f) leave their home or place of residence to exercise Māori customary rights to fishing and food gathering if—
+- (f) to exercise Māori customary rights to fishing and food gathering if—
   - (i) it is done in an outdoor place that is readily accessible (including by using their vehicle) from their home or place of residence; and
   - (ii) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 17](#LMS536776)) and the prohibition against gathering in outdoor places (*see* [clause 21](#LMS536782)); and
   - (iii) it does not involve swimming, surfing, scuba-diving, water-based activities involving boating, sailing boats, motorised craft, or motorised equipment, hunting in motorised vehicles, tramping, or flying manned aircraft; and
@@ -460,76 +460,71 @@ A person is permitted to do any of the following as **essential personal movemen
 
 **Shared bubble arrangements and shared caregiver arrangements**
 
-- (g) leave their home or place of residence to visit or stay at another home or place of residence (and then visit or stay) under a shared bubble arrangement if—
+- (g) to visit or stay at another home or place of residence under a shared bubble arrangement if—
   - (i) one person lives alone in one, or both, of those residences; or
   - (ii) all persons in one of those residences are vulnerable persons:
-- (h) if the person is a child, leave the home or place of residence of one shared caregiver to visit or stay at the home or place of residence of another shared caregiver if there is a shared bubble arrangement:
+- (h) if the person is a child leaving the home or place of residence of one shared caregiver, to visit or stay at the home or place of residence of another shared caregiver if there is a shared bubble arrangement:
 
-**Care of children and others and visiting residential disability care**
+**Care of child or person in critical or terminal condition**
 
-- (i) leave their home or place of residence to provide urgent care for a child, or to provide care or support to a person in a critical or terminal condition:
-- (ia) leave their home or place of residence to provide childcare for a worker described in paragraph (c) or (d) if—
+- (i) to provide urgent care for a child or to provide care or support to a person in a critical or terminal condition:
+- (ia) to provide childcare for a worker described in paragraph (c) or (d) if—
   - (i) the worker described in paragraph (c) or (d) has to leave their home or place of residence to work and has no fellow resident nor anyone in a shared bubble arrangement who is able to provide the childcare; and
-  - (ii) the person to provide the childcare—
-    - (A) is the only person outside of the worker’s home, place of residence, or shared bubble arrangement who provides the worker with childcare; and
+  - (ii) the person who provides the childcare—
+    - (A) is the only person outside the worker’s home, place of residence, or shared bubble arrangement who provides the worker with childcare; and
     - (B) does not provide childcare to any other person and acts as if they were in a shared bubble arrangement with the worker:
-- (ib) leave their home or place of residence for the purpose of conveying their children to or from the home or place of residence of a person providing childcare if—
+- (ib) to convey their children to, or from, the home or place of residence of a person providing childcare if—
   - (i) the conveying person is a worker described in paragraph (ia)(i); and
   - (ii) the person providing the childcare is a person described in paragraph (ia)(ii):
 
 **Accessing health services**
 
-- (j) leave their home or place of residence to access health services, including leaving to attend a scheduled appointment to receive their first or second injection of the Pfizer/BioNTech COVID-19 vaccine:
+- (j) to access health services, including to attend a scheduled appointment to receive their first or second injection of the Pfizer/BioNTech COVID-19 vaccine:
 
 **Accessing judicial institutions**
 
-- (k) leave their home or place of residence to attend a court, tribunal, New Zealand Parole Board hearing, or other judicial institution:
+- (k) to attend a court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required or permitted to attend by that institution:
 
 **Leaving or relocating home on court order, etc**
 
 - (l) either—
-  - (i) leave or change the person's home or place of residence as required by a court order or by a person exercising any other power under any enactment to order a person to be detained, to change their place of detention, or otherwise determine their place of residence (for example, a direction of the New Zealand Parole Board or a probation officer); or
-  - (ii) go to a home or place of residence after that detention or determination ceases:
+  - (i) to leave or change the person's home or place of residence as required by a court order or by a person exercising any other power under any enactment to order a person to be detained, to change their place of detention, or otherwise determine their place of residence (for example, a direction of the New Zealand Parole Board or a probation officer); or
+  - (ii) to go to a home or place of residence after that detention or determination ceases:
 
 **Leaving New Zealand**
 
-- (m) if leaving New Zealand for another jurisdiction, leave their home or place of residence to go to—
+- (m) if leaving New Zealand for another jurisdiction, to go to—
   - (i) an airport or port from which the person will leave New Zealand; or
   - (ii) any managed isolation and quarantine facility immediately before leaving New Zealand:
 
 **Emergencies**
 
-- (n) leave their home or place of residence if it is necessary to preserve their own or any other person’s life or safety:
+- (n) if necessary, to preserve their own or any other person’s life or safety:
 
 **Relocating home or place of residence**
 
-- (o) change their home or place of residence if necessary to use a temporary or emergency home or place of residence (for example, for care while sick or to seek refuge in women’s refuge accommodation):
+- (o) to change their home or place of residence if necessary to use a temporary or emergency home or place of residence (for example, for care while sick or to seek refuge in women’s refuge accommodation):
 
 **Going home after isolation or quarantine (or arrival)**
 
-- (p) go to the person's home or place of residence (or intended home or place of residence) following—
+- (p) to go to the person's home or place of residence (or intended home or place of residence) following—
   - (i) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order or the Maritime Border Order; or
   - (ii) if the Isolation and Quarantine Order and Maritime Border Order do not apply to the person, their arrival in New Zealand:
-- (q) collect a person referred to in paragraph (p) for the purpose of accompanying them to their home or place of residence (or intended home or place of residence):
+- (q) to collect a person referred to in paragraph (p) for the purpose of accompanying them to their home or place of residence (or intended home or place of residence):
 
 **Caring for pets or other animals**
 
-- (r) leave their home or place of residence if—
-  - (i) it is necessary to care for pets or other animals that they own or are in charge of; and
+- (r) to care for pets or other animals that they own or are in charge of, if—
+  - (i) it is necessary to do so; and
   - (ii) the location of the pets or other animals is within the same or an adjacent district:
 
 **Assisting fellow resident**
 
-- (s) leave their home or place of residence to assist a fellow resident to carry out essential personal movement or to accompany a fellow resident carrying out essential personal movement, but only to the extent permitted for that fellow resident under this clause.
+- (s) to assist a fellow resident to carry out essential personal movement or to accompany a fellow resident carrying out essential personal movement, but only to the extent permitted for that fellow resident under this clause.
 
 <details><summary>Amendment history</summary>
 
-- Clause 16(a)(ii)(A): amended, at 11.59 pm on 19 August 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Clause 16(b)(ii): amended, at 11.59 pm on 19 August 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Clause 16(d): amended, at 11.59 pm on 19 August 2021, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Clause 16(ia): replaced, at 11.59 pm on 20 August 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Clause 16(ib): inserted, at 11.59 pm on 20 August 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Clause 16(r)(ii): amended, at 11.59 pm on 19 August 2021, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
+- Clause 16: replaced, at 11.59 pm on 23 August 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/223-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 4) 2021 (LI 2021/223).
 
 </details>
 
@@ -579,7 +574,8 @@ A person is permitted to do any of the following as **essential personal movemen
 
 (1) Every person must wear a face covering when on the premises of the following alert level 4 businesses or services:
 
-- (a) supermarkets and dairies:
+- (a) supermarkets:
+- (aa) dairies:
 - (b) petrol stations, including any stores operating as part of the petrol station:
 - (c) licensing trusts:
 - (d) pharmacies:
@@ -602,6 +598,8 @@ A person is permitted to do any of the following as **essential personal movemen
 <details><summary>Amendment history</summary>
 
 - Clause 17A: inserted, at 11.59 pm on 18 August 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/211-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order 2021 (LI 2021/211).
+- Clause 17A(1)(a): replaced, at 11.59 pm on 23 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/223-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 4) 2021 (LI 2021/223).
+- Clause 17A(1)(aa): inserted, at 11.59 pm on 23 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/223-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 4) 2021 (LI 2021/223).
 
 </details>
 
@@ -870,20 +868,21 @@ An exemption granted before commencement by the Director-General under a COVID-1
 
 | **Number** | **Business or service** | **Customers and clients allowed in the workplace** | **1-metre physical distancing rule applies to customers and clients under clause 20** | **Additional conditions** |
 | --- | --- | --- | --- | --- |
-| 1 | Supermarkets and dairies | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
-| 2 | Petrol stations, including any stores operating as part of the petrol station | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
-| 3 | Licensing trusts, but only in respect of the sale of alcohol under an off-licence | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 1 | Supermarkets | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 1A | Dairies | ✓ |  | Must have systems and processes in place to prevent the following:<br>- food and drink being served for consumption on premises:<br>- the sale or offer of food and drink that requires further preparation or packaging on premises after the sale or offer. |
+| 2 | Petrol stations, including any stores operating as part of the petrol station | ✓ |  | Must have systems and processes in place to prevent the following:<br>- food and drink being served for consumption on premises:<br>- the sale or offer of food and drink that requires further preparation or packaging on premises after the sale or offer. |
+| 3 | Licensing trusts operating in Waitakere, Portage, Mataura, and Invercargill, but only in respect of the sale of alcohol under an off-licence | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
 | 4 | Pharmacies | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
 | 5 | Food banks | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
 | 6 | Self-service laundries | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
 | 7 | Hardware and do-it-yourself stores | ✓ |  | Must only be for the purpose of selling to trade customers |
 | 8 | Food delivery services for—<br>- bakeries:<br>- uncooked food suppliers:<br>- alcohol suppliers |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 8A | Cooked food delivery services (but only if referred by the Ministry of Social Development, a District Health Board, or the Accident Compensation Corporation (for example, Meals on Wheels)) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
-| 9 | Sale of essential non-food consumer products (via online ordering and contactless delivery) that are necessary for people to remain healthy and safe while isolating, to work or study from home, and to stay in communication with whānau and friends and remain up to date with news and health information, including—<br>- necessary clothing, footwear, and bedding:<br>- urgently required whiteware and appliances (for example, refrigerators, heaters, washing machines and dryers, vacuum cleaners, fans, and dehumidifiers):<br>- urgently required cooking, cleaning, and laundry equipment:<br>- medicinal and hygiene products (for example, medication, PPE, first aid products, soaps, shampoos, moisturisers, and hand sanitisers):<br>- urgently required items for transport maintenance (for example, bicycle and automotive parts and repair kits):<br>- materials for urgent home repair:<br>- urgently required communication devices (for example, mobile phones, computer equipment, modems and Internet equipment, televisions, and radios):<br>- urgently required educational materials and books:<br>- urgently required home office equipment; but<br>not including—<br>- exercise, sporting, and outdoor recreation equipment (for example, weights, indoor training machines, sports rackets and balls, and pool products):<br>- entertainment and hobby products (for example, gaming consoles, knitting wool, trampolines, and swings):<br>- beauty products (for example, make-up) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
+| 9 | Sale of essential non-food consumer products (via online ordering and contactless delivery) that are necessary for people to remain healthy and safe while isolating, to work or study from home, and to stay in communication with whānau and friends and remain up to date with news and health information, including—<br>- necessary clothing, footwear, and bedding:<br>- urgently required whiteware and appliances (for example, refrigerators, heaters, washing machines and dryers, vacuum cleaners, fans, and dehumidifiers):<br>- urgently required cooking, cleaning, and laundry equipment:<br>- medicinal and hygiene products (for example, medication, PPE, first aid products, soaps, shampoos, moisturisers, and hand sanitisers):<br>- urgently required items for transport maintenance (for example, bicycle and automotive parts and repair kits):<br>- materials for urgent home repair:<br>- urgently required communication devices (for example, mobile phones, computer equipment, modems and Internet equipment, televisions, and radios):<br>- urgently required educational materials and books:<br>- urgently required home office equipment |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 10 | Accommodation services | ✓ |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
 | 11 | Building, construction, and maintenance services required for 1 or both of the following:<br>- to address immediate risks to health and safety:<br>- nationally important infrastructure<br>In this item, **nationally important infrastructure** means infrastructure that enables or supports supply chains that are needed for 1 or both of the following:<br>- to provide for the current needs of people and communities:<br>- to enable or support the recovery of the whole or any part of New Zealand from the effects of COVID-19 |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 12 | Any entity with statutory responsibilities for building and resource consenting that is necessary to enable the building, construction, and maintenance services referred to in item 11 |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
-| 13 | Justice sector, including Courts of New Zealand, and tribunals (but note that this list does not affect the exclusion from the closure of premises in [clause 18(2)(b)](#LMS536778)) | ✓ |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
+| 13 | Justice sector, including Courts of New Zealand, and tribunals (but note that this list does not affect the exclusion from the closure of premises in [clause 18(2)(b)](#LMS536778)) | ✓ | *See* [clause 17(4)](#LMS536776) | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 14 | The following services:<br>- freight services (including those for transporting livestock) provided by means of road, rail, air, or sea:<br>- any other transport and logistics services, including those provided at or through an aerodrome or a port |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 15 | Passenger services provided by means of road, rail, air, or sea (excluding public transport services provided by means of air transport or a small passenger service vehicle) | ✓ | ✓ |  |
 | 15A | Public transport services provided by means of air transport or a small passenger service vehicle | ✓ |  | *See* [clause 20(d)](#LMS536780) |
@@ -896,50 +895,18 @@ An exemption granted before commencement by the Director-General under a COVID-1
 | 21 | **Key utilities**, which means utilities that provide for the production, supply, sale, distribution, or disposal of 1 or more of the following:<br>- electricity:<br>- gas:<br>- water:<br>- wastewater (for example, sanitation):<br>- waste (for example, rubbish collection and recycling):<br>- liquid or solid fuel:<br>- telecommunications services (as defined in [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 22 | Key communications, which—<br>- means news (including news production) and broadcast media; and<br>- includes delivery of newspapers for non-English-language material audiences or communities that have limited access to digital connectivity and are hard to reach due to physical location |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 23 | Government services, including services provided by State services and local authorities, but only if—<br>- the service is a regulatory, defence, or social service, or relates to the COVID-19 response or infrastructure; and<br>- provision of the service cannot reasonably be delayed (for example, because a delay would breach an obligation under an enactment, risk harm to people or communities, or risk damage to the environment)<br>In this item, **State services** has the same meaning as in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 and **local authority** has the same meaning as in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
-| 24 | Foreign Government (maintaining critical operations at foreign missions based in New Zealand) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
+| 24 | Foreign Government (maintaining critical operations of foreign missions based in New Zealand) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 25 | Security services (including locksmiths) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 26 | Pest management services |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 27 | Essential elements of pulp and paper plants |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 28 | The following businesses and services:<br>- Tiwai Point aluminium smelter:<br>- Methanex:<br>- NZ Steel |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
-| 29 | Businesses or services or exempt businesses or services necessary to maintain other alert level 4 businesses or services |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
+| 29 | Businesses or services necessary, during the period that the business or service is operating in an alert level 4 area, to maintain any of the following:<br>- other alert level 4 businesses or services:<br>- exempt businesses or services. |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 30 | Services for deceased persons or tūpāpaku, including, for example, funeral homes, crematoria, or cemeteries |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 | 31 | Unions, if reasonably necessary to provide a service that cannot reasonably be delayed (for example, because a delay would risk the health and safety of workers) |  |  | Must have systems and processes in place to ensure so far as is reasonably practicable that each person who enters the workplace—<br>- scans the QR code for the workplace; or<br>- provides details in a contact tracing record that the person in control of the workplace collects. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table: amended, at 11.59 pm on 19 August 2021, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 3: amended, at 11.59 pm on 20 August 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Schedule 2 item 8: replaced, at 11.59 pm on 20 August 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Schedule 2 item 8A: inserted, at 11.59 pm on 20 August 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Schedule 2 item 9: replaced, at 11.59 pm on 20 August 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Schedule 2 item 11: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 12: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 12: amended, at 11.59 pm on 19 August 2021, by [clause 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 13: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 14: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 15: replaced, at 11.59 pm on 19 August 2021, by [clause 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 15A: inserted, at 11.59 pm on 19 August 2021, by [clause 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 15B: inserted, at 11.59 pm on 19 August 2021, by [clause 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 16: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 16: amended, at 11.59 pm on 19 August 2021, by [clause 13(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 17: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 18: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 19: amended, at 11.59 pm on 19 August 2021, by [clause 13(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 19: amended, at 11.59 pm on 19 August 2021, by [clause 13(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 21: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 22: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 23: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 24: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 25: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 26: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 27: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 28: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 28: amended, at 11.59 pm on 19 August 2021, by [clause 13(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 29: amended, at 11.59 pm on 20 August 2021, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
-- Schedule 2 item 29: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 30: amended, at 11.59 pm on 19 August 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 30: amended, at 11.59 pm on 19 August 2021, by [clause 13(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021 (LI 2021/220).
-- Schedule 2 item 31: inserted, at 11.59 pm on 20 August 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021 (LI 2021/221).
+- Schedule 2 table: replaced, at 11.59 pm on 23 August 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/223-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 4) 2021 (LI 2021/223).
 
 </details>
 
@@ -967,7 +934,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/221-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) (LI 2021/221)
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/223-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) (LI 2021/223)
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) (LI 2021/220)
 
