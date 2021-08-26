@@ -9,9 +9,9 @@ assent: "1978-10-17"
 
 # Heavy Engineering Research Levy Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2021-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 26 August 2021
 
 **Assent:** 18 October 1978
 
@@ -400,256 +400,291 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 2 September 1996, by [section 4(1)](../1996/128-heavy-engineering-research-levy-amendment-act-1996.md#DLM406888) of the Heavy Engineering Research Levy Amendment Act 1996 (1996 No 128).
-- Schedule 2 heading: amended, on 26 March 2015, by [section 5](../2015/15-heavy-engineering-research-levy-amendment-act-2015.md#DLM6403009) of the Heavy Engineering Research Levy Amendment Act 2015 (2015 No 15).
+- Schedule 2: replaced, on 26 August 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/175-heavy-engineering-research-levy-act-amendment-order-2021.md#LMS511614) of the Heavy Engineering Research Levy Act Amendment Order 2021 (LI 2021/175).
 
 </details>
 
-| **Tariff item number** | **Statistical key code** | **Description of goods** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **72.08** |  | **Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, hot-rolled, not clad, plated or coated:** |  |  |  |  |  |  |
-|  |  | – | Not in coils, not further worked than hot-rolled, with patterns in relief: |  |  |  |  |  |
-| 7208.40.10 |  | – | – | Of a width exceeding 1.95 m and of a thickness exceeding 4.75 mm |  |  |  |  |
-|  | 01F | . | . | . | Of a thickness of 4.75 mm or more but not exceeding 10 mm |  |  |  |
-|  | 09A | . | . | . | Of a thickness exceeding 10 mm |  |  |  |
-| 7208.40.90 |  | – | – | Other |  |  |  |  |
-|  | 01K | . | . | . | Of a thickness exceeding 10 mm |  |  |  |
-|  | 09E | . | . | . | Of a thickness of 4.75 mm or more but not exceeding 10 mm |  |  |  |
-|  |  | – | Other, not in coils, not further worked than hot-rolled: |  |  |  |  |  |
-|  |  | – | – | Of a thickness exceeding 10 mm: |  |  |  |  |
-| 7208.51.10 | 00F | – | – | – | Rolled on four faces or in a closed box pass, of a width not exceeding 1,250 mm, without patterns in relief and having a minimum yield point of other than 355 MPa |  |  |  |
-|  |  | – | – | – | Other: |  |  |  |
-| 7208.51.50 | 00H | – | – | – | – | Of a width exceeding 1.95 m |  |  |
-| 7208.51.90 | 00K | – | – | – | – | Other |  |  |
-|  |  | – | – | Of a thickness of 4.75 mm or more but not exceeding 10 mm: |  |  |  |  |
-| 7208.52.10 | 00L | – | – | – | Rolled on four faces or in a closed box pass, of a width not exceeding 1,250 mm, without patterns in relief and having a minimum yield point of other than 355 MPa |  |  |  |
-|  |  | – | – | – | Other: |  |  |  |
-| 7208.52.50 | 00B | – | – | – | – | Of a width exceeding 1.95 m |  |  |
-| 7208.52.90 | 00D | – | – | – | – | Other |  |  |
-|  |  | – | Other: |  |  |  |  |  |
-|  |  | – | – | 3 mm or more in thickness: |  |  |  |  |
-| 7208.90.02 |  | – | – | – | Of a width exceeding 1.95 m and of a thickness exceeding 4.75 mm |  |  |  |
-|  | 09G | . | . | . | . | Other |  |  |
-| 7208.90.05 |  | – | – | – | Other |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  | 11H | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |
-| **72.10** |  | **Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, clad, plated or coated:** |  |  |  |  |  |  |
-| 7210.20.00 |  | – | Plated or coated with lead, including terne-plate |  |  |  |  |  |
-|  |  | . | . | Other: |  |  |  |  |
-|  | 11B | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
-|  |  | – | Electrolytically plated or coated with zinc: |  |  |  |  |  |
-|  |  | – | – | Exceeding 1.6 mm in thickness: |  |  |  |  |
-| 7210.30.20 |  | – | – | – | Other |  |  |  |
-|  | 01K | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
-|  |  | – | Otherwise plated or coated with zinc: |  |  |  |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-|  |  | – | – | – | Exceeding 1.9 mm in thickness: |  |  |  |
-| 7210.49.01 |  | – | – | – | – | Worked |  |  |
-|  | 01K | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-|  |  | – | – | – | – | Other: |  |  |
-| 7210.49.19 |  | – | – | – | – | – | Other |  |
-|  | 01F | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |
-| 7210.50.00 |  | – | Plated or coated with chromium oxides or with chromium and chromium oxides |  |  |  |  |  |
-|  |  | . | . | Other: |  |  |  |  |
-|  | 11C | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
-|  |  | – | Plated or coated with aluminium: |  |  |  |  |  |
-|  |  | – | – | Plated or coated with aluminium-zinc alloys: |  |  |  |  |
-| 7210.61.10 |  | – | – | – | Containing, in the plating or coating, not less than 95% aluminium by weight |  |  |  |
-|  |  | . | . | . | . | Worked: |  |  |
-|  | 01K | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 21D | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |
-|  |  | – | – | – | Other: |  |  |  |
-| 7210.61.20 |  | – | – | – | – | Worked |  |  |
-|  | 01E | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-|  |  | – | – | – | – | Other: |  |  |
-| 7210.61.90 |  | – | – | – | – | – | Other |  |
-|  | 01C | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |
-|  |  | – | – | Other: |  |  |  |  |
-| 7210.69.10 |  | – | – | – | Containing, in the plating or coating, not less than 95% aluminium by weight |  |  |  |
-|  |  | . | . | . | . | Worked: |  |  |
-|  | 01F | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 21L | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |
-|  |  | – | – | – | Other: |  |  |  |
-| 7210.69.20 |  | – | – | – | – | Worked |  |  |
-|  | 01A | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-|  |  | – | – | – | – | Other: |  |  |
-| 7210.69.90 |  | – | – | – | – | – | Other |  |
-|  | 01K | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |
-|  |  | – | Painted, varnished or coated with plastics: |  |  |  |  |  |
-| 7210.70.01 |  | – | – | Worked |  |  |  |  |
-|  | 01K | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-| 7210.70.19 |  | – | – | – | Other |  |  |  |
-|  | 01F | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
-|  |  | – | Other: |  |  |  |  |  |
-| 7210.90.01 |  | – | – | Worked |  |  |  |  |
-|  | 01G | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-| 7210.90.19 |  | – | – | – | Other |  |  |  |
-|  | 01C | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
-| **72.11** |  | **Flat-rolled products of iron or non-alloy steel, of a width of less than 600 mm, not clad, plated or coated:** |  |  |  |  |  |  |
-|  |  | – | Not further worked than hot-rolled: |  |  |  |  |  |
-| 7211.13.00 |  | – | – | Rolled on four faces or in a closed box pass, of a width exceeding 150 mm and a thickness of not less than 4 mm, not in coils and without patterns in relief |  |  |  |  |
-|  | 05F | . | . | . | Over 500 mm in width, exceeding 4.75 mm in thickness |  |  |  |
-|  |  | – | – | Other, of a thickness of 4.75 mm or more: |  |  |  |  |
-| 7211.14.90 |  | – | – | – | Other |  |  |  |
-|  | 01G | . | . | . | . | Over 500 mm in width |  |  |
-| **72.12** |  | **Flat-rolled products of iron or non-alloy steel, of a width of less than 600 mm, clad, plated or coated:** |  |  |  |  |  |  |
-|  |  | – | Electrolytically plated or coated with zinc: |  |  |  |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-|  |  | – | – | – | Exceeding 1.6 mm in thickness: |  |  |  |
-| 7212.20.30 |  | – | – | – | – | Other |  |  |
-|  | 01H | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |
-|  |  | – | Otherwise plated or coated with zinc: |  |  |  |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-|  |  | – | – | – | Exceeding 1.9 mm in thickness: |  |  |  |
-| 7212.30.11 |  | – | – | – | – | Worked |  |  |
-|  | 01G | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-| 7212.30.19 |  | – | – | – | – | Other |  |  |
-|  | 09C | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-|  |  | – | Painted, varnished or coated with plastics: |  |  |  |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-| 7212.40.11 |  | – | – | – | Worked |  |  |  |
-|  | 01L | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
-| 7212.40.19 |  | – | – | – | Other |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  | 11J | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |
-|  |  | – | Otherwise plated or coated: |  |  |  |  |  |
-| 7212.50.18 |  | – | – | Other |  |  |  |  |
-|  |  | . | . | . | Other: |  |  |  |
-|  | 11F | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
-|  |  | – | Clad: |  |  |  |  |  |
-| 7212.60.18 |  | – | – | Other |  |  |  |  |
-|  |  | . | . | . | Other: |  |  |  |
-|  | 11K | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
-| **72.16** |  | **Angles, shapes and sections of iron or non-alloy steel:** |  |  |  |  |  |  |
-|  |  | – | U, I or H sections, not further worked than hot-rolled, hot-drawn or extruded of a height of 80 mm or more: |  |  |  |  |  |
-|  |  | – | – | U sections: |  |  |  |  |
-| 7216.31.01 | 00L | – | – | – | 102 mm × 51 mm × 10.4 kg/m |  |  |  |
-| 7216.31.09 | 00A | – | – | – | Other |  |  |  |
-| 7216.32.00 |  | – | – | I sections: |  |  |  |  |
-|  | 01G | . | . | . | Less than 40 kg/m |  |  |  |
-|  | 09B | . | . | . | Other |  |  |  |
-| 7216.33.00 |  | – | – | H sections: |  |  |  |  |
-|  | 01A | . | . | . | Less than 40 kg/m |  |  |  |
-|  | 09G | . | . | . | Other |  |  |  |
-|  |  | – | L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of 80 mm or more: |  |  |  |  |  |
-| 7216.40.01 | 00K | – | – | Equal angled L sections, 80 mm × 80 mm by 5 mm to 13 mm in thickness |  |  |  |  |
-| 7216.40.09 | 00L | – | – | Other |  |  |  |  |
-| 7216.50.00 |  | – | Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded |  |  |  |  |  |
-|  |  | . | . | Of a height of 80 mm or more: |  |  |  |  |
-|  | 01E | . | . | . | Less than 40 kg/m |  |  |  |
-|  | 09L | . | . | . | Other |  |  |  |
-|  |  | – | Angles, shapes and sections, not further worked than cold-formed or cold-finished: |  |  |  |  |  |
-| 7216.61.00 |  | – | – | Obtained from flat-rolled products |  |  |  |  |
-|  |  | . | . | . | Of a height of 80 mm or more: |  |  |  |
-|  | 01C | . | . | . | . | Angles and tees |  |  |
-|  | 05F | . | . | . | . | Channels, girders, beams and joists |  |  |
-|  | 09J | . | . | . | . | Other |  |  |
-| 7216.69.00 |  | – | – | Other |  |  |  |  |
-|  |  | . | . | . | Of a height of 80 mm or more: |  |  |  |
-|  | 01K | . | . | . | . | Angles and tees |  |  |
-|  | 05B | . | . | . | . | Channels, girders, beams and joists |  |  |
-|  | 09E | . | . | . | . | Other |  |  |
-|  |  | – | Other: |  |  |  |  |  |
-| 7216.91.00 |  | – | – | Cold-formed or cold-finished from flat-rolled products |  |  |  |  |
-|  |  | . | . | . | Worked: |  |  |  |
-|  | 01D | . | . | . | . | Of a height of 80 mm or more |  |  |
-|  |  | . | . | . | Other: |  |  |  |
-|  |  | . | . | . | . | Of a height of 80 mm or more: |  |  |
-|  | 11A | . | . | . | . | . | Galvanised |  |
-|  | 15D | . | . | . | . | . | Other |  |
-| 7216.99.00 |  | – | – | Other |  |  |  |  |
-|  |  | . | . | . | Worked: |  |  |  |
-|  | 01L | . | . | . | . | Of a height of 80 mm or more |  |  |
-|  |  | . | . | . | Other: |  |  |  |
-|  |  | . | . | . | . | Of a height of 80 mm or more: |  |  |
-|  | 11H | . | . | . | . | . | Galvanised |  |
-|  | 15L | . | . | . | . | . | Other |  |
-| **72.25** |  | **Flat-rolled products of other alloy steel, of a width of 600 mm or more:** |  |  |  |  |  |  |
-|  |  | – | Other, not further worked than hot rolled, not in coils: |  |  |  |  |  |
-| 7225.40.19 |  | – | – | Other |  |  |  |  |
-|  | 10B | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
-|  |  | – | Other: |  |  |  |  |  |
-|  |  | – | – | Electrolytically plated or coated with zinc: |  |  |  |  |
-| 7225.91.10 |  | – | – | – | Galvanised |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  | 13B | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-| 7225.91.90 |  | – | – | – | Other |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  |  | . | . | . | . | . | Worked: |  |
-|  | 21G | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 29B | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |
-|  |  | – | – | Otherwise plated or coated with zinc: |  |  |  |  |
-| 7225.92.10 |  | – | – | – | Galvanised |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  | 13G | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-| 7225.92.90 |  | – | – | – | Other |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  |  | . | . | . | . | . | Worked: |  |
-|  | 21A | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 29G | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |
-|  |  | – | – | Other: |  |  |  |  |
-| 7225.99.10 |  | – | – | – | Galvanised |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  | 13J | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |
-| 7225.99.90 |  | – | – | – | Other |  |  |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  |  | . | . | . | . | . | Worked: |  |
-|  | 21C | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 29J | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |
-| **72.26** |  | **Flat-rolled products of other alloy steel, of a width of less than 600 mm:** |  |  |  |  |  |  |
-|  |  | – | Other: |  |  |  |  |  |
-| 7226.91.00 |  | – | – | Not further worked than hot-rolled |  |  |  |  |
-|  |  | . | . | . | Other: |  |  |  |
-|  | 11J | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |  |  |
-|  |  | – | – | Other: |  |  |  |  |
-| 7226.99.01 |  | – | – | – | Galvanised or worked |  |  |  |
-|  |  | . | . | . | . | Electrolytically plated or coated with zinc: |  |  |
-|  | 10C | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm, not in coils |  |
-|  |  | . | . | . | . | Otherwise plated or coated with zinc: |  |  |
-|  | 15D | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm, not in coils |  |
-|  |  | . | . | . | . | Other: |  |  |
-|  | 19G | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm, not in coils |  |
-| 7226.99.18 |  | – | – | – | Other |  |  |  |
-|  |  | . | . | . | . | Electrolytically plated or coated with zinc: |  |  |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 13H | . | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |
-|  |  | . | . | . | . | Otherwise plated or coated with zinc: |  |  |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 21J | . | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |
-|  |  | . | . | . | . | Other: |  |  |
-|  |  | . | . | . | . | . | Other: |  |
-|  | 33B | . | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |
-| **72.28** |  | **Other bars and rods of other alloy steel; angles shapes and sections, of other alloy steel; hollow drill bars and rods, of alloy or non-alloy steel:** |  |  |  |  |  |  |
-| 7228.70.00 |  | – | Angles shapes and sections |  |  |  |  |  |
-|  |  | . | . | Of a height of 80 mm or more: |  |  |  |  |
-|  | 01F | . | . | . | Channels, girders, beams and joists |  |  |  |
-|  | 09A | . | . | . | Other |  |  |  |
-| **73.06** |  | **Other tubes, pipes and hollow profiles (for example, open seam or welded, riveted or similarly closed), of iron or steel:** |  |  |  |  |  |  |
-|  |  | – | Other, welded, of non-circular cross-section: |  |  |  |  |  |
-| 7306.61.00 |  | – | – | Of square or rectangular cross-section |  |  |  |  |
-|  |  | . | . | . | Rectangular hollow sections: |  |  |  |
-|  |  | . | . | . | . | Of a maximum dimension of 102 mm or more but less than 128 mm: |  |  |
-|  | 27F | . | . | . | . | . | Other |  |
-|  | 29B | . | . | . | . | Of a maximum dimension of 128 mm or more but less than 229 mm |  |  |
-|  | 31D | . | . | . | . | Other |  |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2: amended, on 1 January 2007, by [clause 4(a)](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420951) of the Heavy Engineering Research Levy Act Amendment Order 2006 (SR 2006/375).
-- Schedule 2: amended, on 1 January 2007, by [clause 4(b)](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420951) of the Heavy Engineering Research Levy Act Amendment Order 2006 (SR 2006/375).
-- Schedule 2: amended, on 1 January 2007, by [clause 4(c)](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420951) of the Heavy Engineering Research Levy Act Amendment Order 2006 (SR 2006/375).
-- Schedule 2: amended, on 1 January 2007, by [clause 4(d)](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420951) of the Heavy Engineering Research Levy Act Amendment Order 2006 (SR 2006/375).
-
-</details>
+| **Tariff item number** |  | **Statistical key code** | **Description of goods** |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **72.08** |  |  | **Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, hot-rolled, not clad, plated or coated:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | Not in coils, not further worked than hot-rolled, with patterns in relief: |  |  |  |  |  |  |  |
+| 7208.40.10 |  |  | – | – | Of a width exceeding 1.95 m and of a thickness exceeding 4.75 mm |  |  |  |  |  |  |
+|  |  | 01F | . | . | . | Of a thickness of 4.75 mm or more but not exceeding 10 mm |  |  |  |  |  |
+|  |  | 09A | . | . | . | Of a thickness exceeding 10 mm |  |  |  |  |  |
+| 7208.40.90 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  | 01K | . | . | . | Of a thickness exceeding 10 mm |  |  |  |  |  |
+|  |  | 09E | . | . | . | Of a thickness of 4.75 mm or more but not exceeding 10 mm |  |  |  |  |  |
+|  |  |  | – | Other, not in coils, not further worked than hot-rolled: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Of a thickness exceeding 10 mm: |  |  |  |  |  |  |
+| 7208.51.10 |  | 00F | – | – | – | Rolled on four faces or in a closed box pass, of a width not exceeding 1,250 mm, without patterns in relief and having a minimum yield point of other than 355 MPa |  |  |  |  |  |
+|  |  |  | – | – | – | Other: |  |  |  |  |  |
+| 7208.51.50 |  | 00H | – | – | – | – | Of a width exceeding 1.95 m |  |  |  |  |
+| 7208.51.90 |  | 00K | – | – | – | – | Other |  |  |  |  |
+|  |  |  | – | – | Of a thickness of 4.75 mm or more but not exceeding 10 mm: |  |  |  |  |  |  |
+| 7208.52.10 |  | 00L | – | – | – | Rolled on four faces or in a closed box pass, of a width not exceeding 1,250 mm, without patterns in relief and having a minimum yield point of other than 355 MPa |  |  |  |  |  |
+|  |  |  | – | – | – | Other: |  |  |  |  |  |
+| 7208.52.50 |  | 00B | – | – | – | – | Of a width exceeding 1.95 m |  |  |  |  |
+| 7208.52.90 |  | 00D | – | – | – | – | Other |  |  |  |  |
+|  |  |  | – | Other: |  |  |  |  |  |  |  |
+|  |  |  | – | – | 3 mm or more in thickness: |  |  |  |  |  |  |
+| 7208.90.02 |  |  | – | – | – | Of a width exceeding 1.95 m and of a thickness exceeding 4.75 mm |  |  |  |  |  |
+|  |  | 09G | . | . | . | . | Other |  |  |  |  |
+| 7208.90.05 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  | 11H | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
+| **72.10** |  |  | **Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, clad, plated or coated:** |  |  |  |  |  |  |  |  |
+| 7210.20.00 |  |  | – | Plated or coated with lead, including terne-plate |  |  |  |  |  |  |  |
+|  |  |  | . | . | Other: |  |  |  |  |  |  |
+|  |  | 11B | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |  |
+|  |  |  | – | Electrolytically plated or coated with zinc: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Exceeding 1.6 mm in thickness: |  |  |  |  |  |  |
+| 7210.30.20 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  | 01K | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |
+|  |  |  | – | Otherwise plated or coated with zinc: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+|  |  |  | – | – | – | Exceeding 1.9 mm in thickness: |  |  |  |  |  |
+| 7210.49.01 |  |  | – | – | – | – | Worked |  |  |  |  |
+|  |  | 01K | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+|  |  |  | – | – | – | – | Other: |  |  |  |  |
+| 7210.49.19 |  |  | – | – | – | – | – | Other |  |  |  |
+|  |  |  | . | . | . | . | . | . | Containing in the plating or coating, not less than 50% and not more than 80% zinc by weight, alloyed with aluminium: |  |  |
+|  | . | . | . | . | . | . | . |  |  | Painted, laquered or similarly coated: |  |
+|  |  | 19J | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | . | Plastic laminated: |  |
+|  |  | 29F | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | . | Other: |  |
+|  |  | 39C | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | Containing in the plating or coating, more than 80% zinc by weight, alloyed with aluminium: |  |  |
+|  | . | . | . | . | . | . | . |  |  | Painted, laquered or similarly coated: |  |
+|  |  | 49L | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | . | Plastic laminated: |  |
+|  |  | 59H | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | . | Other: |  |
+|  |  | 69E | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | Other: |  |  |
+|  |  |  | . | . | . | . | . | . | . | Painted, laquered or similarly coated: |  |
+|  |  | 79B | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+|  |  |  | . | . | . | . | . | . | . | Other: |  |
+|  |  | 89K | . | . | . | . | . | . | . | . | Of a thickness of 4.75 mm or more |
+| 7210.50.00 |  |  | – | Plated or coated with chromium oxides or with chromium and chromium oxides |  |  |  |  |  |  |  |
+|  |  |  | . | . | Other: |  |  |  |  |  |  |
+|  |  | 11C | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |  |
+|  |  |  | – | Plated or coated with aluminium: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Plated or coated with aluminium-zinc alloys: |  |  |  |  |  |  |
+| 7210.61.10 |  |  | – | – | – | Containing, in the plating or coating, not less than 95% aluminium by weight |  |  |  |  |  |
+|  |  |  | . | . | . | . | Worked: |  |  |  |  |
+|  |  | 01K | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 21D | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
+|  |  |  | – | – | – | Other: |  |  |  |  |  |
+| 7210.61.20 |  |  | – | – | – | – | Worked |  |  |  |  |
+|  |  | 01E | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+|  |  |  | – | – | – | – | Other: |  |  |  |  |
+| 7210.61.90 |  |  | – | – | – | – | – | Other |  |  |  |
+|  |  | 01C | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+| 7210.69.10 |  |  | – | – | – | Containing, in the plating or coating, not less than 95% aluminium by weight |  |  |  |  |  |
+|  |  |  | . | . | . | . | Worked: |  |  |  |  |
+|  |  | 01F | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 21L | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
+|  |  |  | – | – | – | Other: |  |  |  |  |  |
+| 7210.69.20 |  |  | – | – | – | – | Worked |  |  |  |  |
+|  |  | 01A | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+|  |  |  | – | – | – | – | Other: |  |  |  |  |
+| 7210.69.90 |  |  | – | – | – | – | – | Other |  |  |  |
+|  |  | 01K | . | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |
+|  |  |  | – | Painted, varnished or coated with plastics: |  |  |  |  |  |  |  |
+| 7210.70.01 |  |  | – | – | Worked |  |  |  |  |  |  |
+|  |  | 01K | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+| 7210.70.19 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  | 01F | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |
+|  |  |  | – | Other: |  |  |  |  |  |  |  |
+| 7210.90.01 |  |  | – | – | Worked |  |  |  |  |  |  |
+|  |  | 01G | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+| 7210.90.19 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  | 01C | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |
+| **72.11** |  |  | **Flat-rolled products of iron or non-alloy steel, of a width of less than 600 mm, not clad, plated or coated:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | Not further worked than hot-rolled: |  |  |  |  |  |  |  |
+| 7211.13.00 |  |  | – | – | Rolled on four faces or in a closed box pass, of a width exceeding 150 mm and a thickness of not less than 4 mm, not in coils and without patterns in relief |  |  |  |  |  |  |
+|  |  | 05F | . | . | . | Over 500 mm in width, exceeding 4.75 mm in thickness |  |  |  |  |  |
+|  |  |  | – | – | Other, of a thickness of 4.75 mm or more: |  |  |  |  |  |  |
+| 7211.14.90 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  | 01G | . | . | . | . | Over 500 mm in width |  |  |  |  |
+| **72.12** |  |  | **Flat-rolled products of iron or non-alloy steel, of a width of less than 600 mm, clad, plated or coated:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | Electrolytically plated or coated with zinc: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+|  |  |  | – | – | – | Exceeding 1.6 mm in thickness: |  |  |  |  |  |
+| 7212.20.30 |  |  | – | – | – | – | Other |  |  |  |  |
+|  |  | 01H | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
+|  |  |  | – | Otherwise plated or coated with zinc: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+|  |  |  | – | – | – | Exceeding 1.9 mm in thickness: |  |  |  |  |  |
+| 7212.30.11 |  |  | – | – | – | – | Worked |  |  |  |  |
+|  |  | 01G | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+| 7212.30.19 |  |  | – | – | – | – | Other |  |  |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 41G | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+|  |  |  | – | Painted, varnished or coated with plastics: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+| 7212.40.11 |  |  | – | – | – | Worked |  |  |  |  |  |
+|  |  | 01L | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |
+| 7212.40.19 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  | 11J | . | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |
+|  |  |  | – | Otherwise plated or coated: |  |  |  |  |  |  |  |
+| 7212.50.18 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  |  | . | . | . | Other: |  |  |  |  |  |
+|  |  | 11F | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |
+|  |  |  | – | Clad: |  |  |  |  |  |  |  |
+| 7212.60.18 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  |  | . | . | . | Other: |  |  |  |  |  |
+|  |  | 11K | . | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |
+| **72.16** |  |  | **Angles, shapes and sections of iron or non-alloy steel:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | U, I or H sections, not further worked than hot-rolled, hot-drawn or extruded of a height of 80 mm or more: |  |  |  |  |  |  |  |
+|  |  |  | – | – | U sections: |  |  |  |  |  |  |
+| 7216.31.01 |  | 00L | – | – | – | 102 mm × 51 mm × 10.4 kg/m |  |  |  |  |  |
+| 7216.31.09 |  | 00A | – | – | – | Other |  |  |  |  |  |
+| 7216.32.00 |  |  | – | – | I sections: |  |  |  |  |  |  |
+|  |  | 01G | . | . | . | Less than 40 kg/m |  |  |  |  |  |
+|  |  | 09B | . | . | . | Other |  |  |  |  |  |
+| 7216.33.00 |  |  | – | – | H sections: |  |  |  |  |  |  |
+|  |  | 01A | . | . | . | Less than 40 kg/m |  |  |  |  |  |
+|  |  | 09G | . | . | . | Other |  |  |  |  |  |
+|  |  |  | – | L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of 80 mm or more: |  |  |  |  |  |  |  |
+| 7216.40.01 |  | 00K | – | – | Equal angled L sections, 80 mm × 80 mm by 5 mm to 13 mm in thickness |  |  |  |  |  |  |
+| 7216.40.09 |  | 00L | – | – | Other |  |  |  |  |  |  |
+| 7216.50.00 |  |  | – | Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded |  |  |  |  |  |  |  |
+|  |  |  | . | . | Of a height of 80 mm or more: |  |  |  |  |  |  |
+|  |  | 01E | . | . | . | Less than 40 kg/m |  |  |  |  |  |
+|  |  | 09L | . | . | . | Other |  |  |  |  |  |
+|  |  |  | – | Angles, shapes and sections, not further worked than cold-formed or cold-finished: |  |  |  |  |  |  |  |
+| 7216.61.00 |  |  | – | – | Obtained from flat-rolled products |  |  |  |  |  |  |
+|  |  |  | . | . | . | Of a height of 80 mm or more: |  |  |  |  |  |
+|  |  | 01C | . | . | . | . | Angles and tees |  |  |  |  |
+|  |  | 05F | . | . | . | . | Channels, girders, beams and joists |  |  |  |  |
+|  |  | 09J | . | . | . | . | Other |  |  |  |  |
+| 7216.69.00 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  |  | . | . | . | Of a height of 80 mm or more: |  |  |  |  |  |
+|  |  | 01K | . | . | . | . | Angles and tees |  |  |  |  |
+|  |  | 05B | . | . | . | . | Channels, girders, beams and joists |  |  |  |  |
+|  |  | 09E | . | . | . | . | Other |  |  |  |  |
+|  |  |  | – | Other: |  |  |  |  |  |  |  |
+| 7216.91.00 |  |  | – | – | Cold-formed or cold-finished from flat-rolled products |  |  |  |  |  |  |
+|  |  |  | . | . | . | Worked: |  |  |  |  |  |
+|  |  | 01D | . | . | . | . | Of a height of 80 mm or more |  |  |  |  |
+|  |  |  | . | . | . | Other: |  |  |  |  |  |
+|  |  |  | . | . | . | . | Of a height of 80 mm or more: |  |  |  |  |
+|  |  | 11A | . | . | . | . | . | Galvanised |  |  |  |
+|  |  | 15D | . | . | . | . | . | Other |  |  |  |
+| 7216.99.00 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  |  | . | . | . | Worked: |  |  |  |  |  |
+|  |  | 01L | . | . | . | . | Of a height of 80 mm or more |  |  |  |  |
+|  |  |  | . | . | . | Other: |  |  |  |  |  |
+|  |  |  | . | . | . | . | Of a height of 80 mm or more: |  |  |  |  |
+|  |  | 11H | . | . | . | . | . | Galvanised |  |  |  |
+|  |  | 15L | . | . | . | . | . | Other |  |  |  |
+| **72.25** |  |  | **Flat-rolled products of other alloy steel, of a width of 600 mm or more:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | Other, not further worked than hot rolled, not in coils: |  |  |  |  |  |  |  |
+| 7225.40.19 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  | 10B | . | . | . | Exceeding 4.75 mm in thickness |  |  |  |  |  |
+|  |  |  | – | Other: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Electrolytically plated or coated with zinc: |  |  |  |  |  |  |
+| 7225.91.10 |  |  | – | – | – | Galvanised |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  | 13B | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+| 7225.91.90 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Worked: |  |  |  |
+|  |  | 21G | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 29B | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+|  |  |  | – | – | Otherwise plated or coated with zinc: |  |  |  |  |  |  |
+| 7225.92.10 |  |  | – | – | – | Galvanised |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  | 13G | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+| 7225.92.90 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Worked: |  |  |  |
+|  |  | 21A | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 29G | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+| 7225.99.10 |  |  | – | – | – | Galvanised |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  | 13J | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |  |
+| 7225.99.90 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Worked: |  |  |  |
+|  |  | 21C | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 29J | . | . | . | . | . | . | Exceeding 4.75 mm in thickness, not in coils |  |  |
+| **72.26** |  |  | **Flat-rolled products of other alloy steel, of a width of less than 600 mm:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | Other: |  |  |  |  |  |  |  |
+| 7226.91.00 |  |  | – | – | Not further worked than hot-rolled |  |  |  |  |  |  |
+|  |  |  | . | . | . | Other: |  |  |  |  |  |
+|  |  | 11J | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |  |  |  |  |
+|  |  |  | – | – | Other: |  |  |  |  |  |  |
+| 7226.99.01 |  |  | – | – | – | Galvanised or worked |  |  |  |  |  |
+|  |  |  | . | . | . | . | Electrolytically plated or coated with zinc: |  |  |  |  |
+|  |  | 10C | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm, not in coils |  |  |  |
+|  |  |  | . | . | . | . | Otherwise plated or coated with zinc: |  |  |  |  |
+|  |  | 15D | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm, not in coils |  |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  | 19G | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm, not in coils |  |  |  |
+| 7226.99.18 |  |  | – | – | – | Other |  |  |  |  |  |
+|  |  |  | . | . | . | . | Electrolytically plated or coated with zinc: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 13H | . | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |  |  |
+|  |  |  | . | . | . | . | Otherwise plated or coated with zinc: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 21J | . | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |  |  |
+|  |  |  | . | . | . | . | Other: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 33B | . | . | . | . | . | . | Over 500 mm in width, of a thickness exceeding 4.75 mm |  |  |
+| **72.28** |  |  | **Other bars and rods of other alloy steel; angles shapes and sections, of other alloy steel; hollow drill bars and rods, of alloy or non-alloy steel:** |  |  |  |  |  |  |  |  |
+| 7228.70.00 |  |  | – | Angles shapes and sections |  |  |  |  |  |  |  |
+|  |  |  | . | . | Of a height of 80 mm or more: |  |  |  |  |  |  |
+|  |  | 01F | . | . | . | Channels, girders, beams and joists |  |  |  |  |  |
+|  |  | 09A | . | . | . | Other |  |  |  |  |  |
+| **73.06** |  |  | **Other tubes, pipes and hollow profiles (for example, open seam or welded, riveted or similarly closed), of iron or steel:** |  |  |  |  |  |  |  |  |
+|  |  |  | – | Other, welded, of non-circular cross-section: |  |  |  |  |  |  |  |
+|  |  |  | – | – | Of a square rectangular cross-section |  |  |  |  |  |  |
+|  |  |  | . | . | . | rectangular hollow section |  |  |  |  |  |
+| 7306.61.00 |  |  | . | . | . | . | Of a maximum dimension of 102 mm or more but less than 128 mm: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Plated or coated with zinc: |  |  |  |
+|  |  | 63B | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 64L | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Plated or coated with other metals: |  |  |  |
+|  |  | 65J | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 66G | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Painted, lacquered or similarly coated: |  |  |  |
+|  |  | 67E | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 68C | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 69A | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 70E | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | Of a maximum dimension of 128 mm or more but less than 229 mm: |  |  |  |  |
+|  |  |  | . | . | . | . | . | Stainless steel: |  |  |  |
+|  |  | 71C | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 72A | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Plated or coated with zinc: |  |  |  |
+|  |  | 73K | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 74H | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Plated or coated with other metals: |  |  |  |
+|  |  | 75F | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 76D | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Painted, lacquered or similarly coated: |  |  |  |
+|  |  | 77B | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 78L | . | . | . | . | . | . | Other |  |  |
+|  |  |  | . | . | . | . | . | Other: |  |  |  |
+|  |  | 79J | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
+|  |  | 80B | . | . | . | . | . | . | Other |  |  |
+|  |  | 81L | . | . | . | . | Other |  |  |  |  |
 
 <a id="DLM25993"></a>
 
@@ -659,8 +694,7 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: substituted, on 2 September 1996, by [section 5(1)](../1996/128-heavy-engineering-research-levy-amendment-act-1996.md#DLM406889) of the Heavy Engineering Research Levy Amendment Act 1996 (1996 No 128).
-- Schedule 3 heading: amended, on 26 March 2015, by [section 6](../2015/15-heavy-engineering-research-levy-amendment-act-2015.md#DLM6403010) of the Heavy Engineering Research Levy Amendment Act 2015 (2015 No 15).
+- Schedule 3: replaced, on 26 August 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/175-heavy-engineering-research-levy-act-amendment-order-2021.md#LMS511614) of the Heavy Engineering Research Levy Act Amendment Order 2021 (LI 2021/175).
 
 </details>
 
@@ -682,8 +716,8 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 |  |  | . | . | . | . | . | Other: |  |  |
 |  |  | . | . | . | . | . | . | Of circular cross-section: |  |
 |  | 21B | . | . | . | . | . | . | . | Welding |
-|  |  | . | . | . | . | . | Other: |  |  |
-|  | 31K | . | . | . | . | . | . | Welding |  |
+|  |  | . | . | . | . | . | . | Other: |  |
+|  | 31K | . | . | . | . | . | . | . | Welding |
 | 7215.90.00 |  | – | Other |  |  |  |  |  |  |
 |  |  | . | . | Other: |  |  |  |  |  |
 |  | 21F | . | . | . | Welding |  |  |  |  |
@@ -717,7 +751,7 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 |  |  | . | . | Other: |  |  |  |  |  |
 |  | 11K | . | . | . | Welding |  |  |  |  |
 | **72.23** |  |  |  |  |  |  |  |  |  |
-| 7223.00.00 |  | Wire of stainless steel |  |  |  |  |  |  |  |
+| 7223.00.00 |  | **Wire of stainless steel** |  |  |  |  |  |  |  |
 |  | 01K | . | Welding |  |  |  |  |  |  |
 | **72.28** |  | **Other bars and rods of other alloy steel; angles, shapes and sections, of other alloy steel; hollow drill bars and rods, of alloy or non-alloy steel:** |  |  |  |  |  |  |  |
 | 7228.20.00 |  | – | Bars and rods, of silico-manganese steel |  |  |  |  |  |  |
@@ -765,7 +799,7 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 |  |  | – | Of copper alloys: |  |  |  |  |  |  |
 | 7408.21.00 |  | – | – | Of copper-zinc base alloys (brass) |  |  |  |  |  |
 |  | 01L | . | . | . | Welding |  |  |  |  |
-| 7408.22.00 |  | – | – | Of copper-nickel base alloys cupro-nickel) or copper-nickel-zinc base alloys (nickel silver) |  |  |  |  |  |
+| 7408.22.00 |  | – | – | Of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver) |  |  |  |  |  |
 |  | 01E | . | . | . | Welding |  |  |  |  |
 | 7408.29.00 |  | – | – | Other |  |  |  |  |  |
 |  | 01G | . | . | . | Welding |  |  |  |  |
@@ -794,16 +828,9 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 | 8311.10.00 | 00C | – | Coated electrodes of base metal, for electric arc-welding |  |  |  |  |  |  |
 | 8311.20.00 | 00G | – | Cored wire of base metal, for electric arc-welding |  |  |  |  |  |  |
 | 8311.30.00 | 00L | – | Coated rods and cored wire, of base metal, for soldering, brazing or welding by flame |  |  |  |  |  |  |
-|  |  | – | Other, including parts: |  |  |  |  |  |  |
+|  |  | – | Other: |  |  |  |  |  |  |
 | 8311.90.01 | 00J | – | – | Wire and rods, of agglomerated base metal powder, used for metal spraying |  |  |  |  |  |
 | 8311.90.09 | 00K | – | – | Other |  |  |  |  |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3: amended, on 1 January 2007, by [clause 5(a)](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420952) of the Heavy Engineering Research Levy Act Amendment Order 2006 (SR 2006/375).
-- Schedule 3: amended, on 1 January 2007, by [clause 5(b)](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420952) of the Heavy Engineering Research Levy Act Amendment Order 2006 (SR 2006/375).
-
-</details>
 
 **Reprints notes**
 
@@ -821,6 +848,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Heavy Engineering Research Levy Act Amendment Order 2021](../../../secondary-legislation/pco-drafted/2021/175-heavy-engineering-research-levy-act-amendment-order-2021.md#LMS511608) (LI 2021/175)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Heavy Engineering Research Levy Amendment Act 2015](../2015/15-heavy-engineering-research-levy-amendment-act-2015.md#DLM6403002) (2015 No 15)
@@ -830,8 +859,6 @@ Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
-
-[Heavy Engineering Research Levy Act Amendment Order 2006](../../../secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md#DLM420942) (SR 2006/375)
 
 Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
