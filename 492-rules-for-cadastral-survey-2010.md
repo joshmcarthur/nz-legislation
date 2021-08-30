@@ -10,9 +10,9 @@ gazetted: "2010-04-15"
 
 # Rules for Cadastral Survey 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/492/en/2017-04-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/492/en/2021-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 April 2017
+**Version as at:** 30 August 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by Land Information New Zealand.
 
-Under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Cadastral Survey Act 2002, the Surveyor-General hereby makes the following rules.
+<details><summary>Amendment history</summary>
+
+- Rules for Cadastral Survey 2010: revoked, on 30 August 2021, by [rule 122](../2021/95-cadastral-survey-rules-2021.md#LMS489510) of the Cadastral Survey Rules 2021 (LI 2021/95).
+
+</details>
+
+Under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994), the Surveyor-General hereby makes the following rules.
 
 **Rules**
 
@@ -1606,6 +1612,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Cadastral Survey Rules 2021 (LI 2021/95): [rule 122](../2021/95-cadastral-survey-rules-2021.md#LMS489510)
 
 [Cadastral Survey Amendment Rules 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) (LI 2017/43)
 
