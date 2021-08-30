@@ -10,9 +10,23 @@ gazetted: "2017-03-02"
 
 # Cadastral Survey Amendment Rules 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/43/en/2017-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/43/en/2021-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Cadastral Survey Act 2002 and after complying with that section, the Surveyor-General makes the following rules.
+**Version as at:** 30 August 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by Land Information New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Cadastral Survey Amendment Rules 2017: revoked, on 30 August 2021, pursuant to [rule 122](../2021/95-cadastral-survey-rules-2021.md#LMS489510) of the Cadastral Survey Rules 2021 (LI 2021/95).
+
+</details>
+
+Pursuant to [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994) and after complying with that section, the Surveyor-General makes the following rules.
 
 **Rules**
 
@@ -190,4 +204,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 2 March 2017.
 
-These rules are administered by Land Information New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Cadastral Survey Amendment Rules 2017 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Cadastral Survey Rules 2021 (LI 2021/95): [rule 122](../2021/95-cadastral-survey-rules-2021.md#LMS489510)
