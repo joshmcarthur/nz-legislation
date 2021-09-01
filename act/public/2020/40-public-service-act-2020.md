@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 1 September 2021
 
 **Assent:** 6 August 2020
 
@@ -2624,6 +2624,8 @@ The Treasury
 | **Departmental agency** | **Host department** | **Chief executive may operate outside strategic and policy framework of host department**<br>**(see [section 24(2)(a)](#LMS356884))** | **Chief executive may manage assets and liabilities**<br>**(see [section 24(2)(b)](#LMS356884))** |
 | --- | --- | --- | --- |
 | Cancer Control Agency | Ministry of Health |  |  |
+| Health New Zealand | Ministry of Health |  | ✓ |
+| Māori Health Authority | Ministry of Health |  | ✓ |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |  |  |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |  |  |
@@ -2631,6 +2633,8 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 Health New Zealand: inserted, on 1 September 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514764) of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
+- Schedule 2 Part 2 Māori Health Authority: inserted, on 1 September 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514764) of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
 - Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474753) of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
 
 </details>
@@ -3930,6 +3934,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Service (Health New Zealand and Māori Health Authority) Order 2021](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514757) (LI 2021/186)
 
 [Public Service (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474747) (LI 2021/75)
 
