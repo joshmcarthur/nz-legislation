@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2021-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2021-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2021
+**Version as at:** 1 September 2021
 
 David Beattie, Governor-General
 
@@ -2071,7 +2071,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 25 October 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/179-medicines-amendment-regulations-2018.md) of the Medicines Amendment Regulations 2018 (LI 2018/179).
+- Schedule 1: replaced, on 1 September 2021, by [regulation 4](../2021/228-medicines-amendment-regulations-no-2-2021.md#LMS538886) of the Medicines Amendment Regulations (No 2) 2021 (LI 2021/228).
 
 </details>
 
@@ -2091,7 +2091,7 @@ Unless specific reference is made otherwise, every reference to a medicine in th
 
 Where any reference is modified by a statement of the strength of the medicine, the strength is calculated using the free acid, base, alcohol, or element unless specifically stated otherwise.
 
-<a id="DLM96877"></a>
+<a id="LMS542062"></a>
 
 ### Part 1 Prescription medicines
 
@@ -2106,2195 +2106,2272 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (7) Abacavir
 - (8) Abatacept
 - (9) Abciximab
-- (10) Abiraterone
-- (11) Abrus precatorius; at all strengths
-- (12) Acamprosate
-- (13) Acarbose
-- (14) Acebutolol
-- (15) Acepromazine
-- (16) Acetanilides
-- (17) Acetarsol
-- (18) Acetazolamide
-- (19) Acetohexamide
-- (20) Acetylcarbromal
-- (21) Acetylcholine; except in medicines containing 1 milligram or less per litre or per kilogram
-- (22) Acetylcysteine; for injection or inhalation
-- (23) Acetyldigitoxin
-- (24) Acetylmethyldimethyloximidophenylhydrazine
-- (25) Acetylstrophanthidin
-- (26) Aciclovir; except when specified elsewhere in this schedule
-- (27) Acipimox
-- (28) Acitretin
-- (29) Aclidinium bromide
-- (30) Acokanthera ouabaio
-- (31) Acokanthera schimperi
-- (32) Aconitum spp; except when specified elsewhere in this schedule
-- (33) Acrivastine
-- (34) Adalimumab
-- (35) Adapalene; except in medicines containing 1 milligram or less per millilitre or gram and when supplied by a pharmacist in a pack containing not more than 30 grams for the treatment of comedo, popular, and pustular acne (acne vulgaris) of the face, chest, or back
-- (36) Adefovir
-- (37) Adenosine; for injection
-- (38) Adinazolam
-- (39) Adiphenine
-- (40) Adonis vernalis
-- (41) Adrafinil
-- (42) Adrenal extract; except for dermal use in medicines containing 0.02% or less of ketosteroids
-- (43) Adrenaline; in medicines containing more than 1%
-- (44) Adrenocortical hormones; except adrenal extract for dermal use containing 0.02% or less of ketosteroids
-- (45) Afamelanotide
-- (46) Afatinib
-- (47) Aflibercept
-- (48) Agalsidase
-- (49) Agomelatine
-- (50) Alatrofloxacin
-- (51) Albendazole
-- (52) Albumin; except human albumin
-- (53) Alclofenac
-- (54) Alclometasone; except when specified elsewhere in this schedule
-- (55) Alcohol; for injection in medicines containing more than 20%
-- (56) Alcuronium
-- (57) Aldesleukin
-- (58) Aldosterone; except in medicines containing 10 micrograms or less per litre or per kilogram
-- (59) Alectinib
-- (60) Alefacept
-- (61) Alemtuzumab
-- (62) Alendronic acid
-- (63) Alfacalcidol
-- (64) Alfentanil
-- (65) Alfuzosin
-- (66) Alglucerase
-- (67) Alglucosidase
-- (68) Alirocumab
-- (69) Aliskiren
-- (70) Alkyl sulfonals
-- (71) Allergens
-- (72) Allopurinol
-- (73) Allylisopropylacetylurea; at all strengths
-- (74) Allyloestrenol
-- (75) Alogliptin
-- (76) Aloracetam
-- (77) Alosetron
-- (78) Alpha<sub>1</sub>-proteinase inhibitor
-- (79) Alphadolone
-- (80) Alphaxalone
-- (81) Alprazolam
-- (82) Alprenolol
-- (83) Alprostadil
-- (84) Alseroxylon
-- (85) Alteplase
-- (86) Altretamine
-- (87) Amantadine
-- (88) Ambenonium
-- (89) Ambrisentan
-- (90) Ambucetamide
-- (91) Ambutonium
-- (92) Amcinonide
-- (93) Amethocaine; except when specified elsewhere in this schedule; for ophthalmic use except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (94) Amfebutamone
-- (95) Amfepramone
-- (96) Amidopyrine
-- (97) Amifampridine
-- (98) Amifostine
-- (99) Amikacin
-- (100) Amiloride
-- (101) Aminocaproic acid
-- (102) Aminoglutethimide
-- (103) Aminometradine
-- (104) Aminophenazone; at all strengths
-- (105) Aminophylline; except when specified elsewhere in this schedule
-- (106) Aminopterin
-- (107) Aminorex
-- (108) Aminosalicylic acid
-- (109) Amiodarone
-- (110) Amiphenazole
-- (111) Amisometradine
-- (112) Amisulpride
-- (113) Amitriptyline
-- (114) Amlodipine
-- (115) Ammi visnaga
-- (116) Ammonium bromide
-- (117) Amobarbital
-- (118) Amodiaquine
-- (119) Amorolfine; except when specified elsewhere in this schedule; except in preparations for the treatment of tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (120) Amoxapine
-- (121) Amoxycillin
-- (122) Amphomycin
-- (123) Amphotericin
-- (124) Ampicillin
-- (125) Amprenavir
-- (126) Amrinone
-- (127) Amsacrine
-- (128) Amygdalin; at all strengths
-- (129) Amyl nitrite; except when sold to a person who is appropriately authorised under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
-- (130) Amylocaine
-- (131) Anabolic steroids
-- (132) Anagrelide
-- (133) Anakinra
-- (134) Anastrozole
-- (135) Ancestim
-- (136) Anchusa officinalis; at all strengths
-- (137) Ancrod and its immunoglobulin antidote
-- (138) Androgenic and anabolic steroidal agents
-- (139) Androgens
-- (140) Androisoxazole
-- (141) Androstanolone
-- (142) Androstenediol
-- (143) Androstenedione
-- (144) Anecortave
-- (145) Angiotensinamide
-- (146) Anidulafungin
-- (147) Aniracetam
-- (148) Anistreplase
-- (149) Antazoline; except for ophthalmic use
-- (150) Antibiotic substances; except when specified elsewhere in this schedule
-- (151) Antigens
-- (152) Antihistamines; except when specified elsewhere in this schedule
-- (153) Antimony; except in medicines containing 1 milligram or less per litre or per kilogram
-- (154) Antisera; for injection
-- (155) AOD-9604
-- (156) Apalutamide
-- (157) Apixaban
-- (158) Apocynum spp
-- (159) Apomorphine; except in medicines containing 1 milligram or less per litre or per kilogram
-- (160) Apraclonidine
-- (161) Apremilast
-- (162) Aprepitant
-- (163) Apronal
-- (164) Aprotinin
-- (165) Arecoline
-- (166) Aripiprazole
-- (167) Aristolochia spp; at all strengths
-- (168) Aristolochic acid; at all strengths
-- (169) Armodafinil
-- (170) Arsenic; except in medicines containing 1 milligram or less per litre or per kilogram
-- (171) Artemether
-- (172) Artesunate
-- (173) Articaine; except when used as a local anaesthetic in practice by a dental therapist or oral health therapist registered with the Dental Council
-- (174) Asenapine
-- (175) Asfotase alfa
-- (176) Asparaginase
-- (177) Aspirin; except when specified elsewhere in this schedule; for injection; when combined with caffeine, paracetamol, or salicylamide
-- (178) Astemizole
-- (179) Asunaprevir
-- (180) Atamestane
-- (181) Atazanavir
-- (182) Atenolol
-- (183) Atezolizumab
-- (184) Atomoxetine
-- (185) Atorvastatin
-- (186) Atosiban
-- (187) Atovaquone
-- (188) Atracurium
-- (189) Atropa belladonna; except when specified elsewhere in this schedule; except in medicines containing 300 micrograms or less of total solanaceous alkaloids per litre or per kilogram
-- (190) Atropine; except when specified elsewhere in this schedule; except when used as an antidote in a device designed for self-injection; except in medicines containing 300 micrograms or less per litre or per kilogram
-- (191) Atropine methonitrate
-- (192) Auranofin
-- (193) Aurothiomalate sodium
-- (194) Avanafil
-- (195) Aviptadil
-- (196) Axitinib
-- (197) Azacitidine
-- (198) Azacyclonol
-- (199) Azapropazone
-- (200) Azaribine
-- (201) Azatadine; except when specified elsewhere in this schedule
-- (202) Azathioprine
-- (203) Azelaic acid; except when specified elsewhere in this schedule
-- (204) Azelastine; except when specified elsewhere in this schedule
-- (205) Azithromycin
-- (206) Azlocillin
-- (207) Aztreonam
-- (208) Bacampicillin
-- (209) Bacitracin
-- (210) Baclofen
-- (211) Balsalazide
-- (212) Bambuterol
-- (213) Bamethan
-- (214) Bamipine
-- (215) Barbital
-- (216) Barbiturates
-- (217) Basiliximab
-- (218) Bazedoxifene
-- (219) Becaplermin
-- (220) Beclamide
-- (221) Beclomethasone; except when specified elsewhere in this schedule
-- (222) Bedaquiline
-- (223) Belatacept
-- (224) Belimumab
-- (225) Bemegride
-- (226) Benactyzine
-- (227) Benazepril
-- (228) Bendamustine
-- (229) Bendrofluazide
-- (230) Benethamine penicillin
-- (231) Benorylate
-- (232) Benoxaprofen
-- (233) Benperidol
-- (234) Benserazide
-- (235) Benzathine penicillin
-- (236) Benzatropine
-- (237) Benzbromarone
-- (238) Benzhexol
-- (239) Benzilonium
-- (240) Benzocaine; except when specified elsewhere in this schedule
-- (241) Benzodiazepine derivatives; except when specified elsewhere in this schedule
-- (242) Benzodiazepines; except when specified elsewhere in this schedule
-- (243) Benzoyl metronidazole
-- (244) Benzoyl peroxide; except when specified elsewhere in this schedule
-- (245) Benzthiazide
-- (246) Benzydamine; except when specified elsewhere in this schedule
-- (247) Benzylpenicillin
-- (248) Bepridil
-- (249) Beractant
-- (250) Besifloxacin
-- (251) Beta carotene; in medicines containing more than 18 milligrams per recommended daily dose
-- (252) Betahistine
-- (253) Betaine; for the treatment of homocystinuria
-- (254) Betamethasone
-- (255) Betaxolol
-- (256) Bethanechol
-- (257) Bethanidine
-- (258) Bevacizumab
-- (259) Bevantolol
-- (260) Bexarotene
-- (261) Bezafibrate
-- (262) Bezlotoxumab
-- (263) Bicalutamide
-- (264) Bictegravir
-- (265) Bifonazole; except when specified elsewhere in this schedule
-- (266) Bilastine; except when specified elsewhere in this schedule
-- (267) Bimatoprost
-- (268) Binimetinib
-- (269) Biperiden
-- (270) Bismuth; except for external use in medicines containing 3% or less
-- (271) Bisoprolol
-- (272) Bithionol; at all strengths
-- (273) Bivalirudin
-- (274) Bleomycin
-- (275) Boceprevir
-- (276) Bolandiol
-- (277) Bolasterone
-- (278) Bolazine
-- (279) Boldenone
-- (280) Bolenol
-- (281) Bolmantalate
-- (282) Boron, including borax and boric acid; except in medicines for internal use containing 6 milligrams or less per recommended daily dose; except in medicines for dermal use other than paediatric use containing 0.35% or less; except when present as an excipient
-- (283) Bortezomib
-- (284) Bosentan
-- (285) Bosutinib
-- (286) Botulinum toxins
-- (287) Brentuximab vedotin
-- (288) Bretylium
-- (289) Brexpiprazole
-- (290) Brimonidine
-- (291) Brinzolamide
-- (292) Brivaracetam (and its stereoisomers)
-- (293) Bromazepam
-- (294) Bromocriptine
-- (295) Bromoform
-- (296) Brompheniramine; except when specified elsewhere in this schedule
-- (297) Bromvaletone
-- (298) Brotizolam
-- (299) Brugmansia spp
-- (300) Buclizine; except for oral use
-- (301) Budesonide; except when specified elsewhere in this schedule
-- (302) Bufexamac; except in suppositories; except for dermal use in medicines containing 5% or less
-- (303) Bumetanide
-- (304) Buniodyl sodium; at all strengths
-- (305) Buphenine
-- (306) Bupivacaine
-- (307) Buprenorphine
-- (308) Bupropion
-- (309) Buserelin
-- (310) Buspirone
-- (311) Busulphan
-- (312) Butacaine
-- (313) Butobarbital
-- (314) Butoconazole; except for vaginal use
-- (315) Butorphanol
-- (316) Butyl aminobenzoate; except in medicines for dermal use containing 2% or less
-- (317) Butyl nitrite
-- (318) Butylchloral hydrate
-- (319) Cabazitaxel
-- (320) Cabergoline
-- (321) Cabozantinib
-- (322) Cacalia spp; at all strengths
-- (323) Cadmium
-- (324) Calcipotriol; except in medicines containing not more than 50 micrograms per gram or per millilitre and when sold in a pack of not more than 30 grams or 30 millilitres by a pharmacist to an adult with mild to moderate psoriasis previously diagnosed by a doctor
-- (325) Calcitonin
-- (326) Calcitriol
-- (327) Calcium carbimide
-- (328) Calcium polystyrene sulphonate
-- (329) Calotropis gigantea
-- (330) Calotropis procera
-- (331) Calusterone
-- (332) Camazepam
-- (333) Camphorated oil
-- (334) Camphotamide
-- (335) Canagliflozin
-- (336) Canakinumab
-- (337) Candesartan
-- (338) Candicidin
-- (339) Cannabidiol
-- (340) Capecitabine
-- (341) Capreomycin
-- (342) Captodiame
-- (343) Captopril
-- (344) Capuride
-- (345) Caramiphen
-- (346) Carbachol
-- (347) Carbamazepine
-- (348) Carbaryl; except for external use in medicines containing 2% or less
-- (349) Carbazochrome
-- (350) Carbenicillin
-- (351) Carbenoxolone; except for external use
-- (352) Carbetocin
-- (353) Carbidopa
-- (354) Carbimazole
-- (355) Carbocromen
-- (356) Carboplatin
-- (357) Carboprost
-- (358) Carbromal
-- (359) Carbutamide
-- (360) Carbuterol
-- (361) Carfilzomib
-- (362) Carglumic acid
-- (363) Carindacillin
-- (364) Carisoprodol
-- (365) Carmustine
-- (366) Carprofen
-- (367) Carvedilol
-- (368) Caspofungin
-- (369) Catumaxomab
-- (370) Cebaracetam (and its stereoisomers)
-- (371) Cefacetrile
-- (372) Cefaclor
-- (373) Cefaloridine
-- (374) Cefamandole
-- (375) Cefapirin
-- (376) Cefazolin
-- (377) Cefepime
-- (378) Cefetamet
-- (379) Cefixime
-- (380) Cefodizime
-- (381) Cefonicid
-- (382) Cefoperazone
-- (383) Cefotaxime
-- (384) Cefotetan
-- (385) Cefotiam
-- (386) Cefoxitin
-- (387) Cefpirome
-- (388) Cefpodoxime
-- (389) Cefsulodin
-- (390) Ceftaroline fosamil
-- (391) Ceftazidime
-- (392) Ceftibuten
-- (393) Ceftolozane
-- (394) Ceftriaxone
-- (395) Cefuroxime
-- (396) Celecoxib
-- (397) Celiprolol
-- (398) Cephaelis acuminata; except in medicines containing less than 0.2% of emetine
-- (399) Cephaelis ipecacuanha; except in medicines containing less than 0.2% of emetine
-- (400) Cephalexin
-- (401) Cephalothin
-- (402) Cephradine
-- (403) Ceritinib
-- (404) Cerivastatin
-- (405) Certolizumab pegol
-- (406) Ceruletide
-- (407) Cetirizine; except when specified elsewhere in this schedule
-- (408) Cetrorelix
-- (409) Cetuximab
-- (410) Chenodeoxycholic acid
-- (411) Chloral hydrate; except for dermal use in medicines containing 2% or less
-- (412) Chloralformamide
-- (413) Chloralose
-- (414) Chlorambucil
-- (415) Chloramphenicol; except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; except when specified elsewhere in this schedule
-- (416) Chlorandrostenolone
-- (417) Chlorazanil
-- (418) Chlorcyclizine
-- (419) Chlordiazepoxide
-- (420) Chlormerodrin
-- (421) Chlormethiazole
-- (422) Chlormezanone
-- (423) Chloroform; for anaesthesia; except when specified elsewhere in this schedule
-- (424) Chloroquine
-- (425) Chlorothiazide
-- (426) Chlorotrianisene
-- (427) Chloroxydienone
-- (428) Chloroxymesterone
-- (429) Chlorpheniramine; except when specified elsewhere in this schedule
-- (430) Chlorphentermine
-- (431) Chlorpromazine
-- (432) Chlorpropamide
-- (433) Chlorprothixene
-- (434) Chlorquinaldol
-- (435) Chlortetracycline
-- (436) Chlorthalidone
-- (437) Chlorzoxazone
-- (438) Cholera vaccine; except in the form of an oral liquid containing vibrio cholerae when sold in a pharmacy by a registered pharmacist
-- (439) Cholic acid
-- (440) Choline salicylate; except in medicines containing 10% or less and in pack sizes of 15 grams or less
-- (441) Chorionic gonadotrophin; except in pregnancy test kits
-- (442) Chymopapain
-- (443) Ciclacillin
-- (444) Ciclesonide
-- (445) Ciclopirox; except when specified elsewhere in this schedule
-- (446) Cidofovir
-- (447) Cilastatin
-- (448) Cilazapril
-- (449) Cilostazol
-- (450) Cimetidine; except when specified elsewhere in this schedule
-- (451) Cinacalcet
-- (452) Cinchocaine; for injection; for ophthalmic use; for external use in medicines containing more than 0.5%
-- (453) Cinchophen
-- (454) Cinnarizine
-- (455) Cinoxacin
-- (456) Ciprofloxacin
-- (457) Cisapride
-- (458) Cisatracurium
-- (459) Cisplatin
-- (460) Citalopram
-- (461) CJC-1295
-- (462) Cladribine
-- (463) Clarithromycin
-- (464) Clavulanic acid
-- (465) Clemastine; except for oral use
-- (466) Clemizole
-- (467) Clenbuterol
-- (468) Clevidipine
-- (469) Clidinium
-- (470) Clindamycin
-- (471) Clioquinol; at all strengths
-- (472) Clobazam
-- (473) Clobetasol
-- (474) Clobetasone; except when specified elsewhere in this schedule
-- (475) Clocortolone
-- (476) Clodronic acid
-- (477) Clofarabine
-- (478) Clofazimine
-- (479) Clofenamide
-- (480) Clofibrate
-- (481) Clomiphene
-- (482) Clomipramine
-- (483) Clomocycline
-- (484) Clonazepam
-- (485) Clonidine
-- (486) Clopamide
-- (487) Clopidogrel
-- (488) Clorazepic acid
-- (489) Clorexolone
-- (490) Clorprenaline
-- (491) Clostebol
-- (492) Clotiazepam
-- (493) Clotrimazole; except when specified elsewhere in this schedule
-- (494) Cloxacillin
-- (495) Cloxazolam
-- (496) Clozapine
-- (497) Cobalt
-- (498) Cobicistat
-- (499) Cobimetinib
-- (500) Cocaine; except when specified elsewhere in this schedule
-- (501) Codeine; except when specified elsewhere in this schedule
-- (502) Co-dergocrine
-- (503) Colaspase
-- (504) Colchicine
-- (505) Colchicum
-- (506) Colecalciferol; except in medicines containing 25 micrograms or less per recommended daily dose; except in parenteral nutrition replacement preparations
-- (507) Colestipol
-- (508) Colestyramine
-- (509) Colfosceril
-- (510) Colistin
-- (511) Collagen; in injections or implants for tissue augmentation or cosmetic use
-- (512) Collagenase clostridium histolyticum
-- (513) Coluracetam
-- (514) Conium maculatum; at all strengths
-- (515) Convallaria keiski
-- (516) Convallaria majalis
-- (517) Corifollitropin alfa
-- (518) Coronilla spp
-- (519) Corticosterone
-- (520) Corticotrophin
-- (521) Cortisone and other steroidal hormones of the adrenal cortex; except when specified elsewhere in this schedule; except adrenal extract for dermal use in medicines containing 0.02% or less of ketosteroids
-- (522) Cotarnine; at all strengths
-- (523) Co-trimoxazole
-- (524) Coumarin
-- (525) Crizotinib
-- (526) Crofelemer
-- (527) Crotalaria spp; at all strengths
-- (528) Croton tiglium; except in medicines containing 1 milligram or less per litre or per kilogram
-- (529) Crystal violet
-- (530) Curare
-- (531) Cyclandelate
-- (532) Cyclizine; except when specified elsewhere in this schedule
-- (533) Cyclobenzaprine
-- (534) Cyclofenil
-- (535) Cycloheximide
-- (536) Cyclopenthiazide
-- (537) Cyclopentolate; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (538) Cyclophosphamide
-- (539) Cyclopropane
-- (540) Cycloserine
-- (541) Cyclosporin
-- (542) Cyclothiazide
-- (543) Cycrimine
-- (544) Cymarin
-- (545) Cynoglossum spp; at all strengths
-- (546) Cyproheptadine; except for oral use
-- (547) Cyproterone
-- (548) Cysteamine
-- (549) Cytarabine
-- (550) Dabigatran
-- (551) Dabrafenib mesilate
-- (552) Dacarbazine
-- (553) Daclatasvir
-- (554) Daclizumab
-- (555) Dactinomycin
-- (556) Dalfopristin
-- (557) Dalteparin
-- (558) Danaparoid
-- (559) Danazol
-- (560) Danthron
-- (561) Dantrolene
-- (562) Dapagliflozin
-- (563) Dapoxetine
-- (564) Dapsone
-- (565) Daptomycin
-- (566) Daratumumab
-- (567) Darbepoetin
-- (568) Darifenacin
-- (569) Darunavir
-- (570) Dasabuvir
-- (571) Dasatinib
-- (572) Datura spp; except for oral use when specified elsewhere in this schedule; except datura stramonium or datura tatula for smoking or burning
-- (573) Daunorubicin
-- (574) Deanol
-- (575) Debrisoquine
-- (576) Decamethonium
-- (577) Deferasirox
-- (578) Deferiprone
-- (579) Defibrotide
-- (580) Deflazacort
-- (581) Degarelix
-- (582) Dehydrochloromethyltestosterone
-- (583) Dehydrocorticosterone
-- (584) Delavirdine
-- (585) Delorazepam
-- (586) Demecarium
-- (587) Demeclocycline
-- (588) Denosumab
-- (589) Deoxycortone
-- (590) Deoxycholic acid; for injection; except for oral use
-- (591) Deoxyribonuclease; except for external use
-- (592) Dermatophagoides farina allergen extract
-- (593) Dermatophagoides pteronyssinus allergen extract
-- (594) Desferrioxamine
-- (595) Desflurane
-- (596) Desipramine
-- (597) Desirudin
-- (598) Deslanoside
-- (599) Desloratadine; except for oral use
-- (600) Deslorelin
-- (601) Desmopressin
-- (602) Desogestrel; except when supplied for oral contraception to women who meet the clinical and eligbility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
-- (603) Desonide
-- (604) Desoximetasone
-- (605) Desvenlafaxine
-- (606) Dexamethasone
-- (607) Dexamfetamine
-- (608) Dexchlorpheniramine; except when specified elsewhere in this schedule
-- (609) Dexfenfluramine
-- (610) Dexmedetomidine
-- (611) Dextromethorphan; except when specified elsewhere in this schedule
-- (612) Dextromoramide
-- (613) Dextropropoxyphene
-- (614) Dextrorphan
-- (615) Di-iodohydroxy quinoline; except when specified elsewhere in this schedule
-- (616) Di-isopropylamine dichloroacetate
-- (617) Diazepam
-- (618) Diazoxide
-- (619) Dibenzepin
-- (620) Dibotermin
-- (621) Dibrompropamidine; except for ophthalmic use
-- (622) Dichloralphenazone
-- (623) Dichlorophen
-- (624) Dichlorphenamide
-- (625) Diclofenac; in preparations for the treatment of solar keratosis; except when specified elsewhere in this schedule; except in preparations for topical use other than for the treatment of solar keratosis
-- (626) Dicloxacillin
-- (627) Dicyclomine
-- (628) Didanosine
-- (629) Dienoestrol
-- (630) Dienogest
-- (631) Diethazine
-- (632) Diethylcarbamazine
-- (633) Diethylstilbestrol
-- (634) Diflorasone
-- (635) Diflucortolone
-- (636) Diflunisal
-- (637) Digitalis lanata
-- (638) Digitalis purpurea
-- (639) Digitoxin
-- (640) Digoxin
-- (641) Digoxin-specific antibody fragment
-- (642) Dihydralazine
-- (643) Dihydrocodeine
-- (644) Dihydroergotoxine
-- (645) Dihydrolone
-- (646) Dihydrotachysterol
-- (647) Diltiazem
-- (648) Dimenhydrinate; except when specified elsewhere in this schedule
-- (649) Dimercaprol
-- (650) Dimethandrostanolone
-- (651) Dimethazine
-- (652) Dimethindene; except for oral use
-- (653) Dimethothiazine
-- (654) Dimethoxanate
-- (655) Dimethyl fumarate
-- (656) Dimethyl sulphoxide
-- (657) Dimiracetam (and its stereoisomers)
-- (658) Dinitrocresols
-- (659) Dinitronaphthols
-- (660) Dinitrophenols
-- (661) Dinitrothymols
-- (662) Dinoprost
-- (663) Dinoprostone
-- (664) Diperodon
-- (665) Diphemanil; except for dermal use
-- (666) Diphenhydramine; except when specified elsewhere in this schedule
-- (667) Diphenidol
-- (668) Diphenoxylate; except when specified elsewhere in this schedule
-- (669) Diphenylpyraline
-- (670) Diphtheria, tetanus and pertussis (acellular, component) vaccine; except when administered in a single dose to a person 18 years of age or over or to a pregnant woman aged 13 years or over by a registered pharmacist who has successfully completed a vaccinator training course approved by the Ministry of Health and who is complying with the immunisation standards of the Ministry of Health
-- (671) Diphtheria toxoid
-- (672) Diphtheria vaccine
-- (673) Dipivefrin
-- (674) Dipyridamole
-- (675) Dirithromycin
-- (676) Disopyramide
-- (677) Distigmine
-- (678) Disulfiram
-- (679) Disulphamide
-- (680) Ditiocarb
-- (681) Dobutamine
-- (682) Docetaxel
-- (683) Dofetilide
-- (684) Dolasetron
-- (685) Doliracetam (and its stereoisomers)
-- (686) Dolutegravir
-- (687) Domperidone
-- (688) Donepezil
-- (689) Dopamine
-- (690) Dopexamine
-- (691) Doripenem
-- (692) Dornase
-- (693) Dorzolamide
-- (694) Dothiepin
-- (695) Doxantrazole
-- (696) Doxapram
-- (697) Doxazosin
-- (698) Doxepin
-- (699) Doxorubicin
-- (700) Doxycycline
-- (701) Doxylamine; except when specified elsewhere in this schedule
-- (702) Dronedarone
-- (703) Droperidol
-- (704) Drospirenone
-- (705) Drostanolone
-- (706) Drotrecogin
-- (707) Duboisia leichhardtii; except when specified elsewhere in this schedule
-- (708) Duboisia myoporides; except when specified elsewhere in this schedule
-- (709) Dulcin; at all strengths
-- (710) Duloxetine
-- (711) Dupilumab
-- (712) Dupracetam
-- (713) Dutasteride
-- (714) Dydrogesterone
-- (715) Econazole; except when specified elsewhere in this schedule
-- (716) Ecothiopate
-- (717) Ectylurea
-- (718) Eculizumab
-- (719) Edetic acid; except in medicines containing 0.25% or less; except in contact lens preparations; except dicobalt edetate for the treatment of cyanide poisoning
-- (720) Edoxudine
-- (721) Edrophonium
-- (722) Efalizumab
-- (723) Efavirenz
-- (724) Eflornithine
-- (725) Elbasvir
-- (726) Eletriptan
-- (727) Elosulfase alfa
-- (728) Elotuzumab
-- (729) Eltrombopag olamine
-- (730) Eluxadoline
-- (731) Elvitegravir
-- (732) Emepronium
-- (733) Emetine; except in medicines containing 0.2% or less
-- (734) Emicizumab
-- (735) Empagliflozin
-- (736) Emtricitabine
-- (737) Enalapril
-- (738) Encorafenib
-- (739) Enestebol
-- (740) Enflurane
-- (741) Enfuvirtide
-- (742) Enobosarm
-- (743) Enoxacin
-- (744) Enoxaparin
-- (745) Enoximone
-- (746) Enprostil
-- (747) Entacapone
-- (748) Entecavir
-- (749) Enzalutamide
-- (750) Ephedrine
-- (751) Epicillin
-- (752) Epinastine
-- (753) Epirubicin
-- (754) Epitiostanol
-- (755) Eplerenone
-- (756) Epoetins
-- (757) Epoprostenol
-- (758) Eprosartan
-- (759) Eptifibatide
-- (760) Erenumab
-- (761) Ergocalciferol; except in medicines containing 25 micrograms or less per recommended daily dose
-- (762) Ergometrine
-- (763) Ergot
-- (764) Ergotamine
-- (765) Ergotoxine
-- (766) Eribulin
-- (767) Erlotinib
-- (768) Ertapenem
-- (769) Ertugliflozin
-- (770) Erysimum spp; except in medicines containing 1 milligram or less per litre or per kilogram
-- (771) Erythromycin
-- (772) Erythropoietin
-- (773) Escitalopram
-- (774) Esmolol
-- (775) Esomeprazole; except when specified elsewhere in this schedule
-- (776) Estazolam
-- (777) Estramustine
-- (778) Estropipate
-- (779) Etanercept
-- (780) Ethacrynic acid
-- (781) Ethambutol
-- (782) Ethamivan
-- (783) Ethanolamine; for injection
-- (784) Ethchlorvynol
-- (785) Ether; for anaesthesia; except when specified elsewhere in this schedule
-- (786) Ethinamate
-- (787) Ethinyloestradiol; except when supplied at a strength of 35 micrograms or less in combination with either levonorgestrel or norethisterone for oral contraception to women who meet the clinical and eligibility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
-- (788) Ethionamide
-- (789) Ethisterone
-- (790) Ethoglucid
-- (791) Ethoheptazine
-- (792) Ethopropazine
-- (793) Ethosuximide
-- (794) Ethotoin
-- (795) Ethoxzolamide
-- (796) Ethyl chloride; for inhalation
-- (797) Ethyl loflazepate
-- (798) Ethyldienolone
-- (799) Ethylhexanediol; at all strengths
-- (800) Ethyloestrenol
-- (801) Ethynodiol
-- (802) Etidocaine
-- (803) Etidronic acid; except in medicines for external use containing 1% or less
-- (804) Etilefrine
-- (805) Etiracetam
-- (806) Etodolac
-- (807) Etofenamate; except for external use
-- (808) Etomidate
-- (809) Etonogestrel
-- (810) Etoposide
-- (811) Etoricoxib
-- (812) Etravirine
-- (813) Etretinate
-- (814) Everolimus
-- (815) Evolocumab
-- (816) Exemestane
-- (817) Exenatide
-- (818) Ezetimibe
-- (819) Factor VIII inhibitor bypassing fraction
-- (820) Famciclovir; except when specified elsewhere in this schedule
-- (821) Famotidine; except when specified elsewhere in this schedule
-- (822) Fampridine
-- (823) Farfugium japonicum; at all strengths
-- (824) Fasoracetam (and its stereoisomers)
-- (825) Febuxostat
-- (826) Felbamate
-- (827) Felbinac; except for external use
-- (828) Felodipine
-- (829) Felypressin; except when combined with a local anaesthetic and used in practice by a dental therapist or oral health therapist registered with the Dental Council
-- (830) Fenbufen
-- (831) Fenclofenac
-- (832) Fenfluramine
-- (833) Fenofibrate
-- (834) Fenoldopam
-- (835) Fenoprofen
-- (836) Fenoterol
-- (837) Fenpipramide
-- (838) Fenpiprane
-- (839) Fentanyl
-- (840) Ferric carboxymaltose
-- (841) Ferric derisomaltose
-- (842) Fexofenadine; except when specified elsewhere in this schedule
-- (843) Fibrin
-- (844) Fibrinolysin; except for external use
-- (845) Fibroblast growth factor
-- (846) Fidaxomicin
-- (847) Filgrastim
-- (848) Finasteride
-- (849) Fingolimod
-- (850) Flecainide
-- (851) Fleroxacin
-- (852) Floctafenine
-- (853) Fluanisone
-- (854) Flubromazolam
-- (855) Fluclorolone
-- (856) Flucloxacillin
-- (857) Fluconazole; except when specified elsewhere in this schedule
-- (858) Flucytosine
-- (859) Fludarabine
-- (860) Fludiazepam
-- (861) Fludrocortisone
-- (862) Flufenamic acid
-- (863) Flumazenil
-- (864) Flumethasone
-- (865) Flumethiazide
-- (866) Flunarizine
-- (867) Flunisolide
-- (868) Flunitrazepam
-- (869) Fluocinolone
-- (870) Fluocinonide
-- (871) Fluocortin
-- (872) Fluocortolone
-- (873) Fluorescein; for injection
-- (874) Fluorides; for internal use in medicines containing more than 0.5 milligrams per dose unit except in medicines containing 15 milligrams or less per litre or per kilogram; except in parenteral nutrition replacement preparations; for external use in medicines containing more than 5.5 grams per litre or per kilogram except when supplied to a dental professional registered with the Dental Council
-- (875) Fluorometholone
-- (876) Fluorouracil
-- (877) Fluoxetine
-- (878) Fluoxymesterone
-- (879) Flupenthixol
-- (880) Fluphenazine
-- (881) Flurandrenolone
-- (882) Flurazepam
-- (883) Flurbiprofen; except when specified elsewhere in this schedule
-- (884) Fluroxene
-- (885) Fluspirilene
-- (886) Flutamide
-- (887) Fluticasone; except when specified elsewhere in this schedule
-- (888) Fluvastatin
-- (889) Fluvoxamine
-- (890) Folic acid; except when specified elsewhere in this schedule
-- (891) Folinic acid; except when specified elsewhere in this schedule
-- (892) Follicle-stimulating hormone; except in medicines containing 100 micrograms or less per litre or per kilogram
-- (893) Follistatin
-- (894) Follitropin
-- (895) Follitropin delta
-- (896) Fomepizole
-- (897) Fomivirsen
-- (898) Fondaparinux
-- (899) Fonturacetam (and its stereoisomers)
-- (900) Formebolone
-- (901) Formestane
-- (902) Formoterol
-- (903) Fosamprenavir
-- (904) Fosaprepitant
-- (905) Foscarnet
-- (906) Fosfestrol
-- (907) Fosfomycin
-- (908) Fosinopril
-- (909) Fosphenytoin
-- (910) Fotemustine
-- (911) Framycetin
-- (912) Fulvestrant
-- (913) Furaltadone
-- (914) Furazabol
-- (915) Furazolidone
-- (916) Furosemide
-- (917) Fusidic acid
-- (918) Gabapentin
-- (919) Galantamine
-- (920) Galanthus spp
-- (921) Gallamine
-- (922) Galsulfase
-- (923) Ganciclovir
-- (924) Ganirelix
-- (925) Gatifloxacin
-- (926) Gefitinib
-- (927) Gemcitabine
-- (928) Gemeprost
-- (929) Gemfibrozil
-- (930) Gemifloxacin
-- (931) Gemtuzumab ozogamicin
-- (932) Gentamicin
-- (933) Gestodene
-- (934) Gestonorone
-- (935) Gestrinone
-- (936) Ghrelin
-- (937) Gitalin
-- (938) Glatiramer acetate
-- (939) Glecaprevir
-- (940) Glibenclamide
-- (941) Glibornuride
-- (942) Gliclazide
-- (943) Glimepiride
-- (944) Glipizide
-- (945) Glisoxepide
-- (946) Glutathione; for injection
-- (947) Glyceryl trinitrate; for injection; for transdermal use; except in medicines containing 100 micrograms or less per litre or per kilogram
-- (948) Glycopyrronium
-- (949) Glymidine
-- (950) Golimumab
-- (951) Gonadorelin
-- (952) Gonadotrophic hormones; except when specified elsewhere in this schedule
-- (953) Goserelin
-- (954) Gramicidin
-- (955) Granisetron
-- (956) Grazoprevir
-- (957) Grepafloxacin
-- (958) Griseofulvin
-- (959) Growth hormone releasing hormones
-- (960) Growth hormone releasing peptide-6
-- (961) Growth hormone releasing peptides
-- (962) Guaifenesin; except when specified elsewhere in this schedule
-- (963) Guanabenz
-- (964) Guanethidine
-- (965) Guanfacine
-- (966) Guanidine
-- (967) Guselkumab
-- (968) Hachimycin
-- (969) Haematin
-- (970) Haemophilus influenzae vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
-- (971) Halazepam
-- (972) Halcinonide
-- (973) Halofantrine
-- (974) Halofenate
-- (975) Haloperidol; except in medicines containing 1 milligram or less per litre or per kilogram
-- (976) Halothane
-- (977) Haloxazolam
-- (978) Halquinol; except for external use
-- (979) Heliotropium spp; at all strengths
-- (980) Hemerocallis
-- (981) Heparins; except when present as an excipient; except for external use
-- (982) Hepatitis A vaccine
-- (983) Hepatitis B vaccine
-- (984) Hetacillin
-- (985) Hexachlorophane; in medicines containing more than 3%; except when specified elsewhere in this schedule
-- (986) Hexamethonium
-- (987) Hexarelin
-- (988) Hexetidine; except for external use
-- (989) Hexobendine
-- (990) Hexocyclium
-- (991) Hexoprenaline
-- (992) Hexaminolevulinate
-- (993) Histamine; except in medicines containing 0.5% or less
-- (994) Homatropine
-- (995) Human chorionic gonadotrophin; except in pregnancy test kits
-- (996) Human growth hormone secretagogues
-- (997) Human papillomavirus vaccine
-- (998) Human protein C
-- (999) Hyaluronic acid; in injections or implants for tissue augmentation or cosmetic use
-- (1000) Hydralazine
-- (1001) Hydrargaphen
-- (1002) Hydrochlorothiazide
-- (1003) Hydrocortisone; except when specified elsewhere in this schedule
-- (1004) Hydrocyanic acid; except when specified elsewhere in this schedule
-- (1005) Hydroflumethiazide
-- (1006) Hydromorphone
-- (1007) Hydroquinone; except when specified elsewhere in this schedule
-- (1008) Hydroxychloroquine
-- (1009) Hydroxyephedrine
-- (1010) Hydroxyphenamate
-- (1011) Hydroxyprogesterone
-- (1012) Hydroxystenozol
-- (1013) Hydroxyurea
-- (1014) Hydroxyzine
-- (1015) Hylan polymer; in injections or implants for tissue augmentation or cosmetic use
-- (1016) Hyoscine; except when specified elsewhere in this schedule; except in medicines containing 300 micrograms or less per litre or per kilogram
-- (1017) Hyoscine butylbromide; except when specified elsewhere in this schedule
-- (1018) Hyoscyamine; except when specified elsewhere in this schedule; except in medicines containing 300 micrograms or less per litre or per kilogram
-- (1019) Hyoscyamus niger; except when specified elsewhere in this schedule
-- (1020) Hypothalamic releasing factors
-- (1021) Hypromellose; for injection; except in intraocular viscoelastic products
-- (1022) Ibandronic acid
-- (1023) Ibogaine
-- (1024) Ibritumomab tiuxetan
-- (1025) Ibrutinib
-- (1026) Ibufenac
-- (1027) Ibuprofen; except when specified elsewhere in this schedule
-- (1028) Ibuterol
-- (1029) Ibutilide
-- (1030) Icatibant
-- (1031) Idarubicin
-- (1032) Idarucizumab
-- (1033) Idebenone
-- (1034) Idelalisib
-- (1035) Idoxuridine; except for dermal use in medicines containing 0.5% or less
-- (1036) Idursulfase
-- (1037) Ifosfamide
-- (1038) Iloprost
-- (1039) Imatinib
-- (1040) Imiglucerase
-- (1041) Imipenem
-- (1042) Imipramine
-- (1043) Imiquimod
-- (1044) Immunoglobulins
-- (1045) Imuracetam
-- (1046) Indacaterol
-- (1047) Indapamide
-- (1048) Indinavir
-- (1049) Indomethacin; except when specified elsewhere in this schedule
-- (1050) Indoprofen
-- (1051) Indoramin
-- (1052) Infliximab
-- (1053) Influenza and coryza vaccines; for injection; for nasal use
-- (1054) Influenza vaccine; except when administered to a person 13 years of age or over by a registered pharmacist who has successfully completed a vaccinator training course approved by the Ministry of Health and who is complying with the immunisation standards of the Ministry of Health
-- (1055) Ingenol mebutate
-- (1056) Insulin degludec
-- (1057) Insulin-like growth factors; except when specified elsewhere in this schedule
-- (1058) Insulins
-- (1059) Interferons
-- (1060) Interleukins
-- (1061) Iodothiouracil
-- (1062) Ipamorelin
-- (1063) Ipecacuanha; except when specified elsewhere in this schedule
-- (1064) Ipilimumab
-- (1065) Ipratropium; except for nasal use
-- (1066) Ipriflavone
-- (1067) Iprindole
-- (1068) Iproniazid
-- (1069) Irbesartan
-- (1070) Irinotecan
-- (1071) Iron; except when specified elsewhere in this schedule
-- (1072) Isoaminile
-- (1073) Isoamyl nitrite
-- (1074) Isobutyl nitrite
-- (1075) Isocarboxazid
-- (1076) Isoconazole; except when specified elsewhere in this schedule
-- (1077) Isoetarine
-- (1078) Isoflurane
-- (1079) Isometheptene
-- (1080) Isoniazid
-- (1081) Isoprenaline
-- (1082) Isoprinosine
-- (1083) Isopropamide; except when specified elsewhere in this schedule
-- (1084) Isosorbide dinitrate
-- (1085) Isosorbide mononitrate
-- (1086) Isotretinoin
-- (1087) Isoxicam
-- (1088) Isoxsuprine
-- (1089) Isradipine
-- (1090) Itraconazole
-- (1091) Ivabradine
-- (1092) Ivacaftor
-- (1093) Ivermectin
-- (1094) Ixabepilone
-- (1095) Ixazomib
-- (1096) Ixekizumab
-- (1097) Japanese encephalitis vaccine
-- (1098) Juniperus sabina; at all strengths
-- (1099) Kanamycin
-- (1100) Ketamine
-- (1101) Ketanserin
-- (1102) Ketazolam
-- (1103) Ketoconazole; except when specified elsewhere in this schedule
-- (1104) Ketoprofen; except when specified elsewhere in this schedule
-- (1105) Ketorolac
-- (1106) Ketotifen; except for ophthalmic use in medicines containing 0.025% or less
-- (1107) Khellin
-- (1108) Labetalol
-- (1109) Lacidipine
-- (1110) Lacosamide
-- (1111) Lamivudine
-- (1112) Lamotrigine
-- (1113) Lanatosides
-- (1114) Lanreotide
-- (1115) Lansoprazole; except when specified elsewhere in this schedule
-- (1116) Lanthanum
-- (1117) Lapatinib
-- (1118) Laronidase-rch
-- (1119) Laropiprant
-- (1120) Latamoxef
-- (1121) Latanoprost
-- (1122) Laudexium
-- (1123) Lauromacrogols; for injection
-- (1124) Lead
-- (1125) Ledipasvir
-- (1126) Lefetamine
-- (1127) Leflunomide
-- (1128) Lenalidomide
-- (1129) Lenograstim
-- (1130) Lenvatinib
-- (1131) Lepirudin
-- (1132) Leptazol
-- (1133) Lercanidipine
-- (1134) Lesinurad
-- (1135) Letermovir
-- (1136) Letrozole
-- (1137) Leucovorin; for injection
-- (1138) Leuprorelin
-- (1139) Levallorphan
-- (1140) Levamisole
-- (1141) Levetiracetam
-- (1142) Levobunolol
-- (1143) Levobupivacaine
-- (1144) Levocabastine; except for nasal or ophthalmic use
-- (1145) Levocetirizine; except for oral use
-- (1146) Levodopa
-- (1147) Levomepromazine
-- (1148) Levomilnacipran
-- (1149) Levonorgestrel; except when specified elsewhere in this schedule; except in medicines for use as emergency post-coital contraception when sold by nurses recognised by their professional body as having competency in the field of sexual and reproductive health; except when sold by nurses recognised by their professional body as having competency in the field of sexual and reproductive health; except when supplied for oral contraception to women who meet the clinical and eligibility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
-- (1150) Levosimendan
-- (1151) Lidoflazine
-- (1152) Lidocaine; for injection except when used as a local anaesthetic in practice by a nurse whose scope of practice permits the performance of general nursing functions or by a podiatrist registered with the Podiatrists Board or by a dental therapist or an oral health therapist registered with the Dental Council; for ophthalmic use except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; for oral use except in throat lozenges containing 30 milligrams or less per dose form; for external use in medicines containing more than 10%; except in throat sprays in medicines containing 2% or less; except when specified elsewhere in this schedule
-- (1153) Ligularia dentata; at all strengths
-- (1154) Linagliptin
-- (1155) Lincomycin
-- (1156) Lindane; except for external use in medicines containing 2% or less
-- (1157) Linezolid
-- (1158) Liothyronine
-- (1159) Lipegfilgrastim
-- (1160) Liraglutide
-- (1161) Lisdexamfetamine
-- (1162) Lisinopril
-- (1163) Lisuride
-- (1164) Lithium; except when specified elsewhere in this schedule; except when present as an excipient in dermal medicines containing 0.25% or less
-- (1165) Lixisenatide
-- (1166) Lodoxamide; except in medicines for ophthalmic use
-- (1167) Lofexidine
-- (1168) Lomefloxacin
-- (1169) Lomustine
-- (1170) Loperamide; except when specified elsewhere in this schedule
-- (1171) Lopinavir
-- (1172) Loprazolam
-- (1173) Loracarbef
-- (1174) Loratadine; except when specified elsewhere in this schedule
-- (1175) Lorazepam
-- (1176) Lormetazepam
-- (1177) Losartan
-- (1178) Loteprednol
-- (1179) Lovastatin; except when present as an unmodified, naturally occurring substance in a food that has not been subject to a manufacturing process other than heating, freezing, drying, preserving, bottling, canning, or packaging in retort pouches
-- (1180) Loxapine
-- (1181) Lumacaftor
-- (1182) Lumefantrine
-- (1183) Lumiracoxib
-- (1184) Lurasidone
-- (1185) Luteinising hormone
-- (1186) Lymecycline
-- (1187) Macitentan
-- (1188) Mafenide
-- (1189) Mannomustine
-- (1190) Maprotiline
-- (1191) Maraviroc
-- (1192) Mazindol
-- (1193) Measles vaccine
-- (1194) Mebanazine
-- (1195) Mebeverine
-- (1196) Mebhydrolin
-- (1197) Mebolazine
-- (1198) Mebutamate
-- (1199) Mecamylamine
-- (1200) Mecasermin
-- (1201) Mecillinam
-- (1202) Meclocycline
-- (1203) Meclofenamate
-- (1204) Meclofenoxate
-- (1205) Meclozine; except when specified elsewhere in this schedule
-- (1206) Medazepam
-- (1207) Medigoxin
-- (1208) Medroxyprogesterone
-- (1209) Medrysone
-- (1210) Mefenamic acid; except when specified elsewhere in this schedule
-- (1211) Mefloquine
-- (1212) Mefruside
-- (1213) Megestrol
-- (1214) Melagatran
-- (1215) Melanocyte stimulating compounds
-- (1216) Melatonin
-- (1217) Melengestrol
-- (1218) Melia azedarach; at all strengths
-- (1219) Meloxicam
-- (1220) Melphalan
-- (1221) Memantine
-- (1222) Meningococcal vaccine; except when administered to a person 16 years of age or over by a registered pharmacist who has successfully completed a vaccinator training course approved by the Ministry of Health and who is complying with the immunisation standards of the Ministry of Health
-- (1223) Menotrophin
-- (1224) Mepacrine
-- (1225) Mepenzolate
-- (1226) Mephenesin
-- (1227) Mephentermine
-- (1228) Mepindolol
-- (1229) Mepitiostane
-- (1230) Mepivacaine
-- (1231) Mepolizumab
-- (1232) Meprobamate
-- (1233) Meptazinol
-- (1234) Mepyramine; except when specified elsewhere in this schedule
-- (1235) Mequitazine
-- (1236) Mercaptomerin
-- (1237) Mercaptopurine
-- (1238) Mercurochrome; except when specified elsewhere in this schedule
-- (1239) Mercury; except when specified elsewhere in this schedule
-- (1240) Meropenem
-- (1241) Mersalyl
-- (1242) Mesabolone
-- (1243) Mesalazine
-- (1244) Mesna
-- (1245) Mestanolone
-- (1246) Mesterolone
-- (1247) Mestranol
-- (1248) Metamfetamine
-- (1249) Metandienone
-- (1250) Metaraminol
-- (1251) Metenolone
-- (1252) Metergoline
-- (1253) Metformin
-- (1254) Methacholine
-- (1255) Methacycline
-- (1256) Methadone
-- (1257) Methallenoestril
-- (1258) Methandriol
-- (1259) Methanthelinium
-- (1260) Methazolamide
-- (1261) Methdilazine; except for oral use
-- (1262) Methicillin
-- (1263) Methimazole
-- (1264) Methisazone
-- (1265) Methixene
-- (1266) Methocarbamol
-- (1267) Methohexitone
-- (1268) Methoin
-- (1269) Methotrexate
-- (1270) Methoxamine; except when specified elsewhere in this schedule
-- (1271) Methoxsalen
-- (1272) Methoxyflurane
-- (1273) Methsuximide
-- (1274) Methyclothiazide
-- (1275) Methyl aminolevulinate
-- (1276) Methyl androstanolone
-- (1277) Methyl clostebol
-- (1278) Methyl mercury; except in medicines containing 300 micrograms or less per litre or per kilogram
-- (1279) Methyl salicylate; except for external use; except for internal use when present as an excipient in medicines containing 1.04% or less per dose form
-- (1280) Methyl trienolone
-- (1281) Methyldopa
-- (1282) Methylene blue; for injection
-- (1283) Methylergometrine
-- (1284) Methylhexanamine (1,3-dimethylamylamine (DMAA)); except when present as an unmodified, naturally occurring substance
-- (1285) Methylnaltrexone
-- (1286) Methylpentynol
-- (1287) Methylphenidate
-- (1288) Methylphenobarbital
-- (1289) Methylprednisolone
-- (1290) Methyltestosterone
-- (1291) Methylthiouracil
-- (1292) Methyprylon
-- (1293) Methysergide
-- (1294) Metoclopramide; except when specified elsewhere in this schedule
-- (1295) Metolazone
-- (1296) Metoprolol
-- (1297) Metribolone
-- (1298) Metrifonate
-- (1299) Metronidazole
-- (1300) Metyrapone
-- (1301) Mexiletine
-- (1302) Mezlocillin
-- (1303) Mianserin
-- (1304) Mibefradil
-- (1305) Mibolerone
-- (1306) Micafungin
-- (1307) Miconazole; except when specified elsewhere in this schedule
-- (1308) Midazolam
-- (1309) Midodrine
-- (1310) Mifepristone
-- (1311) Migalastat
-- (1312) Miglitol
-- (1313) Miglustat
-- (1314) Milnacipran
-- (1315) Milrinone
-- (1316) Minocycline
-- (1317) Minoxidil; except for dermal use in medicines containing 5% or less
-- (1318) Mirabegron
-- (1319) Mirtazapine
-- (1320) Misoprostol
-- (1321) Mitobronitol
-- (1322) Mitomycin
-- (1323) Mitoxantrone
-- (1324) Mitragyna speciosa
-- (1325) Mitragynine
-- (1326) Mivacurium
-- (1327) Moclobemide
-- (1328) Modafinil
-- (1329) Molgramostim
-- (1330) Molindone
-- (1331) Molracetam
-- (1332) Mometasone; except when specified elsewhere in this schedule
-- (1333) Monobenzone
-- (1334) Monoclonal antibodies; except in pregnancy test kits
-- (1335) Montelukast
-- (1336) Moperone
-- (1337) Morazone
-- (1338) Moricizine
-- (1339) Morphine; except when specified elsewhere in this schedule
-- (1340) Motrazepam
-- (1341) Motretinide
-- (1342) Moxifloxacin
-- (1343) Mumps vaccine
-- (1344) Mupirocin
-- (1345) Muraglitazar
-- (1346) Muromonab
-- (1347) Mustine
-- (1348) Mycophenolic acid
-- (1349) Nabilone
-- (1350) Nabumetone
-- (1351) Nadolol
-- (1352) Nadroparin
-- (1353) Nafarelin
-- (1354) Naftidrofuryl
-- (1355) Nalbuphine
-- (1356) Nalidixic acid
-- (1357) Nalmefene
-- (1358) Nalorphine
-- (1359) Naloxegol
-- (1360) Naloxone; except when provided as part of an approved emergency kit for the treatment of opioid overdose
-- (1361) Naltrexone
-- (1362) Nandrolone
-- (1363) Naproxen; except when specified elsewhere in this schedule
-- (1364) Naratriptan
-- (1365) Natalizumab
-- (1366) Natamycin
-- (1367) Nateglinide
-- (1368) Nebacumab
-- (1369) Nebivolol
-- (1370) Nebracetam (and its stereoisomers)
-- (1371) Nedocromil
-- (1372) Nefazodone
-- (1373) Nefiracetam
-- (1374) Nefopam
-- (1375) Nelfinavir
-- (1376) Neomycin
-- (1377) Neostigmine
-- (1378) Nepafenac
-- (1379) Nepidermin
-- (1380) Nerium oleander
-- (1381) Nesiritide
-- (1382) Netilmicin
-- (1383) Netupitant
-- (1384) Nevirapine
-- (1385) Nialamide
-- (1386) Nicardipine
-- (1387) Nicergoline
-- (1388) Nicofuranose
-- (1389) Nicoracetam
-- (1390) Nicorandil
-- (1391) Nicotine; except when specified elsewhere in the schedule; except in preparations for oromucosal or transdermal absorption; for nasal use except when sold from a smoking cessation clinic run under the auspices of a registered medical practitioner; in medicines other than for smoking cessation
-- (1392) Nicotinic acid except nicotinamide; except when specified elsewhere in this schedule
-- (1393) Nicoumalone
-- (1394) Nifedipine
-- (1395) Nifenazone
-- (1396) Nikethamide
-- (1397) Nilotinib
-- (1398) Nilutamide
-- (1399) Nimesulide
-- (1400) Nimetazepam
-- (1401) Nimodipine
-- (1402) Nimorazole
-- (1403) Nintedanib
-- (1404) Niridazole
-- (1405) Nisoldipine
-- (1406) Nitazoxanide
-- (1407) Nitisinone
-- (1408) Nitrazepam
-- (1409) Nitrendipine
-- (1410) Nitric oxide
-- (1411) Nitrofurantoin
-- (1412) Nitrofurazone
-- (1413) Nitrous oxide; when supplied for inhalation
-- (1414) Nitroxoline
-- (1415) Nivolumab
-- (1416) Nizatidine; except when specified elsewhere in this schedule
-- (1417) Nomegestrol
-- (1418) Nomifensine
-- (1419) Noopept (and its stereoisomers)
-- (1420) Noradrenaline
-- (1421) Norandrostenolone
-- (1422) Norbolethone
-- (1423) Norclostebol
-- (1424) Nordazepam
-- (1425) Norelgestromin
-- (1426) Norethandrolone
-- (1427) Norethisterone; except when supplied for oral contraception to women who meet the clinical and eligibility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
-- (1428) Norfloxacin
-- (1429) Norgestrel
-- (1430) Noribogaine
-- (1431) Normethandrone
-- (1432) Nortriptyline
-- (1433) Noxiptyline
-- (1434) Nusinersen
-- (1435) Nux vomica; except in medicines containing 1 milligram or less per litre or per kilogram of strychnine
-- (1436) Nystatin; except when specified elsewhere in this schedule
-- (1437) Obinutuzumab
-- (1438) Ocrelizumab
-- (1439) Ocriplasmin
-- (1440) Octamylamine
-- (1441) Octatropine
-- (1442) Octreotide
-- (1443) Octyl nitrite
-- (1444) Oestradiol; except in medicines containing 10 micrograms or less per litre or per kilogram
-- (1445) Oestriol
-- (1446) Oestrogens
-- (1447) Oestrone; except in medicines containing 1 milligram or less per litre or per kilogram
-- (1448) Ofatumumab
-- (1449) Ofloxacin
-- (1450) Olanzapine
-- (1451) Olaparib
-- (1452) Oleandomycin
-- (1453) Oleandrin
-- (1454) Olmesartan
-- (1455) Olodaterol
-- (1456) Olopatadine
-- (1457) Olsalazine
-- (1458) Omalizumab
-- (1459) Ombitasvir
-- (1460) Omeprazole; except when specified elsewhere in this schedule
-- (1461) Ondansetron
-- (1462) Opipramol
-- (1463) Opium; except when specified elsewhere in this schedule
-- (1464) Orciprenaline
-- (1465) Orlistat; except in medicines for weight control containing 120 milligrams or less per dose form
-- (1466) Ornidazole
-- (1467) Ornipressin
-- (1468) Orphenadrine
-- (1469) Orthopterin
-- (1470) Oseltamivir; except when specified elsewhere in this schedule
-- (1471) Osimertinib
-- (1472) Otilonium bromide
-- (1473) Ouabain
-- (1474) Ovandrotone
-- (1475) Oxabolone
-- (1476) Oxacillin
-- (1477) Oxaliplatin
-- (1478) Oxandrolone
-- (1479) Oxaprozin
-- (1480) Oxazepam
-- (1481) Oxazolam
-- (1482) Oxcarbazepine
-- (1483) Oxedrine; except in medicines containing 30 milligrams or less per recommended daily dose
-- (1484) Oxetacaine; except for internal use
-- (1485) Oxiconazole; except when specified elsewhere in this schedule
-- (1486) Oxiracetam (and its stereoisomers)
-- (1487) Oxitropium
-- (1488) Oxolamine
-- (1489) Oxolinic acid
-- (1490) Oxpentifylline
-- (1491) Oxprenolol
-- (1492) Oxybuprocaine; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (1493) Oxybutynin
-- (1494) Oxycodone
-- (1495) Oxymesterone
-- (1496) Oxymetholone
-- (1497) Oxyphenbutazone
-- (1498) Oxyphencyclimine
-- (1499) Oxyphenisatin; at all strengths
-- (1500) Oxyphenonium
-- (1501) Oxytetracycline
-- (1502) Oxytocin; except in medicines containing 1 microgram or less per litre or per kilogram
-- (1503) Paclitaxel
-- (1504) Palbociclib
-- (1505) Palifermin
-- (1506) Paliperidone
-- (1507) Palivizumab
-- (1508) Palonosetron
-- (1509) Pamaquin
-- (1510) Pamidronic acid
-- (1511) Pancreatic enzymes; except in medicines containing 20 000 BP units or less of lipase activity
-- (1512) Pancuronium
-- (1513) Panitumumab
-- (1514) Panobinostat
-- (1515) Pantoprazole; except when specified elsewhere in this schedule
-- (1516) Papaveretum
-- (1517) Papaverine; for injection
-- (1518) Paracetamol; except when specified elsewhere in this schedule
-- (1519) Paraldehyde
-- (1520) Paramethadione
-- (1521) Paramethasone
-- (1522) Parecoxib
-- (1523) Paricalcitol
-- (1524) Paritabprevir
-- (1525) Paromomycin
-- (1526) Paroxetine
-- (1527) Pasireotide
-- (1528) Patent blue V; for injection when used in diagnostic procedures
-- (1529) Patiromer sorbitex calcium
-- (1530) Pazopanib
-- (1531) Pecazine
-- (1532) Pefloxacin
-- (1533) Pegaptanib
-- (1534) Pegaspargase
-- (1535) Pegfilgrastim
-- (1536) Peginterferon
-- (1537) Peginterferon beta-1a
-- (1538) Pegvisomant
-- (1539) Pembrolizumab
-- (1540) Pemetrexed
-- (1541) Pemoline
-- (1542) Pempidine
-- (1543) Penbutolol
-- (1544) Penciclovir; except when specified elsewhere in this schedule
-- (1545) Penicillamine
-- (1546) Pentaerythrityl tetranitrate
-- (1547) Pentagastrin
-- (1548) Pentamethonium
-- (1549) Pentamidine
-- (1550) Pentazocine
-- (1551) Penthienate
-- (1552) Pentolinium
-- (1553) Pentosan polysulfate sodium
-- (1554) Pentostatin
-- (1555) Pentoxifylline
-- (1556) Peramivir
-- (1557) Perampanel
-- (1558) Pergolide
-- (1559) Perhexiline
-- (1560) Pericyazine
-- (1561) Perindopril
-- (1562) Permethrin; except in medicines containing 5% or less
-- (1563) Perphenazine
-- (1564) Pertussis antigen
-- (1565) Pertussis (whooping cough) vaccine
-- (1566) Pertuzumab
-- (1567) Pethidine
-- (1568) Phenacemide
-- (1569) Phenacetin; except when present as an excipient
-- (1570) Phenaglycodol
-- (1571) Phenazone; except for external use
-- (1572) Phenazopyridine
-- (1573) Phenelzine
-- (1574) Pheneticillin
-- (1575) Phenformin
-- (1576) Phenglutarimide
-- (1577) Phenibut
-- (1578) Phenindione
-- (1579) Pheniramine; except when specified elsewhere in this schedule
-- (1580) Phenisatin
-- (1581) Phenobarbital
-- (1582) Phenol; for injection
-- (1583) Phenolphthalein
-- (1584) Phenoperidine
-- (1585) Phenoxybenzamine
-- (1586) Phenoxymethylpenicillin
-- (1587) Phensuximide
-- (1588) Phentermine
-- (1589) Phenthimentonium
-- (1590) Phentolamine
-- (1591) Phenylbutazone
-- (1592) Phenylephrine; except when specified elsewhere in this schedule
-- (1593) Phenylpropanolamine
-- (1594) Phenyltoloxamine
-- (1595) Phenytoin
-- (1596) Phleum pratense extract
-- (1597) Pholcodine; except when specified elsewhere in this schedule
-- (1598) Phosphodiesterase type 5 inhibitors; except when present as an unmodified, naturally occurring substance; except when specified elsewhere in this schedule
-- (1599) Phthalylsulfathiazole
-- (1600) Physostigmine
-- (1601) Pibrentasvir
-- (1602) Picibanil
-- (1603) Picric acid
-- (1604) Picrotoxin
-- (1605) Pilocarpine; except in medicines containing 0.025% or less
-- (1606) Pimecrolimus
-- (1607) Pimozide
-- (1608) Pinacidil
-- (1609) Pinazepam
-- (1610) Pindolol
-- (1611) Pioglitazone
-- (1612) Pipecuronium
-- (1613) Pipemidic acid
-- (1614) Pipenzolate
-- (1615) Piperacetam
-- (1616) Piperacillin
-- (1617) Piperidine
-- (1618) Piperidolate
-- (1619) Pipobroman
-- (1620) Pipothiazine
-- (1621) Pipradrol
-- (1622) Piracetam
-- (1623) Pirbuterol
-- (1624) Pirenoxine
-- (1625) Pirenzepine
-- (1626) Piretanide
-- (1627) Pirfenidone
-- (1628) Piroxicam; except for external use
-- (1629) Pirprofen
-- (1630) Pitavastatin
-- (1631) Pituitary hormones
-- (1632) Pivampicillin
-- (1633) Pizotifen
-- (1634) Plerixafor
-- (1635) Plicamycin
-- (1636) Pneumococcal vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
-- (1637) Podophyllotoxin; for internal use; for external use for the treatment of anogenital warts; for other external use in medicines containing more than 1%; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (1638) Podophyllum emodi; for internal use; for external use for the treatment of anogenital warts; for other external use in medicines containing more than 20% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (1639) Podophyllum peltatum; for internal use; for external use for the treatment of anogenital warts; for other external use in medicines containing more than 20% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (1640) Polidexide
-- (1641) Poliomyelitis vaccine
-- (1642) Polyacrylamide; in injections or implants for tissue augmentation or cosmetic use
-- (1643) Polyestradiol
-- (1644) Polylactic acid; in injections or implants for tissue augmentation or cosmetic use
-- (1645) Polymyxin
-- (1646) Polysulfated glycosaminoglycans; for injection except in intraocular viscoelastic products
-- (1647) Polythiazide
-- (1648) Pomalidomide
-- (1649) Ponatinib
-- (1650) Poractant alfa
-- (1651) Posaconazole
-- (1652) Potassium bromide
-- (1653) Potassium perchlorate
-- (1654) Practolol
-- (1655) Pradofloxacin
-- (1656) Pralatrexate
-- (1657) Pralidoxime
-- (1658) Pralmorelin
-- (1659) Pramipexole
-- (1660) Pramiracetam
-- (1661) Pramocaine
-- (1662) Prampine
-- (1663) Prasterone
-- (1664) Prasugrel
-- (1665) Pravastatin
-- (1666) Prazepam
-- (1667) Praziquantel
-- (1668) Prazosin
-- (1669) Prednisolone
-- (1670) Prednisone
-- (1671) Pregabalin
-- (1672) Pregnenolone
-- (1673) Prenalterol
-- (1674) Prenylamine
-- (1675) Prilocaine; for injection except when used as a local anaesthetic in practice by a dental therapist or an oral therapist registered with the Dental Council; except when specified elsewhere in this schedule
-- (1676) Primaquine
-- (1677) Primidone
-- (1678) Probenecid
-- (1679) Probucol
-- (1680) Procainamide
-- (1681) Procaine
-- (1682) Procaine penicillin
-- (1683) Procarbazine
-- (1684) Prochlorperazine; except when specified elsewhere in this schedule; except when sold for the treatment of nausea associated with emergency contraception by pharmacists or nurses accredited to sell levonorgestrel for emergency contraception
-- (1685) Procyclidine; except for dermal use in medicines containing 5% or less
-- (1686) Progesterone; except in medicines containing 1 milligram or less per litre or per kilogram
-- (1687) Progestogens
-- (1688) Proglumide
-- (1689) Proguanil
-- (1690) Prolintane
-- (1691) Promazine
-- (1692) Promethazine; except when specified elsewhere in this schedule
-- (1693) Promoxolane
-- (1694) Propafenone
-- (1695) Propamidine; except for ophthalmic use
-- (1696) Propanidid
-- (1697) Propantheline
-- (1698) Propetandrol
-- (1699) Propionibacterium acnes
-- (1700) Propofol
-- (1701) Propranolol; except in medicines containing 1 milligram or less per litre or per kilogram
-- (1702) Propylthiouracil
-- (1703) Propyphenazone
-- (1704) Proquazone
-- (1705) Proscillaridin
-- (1706) Prostaglandins
-- (1707) Protamine
-- (1708) Prothionamide
-- (1709) Prothipendyl
-- (1710) Protirelin
-- (1711) Protoveratrines
-- (1712) Protriptyline
-- (1713) Proxymetacaine; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (1714) Prucalopride
-- (1715) Pseudoephedrine
-- (1716) Pulmonaria spp; at all strengths
-- (1717) Pyrazinamide
-- (1718) Pyridinolcarbamate
-- (1719) Pyridostigmine
-- (1720) Pyridoxal; except in medicines containing 200 milligrams or less per recommended daily dose
-- (1721) Pyridoxamine; except in medicines containing 200 milligrams or less per recommended daily dose
-- (1722) Pyridoxine; except in medicines containing 200 milligrams or less per recommended daily dose
-- (1723) Pyrimethamine
-- (1724) Pyrvinium
-- (1725) Quazepam
-- (1726) Quetiapine
-- (1727) Quinagolide
-- (1728) Quinapril
-- (1729) Quinbolone
-- (1730) Quinethazone
-- (1731) Quinidine
-- (1732) Quinine; except in medicines containing 50 milligrams or less per recommended daily dose
-- (1733) Quinisocaine
-- (1734) Quinupristin
-- (1735) Rabeprazole
-- (1736) Rabies vaccine
-- (1737) Raloxifene
-- (1738) Raltegravir
-- (1739) Raltitrexed
-- (1740) Ramipril
-- (1741) Ramucirumab
-- (1742) Ranibizumab
-- (1743) Ranitidine; except when specified elsewhere in this schedule
-- (1744) Ranolazine
-- (1745) Rapacuronium
-- (1746) Rasagiline
-- (1747) Rasburicase
-- (1748) Rauwolfia serpentina
-- (1749) Rauwolfia vomitoria
-- (1750) Razoxane
-- (1751) Reboxetine
-- (1752) Recombinant human epidermal growth factor
-- (1753) Recombinant varicella zoster virus glycoprotein E antigen
-- (1754) Regorafenib
-- (1755) Remestemcel-L
-- (1756) Remifentanil
-- (1757) Remoxipride
-- (1758) Repaglinide
-- (1759) Reserpine
-- (1760) Reslizumab
-- (1761) Retapamulin
-- (1762) Reteplase
-- (1763) Retigabine
-- (1764) Ribavirin
-- (1765) Ribociclib
-- (1766) Ridaforolimus
-- (1767) Rifabutin
-- (1768) Rifampicin
-- (1769) Rifamycin
-- (1770) Rifapentine
-- (1771) Rifaximin
-- (1772) Rilmazafone
-- (1773) Rilpivirine
-- (1774) Riluzole
-- (1775) Rimexolone
-- (1776) Rimiterol
-- (1777) Rimonabant
-- (1778) Riociguat
-- (1779) Risedronic acid
-- (1780) Risperidone
-- (1781) Ritodrine
-- (1782) Ritonavir
-- (1783) Rituximab
-- (1784) Rivaroxaban
-- (1785) Rivastigmine
-- (1786) Rizatriptan; except when specified elsewhere in this schedule
-- (1787) Rocuronium
-- (1788) Rofecoxib
-- (1789) Roflumilast
-- (1790) Rolipram (and its stereoisomers)
-- (1791) Rolitetracycline
-- (1792) Rolziracetam
-- (1793) Romidepsin
-- (1794) Romiplostim
-- (1795) Ropinirole
-- (1796) Ropivacaine
-- (1797) Rosiglitazone
-- (1798) Rosoxacin
-- (1799) Rosuvastatin
-- (1800) Rotavirus vaccine
-- (1801) Rotigotine
-- (1802) Roxibolone
-- (1803) Roxithromycin
-- (1804) Rubella vaccine
-- (1805) Ruboxistaurin
-- (1806) Rufinamide
-- (1807) Rupatadine
-- (1808) Ruxolitnib
-- (1809) Sabadilla; except in preparations containing 10 milligrams or less of total alkaloids of schoenocaulon officinale per litre or per kilogram
-- (1810) Sacubitril
-- (1811) Safrole; for internal use except in medicines containing 0.1% or less
-- (1812) Salbutamol
-- (1813) Salcatonin
-- (1814) Salmeterol
-- (1815) Sapropterin
-- (1816) Saquinavir
-- (1817) Sargramostim
-- (1818) Sarilumab
-- (1819) Saxagliptin
-- (1820) Schoenocaulon officinale; except in preparations containing 10 milligrams or less of total alkaloids of schoenocaulon officinale per litre or per kilogram
-- (1821) Scopolia carniolica
-- (1822) Sebelipase alfa
-- (1823) Secbutabarbital
-- (1824) Secobarbital
-- (1825) Secukinumab
-- (1826) Selective androgen receptor modulators
-- (1827) Seletracetam (and its stereoisomers)
-- (1828) Selegiline
-- (1829) Selenium; except when specified elsewhere in this schedule; except for oral use in medicines containing 150 micrograms or less per recommended daily dose
-- (1830) Selexipag
-- (1831) Serelaxin
-- (1832) Sermorelin
-- (1833) Sertindole
-- (1834) Sertraline
-- (1835) Serum, dried human
-- (1836) Sevelamer
-- (1837) Sevoflurane
-- (1838) Sex hormones and all substances having sex hormone activity
-- (1839) Sialoepoetin
-- (1840) Sibutramine
-- (1841) Silandrone
-- (1842) Sildenafil and its structural analogues; except sildenafil in medicines for oral use containing 100 milligrams or less per dose unit when sold in the manufacturer’s original pack containing not more than 12 solid dosage units for the treatment of erectile dysfunction in males aged 35–70 years by a registered pharmacist who has successfully completed a training programme endorsed by the Pharmaceutical Society of New Zealand Incorporated
-- (1843) Silicones; for injection
-- (1844) Silodosin
-- (1845) Siltuximab
-- (1846) Silver sulfadiazine; except for external use in packs containing 50 grams or less
-- (1847) Simeprevir
-- (1848) Simvastatin
-- (1849) Sirolimus
-- (1850) Sisomicin
-- (1851) Sitagliptin
-- (1852) Sitaxentan
-- (1853) Sodium bromide
-- (1854) Sodium cellulose phosphate; for internal use
-- (1855) Sodium cromoglycate; except for nasal and ophthalmic use
-- (1856) Sodium morrhuate; for injection
-- (1857) Sodium nitroprusside
-- (1858) Sodium phenylbutyrate
-- (1859) Sodium phosphate; in oral laxative preparations
-- (1860) Sodium polystyrene sulphonate
-- (1861) Sodium tetradecyl sulphate; for injection
-- (1862) Sodium zirconium cyclosilicate
-- (1863) Sofosbuvir
-- (1864) Solasadine
-- (1865) Solifenacin
-- (1866) Somatostatin
-- (1867) Somatropin
-- (1868) Sonidegib
-- (1869) Sontoquine
-- (1870) Sorafenib
-- (1871) Sotalol
-- (1872) Sparfloxacin
-- (1873) Sparteine
-- (1874) Spectinomycin
-- (1875) Spiramycin
-- (1876) Spirapril
-- (1877) Spironolactone
-- (1878) Stanolone
-- (1879) Stanozolol
-- (1880) Staphylococcus aureus vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
-- (1881) Stavudine
-- (1882) Stenbolone
-- (1883) Steroid hormones
-- (1884) Stilboestrol
-- (1885) Stiripentol
-- (1886) Stramonium; except for oral use when specified elsewhere in this schedule; except datura stramonium or datura tatula for smoking or burning
-- (1887) Streptococcus beta-haemolyticus vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
-- (1888) Streptodornase
-- (1889) Streptokinase
-- (1890) Streptomycin
-- (1891) Streptozocin
-- (1892) Strontium ranelate
-- (1893) Strophanthins
-- (1894) Strophanthus spp
-- (1895) Strychnos spp; except in medicines containing 1 milligram or less per litre or per kilogram of strychnine
-- (1896) Styramate
-- (1897) Succimer
-- (1898) Sufentanil
-- (1899) Sugammadex
-- (1900) Sulbactam
-- (1901) Sulconazole; except for dermal use
-- (1902) Sulfacetamide; except for ophthalmic use in medicines containing 10% or less
-- (1903) Sulfadiazine; except silver sulfadiazine for external use in pack sizes of 50 grams or less
-- (1904) Sulfadimethoxine
-- (1905) Sulfadimidine
-- (1906) Sulfadoxine
-- (1907) Sulfafurazole
-- (1908) Sulfaguanidine
-- (1909) Sulfamerazine
-- (1910) Sulfamethizole
-- (1911) Sulfamethoxazole
-- (1912) Sulfamethoxydiazine
-- (1913) Sulfamethoxypyridazine
-- (1914) Sulfametrole
-- (1915) Sulfamonomethoxine
-- (1916) Sulfamoxole
-- (1917) Sulfaphenazole
-- (1918) Sulfapyridine
-- (1919) Sulfasalazine
-- (1920) Sulfathiazole
-- (1921) Sulfatroxazole
-- (1922) Sulfinpyrazone
-- (1923) Sulfomyxin
-- (1924) Sulfonmethane
-- (1925) Sulindac
-- (1926) Sultamicillin
-- (1927) Sulthiame
-- (1928) Sumatriptan; except when specified elsewhere in this schedule
-- (1929) Sunifiram
-- (1930) Sunitinib
-- (1931) Suprofen
-- (1932) Suvorexant
-- (1933) Sutilains
-- (1934) Suxamethonium
-- (1935) Suxethonium
-- (1936) T cell receptor antibody
-- (1937) Tacrine
-- (1938) Tacrolimus
-- (1939) Tadalafil and its structural analogues
-- (1940) Tafenoquine succinate
-- (1941) Tafluprost
-- (1942) Taliglucerase alfa
-- (1943) Talimogene laherparepvec
-- (1944) Tamoxifen
-- (1945) Tamsulosin
-- (1946) Tanacetum vulgare; except in medicines containing 0.8% or less of oil of tansy
-- (1947) Tapentadol
-- (1948) Tasonermin
-- (1949) Tazarotene
-- (1950) Tazobactam
-- (1951) Teduglutide
-- (1952) Tegafur
-- (1953) Tegaserod
-- (1954) Teicoplanin
-- (1955) Telaprevir
-- (1956) Telbivudine
-- (1957) Telithromycin
-- (1958) Telmisartan
-- (1959) Telotristat ethyl
-- (1960) Temazepam
-- (1961) Temozolomide
-- (1962) Temsirolimus
-- (1963) Tenecteplase
-- (1964) Teniposide
-- (1965) Tenofovir
-- (1966) Tenoxicam
-- (1967) Terazosin
-- (1968) Terbinafine; except when specified elsewhere in this schedule
-- (1969) Terbutaline
-- (1970) Terfenadine
-- (1971) Teriflunomide
-- (1972) Teriparatide
-- (1973) Terlipressin
-- (1974) Terodiline
-- (1975) Teropterin
-- (1976) Tesamorelin
-- (1977) Testolactone
-- (1978) Testosterone; except in medicines containing 1 milligram or less per litre or per kilogram
-- (1979) Tetanus antitoxin
-- (1980) Tetanus toxoid
-- (1981) Tetanus vaccine
-- (1982) Tetrabenazine
-- (1983) Tetracosactrin
-- (1984) Tetracycline
-- (1985) Tetraethylammonium
-- (1986) Tetrahydrocannabinol
-- (1987) Tetrazepam
-- (1988) Tetroxoprim
-- (1989) Thalidomide
-- (1990) Thenyldiamine
-- (1991) Theophylline; except when specified elsewhere in this schedule
-- (1992) Thevetia peruviana
-- (1993) Thevetin
-- (1994) Thiambutosine
-- (1995) Thiazosulfone
-- (1996) Thiethylperazine
-- (1997) Thioacetazone
-- (1998) Thiocarlide
-- (1999) Thioguanine
-- (2000) Thiomesterone
-- (2001) Thiopentone
-- (2002) Thiopropazate
-- (2003) Thioproperazine
-- (2004) Thioridazine
-- (2005) Thiotepa
-- (2006) Thiothixene
-- (2007) Thiouracil
-- (2008) Thiourea; except in medicines containing 0.1% or less
-- (2009) Thymosin beta-4
-- (2010) Thymoxamine
-- (2011) Thyroid
-- (2012) Thyrotrophin
-- (2013) Thyrotrophin-releasing factor
-- (2014) Thyroxine; except in medicines containing 10 micrograms or less per litre or per kilogram
-- (2015) Tiagabine
-- (2016) Tianeptine
-- (2017) Tiaprofenic acid
-- (2018) Tiaramide
-- (2019) Tibolone
-- (2020) Ticagrelor
-- (2021) Ticarcillin
-- (2022) Ticlopidine
-- (2023) Tiemonium
-- (2024) Tienilic acid
-- (2025) Tigecycline
-- (2026) Tigloidine
-- (2027) Tiletamine
-- (2028) Tilidine
-- (2029) Tiludronic acid
-- (2030) Timbetasin
-- (2031) Timolol
-- (2032) Tinidazole
-- (2033) Tinzaparin
-- (2034) Tioconazole; except when specified elsewhere in this schedule
-- (2035) Tiotropium
-- (2036) Tipepidine
-- (2037) Tipiracil
-- (2038) Tiprinavir
-- (2039) Tirilazad
-- (2040) Tirofiban
-- (2041) Tizanidine
-- (2042) Tobramycin
-- (2043) Tocainide
-- (2044) Tocilizumab
-- (2045) Tofacitinib
-- (2046) Tolazamide
-- (2047) Tolazoline
-- (2048) Tolbutamide
-- (2049) Tolcapone
-- (2050) Tolfenamic acid
-- (2051) Tolmetin
-- (2052) Tolonium
-- (2053) Tolpropamine
-- (2054) Tolrestat
-- (2055) Tolterodine
-- (2056) Tolvaptan
-- (2057) Topiramate
-- (2058) Topotecan
-- (2059) Torasemide
-- (2060) Toremifene
-- (2061) Toxoids; for injection
-- (2062) Tramadol
-- (2063) Trametinib dimethyl sulfoxide
-- (2064) Trandolapril
-- (2065) Tranexamic acid
-- (2066) Tranylcypromine
-- (2067) Trastuzumab
-- (2068) Trastuzumab emtansine
-- (2069) Travoprost
-- (2070) Trazodone
-- (2071) Trenbolone
-- (2072) Treosulphan
-- (2073) Treprostinil
-- (2074) Trestolone
-- (2075) Tretamine
-- (2076) Tretinoin
-- (2077) Triacetyloleandomycin
-- (2078) Triamcinolone; except when specified elsewhere in this schedule
-- (2079) Triamterene
-- (2080) Triaziquone
-- (2081) Triazolam
-- (2082) Trichlormethiazide
-- (2083) Trichloroacetic acid; except for external use in medicines containing 12.5% or less for the treatment of warts other than anogenital warts
-- (2084) Trichloroethylene
-- (2085) Trichodesma africana; at all strengths
-- (2086) Triclofos
-- (2087) Tricyclamol
-- (2088) Tridihexethyl
-- (2089) Trientine
-- (2090) Trifluoperazine
-- (2091) Trifluperidol
-- (2092) Triflupromazine
-- (2093) Trifluridine
-- (2094) Trimeprazine; except when specified elsewhere in this schedule
-- (2095) Trimetaphan
-- (2096) Trimethoprim; except in medicines for oral use containing 300 milligrams or less per dose unit when sold in a pack of 3 solid dosage units to a woman aged 16–65 years for the treatment of an uncomplicated urinary tract infection by a registered pharmacist who has successfully completed the New Zealand College of Pharmacists’ training in the treatment of urinary tract infections
-- (2097) Trimipramine
-- (2098) Trimustine
-- (2099) Trinitrophenol
-- (2100) Trioxysalen
-- (2101) Triparanol; at all strengths
-- (2102) Triple antigen vaccine
-- (2103) Triprolidine; except when specified elsewhere in this schedule
-- (2104) Triptorelin
-- (2105) Troglitazone
-- (2106) Trometamol; for injection in medicines containing more than 3%
-- (2107) Tropicamide; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (2108) Tropisetron
-- (2109) Trovafloxacin
-- (2110) Troxidone
-- (2111) Tryptophan; except in medicines containing 100 milligrams or less per recommended daily dose; except in parenteral nutrition replacement preparations
-- (2112) Tuberculin
-- (2113) Tuberculosis vaccine
-- (2114) Tubocurarine
-- (2115) Tulobuterol
-- (2116) Typhoid vaccine
-- (2117) Ulipristal
-- (2118) Umeclidinium bromide
-- (2119) Unoprostone
-- (2120) Uracil
-- (2121) Urapidil
-- (2122) Urethane
-- (2123) Urofollitropin
-- (2124) Urokinase
-- (2125) Ursodeoxycholic acid
-- (2126) Ustekinumab
-- (2127) Vaccines; except when specified elsewhere in this schedule
-- (2128) Vaccinia virus vaccine
-- (2129) Valaciclovir
-- (2130) Valdecoxib
-- (2131) Valganciclovir
-- (2132) Valnoctamide
-- (2133) Valproic acid
-- (2134) Valsartan
-- (2135) Vancomycin
-- (2136) Vandetanib
-- (2137) Vardenafil and its structural analogues
-- (2138) Varenicline
-- (2139) Varicella vaccine; except when administered for the prevention of herpes zoster (shingles) to a person 50 years of age or over by a registered pharmacist who has successfully completed a vaccinator training course approved by the Ministry of Health and who is complying with the immunisation standards of the Ministry of Health
-- (2140) Vasopressin
-- (2141) Vecuronium
-- (2142) Vedolizumab
-- (2143) Velaglucerase alfa
-- (2144) Velpatasvir
-- (2145) Vemurafenib
-- (2146) Venetoclax
-- (2147) Venlafaxine
-- (2148) Verapamil
-- (2149) Veratrum spp
-- (2150) Vernakalant
-- (2151) Verteporfin
-- (2152) Veruprevir
-- (2153) Vidarabine
-- (2154) Vigabatrin
-- (2155) Vilanterol
-- (2156) Vildagliptin
-- (2157) Viloxazine
-- (2158) Vinblastine
-- (2159) Vincamine
-- (2160) Vincristine
-- (2161) Vindesine
-- (2162) Vinflunine
-- (2163) Vinorelbine
-- (2164) Vinyl ether
-- (2165) Virginiamycin
-- (2166) Vismodegib
-- (2167) Visnadine
-- (2168) Vitamin A; except for internal use in medicines containing 3 milligrams or less of retinol equivalents per recommended daily dose; except in parenteral nutrition replacement preparations; except for external use in medicines containing 1% or less
-- (2169) Vitamin D; except for external use; except for internal use in medicines containing 25 micrograms or less per recommended daily dose; except in parenteral nutrition replacement preparations
-- (2170) Vorapaxar
-- (2171) Voriconazole
-- (2172) Vorinostat
-- (2173) Vortioxetine
-- (2174) Warfarin
-- (2175) Xamoterol
-- (2176) Xanthinol nicotinate
-- (2177) Ximelagatran
-- (2178) Xipamide
-- (2179) Yellow fever vaccine
-- (2180) Yohimbine
-- (2181) Zafirlukast
-- (2182) Zalcitabine
-- (2183) Zaleplon
-- (2184) Zanamivir
-- (2185) Zidovudine
-- (2186) Zimeldine
-- (2187) Zinc; except for internal use in medicines containing 25 milligrams or less per recommended daily dose; except for internal use in medicines containing 50 milligrams or less and more than 25 milligrams per recommended daily dose in packs that have received the consent of the Minister or the Director-General to their distribution as general sale medicines, when sold in the manufacturer’s original pack and when labelled with a statement that the product may be dangerous if taken in large amounts or for long periods; except for external use when in medicines containing 5% or less; except in parenteral nutrition replacement preparations
-- (2188) Ziprasidone
-- (2189) Zoledronic acid
-- (2190) Zolmitriptan; except when specified elsewhere in this schedule
-- (2191) Zolpidem
-- (2192) Zonisamide
-- (2193) Zopiclone
-- (2194) Zoster immunoglobulin, human
-- (2195) Zoxazolamine
-- (2196) Zuclopenthixol
+- (10) Abemaciclib
+- (11) Abiraterone
+- (12) Abrus precatorius; at all strengths
+- (13) Acamprosate
+- (14) Acarbose
+- (15) Acebutolol
+- (16) Acepromazine
+- (17) Acetanilides
+- (18) Acetarsol
+- (19) Acetazolamide
+- (20) Acetohexamide
+- (21) Acetylcarbromal
+- (22) Acetylcholine; except in medicines containing 1 milligram or less per litre or per kilogram
+- (23) Acetylcysteine; for injection or inhalation
+- (24) Acetyldigitoxin
+- (25) Acetylmethyldimethyloximidophenylhydrazine
+- (26) Acetylstrophanthidin
+- (27) Aciclovir; except when specified elsewhere in this schedule
+- (28) Acipimox
+- (29) Acitretin
+- (30) Aclidinium bromide
+- (31) Acokanthera ouabaio
+- (32) Acokanthera schimperi
+- (33) Aconitum spp; except when specified elsewhere in this schedule
+- (34) Acrivastine
+- (35) Adalimumab
+- (36) Adapalene; except in medicines containing 1 milligram or less per millilitre or gram and when supplied by a pharmacist in a pack containing not more than 30 grams for the treatment of comedo, popular, and pustular acne (acne vulgaris) of the face, chest, or back
+- (37) Adefovir
+- (38) Adenosine; for injection
+- (39) Adinazolam
+- (40) Adiphenine
+- (41) Adonis vernalis
+- (42) Adrafinil
+- (43) Adrenal extract; except for dermal use in medicines containing 0.02% or less of ketosteroids
+- (44) Adrenaline; in medicines containing more than 1%
+- (45) Adrenocortical hormones; except adrenal extract for dermal use containing 0.02% or less of ketosteroids
+- (46) Afamelanotide
+- (47) Afatinib
+- (48) Aflibercept
+- (49) Agalsidase
+- (50) Agomelatine
+- (51) Alatrofloxacin
+- (52) Albendazole
+- (53) Albumin; except human albumin
+- (54) Alclofenac
+- (55) Alclometasone; except when specified elsewhere in this schedule
+- (56) Alcohol; for injection in medicines containing more than 20%
+- (57) Alcuronium
+- (58) Aldesleukin
+- (59) Aldosterone; except in medicines containing 10 micrograms or less per litre or per kilogram
+- (60) Alectinib
+- (61) Alefacept
+- (62) Alemtuzumab
+- (63) Alendronic acid
+- (64) Alfacalcidol
+- (65) Alfentanil
+- (66) Alfuzosin
+- (67) Alglucerase
+- (68) Alglucosidase
+- (69) Alirocumab
+- (70) Aliskiren
+- (71) Alitretinoin
+- (72) Alkyl nitrites
+- (73) Alkyl sulfonals
+- (74) Allergens
+- (75) Allopurinol
+- (76) Allylisopropylacetylurea; at all strengths
+- (77) Allyloestrenol
+- (78) Alogliptin
+- (79) Aloracetam
+- (80) Alosetron
+- (81) Alpelisib
+- (82) Alpha<sub>1</sub>-proteinase inhibitor
+- (83) Alphadolone
+- (84) Alphaxalone
+- (85) Alprazolam
+- (86) Alprenolol
+- (87) Alprostadil
+- (88) Alseroxylon
+- (89) Alteplase
+- (90) Altretamine
+- (91) Amantadine
+- (92) Ambenonium
+- (93) Ambrisentan
+- (94) Ambucetamide
+- (95) Ambutonium
+- (96) Amcinonide
+- (97) Amethocaine; except when specified elsewhere in this schedule; for ophthalmic use except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (98) Amfebutamone
+- (99) Amfepramone
+- (100) Amidopyrine
+- (101) Amifampridine
+- (102) Amifostine
+- (103) Amikacin
+- (104) Amiloride
+- (105) Aminocaproic acid
+- (106) Aminoglutethimide
+- (107) Aminometradine
+- (108) Aminophenazone; at all strengths
+- (109) Aminophylline; except when specified elsewhere in this schedule
+- (110) Aminopterin
+- (111) Aminorex
+- (112) Aminosalicylic acid
+- (113) Amiodarone
+- (114) Amiphenazole
+- (115) Amisometradine
+- (116) Amisulpride
+- (117) Amitriptyline
+- (118) Amlodipine
+- (119) Ammi visnaga
+- (120) Ammonium bromide
+- (121) Amobarbital
+- (122) Amodiaquine
+- (123) Amorolfine; except when specified elsewhere in this schedule; except in preparations for the treatment of tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
+- (124) Amoxapine
+- (125) Amoxycillin
+- (126) Amphomycin
+- (127) Amphotericin
+- (128) Ampicillin
+- (129) Amprenavir
+- (130) Amrinone
+- (131) Amsacrine
+- (132) Amygdalin; at all strengths
+- (133) Amyl nitrite; except when sold to a person who is appropriately authorised under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
+- (134) Amylocaine
+- (135) Anabolic steroids
+- (136) Anagrelide
+- (137) Anakinra
+- (138) Anastrozole
+- (139) Ancestim
+- (140) Anchusa officinalis; at all strengths
+- (141) Ancrod and its immunoglobulin antidote
+- (142) Androgenic and anabolic steroidal agents
+- (143) Androgens
+- (144) Androisoxazole
+- (145) Androstanolone
+- (146) Androstenediol
+- (147) Androstenedione
+- (148) Anecortave
+- (149) Angiotensinamide
+- (150) Anidulafungin
+- (151) Aniracetam
+- (152) Anistreplase
+- (153) Antazoline; except for ophthalmic use
+- (154) Antibiotic substances; except when specified elsewhere in this schedule
+- (155) Antigens
+- (156) Antihistamines; except when specified elsewhere in this schedule
+- (157) Antimony; except in medicines containing 1 milligram or less per litre or per kilogram
+- (158) Antisera; for injection
+- (159) AOD-9604
+- (160) Apalutamide
+- (161) Apixaban
+- (162) Apocynum spp
+- (163) Apomorphine; except in medicines containing 1 milligram or less per litre or per kilogram
+- (164) Apraclonidine
+- (165) Apremilast
+- (166) Aprepitant
+- (167) Apronal
+- (168) Aprotinin
+- (169) Arecoline
+- (170) Aripiprazole
+- (171) Aristolochia spp; at all strengths
+- (172) Aristolochic acid; at all strengths
+- (173) Armodafinil
+- (174) Arsenic; except in medicines containing 1 milligram or less per litre or per kilogram
+- (175) Artemether
+- (176) Artemisia annua extract
+- (177) Artesunate
+- (178) Articaine; except when used as a local anaesthetic in practice by a dental therapist or oral health therapist registered with the Dental Council
+- (179) Asenapine
+- (180) Asfotase alfa
+- (181) Asparaginase
+- (182) Aspirin; except when specified elsewhere in this schedule; for injection; when combined with caffeine, paracetamol, or salicylamide
+- (183) Astemizole
+- (184) Asunaprevir
+- (185) Atamestane
+- (186) Atazanavir
+- (187) Atenolol
+- (188) Atezolizumab
+- (189) Atomoxetine
+- (190) Atorvastatin
+- (191) Atosiban
+- (192) Atovaquone
+- (193) Atracurium
+- (194) Atropa belladonna; except when specified elsewhere in this schedule; except in medicines containing 300 micrograms or less of total solanaceous alkaloids per litre or per kilogram
+- (195) Atropine; except when specified elsewhere in this schedule; except when used as an antidote in a device designed for self-injection; except in medicines containing 300 micrograms or less per litre or per kilogram
+- (196) Atropine methonitrate
+- (197) Auranofin
+- (198) Aurothiomalate sodium
+- (199) Avanafil
+- (200) Avelumab
+- (201) Avibactam
+- (202) Aviptadil
+- (203) Axitinib
+- (204) Azacitidine
+- (205) Azacyclonol
+- (206) Azapropazone
+- (207) Azaribine
+- (208) Azatadine; except when specified elsewhere in this schedule
+- (209) Azathioprine
+- (210) Azelaic acid; except when specified elsewhere in this schedule
+- (211) Azelastine; except when specified elsewhere in this schedule
+- (212) Azithromycin
+- (213) Azlocillin
+- (214) Aztreonam
+- (215) Bacampicillin
+- (216) Bacitracin
+- (217) Baclofen
+- (218) Baloxavir marboxil
+- (219) Balsalazide
+- (220) Bambuterol
+- (221) Bamethan
+- (222) Bamipine
+- (223) Bamlanivimab
+- (224) Barbital
+- (225) Barbiturates
+- (226) Baricitinib
+- (227) Basiliximab
+- (228) Bazedoxifene
+- (229) Becaplermin
+- (230) Beclamide
+- (231) Beclomethasone; except when specified elsewhere in this schedule
+- (232) Bedaquiline
+- (233) Belatacept
+- (234) Belimumab
+- (235) Bemegride
+- (236) Benactyzine
+- (237) Benazepril
+- (238) Bendamustine
+- (239) Bendrofluazide
+- (240) Benethamine penicillin
+- (241) Benorylate
+- (242) Benoxaprofen
+- (243) Benperidol
+- (244) Benralizumab
+- (245) Benserazide
+- (246) Benzathine penicillin
+- (247) Benzatropine
+- (248) Benzbromarone
+- (249) Benzhexol
+- (250) Benzilonium
+- (251) Benzocaine; except when specified elsewhere in this schedule
+- (252) Benzodiazepine derivatives; except when specified elsewhere in this schedule
+- (253) Benzodiazepines; except when specified elsewhere in this schedule
+- (254) Benzoyl metronidazole
+- (255) Benzoyl peroxide; except when specified elsewhere in this schedule
+- (256) Benzthiazide
+- (257) Benzydamine; except when specified elsewhere in this schedule
+- (258) Benzylpenicillin
+- (259) Bepridil
+- (260) Beractant
+- (261) Besifloxacin
+- (262) Beta carotene; in medicines containing more than 18 milligrams per recommended daily dose
+- (263) Betahistine
+- (264) Betaine; for the treatment of homocystinuria
+- (265) Betamethasone
+- (266) Betaxolol
+- (267) Bethanechol
+- (268) Bethanidine
+- (269) Bevacizumab
+- (270) Bevantolol
+- (271) Bexarotene
+- (272) Bezafibrate
+- (273) Bezlotoxumab
+- (274) Bicalutamide
+- (275) Bictegravir
+- (276) Bifonazole; except when specified elsewhere in this schedule
+- (277) Bilastine; except when specified elsewhere in this schedule
+- (278) Bimatoprost
+- (279) Binimetinib
+- (280) Biperiden
+- (281) Bismuth; except for external use in medicines containing 3% or less
+- (282) Bisoprolol
+- (283) Bithionol; at all strengths
+- (284) Bivalirudin
+- (285) Bleomycin
+- (286) Blinatumomab
+- (287) Boceprevir
+- (288) Bolandiol
+- (289) Bolasterone
+- (290) Bolazine
+- (291) Boldenone
+- (292) Bolenol
+- (293) Bolmantalate
+- (294) Boron, including borax and boric acid; except in medicines for internal use containing 6 milligrams or less per recommended daily dose; except in medicines for dermal use other than paediatric use containing 0.35% or less; except when present as an excipient
+- (295) Bortezomib
+- (296) Bosentan
+- (297) Bosutinib
+- (298) Botulinum toxins
+- (299) Brentuximab vedotin
+- (300) Bretylium
+- (301) Brexpiprazole
+- (302) Brigatinib
+- (303) Brimonidine
+- (304) Brinzolamide
+- (305) Brivaracetam (and its stereoisomers)
+- (306) Brolucizumab
+- (307) Bromazepam
+- (308) Bromocriptine
+- (309) Bromoform
+- (310) Brompheniramine; except when specified elsewhere in this schedule
+- (311) Bromvaletone
+- (312) Brotizolam
+- (313) Brugmansia spp
+- (314) Buclizine; except for oral use
+- (315) Budesonide; except when specified elsewhere in this schedule
+- (316) Bufexamac; except in suppositories; except for dermal use in medicines containing 5% or less
+- (317) Bumetanide
+- (318) Buniodyl sodium; at all strengths
+- (319) Buphenine
+- (320) Bupivacaine
+- (321) Buprenorphine
+- (322) Bupropion
+- (323) Buserelin
+- (324) Buspirone
+- (325) Busulphan
+- (326) Butacaine
+- (327) Butobarbital
+- (328) Butoconazole; except for vaginal use
+- (329) Butorphanol
+- (330) Butyl aminobenzoate; except in medicines for dermal use containing 2% or less
+- (331) Butyl nitrite
+- (332) Butylchloral hydrate
+- (333) Cabazitaxel
+- (334) Cabergoline
+- (335) Cabotegravir
+- (336) Cabozantinib
+- (337) Cacalia spp; at all strengths
+- (338) Cadmium
+- (339) Calcipotriol; except in medicines containing not more than 50 micrograms per gram or per millilitre and when sold in a pack of not more than 30 grams or 30 millilitres by a pharmacist to an adult with mild to moderate psoriasis previously diagnosed by a doctor
+- (340) Calcitonin
+- (341) Calcitriol
+- (342) Calcium carbimide
+- (343) Calcium polystyrene sulphonate
+- (344) Calotropis gigantea
+- (345) Calotropis procera
+- (346) Calusterone
+- (347) Camazepam
+- (348) Camphorated oil
+- (349) Camphotamide
+- (350) Canagliflozin
+- (351) Canakinumab
+- (352) Candesartan
+- (353) Candicidin
+- (354) Cannabidiol
+- (355) Capecitabine
+- (356) Capreomycin
+- (357) Captodiame
+- (358) Captopril
+- (359) Capuride
+- (360) Caramiphen
+- (361) Carbachol
+- (362) Carbamazepine
+- (363) Carbaryl; except for external use in medicines containing 2% or less
+- (364) Carbazochrome
+- (365) Carbenicillin
+- (366) Carbenoxolone; except for external use
+- (367) Carbetocin
+- (368) Carbidopa
+- (369) Carbimazole
+- (370) Carbocromen
+- (371) Carboplatin
+- (372) Carboprost
+- (373) Carbromal
+- (374) Carbutamide
+- (375) Carbuterol
+- (376) Carfilzomib
+- (377) Carglumic acid
+- (378) Carindacillin
+- (379) Carisoprodol
+- (380) Carmustine
+- (381) Carprofen
+- (382) Carvedilol
+- (383) Caspofungin
+- (384) Catumaxomab
+- (385) Cebaracetam (and its stereoisomers)
+- (386) Cedazuridine
+- (387) Cefacetrile
+- (388) Cefaclor
+- (389) Cefaloridine
+- (390) Cefamandole
+- (391) Cefapirin
+- (392) Cefazolin
+- (393) Cefepime
+- (394) Cefetamet
+- (395) Cefixime
+- (396) Cefodizime
+- (397) Cefonicid
+- (398) Cefoperazone
+- (399) Cefotaxime
+- (400) Cefotetan
+- (401) Cefotiam
+- (402) Cefoxitin
+- (403) Cefpirome
+- (404) Cefpodoxime
+- (405) Cefsulodin
+- (406) Ceftaroline fosamil
+- (407) Ceftazidime
+- (408) Ceftibuten
+- (409) Ceftolozane
+- (410) Ceftriaxone
+- (411) Cefuroxime
+- (412) Celecoxib
+- (413) Celiprolol
+- (414) Cenegermin
+- (415) Cephaelis acuminata; except in medicines containing less than 0.2% of emetine
+- (416) Cephaelis ipecacuanha; except in medicines containing less than 0.2% of emetine
+- (417) Cephalexin
+- (418) Cephalothin
+- (419) Cephradine
+- (420) Ceritinib
+- (421) Cerivastatin
+- (422) Cerliponase alfa
+- (423) Certolizumab pegol
+- (424) Ceruletide
+- (425) Cetirizine; except when specified elsewhere in this schedule
+- (426) Cetrorelix
+- (427) Cetuximab
+- (428) Chenodeoxycholic acid
+- (429) Chloral hydrate; except for dermal use in medicines containing 2% or less
+- (430) Chloralformamide
+- (431) Chloralose
+- (432) Chlorambucil
+- (433) Chloramphenicol; except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; except when specified elsewhere in this schedule
+- (434) Chlorandrostenolone
+- (435) Chlorazanil
+- (436) Chlorcyclizine
+- (437) Chlordiazepoxide
+- (438) Chlormerodrin
+- (439) Chlormethiazole
+- (440) Chlormezanone
+- (441) Chloroform; for anaesthesia; except when specified elsewhere in this schedule
+- (442) Chloroquine
+- (443) Chlorothiazide
+- (444) Chlorotrianisene
+- (445) Chloroxydienone
+- (446) Chloroxymesterone
+- (447) Chlorpheniramine; except when specified elsewhere in this schedule
+- (448) Chlorphentermine
+- (449) Chlorpromazine
+- (450) Chlorpropamide
+- (451) Chlorprothixene
+- (452) Chlorquinaldol
+- (453) Chlortetracycline
+- (454) Chlorthalidone
+- (455) Chlorzoxazone
+- (456) Cholera vaccine; except in the form of an oral liquid containing vibrio cholerae when sold in a pharmacy by a registered pharmacist
+- (457) Cholic acid
+- (458) Choline salicylate; except in medicines containing 10% or less and in pack sizes of 15 grams or less
+- (459) Chorionic gonadotrophin; except in pregnancy test kits
+- (460) Chymopapain
+- (461) Ciclacillin
+- (462) Ciclesonide
+- (463) Ciclopirox; except when specified elsewhere in this schedule
+- (464) Cidofovir
+- (465) Cilastatin
+- (466) Cilazapril
+- (467) Cilnidipine
+- (468) Cilostazol
+- (469) Cimetidine; except when specified elsewhere in this schedule
+- (470) Cinacalcet
+- (471) Cinchocaine; for injection; for ophthalmic use; for external use in medicines containing more than 0.5%
+- (472) Cinchophen
+- (473) Cinnarizine
+- (474) Cinoxacin
+- (475) Ciprofloxacin
+- (476) Cisapride
+- (477) Cisatracurium
+- (478) Cisplatin
+- (479) Citalopram
+- (480) CJC-1295
+- (481) Cladribine
+- (482) Clarithromycin
+- (483) Clavulanic acid
+- (484) Clemastine; except for oral use
+- (485) Clemizole
+- (486) Clenbuterol
+- (487) Clevidipine
+- (488) Clidinium
+- (489) Clindamycin
+- (490) Clioquinol; at all strengths
+- (491) Clobazam
+- (492) Clobetasol
+- (493) Clobetasone; except when specified elsewhere in this schedule
+- (494) Clocortolone
+- (495) Clodronic acid
+- (496) Clofarabine
+- (497) Clofazimine
+- (498) Clofenamide
+- (499) Clofibrate
+- (500) Clomiphene
+- (501) Clomipramine
+- (502) Clomocycline
+- (503) Clonazepam
+- (504) Clonidine
+- (505) Clopamide
+- (506) Clopidogrel
+- (507) Clorazepic acid
+- (508) Clorexolone
+- (509) Clorprenaline
+- (510) Clostebol
+- (511) Clotiazepam
+- (512) Clotrimazole; except when specified elsewhere in this schedule
+- (513) Cloxacillin
+- (514) Cloxazolam
+- (515) Clozapine
+- (516) Cobalt
+- (517) Cobicistat
+- (518) Cobimetinib
+- (519) Cocaine; except when specified elsewhere in this schedule
+- (520) Codeine
+- (521) Co-dergocrine
+- (522) Colaspase
+- (523) Colchicine
+- (524) Colchicum
+- (525) Colecalciferol; except in medicines containing 25 micrograms or less per recommended daily dose; except in parenteral nutrition replacement preparations
+- (526) Colestipol
+- (527) Colestyramine
+- (528) Colfosceril
+- (529) Colistin
+- (530) Collagen; in injections or implants for tissue augmentation or cosmetic use
+- (531) Collagenase clostridium histolyticum
+- (532) Coluracetam
+- (533) Conium maculatum; at all strengths
+- (534) Convallaria keiski
+- (535) Convallaria majalis
+- (536) Corifollitropin alfa
+- (537) Coronilla spp
+- (538) Corticosterone
+- (539) Corticotrophin
+- (540) Cortisone and other steroidal hormones of the adrenal cortex; except when specified elsewhere in this schedule; except adrenal extract for dermal use in medicines containing 0.02% or less of ketosteroids
+- (541) Cotarnine; at all strengths
+- (542) Co-trimoxazole
+- (543) Coumarin
+- (544) COVID-19 vaccines; except when administered by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the COVID-19 Vaccinator Education Course (or any equivalent training course on COVID-19 vaccination approved by the Ministry of Health) and who comply with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course or the COVID-19 Vaccinator - Working under Supervision Course)
+- (545) Crisaborole
+- (546) Crizotinib
+- (547) Crofelemer
+- (548) Crotalaria spp; at all strengths
+- (549) Croton tiglium; except in medicines containing 1 milligram or less per litre or per kilogram
+- (550) Crystal violet
+- (551) Curare
+- (552) Cyclandelate
+- (553) Cyclizine; except when specified elsewhere in this schedule
+- (554) Cyclobenzaprine
+- (555) Cyclofenil
+- (556) Cycloheximide
+- (557) Cyclopenthiazide
+- (558) Cyclopentolate; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (559) Cyclophosphamide
+- (560) Cyclopropane
+- (561) Cycloserine
+- (562) Cyclosporin
+- (563) Cyclothiazide
+- (564) Cycrimine
+- (565) Cymarin
+- (566) Cynoglossum spp; at all strengths
+- (567) Cyproheptadine; except for oral use
+- (568) Cyproterone
+- (569) Cysteamine
+- (570) Cytarabine
+- (571) Dabigatran
+- (572) Dabrafenib mesilate
+- (573) Dacarbazine
+- (574) Daclatasvir
+- (575) Daclizumab
+- (576) Dactinomycin
+- (577) Dalfopristin
+- (578) Dalteparin
+- (579) Danaparoid
+- (580) Danazol
+- (581) Danthron
+- (582) Dantrolene
+- (583) Dapagliflozin
+- (584) Dapoxetine
+- (585) Dapsone
+- (586) Daptomycin
+- (587) Daratumumab
+- (588) Darbepoetin
+- (589) Darifenacin
+- (590) Darolutamide
+- (591) Darunavir
+- (592) Dasabuvir
+- (593) Dasatinib
+- (594) Datura spp; except for oral use when specified elsewhere in this schedule; except datura stramonium or datura tatula for smoking or burning
+- (595) Daunorubicin
+- (596) Deanol
+- (597) Debrisoquine
+- (598) Decamethonium
+- (599) Decitabine
+- (600) Deferasirox
+- (601) Deferiprone
+- (602) Defibrotide
+- (603) Deflazacort
+- (604) Degarelix
+- (605) Dehydrochloromethyltestosterone
+- (606) Dehydrocorticosterone
+- (607) Delavirdine
+- (608) Delorazepam
+- (609) Demecarium
+- (610) Demeclocycline
+- (611) Denosumab
+- (612) Deoxycortone
+- (613) Deoxycholic acid; for injection; except for oral use
+- (614) Deoxyribonuclease; except for external use
+- (615) Dermatophagoides farina allergen extract
+- (616) Dermatophagoides pteronyssinus allergen extract
+- (617) Desferrioxamine
+- (618) Desflurane
+- (619) Desipramine
+- (620) Desirudin
+- (621) Deslanoside
+- (622) Desloratadine; except for oral use
+- (623) Deslorelin
+- (624) Desmopressin
+- (625) Desogestrel; except when supplied for oral contraception to women who meet the clinical and eligbility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
+- (626) Desonide
+- (627) Desoximetasone
+- (628) Desvenlafaxine
+- (629) Dexamethasone
+- (630) Dexamfetamine
+- (631) Dexchlorpheniramine; except when specified elsewhere in this schedule
+- (632) Dexfenfluramine
+- (633) Dexmedetomidine
+- (634) Dextromethorphan; except when specified elsewhere in this schedule
+- (635) Dextromoramide
+- (636) Dextropropoxyphene
+- (637) Dextrorphan
+- (638) Di-iodohydroxy quinoline; except when specified elsewhere in this schedule
+- (639) Di-isopropylamine dichloroacetate
+- (640) Diazepam
+- (641) Diazoxide
+- (642) Dibenzepin
+- (643) Dibotermin
+- (644) Dibrompropamidine; except for ophthalmic use
+- (645) Dichloralphenazone
+- (646) Dichlorophen
+- (647) Dichlorphenamide
+- (648) Diclofenac; in preparations for the treatment of solar keratosis; except when specified elsewhere in this schedule; except in preparations for topical use other than for the treatment of solar keratosis
+- (649) Dicloxacillin
+- (650) Dicyclomine
+- (651) Didanosine
+- (652) Dienoestrol
+- (653) Dienogest
+- (654) Diethazine
+- (655) Diethylcarbamazine
+- (656) Diethylstilbestrol
+- (657) Diflorasone
+- (658) Diflucortolone
+- (659) Diflunisal
+- (660) Digitalis lanata
+- (661) Digitalis purpurea
+- (662) Digitoxin
+- (663) Digoxin
+- (664) Digoxin-specific antibody fragment
+- (665) Dihydralazine
+- (666) Dihydrocodeine
+- (667) Dihydroergotoxine
+- (668) Dihydrolone
+- (669) Dihydrotachysterol
+- (670) Diltiazem
+- (671) Dimenhydrinate; except when specified elsewhere in this schedule
+- (672) Dimercaprol
+- (673) Dimethandrostanolone
+- (674) Dimethazine
+- (675) Dimethindene; except for oral use
+- (676) Dimethothiazine
+- (677) Dimethoxanate
+- (678) Dimethyl fumarate
+- (679) Dimethyl sulphoxide
+- (680) Dimiracetam (and its stereoisomers)
+- (681) Dinitrocresols
+- (682) Dinitronaphthols
+- (683) Dinitrophenols
+- (684) Dinitrothymols
+- (685) Dinoprost
+- (686) Dinoprostone
+- (687) Diperodon
+- (688) Diphemanil; except for dermal use
+- (689) Diphenhydramine; except when specified elsewhere in this schedule
+- (690) Diphenidol
+- (691) Diphenoxylate; except when specified elsewhere in this schedule
+- (692) Diphenylpyraline
+- (693) Diphtheria, tetanus, and pertussis (acellular, component) vaccine; except when administered in a single dose to a person 18 years of age or over or to a pregnant woman aged 13 years or over by a registered pharmacist who has successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who complies with the immunisation standards of the Ministry of Health (but excluding a vaccinator who has completed the Provisional Vaccinator Foundation Course)
+- (694) Diphtheria toxoid
+- (695) Diphtheria vaccine
+- (696) Dipivefrin
+- (697) Dipyridamole
+- (698) Dirithromycin
+- (699) Disopyramide
+- (700) Distigmine
+- (701) Disulfiram
+- (702) Disulphamide
+- (703) Ditiocarb
+- (704) DMHA, including the isomers 2-amino-6-methylheptane (also known as 1,5-dimethylhexylamine, and octodrine) and 2-amino-5-methylheptane (also known as 1,4-dimethylhexylamine)
+- (705) Dobutamine
+- (706) Docetaxel
+- (707) Dofetilide
+- (708) Dolasetron
+- (709) Doliracetam (and its stereoisomers)
+- (710) Dolutegravir
+- (711) Domperidone
+- (712) Donepezil
+- (713) Dopamine
+- (714) Dopexamine
+- (715) Doravirine
+- (716) Doripenem
+- (717) Dornase
+- (718) Dorzolamide
+- (719) Dothiepin
+- (720) Doxantrazole
+- (721) Doxapram
+- (722) Doxazosin
+- (723) Doxepin
+- (724) Doxorubicin
+- (725) Doxycycline
+- (726) Doxylamine; except when specified elsewhere in this schedule
+- (727) Dronedarone
+- (728) Droperidol
+- (729) Drospirenone
+- (730) Drostanolone
+- (731) Drotrecogin
+- (732) Duboisia leichhardtii; except when specified elsewhere in this schedule
+- (733) Duboisia myoporides; except when specified elsewhere in this schedule
+- (734) Dulaglutide
+- (735) Dulcin; at all strengths
+- (736) Duloxetine
+- (737) Dupilumab
+- (738) Dupracetam
+- (739) Durvalumab
+- (740) Dutasteride
+- (741) Dydrogesterone
+- (742) Econazole; except when specified elsewhere in this schedule
+- (743) Ecothiopate
+- (744) Ectylurea
+- (745) Eculizumab
+- (746) Edetic acid; except in medicines containing 0.25% or less; except in contact lens preparations; except dicobalt edetate for the treatment of cyanide poisoning
+- (747) Edoxudine
+- (748) Edrophonium
+- (749) Efalizumab
+- (750) Efavirenz
+- (751) Eflornithine
+- (752) Elbasvir
+- (753) Eletriptan
+- (754) Elosulfase alfa
+- (755) Elotuzumab
+- (756) Eltrombopag olamine
+- (757) Eluxadoline
+- (758) Elvitegravir
+- (759) Emepronium
+- (760) Emetine; except in medicines containing 0.2% or less
+- (761) Emicizumab
+- (762) Empagliflozin
+- (763) Emtricitabine
+- (764) Enalapril
+- (765) Enasidenib
+- (766) Encorafenib
+- (767) Enestebol
+- (768) Enflurane
+- (769) Enfuvirtide
+- (770) Enobosarm
+- (771) Enoxacin
+- (772) Enoxaparin
+- (773) Enoximone
+- (774) Enprostil
+- (775) Entacapone
+- (776) Entecavir
+- (777) Entrectinib
+- (778) Enzalutamide
+- (779) Ephedrine
+- (780) Epicillin
+- (781) Epinastine
+- (782) Epirubicin
+- (783) Epitiostanol
+- (784) Eplerenone
+- (785) Epoetins
+- (786) Epoprostenol
+- (787) Eprosartan
+- (788) Eptifibatide
+- (789) Erenumab
+- (790) Ergocalciferol; except in medicines containing 25 micrograms or less per recommended daily dose
+- (791) Ergometrine
+- (792) Ergot
+- (793) Ergotamine
+- (794) Ergotoxine
+- (795) Eribulin
+- (796) Erlotinib
+- (797) Ertapenem
+- (798) Ertugliflozin
+- (799) Erysimum spp; except in medicines containing 1 milligram or less per litre or per kilogram
+- (800) Erythromycin
+- (801) Erythropoietin
+- (802) Escitalopram
+- (803) Esketamine
+- (804) Esmolol
+- (805) Esomeprazole; except when specified elsewhere in this schedule
+- (806) Estazolam
+- (807) Estramustine
+- (808) Estropipate
+- (809) Etanercept
+- (810) Ethacrynic acid
+- (811) Ethambutol
+- (812) Ethamivan
+- (813) Ethanolamine; for injection
+- (814) Ethchlorvynol
+- (815) Ether; for anaesthesia; except when specified elsewhere in this schedule
+- (816) Ethinamate
+- (817) Ethinyloestradiol; except when supplied at a strength of 35 micrograms or less in combination with either levonorgestrel or norethisterone for oral contraception to women who meet the clinical and eligibility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
+- (818) Ethionamide
+- (819) Ethisterone
+- (820) Ethoglucid
+- (821) Ethoheptazine
+- (822) Ethopropazine
+- (823) Ethosuximide
+- (824) Ethotoin
+- (825) Ethoxzolamide
+- (826) Ethyl chloride; for inhalation
+- (827) Ethyl loflazepate
+- (828) Ethyldienolone
+- (829) Ethylhexanediol; at all strengths
+- (830) Ethyloestrenol
+- (831) Ethynodiol
+- (832) Etidocaine
+- (833) Etidronic acid; except in medicines for external use containing 1% or less
+- (834) Etilefrine
+- (835) Etiracetam
+- (836) Etodolac
+- (837) Etofenamate; except for external use
+- (838) Etomidate
+- (839) Etonogestrel
+- (840) Etoposide
+- (841) Etoricoxib
+- (842) Etravirine
+- (843) Etretinate
+- (844) Everolimus
+- (845) Evolocumab
+- (846) Exemestane
+- (847) Exenatide
+- (848) Ezetimibe
+- (849) Factor VIII inhibitor bypassing fraction
+- (850) Famciclovir; except when specified elsewhere in this schedule
+- (851) Famotidine; except when specified elsewhere in this schedule
+- (852) Fampridine
+- (853) Farfugium japonicum; at all strengths
+- (854) Fasoracetam (and its stereoisomers)
+- (855) Febuxostat
+- (856) Felbamate
+- (857) Felbinac; except for external use
+- (858) Felodipine
+- (859) Felypressin; except when combined with a local anaesthetic and used in practice by a dental therapist or oral health therapist registered with the Dental Council
+- (860) Fenbufen
+- (861) Fenclofenac
+- (862) Fenfluramine
+- (863) Fenofibrate
+- (864) Fenoldopam
+- (865) Fenoprofen
+- (866) Fenoterol
+- (867) Fenpipramide
+- (868) Fenpiprane
+- (869) Fentanyl
+- (870) Ferric carboxymaltose
+- (871) Ferric derisomaltose
+- (872) Fexofenadine; except when specified elsewhere in this schedule
+- (873) Fibrin
+- (874) Fibrinolysin; except for external use
+- (875) Fibroblast growth factor
+- (876) Fidaxomicin
+- (877) Filgrastim
+- (878) Finasteride
+- (879) Fingolimod
+- (880) Flecainide
+- (881) Fleroxacin
+- (882) Floctafenine
+- (883) Fluanisone
+- (884) Flubromazolam
+- (885) Fluclorolone
+- (886) Flucloxacillin
+- (887) Fluconazole; except when specified elsewhere in this schedule
+- (888) Flucytosine
+- (889) Fludarabine
+- (890) Fludiazepam
+- (891) Fludrocortisone
+- (892) Flufenamic acid
+- (893) Flumazenil
+- (894) Flumethasone
+- (895) Flumethiazide
+- (896) Flunarizine
+- (897) Flunisolide
+- (898) Flunitrazepam
+- (899) Fluocinolone
+- (900) Fluocinonide
+- (901) Fluocortin
+- (902) Fluocortolone
+- (903) Fluorescein; for injection
+- (904) Fluorides; for internal use in medicines containing more than 0.5 milligrams per dose unit except in medicines containing 15 milligrams or less per litre or per kilogram; except in parenteral nutrition replacement preparations; for external use in medicines containing more than 5.5 grams per litre or per kilogram except when supplied to a dental professional registered with the Dental Council
+- (905) Fluorometholone
+- (906) Fluorouracil
+- (907) Fluoxetine
+- (908) Fluoxymesterone
+- (909) Flupenthixol
+- (910) Fluphenazine
+- (911) Flurandrenolone
+- (912) Flurazepam
+- (913) Flurbiprofen; except when specified elsewhere in this schedule
+- (914) Fluroxene
+- (915) Fluspirilene
+- (916) Flutamide
+- (917) Fluticasone; except when specified elsewhere in this schedule
+- (918) Fluvastatin
+- (919) Fluvoxamine
+- (920) Folic acid; except when specified elsewhere in this schedule
+- (921) Folinic acid; except when specified elsewhere in this schedule
+- (922) Follicle-stimulating hormone; except in medicines containing 100 micrograms or less per litre or per kilogram
+- (923) Follistatin
+- (924) Follitropin
+- (925) Follitropin delta
+- (926) Fomepizole
+- (927) Fomivirsen
+- (928) Fondaparinux
+- (929) Fonturacetam (and its stereoisomers)
+- (930) Formebolone
+- (931) Formestane
+- (932) Formoterol
+- (933) Fosamprenavir
+- (934) Fosaprepitant
+- (935) Foscarnet
+- (936) Fosfestrol
+- (937) Fosfomycin
+- (938) Fosinopril
+- (939) Fosnetupitant
+- (940) Fosphenytoin
+- (941) Fotemustine
+- (942) Framycetin
+- (943) Fremanezumab
+- (944) Fulvestrant
+- (945) Furaltadone
+- (946) Furazabol
+- (947) Furazolidone
+- (948) Furosemide
+- (949) Fusidic acid
+- (950) Gabapentin
+- (951) Galantamine
+- (952) Galanthus spp
+- (953) Galcanezumab
+- (954) Gallamine
+- (955) Galsulfase
+- (956) Ganciclovir
+- (957) Ganirelix
+- (958) Gatifloxacin
+- (959) Gefitinib
+- (960) Gemcitabine
+- (961) Gemeprost
+- (962) Gemfibrozil
+- (963) Gemifloxacin
+- (964) Gemtuzumab ozogamicin
+- (965) Gentamicin
+- (966) Gestodene
+- (967) Gestonorone
+- (968) Gestrinone
+- (969) Ghrelin
+- (970) Gilteritinib
+- (971) Gitalin
+- (972) Glatiramer acetate
+- (973) Glecaprevir
+- (974) Glibenclamide
+- (975) Glibornuride
+- (976) Gliclazide
+- (977) Glimepiride
+- (978) Glipizide
+- (979) Glisoxepide
+- (980) Glutathione; for injection
+- (981) Glyceryl trinitrate; for injection; for transdermal use; except in medicines containing 100 micrograms or less per litre or per kilogram
+- (982) Glycopyrronium
+- (983) Glymidine
+- (984) Golimumab
+- (985) Gonadorelin
+- (986) Gonadotrophic hormones; except when specified elsewhere in this schedule
+- (987) Goserelin
+- (988) Gramicidin
+- (989) Granisetron
+- (990) Grazoprevir
+- (991) Grepafloxacin
+- (992) Griseofulvin
+- (993) Growth hormone releasing hormones
+- (994) Growth hormone releasing peptide-6
+- (995) Growth hormone releasing peptides
+- (996) Guaifenesin; except when specified elsewhere in this schedule
+- (997) Guanabenz
+- (998) Guanethidine
+- (999) Guanfacine
+- (1000) Guanidine
+- (1001) Guselkumab
+- (1002) Hachimycin
+- (1003) Haematin
+- (1004) Haemophilus influenzae vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
+- (1005) Halazepam
+- (1006) Halcinonide
+- (1007) Halofantrine
+- (1008) Halofenate
+- (1009) Haloperidol; except in medicines containing 1 milligram or less per litre or per kilogram
+- (1010) Halothane
+- (1011) Haloxazolam
+- (1012) Halquinol; except for external use
+- (1013) Heliotropium spp; at all strengths
+- (1014) Hemerocallis
+- (1015) Heparins; except when present as an excipient; except for external use
+- (1016) Hepatitis A vaccine
+- (1017) Hepatitis B vaccine
+- (1018) Hetacillin
+- (1019) Hexachlorophane; in medicines containing more than 3%; except when specified elsewhere in this schedule
+- (1020) Hexamethonium
+- (1021) Hexarelin
+- (1022) Hexetidine; except for external use
+- (1023) Hexobendine
+- (1024) Hexocyclium
+- (1025) Hexoprenaline
+- (1026) Hexaminolevulinate
+- (1027) Histamine; except in medicines containing 0.5% or less
+- (1028) Homatropine
+- (1029) Human chorionic gonadotrophin; except in pregnancy test kits
+- (1030) Human growth hormone secretagogues
+- (1031) Human papillomavirus vaccine; except when administered by a registered pharmacist or registered intern pharmacist who has successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who complies with the immunisation standards of the Ministry of Health (but excluding a vaccinator who has completed the Provisional Vaccinator Foundation Course)
+- (1032) Human protein C
+- (1033) Hyaluronic acid; in injections or implants for tissue augmentation or cosmetic use
+- (1034) Hydralazine
+- (1035) Hydrargaphen
+- (1036) Hydrochlorothiazide
+- (1037) Hydrocortisone; except when specified elsewhere in this schedule
+- (1038) Hydrocyanic acid; except when specified elsewhere in this schedule
+- (1039) Hydroflumethiazide
+- (1040) Hydromorphone
+- (1041) Hydroquinone; except when specified elsewhere in this schedule
+- (1042) Hydroxychloroquine
+- (1043) Hydroxyephedrine
+- (1044) Hydroxyphenamate
+- (1045) Hydroxyprogesterone
+- (1046) Hydroxystenozol
+- (1047) Hydroxyurea
+- (1048) Hydroxyzine
+- (1049) Hylan polymer; in injections or implants for tissue augmentation or cosmetic use
+- (1050) Hyoscine; except when specified elsewhere in this schedule; except in medicines containing 300 micrograms or less per litre or per kilogram
+- (1051) Hyoscine butylbromide; except when specified elsewhere in this schedule
+- (1052) Hyoscyamine; except when specified elsewhere in this schedule; except in medicines containing 300 micrograms or less per litre or per kilogram
+- (1053) Hyoscyamus niger; except when specified elsewhere in this schedule
+- (1054) Hypothalamic releasing factors
+- (1055) Hypromellose; for injection; except in intraocular viscoelastic products
+- (1056) Ibandronic acid
+- (1057) Ibogaine
+- (1058) Ibritumomab tiuxetan
+- (1059) Ibrutinib
+- (1060) Ibufenac
+- (1061) Ibuprofen; except when specified elsewhere in this schedule
+- (1062) Ibutamoren
+- (1063) Ibuterol
+- (1064) Ibutilide
+- (1065) Icatibant
+- (1066) Idarubicin
+- (1067) Idarucizumab
+- (1068) Idebenone
+- (1069) Idelalisib
+- (1070) Idoxuridine; except for dermal use in medicines containing 0.5% or less
+- (1071) Idursulfase
+- (1072) Ifosfamide
+- (1073) Iloprost
+- (1074) Imatinib
+- (1075) Imiglucerase
+- (1076) Imipenem
+- (1077) Imipramine
+- (1078) Imiquimod
+- (1079) Immunoglobulins
+- (1080) Imuracetam
+- (1081) Indacaterol
+- (1082) Indapamide
+- (1083) Indinavir
+- (1084) Indocyanine green
+- (1085) Indomethacin; except when specified elsewhere in this schedule
+- (1086) Indoprofen
+- (1087) Indoramin
+- (1088) Infliximab
+- (1089) Influenza and coryza vaccines; for injection; for nasal use
+- (1090) Influenza vaccine; except when administered to a person 13 years of age or over by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who comply with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course)
+- (1091) Ingenol mebutate
+- (1092) Inotuzumab ozogamicin
+- (1093) Insulin degludec
+- (1094) Insulin-like growth factors; except when specified elsewhere in this schedule
+- (1095) Insulins
+- (1096) Interferons
+- (1097) Interleukins
+- (1098) Iodothiouracil
+- (1099) Ipamorelin
+- (1100) Ipecacuanha; except when specified elsewhere in this schedule
+- (1101) Ipilimumab
+- (1102) Ipratropium; except for nasal use
+- (1103) Ipriflavone
+- (1104) Iprindole
+- (1105) Iproniazid
+- (1106) Irbesartan
+- (1107) Irinotecan
+- (1108) Iron; except when specified elsewhere in this schedule
+- (1109) Isatuximab
+- (1110) Isavuconazole
+- (1111) Isoaminile
+- (1112) Isoamyl nitrite
+- (1113) Isobutyl nitrite
+- (1114) Isocarboxazid
+- (1115) Isoconazole; except when specified elsewhere in this schedule
+- (1116) Isoetarine
+- (1117) Isoflurane
+- (1118) Isometheptene
+- (1119) Isoniazid
+- (1120) Isoprenaline
+- (1121) Isoprinosine
+- (1122) Isopropamide; except when specified elsewhere in this schedule
+- (1123) Isosorbide dinitrate
+- (1124) Isosorbide mononitrate
+- (1125) Isotretinoin
+- (1126) Isoxicam
+- (1127) Isoxsuprine
+- (1128) Isradipine
+- (1129) Itraconazole
+- (1130) Ivabradine
+- (1131) Ivacaftor
+- (1132) Ivermectin
+- (1133) Ixabepilone
+- (1134) Ixazomib
+- (1135) Ixekizumab
+- (1136) Japanese encephalitis vaccine
+- (1137) Juniperus sabina; at all strengths
+- (1138) Kanamycin
+- (1139) Ketamine
+- (1140) Ketanserin
+- (1141) Ketazolam
+- (1142) Ketoconazole; except when specified elsewhere in this schedule
+- (1143) Ketoprofen; except when specified elsewhere in this schedule
+- (1144) Ketorolac
+- (1145) Ketotifen; except for ophthalmic use in medicines containing 0.025% or less
+- (1146) Khellin
+- (1147) Labetalol
+- (1148) Lacidipine
+- (1149) Lacosamide
+- (1150) Lamivudine
+- (1151) Lamotrigine
+- (1152) Lanadelumab
+- (1153) Lanatosides
+- (1154) Lanreotide
+- (1155) Lansoprazole; except when specified elsewhere in this schedule
+- (1156) Lanthanum
+- (1157) Lapatinib
+- (1158) Laronidase-rch
+- (1159) Laropiprant
+- (1160) Larotrectinib
+- (1161) Latamoxef
+- (1162) Latanoprost
+- (1163) Laudexium
+- (1164) Lauromacrogols; for injection
+- (1165) Lead
+- (1166) Ledipasvir
+- (1167) Lefetamine
+- (1168) Leflunomide
+- (1169) Lenalidomide
+- (1170) Lenograstim
+- (1171) Lenvatinib
+- (1172) Lepirudin
+- (1173) Leptazol
+- (1174) Lercanidipine
+- (1175) Lesinurad
+- (1176) Letermovir
+- (1177) Letrozole
+- (1178) Leucovorin; for injection
+- (1179) Leuprorelin
+- (1180) Levallorphan
+- (1181) Levamisole
+- (1182) Levetiracetam
+- (1183) Levobunolol
+- (1184) Levobupivacaine
+- (1185) Levocabastine; except for nasal or ophthalmic use
+- (1186) Levocetirizine; except for oral use
+- (1187) Levodopa
+- (1188) Levomepromazine
+- (1189) Levomilnacipran
+- (1190) Levonorgestrel; except when specified elsewhere in this schedule; except in medicines for use as emergency post-coital contraception when sold by nurses recognised by their professional body as having competency in the field of sexual and reproductive health; except when sold by nurses recognised by their professional body as having competency in the field of sexual and reproductive health; except when supplied for oral contraception to women who meet the clinical and eligibility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
+- (1191) Levosimendan
+- (1192) Lidoflazine
+- (1193) Lidocaine; for injection except when used as a local anaesthetic in practice by a nurse whose scope of practice permits the performance of general nursing functions or by a podiatrist registered with the Podiatrists Board or by a dental therapist or an oral health therapist registered with the Dental Council; for ophthalmic use except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; for oral use except in throat lozenges containing 30 milligrams or less per dose form; for external use in medicines containing more than 10%; except in throat sprays in medicines containing 2% or less; except when specified elsewhere in this schedule
+- (1194) Lifitegrast
+- (1195) Ligularia dentata; at all strengths
+- (1196) Linaclotide
+- (1197) Linagliptin
+- (1198) Lincomycin
+- (1199) Lindane; except for external use in medicines containing 2% or less
+- (1200) Linezolid
+- (1201) Liothyronine
+- (1202) Lipegfilgrastim
+- (1203) Liraglutide
+- (1204) Lisdexamfetamine
+- (1205) Lisinopril
+- (1206) Lisuride
+- (1207) Lithium; except when specified elsewhere in this schedule; except when present as an excipient in dermal medicines containing 0.25% or less
+- (1208) Lixisenatide
+- (1209) Lodoxamide; except in medicines for ophthalmic use
+- (1210) Lofexidine
+- (1211) Lomefloxacin
+- (1212) Lomustine
+- (1213) Loperamide; except when specified elsewhere in this schedule
+- (1214) Lopinavir
+- (1215) Loprazolam
+- (1216) Loracarbef
+- (1217) Loratadine; except when specified elsewhere in this schedule
+- (1218) Lorazepam
+- (1219) Lorlatinib
+- (1220) Lormetazepam
+- (1221) Losartan
+- (1222) Loteprednol
+- (1223) Lovastatin; except when present as an unmodified, naturally occurring substance in a food that has not been subject to a manufacturing process other than heating, freezing, drying, preserving, bottling, canning, or packaging in retort pouches
+- (1224) Loxapine
+- (1225) Lumacaftor
+- (1226) Lumefantrine
+- (1227) Lumiracoxib
+- (1228) Lurasidone
+- (1229) Luteinising hormone
+- (1230) Lymecycline
+- (1231) Macitentan
+- (1232) Mafenide
+- (1233) Mannomustine
+- (1234) Maprotiline
+- (1235) Maraviroc
+- (1236) Mazindol
+- (1237) Measles vaccine; except when administered, in combination with mumps and rubella vaccines in a combination product the supply of which the Minister of Health has consented to, by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who comply with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course)
+- (1238) Mebanazine
+- (1239) Mebeverine
+- (1240) Mebhydrolin
+- (1241) Mebolazine
+- (1242) Mebutamate
+- (1243) Mecamylamine
+- (1244) Mecasermin
+- (1245) Mecillinam
+- (1246) Meclocycline
+- (1247) Meclofenamate
+- (1248) Meclofenoxate
+- (1249) Meclozine; except when specified elsewhere in this schedule
+- (1250) Medazepam
+- (1251) Medigoxin
+- (1252) Medroxyprogesterone
+- (1253) Medrysone
+- (1254) Mefenamic acid; except when specified elsewhere in this schedule
+- (1255) Mefloquine
+- (1256) Mefruside
+- (1257) Megestrol
+- (1258) Melagatran
+- (1259) Melanocyte stimulating compounds
+- (1260) Melatonin; except when supplied in medicines for oral use containing 3 milligrams or less per immediate release dose unit, or 2 milligrams or less per modified release dose unit, when sold in the manufacturer’s original pack that has received consent from the Minister of Health or the Director General for the treatment of primary insomnia for adults aged 55 years or older for up to 13 weeks by a registered pharmacist
+- (1261) Meldonium
+- (1262) Melengestrol
+- (1263) Melia azedarach; at all strengths
+- (1264) Meloxicam
+- (1265) Melphalan
+- (1266) Memantine
+- (1267) Meningococcal vaccine; except when administered to a person 16 years of age or over by a registered pharmacist who has successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who complies with the immunisation standards of the Ministry of Health (but excluding a vaccinator who has completed the Provisional Vaccinator Foundation Course)
+- (1268) Menotrophin
+- (1269) Mepacrine
+- (1270) Mepenzolate
+- (1271) Mephenesin
+- (1272) Mephentermine
+- (1273) Mepindolol
+- (1274) Mepitiostane
+- (1275) Mepivacaine
+- (1276) Mepolizumab
+- (1277) Meprobamate
+- (1278) Meptazinol
+- (1279) Mepyramine; except when specified elsewhere in this schedule
+- (1280) Mequitazine
+- (1281) Mercaptomerin
+- (1282) Mercaptopurine
+- (1283) Mercurochrome; except when specified elsewhere in this schedule
+- (1284) Mercury; except when specified elsewhere in this schedule
+- (1285) Meropenem
+- (1286) Mersalyl
+- (1287) Mesabolone
+- (1288) Mesalazine
+- (1289) Mesna
+- (1290) Mestanolone
+- (1291) Mesterolone
+- (1292) Mestranol
+- (1293) Metamfetamine
+- (1294) Metamizole
+- (1295) Metandienone
+- (1296) Metaraminol
+- (1297) Metenolone
+- (1298) Metergoline
+- (1299) Metformin
+- (1300) Methacholine
+- (1301) Methacycline
+- (1302) Methadone
+- (1303) Methallenoestril
+- (1304) Methandriol
+- (1305) Methanthelinium
+- (1306) Methazolamide
+- (1307) Methdilazine; except for oral use
+- (1308) Methicillin
+- (1309) Methimazole
+- (1310) Methisazone
+- (1311) Methixene
+- (1312) Methocarbamol
+- (1313) Methohexitone
+- (1314) Methoin
+- (1315) Methotrexate
+- (1316) Methoxamine; except when specified elsewhere in this schedule
+- (1317) Methoxsalen
+- (1318) Methoxyflurane
+- (1319) Methsuximide
+- (1320) Methyclothiazide
+- (1321) Methyl aminolevulinate
+- (1322) Methyl androstanolone
+- (1323) Methyl clostebol
+- (1324) Methyl mercury; except in medicines containing 300 micrograms or less per litre or per kilogram
+- (1325) Methyl salicylate; except for external use; except for internal use when present as an excipient in medicines containing 1.04% or less per dose form
+- (1326) Methyl trienolone
+- (1327) Methyldopa
+- (1328) Methylene blue; for injection
+- (1329) Methylergometrine
+- (1330) Methylhexanamine (1,3-dimethylamylamine (DMAA)); except when present as an unmodified, naturally occurring substance
+- (1331) Methylnaltrexone
+- (1332) Methylpentynol
+- (1333) Methylphenidate
+- (1334) Methylphenobarbital
+- (1335) Methylphenylpiracetam
+- (1336) Methylprednisolone
+- (1337) Methyltestosterone
+- (1338) Methylthiouracil
+- (1339) Methyprylon
+- (1340) Methysergide
+- (1341) Metoclopramide; except when specified elsewhere in this schedule
+- (1342) Metolazone
+- (1343) Metoprolol
+- (1344) Metribolone
+- (1345) Metrifonate
+- (1346) Metronidazole
+- (1347) Metyrapone
+- (1348) Mexiletine
+- (1349) Mezlocillin
+- (1350) Mianserin
+- (1351) Mibefradil
+- (1352) Mibolerone
+- (1353) Micafungin
+- (1354) Miconazole; except when specified elsewhere in this schedule
+- (1355) Midazolam
+- (1356) Midodrine
+- (1357) Midostaurin
+- (1358) Mifepristone
+- (1359) Migalastat
+- (1360) Miglitol
+- (1361) Miglustat
+- (1362) Milnacipran
+- (1363) Milrinone
+- (1364) Minocycline
+- (1365) Minoxidil; except for dermal use in medicines containing 5% or less
+- (1366) Mirabegron
+- (1367) Mirtazapine
+- (1368) Misoprostol
+- (1369) Mitobronitol
+- (1370) Mitomycin
+- (1371) Mitoxantrone
+- (1372) Mitragyna speciosa
+- (1373) Mitragynine
+- (1374) Mivacurium
+- (1375) Moclobemide
+- (1376) Modafinil
+- (1377) Molgramostim
+- (1378) Molindone
+- (1379) Molracetam
+- (1380) Mometasone; except when specified elsewhere in this schedule
+- (1381) Monobenzone
+- (1382) Monoclonal antibodies; except in pregnancy test kits
+- (1383) Montelukast
+- (1384) Moperone
+- (1385) Morazone
+- (1386) Moricizine
+- (1387) Morphine; except when specified elsewhere in this schedule
+- (1388) Motrazepam
+- (1389) Motretinide
+- (1390) Moxifloxacin
+- (1391) Mumps vaccine; except when administered, in combination with measles and rubella vaccines in a combination product the supply of which the Minister of Health has consented to, by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who comply with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course)
+- (1392) Mupirocin
+- (1393) Muraglitazar
+- (1394) Muromonab
+- (1395) Mustine
+- (1396) Mycophenolic acid
+- (1397) Nabilone
+- (1398) Nabumetone
+- (1399) Nadolol
+- (1400) Nadroparin
+- (1401) Nafarelin
+- (1402) Naftidrofuryl
+- (1403) Nalbuphine
+- (1404) Nalidixic acid
+- (1405) Nalmefene
+- (1406) Nalorphine
+- (1407) Naloxegol
+- (1408) Naloxone; except when provided as part of an approved emergency kit for the treatment of opioid overdose
+- (1409) Naltrexone
+- (1410) Nandrolone
+- (1411) Naproxen; except when specified elsewhere in this schedule
+- (1412) Naratriptan
+- (1413) Natalizumab
+- (1414) Natamycin
+- (1415) Nateglinide
+- (1416) Nebacumab
+- (1417) Nebivolol
+- (1418) Nebracetam (and its stereoisomers)
+- (1419) Nedocromil
+- (1420) Nefazodone
+- (1421) Nefiracetam
+- (1422) Nefopam
+- (1423) Nelfinavir
+- (1424) Neomycin
+- (1425) Neostigmine
+- (1426) Nepafenac
+- (1427) Nepidermin
+- (1428) Neratinib
+- (1429) Nerium oleander
+- (1430) Nesiritide
+- (1431) Netilmicin
+- (1432) Netupitant
+- (1433) Nevirapine
+- (1434) Nialamide
+- (1435) Nicardipine
+- (1436) Nicergoline
+- (1437) Nicofuranose
+- (1438) Nicoracetam
+- (1439) Nicorandil
+- (1440) Nicotine; except when specified elsewhere in this schedule; except in preparations for oromucosal or transdermal absorption; for nasal use except when sold from a smoking cessation clinic run under the auspices of a registered medical practitioner; in medicines other than for smoking cessation
+- (1441) Nicotinic acid except nicotinamide; except when specified elsewhere in this schedule
+- (1442) Nicoumalone
+- (1443) Nifedipine
+- (1444) Nifenazone
+- (1445) Nikethamide
+- (1446) Nilotinib
+- (1447) Nilutamide
+- (1448) Nimesulide
+- (1449) Nimetazepam
+- (1450) Nimodipine
+- (1451) Nimorazole
+- (1452) Nintedanib
+- (1453) Niraparib
+- (1454) Niridazole
+- (1455) Nisoldipine
+- (1456) Nitazoxanide
+- (1457) Nitisinone
+- (1458) Nitrazepam
+- (1459) Nitrendipine
+- (1460) Nitric oxide
+- (1461) Nitrofurantoin
+- (1462) Nitrofurazone
+- (1463) Nitrous oxide; when supplied for inhalation
+- (1464) Nitroxoline
+- (1465) Nivolumab
+- (1466) Nizatidine; except when specified elsewhere in this schedule
+- (1467) Nomegestrol
+- (1468) Nomifensine
+- (1469) Noopept (and its stereoisomers)
+- (1470) Noradrenaline
+- (1471) Norandrostenolone
+- (1472) Norbolethone
+- (1473) Norclostebol
+- (1474) Nordazepam
+- (1475) Norelgestromin
+- (1476) Norethandrolone
+- (1477) Norethisterone; except when supplied for oral contraception to women who meet the clinical and eligibility criteria of the Pharmacy Council and the Pharmaceutical Society of New Zealand Incorporated approved training programme on oral contraception, when sold in the manufacturer’s original pack that has received the consent of the Minister or Director-General to their distribution as medicines, containing not more than 6 months’ supply by a registered pharmacist who has successfully completed the approved training programme
+- (1478) Norfloxacin
+- (1479) Norgestrel
+- (1480) Noribogaine
+- (1481) Normethandrone
+- (1482) Nortriptyline
+- (1483) Noxiptyline
+- (1484) Nusinersen
+- (1485) Nux vomica; except in medicines containing 1 milligram or less per litre or per kilogram of strychnine
+- (1486) Nystatin; except when specified elsewhere in this schedule
+- (1487) Obeticholic acid
+- (1488) Obinutuzumab
+- (1489) Ocrelizumab
+- (1490) Ocriplasmin
+- (1491) Octamylamine
+- (1492) Octatropine
+- (1493) Octreotide
+- (1494) Octyl nitrite
+- (1495) Oestradiol; except in medicines containing 10 micrograms or less per litre or per kilogram
+- (1496) Oestriol
+- (1497) Oestrogens
+- (1498) Oestrone; except in medicines containing 1 milligram or less per litre or per kilogram
+- (1499) Ofatumumab
+- (1500) Ofloxacin
+- (1501) Olanzapine
+- (1502) Olaparib
+- (1503) Olaratumab
+- (1504) Oleandomycin
+- (1505) Oleandrin
+- (1506) Olmesartan
+- (1507) Olodaterol
+- (1508) Olopatadine
+- (1509) Olsalazine
+- (1510) Omalizumab
+- (1511) Omberacetam
+- (1512) Ombitasvir
+- (1513) Omeprazole; except when specified elsewhere in this schedule
+- (1514) Ondansetron
+- (1515) Opipramol
+- (1516) Opium
+- (1517) Orciprenaline
+- (1518) Orlistat; except in medicines for weight control containing 120 milligrams or less per dose form
+- (1519) Ornidazole
+- (1520) Ornipressin
+- (1521) Orphenadrine
+- (1522) Orthopterin
+- (1523) Oseltamivir; except when specified elsewhere in this schedule
+- (1524) Osimertinib
+- (1525) Otilonium bromide
+- (1526) Ouabain
+- (1527) Ovandrotone
+- (1528) Oxabolone
+- (1529) Oxacillin
+- (1530) Oxaliplatin
+- (1531) Oxandrolone
+- (1532) Oxaprozin
+- (1533) Oxazepam
+- (1534) Oxazolam
+- (1535) Oxcarbazepine
+- (1536) Oxedrine; except in medicines containing 30 milligrams or less per recommended daily dose
+- (1537) Oxetacaine; except for internal use
+- (1538) Oxiconazole; except when specified elsewhere in this schedule
+- (1539) Oxiracetam (and its stereoisomers)
+- (1540) Oxitropium
+- (1541) Oxolamine
+- (1542) Oxolinic acid
+- (1543) Oxpentifylline
+- (1544) Oxprenolol
+- (1545) Oxybuprocaine; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (1546) Oxybutynin
+- (1547) Oxycodone
+- (1548) Oxymesterone
+- (1549) Oxymetholone
+- (1550) Oxyphenbutazone
+- (1551) Oxyphencyclimine
+- (1552) Oxyphenisatin; at all strengths
+- (1553) Oxyphenonium
+- (1554) Oxytetracycline
+- (1555) Oxytocin; except in medicines containing 1 microgram or less per litre or per kilogram
+- (1556) Ozanimod
+- (1557) Paclitaxel
+- (1558) Palbociclib
+- (1559) Palifermin
+- (1560) Paliperidone
+- (1561) Palivizumab
+- (1562) Palonosetron
+- (1563) Pamaquin
+- (1564) Pamidronic acid
+- (1565) Pancreatic enzymes; except in medicines containing 20 000 BP units or less of lipase activity
+- (1566) Pancuronium
+- (1567) Panitumumab
+- (1568) Panobinostat
+- (1569) Pantoprazole; except when specified elsewhere in this schedule
+- (1570) Papaveretum
+- (1571) Papaverine; for injection
+- (1572) Paracetamol; except when specified elsewhere in this schedule
+- (1573) Paraldehyde
+- (1574) Paramethadione
+- (1575) Paramethasone
+- (1576) Parecoxib
+- (1577) Paricalcitol
+- (1578) Paritabprevir
+- (1579) Paromomycin
+- (1580) Paroxetine
+- (1581) Pasireotide
+- (1582) Patent blue V; for injection when used in diagnostic procedures
+- (1583) Patiromer sorbitex calcium
+- (1584) Pazopanib
+- (1585) Pecazine
+- (1586) Pefloxacin
+- (1587) Pegaptanib
+- (1588) Pegaspargase
+- (1589) Pegfilgrastim
+- (1590) Peginterferon
+- (1591) Peginterferon beta-1a
+- (1592) Pegvisomant
+- (1593) Pembrolizumab
+- (1594) Pemetrexed
+- (1595) Pemoline
+- (1596) Pempidine
+- (1597) Penbutolol
+- (1598) Penciclovir; except when specified elsewhere in this schedule
+- (1599) Penicillamine
+- (1600) Pentaerythrityl tetranitrate
+- (1601) Pentagastrin
+- (1602) Pentamethonium
+- (1603) Pentamidine
+- (1604) Pentazocine
+- (1605) Penthienate
+- (1606) Pentolinium
+- (1607) Pentosan polysulfate sodium
+- (1608) Pentostatin
+- (1609) Pentoxifylline
+- (1610) Peramivir
+- (1611) Perampanel
+- (1612) Pergolide
+- (1613) Perhexiline
+- (1614) Pericyazine
+- (1615) Perindopril
+- (1616) Permethrin; except in medicines containing 5% or less
+- (1617) Perphenazine
+- (1618) Pertussis antigen
+- (1619) Pertussis (whooping cough) vaccine
+- (1620) Pertuzumab
+- (1621) Pethidine
+- (1622) Phenacemide
+- (1623) Phenacetin; except when present as an excipient
+- (1624) Phenaglycodol
+- (1625) Phenazone; except for external use
+- (1626) Phenazopyridine
+- (1627) Phenelzine
+- (1628) Pheneticillin
+- (1629) Phenformin
+- (1630) Phenglutarimide
+- (1631) Phenibut
+- (1632) Phenindione
+- (1633) Pheniramine; except when specified elsewhere in this schedule
+- (1634) Phenisatin
+- (1635) Phenobarbital
+- (1636) Phenol; for injection
+- (1637) Phenolphthalein
+- (1638) Phenoperidine
+- (1639) Phenoxybenzamine
+- (1640) Phenoxymethylpenicillin
+- (1641) Phensuximide
+- (1642) Phentermine
+- (1643) Phenthimentonium
+- (1644) Phentolamine
+- (1645) Phenylbutazone
+- (1646) Phenylephrine; except when specified elsewhere in this schedule
+- (1647) Phenylpiracetam
+- (1648) Phenylpropanolamine
+- (1649) Phenyltoloxamine
+- (1650) Phenytoin
+- (1651) Phleum pratense extract
+- (1652) Pholcodine; except when specified elsewhere in this schedule
+- (1653) Phosphodiesterase type 5 inhibitors; except when present as an unmodified, naturally occurring substance; except when specified elsewhere in this schedule
+- (1654) Phthalylsulfathiazole
+- (1655) Physostigmine
+- (1656) Pibrentasvir
+- (1657) Picibanil
+- (1658) Picric acid
+- (1659) Picrotoxin
+- (1660) Pilocarpine; except in medicines containing 0.025% or less
+- (1661) Pimecrolimus
+- (1662) Pimozide
+- (1663) Pinacidil
+- (1664) Pinazepam
+- (1665) Pindolol
+- (1666) Pioglitazone
+- (1667) Pipecuronium
+- (1668) Pipemidic acid
+- (1669) Pipenzolate
+- (1670) Piperacetam
+- (1671) Piperacillin
+- (1672) Piperidine
+- (1673) Piperidolate
+- (1674) Pipobroman
+- (1675) Pipothiazine
+- (1676) Pipradrol
+- (1677) Piracetam
+- (1678) Pirbuterol
+- (1679) Pirenoxine
+- (1680) Pirenzepine
+- (1681) Piretanide
+- (1682) Pirfenidone
+- (1683) Piroxicam; except for external use
+- (1684) Pirprofen
+- (1685) Pitavastatin
+- (1686) Pituitary hormones
+- (1687) Pivampicillin
+- (1688) Pizotifen
+- (1689) Plerixafor
+- (1690) Plicamycin
+- (1691) Plitidepsin
+- (1692) Pneumococcal vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
+- (1693) Podophyllotoxin; for internal use; for external use for the treatment of anogenital warts; for other external use in medicines containing more than 1%; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (1694) Podophyllum emodi; for internal use; for external use for the treatment of anogenital warts; for other external use in medicines containing more than 20% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (1695) Podophyllum peltatum; for internal use; for external use for the treatment of anogenital warts; for other external use in medicines containing more than 20% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (1696) Polatuzumab vedotin
+- (1697) Polidexide
+- (1698) Poliomyelitis vaccine
+- (1699) Polyacrylamide; in injections or implants for tissue augmentation or cosmetic use
+- (1700) Polyestradiol
+- (1701) Polylactic acid; in injections or implants for tissue augmentation or cosmetic use
+- (1702) Polymyxin
+- (1703) Polysulfated glycosaminoglycans; for injection except in intraocular viscoelastic products
+- (1704) Polythiazide
+- (1705) Pomalidomide
+- (1706) Ponatinib
+- (1707) Poractant alfa
+- (1708) Posaconazole
+- (1709) Potassium bromide
+- (1710) Potassium perchlorate
+- (1711) Practolol
+- (1712) Pradofloxacin
+- (1713) Pralatrexate
+- (1714) Pralidoxime
+- (1715) Pralmorelin
+- (1716) Pramipexole
+- (1717) Pramiracetam
+- (1718) Pramocaine
+- (1719) Prampine
+- (1720) Prasterone
+- (1721) Prasugrel
+- (1722) Pravastatin
+- (1723) Prazepam
+- (1724) Praziquantel
+- (1725) Prazosin
+- (1726) Prednisolone
+- (1727) Prednisone
+- (1728) Pregabalin
+- (1729) Pregnenolone
+- (1730) Prenalterol
+- (1731) Prenylamine
+- (1732) Prilocaine; for injection except when used as a local anaesthetic in practice by a dental therapist or an oral therapist registered with the Dental Council; except when specified elsewhere in this schedule
+- (1733) Primaquine
+- (1734) Primidone
+- (1735) Probenecid
+- (1736) Probucol
+- (1737) Procainamide
+- (1738) Procaine
+- (1739) Procaine penicillin
+- (1740) Procarbazine
+- (1741) Prochlorperazine; except when specified elsewhere in this schedule; except when sold for the treatment of nausea associated with emergency contraception by pharmacists or nurses accredited to sell levonorgestrel for emergency contraception
+- (1742) Procyclidine; except for dermal use in medicines containing 5% or less
+- (1743) Progesterone; except in medicines containing 1 milligram or less per litre or per kilogram
+- (1744) Progestogens
+- (1745) Proglumide
+- (1746) Proguanil
+- (1747) Prolintane
+- (1748) Promazine
+- (1749) Promethazine; except when specified elsewhere in this schedule
+- (1750) Promoxolane
+- (1751) Propafenone
+- (1752) Propamidine; except for ophthalmic use
+- (1753) Propanidid
+- (1754) Propantheline
+- (1755) Propetandrol
+- (1756) Propionibacterium acnes
+- (1757) Propofol
+- (1758) Propranolol; except in medicines containing 1 milligram or less per litre or per kilogram
+- (1759) Propylthiouracil
+- (1760) Propyphenazone
+- (1761) Proquazone
+- (1762) Proscillaridin
+- (1763) Prostaglandins
+- (1764) Protamine
+- (1765) Prothionamide
+- (1766) Prothipendyl
+- (1767) Protirelin
+- (1768) Protoveratrines
+- (1760) Protriptyline
+- (1770) Proxymetacaine; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (1771) Prucalopride
+- (1772) Pseudoephedrine
+- (1773) Pulmonaria spp; at all strengths
+- (1774) Pyrazinamide
+- (1775) Pyridinolcarbamate
+- (1776) Pyridostigmine
+- (1777) Pyridoxal; except in medicines containing 200 milligrams or less per recommended daily dose
+- (1778) Pyridoxamine; except in medicines containing 200 milligrams or less per recommended daily dose
+- (1779) Pyridoxine; except in medicines containing 200 milligrams or less per recommended daily dose
+- (1780) Pyrimethamine
+- (1781) Pyrvinium
+- (1782) Quazepam
+- (1783) Quetiapine
+- (1784) Quinagolide
+- (1785) Quinapril
+- (1786) Quinbolone
+- (1787) Quinethazone
+- (1788) Quinidine
+- (1789) Quinine; except in medicines containing 50 milligrams or less per recommended daily dose
+- (1790) Quinisocaine
+- (1791) Quinupristin
+- (1792) Rabeprazole
+- (1793) Rabies vaccine
+- (1794) Racetams; except when specified elsewhere in this schedule
+- (1795) Raloxifene
+- (1796) Raltegravir
+- (1797) Raltitrexed
+- (1798) Ramipril
+- (1799) Ramucirumab
+- (1800) Ranibizumab
+- (1801) Ranitidine; except when specified elsewhere in this schedule
+- (1802) Ranolazine
+- (1803) Rapacuronium
+- (1804) Rasagiline
+- (1805) Rasburicase
+- (1806) Rauwolfia serpentina
+- (1807) Rauwolfia vomitoria
+- (1808) Razoxane
+- (1809) Reboxetine
+- (1810) Recombinant human epidermal growth factor
+- (1811) Recombinant varicella zoster virus glycoprotein E antigen
+- (1812) Regorafenib
+- (1813) Remdesivir
+- (1814) Remestemcel-L
+- (1815) Remifentanil
+- (1816) Remoxipride
+- (1817) Repaglinide
+- (1818) Reserpine
+- (1819) Reslizumab
+- (1820) Retapamulin
+- (1821) Reteplase
+- (1822) Retigabine
+- (1823) Ribavirin
+- (1824) Ribociclib
+- (1825) Ridaforolimus
+- (1826) Rifabutin
+- (1827) Rifampicin
+- (1828) Rifamycin
+- (1829) Rifapentine
+- (1830) Rifaximin
+- (1831) Rilmazafone
+- (1832) Rilpivirine
+- (1833) Riluzole
+- (1834) Rimexolone
+- (1835) Rimiterol
+- (1836) Rimonabant
+- (1837) Riociguat
+- (1838) Ripretinib
+- (1839) Risankizumab
+- (1840) Risedronic acid
+- (1841) Risperidone
+- (1842) Ritodrine
+- (1843) Ritonavir
+- (1844) Rituximab
+- (1845) Rivaroxaban
+- (1846) Rivastigmine
+- (1847) Rizatriptan; except when specified elsewhere in this schedule
+- (1848) Rocuronium
+- (1849) Rofecoxib
+- (1850) Roflumilast
+- (1851) Rolipram (and its stereoisomers)
+- (1852) Rolitetracycline
+- (1853) Rolziracetam
+- (1854) Romidepsin
+- (1855) Romiplostim
+- (1856) Romosozumab
+- (1857) Ropinirole
+- (1858) Ropivacaine
+- (1859) Rosiglitazone
+- (1860) Rosoxacin
+- (1861) Rosuvastatin
+- (1862) Rotavirus vaccine
+- (1863) Rotigotine
+- (1864) Roxibolone
+- (1865) Roxithromycin
+- (1866) Rubella vaccine; except when administered, in combination with measles and mumps vaccines in a combination product the supply of which the Minister of Health has consented to, by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who complies with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course)
+- (1867) Ruboxistaurin
+- (1868) Rufinamide
+- (1869) Rupatadine
+- (1870) Ruxolitnib
+- (1871) Sabadilla; except in preparations containing 10 milligrams or less of total alkaloids of schoenocaulon officinale per litre or per kilogram
+- (1872) Sacubitril
+- (1873) Safinamide
+- (1874) Safrole; for internal use except in medicines containing 0.1% or less
+- (1875) Salbutamol
+- (1876) Salcatonin
+- (1877) Salmeterol
+- (1878) Sapropterin
+- (1879) Saquinavir
+- (1880) Sargramostim
+- (1881) Sarilumab
+- (1882) Saxagliptin
+- (1883) Schoenocaulon officinale; except in preparations containing 10 milligrams or less of total alkaloids of schoenocaulon officinale per litre or per kilogram
+- (1884) Scopolia carniolica
+- (1885) Sebelipase alfa
+- (1886) Secbutabarbital
+- (1887) Secobarbital
+- (1888) Secukinumab
+- (1889) Selective androgen receptor modulators
+- (1890) Seletracetam (and its stereoisomers)
+- (1891) Selegiline
+- (1892) Selenium; except when specified elsewhere in this schedule; except for oral use in medicines containing 150 micrograms or less per recommended daily dose
+- (1893) Selexipag
+- (1894) Semaglutide
+- (1895) Serelaxin
+- (1896) Sermorelin
+- (1897) Sertindole
+- (1898) Sertraline
+- (1899) Serum, dried human
+- (1900) Sevelamer
+- (1901) Sevoflurane
+- (1902) Sex hormones and all substances having sex hormone activity
+- (1903) Sialoepoetin
+- (1904) Sibutramine
+- (1905) Silandrone
+- (1906) Sildenafil and its structural analogues; except sildenafil in medicines for oral use containing 100 milligrams or less per dose unit when sold in the manufacturer’s original pack containing not more than 12 solid dosage units for the treatment of erectile dysfunction in males aged 35–70 years by a registered pharmacist who has successfully completed a training programme endorsed by the Pharmaceutical Society of New Zealand Incorporated
+- (1907) Silicones; for injection
+- (1908) Silodosin
+- (1909) Siltuximab
+- (1910) Silver sulfadiazine; except for external use in packs containing 50 grams or less
+- (1911) Simeprevir
+- (1912) Simvastatin
+- (1913) Siponimod
+- (1914) Sirolimus
+- (1915) Sisomicin
+- (1916) Sitagliptin
+- (1917) Sitaxentan
+- (1918) Sodium bromide
+- (1919) Sodium cellulose phosphate; for internal use
+- (1920) Sodium cromoglycate; except for nasal and ophthalmic use
+- (1921) Sodium morrhuate; for injection
+- (1922) Sodium nitroprusside
+- (1923) Sodium phenylbutyrate
+- (1924) Sodium phosphate; in oral laxative preparations
+- (1925) Sodium polystyrene sulphonate
+- (1926) Sodium tetradecyl sulphate; for injection
+- (1927) Sodium zirconium cyclosilicate
+- (1928) Sofosbuvir
+- (1929) Solasadine
+- (1930) Solifenacin
+- (1931) Somatostatin
+- (1932) Somatropin
+- (1933) Sonidegib
+- (1934) Sontoquine
+- (1935) Sorafenib
+- (1936) Sotalol
+- (1937) Sparfloxacin
+- (1938) Sparteine
+- (1939) Spectinomycin
+- (1940) Spiramycin
+- (1941) Spirapril
+- (1942) Spironolactone
+- (1943) Squill
+- (1944) Stanolone
+- (1945) Stanozolol
+- (1946) Staphylococcus aureus vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
+- (1947) Stavudine
+- (1948) Stenabolic (SR9009) and other synthetic REV-ERB agonists
+- (1949) Stenbolone
+- (1950) Steroid hormones
+- (1951) Stilboestrol
+- (1952) Stiripentol
+- (1953) Stramonium; except for oral use when specified elsewhere in this schedule; except datura stramonium or datura tatula for smoking or burning
+- (1954) Streptococcus beta-haemolyticus vaccine; except in oral vaccines for the prophylaxis of bacterial complications of colds
+- (1955) Streptodornase
+- (1956) Streptokinase
+- (1957) Streptomycin
+- (1958) Streptozocin
+- (1959) Strontium ranelate
+- (1960) Strophanthins
+- (1961) Strophanthus spp
+- (1962) Strychnos spp; except in medicines containing 1 milligram or less per litre or per kilogram of strychnine
+- (1963) Styramate
+- (1964) Succimer
+- (1965) Sufentanil
+- (1966) Sugammadex
+- (1967) Sulbactam
+- (1968) Sulconazole; except for dermal use
+- (1969) Sulfacetamide; except for ophthalmic use in medicines containing 10% or less
+- (1970) Sulfadiazine; except silver sulfadiazine for external use in pack sizes of 50 grams or less
+- (1971) Sulfadimethoxine
+- (1972) Sulfadimidine
+- (1973) Sulfadoxine
+- (1974) Sulfafurazole
+- (1975) Sulfaguanidine
+- (1976) Sulfamerazine
+- (1977) Sulfamethizole
+- (1978) Sulfamethoxazole
+- (1979) Sulfamethoxydiazine
+- (1980) Sulfamethoxypyridazine
+- (1981) Sulfametrole
+- (1982) Sulfamonomethoxine
+- (1983) Sulfamoxole
+- (1984) Sulfaphenazole
+- (1985) Sulfapyridine
+- (1986) Sulfasalazine
+- (1987) Sulfathiazole
+- (1988) Sulfatroxazole
+- (1989) Sulfinpyrazone
+- (1990) Sulfomyxin
+- (1991) Sulfonmethane
+- (1992) Sulindac
+- (1993) Sultamicillin
+- (1994) Sulthiame
+- (1995) Sumatriptan; except when specified elsewhere in this schedule
+- (1996) Sunifiram
+- (1997) Sunitinib
+- (1998) Suprofen
+- (1999) Suvorexant
+- (2000) Sutilains
+- (2001) Suxamethonium
+- (2002) Suxethonium
+- (2003) T cell receptor antibody
+- (2004) Tacrine
+- (2005) Tacrolimus
+- (2006) Tadalafil and its structural analogues
+- (2007) Tafamidis
+- (2008) Tafenoquine succinate
+- (2009) Tafluprost
+- (2010) Talazoparib
+- (2011) Taliglucerase alfa
+- (2012) Talimogene laherparepvec
+- (2013) Tamoxifen
+- (2014) Tamsulosin
+- (2015) Tanacetum vulgare; except in medicines containing 0.8% or less of oil of tansy
+- (2016) Tapentadol
+- (2017) Tasonermin
+- (2018) Tazarotene
+- (2019) Tazobactam
+- (2020) Teduglutide
+- (2021) Tegafur
+- (2022) Tegaserod
+- (2023) Teicoplanin
+- (2024) Telaprevir
+- (2025) Telbivudine
+- (2026) Telithromycin
+- (2027) Telmisartan
+- (2028) Telotristat ethyl
+- (2029) Temazepam
+- (2030) Temozolomide
+- (2031) Temsirolimus
+- (2032) Tenecteplase
+- (2033) Teniposide
+- (2034) Tenofovir
+- (2035) Tenoxicam
+- (2036) Terazosin
+- (2037) Terbinafine; except when specified elsewhere in this schedule
+- (2038) Terbutaline
+- (2039) Terfenadine
+- (2040) Teriflunomide
+- (2041) Teriparatide
+- (2042) Terlipressin
+- (2043) Terodiline
+- (2044) Teropterin
+- (2045) Tesamorelin
+- (2046) Testolactone
+- (2047) Testosterone; except in medicines containing 1 milligram or less per litre or per kilogram
+- (2048) Tetanus antitoxin
+- (2049) Tetanus toxoid
+- (2050) Tetanus vaccine
+- (2051) Tetrabenazine
+- (2052) Tetracosactrin
+- (2053) Tetracycline
+- (2054) Tetraethylammonium
+- (2055) Tetrahydrocannabinol
+- (2056) Tetrazepam
+- (2057) Tetroxoprim
+- (2058) Thalidomide
+- (2059) Thenyldiamine
+- (2060) Theophylline; except when specified elsewhere in this schedule
+- (2061) Thevetia peruviana
+- (2062) Thevetin
+- (2063) Thiambutosine
+- (2064) Thiazosulfone
+- (2065) Thiethylperazine
+- (2066) Thioacetazone
+- (2067) Thiocarlide
+- (2068) Thioguanine
+- (2069) Thiomesterone
+- (2070) Thiopentone
+- (2071) Thiopropazate
+- (2072) Thioproperazine
+- (2073) Thioridazine
+- (2074) Thiotepa
+- (2075) Thiothixene
+- (2076) Thiouracil
+- (2077) Thiourea; except in medicines containing 0.1% or less
+- (2078) Thymosin beta-4
+- (2079) Thymoxamine
+- (2080) Thyroid
+- (2081) Thyrotrophin
+- (2082) Thyrotrophin-releasing factor
+- (2083) Thyroxine; except in medicines containing 10 micrograms or less per litre or per kilogram
+- (2084) Tiagabine
+- (2085) Tianeptine
+- (2086) Tiaprofenic acid
+- (2087) Tiaramide
+- (2088) Tibolone
+- (2089) Ticagrelor
+- (2090) Ticarcillin
+- (2091) Ticlopidine
+- (2092) Tiemonium
+- (2093) Tienilic acid
+- (2094) Tigecycline
+- (2095) Tigloidine
+- (2096) Tiletamine
+- (2097) Tilidine
+- (2098) Tilmanocept
+- (2099) Tiludronic acid
+- (2100) Timbetasin
+- (2101) Timolol
+- (2102) Tinidazole
+- (2103) Tinzaparin
+- (2104) Tioconazole; except when specified elsewhere in this schedule
+- (2105) Tiotropium
+- (2106) Tipepidine
+- (2107) Tipiracil
+- (2108) Tiprinavir
+- (2109) Tirilazad
+- (2110) Tirofiban
+- (2111) Tivozanib
+- (2112) Tizanidine
+- (2113) Tobramycin
+- (2114) Tocainide
+- (2115) Tocilizumab
+- (2116) Tofacitinib
+- (2117) Tolazamide
+- (2118) Tolazoline
+- (2119) Tolbutamide
+- (2120) Tolcapone
+- (2121) Tolfenamic acid
+- (2122) Tolmetin
+- (2123) Tolonium
+- (2124) Tolpropamine
+- (2125) Tolrestat
+- (2126) Tolterodine
+- (2127) Tolvaptan
+- (2128) Topiramate
+- (2129) Topotecan
+- (2130) Torasemide
+- (2131) Toremifene
+- (2132) Toxoids; for injection
+- (2133) Tramadol
+- (2134) Trametinib dimethyl sulfoxide
+- (2135) Trandolapril
+- (2136) Tranexamic acid
+- (2137) Tranylcypromine
+- (2138) Trastuzumab
+- (2139) Trastuzumab emtansine
+- (2140) Travoprost
+- (2141) Trazodone
+- (2142) Trenbolone
+- (2143) Treosulphan
+- (2144) Treprostinil
+- (2145) Trestolone
+- (2146) Tretamine
+- (2147) Tretinoin
+- (2148) Triacetyloleandomycin
+- (2149) Triamcinolone; except when specified elsewhere in this schedule
+- (2150) Triamterene
+- (2151) Triaziquone
+- (2152) Triazolam
+- (2153) Trichlormethiazide
+- (2154) Trichloroacetic acid; except for external use in medicines containing 12.5% or less for the treatment of warts other than anogenital warts
+- (2155) Trichloroethylene
+- (2156) Trichodesma africana; at all strengths
+- (2157) Triclofos
+- (2158) Tricyclamol
+- (2159) Tridihexethyl
+- (2160) Trientine
+- (2161) Trifluoperazine
+- (2162) Trifluperidol
+- (2163) Triflupromazine
+- (2164) Trifluridine
+- (2165) Trimeprazine; except when specified elsewhere in this schedule
+- (2166) Trimetaphan
+- (2167) Trimethoprim; except in medicines for oral use containing 300 milligrams or less per dose unit when sold in a pack of 3 solid dosage units to a woman aged 16–65 years for the treatment of an uncomplicated urinary tract infection by a registered pharmacist who has successfully completed the New Zealand College of Pharmacists’ training in the treatment of urinary tract infections
+- (2168) Trimipramine
+- (2169) Trimustine
+- (2170) Trinitrophenol
+- (2171) Trioxysalen
+- (2172) Triparanol; at all strengths
+- (2173) Triple antigen vaccine
+- (2174) Triprolidine; except when specified elsewhere in this schedule
+- (2175) Triptorelin
+- (2176) Troglitazone
+- (2177) Trometamol; for injection in medicines containing more than 3%
+- (2178) Tropicamide; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (2179) Tropisetron
+- (2180) Trovafloxacin
+- (2181) Troxidone
+- (2182) Tryptophan; except in medicines containing 100 milligrams or less per recommended daily dose; except in parenteral nutrition replacement preparations
+- (2183) Tuberculin
+- (2184) Tuberculosis vaccine
+- (2185) Tubocurarine
+- (2186) Tucatinib
+- (2187) Tulobuterol
+- (2188) Typhoid vaccine
+- (2189) Ulipristal
+- (2190) Umeclidinium bromide
+- (2191) Unifiram
+- (2192) Unoprostone
+- (2193) Upadacitinib
+- (2194) Uracil
+- (2195) Urapidil
+- (2196) Urethane
+- (2197) Urofollitropin
+- (2198) Urokinase
+- (2199) Ursodeoxycholic acid
+- (2200) Ustekinumab
+- (2201) Vaccines; except when specified elsewhere in this schedule
+- (2202) Vaccinia virus vaccine
+- (2203) Valaciclovir
+- (2204) Valdecoxib
+- (2205) Valganciclovir
+- (2206) Valnoctamide
+- (2207) Valproic acid
+- (2208) Valsartan
+- (2209) Vancomycin
+- (2210) Vandetanib
+- (2211) Vardenafil and its structural analogues
+- (2212) Varenicline
+- (2213) Varicella vaccine; except when administered for the prevention of herpes zoster (shingles) to a person 50 years of age or over by a registered pharmacist who has successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who complies with the immunisation standards of the Ministry of Health (but excluding a vaccinator who has completed the Provisional Vaccinator Foundation Course)
+- (2214) Vasopressin
+- (2215) Vecuronium
+- (2216) Vedolizumab
+- (2217) Velaglucerase alfa
+- (2218) Velpatasvir
+- (2219) Vemurafenib
+- (2220) Venetoclax
+- (2221) Venlafaxine
+- (2222) Verapamil
+- (2223) Veratrum spp
+- (2224) Vernakalant
+- (2225) Verteporfin
+- (2226) Veruprevir
+- (2227) Vidarabine
+- (2228) Vigabatrin
+- (2229) Vilanterol
+- (2230) Vildagliptin
+- (2231) Viloxazine
+- (2232) Vinblastine
+- (2233) Vincamine
+- (2234) Vincristine
+- (2235) Vindesine
+- (2236) Vinflunine
+- (2237) Vinorelbine
+- (2238) Vinyl ether
+- (2239) Virginiamycin
+- (2240) Vismodegib
+- (2241) Visnadine
+- (2242) Vitamin A; except for internal use in medicines containing 3 milligrams or less of retinol equivalents per recommended daily dose; except in parenteral nutrition replacement preparations; except for external use in medicines containing 1% or less
+- (2243) Vitamin D; except for external use; except for internal use in medicines containing 25 micrograms or less per recommended daily dose; except in parenteral nutrition replacement preparations
+- (2244) Voglibose
+- (2245) Vorapaxar
+- (2246) Voretigene neparvovec
+- (2247) Voriconazole
+- (2248) Vorinostat
+- (2249) Vortioxetine
+- (2250) Voxilaprevir
+- (2251) Warfarin
+- (2252) Xamoterol
+- (2253) Xanthinol nicotinate
+- (2254) Ximelagatran
+- (2255) Xipamide
+- (2256) Yellow fever vaccine
+- (2257) Yohimbine
+- (2258) Zafirlukast
+- (2259) Zalcitabine
+- (2260) Zaleplon
+- (2261) Zanamivir
+- (2262) Zidovudine
+- (2263) Zimeldine
+- (2264) Zinc; except for internal use in medicines containing 25 milligrams or less per recommended daily dose; except for internal use in medicines containing 50 milligrams or less and more than 25 milligrams per recommended daily dose in packs that have received the consent of the Minister or the Director-General to their distribution as general sale medicines, when sold in the manufacturer’s original pack and when labelled with a statement that the product may be dangerous if taken in large amounts or for long periods; except for external use when in medicines containing 5% or less; except in parenteral nutrition replacement preparations
+- (2265) Ziprasidone
+- (2266) Zoledronic acid
+- (2267) Zolmitriptan; except when specified elsewhere in this schedule
+- (2268) Zolpidem
+- (2269) Zonisamide
+- (2270) Zopiclone
+- (2271) Zoster immunoglobulin, human
+- (2272) Zoxazolamine
+- (2273) Zuclopenthixol
 
-<a id="DLM96879"></a>
+<a id="LMS542063"></a>
 
 ### Part 2 Restricted medicines
 
@@ -4316,10 +4393,10 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (16) Clemastine; for oral use
 - (17) Clobetasone; for dermal use in medicines containing 0.05% or less and in packs containing not more than 30 grams that have received the consent of the Minister or the Director-General to their distribution as restricted medicines, when sold in the manufacturer’s original pack
 - (18) Clotrimazole; for vaginal use
-- (19) Codeine; in medicines for oral use containing not more than 15 milligrams of codeine per solid dosage unit or per dose of liquid with a maximum daily dose not exceeding 100 milligrams of codeine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means or in a yield that would constitute a risk to health, for use as an analgesic and when sold in a pack of not more than 5 days’ supply, approved by the Minister or the Director-General for distribution as a restricted medicine
-- (20) Cyclizine; for oral use other than in medicines used for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 6 dosage units; for oral use in medicines used for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
-- (21) Cyproheptadine; for oral use
-- (22) Dexchlorpheniramine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (19) Cyclizine; for oral use other than in medicines used for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 6 dosage units; for oral use in medicines used for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (20) Cyproheptadine; for oral use
+- (21) Dexchlorpheniramine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (22) Dextromethorphan; in liquid form when in packs containing not more than 600 milligrams and with a recommended daily dose of not more than 120 milligrams; in medicines for the treatment of symptoms of cough and cold in adults and children aged six years and over
 - (23) Di-iodohydroxy quinoline; for vaginal use
 - (24) Diclofenac; in solid dose form in medicines containing 25 milligrams or less and more than 12.5 milligrams per dose form in packs containing not more than 30 tablets or capsules
 - (25) Dimenhydrinate; for oral use in medicines for adults and children over 2 years of age; except when specified elsewhere in this schedule
@@ -4359,31 +4436,32 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (59) Orlistat; in medicines for weight control containing 120 milligrams or less per dose form
 - (60) Oseltamivir; in solid dosage forms for oral use containing 75 milligrams in a pack size of up to 10 dosage units for the treatment or prophylaxis of influenza in adults and children aged 13 years and older who have been exposed to the influenza virus
 - (61) Oxiconazole; for vaginal use
-- (62) Pheniramine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
-- (63) Pneumococcal vaccine; in oral vaccines for the prophylaxis of bacterial complications of colds
-- (64) Podophyllotoxin; for external use for the treatment of warts other than anogenital warts in medicines containing 1% or less and more than 0.5%; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (65) Podophyllum emodi; for external use for the treatment of warts other than anogenital warts in medicines containing 20% or less and more than 10% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (66) Podophyllum peltatum; for external use for the treatment of warts other than anogenital warts in medicines containing 20% or less and more than 10% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (67) Prochlorperazine; in packs containing not more than 10 tablets or capsules for the treatment of nausea associated with migraine
-- (68) Promethazine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
-- (69) Rizatriptan; for oral use in medicines for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms, when in wafers containing 5 milligrams or less per wafer and when sold in a pack containing not more than 2 wafers approved by the Minister or the Director-General for distribution as a restricted medicine
-- (70) Salicylic acid; except in medicines for dermal use containing 40% or less
-- (71) Santonin
-- (72) Sodium phosphate; in oral preparations for bowel cleansing prior to diagnostic, medical, or surgical procedures
-- (73) Sodium picosulphate; in oral preparations for bowel cleansing prior to diagnostic, medical, or surgical procedures
-- (74) Staphyloccocus aureus vaccine; in oral vaccines for the prophylaxis of bacterial complications of colds
-- (75) Stramonium; for oral use in liquid form; in solid dose form in medicines containing more than 0.3 milligrams per dose or more than 1.2 milligrams per recommended daily dose
-- (76) Streptococcus beta-haemolyticus vaccine; in oral vaccines for the prophylaxis of bacterial complications of colds
-- (77) Sulfacetamide; for ophthalmic use in medicines containing 10% or less
-- (78) Sumatriptan; for oral use in medicines for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms when in tablets containing 50 milligrams or less per tablet and when sold in a pack containing not more than 2 tablets that has received the consent of the Minister or the Director-General to its sale as a restricted medicine
-- (79) Theophylline; in liquid form for oral use in medicines containing 2% or less
-- (80) Tioconazole; for vaginal use
-- (81) Triamcinolone; for buccal use in medicines containing 0.1% or less of triamcinolone acetonide and in pack sizes of 5 grams or less
-- (82) Trimeprazine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
-- (83) Triprolidine; for oral use in medicines for adults and children over 2 years of age; except when specified elsewhere in this schedule
-- (84) Zolmitriptan; in a pre-filled nasal spray device containing not more than 5 milligrams of zolmitriptan, for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms and when sold in a pack of not more than 2 devices approved by the Minister or the Director-General for distribution as a restricted medicine
+- (62) Paracetamol; in modified-release forms containing 665 milligrams or less
+- (63) Pheniramine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (64) Pneumococcal vaccine; in oral vaccines for the prophylaxis of bacterial complications of colds
+- (65) Podophyllotoxin; for external use for the treatment of warts other than anogenital warts in medicines containing 1% or less and more than 0.5%; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (66) Podophyllum emodi; for external use for the treatment of warts other than anogenital warts in medicines containing 20% or less and more than 10% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (67) Podophyllum peltatum; for external use for the treatment of warts other than anogenital warts in medicines containing 20% or less and more than 10% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (68) Prochlorperazine; in packs containing not more than 10 tablets or capsules for the treatment of nausea associated with migraine
+- (69) Promethazine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (70) Rizatriptan; for oral use in medicines for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms, when in wafers containing 5 milligrams or less per wafer and when sold in a pack containing not more than 2 wafers approved by the Minister or the Director-General for distribution as a restricted medicine
+- (71) Salicylic acid; except in medicines for dermal use containing 40% or less
+- (72) Santonin
+- (73) Sodium phosphate; in oral preparations for bowel cleansing prior to diagnostic, medical, or surgical procedures
+- (74) Sodium picosulphate; in oral preparations for bowel cleansing prior to diagnostic, medical, or surgical procedures
+- (75) Staphyloccocus aureus vaccine; in oral vaccines for the prophylaxis of bacterial complications of colds
+- (76) Stramonium; for oral use in liquid form; in solid dose form in medicines containing more than 0.3 milligrams per dose or more than 1.2 milligrams per recommended daily dose
+- (77) Streptococcus beta-haemolyticus vaccine; in oral vaccines for the prophylaxis of bacterial complications of colds
+- (78) Sulfacetamide; for ophthalmic use in medicines containing 10% or less
+- (79) Sumatriptan; for oral use in medicines for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms when in tablets containing 50 milligrams or less per tablet and when sold in a pack containing not more than 2 tablets that has received the consent of the Minister or the Director-General to its sale as a restricted medicine
+- (80) Theophylline; in liquid form for oral use in medicines containing 2% or less
+- (81) Tioconazole; for vaginal use
+- (82) Triamcinolone; for buccal use in medicines containing 0.1% or less of triamcinolone acetonide and in pack sizes of 5 grams or less
+- (83) Trimeprazine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (84) Triprolidine; for oral use in medicines for adults and children over 2 years of age; except when specified elsewhere in this schedule
+- (85) Zolmitriptan; in a pre-filled nasal spray device containing not more than 5 milligrams of zolmitriptan, for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms and when sold in a pack of not more than 2 devices approved by the Minister or the Director-General for distribution as a restricted medicine
 
-<a id="DLM96881"></a>
+<a id="LMS542064"></a>
 
 ### Part 3 Pharmacy-only medicines
 
@@ -4408,11 +4486,11 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (19) Benzydamine; for external use except for oromucosal or topical use
 - (20) Bephenium
 - (21) Bifonazole; except when specified elsewhere in this schedule; except for dermal use in medicines for tinea pedis only or in shampoos containing 1% or less or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (22) Bilastine; in divided solid dosage forms for oral use containing 20 milligrams or less for the treatment of the symptoms of allergic rhinoconjunctivitis (seasonal and perennial) and urticaria when sold in a pack containing not more than 30 dosage units
+- (22) Bilastine; in divided solid dosage forms for oral use containing 20 milligrams or less for the treatment of the symptoms of allergic rhinoconjunctivitis (seasonal and perennial)
 - (23) Bisacodyl
 - (24) Bromhexine
 - (25) Brompheniramine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing brompheniramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
-- (26) Budesonide; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age in aqueous nasal sprays delivering up to 50 micrograms per actuation and when the maximum recommended daily dose is no greater than 400 micrograms (200 micrograms per nostril) in a pack containing 200 actuations or less
+- (26) Budesonide; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age in aqueous nasal sprays delivering up to 64 micrograms per actuation and when the maximum recommended daily dose is no greater than 400 micrograms (200 micrograms per nostril)
 - (27) Carbetapentane; except in medicines containing 0.5% or less
 - (28) Carbocisteine
 - (29) Cetirizine; for oral use except in divided solid dosage forms for oral use containing 10 milligrams or less of cetirizine hydrochloride per dose form for the treatment of seasonal allergic rhinitis when sold in the manufacturer’s original pack containing not more than 5 days’ supply
@@ -4425,148 +4503,147 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (36) Cinnamedrine
 - (37) Clotrimazole; for external use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
 - (38) Cocaine; in medicines for oral use, containing not more than 0.1% of cocaine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means or in a yield that would constitute a risk to health, and when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
-- (39) Codeine; in medicines for oral use, containing not more than 15 milligrams of codeine per solid dosage unit or per dose of liquid with a maximum daily dose not exceeding 100 milligrams of codeine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means or in a yield that would constitute a risk to health, for the treatment of the symptoms of cough and cold and when sold in a pack of not more than 6 days’ supply, approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
-- (40) Colocynth
-- (41) Creosote; except in medicines containing 10% or less
-- (42) Cresols; except in medicines containing 3% or less
-- (43) Datura spp; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
-- (44) Delphinium staphisagria; except in medicines containing 0.2% or less
-- (45) Desloratadine; for oral use
-- (46) Dexchlorpheniramine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing dexchlorpheniramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
-- (47) Dextromethorphan; in liquid form containing more than 0.25% or in solid dose form containing more than 15 milligrams per dose form when in packs containing not more than 600 milligrams and with a recommended daily dose of not more than 120 milligrams; in medicines for the treatment of the symptoms of cough and cold in children aged 6–12 years; except in liquid form containing 0.25% or less in solid dose form containing 15 milligrams or less per dose form when in packs containing not more than 600 milligrams and with a recommended daily dose of not more than 120 milligrams
-- (48) Dibrompropamidine; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (49) Diclofenac; in solid dose form in medicines containing 12.5 milligrams or less per dose form in packs containing not more than 30 tablets or capsules and with a recommended daily dose of not more than 75 milligrams
-- (50) Diphenoxylate; in liquid form containing in each millilitre not more than 0.5 milligrams of diphenoxylate calculated as base and not less than 5 micrograms of atropine sulphate; in solid dose form containing not more than 2.5 milligrams of diphenoxylate calculated as base and not less than 5 micrograms of atropine sulphate
-- (51) Dimenhydrinate; for oral use in a sealed container of not more than 10 tablets or capsules for the prevention or treatment of motion sickness in adults or children over 2 years of age except when sold at a transport terminal or aboard a ship or an aircraft
-- (52) Diphenhydramine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing diphenhydramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant; for oral use in a sealed container of not more than 10 tablets or capsules for the prevention or treatment of motion sickness in adults and children over 2 years of age except when sold at a transport terminal or aboard a ship or an aircraft
-- (53) Doxylamine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing doxylamine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
-- (54) Duboisia leichhardtii; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
-- (55) Duboisia myoporides; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
-- (56) Econazole; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (57) Esomeprazole; in oral preparations containing 20 milligrams or less per dosage unit for the relief of heartburn and other symptoms of gastro-oesophageal reflux disease, in packs containing not more than 14 days’ supply
-- (58) Etafedrine
-- (59) Ether; in medicines containing more than 10%; except in medicines containing 10% or less
-- (60) Etofenamate; for external use
-- (61) Famotidine; for the symptomatic relief of heartburn, dyspepsia, and hyperacidity or to be used on the recommendation of a registered medical practitioner, when sold in the manufacturer’s original pack containing not more than 14 days’ supply
-- (62) Felbinac; for external use
-- (63) Fexofenadine; for oral use except for the treatment of seasonal allergic rhinitis in adults and children 12 years of age and over when in capsules containing 60 milligrams or less of fexofenadine hydrochloride or in tablets containing 120 milligrams or less of fexofenadine hydrochloride with a maximum daily dose of 120 milligrams when sold in the manufacturer’s original pack containing 10 dosage units or less and not more than 5 days’ supply
-- (64) Fluorides; for internal use in medicines containing 0.5 milligrams or less per dose unit; except in parenteral nutrition replacement preparations; for external use in liquid form in medicines containing 1 gram or less per litre or per kilogram and when sold in packs approved by the Minister or the Director-General for distribution as pharmacy-only medicines except in medicines containing 220 milligrams or less per litre or per kilogram and in packs containing not more than 120 milligrams of total fluoride; except when supplied to any dental professional registered with the Dental Council; except in medicines containing 15 milligrams or less per litre or per kilogram
-- (65) Flurbiprofen; in locally acting oromucosal preparations containing 10 milligrams or less per dosage unit
-- (66) Fluticasone; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age when in aqueous nasal sprays delivering up to 50 micrograms per actuation with a maximum recommended daily dose of 200 micrograms (as a single dose) in a pack containing 200 actuations or less
-- (67) Folic acid; for oral use in medicines containing more than 500 micrograms per recommended daily dose; except for oral use in medicines containing 500 micrograms or less per recommended daily dose; except in parenteral nutrition replacement preparations
-- (68) Folinic acid; for oral use in medicines containing more than 500 micrograms per recommended daily dose; except for oral use in medicines containing 500 micrograms or less per recommended daily dose
-- (69) Formaldehyde; except in medicines containing 5% or less
-- (70) Gelsemium sempervirens; except in medicines containing 1 milligram or less per litre or per kilogram
-- (71) Glutaraldehyde
-- (72) Hexachlorophane; in medicines containing 3% or less but more than 0.75%; except in medicines containing 0.75% or less
-- (73) Hydrocortisone and hydrocortisone acetate but no other esters of hydrocortisone; for dermal use in medicines containing 0.5% or less by weight of hydrocortisone base with no other active ingredient except an antifungal and in a quantity of 30 grams or less or 30 millilitres or less per container; in rectal medicines containing 0.5% or less by weight of hydrocortisone base and in combination with a local anaesthetic and in a quantity of 35 grams or less per container or 12 suppositories or fewer per pack
-- (74) Hydrocyanic acid; for oral use in packs containing 5 milligrams or less and more than 0.5 milligrams; except in medicines containing 1 microgram or less per litre or per kilogram; except for oral use in packs containing 0.5 milligrams or less
-- (75) Hydroquinone; for external use in medicines containing 2% or less except in hair preparations containing 1% or less
-- (76) Hyoscine; for transdermal use in medicines containing 2 milligrams or less of total solanaceous alkaloids per dose unit; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
-- (77) Hyoscyamine; for external use in medicines containing 0.03% or less of total solanaceous alkaloids; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
-- (78) Hyoscyamus niger; for oral use in liquid form in medicines containing 0.03% or less (300 micrograms or less of total solanaceous alkaloids per litre or per kilogram) and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids or in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose except in packs containing 30 micrograms or less of total solanaceous alkaloids
-- (79) Ibuprofen; for oral use in liquid form with a recommended daily dose of not more than 1.2 grams for the relief of pain and reduction of fever or inflammation when sold in the manufacturer’s original pack containing not more than 8 grams; for oral use in solid dose form containing not more than 200 milligrams per dose form and with a recommended daily dose of not more than 1.2 grams when sold in the manufacturer’s original pack containing not more than 100 dose units; except in divided solid dosage forms for oral use containing 200 milligrams or less per dose form with a recommended daily dose of not more than 1.2 grams and when sold in the manufacturer’s original pack containing not more than 25 dose units; except for external use
-- (80) Indanazoline
-- (81) Indomethacin; for external use in medicines containing 1% or less; except in medicines containing 1 milligram or less per litre or per kilogram
-- (82) Iodine; except for external use in medicines containing 2.5% or less; for internal use in medicines containing less than 300 micrograms per recommended daily dose
-- (83) Ipecacuanha; in medicines containing 0.2% or less of emetine and 40 micrograms or more of ipecacuanha alkaloids per recommended dose for the treatment of the symptoms of cough and cold in children aged 6–12 years; except in medicines containing less than 40 micrograms of ipecacuanha alkaloids per recommended dose for the treatment of the symptoms of cough and cold in children aged 6–12 years
-- (84) Ipomoea spp; except ipomoea batatas
-- (85) Ipratropium; for nasal use
-- (86) Iron; for oral use either in medicines containing more than 24 milligrams per recommended daily dose or in medicines containing more than 5 milligrams per dose unit and more than 750 milligrams of iron per pack; except in parenteral nutrition replacement preparations; except for oral use in medicines containing 24 milligrams or less per recommended daily dose in medicines containing not more than 5 milligrams per dose unit; except for oral use in medicines containing 24 milligrams or less per recommended daily dose in medicines containing more than 5 milligrams per dose unit in packs containing not more than 750 milligrams of iron
-- (87) Isoconazole; for dermal use except when sold in practice by a podiatrist registered with the Podiatrists Board
-- (88) Isopropamide; for dermal use in preparations containing 2% or less
-- (89) Jalap resin
-- (90) Ketoconazole; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board; except in medicines for treatment of the scalp containing 1% or less
-- (91) Ketotifen; for ophthalmic use in medicines containing 0.025% or less except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (92) Leucovorin; in medicines containing more than 500 micrograms per recommended daily dose
-- (93) Levocabastine; for nasal use; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (94) Levocetirizine; for oral use
-- (95) Lignocaine; for urethral use; for external use in medicines containing 10% or less and more than 2%
-- (96) Lindane; for external use in medicines containing 2% or less
-- (97) Lithium; for dermal use in medicines containing 1% or less but more than 0.01%; except for dermal use in medicines containing 0.01% or less
-- (98) Lobelia inflata; except in medicines for smoking or burning
-- (99) Lobeline; except when in medicines for smoking or burning
-- (100) Lodoxamide; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (101) Loperamide; in packs containing not more than 20 tablets or capsules; except in divided solid dosage forms for oral use containing 2 milligrams or less of loperamide per dosage form when sold in a pack containing not more than 8 dosage forms approved by the Minister or the Director-General for distribution as a general sales medicine for the symptomatic treatment of acute non-specific diarrhoea
-- (102) Loratadine; for oral use; except in divided solid dosage forms for oral use containing 10 milligrams or less per dose form for the treatment of seasonal allergic rhinitis when sold in the manufacturer’s original pack containing not more than 10 days’ supply
-- (103) Macrogols; in preparations for oral use as a liquid concentrate for laxative use
-- (104) Mebendazole
-- (105) Meclozine; in a sealed container of not more than 12 tablets or capsules for the prevention or treatment of travel sickness except when sold at a transport terminal or aboard a ship or aircraft
-- (106) Mefenamic acid; in solid dose form in packs containing not more than 30 tablets or capsules for the treatment of dysmenorrhoea
-- (107) Mepyramine; for dermal use; except for external use in medicines containing 2% or less in packs not exceeding 25 grams
-- (108) Mercuric oxide; for ophthalmic use
-- (109) Mercurochrome; in preparations for external use containing 2% or less
-- (110) Mercury; for external use in medicines containing 0.5% or less; except in medicines containing 1 milligram or less per litre or per kilogram
-- (111) Methoxamine; for external use in medicines containing more than 1%; except for external use in medicines containing 1% or less
-- (112) Methoxyphenamine
-- (113) Methylephedrine
-- (114) Miconazole; for external use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (115) Minoxidil; for dermal use in medicines containing 5% or less
-- (116) Mometasone; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age in aqueous nasal sprays delivering up to 50 micrograms per actuation when the maximum recommended daily dose is no greater than 200 micrograms (as a single dose) in a pack containing 200 actuations or less
-- (117) Morphine; in medicines for oral use containing not more than 0.2% of morphine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means or in a yield that would constitute a risk to health, when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
-- (118) Naphazoline; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (119) Naproxen; in solid dose form containing 250 milligrams or less per dose form in packs of not more than 30 tablets or capsules
-- (120) Niclosamide
-- (121) Nicotine; for inhalation except when sold from a smoking cessation clinic run under the auspices of a registered medical practitioner, nurse, pharmacist, or psychologist
-- (122) Nizatidine; in medicines for the symptomatic relief of heartburn, dyspepsia, and hyperacidity or to be used on the recommendation of a registered medical practitioner, when sold in the manufacturer’s original pack containing not more than 14 days’ supply
-- (123) Noscapine
-- (124) Nystatin; for dermal use except when sold in practice by a podiatrist registered with the Podiatrists Board; except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (125) Omeprazole; in divided solid dosage forms for oral use containing 20 milligrams or less with a maximum daily dose of 20 milligrams for the short-term symptomatic relief of gastric reflux-like symptoms in sufferers aged 18 years and over when sold in the manufacturer’s original pack containing not more than 28 dosage units
-- (126) Opium; in medicines for oral use containing not more than 0.2% of morphine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means, or in a yield that would constitute a risk to health, when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
-- (127) Oxetacaine; for internal use
-- (128) Oxiconazole; for dermal use except in medicines for tinea pedis only
-- (129) Oxymetazoline; except for nasal use when sold at an airport; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; except for nasal use in medicines containing 0.05% or less when sold in the manufacturer’s original pack with a pack size of 20 millilitres or less
-- (130) Pantoprazole; in divided solid dosage forms for oral use containing 20 milligrams or less with a maximum daily dose of 20 milligrams for the short-term symptomatic relief of gastric reflux-like symptoms in sufferers aged 18 years and over when sold in the manufacturer’s original pack containing not more than 28 dosage units
-- (131) Papaverine; except for injection
-- (132) Paracetamol; in liquid form; in suppositories; in tablets or capsules containing 500 milligrams or less and in packs containing more than 10 grams and not more than 50 grams; in slow-release forms containing 665 milligrams or less and more than 500 milligrams; in powder form containing not more than 1 gram per sachet and more than 10 grams per pack; except in tablets or capsules containing 500 milligrams or less and in packs containing not more than 10 grams; except in powder form in sachets containing 1 gram or less and in packs of not more than 10 grams
-- (133) Paraformaldehyde; except in medicines containing 5% or less
-- (134) Penciclovir; for external use for the treatment of herpes labialis; except in medicines for external use containing 1% or less in a pack containing 10 grams or less for the treatment of herpes labialis
-- (135) Phedrazine
-- (136) Phenazone; for external use
-- (137) Pheniramine; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing pheniramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
-- (138) Phenol; except in medicines other than for injection containing 3% or less
-- (139) Phenylephrine; for nasal use in medicines containing more than 1%; for ophthalmic use in medicines containing 5% or less and more than 1%; for oral use in medicines containing more than 50 milligrams per recommended daily dose or in packs containing more than 250 milligrams of phenylephrine per pack; in medicines for the treatment of the symptoms of cough and cold in children aged 6–12 years; except for nasal or ophthalmic use in medicines containing 1% or less; except for oral use in medicines containing 50 milligrams or less per recommended daily dose and in packs containing 250 milligrams or less of phenylephrine per pack
-- (140) Pholcodine; in medicines for oral use containing not more than 15 milligrams of pholcodine per solid dosage unit or per dose of liquid with a maximum daily dose not exceeding 100 milligrams of pholcodine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means, or in a yield that would constitute a risk to health, when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
-- (141) Piperazine
-- (142) Podophyllotoxin; for external use for the treatment of warts other than anogenital warts in medicines containing 0.5% or less; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (143) Podophyllum emodi; for external use for the treatment of warts other than anogenital warts in medicines containing 10% or less of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (144) Podophyllum peltatum; for external use for the treatment of warts other than anogenital warts in medicines containing 10% or less of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
-- (145) Potassium; for internal use: in slow-release or enteric coated forms; except for internal use: in medicines containing 100 milligrams or less per recommended dose; in medicines containing more than 100 milligrams per recommended dose except in medicines for oral rehydration therapy, parenteral nutrition replacement, or dialysis; except in glucosamine sulphate complexed products containing 600 milligrams or less of potassium chloride per recommended dose; except for external use
-- (146) Potassium chlorate; except in medicines containing 10% or less
-- (147) Prilocaine; for dermal use in medicines containing 10% or less of local anaesthetic substances
-- (148) Procyclidine; for dermal use in medicines containing 5% or less
-- (149) Promethazine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing promethazine or when at least 1 of the other active ingredients is a sympathomimetic decongestant; for oral use in a sealed container of not more than 10 tablets or capsules for the prevention or treatment of motion sickness in adults and children over 2 years of age except when sold at a transport terminal or aboard a ship or aircraft
-- (150) Propamidine; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (151) Pyrantel
-- (152) Pyrethrins; except in medicines containing 10% or less
-- (153) Pyrithione zinc; except in medicines for treatment of the scalp containing 2% or less
-- (154) Ranitidine; in medicines for the symptomatic relief of heartburn, dyspepsia, and hyperacidity or to be used on the recommendation of a registered medical practitioner when sold in the manufacturer’s original pack containing not more than 14 days’ supply; except in medicines containing 300 milligrams or less per dose unit when sold in the manufacturer’s original pack containing not more than 7 days’ supply
-- (155) Salicylamide
-- (156) Selenium; for oral use in medicines containing 300 micrograms or less and more than 150 micrograms per recommended daily dose; for external use except in medicines containing 3.5% or less of selenium sulphide
-- (157) Sennosides
-- (158) Silver; except in oral solutions containing 0.3% or less or other medicines containing 1% or less
-- (159) Silver sulfadiazine; for external use in pack sizes of 50 grams or less
-- (160) Sodium cromoglycate; for nasal use; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (161) Sodium nitrite; except for use as an excipient
-- (162) Sodium picosulphate; in oral laxative preparations
-- (163) Squill; except in medicines containing 1% or less
-- (164) Stramonium; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
-- (165) Sulconazole; for dermal use
-- (166) Sulfadiazine, silver; for external use in pack sizes of 50 grams or less
-- (167) Terbinafine; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (168) Tetrachloroethylene
-- (169) Tetrahydrozoline; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (170) Thiabendazole
-- (171) Tioconazole; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
-- (172) Tramazoline
-- (173) Triamcinolone; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age and when in aqueous nasal sprays delivering up to 55 micrograms per actuation when the maximum recommended daily dose is no greater than 220 micrograms and the medicine has received the consent of the Minister or the Director-General to its distribution as a pharmacy-only medicine
-- (174) Trimeprazine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing trimeprazine or when at least 1 of the other therapeutically active ingredients is a sympathomimetic decongestant
-- (175) Triprolidine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing triprolidine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
-- (176) Tuaminoheptane
-- (177) Tymazoline
-- (178) Xylenols; except in medicines containing 3% or less
-- (179) Xylometazoline; except for nasal use when sold at an airport; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
-- (180) Zinc chloride; for dermal use in medicines containing more than 5%
+- (39) Colocynth
+- (40) Creosote; except in medicines containing 10% or less
+- (41) Cresols; except in medicines containing 3% or less
+- (42) Datura spp; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
+- (43) Delphinium staphisagria; except in medicines containing 0.2% or less
+- (44) Desloratadine; for oral use
+- (45) Dexchlorpheniramine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing dexchlorpheniramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
+- (46) Dextromethorphan; in liquid form containing more than 0.25% or in solid dose form containing more than 15 milligrams per dose form when in packs containing not more than 600 milligrams and with a recommended daily dose of not more than 120 milligrams; in medicines for the treatment of the symptoms of cough and cold in children aged 6–12 years; except in liquid form containing 0.25% or less in solid dose form containing 15 milligrams or less per dose form when in packs containing not more than 600 milligrams and with a recommended daily dose of not more than 120 milligrams
+- (47) Dibrompropamidine; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (48) Diclofenac; in solid dose form in medicines containing 12.5 milligrams or less per dose form in packs containing not more than 30 tablets or capsules and with a recommended daily dose of not more than 75 milligrams
+- (49) Diphenoxylate; in liquid form containing in each millilitre not more than 0.5 milligrams of diphenoxylate calculated as base and not less than 5 micrograms of atropine sulphate; in solid dose form containing not more than 2.5 milligrams of diphenoxylate calculated as base and not less than 5 micrograms of atropine sulphate
+- (50) Dimenhydrinate; for oral use in a sealed container of not more than 10 tablets or capsules for the prevention or treatment of motion sickness in adults or children over 2 years of age except when sold at a transport terminal or aboard a ship or an aircraft
+- (51) Diphenhydramine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing diphenhydramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant; for oral use in a sealed container of not more than 10 tablets or capsules for the prevention or treatment of motion sickness in adults and children over 2 years of age except when sold at a transport terminal or aboard a ship or an aircraft
+- (52) Doxylamine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing doxylamine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
+- (53) Duboisia leichhardtii; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
+- (54) Duboisia myoporides; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
+- (55) Econazole; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
+- (56) Esomeprazole; in oral preparations containing 20 milligrams or less per dosage unit for the relief of heartburn and other symptoms of gastro-oesophageal reflux disease, in packs containing not more than 14 days’ supply
+- (57) Etafedrine
+- (58) Ether; in medicines containing more than 10%; except in medicines containing 10% or less
+- (59) Etofenamate; for external use
+- (60) Famotidine; for the symptomatic relief of heartburn, dyspepsia, and hyperacidity or to be used on the recommendation of a registered medical practitioner, when sold in the manufacturer’s original pack containing not more than 14 days’ supply
+- (61) Felbinac; for external use
+- (62) Fexofenadine; for oral use except for the treatment of seasonal allergic rhinitis in adults and children 12 years of age and over when in capsules containing 60 milligrams or less of fexofenadine hydrochloride or in tablets containing 120 milligrams or less of fexofenadine hydrochloride with a maximum daily dose of 120 milligrams when sold in the manufacturer’s original pack containing 20 dosage units or less and not more than 10 days’ supply; for the treatment of seasonal allergic rhinitis in adults and children 12 years of age and over when in tablets containing 180 milligrams or less of fexofenadine hydrochloride with a maximum daily dose of 180 milligrams when sold in the manufacturer’s original pack containing 5 dosage units or less and not more than 5 days’ supply
+- (63) Fluorides; for internal use in medicines containing 0.5 milligrams or less per dose unit; except in parenteral nutrition replacement preparations; for external use in liquid form in medicines containing 1 gram or less per litre or per kilogram and when sold in packs approved by the Minister or the Director-General for distribution as pharmacy-only medicines except in medicines containing 220 milligrams or less per litre or per kilogram and in packs containing not more than 120 milligrams of total fluoride; except when supplied to any dental professional registered with the Dental Council; except in medicines containing 15 milligrams or less per litre or per kilogram
+- (64) Flurbiprofen; in locally acting oromucosal preparations containing 10 milligrams or less per dosage unit
+- (65) Fluticasone; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age when in aqueous nasal sprays delivering up to 50 micrograms per actuation with a maximum recommended daily dose of 200 micrograms (as a single dose)
+- (66) Folic acid; for oral use in medicines containing more than 500 micrograms per recommended daily dose; except for oral use in medicines containing 500 micrograms or less per recommended daily dose; except in parenteral nutrition replacement preparations
+- (67) Folinic acid; for oral use in medicines containing more than 500 micrograms per recommended daily dose; except for oral use in medicines containing 500 micrograms or less per recommended daily dose
+- (68) Formaldehyde; except in medicines containing 5% or less
+- (69) Gelsemium sempervirens; except in medicines containing 1 milligram or less per litre or per kilogram
+- (70) Glutaraldehyde
+- (71) Hexachlorophane; in medicines containing 3% or less but more than 0.75%; except in medicines containing 0.75% or less
+- (72) Hydrocortisone and hydrocortisone acetate but no other esters of hydrocortisone; for dermal use in medicines containing 0.5% or less by weight of hydrocortisone base with no other active ingredient except an antifungal and in a quantity of 30 grams or less or 30 millilitres or less per container; in rectal medicines containing 0.5% or less by weight of hydrocortisone base and in combination with a local anaesthetic and in a quantity of 35 grams or less per container or 12 suppositories or fewer per pack
+- (73) Hydrocyanic acid; for oral use in packs containing 5 milligrams or less and more than 0.5 milligrams; except in medicines containing 1 microgram or less per litre or per kilogram; except for oral use in packs containing 0.5 milligrams or less
+- (74) Hydroquinone; for external use in medicines containing 2% or less except in hair preparations containing 1% or less
+- (75) Hyoscine; for transdermal use in medicines containing 2 milligrams or less of total solanaceous alkaloids per dose unit; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
+- (76) Hyoscyamine; for external use in medicines containing 0.03% or less of total solanaceous alkaloids; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
+- (77) Hyoscyamus niger; for oral use in liquid form in medicines containing 0.03% or less (300 micrograms or less of total solanaceous alkaloids per litre or per kilogram) and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids or in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose except in packs containing 30 micrograms or less of total solanaceous alkaloids
+- (78) Ibuprofen; for oral use in liquid form with a recommended daily dose of not more than 1.2 grams for the relief of pain and reduction of fever or inflammation when sold in the manufacturer’s original pack containing not more than 8 grams; for oral use in solid dose form containing not more than 200 milligrams per dose form and with a recommended daily dose of not more than 1.2 grams when sold in the manufacturer’s original pack containing not more than 100 dose units; except in divided solid dosage forms for oral use containing 200 milligrams or less per dose form with a recommended daily dose of not more than 1.2 grams and when sold in the manufacturer’s original pack containing not more than 25 dose units; except for external use
+- (79) Indanazoline
+- (80) Indomethacin; for external use in medicines containing 1% or less; except in medicines containing 1 milligram or less per litre or per kilogram
+- (81) Iodine; except for external use in medicines containing 2.5% or less; for internal use in medicines containing less than 300 micrograms per recommended daily dose
+- (82) Ipecacuanha; in medicines containing 0.2% or less of emetine and 40 micrograms or more of ipecacuanha alkaloids per recommended dose for the treatment of the symptoms of cough and cold in children aged 6–12 years; except in medicines containing less than 40 micrograms of ipecacuanha alkaloids per recommended dose for the treatment of the symptoms of cough and cold in children aged 6–12 years
+- (83) Ipomoea spp; except ipomoea batatas
+- (84) Ipratropium; for nasal use
+- (85) Iron; for oral use either in medicines containing more than 24 milligrams per recommended daily dose or in medicines containing more than 5 milligrams per dose unit and more than 750 milligrams of iron per pack; except in parenteral nutrition replacement preparations; except for oral use in medicines containing 24 milligrams or less per recommended daily dose in medicines containing not more than 5 milligrams per dose unit; except for oral use in medicines containing 24 milligrams or less per recommended daily dose in medicines containing more than 5 milligrams per dose unit in packs containing not more than 750 milligrams of iron
+- (86) Isoconazole; for dermal use except when sold in practice by a podiatrist registered with the Podiatrists Board
+- (87) Isopropamide; for dermal use in preparations containing 2% or less
+- (88) Jalap resin
+- (89) Ketoconazole; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board; except in medicines for treatment of the scalp containing 1% or less
+- (90) Ketotifen; for ophthalmic use in medicines containing 0.025% or less except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (91) Leucovorin; in medicines containing more than 500 micrograms per recommended daily dose
+- (92) Levocabastine; for nasal use; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (93) Levocetirizine; for oral use
+- (94) Lignocaine; for urethral use; for external use in medicines containing 10% or less and more than 2%
+- (95) Lindane; for external use in medicines containing 2% or less
+- (96) Lithium; for dermal use in medicines containing 1% or less but more than 0.01%; except for dermal use in medicines containing 0.01% or less
+- (97) Lobelia inflata; except in medicines for smoking or burning
+- (98) Lobeline; except when in medicines for smoking or burning
+- (99) Lodoxamide; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (100) Loperamide; in packs containing not more than 20 tablets or capsules; except in divided solid dosage forms for oral use containing 2 milligrams or less of loperamide per dosage form when sold in a pack containing not more than 8 dosage forms approved by the Minister or the Director-General for distribution as a general sales medicine for the symptomatic treatment of acute non-specific diarrhoea
+- (101) Loratadine; for oral use; except in divided solid dosage forms for oral use containing 10 milligrams or less per dose form for the treatment of seasonal allergic rhinitis when sold in the manufacturer’s original pack containing not more than 10 days’ supply
+- (102) Macrogols; in preparations for oral use as a liquid concentrate for laxative use
+- (103) Mebendazole
+- (104) Meclozine; in a sealed container of not more than 12 tablets or capsules for the prevention or treatment of travel sickness except when sold at a transport terminal or aboard a ship or aircraft
+- (105) Mefenamic acid; in solid dose form in packs containing not more than 30 tablets or capsules for the treatment of dysmenorrhoea
+- (106) Mepyramine; for dermal use; except for external use in medicines containing 2% or less in packs not exceeding 25 grams
+- (107) Mercuric oxide; for ophthalmic use
+- (108) Mercurochrome; in preparations for external use containing 2% or less
+- (109) Mercury; for external use in medicines containing 0.5% or less; except in medicines containing 1 milligram or less per litre or per kilogram
+- (110) Methoxamine; for external use in medicines containing more than 1%; except for external use in medicines containing 1% or less
+- (111) Methoxyphenamine
+- (112) Methylephedrine
+- (113) Miconazole; for external use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
+- (114) Minoxidil; for dermal use in medicines containing 5% or less
+- (115) Mometasone; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age in aqueous nasal sprays delivering up to 50 micrograms per actuation when the maximum recommended daily dose is no greater than 200 micrograms (as a single dose) in a pack containing 200 actuations or less
+- (116) Morphine; in medicines for oral use containing not more than 0.2% of morphine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means or in a yield that would constitute a risk to health, when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
+- (117) Naphazoline; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (118) Naproxen; in solid dose form containing 250 milligrams or less per dose form in packs of not more than 30 tablets or capsules
+- (119) Niclosamide
+- (120) Nicotine; for inhalation except when sold from a smoking cessation clinic run under the auspices of a registered medical practitioner, nurse, pharmacist, or psychologist
+- (121) Nizatidine; in medicines for the symptomatic relief of heartburn, dyspepsia, and hyperacidity or to be used on the recommendation of a registered medical practitioner, when sold in the manufacturer’s original pack containing not more than 14 days’ supply
+- (122) Noscapine
+- (123) Nystatin; for dermal use except when sold in practice by a podiatrist registered with the Podiatrists Board; except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
+- (124) Omeprazole; in divided solid dosage forms for oral use containing 20 milligrams or less with a maximum daily dose of 20 milligrams for the short-term symptomatic relief of gastric reflux-like symptoms in sufferers aged 18 years and over when sold in the manufacturer’s original pack containing not more than 28 dosage units
+- (125) Opium; in medicines for oral use containing not more than 0.2% of morphine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means, or in a yield that would constitute a risk to health, when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
+- (126) Oxetacaine; for internal use
+- (127) Oxiconazole; for dermal use except in medicines for tinea pedis only
+- (128) Oxymetazoline; except for nasal use when sold at an airport; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; except for nasal use in medicines containing 0.05% or less when sold in the manufacturer’s original pack with a pack size of 20 millilitres or less
+- (129) Pantoprazole; in divided solid dosage forms for oral use containing 20 milligrams or less with a maximum daily dose of 20 milligrams for the short-term symptomatic relief of gastric reflux-like symptoms in sufferers aged 18 years and over when sold in the manufacturer’s original pack containing not more than 28 dosage units
+- (130) Papaverine; except for injection
+- (131) Paracetamol; in liquid form; in suppositories; in tablets or capsules containing 500 milligrams or less and in packs containing more than 10 grams and not more than 50 grams; in powder form containing not more than 1 gram per sachet and more than 10 grams per pack; except in tablets or capsules containing 500 milligrams or less and in packs containing not more than 10 grams; except in powder form in sachets containing 1 gram or less and in packs of not more than 10 grams
+- (132) Paraformaldehyde; except in medicines containing 5% or less
+- (133) Penciclovir; for external use for the treatment of herpes labialis; except in medicines for external use containing 1% or less in a pack containing 10 grams or less for the treatment of herpes labialis
+- (134) Phedrazine
+- (135) Phenazone; for external use
+- (136) Pheniramine; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing pheniramine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
+- (137) Phenol; except in medicines other than for injection containing 3% or less
+- (138) Phenylephrine; for nasal use in medicines containing more than 1%; for ophthalmic use in medicines containing 5% or less and more than 1%; for oral use in medicines containing more than 50 milligrams per recommended daily dose or in packs containing more than 250 milligrams of phenylephrine per pack; in medicines for the treatment of the symptoms of cough and cold in children aged 6–12 years; except for nasal or ophthalmic use in medicines containing 1% or less; except for oral use in medicines containing 50 milligrams or less per recommended daily dose and in packs containing 250 milligrams or less of phenylephrine per pack
+- (139) Pholcodine; in medicines for oral use containing not more than 15 milligrams of pholcodine per solid dosage unit or per dose of liquid with a maximum daily dose not exceeding 100 milligrams of pholcodine, when combined with 1 or more active ingredients in such a way that the substance cannot be recovered by readily applicable means, or in a yield that would constitute a risk to health, when sold in a pack approved by the Minister or the Director-General for distribution as a pharmacy-only medicine
+- (140) Piperazine
+- (141) Podophyllotoxin; for external use for the treatment of warts other than anogenital warts in medicines containing 0.5% or less; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (142) Podophyllum emodi; for external use for the treatment of warts other than anogenital warts in medicines containing 10% or less of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (143) Podophyllum peltatum; for external use for the treatment of warts other than anogenital warts in medicines containing 10% or less of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
+- (144) Potassium; for internal use: in slow-release or enteric coated forms; except for internal use: in medicines containing 100 milligrams or less per recommended dose; in medicines containing more than 100 milligrams per recommended dose except in medicines for oral rehydration therapy, parenteral nutrition replacement, or dialysis; except in glucosamine sulphate complexed products containing 600 milligrams or less of potassium chloride per recommended dose; except for external use
+- (145) Potassium chlorate; except in medicines containing 10% or less
+- (146) Prilocaine; for dermal use in medicines containing 10% or less of local anaesthetic substances
+- (147) Procyclidine; for dermal use in medicines containing 5% or less
+- (148) Promethazine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing promethazine or when at least 1 of the other active ingredients is a sympathomimetic decongestant; for oral use in a sealed container of not more than 10 tablets or capsules for the prevention or treatment of motion sickness in adults and children over 2 years of age except when sold at a transport terminal or aboard a ship or aircraft
+- (149) Propamidine; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (150) Pyrantel
+- (151) Pyrethrins; except in medicines containing 10% or less
+- (152) Pyrithione zinc; except in medicines for treatment of the scalp containing 2% or less
+- (153) Ranitidine; in medicines for the symptomatic relief of heartburn, dyspepsia, and hyperacidity or to be used on the recommendation of a registered medical practitioner when sold in the manufacturer’s original pack containing not more than 14 days’ supply; except in medicines containing 300 milligrams or less per dose unit when sold in the manufacturer’s original pack containing not more than 7 days’ supply
+- (154) Salicylamide
+- (155) Selenium; for oral use in medicines containing 300 micrograms or less and more than 150 micrograms per recommended daily dose; for external use except in medicines containing 3.5% or less of selenium sulphide
+- (156) Sennosides
+- (157) Silver; except in oral solutions containing 0.3% or less or other medicines containing 1% or less
+- (158) Silver sulfadiazine; for external use in pack sizes of 50 grams or less
+- (159) Sodium cromoglycate; for nasal use; for ophthalmic use except when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (160) Sodium nitrite; except for use as an excipient
+- (161) Sodium picosulphate; in oral laxative preparations
+- (162) Squill; except in medicines containing 1% or less
+- (163) Stramonium; for oral use in liquid form in medicines containing 0.03% or less and 0.3 milligrams or less per dose and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids; in solid dose form in medicines containing 0.3 milligrams or less per dose form and not more than 1.2 milligrams per recommended daily dose of total solanaceous alkaloids
+- (164) Sulconazole; for dermal use
+- (165) Sulfadiazine, silver; for external use in pack sizes of 50 grams or less
+- (166) Terbinafine; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
+- (167) Tetrachloroethylene
+- (168) Tetrahydrozoline; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (169) Thiabendazole
+- (170) Tioconazole; for dermal use except in medicines for tinea pedis only or when sold in practice by a podiatrist registered with the Podiatrists Board
+- (171) Tramazoline
+- (172) Triamcinolone; for the treatment or prophylaxis of allergic rhinitis in adults and children over 12 years of age and when in aqueous nasal sprays delivering up to 55 micrograms per actuation when the maximum recommended daily dose is no greater than 220 micrograms and the medicine has received the consent of the Minister or the Director-General to its distribution as a pharmacy-only medicine
+- (173) Trimeprazine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing trimeprazine or when at least 1 of the other therapeutically active ingredients is a sympathomimetic decongestant
+- (174) Triprolidine; for oral use in medicines for adults and children over 6 years of age when combined in the same container with 1 or more other therapeutically active ingredients either when in the bedtime dose of a day/night pack containing triprolidine or when at least 1 of the other active ingredients is a sympathomimetic decongestant
+- (175) Tuaminoheptane
+- (176) Tymazoline
+- (177) Xylenols; except in medicines containing 3% or less
+- (178) Xylometazoline; except for nasal use when sold at an airport; except for ophthalmic use when sold in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
+- (179) Zinc chloride; for dermal use in medicines containing more than 5%
 
 <a id="DLM96883"></a>
 
@@ -5531,6 +5608,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Medicines Amendment Regulations (No 2) 2021](../2021/228-medicines-amendment-regulations-no-2-2021.md#LMS538880) (LI 2021/228)
+
 [Medicines (COVID-19 Vaccinators) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/123-medicines-covid-19-vaccinators-amendment-regulations-2021.md) (LI 2021/123)
 
 [Medicines Amendment Regulations 2021](../2021/44-medicines-amendment-regulations-2021.md#LMS459250) (LI 2021/44)
@@ -5542,8 +5621,6 @@ Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 
 Abortion Legislation Act 2020 (2020 No 6): [section 18(2)](../../../act/public/2020/6-abortion-legislation-act-2020.md#LMS237625)
 
 Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulations 84](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288165), [85](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288168)
-
-[Medicines Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/179-medicines-amendment-regulations-2018.md) (LI 2018/179)
 
 [Medicines Amendment Regulations 2015](../2015/7-medicines-amendment-regulations-2015.md#DLM6375009) (LI 2015/7)
 
