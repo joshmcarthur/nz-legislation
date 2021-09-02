@@ -10,7 +10,13 @@ gazetted: "2021-07-08"
 
 # Local Government Members (2021/22) Determination 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/173/en/2021-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/173/en/2021-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 September 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 The Remuneration Authority makes this determination (including the appended explanatory memorandum) under the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule.
 
@@ -139,8 +145,8 @@ In this determination, **hearing time** means the time spent on any of the follo
 
 (2) The maximum purchase price that may be paid for a motor vehicle purchased by a local authority for provision to a mayor or regional council chairperson during the determination term is,—
 
-- (a) in the case of a petrol or diesel vehicle, $55,000 (including goods and services tax and any on-road costs); and
-- (b) in the case of an electric or a hybrid vehicle, $65,000 (including goods and services tax and any on-road costs).
+- (a) in the case of a petrol or diesel vehicle, $55,000; and
+- (b) in the case of an electric or a hybrid vehicle, $65,000.
 
 (3) If a motor vehicle is provided to a mayor or regional council chairperson for restricted private use, no deduction may be made from the annual remuneration payable to the mayor or regional council chairperson under the Schedule for the provision of that motor vehicle.
 
@@ -155,13 +161,13 @@ In this determination, **hearing time** means the time spent on any of the follo
 
 v × 41% × 10%
 
-where v means the actual purchase price of the vehicle, including goods and services tax and any on-road costs.
+where v means the purchase price of the vehicle.
 
 (6) If a motor vehicle is provided to a mayor or regional council chairperson for full private use, the amount calculated in accordance with the following formula must be deducted from the remuneration payable to that person:
 
 v × 41% × 20%
 
-where v means the actual purchase price of the vehicle, including goods and services tax and any on-road costs.
+where v means the purchase price of the vehicle.
 
 (7) In this clause,—
 
@@ -180,6 +186,11 @@ where v means the actual purchase price of the vehicle, including goods and serv
 - (d) all travel in the vehicle is recorded in a logbook; and
 - (e) the use of the vehicle for private purposes accounts for no more than 10% of the distance travelled in the vehicle in a year
 
+**purchase price** means the amount paid for the vehicle,—
+
+- (a) including goods and services tax and any on-road costs; and
+- (b) after deducting the amount of any rebate that applies under the clean vehicle discount scheme in respect of the purchase of the vehicle
+
 **restricted private use** means—
 
 - (a) the vehicle is usually driven home and securely parked by the mayor or regional council chairperson; and
@@ -188,6 +199,16 @@ where v means the actual purchase price of the vehicle, including goods and serv
 - (d) all travel in the vehicle is recorded in a logbook.
 
 (8) Subclause (2) does not apply to a motor vehicle provided to a mayor or regional council chairperson before 1 July 2018.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(2)(a): amended (with effect on 1 July 2021), on 2 September 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Clause 9(2)(b): amended (with effect on 1 July 2021), on 2 September 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Clause 9(5): amended (with effect on 1 July 2021), on 2 September 2021, by[clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Clause 9(6): amended (with effect on 1 July 2021), on 2 September 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Clause 9(7) **purchase price**: inserted (with effect on 1 July 2021), on 2 September 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+
+</details>
 
 ### Allowances
 
@@ -583,7 +604,7 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 
 <a id="LMS513286"></a>
 
-##### Great Barrier Local Board
+##### Aotea/Great Barrier Local Board
 
 |  |  |
 | --- | --- |
@@ -1444,13 +1465,12 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 121,000 |
-| Deputy Mayor | 47,099 |
-| Chairperson Audit and Risk Committee | 40,371 |
-| Chairperson Community Development Committee | 40,371 |
-| Chairperson Hearings Committee | 40,371 |
-| Chairperson Ngā Manu Tāiko | 40,371 |
-| Health and Safety Governance Representative | 40,371 |
-| Councillor with no additional responsibilities (4) | 33,642 |
+| Deputy Mayor | 49,716 |
+| Audit and Risk Committee Chairperson | 39,063 |
+| Community Development Committee Chairperson | 39,063 |
+| Hearings Committee Chairperson | 39,063 |
+| Health and Safety Governance Representative | 39,063 |
+| Councillor with no additional responsibilities (5) | 35,511 |
 | Councillor (Minimum Allowable Remuneration) | 28,751 |
 
 <a id="LMS513450"></a>
@@ -1518,9 +1538,9 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 | Mayor | 144,500 |
 | Deputy Mayor | 67,332 |
 | Senior Chair (Chair of Infrastructure, Regional Transport Committee, Deputy Chair Environment and Climate Committee (Nelson Plan Lead)) | 58,134 |
-| Committee Chair (4) | 58,134 |
+| Committee Chair (2) | 58,134 |
 | Subcommittee Chair | 49,995 |
-| Councillor (with no additional responsibilities) (6) | 45,372 |
+| Councillor (with no additional responsibilities) (7) | 45,372 |
 | Councillor (Minimum Allowable Remuneration) | 40,083 |
 
 <a id="LMS513468"></a>
@@ -2534,10 +2554,9 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 91,500 |
-| Deputy Mayor | 29,724 |
-| Chairperson Capital Projects and Tenders Committee | 37,814 |
-| Chairperson Planning and Regulatory Services Committee and Community Development Committee | 41,772 |
-| Councillor (with no additional responsibilities) (5) | 22,865 |
+| Deputy Mayor and Chairperson Capital Projects and Tenders Committee | 48,631 |
+| Chairperson Planning Committee and Community Development Committee | 37,814 |
+| Councillor (with no additional responsibilities) (6) | 22,865 |
 | Councillor (Minimum Allowable Remuneration) | 19,006 |
 
 <a id="LMS513662"></a>
@@ -2630,6 +2649,16 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 | Councillor with no additional responsibilities (7) | 53,805 |
 | Councillor (Minimum Allowable Remuneration) | 49,360 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 Aotea/Great Barrier Local Board heading: replaced (with effect on 1 July 2021), on 2 September 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Schedule Part 2 Manawatu District Council: replaced (with effect on 1 July 2021), on 2 September 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Schedule Part 2 Nelson City Council: amended (with effect on 1 July 2021), on 2 September 2021, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Schedule Part 2 Nelson City Council: amended (with effect on 1 July 2021), on 2 September 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Schedule Part 2 Westland District Council: replaced (with effect on 1 July 2021), on 2 September 2021, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+
+</details>
+
 Dated at Wellington this 30th day of June 2021.
 
 Fran Wilde,<br>Chairperson.
@@ -2639,6 +2668,10 @@ Geoff Summers,<br>Member.
 <a id="LMS513673"></a>
 
 ## Explanatory memorandum
+
+**Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2021/22) Amendment Determination 2021**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2758,6 +2791,28 @@ The table below sets out the local government governance remuneration pool, whic
 
 However, if a council has delegated significant powers and functions to its community board(s) and as a consequence proposes an increase to the remuneration of community board members, the additional funds will come out of the council’s governance remuneration pool.
 
+**Note: the preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2021/22) Amendment Determination 2021**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 July 2021.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Members (2021/22) Determination 2021 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2021/22) Amendment Determination 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) (LI 2021/235)
