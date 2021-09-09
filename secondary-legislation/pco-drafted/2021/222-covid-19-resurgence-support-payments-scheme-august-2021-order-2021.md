@@ -10,7 +10,9 @@ gazetted: "2021-08-23"
 
 # COVID-19 Resurgence Support Payments Scheme (August 2021) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/222/en/2021-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/222/en/2021-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 September 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 20th day of August 2021
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Inland Revenue Department.
 
 This order is made under [section 7AAC](../../../act/public/1994/166-tax-administration-act-1994.md#LMS455220) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) on the advice and with the consent of the Executive Council.
 
@@ -91,10 +99,16 @@ A specified person living, or (if a non-natural person) registered or otherwise 
   - (ii) the revenue received by the person during a 7-day period nominated by the person—
     - (A) in accordance with eligibility criteria set by the Commissioner; and
     - (B) which period must be during the comparator period set by the Commissioner that applies to that person’s business or organisation; and
-- (b) the person has been operating the business or organisation in relation to which the revenue is received for a period of at least 6 months before 17 August 2021; and
+- (b) the person has been operating the business or organisation in relation to which the revenue is received for a period of at least 1 month before 17 August 2021; and
 - (c) in the case of a person who is one of a commonly owned group of specified persons, those persons collectively have a 30% decline in revenue, which is calculated by comparing the following:
   - (i) the revenue received by the commonly owned group of specified persons during the same 7-day period nominated by the person in paragraph (a)(i):
   - (ii) the revenue received by the commonly owned group of specified persons during the same 7-day period nominated by the person in paragraph (a)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(b): amended, on 9 September 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/238-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-2021.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order 2021 (LI 2021/238).
+
+</details>
 
 <a id="LMS537582"></a>
 
@@ -109,24 +123,24 @@ A specified person living, or (if a non-natural person) registered or otherwise 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS537584"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 24 August 2021, activates the COVID-19 resurgence support payments scheme (the **CRSP scheme**).
-
-*[Clause 3](#LMS537579)* sets out definitions used in the order.
-
-*[Clause 4](#LMS537580)* activates the CRSP scheme and declares it to be in operation until the first working day that is at least 1 month after all areas of New Zealand return to COVID-19 alert level 1.
-
-*[Clause 5](#LMS537581)* sets out the criteria for determining who is eligible for a grant of money under the CRSP scheme.
-
-*[Clause 6](#LMS537582)* describes the amounts payable to eligible persons.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 August 2021.
 
-This order is administered by the Inland Revenue Department.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Resurgence Support Payments Scheme (August 2021) Order 2021 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/238-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-2021.md) (LI 2021/238)
