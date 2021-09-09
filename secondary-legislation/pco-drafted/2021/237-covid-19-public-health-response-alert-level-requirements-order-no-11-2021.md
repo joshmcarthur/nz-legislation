@@ -10,7 +10,15 @@ gazetted: "2021-09-07"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/237/en/2021-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/237/en/2021-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 September 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -904,6 +912,37 @@ The alert level 4 requirements are adjusted for an alert level 4 business or ser
 - (c) for a public transport service provided by means of air transport or a small passenger service vehicle, the business or service must have systems and processes in place to maintain physical distancing so far as is reasonably practicable for all persons entering the workplace of, using the services of, or working for the business or service:
 - (d) the business or service must comply with all conditions (if any) set out for a business or service of that kind in [Schedule 2](#LMS545103).
 
+<a id="LMS546077"></a>
+
+#### 29A Chief executive of MBIE may authorise certain businesses or services to operate as alert level 4 businesses or services
+
+(1) The chief executive of MBIE may—
+
+- (a) authorise a business or service that is located in the alert level 4 area to operate as an alert level 4 business or service if—
+  - (i) it manufactures or distributes 1 or more of the following residential building products:
+    - (A) coated roofing steel:
+    - (B) plasterboard and gypsum plaster:
+    - (C) cavity insulation; and
+  - (ii) it is necessary to maintain supply for residential construction; and
+- (b) impose conditions on the authorisation, including (but not limited to) the number of workers permitted to enter the workplace of the business or service at any time.
+
+(2) Before determining whether to authorise a business or service, the chief executive of MBIE must consider—
+
+- (a) the need to maximise the supply of the specified residential building products; and
+- (b) the need to minimise movement within the alert level 4 area to prevent the risk of spreading of COVID-19; and
+- (c) the measures the business or service has in place to mitigate the risk of spreading of COVID-19; and
+- (d) the need for each of the specified residential products to be available.
+
+(3) The total number of workers for all the businesses and services authorised under this clause must not exceed 100.
+
+(4) An authorisation may be issued for an initial period of up to 7 days, and may be renewed for further periods of up to 7 days.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29A: inserted, at 10.00 am on 9 September 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/239-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order 2021 (LI 2021/239).
+
+</details>
+
 ### Prohibition on gatherings in outdoor places in alert level 4 area
 
 <a id="LMS545054"></a>
@@ -1343,7 +1382,7 @@ An exemption granted by the Director-General under [clause 44](https://github.co
 
 ## Schedule 2 Alert level 4 businesses and services
 
-[cls 4(1)](#LMS544997), [18(1)](#LMS545023), [21](#LMS545038), [22(3)](#LMS545040), [28(2)](#LMS545049), [28A](#LMS545051), [29](#LMS545052)
+[cls 4(1)](#LMS544997), [11(6)](#LMS545008), [19B(2)](#LMS545033), [21](#LMS545038), [22(3)](#LMS545040), [28(2)](#LMS545049), [29](#LMS545052)
 
 | **Number**<br>**Customers and clients allowed in workplace** | **Business or service**<br>**1-metre (rather than 2-metre) physical distancing rule applies to all persons** | **Alert level 4 requirements under clauses 22, 28, 28A, and 29**<br>**Contact record rule applies** | **Additional conditions** |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1386,6 +1425,14 @@ An exemption granted by the Director-General under [clause 44](https://github.co
 | 37 | Unions, if reasonably necessary to provide a service that cannot reasonably be delayed (for example, because a delay would risk the health and safety of workers) |  |  | ✓ |  |
 | 38 | Businesses or services necessary, during the period that the business or service is operating in the alert level 4 area, to maintain any of the following:<br>- other alert level 4 businesses or services:<br>- exempt businesses or services |  |  | ✓ |  |
 | 39 | Services provided to a person (**A**) at A’s home or place of residence relating to the delivery, installation, or maintenance of goods that are necessary for A’s health or safety (for example, the maintenance of kitchen appliances) |  |  | *See* [clause 28A](#LMS545051) | Services may only be provided if—<br>- the provision of the service is necessary to address a risk to health or safety; and<br>- no person is present when the business or service is provided other than A and any fellow resident of A |
+| 40 | A business or service authorised by the chief executive of MBIE under [clause 29A](#LMS546077) |  |  | ✓ | Must have systems and processes in place to ensure that the number of workers is no more than the minimum required to operate safely |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, at 10.00 am on 9 September 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/239-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order 2021 (LI 2021/239).
+- Schedule 2 item 40: inserted, at 10.00 am on 9 September 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/239-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order 2021 (LI 2021/239).
+
+</details>
 
 <a id="LMS545105"></a>
 
@@ -1501,165 +1548,24 @@ Dated at Wellington this 7th day of September 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS545112"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order replaces the [COVID-19 Public Health Response (Alert Level Requirements) Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md). The order keeps Auckland at alert level 4 and moves the rest of New Zealand to alert level 2.
-
-Most of the order comes into force at 11.59 pm on 7 September 2021. However,—
-
-- *[clause 19A](#LMS545031)* (which creates obligations for COVID-19 testing of certain persons travelling between the alert level 4 area and the alert level 2 area) is deferred until 11.59 pm on 16 September 2021:
-- *[clause 19B](#LMS545033)* (which imposes a duty on businesses and services to facilitate testing and medical examination for workers who cross alert level boundaries) comes into force at 11.59 pm on 9 September 2021:
-- *[clause 42](#LMS545073)* is deferred until 11.59 pm on 14 September 2021. *Clause 42* relates to requirements for some businesses and services in the alert level 2 area to have systems and processes in place to ensure that certain people entering their workplaces scan QR codes, create their own records, or provide their contact information.
-
-*[Part 1](#LMS545002)* of this order sets out the purpose of this order (*see [clause 3](#LMS544891)*) and definitions used in the order (*see [clause 4](#LMS544997)*).
-
-The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19.
-
-*[Clause 5](#LMS544998)* provides for how the requirements in this order apply to businesses and services.
-
-*[Clause 6](#LMS544999)* provides for the description of the alert level 4 area in *[Schedule 3](#LMS545105)* and the indicative map of the area in *[Schedule 4](#LMS545107)*.
-
-*[Clause 7](#LMS545000)* refers to the transitional, savings, and related provisions set out in *[Schedule 1](#LMS545095)*.
-
-*[Clause 8](#LMS545001)* sets out where this order applies, as follows:
-
-- *[Part 3](#LMS545055)* applies in the alert level 4 area, to any property if a part of it is in the alert level 4 area, and to any other place if necessary for the purposes of enforcing the measures in those 2 places (for example, to enable roadblocks). The alert level 4 area means the area described in *[Schedule 3](#LMS545105)*:
-- *[Part 4](#LMS545081)* applies to the alert level 2 area and to any other place if necessary for the purposes of enforcing the requirements in the alert level 2 area:
-- the rest of this order applies to the whole of New Zealand.
-
-### Alert level requirements to prevent outbreak or spread of COVID-19 that apply at all alert levels
-
-*[Clauses 9](#LMS545004) and [10](#LMS545005)* set out requirements for unique identifying codes for the purpose of enabling contact tracing (**QR codes**).
-
-*[Clause 11](#LMS545008)* sets out requirements for workplaces to have systems and processes in place to enable contact records to be kept.
-
-*[Clauses 12 to 14](#LMS545010)* set out face covering requirements on public transport services and domestic air transport services, and exemptions from those requirements.
-
-*[Clause 15](#LMS545017)* describes the 1-metre and 2-metre physical distancing rules.
-
-*[Clause 16](#LMS545019)* sets out physical distancing requirements on public transport services on a specified route.
-
-*[Clause 17](#LMS545022)* prohibits travel between alert level areas unless the travel is permitted under *[clause 18](#LMS545023)*.
-
-*[Clause 19](#LMS545024)* sets out requirements for evidence of permission for travel between alert level areas.
-
-*[Clause 19A](#LMS545031)* sets out obligations for COVID-19 testing of certain people travelling between the alert level 4 area and the alert level 2 area.
-
-*[Clause 19B](#LMS545033)* imposes a duty on businesses and services to facilitate testing and medical examination for workers who cross alert level boundaries.
-
-### Alert level 4 requirements to prevent outbreak or spread of COVID-19
-
-*[Clause 20](#LMS545036)* sets out the stay-at-home requirements in the alert level 4 area.
-
-All people within that area must—
-
-- remain at their current home or place of residence except for essential personal movement permitted under *[clause 21](#LMS545038)*; and
-- if their home is mobile, keep that home in the same general location except for essential personal movement permitted under *[clause 21](#LMS545038)*.
-
-These requirements do not apply to a person while the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) or the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) applies to that person.
-
-*[Clause 21](#LMS545038)* sets out movements that are permitted as essential personal movement within the alert level 4 area. These are the reasons for which a person is permitted to leave their current home or place of residence.
-
-*[Clause 22](#LMS545040)* requires people to maintain physical distancing so far as is reasonably practicable. For the alert level 4 area, this means staying 2 metres away from other people. There are exceptions for specified individuals and workplaces.
-
-*[Clauses 23](#LMS545041) and [24](#LMS545042)* set out additional face covering requirements in the alert level 4 area and exemptions from those requirements.
-
-*[Clause 25](#LMS545044)* requires premises in the alert level 4 area to be closed unless they are the premises of an alert level 4 business or service (which is a business or service listed in *[Schedule 2](#LMS545103)*). The alert level 4 business or service must comply with alert level 4 requirements (set out in *[Part 2](#LMS545034) and [clauses 25 to 29](#LMS545044)*). There are exceptions to allow necessary work in other premises.
-
-*[Clause 26](#LMS545045)* requires alert level 4 businesses and services to have systems and processes for physical distancing requirements. Those requirements are adjusted in some cases in *[clause 29](#LMS545052)*.
-
-*[Clause 27](#LMS545046)* requires alert level 4 businesses and services to have systems and processes in place to minimise travel between districts or alert level areas.
-
-*[Clause 28](#LMS545049)* requires some alert level 4 businesses and services to have systems and processes in place to ensure, so far as is reasonably practicable, that specified persons aged 12 years or older entering their workplace scan the QR code, make their own record, or provide contact information.
-
-*[Clause 28A](#LMS545051)* requires a contact record to be kept in respect of home services provided by an alert level 4 business or service.
-
-*[Clause 29](#LMS545052)* provides adjustments to the alert level 4 requirements for specified alert level 4 businesses and services.
-
-*[Clause 30](#LMS545054)* prohibits outdoor gatherings in the alert level 4 area, other than gatherings of fellow residents. The clause does not apply to premises referred to in [section 12(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
-
-### Alert level 2 requirements to prevent outbreak or spread of COVID-19
-
-*[Part 4](#LMS545081)* applies in all areas of New Zealand except the alert level 4 area. *Part4* sets out alert level 2 requirements to prevent the outbreak or spread of COVID-19.
-
-*[Clause 31](#LMS545056)* is an application clause. *[Clauses 32 to 42](#LMS545058)* do not apply to activities and gatherings described in *[clause 31(1)(a) to (e)](#LMS545056)*. *[Clauses 43 to 48](#LMS545075)* apply to social gatherings including, but not limited to, gatherings described in *[clause 31(1)(a) to (d)](#LMS545056)*.
-
-*[Clause 32](#LMS545058)* requires a person to comply, so far as is reasonably practicable, with either the 1-metre physical distancing rule or the 2-metre physical distancing rule, if that rule applies to the person in the alert level 2 area.
-
-The requirements that relate to the 1-metre physical distancing rule and the 2-metre physical distancing rule apply except to the extent adjusted by *[clauses 33 to 35](#LMS545060)*.
-
-*[Clause 33](#LMS545060)* sets out an exception to the physical distancing rules for people at businesses or services that cannot operate without physical contact or close proximity between people (such as massage and hairdressing services and professional and semi-professional sports) in the alert level 2 area.
-
-*[Clause 34](#LMS545061)* sets out exceptions to the physical distancing rules for certain individuals at education entities in the alert level 2 area.
-
-*[Clause 35](#LMS545062)* sets out exceptions to the physical distancing rules for public transport services in the alert level 2 area, unless they are on a specified route. It also requires passengers on specified public transport services, so far as is reasonably practicable, to remain seated.
-
-*[Clause 36](#LMS545063)* sets out requirements for customers and clients at workplaces where food or drink is sold or provided to be consumed there (such as restaurants, cafes, and soup kitchens) in the alert level 2 area.
-
-*[Clauses 37](#LMS545065) and [38](#LMS545066)* set out additional face covering requirements in the alert level 2 area and exemptions from those requirements.
-
-*[Clause 39](#LMS545068)* requires a workplace to have systems and processes in place to—
-
-- maintain compliance with the 1-metre physical distancing rule (so far as is reasonably practicable) for workers; and
-- maintain compliance with the 2-metre physical distancing rule (so far as is reasonably practicable) for other persons entering the workplace of, or using the services of, the business or service; and
-- mitigate risks that arise to the extent that physical distancing is not fully maintained (such as through regular cleaning of surfaces or installing plastic barriers).
-
-*[Clause 40](#LMS545069)* and *[Schedule 6](#LMS545111)* adjusts the requirements for some businesses and services in the alert level 2 area.
-
-*[Clause 41](#LMS545070)* requires businesses and services in the alert level 2 area to have systems and processes in place to minimise travel between alert level areas.
-
-*[Clause 42](#LMS545073)* requires some businesses and services in the alert level 2 area to have systems and processes in place to ensure, so far as is reasonably practicable, that specified persons aged 12 years or older entering their workplace scan the QR code, make their own record, or provide contact information.
-
-*[Clauses 43 to 48](#LMS545075)* relate to social gatherings. (Social gathering is defined in *[clause 4](#LMS544997)*.)
-
-*[Clause 43](#LMS545075)* states that the requirements for social gatherings do not apply to gatherings of fellow residents.
-
-*[Clause 44](#LMS545076)* sets out the number limit for a social gathering in the alert level 2 area.
-
-*[Clause 45](#LMS545077)* provides that the number limit for a social gathering does not include workers providing services in relation to the gathering.
-
-*[Clause 46](#LMS545078)* provides that people must not attend a social gathering that exceeds the number limit (not including workers who are providing services in relation to the gathering). *[Clause 46(2)](#LMS545078)* also provides that people must, if attending a social gathering, comply with requirements to enable contact tracing records to be kept.
-
-*[Clause 47](#LMS545079)* requires the people responsible for a social gathering to ensure that the social gathering does not exceed the number limit.
-
-*[Clause 48](#LMS545080)* requires the people responsible for a social gathering to ensure that processes are in place to collect contact information. This does not apply if every person aged 12 years or older at the social gathering knows, and can identify for the purpose of contact tracing, every other person aged 12 years or older at the social gathering.
-
-### Exemptions
-
-*[Clause 49](#LMS545082)* exempts people assisting in or responding to an emergency from the application of the order.
-
-*[Clause 50](#LMS545083)* sets out other exemptions for specified activities and services.
-
-*[Clause 51](#LMS545084)* empowers the Director-General of Health to grant exemptions from any provision of this order, subject to the Director-General being satisfied that certain criteria are met.
-
-### Revocation
-
-*[Clause 52](#LMS545086)* revokes the [COVID-19 Public Health Response (Alert Level Requirements) Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md). However, [section 17(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 has the effect that, in relation to contact records collected for the sole purpose of enabling contact tracing, the requirements for retention and disposal of those records that are specified in [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md) of that order must still be met.
-
-### Schedules
-
-*[Schedule 1](#LMS545095)* is for transitional, savings, and related provisions.
-
-*[Schedule 2](#LMS545103)* lists alert level 4 businesses and services and certain alert level 4 requirements for those business and services.
-
-*[Schedule 3](#LMS545105)* contains a description of the alert level 4 area.
-
-*[Schedule 4](#LMS545107)* contains an indicative map of the alert level 4 area.
-
-*[Schedule 5](#LMS545109)* sets out permitted activities for travel into, out of, or through an alert level area.
-
-*[Schedule 6](#LMS545111)* sets out certain face covering and workplace requirements in the alert level 2 area.
-
-### Approval by resolution required
-
-This order must be approved by a resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If this does not happen, the order is revoked on the expiry of that period.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 September 2021.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/239-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) (LI 2021/239)
