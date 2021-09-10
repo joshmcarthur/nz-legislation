@@ -10,9 +10,9 @@ gazetted: "2021-09-07"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/237/en/2021-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/237/en/2021-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 September 2021
+**Version as at:** 10 September 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -495,19 +495,9 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS54
 
 (1) For the purposes of [clause 17](#LMS545022), a person is permitted to go into, out of, or through an alert level area (and return to their home or place of residence afterwards) for 1 or more purposes set out in [Schedule 5](#LMS545109).
 
-**Permissions for children in shared caregiver arrangements**
+(2) *\[Revoked\]*
 
-(2) If the person is a child, the child may go into, out of, or through an alert level area (and return to their home or place of residence afterwards) for the purpose of going to, visiting, or staying at the home or place of residence of a shared caregiver, if—
-
-- (a) the child and shared caregiver are part of a shared bubble arrangement; and
-- (b) the shared caregiver lives in the same or an adjacent region.
-
-**Permissions for travel for shared bubble arrangement**
-
-(3) A person may go into, out of, or through an alert level area (and return to their home or place of residence) to visit or stay at another home or place of residence under a shared bubble arrangement if—
-
-- (a) one person lives alone in one, or both, of those residences; or
-- (b) all persons in one of those residences are vulnerable persons.
+(3) *\[Revoked\]*
 
 **Permissions for travel to principal home or place of residence**
 
@@ -527,11 +517,22 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS54
 - (c) relocating their home or place of residence or business premises on a permanent or long-term basis, or leaving their home or place of residence to arrange or carry out the relocation (including to inspect the property or a potential property):
 - (d) attending an education entity that they ordinarily attend for the purposes of receiving education services:
 - (e) attending a funeral, tangihanga, wedding, or civil union service:
-- (f) collecting or accompanying a tūpāpaku or deceased person.
+- (f) collecting or accompanying a tūpāpaku or deceased person:
+- (g) if the person is a child, going to visit or stay at, or returning from visiting or staying at, the home or place of residence of a shared caregiver.
 
 (7) Subclause (6) does not limit subclauses (1) to (3).
 
 (8) The permissions in this clause do not apply to travel that takes place only within the alert level 4 area (*see* [clause 21](#LMS545038)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 18(2) heading: revoked, at 11.59 pm on 10 September 2021, pursuant to [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 18(2): revoked, at 11.59 pm on 10 September 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 18(3) heading: revoked, at 11.59 pm on 10 September 2021, pursuant to [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 18(3): revoked, at 11.59 pm on 10 September 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 18(6)(g): inserted, at 11.59 pm on 10 September 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+
+</details>
 
 <a id="LMS545024"></a>
 
@@ -563,7 +564,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS54
 
 (1) A person who relies on a permission to travel into or out of the alert level 4 area under item 1 or 2 of [Schedule 5](#LMS545109) must also comply with this clause.
 
-(2) The person must carry, as facilitated by their employer in [clause 19B](#LMS545033),—
+(2) The person must carry, as facilitated by their employer (if any) under [clause 19B](#LMS545033),—
 
 - (a) evidence of having had a COVID-19 test administered no more than 7 days before their journey began; or
 - (b) a certificate that verifies that the person was examined by a medical practitioner no more than 7 days before the journey began and that the person—
@@ -585,6 +586,12 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS54
 
 - (a) on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
 - (b) in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19A(2): amended, at 11.59 pm on 10 September 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+
+</details>
 
 <a id="LMS545033"></a>
 
@@ -763,7 +770,7 @@ A person is permitted to leave their home or place of residence to do any of the
 
 #### 23 Additional face covering requirements for individuals in alert level 4 area
 
-(1) Every person must wear a face covering when on the premises of the following businesses or services in the alert level 4 area:
+(1) Every person must wear a face covering when on any part of the premises of the following businesses or services that are open to the public in the alert level 4 area:
 
 - (a) supermarkets:
 - (b) dairies:
@@ -788,11 +795,20 @@ A person is permitted to leave their home or place of residence to do any of the
 - (b) providing services, or assisting with providing services, to a tūpāpaku or deceased person; or
 - (c) viewing a tūpāpaku or deceased person.
 
+(4A) A worker delivering goods to a dwelling house in the alert level 4 area must wear a face covering for any part of the trip during which they are not in or on their vehicle.
+
 (5) Every person must wear a face covering while providing an alert level 4 business or service to another person in that other person’s home or place of residence.
 
 (6) However, subclauses (1) to (5) do not apply in the circumstances set out in [clause 24](#LMS545042).
 
 (7) A breach of any of subclauses (1) to (5) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(1): amended, at 11.59 pm on 10 September 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 23(4A): inserted, at 11.59 pm on 10 September 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+
+</details>
 
 <a id="LMS545042"></a>
 
@@ -929,8 +945,8 @@ The alert level 4 requirements are adjusted for an alert level 4 business or ser
 (2) Before determining whether to authorise a business or service, the chief executive of MBIE must consider—
 
 - (a) the need to maximise the supply of the specified residential building products; and
-- (b) the need to minimise movement within the alert level 4 area to prevent the risk of spreading of COVID-19; and
-- (c) the measures the business or service has in place to mitigate the risk of spreading of COVID-19; and
+- (b) the need to minimise movement within the alert level 4 area to prevent the risk of spreading COVID-19; and
+- (c) the measures the business or service has in place to mitigate the risk of spreading COVID-19; and
 - (d) the need for each of the specified residential products to be available.
 
 (3) The total number of workers for all the businesses and services authorised under this clause must not exceed 100.
@@ -940,6 +956,8 @@ The alert level 4 requirements are adjusted for an alert level 4 business or ser
 <details><summary>Amendment history</summary>
 
 - Clause 29A: inserted, at 10.00 am on 9 September 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/239-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order 2021 (LI 2021/239).
+- Clause 29A(2)(b): amended, at 11.59 pm on 10 September 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 29A(2)(c): amended, at 11.59 pm on 10 September 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
 
 </details>
 
@@ -1100,9 +1118,9 @@ The alert level 4 requirements are adjusted for an alert level 4 business or ser
 
 <a id="LMS545066"></a>
 
-#### 38 Exemptions from additional face covering requirements in clause 37
+#### 38 Exemptions from additional face covering requirements in this Part
 
-[Clause 37](#LMS545065) does not apply to a person if—
+[Clauses 37](#LMS545065) and [46A](#LMS547079) do not apply to a person if—
 
 - (a) there is an emergency; or
 - (b) wearing a face covering is not safe in all of the circumstances; or
@@ -1113,6 +1131,13 @@ The alert level 4 requirements are adjusted for an alert level 4 business or ser
 - (g) the person has a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; or
 - (h) the person needs to remove the face covering to take medicine; or
 - (i) the person needs to remove the face covering to eat or drink.
+
+<details><summary>Amendment history</summary>
+
+- Clause 38 heading: amended, at 11.59 pm on 10 September 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+- Clause 38: amended, at 11.59 pm on 10 September 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+
+</details>
 
 ### Workplace requirements in alert level 2 area
 
@@ -1223,6 +1248,18 @@ Workers who are providing services in relation to a social gathering are not to 
 
 - (a) scan the QR code for the social gathering or otherwise make their own contact record; or
 - (b) provide a contact record referred to in that clause.
+
+<a id="LMS547079"></a>
+
+#### 46A Additional face covering requirement for workers at social gatherings
+
+A worker must wear a face covering when working at a social gathering (*see* [clause 38](#LMS545066), which provides exemptions from additional face covering requirements).
+
+<details><summary>Amendment history</summary>
+
+- Clause 46A: inserted, at 11.59 pm on 10 September 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+
+</details>
 
 <a id="LMS545079"></a>
 
@@ -1518,7 +1555,7 @@ An exemption granted by the Director-General under [clause 44](https://github.co
 
 [cls 11(6)](#LMS545008), [32](#LMS545058), [37](#LMS545065), [40](#LMS545069), [42(2)](#LMS545073)
 
-| **Number** | **Business or service** | **Face covering rule applies to all persons** | **1-metre physical distancing rule (rather than 2-metre physical distancing rule) applies to all persons** | **Additional conditions** |
+| **Number** | **Business or service** | **Face covering rule for all persons in parts of premises open to public** | **1-metre physical distancing rule (rather than 2-metre physical distancing rule) applies to all persons** | **Additional conditions** |
 | --- | --- | --- | --- | --- |
 | 1 | Retail businesses (for example, supermarkets, dairies, retail butchers, fishmongers, greengrocers, bakeries, shopping malls, indoor marketplaces, takeaway food stores, petrol stations (including any stores operating as part of the petrol station), hardware and do-it-yourself stores, retail stores, banks, and self-service laundries) | ✓ |  |  |
 | 2 | Postal services, couriers, and other businesses and services (including those listed in this schedule) that deliver goods to dwelling houses | *See* clause 37(6) in relation to workers |  |  |
@@ -1544,6 +1581,12 @@ An exemption granted by the Director-General under [clause 44](https://github.co
 | 22 | Close-proximity businesses and services (for example, massage and hairdressing services) (except professional and semi-professional sports) | *See* [clause 37(8)](#LMS545065) in relation to workers | ✓<br>*See also* [clauses 33](#LMS545060) and [40(2)](#LMS545069) | Contact record rule applies in relation to persons other than workers of the business or service |
 | 23 | Professional and semi-professional sports |  | ✓<br>*See also* [clauses 33](#LMS545060) and [40(2)](#LMS545069) | Contact record rule applies in relation to persons other than workers of the business or service |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table: amended, at 11.59 pm on 10 September 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021 (LI 2021/242).
+
+</details>
+
 Dated at Wellington this 7th day of September 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
@@ -1567,5 +1610,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/242-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) (LI 2021/242)
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/239-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) (LI 2021/239)
