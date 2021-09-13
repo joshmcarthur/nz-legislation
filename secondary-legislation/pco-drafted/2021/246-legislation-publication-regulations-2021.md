@@ -10,7 +10,7 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2021-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2021-09-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -202,7 +202,7 @@ The provisions listed in this table are empowering provisions to which [section 
 
 (3) An up-to-date version of secondary legislation must—
 
-- (a) specify the date up to which it incorporate amendments; and
+- (a) specify the date up to which it incorporates amendments; and
 - (b) include, or be published with, a list of the amending legislation that has been incorporated.
 
 (4) An up-to-date version may also show the secondary legislation as it would be amended by amendments that have not yet come into force if it clearly indicates that those amendments have not yet come into force.
