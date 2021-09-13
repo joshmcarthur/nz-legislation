@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2021
+**Version as at:** 13 September 2021
 
 Silvia Cartwright, Governor-General
 
@@ -833,7 +833,7 @@ The following persons are specified for the purposes of [clause 4(2)(d)](../../.
 
 (1) The fees and charges set out in [Schedule 2](#DLM341960) are payable to the regulator for the matters to which they relate.
 
-(2) The fees and charges in [Parts 7](#LMS110456) and [8](#LMS110458) of Schedule 2 are payable for every hour and, on a pro rata basis, for every part-hour of work that is carried out by or on behalf of the regulator.
+(2) The hourly fees and charges in [Parts 6](#LMS547126) and [8](#LMS547131) of Schedule 2 are payable for every hour and, on a pro rata basis, for every part-hour of work that is carried out by or on behalf of the regulator.
 
 (3) The fees and charges include goods and services tax.
 
@@ -841,39 +841,55 @@ The following persons are specified for the purposes of [clause 4(2)(d)](../../.
 
 - Regulation 33: replaced, on 22 October 2018, by [regulation 7](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77009) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 33 regulation number: replaced, on 22 October 2018, by [regulation 7](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77009) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 33(2): amended, on 13 September 2021, by [regulation 4](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528048) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
 </details>
 
 <a id="DLM341939"></a>
 
-#### 34 When fees and charges are payable
+#### 34 When and how fees and charges are payable and refundable
 
-(1) A fee or charge that is payable under [regulation 33](#DLM341938) must be paid on the making of an application or a request, as the case may be.
+(1) A fee or charge that is payable under [regulation 33](#DLM341938) must be paid in accordance with this regulation, [regulation 34A](#LMS547103), and [Schedule 2](#DLM341960).
 
-(1A) However, a fee or charge in [Part 6A](#LMS381201) of Schedule 2 is payable,—
+(2) If an application is made but rejected because the requirements in [section 23](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358035) of the Act are not met, a further fee is also payable on making an application that replaces the rejected application.
 
-- (a) if the transaction is identified as a transaction of national interest by the applicant in the application, on the making of the application; or
-- (b) if the Minister notifies the applicant under [section 20A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act,—
-  - (i) on the issue of an invoice by or on behalf of the regulator; and
-  - (ii) within the time frame specified in the invoice.
+(3) Fees payable after acceptance of an application are payable—
 
-(2) However, a fee or charge in [Part 7](#LMS110456) or [8](#LMS110458) of Schedule 2 is payable—
+- (a) after the regulator notifies the applicant that the requirements in [section 23](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358035) of the Act are met, but before a decision is made on the relevant application; and
+- (b) within the time frame specified in the invoice issued by or on behalf of the regulator for the matter.
 
-- (a) on the issue of an invoice by or on behalf of the regulator; and
-- (b) within the time frame specified in the invoice.
+(4) Fees payable for monitoring compliance are payable—
 
-(3) Despite subclause (1), a fee or charge in respect of a transaction of which the regulator must be notified and that is payable—
+- (a) before a decision is made on the relevant application; and
+- (b) within the time frame specified in the invoice issued by or on behalf of the regulator for the matter.
 
-- (a) under item 11(b) of [Schedule 2](#DLM341960) must be paid on the making of the application for the standing consent under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act (increased housing test, non-residential use test, or incidental residential use test):
-- (b) under item 16(b) of [Schedule 2](#DLM341960) (which relates to standing consents under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (forestry activities)) must be paid at the time when the transaction must be notified.
+(5) The regulator must refund a monitoring compliance fee if consent is not granted as a result of the relevant application.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 34: replaced, on 22 October 2018, by [regulation 7](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77009) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
-- Regulation 34 regulation number: replaced, on 22 October 2018, by [regulation 7](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77009) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
-- Regulation 34(1): amended, on 22 October 2018, by [regulation 4(1)](../2018/198-overseas-investment-amendment-regulations-no-2-2018.md#LMS100715) of the Overseas Investment Amendment Regulations (No 2) 2018 (LI 2018/198)
-- Regulation 34(1A): inserted, on 28 July 2020, by [regulation 5](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353105) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
-- Regulation 34(3): inserted, on 22 October 2018, by [regulation 4(2)](../2018/198-overseas-investment-amendment-regulations-no-2-2018.md#LMS100715) of the Overseas Investment Amendment Regulations (No 2) 2018 (LI 2018/198)
+- Regulation 34: replaced, on 13 September 2021, by [regulation 5](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528051) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+
+</details>
+
+<a id="LMS547103"></a>
+
+#### 34A Further provisions about fees for complex applications
+
+(1) For the purpose of [Schedule 2](#DLM341960), a complex application fee applies if either or both of the following applies at the date of the regulator’s invoice:
+
+- (a) 5 or more persons are to be considered as part of the determination under [section 15(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358023) of the Act as to who is the relevant overseas person for the overseas investment:
+- (b) 10 or more persons are to be considered as part of the determination under [section 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358023) of the Act as to who is within the category of individuals with control of the relevant overseas person.
+
+(2) The regulator must refund the difference between a complex application fee and a not complex application fee if, at the time that the relevant application is decided,—
+
+- (a) fewer than 5 persons are determined under [section 15(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358023) of the Act to be the relevant overseas person for the overseas investment:
+- (b) fewer than 10 persons are determined under [section 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358023) of the Act to be within the category of individuals with control of the relevant overseas person.
+
+(3) Persons who have previously met the investor test are counted under subclauses (1) and (2) in the same way as other persons, even if the circumstances in [section 29A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34A: inserted, on 13 September 2021, by [regulation 5](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528051) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
 </details>
 
@@ -4213,193 +4229,225 @@ A fee or charge in [Part 6A](#LMS381201) of Schedule 2 is not payable in relatio
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 22 October 2018, by [regulation 20](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77229) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Schedule 2: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
 </details>
 
-<a id="LMS110444"></a>
+<a id="LMS547115"></a>
 
 ## Part 1 Applications relating to transaction in category of overseas investment in sensitive land only—residential land
 
-The fees in this Part apply to transactions that will result in an overseas investment in sensitive land only, where all of the relevant land is residential land.
+<details><summary>Amendment history</summary>
 
-|  | **Application** |  | **($)** |
-| --- | --- | --- | --- |
-| 1 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test), where the land is residential (but not otherwise sensitive) land— |  |  |
-|  | - (a) if the applicant is 1 or more individuals |  | 2,040 |
-|  | - (b) if the applicant is a company, trust, or limited partnership or any person other than 1 or more individuals |  | 3,900 |
-|  | - (c) if the application is for a waiver relating to a trigger event under [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112326) of Schedule 2 of the Act |  | 550 |
-|  | - (d) if the application is for a variation of the consent or a condition of the consent |  | 550 |
-| 2 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test), where the land is both residential and otherwise sensitive land— |  |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | 24,600 |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | 31,600 |
-|  | - (c) if the application is for a waiver relating to a trigger event under [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112326) of Schedule 2 of the Act |  | 550 |
-| 3 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(B)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the increased housing test),— |  |  |
-|  | - (a) if the investor test does not apply to the overseas investment because circumstance 2 in [section 16(3)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) applies |  | 2,040 |
-|  | - (b) if the investor test does apply to the overseas investment |  | 34,100 |
-| 4 | For each exemption certificate under [clause 6](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111977) of Schedule 1AA of the Act (exemption relating to dwellings in large apartment developments where sales of dwellings have begun before assent date),— |  |  |
-|  | - (a) on application to grant an exemption certificate |  | 25,500 |
-|  | - (b) on application to vary an exemption certificate |  | 13,000 |
-| 5 | For each exemption certificate under [clause 4(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111210) of Schedule 3 (dwellings in large apartment developments that are purchased off plans) |  | 27,600 |
-| 6 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(C)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the non-residential use test) |  | 34,100 |
-| 7 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(D)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the incidental residential use test) |  | 34,100 |
-| 8 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the benefit to New Zealand test) and where [section 16A(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) is not applicable,— |  |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million,— |  |  |
-|  |  | - (i) where the determination is made by the relevant Ministers | 37,500 |
-|  |  | - (ii) where the determination is made by the regulator under delegation | 35,500 |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application,— |  |  |
-|  |  | - (i) where the determination is made by the relevant Ministers | 43,500 |
-|  |  | - (ii) where the determination is made by the regulator under delegation | 41,500 |
-| 9 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the benefit to New Zealand test) and where [section 16A(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) is applicable,— |  |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million,— |  |  |
-|  |  | - (i) where the determination is made by the relevant Ministers | 42,500 |
-|  |  | - (ii) where the determination is made by the regulator under delegation | 40,500 |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application,— |  |  |
-|  |  | - (i) where the determination is made by the relevant Ministers | 49,000 |
-|  |  | - (ii) where the determination is made by the regulator under delegation | 47,000 |
-| 10 | For consent for a transaction involving a land decision only, on the basis of more than 1 of the circumstances in items 1 to 9 (for example, a transaction relying on both the increased housing test and the non-residential use test) |  | 34,100 |
-| 11 | For a standing consent under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act (increased housing test, non-residential use test, or incidental residential use test),— |  |  |
-|  | - (a) on application |  | 34,100 |
-|  | - (b) for each transaction of which the regulator must be notified under a condition imposed under [clause 2(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act |  | 13,000 |
-| 12 | For any other variation of consent or conditions of consent (including addition to and revocation of conditions of consent) referred to in this Part |  | 13,000 |
-| 13 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) in respect of residential land |  | 25,500 |
+- Schedule 2 Part 1: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
-<a id="LMS110446"></a>
+</details>
+
+The fees and charges in this Part apply to applications relating to transactions that will result in an overseas investment in sensitive land only, where all of the relevant land is residential land.
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 1 | For consent, or a standing consent, for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test) or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), where the land is residential (but not otherwise sensitive) land, payable on making application— |  |
+|  | - (a) if the applicant is 1 or more individuals | 2,040 |
+|  | - (b) if the applicant is a company, trust, limited partnership, or any person other than 1 or more individuals | 5,800 |
+| 2 | For consent, or a standing consent, for a transaction involving a land decision only, on the basis of [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test) or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), where the land is or includes both residential, and otherwise sensitive, land— |  |
+|  | - (a) payable on making application | 0 |
+|  | - (b) payable after acceptance of application | 8,100 |
+|  | - (c) payable for monitoring compliance | 8,800 |
+| 3 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(B)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the increased housing test), if the investor test does not apply to the overseas investment because circumstance 2 in section 16(3)(b) of the Act applies, payable on making application | 2,040 |
+| 4 | For a waiver relating to a trigger event under [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112326) of Schedule 2 of the Act, payable on making application | 3,400 |
+| 5 | For an exemption certificate under [clause 4(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111210) of Schedule 3 (dwellings in large apartment developments that are purchased off plans), payable on making application | 14,200 |
+| 6 | For consent for a transaction involving a land decision only, on the basis of 1 or more of the tests in [section 16(1)(b)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test, the increased housing test, the non-residential use test, and the incidental residential use test), other than where any of items 1 or 3 of this Schedule apply,— | 34,100 |
+|  | - (a) payable on making application | 13,300 |
+|  | - (b) payable after acceptance of application | 16,800 |
+|  | - (c) payable for monitoring compliance | 4,900 |
+| 7 | For a standing consent under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act (the increased housing test, the non-residential use test, or the incidental residential use test),— |  |
+|  | - (a) payable on making application | 13,300 |
+|  | - (b) payable after acceptance of application | 40,700 |
+|  | - (c) payable for monitoring compliance | 3,500 |
+|  | - (d) for each transaction of which the regulator must be notified under a condition imposed under [clause 2(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act, payable when the transaction must be notified | 16,800 |
+
+<a id="LMS547117"></a>
 
 ## Part 2 Applications relating to transaction in category of overseas investment in sensitive land only—forestry activities and *profits à prendre*
 
-The fees in this Part apply to transactions that will result in an overseas investment in sensitive land only, where all of the relevant land is used exclusively or nearly exclusively for forestry activities, or all of the relevant land is a regulated *profit à prendre*.
-
-|  | **Application** | **($)** |
-| --- | --- | --- |
-| 14 | For consent for a transaction involving a land decision only, on the basis that [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied (the modified benefits test),— |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million | 44,600 |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application | 51,100 |
-| 15 | For consent for a transaction involving a land decision only, on the basis that the application be considered in accordance with [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities) | 34,100 |
-| 16 | For a standing consent under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (forestry activities)— |  |
-|  | - (a) on application | 34,100 |
-|  | - (b) for each transaction of which the regulator must be notified under a condition imposed under [clause 3(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act | 13,000 |
-| 17 | For consent for a transaction involving a land decision only, if the only interest in land described in [section 12(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) is 1 or more regulated *profits à prendre* (other than forestry rights) on the basis that [section 16A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied— |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million | 42,600 |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application | 49,100 |
-| 18 | For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) in respect of forestry activities or *profits à prendre* | 13,000 |
-| 19 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) in respect of forestry activities or *profits à prendre* | 25,500 |
-
-<a id="LMS110448"></a>
-
-## Part 3 Other applications relating to transaction in category of overseas investment in sensitive land only
-
-The fees in this Part apply to transactions that will result in an overseas investment in sensitive land only, and to which [Parts 1](#LMS110444) and [2](#LMS110446) do not apply.
-
-|  | **Application** |  | **Determination by relevant Ministers or by regulator under delegation** |  | **($)** |
-| --- | --- | --- | --- | --- | --- |
-| 20 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act,— |  |  |  |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | Relevant Ministers or regulator |  | 22,500 |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | Relevant Ministers or regulator |  | 29,500 |
-| 21 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(c)(ii), (d)(ii), or (e)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the benefit to New Zealand test) and where [section 16A(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) is not applicable,— |  |  |  |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | Relevant Ministers |  | 37,500 |
-|  |  | Regulator |  | 35,500 |  |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | Relevant Ministers |  | 43,500 |
-|  |  | Regulator |  | 41,500 |  |
-| 22 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(c)(ii), (d)(ii), or (e)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the benefit to New Zealand test) and where [section 16A(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) is applicable,— |  |  |  |  |
-|  | - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | Relevant Ministers |  | 42,500 |
-|  |  | Regulator |  | 40,500 |  |
-|  | - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | Relevant Ministers |  | 49,000 |
-|  |  | Regulator |  | 47,000 |  |
-| 23 | For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Relevant Ministers or regulator |  | 13,000 |
-| 24 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) |  | Relevant Ministers or regulator |  | 25,500 |
-
-<a id="LMS110450"></a>
-
-## Part 4 Applications relating to transaction in category of overseas investment in significant business assets only
-
-The fees in this Part apply to transactions that will result in an overseas investment in significant business assets only.
-
-|  | **Application** | **($)** |
-| --- | --- | --- |
-| 25 | For consent for a transaction involving a business decision only | 32,000 |
-| 26 | For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | 13,000 |
-| 27 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) | 25,500 |
-
-<a id="LMS110452"></a>
-
-## Part 5 Applications relating to transaction in categories of overseas investment in sensitive land and significant business assets only
-
-The fees in this Part apply to transactions that will result in both an overseas investment in sensitive land and an overseas investment in significant business assets, but will not result in an overseas investment in fishing quota.
-
-|  | **Application** |  | **Determination by relevant Ministers or by regulator under delegation** |  | **($)** |
-| --- | --- | --- | --- | --- | --- |
-| 28 | For consent for a transaction involving a land decision on the basis of [section 16(1)(b)(ii), (c)(ii), (d)(ii), or (e)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the benefit to New Zealand test) and a business decision |  | Relevant Ministers |  | 54,000 |
-|  |  | Regulator |  | 52,000 |  |
-| 29 | For consent for a transaction involving any other land decision and a business decision |  | Relevant Ministers or regulator |  | 34,100 |
-| 30 | For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Relevant Ministers or regulator |  | 13,000 |
-| 31 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) |  | Relevant Ministers or regulator |  | 25,500 |
-
-<a id="LMS110454"></a>
-
-## Part 6 Applications relating to overseas investment in fishing quota
-
-The fees in this Part apply to transactions that will result in an overseas investment in fishing quota, whether or not the transaction also results in an overseas investment in sensitive land or an overseas investment in significant business assets.
-
-|  | **Application** | **($)** |
-| --- | --- | --- |
-| 32 | For consent for a transaction | 40,000 |
-| 33 | For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | 13,000 |
-| 34 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) | 40,000 |
-
-<a id="LMS381201"></a>
-
-## Part 6A Applications relating to transaction of national interest
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 6A: inserted, on 28 July 2020, by [regulation 10](../2020/162-overseas-investment-amendment-regulations-no-2-2020.md#LMS353135) of the Overseas Investment Amendment Regulations (No 2) 2020 (LI 2020/162).
+- Schedule 2 Part 2: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
 </details>
 
-The fee in this Part applies to transactions of national interest. It is payable in addition to any fee for consent for the transaction set out in any other Part of this schedule.
+The fees and charges in this Part apply to applications relating to transactions that will result in an overseas investment in sensitive land only, where 1 or more of the following applies:
 
-|  | **Application** | **($)** |
+- (a) the modified benefit to New Zealand test in [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies, for things described in section 16A(2) (forestry activities):
+- (b) the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies:
+- (c) the application is for a standing consent on the basis of [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (which relates to forestry activities):
+- (d) the [section 12](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) interest is 1 or more regulated *profits à prendre*.
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
 | --- | --- | --- |
-| 34A | For consent for a transaction of national interest | 52,000 |
-| 34B | For each application under [section 20AA(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518903) of the Act (exemptions from definition) | 25,500 |
+| 8 | For consent for a transaction involving a land decision only, on the basis that—<br>- (a) [section 16A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied (the benefit to New Zealand test), where the only section 12 interest is 1 or more regulated *profits à prendre* (other than forestry rights); or<br>- (b) [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied (the modified benefit to New Zealand test for things described in section 16A(2) of the Act (forestry activities)),—<br>payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application if the application is complex | 42,700 |
+|  | - (e) after acceptance of application if the application is not complex | 17,300 |
+|  | - (f) for monitoring compliance | 3,000 |
+| 9 | For consent for a transaction involving a land decision only, on the basis of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities), payable— |  |
+|  | - (a) on making application | 13,300 |
+|  | - (b) after acceptance of application | 17,500 |
+|  | - (c) for monitoring compliance | 3,000 |
+| 10 | For a standing consent under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (forestry activities), payable— |  |
+|  | - (a) on making application | 13,300 |
+|  | - (b) after acceptance of application | 38,500 |
+|  | - (c) for monitoring compliance | 3,000 |
+|  | - (d) for each transaction of which the regulator must be notified under a condition imposed under [clause 3(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act, payable when the transaction must be notified | 11,200 |
+
+<a id="LMS547120"></a>
+
+## Part 3 Applications relating to transaction in category of overseas investment in sensitive land only, significant business assets only, or sensitive land and significant business assets only
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 34B: inserted, on 5 July 2021, by [regulation 29(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Schedule 2 Part 3: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
 </details>
 
-<a id="LMS110456"></a>
+The fees and charges in this Part apply to applications relating to transactions to which [Part 1](#LMS547115), [2](#LMS547117), or [4](#LMS547122) do not apply.
+
+In this Part, a matter is on the basis of the **modified benefit test for farm land** if consent for a transaction is sought—
+
+- (a) on the basis of [section 16A(1C)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (modified benefit test if relevant land is or includes farm land), as it applies after the commencement of [section 9](../../../act/public/2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021; or
+- (b) on the basis of [section 16A(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act, as it applies before the commencement of [section 9](../../../act/public/2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (if the relevant land is or includes non-urban land that, in area (either alone or together with any associated land) exceeds 5 hectares).
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 11 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act, payable— |  |
+|  | - (a) on making application | 13,300 |
+|  | - (b) after acceptance of application | 29,100 |
+|  | - (c) for monitoring compliance | 4,900 |
+| 12 | For consent for a transaction, on the basis of the benefit to New Zealand test (other than where [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies), where—<br>- (a) the application is not on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the relevant Ministers—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application if the application is complex | 114,600 |
+|  | - (e) after acceptance of application if the application is not complex | 49,000 |
+|  | - (f) for monitoring compliance | 11,700 |
+| 13 | For consent for a transaction, on the basis of the benefit to New Zealand test (other than where [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies), where—<br>- (a) the application is not on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the regulator under delegation—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application if the application is complex | 113,200 |
+|  | - (e) after acceptance of application if the application is not complex | 45,900 |
+|  | - (f) for monitoring compliance | 9,000 |
+| 14 | For consent for a transaction, on the basis of the benefit to New Zealand test, where—<br>- (a) the application is on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the relevant Ministers—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application if the application is complex | 119,600 |
+|  | - (e) after acceptance of application if the application is not complex | 56,100 |
+|  | - (f) for monitoring compliance | 13,300 |
+| 15 | For consent for a transaction, on the basis of the benefit to New Zealand test, where—<br>- (a) the application is on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the regulator under delegation—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application if the application is complex | 119,600 |
+|  | - (e) after acceptance of application if the application is not complex | 51,700 |
+|  | - (f) for monitoring compliance | 9,000 |
+| 16 | For consent for a transaction involving—<br>- (a) any other land decision on the basis of the benefit to New Zealand test (other than on the basis of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities)); and<br>- (b) a business decision,—<br>payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application if the application is complex | 67,900 |
+|  | - (e) after acceptance of application if the application is not complex | 27,900 |
+|  | - (f) for monitoring compliance | 4,400 |
+| 17 | For consent for a transaction involving—<br>- (a) any other land decision that is either on the basis of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities) or not on the basis of the benefit to New Zealand test; and<br>- (b) a business decision,—<br>payable— |  |
+|  | - (c) on making application | 13,300 |
+|  | - (d) after acceptance of application | 27,900 |
+|  | - (e) for monitoring compliance | 4,400 |
+| 18 | For consent for a transaction involving a business decision only— |  |
+|  | - (a) on making application | 13,300 |
+|  | - (b) after acceptance of application | 22,100 |
+|  | - (c) for monitoring compliance | 3,400 |
+
+<a id="LMS547122"></a>
+
+## Part 4 Applications relating to overseas investment in fishing quota
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+
+</details>
+
+The fees and charges in this Part apply to applications relating to transactions that will result in an overseas investment in fishing quota, whether or not the transaction also results in an overseas investment in sensitive land or an overseas investment in significant business assets.
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 19 | For consent for a transaction, payable— |  |
+|  | - (a) on making application | 13,300 |
+|  | - (b) after acceptance of application | 119,600 |
+|  | - (c) for monitoring compliance | 3,400 |
+
+<a id="LMS547124"></a>
+
+## Part 5 Applications relating to transaction of national interest
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 5: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+
+</details>
+
+The fee in this Part is payable in addition to any fee for consent for a transaction set out in any other Part of this schedule.
+
+|  | **Matter for which fee payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 20 | For consent for a transaction of national interest, payable—<br>- (a) if the transaction is identified as a transaction of national interest by the applicant in the application, after acceptance of application; or<br>- (b) if the Minister notifies the applicant under [section 20A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act,—<br>- (i) on the issue of an invoice by or on behalf of the regulator; and<br>- (ii) within the time frame specified in the invoice | 83,700 |
+
+<a id="LMS547126"></a>
+
+## Part 6 Applications for individual exemption or variation of consent or conditions of consent
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 6: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+
+</details>
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 21 | For an exemption under [section 20AA(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518903) of the Act (exemptions from definition), payable on making application | 25,500 |
+| 22 | For an exemption by way of addition to [Schedule 3](#DLM341972) (which relates to portfolio investors) or [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons), payable on the issue of an invoice by or on behalf of the regulator and within the time frame specified in the invoice | $560 per hour spent considering the application or monitoring compliance |
+| 23 | For any other exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions), payable on making application | 37,100 |
+| 24 | For a variation of consent or a condition of consent (including addition to and revocation of a condition of consent), where the consent was granted on the basis of [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) or section 16(1)(d)(i) of the Act (the commitment to reside in New Zealand test), or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), payable on making application | 3,400 |
+| 25 | For a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by-date of the consent and where item 24 does not apply, payable on making application | 10,400 |
+| 26 | For any other variation of consent or condition of consent (including addition to and revocation of condition of consent), payable on making application | 23,000 |
+
+<a id="LMS547129"></a>
 
 ## Part 7 Other applications
 
-|  | **Application** | **($)** |
-| --- | --- | --- |
-| 34C | For each application under [section 20(5)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act (exemptions from farm land offer criterion) | 13,000 |
-| 34D | For each application under [section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act if a person or persons (**A**) have previously met the investor test (whether under [section 18A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) or section 29A(1)) and the application is for either or both of the following:<br>- (a) a reassessment of A because of a change in the extent to which investor test factors were established or not established since the investor test was last met:<br>- (b) an assessment of persons that could apply under [section 29A(7)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) with A | 13,000 |
-| 34E | For any other application under [section 29A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act | 25,500 |
-| 34F | Discount to be deducted from fees in this schedule for any application—<br>- (a) in respect of which all of the persons that are required to meet the investor test in respect of the overseas investment (*see* [section 18A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) of the Act) have previously met the investor test; and<br>- (b) to which [section 29A(3) and (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act applies | 12,500 |
-| 35 | For each exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) by addition to [Schedule 3](#DLM341972) (which relates to portfolio investors) or [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons),— |  |
-|  | - (a) application for exemption | $560 per hour |
-|  | - (b) monitoring compliance with conditions of exemption | $560 per hour |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 34C: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
-- Schedule 2 item 34D: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
-- Schedule 2 item 34E: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
-- Schedule 2 item 34F: inserted, on 5 July 2021, by [regulation 29(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500891) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Schedule 2 Part 7: replaced, on 13 September 2021, by[regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
 
 </details>
 
-<a id="LMS110458"></a>
+A fee or charge under this Part is payable on making the application.
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 27 | For an exemption under [section 20(5)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act (exemptions from farm land offer criterion) | 13,000 |
+| 28 | For an assessment under [section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act if a person or persons (**A**) have previously met the investor test (whether under [section 18A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) or section 29A(1)) and the assessment is either or both of the following:<br>- (a) a reassessment of A because of a change in the extent to which investor test factors were established or not established since the investor test was last met:<br>- (b) an assessment of persons that could apply under [section 29A(7)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) with A | 13,000 |
+| 29 | For any other assessment under [section 29A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act | 25,500 |
+| 30 | Discount to be deducted from the total fees in this schedule relating to an application for consent, for any application— | 12,500 |
+|  | - (a) in respect of which all of the persons that are required to meet the investor test in respect of the overseas investment (*see* [section 18A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) of the Act) have previously met the investor test; and |  |
+|  | - (b) to which [section 29A(3) and (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act applies |  |
+
+<a id="LMS547131"></a>
 
 ## Part 8 Information and services
 
-|  | **Request** | **($)** |
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 8: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+
+</details>
+
+A fee or charge in this Part is payable on the issue of an invoice by or on behalf of the regulator and within the time frame specified in the invoice.
+
+|  | **Matter for which fee or charge payable and when and how payable** | **($)** |
 | --- | --- | --- |
-| 36 | For provision of information or services | $168 per hour |
+| 31 | For each request for provision of information or services | $337 per hour |
 
 <a id="DLM341972"></a>
 
@@ -4800,6 +4848,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Overseas Investment (Fees) Amendment Regulations 2021](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528042) (LI 2021/206)
+
 [Overseas Investment Amendment Regulations 2021](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500816) (LI 2021/170)
 
 [Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495270) (LI 2021/116)
@@ -4813,8 +4863,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140734) (LI 2018/252)
 
 [Overseas Investment (CPTPP) Amendment Regulations 2018](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119473) (LI 2018/224)
-
-[Overseas Investment Amendment Regulations (No 2) 2018](../2018/198-overseas-investment-amendment-regulations-no-2-2018.md#LMS100708) (LI 2018/198)
 
 [Overseas Investment Amendment Regulations 2018](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76969) (LI 2018/154)
 
@@ -4837,7 +4885,5 @@ Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 13
 [Overseas Investment Amendment Regulations 2008](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181200) (SR 2008/48)
 
 [Overseas Investment Amendment Regulations (No 2) 2006](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404346) (SR 2006/231)
-
-[Overseas Investment Amendment Regulations 2006](../2006/67-overseas-investment-amendment-regulations-2006.md#DLM374238) (SR 2006/67)
 
 Overseas Investment Regulations 2005 (SR 2005/220): [regulation 38A(6)](#LMS381158), [regulation 64A](#LMS357484), Schedule 1AA [clause 6(4)](#LMS358142)
