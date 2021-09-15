@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2021-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 15 September 2021
 
 Anand Satyanand, Governor-General
 
@@ -271,20 +271,23 @@ The licence for a motor vehicle is to be issued and have effect (unless it is ca
 
 (1) This regulation applies to a licence for a motor vehicle that—
 
-- (a) expired or expires in the period that began on 1 January 2020 and ends on the day before the commencement date if the licence remains expired on the commencement date; or
-- (b) expires in the period that begins on the commencement date and ends 6 months after the commencement date.
+- (a) expired or expires in the period that began on 21 July 2021 and ends on the day before the commencement date if the licence remains expired on the commencement date; or
+- (b) expires in the period that begins on the commencement date and ends on 29 November 2021.
 
-(2) Despite [regulation 14](#DLM2938337), a licence described in subclause (1) has effect in the period that begins on the commencement date and ends 6 months after the commencement date.
+(2) Despite [regulation 14](#DLM2938337), a licence described in subclause (1) has effect in the period that begins on the commencement date and ends on 30 November 2021.
 
 (3) This regulation does not affect a person’s liability to pay the applicable prescribed fees and accident insurance levies from the date the licence would otherwise have expired.
 
 (4) A person does not commit an offence under [regulations 77](#DLM2938433) and [78](#DLM2938434) in relation to a licence to which this regulation applies for the period the licence remains in effect under this regulation.
 
-(5) In this regulation, **commencement date** means the date the regulation comes into force.
+(5) In this regulation, **commencement date** means the date on which the [Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2021](../2021/243-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS542550) comes into force.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14A: inserted, on 10 April 2020, by [regulation 4](../2020/56-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS331559) of the Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2020 (LI 2020/56).
+- Regulation 14A(1): replaced, on 15 September 2021, by [regulation 4(1)](../2021/243-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS542557) of the Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2021 (LI 2021/243).
+- Regulation 14A(2): replaced, on 15 September 2021, by [regulation 4(1)](../2021/243-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS542557) of the Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2021 (LI 2021/243).
+- Regulation 14A(5): replaced, on 15 September 2021, by [regulation 4(2)](../2021/243-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS542557) of the Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2021 (LI 2021/243).
 
 </details>
 
@@ -2306,6 +2309,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2021](../2021/243-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS542550) (LI 2021/243)
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
