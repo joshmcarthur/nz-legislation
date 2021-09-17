@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2021-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 17 September 2021
 
 **Assent:** 13 September 2013
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Housing Accords and Special Housing Areas Act 2013: repealed, on the close of 16 September 2021, by [section 3(2)](#DLM5204728).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1868,4 +1874,4 @@ Housing Legislation Amendment Act 2016 (2016 No 41): [Part 1](../2016/41-housing
 
 [Housing Accords and Special Housing Areas (Schedule 1) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) (SR 2013/493)
 
-Housing Accords and Special Housing Areas Act 2013 (2013 No 72): [section 3(1)](#DLM5204728)
+Housing Accords and Special Housing Areas Act 2013 (2013 No 72): [section 3](#DLM5204728)
