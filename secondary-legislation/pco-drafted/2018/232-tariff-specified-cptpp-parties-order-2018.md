@@ -10,9 +10,9 @@ gazetted: "2018-11-15"
 
 # Tariff (Specified CPTPP Parties) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/232/en/2019-01-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/232/en/2021-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 January 2019
+**Version as at:** 19 September 2021
 
 Patsy Reddy, Governor-General
 
@@ -54,11 +54,13 @@ The following countries that are parties to the Comprehensive and Progressive Ag
 - (b) Canada:
 - (c) Japan:
 - (d) Mexico:
+- (da) Peru:
 - (e) Singapore:
 - (f) Viet Nam.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(da): inserted, on 19 September 2021, by [clause 3](../2021/212-tariff-specified-cptpp-partiesperu-amendment-order-2021.md#LMS533154) of the Tariff (Specified CPTPP Parties—Peru) Amendment Order 2021 (LI 2021/212).
 - Clause 3(f): inserted, on 14 January 2019, by [clause 4](264-tariff-specified-cptpp-partiesviet-nam-amendment-order-2018.md#LMS140859) of the Tariff (Specified CPTPP Parties—Viet Nam) Amendment Order 2018 (LI 2018/264).
 
 </details>
@@ -84,5 +86,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tariff (Specified CPTPP Parties—Peru) Amendment Order 2021](../2021/212-tariff-specified-cptpp-partiesperu-amendment-order-2021.md#LMS533149) (LI 2021/212)
 
 [Tariff (Specified CPTPP Parties—Viet Nam) Amendment Order 2018](264-tariff-specified-cptpp-partiesviet-nam-amendment-order-2018.md#LMS140853) (LI 2018/264)
