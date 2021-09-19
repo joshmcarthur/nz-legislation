@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2021
+**Version as at:** 19 September 2021
 
 Silvia Cartwright, Governor-General
 
@@ -3179,6 +3179,7 @@ In this subpart, **Singaporean investor**—
   - (ii) Canada:
   - (iii) Japan:
   - (iv) Mexico:
+  - (iva) Peru:
   - (v) Singapore:
   - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
@@ -3191,6 +3192,7 @@ In this subpart, **Singaporean investor**—
   - (ii) Canada:
   - (iii) Japan:
   - (iv) Mexico:
+  - (iva) Peru:
   - (v) Singapore:
   - (vi) Viet Nam:
 - (b) a person who is a permanent resident of a party to the CPTPP Agreement listed in paragraph (a):
@@ -3204,6 +3206,7 @@ In this subpart, **Singaporean investor**—
   - (ii) Canada:
   - (iii) Japan:
   - (iv) Mexico:
+  - (iva) Peru:
   - (v) Singapore:
   - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
@@ -3216,8 +3219,11 @@ In this subpart, **Singaporean investor**—
 - Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 - Regulation 85(1) **non-NZ government investor**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 85(1) **relevant government enterprise**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 85(1) **type A enterprise** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(1)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A individual** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(2)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A territory** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(3)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A territory** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(3)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 
 </details>
@@ -4847,6 +4853,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Overseas Investment (CPTPP—Peru) Amendment Regulations 2021](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533120) (LI 2021/218)
 
 [Overseas Investment (Fees) Amendment Regulations 2021](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528042) (LI 2021/206)
 
