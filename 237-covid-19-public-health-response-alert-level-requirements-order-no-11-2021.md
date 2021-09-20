@@ -10,9 +10,9 @@ gazetted: "2021-09-07"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/237/en/2021-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/237/en/2021-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2021
+**Version as at:** 20 September 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1549,6 +1549,12 @@ An exemption granted by the Director-General under [clause 44](https://github.co
 
 [cl 6(1)](#LMS544999)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: replaced, at 11.59 pm on 20 September 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/261-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 4) 2021 (LI 2021/261).
+
+</details>
+
 **Alert level 4 area** means—
 
 - (a) the area within the boundaries of Auckland as shown on LGC-Ak-R1; and
@@ -1563,15 +1569,18 @@ An exemption granted by the Director-General under [clause 44](https://github.co
   - (viii) proceeding east along Waikaretu Valley Road to the intersection with State Highway 22; then
   - (ix) proceeding north-east along State Highway 22 to the intersection with Glen Murray Road; then
   - (x) proceeding south-east along Glen Murray Road to the intersection with Churchill Road; then
-  - (xi) proceeding north along Churchill Road until it crosses Opuatia Stream; then
+  - (xi) proceeding north along Churchill Road until it crosses the Opuatia Stream; then
   - (xii) proceeding in a generally north-easterly direction along the north bank of the Opuatia Stream to the Waikato River; then
   - (xiii) proceeding in a generally northerly direction along the west bank of the Waikato River to the intersection with Mercer Ferry Road; then
   - (xiv) proceeding north-east along Mercer Ferry Road to the intersection with Koheroa Road; then
-  - (xv) proceeding north-east along Koheroa Road to the intersection with Mangatawhiri Road; then
-  - (xvi) proceeding north-west along Mangatawhiri Road to the intersection with Lyons Road; then
-  - (xvii) proceeding north-east along Lyons Road to the intersection with Paparimu Road; then
-  - (xviii) proceeding north-west along Paparimu Road to the intersection with the area described in paragraph (a) (the boundaries of Auckland); then
-  - (xix) proceeding in a generally westerly direction along the southern boundary of the boundaries of Auckland to the point of commencement described in subparagraph (i).
+  - (xv) proceeding north-east along Koheroa Road to the intersection with State Highway 2; then
+  - (xvi) proceeding east, south-east along State Highway 2 to the intersection with the Hauraki District boundary (as shown on SO LG-012-2013-W-1); then
+  - (xvii) proceeding north along the Hauraki District boundary to the point at 175.3096, -37.2589; then
+  - (xviii) proceeding east to the point at 175.3163, -37.2584; then
+  - (xix) proceeding north, north-east to the intersection with the Hauraki District boundary at 175.3104, -37.2510; then
+  - (xx) proceeding in a north-east direction along the Hauraki District boundary to the intersection with the mean high water mark of the west coast of the Firth of Thames; then
+  - (xxi) proceeding north along the mean high watermark to the intersection with the area described in paragraph (a) (the boundaries of Auckland); then
+  - (xxii) proceeding in a generally westerly direction along the southern boundary of the boundaries of Auckland to the point of commencement described in subparagraph (i).
 
 <a id="LMS545107"></a>
 
@@ -1579,7 +1588,13 @@ An exemption granted by the Director-General under [clause 44](https://github.co
 
 [cl 6(2)](#LMS544999)
 
-![Map of alert level 4 area](237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021/covpubg1v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 4: replaced, at 11.59 pm on 20 September 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/261-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 4) 2021 (LI 2021/261).
+
+</details>
+
+![map of alert level 4 area](237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021/covalertsch4g1v1.jpg)
 
 <a id="LMS545109"></a>
 
@@ -1694,6 +1709,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/261-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) (LI 2021/261)
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/244-covid-19-public-health-response-alert-level-requirements-order-no-11-amendment.md) (LI 2021/244)
 
