@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2021
+**Version as at:** 21 September 2021
 
 **Assent:** 20 December 1994
 
@@ -483,7 +483,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
   - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
   - (iv) *\[Repealed\]*
-  - (v) interest on unpaid totalisator duty under [section 8](../1971/34-gaming-duties-act-1971.md#DLM399016) of the Gaming Duties Act 1971 for all betting profits that must be calculated under [section 4](../1971/34-gaming-duties-act-1971.md#DLM398784) of that Act:
+  - (v) *\[Repealed\]*
   - (vi) interest on unpaid racing duty under [section 12](../1971/34-gaming-duties-act-1971.md#DLM399023) of the Gaming Duties Act 1971 for lotteries drawn:
   - (vii) interest on unpaid gaming machine duty under [section 12F](../1971/34-gaming-duties-act-1971.md#DLM399064) of the Gaming Duties Act 1971 for dutiable games played by means of gaming machines:
   - (viii) interest on unpaid casino duty under [section 12Q](../1971/34-gaming-duties-act-1971.md#DLM399251) of the Gaming Duties Act 1971 for casino wins
@@ -1222,6 +1222,7 @@ under the tax law
 - Section 3(1) **late payment penalty** paragraph (b)(ii): repealed, on 24 February 2016, by [section 245(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) **late payment penalty** paragraph (b)(iii): repealed, on 24 February 2016, by [section 245(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) **late payment penalty** paragraph (b)(iv): repealed, on 21 December 2010, by [section 143(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3(1) **late payment penalty** paragraph (b)(v): repealed, on 21 September 2021, by [section 32](../2019/32-racing-reform-act-2019.md#LMS201294) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3(1) **late payment penalty** paragraph (b)(viii): amended, on 21 December 2004, by[section 88(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **legal personal representative**: replaced, on 18 March 2019, by [section 5(33)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **life insurer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -28742,6 +28743,8 @@ Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
+
+Racing Reform Act 2019 (2019 No 32): Part 2 [subpart 2](../2019/32-racing-reform-act-2019.md#LMS201295)
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 23–37](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110330), [43–46](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110364)
 
