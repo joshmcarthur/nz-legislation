@@ -1,0 +1,1786 @@
+---
+title: "COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021"
+work: "secondary-legislation/pco-drafted/2021/263"
+number: "LI 2021/263"
+made: "2021-09-21"
+gazetted: "2021-09-21"
+---
+
+<a id="LMS549702"></a>
+
+# COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
+
+**Order**
+
+<a id="LMS549705"></a>
+
+#### 1 Title
+
+This order is the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021.
+
+<a id="LMS549706"></a>
+
+#### 2 Commencement
+
+(1) This order comes into force at 11.59 pm on 21 September 2021.
+
+(2) However, [clause 19A(1)(b), (c), (e), and (f)](#LMS549849) (which creates obligations for COVID-19 testing of certain persons travelling between the alert level 3 area and the alert level 2 area) comes into force at 11.59 pm on 23 September 2021.
+
+<a id="LMS549820"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="LMS549707"></a>
+
+#### 3 Purpose
+
+The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19 and to otherwise support the purposes of the Act.
+
+LI 2021/237 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549815"></a>
+
+#### 4 Interpretation
+
+(1) In this order, unless the context otherwise requires,—
+
+**1-metre physical distancing rule** means the rule described in [clause 15(1)](#LMS549835)
+
+**2-metre physical distancing rule** means the rule described in [clause 15(2)](#LMS549835)
+
+**accommodation service**—
+
+- (a) means accommodation provided by a business or service in which multiple groups of 1 or more residents share facilities (such as a kitchen, bathroom, or laundry) or common areas (such as a lounge or recreation space), for example,—
+  - (i) a hotel:
+  - (ii) tertiary student accommodation:
+  - (iii) a boarding house:
+  - (iv) a backpacker hostel:
+  - (v) seasonal worker accommodation; but
+- (b) excludes a school hostel
+
+**accommodation service bubble arrangement** means an arrangement—
+
+- (a) between no more than 10 residents of the same accommodation service; and
+- (b) in which the residents who are aged 18 years or over and have full capacity have agreed—
+  - (i) to comply with this order as if they were 1 home or place of residence for the length of their stay at the accommodation service; and
+  - (ii) not to be part of any other arrangement of the kind described in paragraphs (a) and (b)(i)
+
+**Act** means the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
+
+**alert level 2 area** means all of New Zealand except the alert level 3 area
+
+**alert level 2 requirements**, in relation to a business or service, means the requirements that apply to that business or service in [Part 2](#LMS549852) and [clauses 41](#LMS549904) to [44](#LMS549909)
+
+**alert level 3 area** has the meaning given by [clause 6](#LMS549817)
+
+**alert level 3 requirements**, in relation to a business or service, means the requirements that apply to that business or service in [Part 2](#LMS549852) and [clauses 25](#LMS549868) to [30](#LMS549881)
+
+**businesses and services** includes—
+
+- (a) voluntary and not-for-profit services; and
+- (b) both public sector and private sector businesses and services; and
+- (c) businesses and services that provide space for other businesses and services to operate within (for example, shopping malls and marketplaces); and
+- (d) businesses and services that provide facilities or venues for events or activities if people pay to attend an event or participate in an activity or pay to hire a facility or venue; and
+- (e) the playing of sports professionally or semi-professionally
+
+**category A social service** means a service provided under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and other social services provided to support persons to maintain critical well-being and as crisis support for people who are unsafe or homeless
+
+**class 4 venue** has the same meaning as in section 4(1) of the Gambling Act 2003
+
+**close-proximity businesses and services** means businesses and services described in [clause 35(1)](#LMS549896)
+
+**contact details**, in relation to a person, means—
+
+- (a) the name of the person; and
+- (b) a telephone number that may be used to easily contact the person
+
+**contact record** means a record of a person entering a workplace or attending a gathering that contains—
+
+- (a) the name of the person; and
+- (b) the date on which and time at which the person entered the workplace or attended the gathering; and
+- (c) if the record is being provided to another person, a telephone number that may be used to easily contact the person who is entering the workplace or attending the gathering
+
+**contact record rule** has the meaning given by [clause 28(1)](#LMS550193) or [44(1)](#LMS549909) (as applicable)
+
+**controlled gathering** has the meaning given by [clause 32(5)](#LMS549888)
+
+**customers and clients**—
+
+- (a) includes any non-paying customer or client; but
+- (b) in relation to an education entity, excludes students attending the education entity
+
+**defined space**—
+
+- (a) means any single indoor space or outdoor space (*see* subclause (2)); and
+- (b) if there is more than 1 space in any premises, means a space described in paragraph (a) for which there are systems and processes in operation that ensure, so far as is reasonably practicable, that persons using the space (other than workers) do not intermingle at a distance closer than 2 metres with other persons using, entering, or leaving the premises
+
+**district** has the same meaning as in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**education entity** has the same meaning as in [section 10(8)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**exempt business or service** means a business or service that is exempt from this order under [clause 53](#LMS549920)
+
+**extended bubble arrangement** means an agreement by all of the residents (who are aged 18 years or over and have full capacity) of 2 or more homes or places of residence within the alert level 3 area to comply with this order as if they were 1 home or place of residence for the purpose of keeping connections with family or whānau, enabling caregiving, or supporting persons living alone or otherwise isolated
+
+**face covering** means a covering of any type that covers the nose and mouth of a person
+
+**fellow resident**, in relation to any person (**person A**),—
+
+- (a) means—
+  - (i) a person who resides at the same home or place of residence (other than an accommodation service) as person A; or
+  - (ii) a person who resides at another home or place of residence in relation to which person A has an extended bubble arrangement; or
+  - (iii) a person who resides at another home or place of residence if person A has a shared caregiver arrangement or shared custody arrangement with, or in respect of, that other person; or
+  - (iv) if person A is residing at an accommodation service,—
+    - (A) a person who is in the same accommodation service bubble arrangement as person A; or
+    - (B) a person who resides at the accommodation service with person A and with whom person A has the same principal home or place of residence; or
+    - (C) a person under the age of 18 years who resides with person A at the accommodation service and for whom person A is providing a category A social service; but
+- (b) excludes another person who resides at a school hostel with person A
+
+**gaming machine** has the same meaning as in [section 4(1)](../../../act/public/2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
+
+**gathering**—
+
+- (a) means people who are intermingling in a group; but
+- (b) excludes people who remain at least 2 metres away from each other so far as is reasonably practicable
+
+**gathering of friends and whānau** means a group of customers, clients, or other persons—
+
+- (a) who confirm that they are, or who it is otherwise reasonable to believe are, a group of persons who all know each other and can identify each other for the purpose of contact tracing; but
+- (b) of no more than the maximum number limit (if any) for social gatherings in the area where the gathering takes place
+
+**health service** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
+**high-risk person** means a person who—
+
+- (a) has been diagnosed as having COVID-19; or
+- (b) has 1 or more COVID-19 symptoms; or
+- (c) is being or has been tested for COVID-19 and is awaiting a test result; or
+- (d) has been in close contact with someone with suspected, probable, or confirmed COVID-19 in the previous 14 days
+
+**home or place of residence**—
+
+- (a) includes a campervan, caravan, or other vehicle or temporary structure (for example, a tent) that is a place of residence; and
+- (b) in the case of a building (other than an accommodation service or a school hostel), includes the land that is part of the property on which the building is situated (other than any common areas); and
+- (c) includes any prison, hospital, or other facility or place in which a person is detained or compulsorily placed under any enactment; and
+- (d) in the case of a block of flats or other building (other than an accommodation service) that has more than 1 home or place of residence, excludes the other homes or places of residence; and
+- (e) in the case of an accommodation service or a school hostel, includes all of the homes or places of residence, shared facilities (such as a kitchen, bathroom, or laundry), common areas (such as a lounge or recreation space), and land that is part of the property on which the building is situated
+
+**Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
+
+**managers of a private school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**Maritime Border Order** means the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
+
+**people responsible**, in relation to a social gathering, means both of the following:
+
+- (a) the organiser of the social gathering; and
+- (b) the person in control of the defined space or premises in which the social gathering is held
+
+**person in control**,—
+
+- (a) in relation to a defined space or premises (other than a vehicle in use as part of a public transport service),—
+  - (i) means a person who manages or controls the defined space or premises; and
+  - (ii) includes—
+    - (A) any occupier of the defined space or premises; and
+    - (B) if a facility or venue of a business or service is hired for an event or activity, that business or service; and
+- (b) in relation to a public transport service,—
+  - (i) means a person who carries on the business of operating the public transport service; but
+  - (ii) excludes a person who drives or operates a vehicle in use as part of that service (unless the driver or operator is also a person described in subparagraph (i))
+
+**premises** includes any commercial premises, private premises, or vehicle
+
+**public transport service**—
+
+- (a) means a service for the carriage of passengers for hire or reward that is available to the public generally; but
+- (b) excludes a service for the carriage of passengers for hire or reward that is hired for the purposes of—
+  - (i) a business or service; or
+  - (ii) a social gathering; and
+- (c) always includes a service of the kind described in paragraph (a) that is provided by means of a small passenger service vehicle
+
+**QR code** means a unique identifying code issued by the New Zealand Government for the purpose of enabling contact tracing
+
+**rail vehicle** has the same meaning as in [section 4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
+
+**region** has the same meaning as in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**school board** has the same meaning as in [section 7(1)(d)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
+
+**school hostel** has the same meaning as hostel in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**school transport service** means the carriage of passengers for hire or reward that is contracted or funded by the Ministry of Education, local authorities, school boards, managers of a private school, or Auckland Transport for the sole or primary purpose of transporting children to and from school
+
+**shared caregiver**, in relation to a child, means a person who, under an agreement, or a parenting order or an interim parenting order made under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), has the role of providing the day-to-day care of the child
+
+**ship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
+
+**small passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**social gathering**—
+
+- (a) means people who are intermingling in a group; but
+- (b) excludes—
+  - (i) people who remain at least 2 metres away from each other so far as is reasonably practicable; or
+  - (ii) an activity undertaken at a business or service in compliance with the requirements in [clauses 46](#LMS549912) to [51](#LMS549917); but
+- (c) despite paragraph (b)(ii), includes a gathering held in a defined space or premises of a business or service (other than a vehicle in use as part of a public transport service) that have been hired for the exclusive use of the gathering by a person (other than the person who manages or controls the defined space or premises)
+
+**transport station** has the same meaning as in [section 591(6)](../../../act/public/1974/66-local-government-act-1974.md#DLM422372) of the Local Government Act 1974
+
+**vehicle** includes a vessel, rail vehicle, ship, aircraft, motorcycle, or bicycle
+
+**vulnerable person** means a person who is at significant risk of serious illness if the person contracts COVID-19
+
+**worker** means, in relation to a business or service, any person who carries out work in any capacity for that business or service (whether paid or unpaid)
+
+**workplace**—
+
+- (a) means premises where work is being carried out, or is customarily carried out, for a business or service; and
+- (b) includes premises where a worker goes, or is likely to be, while at work.
+
+(2) For the purpose of the definition of defined space in subclause (1),—
+
+- (a) an indoor space is a **single space** if—
+  - (i) there are walls (whether permanent or temporary) that substantially divide that space from other spaces; and
+  - (ii) the space does not share direct airflow with another indoor space:
+- (b) an outdoor space is a **single space** if—
+  - (i) there are walls (whether permanent or temporary) that substantially divide that space from other spaces; or
+  - (ii) all people in that space are separated by at least 2 metres from other people who are outside that space.
+
+LI 2021/237 cl 4
+
+<a id="LMS549816"></a>
+
+#### 5 How requirements apply to businesses and services
+
+(1) A reference in this order to a requirement applying to a business or service applies that requirement to the person who carries on that business or service.
+
+(2) A requirement that applies in relation to a particular activity is a requirement that applies to a business or service to the extent that the activity is carried out by the business or service.
+
+(3) If more than 1 business or service operates in the same, or shared, premises (for example, a shopping mall, a marketplace, or a cafe that operates in an office building), each of those businesses and services must comply with all of the requirements in this order to the extent that they apply to that business or service or its activities.
+
+LI 2021/237 cl 5
+
+<a id="LMS549817"></a>
+
+#### 6 Alert level 3 area: description and map
+
+(1) The area described in [Schedule 3](#LMS549937) is the alert level 3 area.
+
+(2) An indicative map of the alert level 3 area is set out in [Schedule 4](#LMS549938).
+
+(3) If there is any inconsistency between the description under subclause (1) and the map, the description prevails.
+
+<a id="LMS549818"></a>
+
+#### 7 Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS549932) have effect according to their terms.
+
+LI 2021/237 cl 7
+
+<a id="LMS549819"></a>
+
+#### 8 Application of order to different alert level areas
+
+(1) [Part 3](#LMS549891) applies—
+
+- (a) to the alert level 3 area; and
+- (b) to any property if a part of it is in the alert level 3 area; and
+- (c) to any other place if necessary for the purpose of enforcing the requirements in a place referred to in paragraph (a) or (b).
+
+(2) [Part 4](#LMS549918) applies—
+
+- (a) to all areas of New Zealand except to the extent that [Part 3](#LMS549891) applies; and
+- (b) to any other place if necessary for the purpose of enforcing the requirements in a place referred to in paragraph (a).
+
+(3) The rest of this order applies to the whole of New Zealand.
+
+LI 2021/237 cl 8
+
+<a id="LMS549852"></a>
+
+## Part 2 Alert level requirements to prevent outbreak or spread of COVID-19 that apply at all alert levels
+
+### QR codes
+
+<a id="LMS549822"></a>
+
+#### 9 Display of QR codes in workplaces
+
+(1) A person in control of a workplace must ensure that a copy of a QR code for the workplace is displayed in a prominent place at or near the main entrance of the workplace.
+
+(2) However, subclause (1)—
+
+- (a) does not apply if the workplace is a vehicle; and
+- (b) applies to the workplace of a business or service that is in a home or place of residence only if—
+  - (i) customers or clients of the business or service customarily enter the home or place of residence; or
+  - (ii) workers of the business or service customarily enter the home or place of residence (and those workers are not residents of the home or place of residence or providing a category A social service).
+
+(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 cl 9
+
+<a id="LMS549823"></a>
+
+#### 10 Display of QR codes on public transport services
+
+(1) A person in control of a public transport service must ensure that a copy of a QR code is displayed in a prominent place on or inside any vehicle that is in use as part of that service.
+
+(2) However, subclause (1) does not apply in relation to a public transport service if 1 or both of the following apply:
+
+- (a) all persons using the service are required to supply their contact details in order to use the service:
+- (b) the service is a school transport service.
+
+(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 cl 10
+
+### Contact records at workplaces
+
+<a id="LMS549826"></a>
+
+#### 11 Workplaces to have systems and processes to enable keeping of contact records
+
+(1) In addition to the requirement in [clause 9(1)](#LMS549822), a person in control of a workplace must have other record-keeping systems and processes in place to enable a contact record to be kept of,—
+
+- (a) in the case of a specified workplace, all workers of that workplace entering the workplace:
+- (b) in the case of any other workplace, all persons aged 12 years or older entering that workplace.
+
+(2) If the person in control of the workplace collects a contact record for the sole purpose of enabling contact tracing, the person must—
+
+- (a) keep the record for a period of 60 days; and
+- (b) then dispose of the record.
+
+(3) Subclauses (1) and (2) do not apply if the workplace is excluded from the application of [clause 9(1)](#LMS549822).
+
+(4) For the purposes of subclause (1)(a), **specified workplace** means—
+
+- (a) a transport station; or
+- (b) a supermarket; or
+- (c) a petrol station, including any business operating out of the petrol station.
+
+(5) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+(6) For additional contact record requirements for some businesses and services, *see*—
+
+- (a) [clause 28](#LMS550193) and [Schedule 2](#LMS549935) for alert level 3 requirements:
+- (b) [clause 44](#LMS549909) and [Schedule 6](#LMS549946) for alert level 2 requirements.
+
+LI 2021/237 cl 11
+
+### Face covering requirements on public transport services
+
+<a id="LMS549828"></a>
+
+#### 12 Face covering requirements on public transport services
+
+(1) Every person must wear a face covering while on board a vehicle that is in use as part of a public transport service.
+
+(2) However, subclause (1) does not apply—
+
+- (a) to a ship that has no enclosed space for passengers; or
+- (b) to air transport; or
+- (c) to a school transport service; or
+- (d) in the circumstances set out in [clause 14](#LMS549831).
+
+(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 cl 12
+
+<a id="LMS549830"></a>
+
+#### 13 Face covering requirements on domestic air transport services
+
+(1) Every person must wear a face covering while on board a vehicle that is in use as part of a domestic air transport service.
+
+(2) However, subclause (1) does not apply in the circumstances set out in [clause 14](#LMS549831).
+
+(3) In this clause, **domestic air transport service** means a public transport service that is transporting persons by air transport between places that are both in New Zealand.
+
+(4) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 cl 13
+
+<a id="LMS549831"></a>
+
+#### 14 Exemptions from face covering requirements
+
+[Clauses 12(1)](#LMS549828) and [13(1)](#LMS549830) do not apply to a person if—
+
+- (a) there is an emergency; or
+- (b) wearing a face covering is not safe in all of the circumstances; or
+- (c) the person is in a defined space or an enclosed space that is separate from the passenger area; or
+- (d) the person is communicating with a person who is deaf or hard of hearing and visibility of the mouth is essential for communication; or
+- (e) the person is asked to remove the face covering to ascertain identity; or
+- (f) removal of, or not wearing, the face covering is otherwise required or authorised by law; or
+- (g) the person is under the age of 12 years; or
+- (h) the person has a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; or
+- (i) the person needs to remove the face covering to take medicine; or
+- (j) the person needs to remove the face covering to eat or drink (if eating or drinking is permitted by the conditions of carriage on the relevant service).
+
+LI 2021/237 cl 14
+
+### Physical distancing requirements
+
+<a id="LMS549835"></a>
+
+#### 15 Meaning of 1-metre and 2-metre physical distancing rules
+
+(1) In this order, the **1-metre physical distancing rule**—
+
+- (a) requires that a person remain at least 1 metre away from any other person; but
+- (b) applies only if the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) applies to each person referred to in paragraph (a) (for example, both persons are workers); and
+- (c) does not apply to—
+  - (i) a person in relation to their fellow residents (in any alert level area); or
+  - (ii) a gathering of friends and whānau in a workplace in the alert level 2 area.
+
+(2) In this order, the **2-metre physical distancing rule**—
+
+- (a) requires that a person remain at least 2 metres away from any other person; but
+- (b) does not apply to—
+  - (i) a person in relation to their fellow residents (in any alert level area); or
+  - (ii) a gathering of friends and whānau in a workplace in the alert level 2 area.
+
+LI 2021/237 cl 15
+
+<a id="LMS549837"></a>
+
+#### 16 Physical distancing requirements on public transport services on specified route
+
+(1) If a vehicle that is in use as part of a public transport service travels on a specified route, this clause applies in respect of the entire specified route taken by that vehicle.
+
+**Physical distancing**
+
+(2) If the vehicle is a public transport service other than one provided by means of air transport or a small passenger service vehicle, the business or service must have systems and processes in place to maintain compliance so far as is reasonably practicable with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all persons in the vehicle.
+
+(3) If the vehicle is a public transport service provided by means of air transport or a small passenger service vehicle, the business or service must have systems and processes in place to maintain physical distancing so far as is reasonably practicable for all persons in the vehicle.
+
+**Passengers to remain seated**
+
+(4) If the vehicle is a public transport service other than one described in subclause (5),—
+
+- (a) passengers must, so far as is reasonably practicable, remain seated in the vehicle when it is in motion; and
+- (b) the business or service must have systems and processes in place to ensure, so far as is reasonably practicable, that passengers remain seated in the vehicle when it is in motion.
+
+(5) Subclause (4) does not apply to the following public transport services:
+
+- (a) air transport:
+- (b) a service that uses a small passenger service vehicle:
+- (c) any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses).
+
+(6) In this clause, **specified route** means a route that involves a vehicle travelling—
+
+- (a) between the alert level 2 area and the alert level 3 area; or
+- (b) to and from the alert level 2 area, if the vehicle passes through the alert level 3 area.
+
+(7) This clause does not apply to—
+
+- (a) a school transport service; or
+- (b) travel that takes place only within the alert level 2 area (*see* [clauses 37](#LMS549898) and [42(3)](#LMS549905)).
+
+LI 2021/237 [cl 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+### Restrictions on travel between alert level areas
+
+<a id="LMS549840"></a>
+
+#### 17 Restrictions on travel into, out of, or through alert level areas
+
+(1) A person in one alert level area may go into, out of, or through another alert level area only if—
+
+- (a) the travel is for 1 or more of the purposes permitted under [clause 18](#LMS549841); and
+- (b) the person, so far as is reasonably practicable, travels directly without stopping while in the other alert level area (except for the permitted purpose of the travel under [clause 18](#LMS549841) or a permitted airport transfer).
+
+(2) For the purposes of subclause (1)(b), a **permitted airport transfer** is a stop by a person at an airport for the purpose of transferring to an aircraft to go to another place in New Zealand or outside New Zealand if—
+
+- (a) the person does not leave the airport except to board a departing flight or to stay in temporary accommodation; and
+- (b) the person’s departing flight is scheduled to depart within 24 hours after the person enters the airport.
+
+(3) For the purposes of subclause (1), a person does not go into or out of the alert level 3 area just because—
+
+- (a) the person is travelling along a road that forms part of the boundary of the alert level 3 area; or
+- (b) the person’s property is divided by the boundary of the alert level 3 area (or a road that forms part of the boundary) and the person is accessing a part of their property (*see also* [clause 8(1)(b)](#LMS549819), which relates to the application of [Part 3](#LMS549891) to a property that is partly within the alert level 3 area).
+
+LI 2021/237 [cl 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549841"></a>
+
+#### 18 Permitted purposes for travel between alert level areas
+
+**Permissions for travel into, out of, or through alert level areas**
+
+(1) For the purposes of [clause 17](#LMS549840), a person in one alert level area is permitted to go into, out of, or through the other alert level area (and return to their home or place of residence afterwards) for 1 or more purposes set out in [Schedule 5](#LMS549944).
+
+**Permissions for travel to principal home or place of residence**
+
+(2) A person may go to their principal home or place of residence only if they are travelling from the alert level 2 area into the alert level 3 area.
+
+**Additional permissions for travel through alert level 3 area**
+
+(3) A person may go into, through, and out of the alert level 3 area (in 1 trip) for a purpose described in subclause (4) if—
+
+- (a) neither the place of departure nor the destination is in the alert level 3 area; and
+- (b) it is necessary to travel through the alert level 3 area for that purpose.
+
+(4) Subclause (3) applies to 1 or more of the following purposes:
+
+- (a) going to, or returning from, work:
+- (b) going to the person’s principal home or place of residence:
+- (c) relocating their home or place of residence or business premises on a permanent or long-term basis, or leaving their home or place of residence to arrange or carry out the relocation (including to inspect the property or a potential property):
+- (d) attending an education entity that they ordinarily attend for the purposes of receiving education services:
+- (e) attending a funeral, tangihanga, wedding, or civil union service:
+- (f) collecting or accompanying a tūpāpaku or deceased person:
+- (g) if the person is a child, going to visit or stay at, or returning from visiting or staying at, the home or place of residence of a shared caregiver.
+
+(5) Subclause (4) does not limit subclause (1).
+
+(6) The permissions in this clause do not apply to travel that takes place only within the alert level 3 area (*see* [clause 21](#LMS549858)).
+
+LI 2021/237 cl 18
+
+<a id="LMS549842"></a>
+
+#### 19 Evidence of permission for travel between alert level areas
+
+(1) A person must carry evidence of the purpose of their travel and the location of their destination if—
+
+- (a) they rely on a permission under any of the following items of [Schedule 5](#LMS549944):
+  - (i) working for certain businesses or services (items 1, 2, and 3):
+  - (ii) accessing health services with appointment (items 7 and 8):
+  - (iii) leaving, or relocating, home that is hospital, etc (item 9):
+  - (iv) accessing judicial institutions if required or permitted (item 10):
+  - (v) leaving or relocating home on a court order, etc, or collecting such a person (items 11, 12, and 13):
+  - (vi) leaving New Zealand (item 14):
+  - (vii) going home after isolation or quarantine (or arrival) in New Zealand, or collecting such a person (items 16 and 17):
+  - (viii) caring for pets or other animals (item 18).
+- (b) they rely on a permission under [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) for the purpose of travelling in 1 trip under [clause 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md):
+- (c) they rely on the permission under [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) to return to their home or place of residence after going into, or out of, an alert level area for another permitted purpose.
+
+(2) The evidence required by subclause (1) may (but need not) be or include a document issued by the New Zealand Government for the purposes of this clause.
+
+LI 2021/237 [cl 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549849"></a>
+
+#### 19A Obligations concerning COVID-19 testing of certain persons travelling into or out of alert level 3 area
+
+(1) A person who relies on a permission to travel into or out of (but not into, through, and out of) the alert level 3 area under certain items of [Schedule 5](#LMS549944) must comply with subclauses (3) to (5) as follows:
+
+|  |  |  |
+| --- | --- | --- |
+|  | **Item of Schedule 5 that person relies on for permission to travel** | **Subclauses that person must comply with** |
+| (a) | 1 or 2 | Subclauses (3) and (5) |
+| (b) | 7, 8, or 18 | Subclauses (3) and (5) |
+| (c) | 9, 10, 11, 12, 13, 14, or 17 | Subclauses (4) and (5) |
+| (d) | 19, if accompanying someone who relies on item 1 or 2 for their permission to travel | Subclauses (3) and (5) |
+| (e) | 19, if accompanying someone who relies on item 7, 8, or 18 for their permission to travel | Subclauses (3) and (5) |
+| (f) | 19, if accompanying someone who relies on item 9, 10, 11, 12, 13, 14, or 17 for their permission to travel | Subclauses (4) and (5) |
+
+(2) However, subclause (1) does not apply to a person under the age of 12.
+
+(3) The person must carry, as facilitated by their employer (if any) under [clause 19B](#LMS549851),—
+
+- (a) evidence of having had a COVID-19 test administered no more than 7 days before their journey began; or
+- (b) a certificate that verifies that the person was examined by a medical practitioner no more than 7 days before the journey began and that the person—
+  - (i) was determined to have particular physical or other needs that made it inappropriate for the person to undergo a COVID-19 test; and
+  - (ii) did not exhibit symptoms of COVID-19.
+
+(4) The person must carry evidence of—
+
+- (a) a negative result from a COVID-19 test administered no more than 72 hours before their journey began; or
+- (b) a certificate that verifies that the person was examined by a medical practitioner no more than 72 hours before their journey began and that the person—
+  - (i) was determined to have particular physical or other needs that made it inappropriate for the person to undergo a COVID-19 test; and
+  - (ii) did not exhibit symptoms of COVID-19.
+
+(5) The person must, when requested by an enforcement officer, produce evidence of,—
+
+- (a) if the person is required to comply with subclause (3), having had a COVID-19 test; or
+- (b) if the person is required to comply with subclause (4), a negative result from a COVID-19 test; or
+- (c) a certificate.
+
+(6) In this clause and [clause 19B](#LMS549851),—
+
+**certificate** means—
+
+- (a) written verification provided by the medical practitioner who carried out the examination; or
+- (b) any other appropriate evidence that the Director-General has specified
+
+**COVID-19 test** means any applicable examination or test (or both) for COVID-19 that the Director-General has specified
+
+**Director-General has specified**, in relation to a certificate or COVID-19 test, means specified by the Director-General in a notice published—
+
+- (a) on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) in the *Gazette*.
+
+LI 2021/237 [cl 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549851"></a>
+
+#### 19B Duty of businesses and services to facilitate testing and medical examination for workers who cross alert level boundaries
+
+(1) A relevant business or service must—
+
+- (a) have systems and processes in place, so far as is reasonably practicable, to ensure that its workers are not required to travel into or out of (but not into, through, and out of) the alert level 3 area unless the worker has evidence of having had a COVID-19 test administered no more than 7 days before the worker’s journey began; and
+- (b) not prevent its workers from reporting for and undergoing testing, medical examination, or both during their working hours, if testing and medical examination are available during those hours.
+
+(2) In this clause, **relevant business or service** means a business or service listed in item 1 of [Schedule 5](#LMS549944) or any other business or service whose workers may need to travel into or out of (but not into, through, and out of) the alert level 3 area in order to undertake work under [clause 25(2)](#LMS549868).
+
+LI 2021/237 [cl 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549891"></a>
+
+## Part 3 Alert level 3 requirements to prevent outbreak or spread of COVID-19
+
+### Stay-at-home requirements in alert level 3 area
+
+<a id="LMS549855"></a>
+
+#### 20 Stay-at-home requirements in alert level 3 area
+
+(1) All persons in the alert level 3 area must—
+
+- (a) remain at their current home or place of residence, except for essential personal movement permitted under [clause 21](#LMS549858); and
+- (b) if their home or place of residence is mobile, keep that home or place of residence in the same general location, except to the extent that they would be permitted (if it were not mobile) under [clause 21](#LMS549858) to leave the home or place of residence as essential personal movement.
+
+(2) A breach of subclause (1)(a) or (b) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/227 [cl 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549858"></a>
+
+#### 21 Permissions for essential personal movement within alert level 3 area
+
+A person is permitted to leave their home or place of residence to do any of the following as **essential personal movement** (and then return to their home or place of residence afterwards) within the alert level 3 area:
+
+**Accessing businesses or services**
+
+- (1) to access any business or service if—
+  - (a) the access is for their own needs or on behalf of a fellow resident, a vulnerable person, or a high-risk person; and
+  - (b) the business or service is the nearest business or service of that kind; and
+  - (c) the business or service is—
+    - (i) an exempt business or service; or
+    - (ii) a business or service of a kind that [Schedule 2](#LMS549935) indicates is permitted to have customers and clients in the workplace; or
+    - (iii) in any other case, a business or service that is operating in compliance with the additional condition in item 24 of [Schedule 2](#LMS549935):
+
+**Attending education entities**
+
+- (2) to attend any education entity if permitted to do so by the education entity in compliance with the alert level 3 requirements:
+
+**Working**
+
+- (3) to provide a business or service operating in compliance with the alert level 3 requirements (or to do necessary work at any premises under [clause 25(2)](#LMS549868)):
+- (4) to work for an exempt business or service if they are a worker referred to in [clause 53](#LMS549920):
+- (5) to work at an education entity if the education entity is operating in compliance with the alert level 3 requirements:
+
+**Limited recreation purposes**
+
+- (6) to undertake exercise or other recreation if—
+  - (a) it is done in an outdoor place appropriate for that kind of exercise or recreation that is readily accessible (including by using their vehicle) from their home or place of residence; and
+  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gathering in outdoor places (*see* [clause 31](#LMS549884)); and
+  - (c) it does not involve scuba-diving, water-based activities involving boating, sailing boats, motorised craft, or motorised equipment, hunting in motorised vehicles, or flying manned aircraft; and
+  - (d) it does not involve any other activities that expose the participant to danger or may require search and rescue services:
+
+**Limited customary purposes**
+
+- (7) to exercise Māori customary rights to fishing and food gathering if—
+  - (a) it is done in an outdoor place that is readily accessible (including by using their vehicle) from their home or place of residence; and
+  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gathering in outdoor places (*see* [clause 31](#LMS549884)); and
+  - (c) it does not involve scuba-diving, water-based activities involving boating, sailing boats, motorised craft, or motorised equipment, hunting in motorised vehicles, or flying manned aircraft; and
+  - (d) it does not involve any other activities that expose the participant to danger or may require search and rescue services:
+
+**Extended bubble arrangements and shared caregiver arrangements**
+
+- (8) to visit or stay at another home or place of residence if the residents of both homes or places of residence are part of an extended bubble arrangement:
+- (9) if the person is a child leaving the home or place of residence of a shared caregiver, to visit or stay at the home or place of residence of another shared caregiver provided that the residents of the homes or places of residence of the shared caregivers are part of the same extended bubble arrangement:
+
+**Care of children and others and visiting residential disability care**
+
+- (10) to provide urgent care for a child or to provide care or support to a person in a critical or terminal condition:
+- (11) to visit a person in residential disability care (as defined in [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001) if permitted to do so by the care provider:
+
+**Accessing health services**
+
+- (12) to access a health service, including to receive their first or second injection of the Pfizer/BioNTech COVID-19 vaccine:
+
+**Accessing judicial institutions**
+
+- (13) to attend a court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required or permitted to attend by that institution:
+
+**Leaving or relocating home on court order, etc**
+
+- (14) to leave or change their home or place of residence as required by—
+  - (a) a court order (except an order relating to parenting or guardianship); or
+  - (b) anyone exercising a power under any enactment to—
+    - (i) order the person to be detained; or
+    - (ii) order the person to change their place of detention; or
+    - (iii) determine the person’s place of residence:
+
+    **Example**
+
+    **Example of power**
+
+    A direction of the New Zealand Parole Board or a probation officer.
+
+- (15) to leave or change a home or a place of residence after a period of requirement, detention, or determination described in paragraph (14):
+- (16) to collect a person referred to in paragraph 14 or 15 for the purpose of accompanying them to their home or place of residence (or intended principal home or place of residence) in New Zealand:
+
+**Leaving or relocating home from hospital, etc**
+
+- (17) to leave or change a home or a place of residence that is a hospital, another residential health service, or residential care:
+
+**Leaving New Zealand**
+
+- (18) if leaving New Zealand for another jurisdiction, to go to—
+  - (a) an airport or a port from which the person will leave New Zealand; or
+  - (b) any managed isolation and quarantine facility immediately before leaving New Zealand:
+
+**Emergencies**
+
+- (19) if necessary, to preserve their own or any other person’s life or safety:
+
+**Relocating home or business premises**
+
+- (20) to relocate their home or place of residence or business premises on a permanent or long-term basis, or leave their home or place of residence to arrange or carry out the relocation (including to inspect the property or a potential property):
+- (21) to change their home or place of residence if necessary to use a temporary or emergency home or place of residence (for example, for care while sick or to seek refuge in women’s refuge accommodation):
+
+**Going home after isolation or quarantine (or arrival)**
+
+- (22) to go to the person’s home or place of residence (or intended home or place of residence) following—
+  - (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order or the Maritime Border Order; or
+  - (b) if the Isolation and Quarantine Order and Maritime Border Order do not apply to the person, their arrival in New Zealand:
+- (23) to collect a person referred to in paragraph (22) for the purpose of accompanying them to their home or place of residence (or intended home or place of residence):
+
+**Controlled gatherings**
+
+- (24) to attend a controlled gathering:
+
+**Accompanying tūpāpaku or deceased persons**
+
+- (25) to collect or accompany a tūpāpaku or deceased person, but only if—
+  - (a) the total number of people collecting or accompanying the tūpāpaku or deceased person (including the person operating the vehicle) is no more than 10 (excluding workers); and
+  - (b) the people collecting or accompanying the tūpāpaku or deceased person (other than the person operating the vehicle) are fellow residents of each other:
+- (26) to provide, or assist with providing, services to a tūpāpaku or deceased person (including washing, dressing, shrouding, or otherwise preparing for burial or cremation):
+- (27) to view a tūpāpaku or deceased person, but only if—
+  - (a) the total number of people viewing the tūpāpaku or deceased person at any time is no more than 10 (excluding workers); and
+  - (b) the people viewing the tūpāpaku or deceased person at any time (other than the person having charge of the tūpāpaku or deceased person) are fellow residents of each other:
+
+**Family group conferences**
+
+- (28) to attend family group conferences convened in accordance with the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+
+**Caring for pets or other animals**
+
+- (29) if necessary, to care for pets or other animals that they own or are in charge of:
+
+**Travelling between alert level areas if permitted by [clause 18](#LMS549841)**
+
+- (30) to travel, in accordance with [clause 17(1)](#LMS549840), for 1 or more of the purposes permitted by [clause 18](#LMS549841):
+
+**Assisting fellow resident**
+
+- (31) to assist a fellow resident to carry out essential personal movement or to accompany a fellow resident carrying out essential personal movement, but only to the extent permitted for that fellow resident under this clause.
+
+LI 2021/227 [cl 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+### Physical distancing and face covering requirements for individuals in alert level 3 area
+
+<a id="LMS549861"></a>
+
+#### 22 Physical distancing requirements for all individuals in alert level 3 area
+
+(1) All persons in the alert level 3 area must comply with the 2-metre physical distancing rule so far as is reasonably practicable.
+
+(2) Subclause (1) is subject to subclauses (3), (4), and (7).
+
+(3) The following people must comply with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) so far as is reasonably practicable:
+
+- (a) all workers of a business or service while they are in the workplace of, or working for, the business or service:
+- (b) all other persons who enter the workplace, or use the services, of a business or service if [Schedule 2](#LMS549935) indicates that the 1-metre physical distancing rule applies to a business or service of that kind.
+
+(4) All persons who enter a workplace of, use the services of, or work for a public transport service provided by means of air transport or a small passenger service vehicle must maintain physical distancing so far as is reasonably practicable.
+
+(5) Passengers in a public transport service vehicle must, so far as is reasonably practicable, remain seated when the vehicle is in motion and in use for a public transport service.
+
+(6) However, subclause (5) does not apply to the following public transport services:
+
+- (a) air transport:
+- (b) a service that uses a small passenger service vehicle:
+- (c) any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses).
+
+(7) The 2-metre physical distancing rule and the 1-metre physical distancing rule do not apply to a school transport service.
+
+(8) A breach of subclause (1) or (3) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/227 [cl 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549863"></a>
+
+#### 23 Additional face covering requirements for individuals in alert level 3 area
+
+(1) In addition to the requirements in [Part 2](#LMS549852) to wear a face covering, every person must wear a face covering when on any part of the premises of the following businesses or services that are open to the public in the alert level 3 area:
+
+- (a) supermarkets:
+- (b) dairies:
+- (c) petrol stations, including any stores operating as part of the petrol station:
+- (d) licensing trusts:
+- (e) pharmacies:
+- (f) food banks:
+- (g) self-service laundries:
+- (h) hardware and do-it-yourself stores:
+- (i) public areas of courts and tribunals, except that—
+  - (i) a judicial officer may exercise discretion regarding the use of face coverings in the room where the hearing is held:
+  - (ii) this does not affect the exclusion from the closure of premises in [clause 25(2)(b)](#LMS549868):
+- (j) public areas of category A social services, including customer service counters:
+- (k) retail butchers, fishmongers, and greengrocers:
+- (l) shopping malls (but *see* item 15 of [Schedule 2](#LMS549935) for the limited purposes for which shopping malls may allow access):
+- (m) banks:
+- (n) public areas of premises operated by New Zealand Post Limited, including customer service counters (but *see* item 17 of [Schedule 2](#LMS549935) for the limited purposes for which New Zealand Post Limited may allow access).
+
+(2) Every person must wear a face covering at arrival and departure points for public transport services in the alert level 3 area (for example, bus stops, train stations, and airports).
+
+(3) On the premises of a health service (other than a pharmacy) in the alert level 3 area, every person who is not a patient or worker of the health service must wear a face covering.
+
+(4) A worker delivering goods to a home or place of residence in the alert level 3 area must wear a face covering for any part of the delivery during which they are on the property of the home or place of residence.
+
+(5) A worker must wear a face covering while providing services in a home or place of residence in the alert level 3 area (except for a worker who is providing childcare in the home or place of residence).
+
+(6) A person must wear a face covering while indoors in a registered school that provides secondary education in the alert level 3 area if—
+
+- (a) the school is open for physical attendance in accordance with this order; and
+- (b) the person is—
+  - (i) a student receiving secondary education; or
+  - (ii) a staff member working to provide, or support the provision of, that education.
+
+(7) However, subclauses (1) to (6) do not apply in the circumstances set out in [clause 24](#LMS549865).
+
+(8) A breach of any of subclauses (1) to (6) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/227 [cl 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549865"></a>
+
+#### 24 Exemptions from additional face covering requirements
+
+[Clause 23](#LMS549863) and the requirement in [clause 32(5)(d)(ii)](#LMS549888) to wear a face covering do not apply to a person if—
+
+- (a) there is an emergency; or
+- (b) wearing a face covering is not safe in all of the circumstances; or
+- (c) the person is communicating with a person who is deaf or hard of hearing and visibility of the mouth is essential for communication; or
+- (d) the person is asked to remove the face covering to ascertain identity; or
+- (e) removal of, or not wearing, the face covering is otherwise required or authorised by law; or
+- (f) the person is under the age of 12 years; or
+- (g) the person has a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; or
+- (h) the person needs to remove the face covering to take medicine; or
+- (i) the person needs to remove the face covering to eat or drink.
+
+LI 2021/227 [cl 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+### Workplace requirements in alert level 3 area
+
+<a id="LMS549868"></a>
+
+#### 25 Closure of premises unless operating in compliance with alert level 3 requirements
+
+(1) A person in control of premises in the alert level 3 area must close those premises unless the person is carrying on a business or service that is operating in compliance with the alert level 3 requirements.
+
+(2) However,—
+
+- (a) this clause does not prevent a person from undertaking any necessary work in any premises for either of the following purposes:
+  - (i) minimum basic operations required to—
+    - (A) maintain the condition or value of, or clean, the premises or any plant, equipment, or goods in the premises:
+    - (B) care for animals:
+    - (C) receive stock or freight (including livestock):
+    - (D) enable workers to work, or to continue to work, remotely from their homes or places of residence:
+  - (ii) to prepare the premises for reopening (and to meet public health guidance); and
+- (b) this clause does not apply to any premises referred to in [section 12(2)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act; and
+- (c) this clause and [clause 26](#LMS549870) do not apply to a school transport service.
+
+(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/227 [cl 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549870"></a>
+
+#### 26 Businesses and services in alert level 3 area to have systems and processes for physical distancing requirements
+
+(1) A business or service in the alert level 3 area must have systems and processes in place to—
+
+- (a) maintain compliance so far as is reasonably practicable with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all workers in a workplace of, or while working for, the business or service; and
+- (b) maintain compliance so far as is reasonably practicable with the 2-metre physical distancing rule for any other persons entering a workplace, or using the services, of the business or service; and
+- (c) mitigate, so far as is reasonably practicable, the risks of spreading COVID-19 that arise to the extent that physical distancing cannot be fully maintained (for example, through regular cleaning of surfaces or the installation of plastic barriers).
+
+(2) Subclause (1)(a) and (b) applies except to the extent adjusted by [clause 30](#LMS549881).
+
+LI 2021/227 [cl 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549872"></a>
+
+#### 27 Businesses and services in alert level 3 area to have systems and processes to minimise travel
+
+A business or service in the alert level 3 area must have systems and processes in place to, so far as is reasonably practicable,—
+
+- (a) minimise travel of its workers between alert level areas; and
+- (b) mitigate the risks of spreading COVID-19 that arise to the extent that its workers travel between alert level areas.
+
+LI 2021/227 [cl 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS550193"></a>
+
+#### 28 Certain businesses and services in alert level 3 area to have systems and processes for contact record rule
+
+(1) In this clause, **contact record rule**, in relation to a business or service, means that the person in control of a workplace of a business or service must have systems and processes in place to ensure, so far as is reasonably practicable, that each person aged 12 years or older who enters the workplace—
+
+- (a) scans the QR code for the workplace or otherwise makes their own contact record; or
+- (b) provides a contact record that the person in control of the workplace collects.
+
+(2) The person in control of a workplace of a business or service in the alert level 3 area must comply with the contact record rule if [Schedule 2](#LMS549935) indicates that the rule applies to a business or service of that kind.
+
+(3) The person in control of a workplace of any of the following businesses and services in the alert level 3 area must comply with the contact record rule, but only in relation to people other than workers of the business or service:
+
+- (a) a court or tribunal:
+- (b) a category A social service with a public area, including a customer service counter:
+- (c) a health service (including a pharmacy).
+
+(4) In subclause (3), **worker** includes a judicial officer of the court or tribunal.
+
+(5) This clause does not apply to a workplace that is excluded from the application of [clause 9(1)](#LMS549822).
+
+(6) *See* [clause 11(2)](#LMS549826) for requirements for the retention and disposal of contact records that are collected for the sole purpose of enabling contact tracing.
+
+LI 2021/227 [cl 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549879"></a>
+
+#### 29 Contact record in respect of home services provided by businesses and services in alert level 3 area
+
+(1) This clause applies if a business or service in the alert level 3 area provides a service in a person’s home or place of residence.
+
+**Example**
+
+**Examples of services provided at person’s home or place of residence**
+
+- Building, construction, and maintenance services:
+- housing services by a landlord or property manager:
+- real estate or property relocation services:
+- home-help services (including cleaning services) for persons who require assistance because of sickness or disability:
+- utility services (gas, electricity, water, waste, waste water, or liquid or solid fuel):
+- telecommunications services (as defined in section 5 of the Telecommunications Act 2001):
+- information technology maintenance and repair services:
+- security services (including locksmiths):
+- veterinary services and animal health and welfare services:
+- pest management services:
+- delivery, installation, and maintenance of consumer goods:
+- building and resource consenting services (for example, building inspections and geotechnical inspections):
+- gardening and landscaping services:
+- services for deceased persons and tūpāpaku.
+
+(2) The business or service must, so far as is reasonably practicable, ensure it has systems and processes in place to keep a contact record for the purpose of enabling contact tracing in respect of each home or place of residence entered by its workers to provide a service.
+
+(3) If the business or service keeps a contact record for the sole purpose of enabling contact tracing, the business or service must—
+
+- (a) keep the record for a period of 60 days; and
+- (b) then dispose of the record.
+
+(4) In this clause, **contact record** means, in respect of each home or place of residence entered,—
+
+- (a) the name of each worker who entered the home or place of residence; and
+- (b) the address of the home or place of residence; and
+- (c) the date and time the home or place of residence was entered.
+
+<a id="LMS549881"></a>
+
+#### 30 Adjusted alert level 3 requirements for businesses and services
+
+The alert level 3 requirements are adjusted for a business or service as follows:
+
+- (a) unless [Schedule 2](#LMS549935) indicates that a business or service of that kind may have customers and clients in the workplace, the business or service must have systems and processes in place to ensure so far as is reasonably practicable that—
+  - (i) no customers or clients enter the workplace; and
+  - (ii) there is no close personal contact with or between customers or clients:
+- (b) if [Schedule 2](#LMS549935) indicates that the 1-metre physical distancing rule applies to a business or service of that kind, the business or service must have systems and processes in place to maintain compliance so far as is reasonably practicable with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all persons entering the workplace of, using the services of, or working for the business or service:
+- (c) for a public transport service provided by means of air transport or a small passenger service vehicle, the business or service must have systems and processes in place to maintain physical distancing so far as is reasonably practicable for all persons entering the workplace of, using the services of, or working for the business or service:
+- (d) the business or service must comply with all conditions (if any) set for a business or service of that kind in [Schedule 2](#LMS549935).
+
+LI 2021/227 [cl 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+### Prohibition on gatherings in outdoor places in alert level 3 area
+
+<a id="LMS549884"></a>
+
+#### 31 Prohibition on gatherings in outdoor places in alert level 3 area
+
+(1) A person must not attend a gathering in any outdoor place in the alert level 3 area.
+
+(2) A person must not organise a gathering in any outdoor place in the alert level 3 area.
+
+(3) This clause does not apply to—
+
+- (a) a gathering of fellow residents; or
+- (b) a gathering organised by a venue business operating in compliance with the alert level 3 requirements; or
+- (c) a controlled gathering (*see* [clause 32](#LMS549888)); or
+- (d) any premises referred to in [section 12(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+(4) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/227 [cl 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+### Controlled gatherings in alert level 3 area
+
+<a id="LMS549888"></a>
+
+#### 32 People responsible for controlled gatherings in alert level 3 area must comply with contact record requirements
+
+(1) A controlled gathering is permitted in the alert level 3 area, but only if the requirements in subclause (2) are met.
+
+(2) The people responsible for a controlled gathering in the alert level 3 area must ensure that there are systems and processes in place to ensure that, so far as is reasonably practicable, each person aged 12 years or older who attends the controlled gathering—
+
+- (a) scans the QR code for the controlled gathering or otherwise makes their own contact record; or
+- (b) provides a contact record that is kept by one of the people responsible for or attending the controlled gathering.
+
+(3) Subclause (2) does not apply if every person aged 12 years or older at the controlled gathering knows, and can identify for the purposes of contact tracing, every other person aged 12 years or older who is attending the controlled gathering.
+
+(4) Subclauses (1) and (2) do not apply to a controlled gathering organised by a venue business operating in compliance with the alert level 3 requirements (*see* [clause 28](#LMS550193) and [Schedule 2](#LMS549935) in relation to the contact record requirements for venue businesses).
+
+(5) In this clause, **controlled gathering** means a gathering that meets all of the following requirements:
+
+- (a) the gathering is for one of the following purposes:
+  - (i) viewing a tūpāpaku or deceased person:
+  - (ii) a funeral service:
+  - (iii) a tangihanga:
+  - (iv) a wedding or civil union service; and
+- (b) there are no more than 10 people at any one time at the gathering, as follows:
+  - (i) for the purposes described in paragraph (a)(i) to (iii), excluding any celebrant, organiser, or other assistant:
+  - (ii) for the purposes described in paragraph (a)(iv), including any celebrant, organiser, or other assistant; and
+- (c) there are no more than 5 workers at any one time at the gathering (including any celebrant, organiser, or other assistant); and
+- (d) the workers described in paragraph (c)—
+  - (i) comply with the 2-metre physical distancing rule (so far as is reasonably practicable in relation to the group of people described in paragraph (b)); and
+  - (ii) wear a face covering (*see also* [clause 24](#LMS549865)); and
+- (e) the gathering is one at which no food or drink is served.
+
+LI 2021/227 [cl 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
+
+<a id="LMS549918"></a>
+
+## Part 4 Alert level 2 requirements to prevent outbreak or spread of COVID-19
+
+<a id="LMS549892"></a>
+
+#### 33 Application of clauses 34 to 44
+
+(1) [Clauses 34](#LMS549894) to [44](#LMS549909) do not apply to—
+
+- (a) voluntary or not-for-profit sporting, recreational, social, or cultural activities; or
+- (b) community club activities (except activities that occur at the same time and place as services provided under a club licence under [section 21](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339483) of the Sale and Supply of Alcohol Act 2012); or
+- (c) faith-based gatherings; or
+- (d) a gathering held in a defined space or premises of a business or service (other than a vehicle in use as part of a public transport service) that have been hired for the exclusive use of the gathering by a person (other than the person who manages or controls the defined space or premises); or
+- (e) households carrying out family activities involving only fellow residents.
+
+(2) *See* [clauses 46](#LMS549912) to [51](#LMS549917), which contain requirements relating to social gatherings (including those described in subclause (1)(a) to (d)).
+
+(3) However, nothing in this Part applies to a school transport service.
+
+LI 2021/237 [cl 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+### Physical distancing and face covering requirements for individuals in alert level 2 area
+
+<a id="LMS549894"></a>
+
+#### 34 Physical distancing requirements for individuals in alert level 2 area
+
+(1) All persons who enter a workplace of, or use the services of, a business or service in the alert level 2 area must comply with the 2-metre physical distancing rule so far as is reasonably practicable.
+
+(2) Subclause (1) is subject to subclauses (3) and (4).
+
+(3) The following people must comply with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) so far as is reasonably practicable:
+
+- (a) all workers of a business or service while they are in the workplace of, or working for the business or service:
+- (b) all other persons who enter the workplace, or use the services, of a business or service if [Schedule 6](#LMS549946) indicates that the 1-metre physical distancing rule applies to a business or service of that kind.
+
+(4) However, neither the 1-metre nor the 2-metre physical distancing rule applies to the extent set out in [clauses 35](#LMS549896) to [37](#LMS549898).
+
+(5) A breach of subclause (1) or (3) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 [cl 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549896"></a>
+
+#### 35 Exceptions for individuals in close-proximity businesses and services in alert level 2 area
+
+(1) In this clause, **close-proximity businesses and services** means businesses and services to the extent that they carry on activities that they cannot undertake without physical contact, or close proximity, between people (for example, massage and hairdressing services or professional and semi-professional sports).
+
+(2) Neither the 1-metre nor the 2-metre physical distancing rule applies to the extent that physical contact, or close proximity, is required between workers and other people in order to carry out the activities of a close-proximity business or service in the alert level 2 area.
+
+LI 2021/237 [cl 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549897"></a>
+
+#### 36 Exceptions for individuals at education entities in alert level 2 area
+
+(1) People who are ordinarily at an education entity in the alert level 2 area for the purposes of receiving or providing, or assisting in or supporting the receipt or provision of, education services are not required to comply with the 1-metre physical distancing rule or the 2-metre physical distancing rule.
+
+(2) The exception from physical distancing in subclause (1) does not apply to—
+
+- (a) inter-school activities:
+- (b) activities at (or connected with) an education entity that are attended by people who are otherwise not ordinarily at the education entity for the purposes of receiving or providing, or assisting in or supporting the receipt or provision of, education services.
+
+LI 2021/237 [cl 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549898"></a>
+
+#### 37 Requirements for individuals on public transport services in alert level 2 area
+
+(1) All persons who enter the workplace of, use the services of, or work for a public transport service in the alert level 2 area are not required to comply with the 1-metre physical distancing rule or the 2-metre physical distancing rule.
+
+(2) However, *see* [clause 16](#LMS549837) if the vehicle travels on a specified route described in that clause.
+
+(3) Passengers must, so far as is reasonably practicable, remain seated in a vehicle when it is in motion and in use as a public transport service.
+
+(4) However, subclause (3) does not apply to the following public transport services:
+
+- (a) air transport:
+- (b) a service that uses a small passenger service vehicle:
+- (c) any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses).
+
+LI 2021/237 [cl 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549899"></a>
+
+#### 38 Requirements for customers and clients at food and drink businesses and services in alert level 2 area
+
+(1) This clause applies to businesses and services where food or drink is sold or provided for consumption (or offered for consumption) to customers or clients in the workplace, such as—
+
+- (a) restaurants, cafes, bars, or clubs; or
+- (b) soup kitchens or other places where food or drink is provided without charge.
+
+(2) All customers or clients at the business or service must—
+
+- (a) be seated at a table, except in the circumstances described in subclause (3); and
+- (b) be seated at a table together in a number that does not exceed the maximum number limit (if any) for social gatherings; and
+- (c) comply so far as is reasonably practicable with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) when they are not seated at a table.
+
+(3) The requirement for customers and clients to be seated at a table does not apply if they are—
+
+- (a) entering premises, using a toilet or bathroom, paying, or departing from premises; or
+- (b) ordering or collecting food or drink, but only if doing so at premises other than on-licence premises or club licence premises.
+
+(4) Nothing in this clause applies to—
+
+- (a) accommodation services selling or providing food or drink for residents (including room service):
+- (b) businesses or services providing food or drink to their workers:
+- (c) vending machines that are located and used within a workplace:
+- (d) cinemas and theatres selling food or drink to customers or clients when they are seated inside the cinema or theatre:
+- (e) the use of gaming machines operated in a class 4 venue, but only if—
+  - (i) no food or drink is served or consumed within 2 metres of the gaming machines; and
+  - (ii) no person is permitted to use a gaming machine without wearing a face covering (unless an exemption in [clause 40](#LMS549902) applies to the person).
+
+(5) If a business or service specified in subclause (1) holds an on-licence or a club licence and the customers or clients at the business or service are unable to meet the requirements of subclause (2) in relation to an activity, the activity is prohibited.
+
+(6) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 [cl 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549901"></a>
+
+#### 39 Additional face covering requirements for individuals in alert level 2 area
+
+(1) In this clause, **face covering rule** means that a person must wear a face covering.
+
+**Every person must wear face covering**
+
+(2) In addition to the requirements in [Part 2](#LMS549852) to wear a face covering, every person on the parts of the premises of a business or service that are open to the public in the alert level 2 area must wear a face covering if [Schedule 6](#LMS549946) indicates that the face covering rule applies.
+
+(3) Every person must wear a face covering when in the following indoor public areas of a business or service in the alert level 2 area:
+
+- (a) a public area of a court or tribunal, except that a judicial officer may exercise discretion regarding the use of face coverings in the room where the hearing is held:
+- (b) a public area of a category A social service, including a customer service counter:
+- (c) a public area of premises operated by New Zealand Post Limited, including a customer service counter:
+- (d) a public area of a local authority, central government agency, or the New Zealand Police.
+
+(4) Every person must wear a face covering at arrival and departure points for public transport services (for example, bus stops, train stations, and airports).
+
+**Persons other than workers**
+
+(5) On the premises of a health service other than a pharmacy, every person who is not a patient or worker of the health service must wear a face covering.
+
+**Workers only**
+
+(6) A worker delivering goods to a home or place of residence in the alert level 2 area must wear a face covering for any part of the delivery during which they are on the property of the home or place.
+
+(7) A worker must wear a face covering while providing services in a home or place of residence (except for a worker who is providing childcare in the home or place of residence).
+
+(8) A worker in the alert level 2 area must wear a face covering when working with customers and clients on the premises of a cafe, restaurant, bar, club, soup kitchen, or other food and drink business to which [clause 38](#LMS549899) applies.
+
+(9) A worker must wear a face covering when working with customers and clients on the premises of a close-proximity business or service (other than professional or semi-professional sport) in the alert level 2 area.
+
+(10) However, subclauses (2) to (9) do not apply in the circumstances set out in [clause 40](#LMS549902).
+
+(11) A breach of any of subclauses (2) to (9) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 [cl 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549902"></a>
+
+#### 40 Exemptions from additional face covering requirements in this Part
+
+[Clauses 39](#LMS549901) and [49](#LMS549915) do not apply to a person if—
+
+- (a) there is an emergency; or
+- (b) wearing a face covering is not safe in all of the circumstances; or
+- (c) the person is communicating with a person who is deaf or hard of hearing and visibility of the mouth is essential for communication; or
+- (d) the person is asked to remove the face covering to ascertain identity; or
+- (e) removal of, or not wearing, the face covering is otherwise required or authorised by law; or
+- (f) the person is under the age of 12 years; or
+- (g) the person has a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; or
+- (h) the person needs to remove the face covering to take medicine; or
+- (i) the person needs to remove the face covering to eat or drink.
+
+LI 2021/237 [cl 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+### Workplace requirements in alert level 2 area
+
+<a id="LMS549904"></a>
+
+#### 41 Workplaces in alert level 2 area to have systems and processes in place for physical distancing
+
+(1) A business or service in the alert level 2 area must have systems and processes in place to—
+
+- (a) maintain compliance so far as is reasonably practicable with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all workers while they are in a workplace of, or working for, the business or service; and
+- (b) maintain compliance so far as is reasonably practicable with the 2-metre physical distancing rule for any other persons entering a workplace, or using the services, of the business or service; and
+- (c) mitigate, so far as is reasonably practicable, the risks of spreading COVID-19 that arise to the extent that physical distancing cannot be fully maintained (for example, through regular cleaning of surfaces or the installation of plastic barriers).
+
+(2) Subclause (1)(a) and (b) applies except to the extent adjusted by [clause 42](#LMS549905).
+
+LI 2021/237 [cl 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549905"></a>
+
+#### 42 Adjusted alert level 2 requirements for businesses and services
+
+(1) The alert level 2 requirements are adjusted for a business or service as follows:
+
+- (a) if [Schedule 6](#LMS549946) indicates that the 1-metre physical distancing rule applies to a business or service of that kind, the business or service must have systems and processes in place to maintain compliance so far as is reasonably practicable with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all persons entering the workplace of, using the services of, or working for the business or service:
+- (b) the business or service must comply with all conditions (if any) set for a business or service of that kind in [Schedule 6](#LMS549946).
+
+(2) Subclause (1)(a) and [clause 41(1)(a) and (b)](#LMS549904) do not apply to the extent that workers in a close-proximity business or service are required to have physical contact with, or close proximity to, people in order to carry out the activities of that business or service.
+
+(3) Public transport services in the alert level 2 area need not have systems and processes in place to maintain compliance with the 1-metre physical distancing rule or the 2-metre physical distancing rule for all persons entering the workplace of, using the services of, or working for the business or service. (*See*, however, [clause 16](#LMS549837) if the vehicle travels on a specified route described in that clause. *See also* items 17 and 18 of [Schedule 6](#LMS549946).)
+
+(4) Education entities in the alert level 2 area—
+
+- (a) need not have systems and processes in place to maintain compliance with the 1-metre physical distancing rule or the 2-metre physical distancing rule for people who are ordinarily at the education entity for the purposes of receiving or providing, or assisting in or supporting the receipt or provision of, education services; but
+- (b) must have systems and processes in place to mitigate so far as is reasonably practicable the risks that arise to the extent that compliance with the physical distancing requirements that would otherwise apply under this Part to the workplace or service is not fully maintained (for example, regular cleaning of surfaces).
+
+(5) The adjustment in subclause (4) does not apply to—
+
+- (a) inter-school activities:
+- (b) activities at (or connected with) an education entity that are attended by people who are otherwise not ordinarily at the education entity for the purposes of receiving or providing, or assisting in or supporting the receipt or provision of, education services.
+
+LI 2021/237 [cl 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549906"></a>
+
+#### 43 Businesses and services in alert level 2 area to have systems and processes to minimise travel
+
+A business or service in the alert level 2 area must have systems and processes in place to, so far as is reasonably practicable,—
+
+- (a) minimise travel of its workers between alert level areas; and
+- (b) mitigate the risks of spreading COVID-19 that arise to the extent that its workers travel between alert level areas.
+
+LI 2021/237 [cl 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549909"></a>
+
+#### 44 Certain business and services in alert level 2 area to have systems and processes for contact record rule
+
+(1) In this clause, **contact record rule**, in relation to a business or service, means that the person in control of a workplace of a business or service must have systems and processes in place to ensure, so far as is reasonably practicable, that each person aged 12 years or older who enters the workplace—
+
+- (a) scans the QR code for the workplace or otherwise makes their own contact record; or
+- (b) provides a contact record that the person in control of the workplace collects.
+
+(2) The person in control of a workplace of a business or service in the alert level 2 area must comply with the contact record rule if [Schedule 6](#LMS549946) indicates that the rule applies to a business or service of that kind.
+
+(3) The person in control of a workplace of any of the following businesses and services in the alert level 2 area must comply with the contact record rule, but only in relation to people other than workers of the business or service:
+
+- (a) a court or tribunal:
+- (b) a category A social service with a public area, including a customer service counter:
+- (c) a health service (including a pharmacy):
+- (d) an indoor public facility (for example, a museum, library, or swimming pool):
+- (e) an indoor event facility (for example, a cinema, theatre, concert venue, conference venue, or casino):
+- (f) an indoor exercise facility (for example, a gym):
+- (g) a cafe, restaurant, bar, club, soup kitchen, or other food and drink business to which [clause 38](#LMS549899) applies:
+- (h) a close-proximity business or service (for example, a massage or hairdressing service or a professional or semi-professional sport).
+
+(4) In subclause (3), **worker** includes a judicial officer of a court or tribunal.
+
+(5) This clause does not apply to a workplace that is excluded from the application of [clause 9(1)](#LMS549822).
+
+(6) *See* [clause 11(2)](#LMS549826) for requirements for the retention and disposal of contact records that are collected for the sole purpose of enabling contact tracing.
+
+LI 2021/237 [cl 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+### Social gatherings
+
+<a id="LMS549911"></a>
+
+#### 45 Application of clauses 46 to 51
+
+[Clauses 46](#LMS549912) to [51](#LMS549917) do not apply to a gathering of fellow residents.
+
+LI 2021/237 [cl 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549912"></a>
+
+#### 46 Number limit for social gathering
+
+(1) A social gathering must not exceed 100 people in a defined space at any one time.
+
+(2) This clause does not apply to any premises referred to in [section 12(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 [cl 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549913"></a>
+
+#### 47 Workers excluded from number limit
+
+Workers who are providing services in relation to a social gathering are not to be counted as part of the number limit for the gathering in [clause 46](#LMS549912).
+
+LI 2021/237 [cl 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549914"></a>
+
+#### 48 Individuals must comply with requirements for social gatherings
+
+A person must not attend a social gathering that exceeds the number limit for that gathering specified in [clause 46](#LMS549912).
+
+LI 2021/237 [cl 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549915"></a>
+
+#### 49 Additional face covering requirement for workers at social gatherings
+
+(1) A worker must wear a face covering when working at a social gathering (*see also* [clause 40](#LMS549902), which provides exemptions from face covering requirements).
+
+(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 [cl 46A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549916"></a>
+
+#### 50 People responsible for social gatherings must comply with number limit
+
+(1) A social gathering that exceeds the number limit for the gathering in [clause 46](#LMS549912) is prohibited.
+
+(2) The people responsible for a social gathering must ensure that the social gathering does not exceed the number limit.
+
+(3) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+LI 2021/237 [cl 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549917"></a>
+
+#### 51 People responsible for social gatherings must comply with contact record requirements
+
+(1) A social gathering in which the requirements in subclause (2) are not met is prohibited.
+
+(2) The people responsible for a social gathering must ensure that there are systems and processes in place to ensure that, so far as is reasonably practicable, each person aged 12 years or older who attends the social gathering—
+
+- (a) scans the QR code for the social gathering or otherwise makes their own contact record; or
+- (b) provides a contact record that is kept by one of the people responsible for or attending the social gathering.
+
+(3) Subclause (2) does not apply if every person aged 12 years or older at the social gathering knows, and can identify for the purposes of contact tracing, every other person aged 12 years or older who is a participant in the social gathering.
+
+LI 2021/237 [cl 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549924"></a>
+
+## Part 5 Miscellaneous
+
+<a id="LMS549919"></a>
+
+#### 52 Exemption for emergencies
+
+Nothing in this order prevents any person from assisting in, or responding to, an emergency.
+
+LI 2021/237 [cl 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549920"></a>
+
+#### 53 Other exemptions from this order
+
+Nothing in this order applies—
+
+- (a) to border services (including law enforcement activities related to border services) provided by Immigration New Zealand, the New Zealand Customs Service, Maritime New Zealand, or the Ministry for Primary Industries:
+- (b) to the provision of health services, except in relation to—
+  - (i) pharmacies:
+  - (ii) contact record requirements for other health services under,—
+    - (A) for the alert level 3 area, [clauses 9](#LMS549822), [11](#LMS549826), and [28](#LMS550193):
+    - (B) for the alert level 2 area, [clauses 9](#LMS549822), [11](#LMS549826), and [44](#LMS549909):
+- (c) to residential centres (including care and protection and youth justice residences), family homes, and group homes (including family group homes and community-based remand centres) that are approved or recognised for the time being by the chief executive of Oranga Tamariki as a place of care or treatment for the purposes of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (d) within a corrections prison as defined in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004 or any premises managed by or on behalf of the Department of Corrections:
+- (e) to custodial or detention services managed by the New Zealand Police, the Department of Corrections, or the Ministry of Justice, or within a courthouse:
+- (f) to the administration of sentences and orders by the Department of Corrections or on its behalf:
+- (g) to people being transported for the purposes of the Department of Corrections and New Zealand Police fulfilling their purposes and performing their functions and duties:
+- (h) to the New Zealand Parole Board:
+- (i) to the New Zealand Security Intelligence Service:
+- (j) to the Government Communications Security Bureau:
+- (k) to the New Zealand Defence Force:
+- (l) to the New Zealand Police:
+- (m) to Fire and Emergency New Zealand:
+- (n) to civil defence emergency management services provided by the National Emergency Management Agency and Civil Defence Emergency Management Groups:
+- (o) to managed isolation or quarantine services for COVID-19 or to people while they are required to be in isolation or quarantine in accordance with either of the following:
+  - (i) the Isolation and Quarantine Order:
+  - (ii) the Maritime Border Order:
+- (p) to workers carrying out any business or service referred to in any of paragraphs (a) to (o):
+- (q) to Parliament and parliamentary staff in relation to parliamentary business:
+- (r) to officers of Parliament in relation to—
+  - (i) parliamentary business; or
+  - (ii) undertaking their statutory functions:
+- (s) to Ministers of the Crown and ministerial staff, in relation to Government business:
+- (t) to people who are enforcement officers carrying out their functions and exercising their powers under the Act.
+
+LI 2021/237 [cl 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549921"></a>
+
+#### 54 Power for Director-General to grant exemptions from this order
+
+(1) The Director-General may exempt any class of persons, businesses, services, or goods (or any person, business, service, or goods) from the application of any provision of this order or from the requirement to comply with any provision of this order in accordance with this clause.
+
+(2) The Director-General may grant an exemption if satisfied that—
+
+- (a) the exemption is necessary or desirable in order to promote the purposes of the Act or the purposes of this order; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
+
+(3) In determining whether the condition in subclause (2)(a) is satisfied for an exemption from [clause 17](#LMS549840) (restrictions on travel between alert level areas), the Director-General must take into account—
+
+- (a) the extent to which the travel is reasonably necessary, including whether it could reasonably be delayed; and
+- (b) the economic, social, or health benefits associated with the purpose of the travel; and
+- (c) the public health risk associated with the travel and its purpose.
+
+(4) The Director-General may impose conditions on the exemption as the Director-General considers necessary.
+
+(5) An exemption for any specified person, business, service, or goods must be notified in writing to—
+
+- (a) the applicant; and
+- (b) in the case of an exemption for any specified person, business, or service, the exempt person or business.
+
+(6) An exemption for any class of persons, businesses, services, or goods must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+(7) However, the Director-General need not comply with subclause (6) before an exemption, or an amendment to an exemption, comes into force if satisfied that the exemption or amendment should come into force urgently.
+
+(8) In that case,—
+
+- (a) the effect of the exemption (or, in the case of an amendment to an exemption, the effect of the amendment) must be publicly announced before it comes into force; and
+- (b) the Director-General must comply with subclause (6) as soon as practicable after the exemption or amendment comes into force.
+
+LI 2021/237 [cl 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+### Revocation
+
+<a id="LMS549923"></a>
+
+#### 55 Revocation of COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021
+
+The [COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) (LI 2021/237) is revoked.
+
+LI 2021/237 [cl 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+2021-09-21
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+At 11.59 pm.
+
+<a id="LMS549932"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[cl 7](#LMS549818)
+
+<a id="LMS549931"></a>
+
+## Part 1 Provisions relating to this order as made
+
+<a id="LMS549927"></a>
+
+#### 1 Interpretation
+
+In this Part, **commencement** means the date on and time at which this order commences.
+
+LI 2021/237 Schedule 1, [cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549929"></a>
+
+#### 2 Application of physical distancing requirements in accommodation services where space is limited on commencement
+
+(1) This clause applies if, on commencement,—
+
+- (a) people who are not fellow residents of each other are residing in the same room of an accommodation service; and
+- (b) the number of those people is more than 10 (which is the maximum number of people who may form an accommodation service bubble arrangement); and
+- (c) the room is not large enough to enable compliance with the physical distancing requirements while those people are in the room.
+
+(2) The physical distancing requirements do not apply to the extent needed to allow those people to continue residing in that room of the accommodation service.
+
+(3) In this clause, **physical distancing requirements** means the requirements that apply to those people while they are in the accommodation service and—
+
+- (a) are described in [clauses 22](#LMS549861) and [26](#LMS549870) of this order, if the accommodation service is in the alert level 3 area; and
+- (b) are described in [clauses 34](#LMS549894) and [41](#LMS549904) of this order, if the accommodation service is in the alert level 2 area.
+
+LI 2021/237 Schedule 1, [cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549930"></a>
+
+#### 3 Existing exemptions continued
+
+(1) An exemption granted by the Director-General and described in subclause (2) continues in force on and after commencement as if it had been granted under [clause 54](#LMS549921) of this order, and is subject to the same conditions (if any) as applied before commencement.
+
+(2) The exemptions are any exemptions in force at the time of the revocation of either of the following:
+
+- (a) [clause 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 10) 2021:
+- (b) [clause 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021.
+
+LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<a id="LMS549935"></a>
+
+## Schedule 2 Alert level 3 requirements for businesses and services
+
+[cls 11(6)](#LMS549826), [21](#LMS549858), [22](#LMS549861), [28(2)](#LMS550193), [30](#LMS549881)
+
+|  |  | **Customers and clients allowed in workplace ([clause 30](#LMS549881))** | **1 m (rather than 2 m) physical distancing rule applies to all persons ([clause 22](#LMS549861))** | **Contact record rule applies ([clause 28](#LMS550193))** | **Additional conditions** |
+| --- | --- | --- | --- | --- | --- |
+|  | **Category A business or service** |  |  |  |  |
+| 1 | Rental car services and car share services | ✓ | ✓ |  |  |
+| 2 | Veterinary services and animal health and welfare services | ✓ |  |  |  |
+| 3 | Services provided under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and other social services provided to support persons to maintain critical well-being and as crisis support for people who are unsafe or homeless | ✓ | ✓ | *See* [clause 28(3)(b)](#LMS550193) |  |
+| 4 | Courts and tribunals (but note that this list does not affect the exclusion from the closure of premises in [clause 25(2)(b)](#LMS549868)) | ✓ | ✓ | *See* [clause 28(3)(a)](#LMS550193) |  |
+| 5 | Justice sector (other than the justice sector businesses and services specified elsewhere in this schedule) | ✓ | ✓ | ✓ |  |
+|  | **Category B business or service** |  |  |  |  |
+| 6 | Supermarkets | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 7 | Dairies | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 8 | Retail butchers, fishmongers, and greengrocers, but only if their premises are indoors and have a fixed location | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 9 | Petrol stations, including any stores operating as part of the petrol station | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 10 | Licensing trusts operating in Waitakere and Portage, but only in respect of the sale of alcohol under an off-licence | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 11 | Pharmacies | ✓ |  | *See* [clause 28(3)(c)](#LMS550193) | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 12 | Food banks | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 13 | Hardware and do-it-yourself stores | ✓ |  |  | Must have systems and processes in place to allow customers (other than trade customers) to collect goods only through a method that—<br>- minimises physical contact; and<br>- does not involve entering a building or involves entering a building only for the purpose of using a drive-through facility<br>In this item, **drive-through facility** means a facility at which customers collect goods by having them loaded into their vehicles<br>Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 14 | Banks | ✓ |  |  | Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 15 | Shopping malls | ✓ |  |  | Must have systems and processes in place that allow access only for the purpose of 1 or both of the following:<br>- enabling goods to be collected through a method that minimises physical contact:<br>- enabling access to other businesses or services to which persons may have access under this schedule<br>Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 16 | Accommodation services | ✓ |  |  |  |
+| 17 | New Zealand Post Limited | ✓ |  |  | Must have systems and processes in place that allow customers to have access only to 1 or both of the following:<br>- PO Boxes (including in-person collection services at a PO Box lobby):<br>- in-person collection services at a Card to Call counter<br>Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+|  | **Education entities** |  |  |  |  |
+| 18 | Education entities | ✓ | ✓ |  | Must have systems and processes in place to—<br>- keep children, students, and teachers, so far as is reasonably practicable, in groups that are appropriately sized and stable; and<br>- for schools, limit students’ physical attendance to students in years 1 to 10 and, for other students, as otherwise permitted by any direction given by the chief executive of the Ministry of Education under [Schedule 25](../../../act/public/2020/38-education-and-training-act-2020.md#LMS339282) of the Education and Training Act 2020 |
+|  | **Transport** |  |  |  |  |
+| 19 | Transport stations and public transport services (other than those provided by means of air transport, small passenger service vehicles, ferries, or boats, or any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses)) | ✓ | ✓ |  | Must have systems and processes in place to ensure that passengers remain seated in a vehicle when it is in motion and in use in the alert level 3 area or on a specified route |
+| 19A | Public transport services provided by ferries and boats, and any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses) | ✓ | ✓ |  |  |
+| 20 | Public transport services provided by means of air transport or small passenger service vehicles | ✓ | *See* [clause 30(c)](#LMS549881) |  |  |
+|  | **Health** |  |  |  |  |
+| 21 | Health services (other than pharmacies) | Exempt—*see* [clause 53](#LMS549920) | Exempt—*see* [clause 53](#LMS549920) | *See* [clause 28(3)(c)](#LMS550193) |  |
+|  | **Drug and alcohol testing services** |  |  |  |  |
+| 21A | Drug and alcohol testing services necessary for work purposes | ✓ |  |  |  |
+|  | **In home** |  |  |  |  |
+| 21B | The following services provided to a person (<br>A<br>) at A’s home or place of residence:<br>- building, construction, and maintenance services:<br>- housing services provided by landlords and property managers:<br>- real estate or property relocation services:<br>- home-help services (including cleaning services) for persons who require assistance because of sickness or disability:<br>- utility services relating to —<br>- gas:<br>- electricity:<br>- water:<br>- waste:<br>- waste water:<br>- liquid or solid fuel:<br>- telecommunications services (as defined in [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001):<br>- information technology maintenance and repair services:<br>- security services (including locksmiths):<br>- veterinary services and animal health and welfare services:<br>- pest management services:<br>- delivery, installation, and maintenance of consumer goods:<br>- Government services:<br>- building and resource consenting services (for example, building inspections and geotechnical inspections):<br>- gardening and landscaping services:<br>- services for deceased persons and tūpāpaku | ✓ |  | *See* [clause 29](#LMS549879) | Service may be provided only if—<br>- no person other than a fellow resident of A (or worker) is present when the business or service is provided:<br>- in the case of real estate or property relocation services, no person is present when the service is provided in respect of a property other than a person who is—<br>- a resident of the property; or<br>- inspecting the property for the purposes of relocation; or<br>- relocating their home or place of residence or business premises; or<br>- a worker providing the services. |
+|  | **Venues** |  |  |  |  |
+| 22 | Venue businesses | ✓ |  | ✓ | Must have systems and processes in place to ensure that the venue workplace is used only for the purpose of a controlled gathering |
+| 23 | The following outdoor sports facilities:<br>- golf courses:<br>- tennis courts:<br>- bowls greens:<br>- croquet lawns | ✓ |  |  | All indoor parts of facilities must remain closed to customers and clients |
+|  | **All other businesses and services** |  |  |  |  |
+| 24 | All businesses and services other than those referred to in items 1 to 23 | *See* the additional condition |  | ✓ | Must have systems and processes in place to ensure, so far as is reasonably practicable, that no customers or clients enter the workplace except to the minimum extent necessary to collect goods through a method that minimises physical contact and—<br>- does not involve entering a building; or<br>- involves entering a shopping mall, but not entering an individual store; or<br>- involves entering a building, but only to access a PO Box (including an in-person collection service at a PO Box lobby) or an in-person collection service at a Card to Call counter operated by New Zealand Post Limited |
+
+<a id="LMS549937"></a>
+
+## Schedule 3 Description of alert level 3 area
+
+[cl 6(1)](#LMS549817)
+
+**Alert level 3 area** means—
+
+- (a) the area within the boundaries of Auckland as shown on LGC-Ak-R1; and
+- (b) the area (bounded by the middle of the roads listed below)—
+  - (i) commencing on the mean high water mark of the west coast of the North Island at the southernmost point of the south-west corner of the area described in paragraph (a) (the boundaries of Auckland); then
+  - (ii) proceeding in a generally south-easterly direction along the mean high water mark (and across the mouth of the Waikato River) to the Kaawa Stream; then
+  - (iii) proceeding in a generally north-easterly direction along the north bank of the Kaawa Stream to the intersection with Port Waikato-Waikaretu Road; then
+  - (iv) proceeding south along Port Waikato-Waikaretu Road to the intersection with Baker Road; then
+  - (v) proceeding north-east along Baker Road to the intersection with Wairamarama-Onewhero Road; then
+  - (vi) proceeding south-east along Wairamarama-Onewhero Road to the intersection with Bothwell Loop Road; then
+  - (vii) proceeding north-east along Bothwell Loop Road to the intersection with Waikaretu Valley Road; then
+  - (viii) proceeding east along Waikaretu Valley Road to the intersection with State Highway 22; then
+  - (ix) proceeding north-east along State Highway 22 to the intersection with Glen Murray Road; then
+  - (x) proceeding south-east along Glen Murray Road to the intersection with Churchill Road; then
+  - (xi) proceeding north along Churchill Road until it crosses the Opuatia Stream; then
+  - (xii) proceeding in a generally north-easterly direction along the north bank of the Opuatia Stream to the Waikato River; then
+  - (xiii) proceeding in a generally northerly direction along the west bank of the Waikato River to the intersection with Mercer Ferry Road; then
+  - (xiv) proceeding north-east along Mercer Ferry Road to the intersection with Koheroa Road; then
+  - (xv) proceeding north-east along Koheroa Road to the intersection with State Highway 2; then
+  - (xvi) proceeding east, south-east along State Highway 2 to the intersection with the Hauraki District boundary (as shown on SO LG-012-2013-W-1); then
+  - (xvii) proceeding north along the Hauraki District boundary to the point at 175.3096, -37.2589; then
+  - (xviii) proceeding east to the point at 175.3163, -37.2584; then
+  - (xix) proceeding north, north-east to the intersection with the Hauraki District boundary at 175.3104, -37.2510; then
+  - (xx) proceeding in a north-east direction along the Hauraki District boundary to the intersection with the mean high water mark of the west coast of the Firth of Thames; then
+  - (xxi) proceeding north along the mean high water mark to the intersection with the area described in paragraph (a) (the boundaries of Auckland); then
+  - (xxii) proceeding in a generally westerly direction along the southern boundary of the boundaries of Auckland to the point of commencement described in subparagraph (i).
+
+<a id="LMS549938"></a>
+
+## Schedule 4 Map of alert level 3 area
+
+[cl 6(2)](#LMS549817)
+
+![Map of alert level 3 area](263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021/covidno12sch4g1v1.jpg)
+
+<a id="LMS549944"></a>
+
+## Schedule 5 Permitted travel into, out of, or through alert level areas
+
+[cls 18(1)](#LMS549841), [19](#LMS549842), [19A](#LMS549849), [19B](#LMS549851)
+
+| **Number** | **Activity** |
+| --- | --- |
+|  | *Working* |
+| 1 | Go to or carry out work (regardless of whether in the alert level 3 area and, if necessary, stay in no more than 1 place as temporary accommodation) for one of the following businesses or services:<br>- 1.1 Supermarkets<br>- 1.2 Dairies<br>- 1.3 Petrol stations, including any stores operating as part of the petrol station<br>- 1.4 Licensing trusts operating in Waitakere and Portage, but only in respect of the sale of alcohol under an off-licence<br>- 1.5 Health services (other than pharmacies)<br>- 1.6 Drug and alcohol testing services required for work purposes by—<br>- an alert level 3 business or service; or<br>- an exempt business or service<br>- 1.7 Pharmacies<br>- 1.8 Food banks<br>- 1.9 Self-service laundries<br>- 1.10 Hardware and do-it-yourself stores, but only for the purpose of selling to trade customers<br>- 1.11 Food delivery services for—<br>- bakeries:<br>- uncooked food suppliers:<br>- alcohol suppliers<br>- 1.12 Cooked food delivery services (but only if referred by the Ministry of Social Development, a District Health Board, or the Accident Compensation Corporation (for example, Meals on Wheels))<br>- 1.13 Sale of essential non-food consumer products (via online ordering and contactless delivery) that are necessary for people to remain healthy and safe while isolating, to work or study from home, and to stay in communication with whānau and friends and remain up to date with news and health information, including—<br>- necessary clothing, footwear, and bedding:<br>- urgently required whiteware and appliances (for example, refrigerators, heaters, washing machines and dryers, vacuum cleaners, fans, and dehumidifiers):<br>- urgently required cooking, cleaning, and laundry equipment:<br>- medicinal and hygiene products (for example, medication, PPE, first aid products, soaps, shampoos, moisturisers, and hand sanitisers):<br>- urgently required items for transport maintenance (for example, bicycle and automotive parts and repair kits):<br>- materials for urgent home repair:<br>- urgently required communication devices (for example, mobile phones, computer equipment, modems and Internet equipment, televisions, and radios):<br>- urgently required educational materials and books:<br>- urgently required home office equipment<br>- 1.14 Accommodation services<br>- 1.15 Building, construction, and maintenance services required for 1 or both of the following:<br>- to address immediate risks to health and safety:<br>- nationally important infrastructure<br>In this item, **nationally important infrastructure** means infrastructure that enables or supports supply chains that are needed for 1 or both of the following:<br>- to provide for the current needs of people and communities:<br>- to enable or support the recovery of the whole or any part of New Zealand from the effects of COVID-19<br>- 1.16 Entities with statutory responsibilities for building and resource consenting that is necessary to enable the building, construction, and maintenance services referred to in item 1.15<br>- 1.17 Courts and tribunals (but note that this list does not affect the exclusion from the closure of premises in [clause 25(2)(b)](#LMS549868))<br>- 1.18 Justice sector (other than the justice sector businesses and services specified elsewhere in this schedule)<br>- 1.19 The following services:<br>- postal and courier services:<br>- freight services (including those for transporting livestock) provided by means of road, rail, air, or sea:<br>- any other transport and logistics services, including those provided at or through an aerodrome or a port<br>- 1.20 Transport stations<br>- 1.21 Passenger services provided by means of road, rail, air, or sea (excluding public transport services provided by means of air transport or small passenger service vehicles)<br>- 1.22 Public transport services provided by means of air transport or small passenger service vehicles<br>- 1.23 **Primary industries** (which means food and beverage processing, packaging, and production for both domestic consumption or export, plus the relevant support services) and veterinary and animal health and welfare services<br>- 1.24 Scientific services (including research organisations) of the following kind or provided by the following entities or facilities:<br>- ESR, GNS Science, GeoNet, NIWA, MetService:<br>- services involved in COVID-19 response, including laboratories and Physical Containment level 3 (PC3) facilities:<br>- services involved in hazard monitoring and resilience:<br>- services involved in diagnostics for critical businesses or services like biosecurity, food safety, or public health:<br>- other significant research facilities, including animal facilities, clinical trials, and infrastructure that requires constant attention (for example, samples, collections, and storage facilities), that are important to New Zealand<br>- 1.25 Entities required to provide distance or online learning for primary and secondary education<br>- 1.26 School hostels<br>- 1.27 Social and community-based services provided to support persons to maintain critical well-being or as crisis support for people who are unsafe or homeless<br>- 1.28 **Key utilities**, which means utilities that provide for the production, supply, sale, distribution, or disposal of 1 or more of the following:<br>- gas:<br>- electricity:<br>- water:<br>- waste:<br>- waste water:<br>- liquid or solid fuel:<br>- telecommunications services (as defined in [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001)<br>- 1.29 **Key communications**, which—<br>- means news (including news production) and broadcast media; and<br>- includes delivery of newspapers for non-English-language material audiences or communities that have limited access to digital connectivity and are hard to reach due to physical location<br>- 1.30AAA Government services, including services provided by State services and local authorities, but only if—<br>- the service is a regulatory, defence, or social service, or relates to the COVID-19 response or infrastructure; and<br>- provision of the service cannot reasonably be delayed (for example, because a delay would breach an obligation under an enactment, risk harm to people or communities, or risk damage to the environment)<br>In this item, **State services** has the same meaning as in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 and **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002<br>- 1.30 Foreign Government (maintaining critical operations of foreign missions based in New Zealand)<br>- 1.31 Security services (including locksmiths)<br>- 1.32 Pest management services<br>- 1.33 Essential elements of pulp and paper plants<br>- 1.34 The essential operations of the following businesses and services:<br>- the Golden Bay Cement manufacturing plant in Portland, Whangarei:<br>- New Zealand Steel:<br>- 1.35 Services provided for deceased persons or tūpāpaku (including washing, dressing, shrouding, or otherwise preparing for burial or cremation)<br>- 1.36 Unions, if reasonably necessary to provide a service that cannot reasonably be delayed (for example, because a delay would risk the health and safety of workers)<br>- 1.37 Businesses or services necessary to maintain any of the following:<br>- businesses or services described in items 1.1 to 1.36:<br>- exempt businesses or services<br>- 1.38 Services provided to a person (**A**) at A’s home or place of residence relating to the delivery, installation, or maintenance of goods that are necessary for A’s health or safety (for example, the maintenance of kitchen appliances) |
+| 2 | Do necessary work of the kind described in [clause 25(2)(a)](#LMS549868) at premises of a business or service that are in the same or an adjacent district and, if necessary, stay in no more than 1 place as temporary accommodation |
+| 3 | If the person is referred to in [clause 53(p) to (t)](#LMS549920), go to or carry out work and, if necessary, stay in no more than 1 place as temporary accommodation |
+| 4 | \[blank\] |
+| 5 | \[blank\] |
+|  | *Care of children and others* |
+| 6 | Provide urgent care for a child, or provide care or support to a person in a critical or terminal condition, if no other appropriate person is able to provide that care or support in the alert level area in which it is needed |
+|  | *Accessing health services with appointment* |
+| 7 | Receive their first or second injection of the Pfizer/BioNTech COVID-19 vaccine, if the facility providing the vaccine is the nearest such facility to the person’s home or place of residence |
+| 8 | Attend a scheduled appointment to receive another kind of health service |
+|  | *Leaving or relocating home from hospital, etc* |
+| 9 | Leave or change a home or a place of residence that is a hospital, another residential health service, or residential care |
+|  | *Accessing judicial institutions if required or permitted* |
+| 10 | Attend a court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required or permitted to attend by that institution |
+|  | *Leaving or relocating home on court order, etc* |
+| 11 | Leave or change their home or place of residence as required by—<br>- a court order (except an order relating to parenting or guardianship); or<br>- anyone exercising a power under any enactment to—<br>- order the person to be detained; or<br>- order the person to change their place of detention; or<br>- determine the person’s place of residence:<br>**Example of power**<br>A direction of the New Zealand Parole Board or a probation officer |
+| 12 | Leave or change a home or a place of residence after a period of requirement, detention, or determination described in item 11 |
+| 13 | Collect a person referred to in item 11 or 12 for the purpose of accompanying them to their home or place of residence (or intended home or place of residence) in New Zealand |
+|  | *Leaving New Zealand* |
+| 14 | If leaving New Zealand for another jurisdiction, go to—<br>- (a) an airport or a port from which the person will leave New Zealand; or<br>- (b) any managed isolation or quarantine facility immediately before leaving New Zealand |
+|  | *Emergencies* |
+| 15 | If necessary, preserve their own or any other person’s life or safety |
+|  | *Going home after isolation or quarantine (or arrival) in New Zealand* |
+| 16 | Go to the person’s principal home or place of residence (or intended principal home or place of residence) in New Zealand following—<br>- (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order or the Maritime Border Order; or<br>- (b) their arrival in New Zealand, if the Isolation and Quarantine Order and Maritime Border Order do not apply to the person on their arrival |
+| 17 | Collect a person referred to in item 16 for the purpose of accompanying them to their principal home or place of residence (or intended principal home or place of residence) in New Zealand |
+|  | *Caring for pets or other animals* |
+| 18 | Without limiting item 2, to provide care, or enable care to be provided, for pets or other animals, but only if—<br>- (a) a breach of the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663) could result if the care were not provided; and<br>- (b) the travel between alert level areas is necessary to provide the care or enable it to be provided |
+|  | *Accompanying others* |
+| 19 | Accompany any person travelling for a purpose referred to in [clause 18(2) or (3)](#LMS549841) or any other item of this schedule, but only if it is reasonably necessary for them to accompany that person |
+
+<a id="LMS549946"></a>
+
+## Schedule 6 Face covering and workplace requirements in alert level 2 area
+
+[cls 11(6)](#LMS549826), [34](#LMS549894), [39](#LMS549901), [42](#LMS549905), [44](#LMS549909)
+
+| **Number** | **Business or service** | **Face covering rule for all persons in parts of premises open to public ([clause 39](#LMS549901))** | **1-m physical distancing rule (rather than 2-m physical distancing rule) applies to all persons ([clauses 34](#LMS549894), [42](#LMS549905))** | **Additional conditions ([clauses 42](#LMS549905), [44](#LMS549909))** |
+| --- | --- | --- | --- | --- |
+| 1 | Retail businesses (for example, supermarkets, dairies, retail butchers, fishmongers, greengrocers, bakeries, shopping malls, indoor marketplaces, takeaway food stores, petrol stations (including any stores operating as part of the petrol station), hardware and do-it-yourself stores, retail stores, banks, and self-service laundries) | ✓ |  |  |
+| 2 | Postal services, couriers, and other businesses and services (including those listed in this schedule) that deliver goods to homes or places of residence | *See* [clause 39(6)](#LMS549901) in relation to workers |  |  |
+| 3 | Indoor public facilities (for example, libraries, museums, and recreation centres) (not including swimming pools) | ✓ |  | Contact record rule applies in relation to persons other than workers of the business or service |
+| 4 | Indoor swimming pools |  |  | Contact record rule applies in relation to persons other than workers of the business or service |
+| 5 | Event facilities (for example, cinemas, theatres, stadiums, concert venues, conference venues, and casinos) |  | ✓ | Event facilities must have systems and processes in place to permit no more than 100 customers or clients to be in any 1 defined space in the facility at any 1 time (not including workers)<br>Contact record rule applies in relation to—<br>- persons other than workers of the business or service; and<br>- indoor event facilities only |
+| 6 | Businesses and services whose customers or clients are members of the business or service (for example, gyms) |  |  | Contact record rule applies in relation to—<br>- persons other than workers of the business or service; and<br>- indoor exercise facilities (for example, gyms) only |
+| 7 | Local authorities and central government agencies<br>In this item, **local authority** has the same meaning as in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 | *See* clause [39(3)](#LMS549901) |  |  |
+| 8 | Businesses and services that largely have a consistent group of workers and usually a fixed workplace (for example, offices and factories) (not including businesses or services described in another item of this schedule) |  |  |  |
+| 9 | Health services (other than pharmacies) | *See* clause [39(5)](#LMS549901) in relation to persons other than workers or patients | Exempt—*see* [clause 53](#LMS549920) | Contact record rule applies in relation to persons other than workers of the business or service |
+| 10 | Pharmacies | ✓ |  | Contact record rule applies in relation to persons other than workers of the business or service |
+| 11 | Category A social service | *See* [clause 39(3)](#LMS549901) | ✓ | Contact record rule applies in relation to—<br>- persons other than workers of the business or service; and<br>- a category A social service with a public area, including a customer service counter |
+| 12 | Courts and tribunals | *See* [clause 39(3)](#LMS549901) | ✓ | Contact record rule applies in relation to persons other than workers of the business or service or judicial officers |
+| 13 | Justice sector (other than justice sector businesses and services specified elsewhere in this schedule) |  | ✓ |  |
+| 14 | Rental car services and car share services |  | ✓ |  |
+| 15 | Veterinary services and animal health and welfare services | ✓ |  |  |
+| 16 | Education entities |  | *See* [clauses 36](#LMS549897) and [42](#LMS549905) |  |
+| 17 | Public transport services other than—<br>- air transport; or<br>- small passenger service vehicles; or<br>- public transport services where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses) | *See* [clauses 12](#LMS549828) and [14](#LMS549831) | *See*  [clauses 37](#LMS549898) and [42(3)](#LMS549905) | Must have systems and processes in place to ensure, so far as is reasonably practicable, that passengers remain seated in a vehicle when it is in motion and in use as part of the service |
+| 18 | Public transport services that are—<br>- air transport; or<br>- small passenger service vehicles; or<br>- public transport services where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses) | *See* [clauses 12](#LMS549828) to [14](#LMS549831) | *See*  [clauses 37](#LMS549898) and [42(3)](#LMS549905) |  |
+| 19 | Transport stations | *See* [clause 39(4)](#LMS549901) | ✓ |  |
+| 20 | Cafes, restaurants, bars, clubs, soup kitchens, and other food and drink businesses to which [clause 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) applies | *See* [clause 39(8)](#LMS549901) in relation to workers | ✓ | For requirements for individuals, *see* [clause 38](#LMS549899)<br>Businesses and services must have systems and processes in place to—<br>- permit no more than 100 customers or clients to be in any 1 defined space in the facility at any 1 time (not including workers); and<br>- ensure that each customer or client is seated at a table (unless [clause 38(3)](#LMS549899) applies); and<br>- ensure that there is at least a 1-metre separation between customers and clients seated at adjacent tables; and<br>- so far as is reasonably practicable, maintain compliance with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all customers and clients when they are not seated at a table; and<br>- ensure compliance with [clause 38(5)](#LMS549899)<br>Contact record rule applies in relation to persons other than workers of the business or service |
+| 21 | Public areas of premises operated by New Zealand Post Limited, including customer service counters | *See* [clause 39(3)](#LMS549901) |  |  |
+| 22 | Close-proximity businesses and services (for example, massage and hairdressing services) (except professional and semi-professional sports) | *See* [clause 39(9)](#LMS549901) in relation to workers | ✓<br>*See also* [clauses 35](#LMS549896) and [42(2)](#LMS549905) | Contact record rule applies in relation to persons other than workers of the business or service |
+| 23 | Professional and semi-professional sports |  | ✓<br>*See also* [clauses 35](#LMS549896) and [42(2)](#LMS549905) | Contact record rule applies in relation to persons other than workers of the business or service |
+
+Dated at Wellington this 21st day of September 2021.
+
+Hon Chris Hipkins,<br>Minister for COVID-19 Response.
+
+<a id="LMS549947"></a>
+
+## Explanatory note
+
+**This note is not part of the order, but is intended to indicate its general effect.**
+
+This order replaces the [COVID-19 Public Health Response (Alert Level Requirements) Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md) (the **No 11 Order**). The order moves Auckland and the Upper Hauraki area to alert level 3 and keeps the rest of New Zealand at alert level 2.
+
+Most of this order comes into force at 11.59 pm on 21 September 2021. However, changes to the testing obligations in *[clause 19A](#LMS549849)* for certain people travelling between the alert level 3 area and the alert level 2 area are deferred until 11.59 pm on 23 September 2021.
+
+*[Part 1](#LMS549820)* of the order sets out the order’s purpose (*[clause 3](#LMS549707)*) and definitions (*[clause 4](#LMS549815)*). The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19 and to otherwise support the purposes of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md). *[Clause 5](#LMS549816)* provides for how the order’s requirements apply to businesses and services. *[Clause 6](#LMS549817)* provides for the description of the alert level 3 area in *[Schedule 3](#LMS549937)* and the indicative map of the area in *[Schedule 4](#LMS549938)*. *[Clause 7](#LMS549818)* refers to the transitional, savings, and related provisions set out in *[Schedule 1](#LMS549932)*. *[Clause 8](#LMS549819)* sets out where this order applies, as follows:
+
+- *[Part 3](#LMS549891)* applies in the alert level 3 area, to any property if a part of it is in the alert level 3 area, and to any other place if necessary for the purposes of enforcing the measures in those 2 places (for example, to enable roadblocks):
+- *[Part 4](#LMS549918)* applies to the alert level 2 area and to any other place if necessary for the purposes of enforcing the requirements in the alert level 2 area:
+- the rest of the order applies to the whole of New Zealand.
+
+### All alert levels: requirements to prevent outbreak or spread of COVID-19 (Part 2)
+
+*[Clauses 9](#LMS549822) and [10](#LMS549823)* set out requirements for unique identifying codes for the purpose of enabling contact tracing (QR codes).
+
+*[Clause 11](#LMS549826)* sets out requirements for workplaces to have systems and processes in place to enable contact records to be kept.
+
+*[Clauses 12 to 14](#LMS549828)* set out face covering requirements on public transport services and domestic air transport services, and exemptions from those requirements.
+
+*[Clause 15](#LMS549835)* describes the 1-metre and 2-metre physical distancing rules.
+
+*[Clause 16](#LMS549837)* sets out physical distancing requirements on public transport services on a specified route. A specified route is a route that goes between the alert level 2 area and the alert level 3 area or a route that passes through the alert level 3 area.
+
+*[Clause 17](#LMS549840)* prohibits travel between alert level areas unless the travel is permitted under *[clause 18](#LMS549841)*.
+
+*[Clause 18](#LMS549841)* sets out the permitted purposes for travel between alert level areas. These include travel for 1 or more of the purposes set out in *[Schedule 5](#LMS549944)*.
+
+*[Clause 19](#LMS549842)* sets out requirements for evidence of permission for travel between alert level areas.
+
+*[Clause 19A](#LMS549849)* sets out obligations to carry evidence of COVID-19 testing. The obligations apply to certain people who are permitted to travel into or out of the alert level 3 area.
+
+*[Clause 19B](#LMS549851)* imposes a duty on businesses and services to facilitate testing and medical examination for workers who cross alert level boundaries.
+
+### Alert level 3 requirements to prevent outbreak or spread of COVID-19 (Part 3)
+
+*[Part 3](#LMS549891)* imposes alert level 3 requirements in the alert level 3 area. These alert level 3 requirements are broadly similar to those that applied to the rest of New Zealand under the [COVID-19 Public Health Response (Alert Level Requirements) Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md). (That order applied between 31 August and 7 September 2021.) The changes to the alert level 3 requirements made in this order are:
+
+- permissions for essential personal movement in *[clause 21](#LMS549858)* now include—
+  - collecting a person who is leaving or changing their home or place of residence under a court order (currently permitted in an alert level 4 area):
+  - collecting or accompanying a tūpūpaku or deceased person along with no more than 10 fellow residents (currently permitted in an alert level 4 area):
+  - providing, or assisting with, services to a tūpūpaku or deceased person (currently permitted in an alert level 4 area):
+  - viewing a tūpūpaku or deceased person along with a total of 10 fellow residents (currently permitted in an alert level 4 area):
+  - attending a family group conference:
+- passengers in a public transport service vehicle must remain seated (so far as is reasonably practicable): *[clause 22(5)](#LMS549861)*:
+- a worker delivering goods to a home or place of residence must wear a face covering for any part of the trip during which they are on the property of the home or place of residence (instead of wearing one at all times except when in or on their vehicle): *[clause 23(4)](#LMS549863)*:
+- a worker must wear a face covering while providing services in a home or place of residence (except for a worker who is providing childcare in the home or place of residence): *[clause 23(5)](#LMS549863)*:
+- face coverings are required, for those who provide or receive secondary education, at secondary schools operating in compliance with alert level 3 requirements: *[clause 23(6)](#LMS549863)*:
+- there are new contact record requirements for a business or service that provides services at a person’s home or place of residence within the alert level 3 area: *[clause 29](#LMS549879)*:
+- the rules for controlled gatherings now allow up to 10 people at funerals, tangihanga, and viewings of a tūpūpaku or a deceased person excluding (rather than including) workers: *[clause 32(5)](#LMS549888)*:
+- corresponding changes are made to *[Schedule 2](#LMS549935)* (which applies alert level 3 requirements to specified classes of businesses or service).
+
+### Alert level 2 requirements to prevent outbreak or spread of COVID-19 (Part 4)
+
+*[Part 4](#LMS549918)* re-enacts the alert level 2 requirements for the rest of the country that is not in the alert level 3 area. The alert level 2 requirements are changed since the No 11 order to increase the number limit for indoor gatherings to 100 (the outdoor limit remains 100): *[clause 46](#LMS549912)*. Event facilities (for example, cinemas, theatres, and stadiums) and hospitality venues (for example, cafes and bars) also have an increased number limit of 100.
+
+### Part 5: Miscellaneous
+
+*[Clause 52](#LMS549919)* exempts people assisting in or responding to an emergency from the order.
+
+*[Clause 53](#LMS549920)* sets out other exemptions for specified activities and services.
+
+*[Clause 54](#LMS549921)* empowers the Director-General of Health to grant exemptions from any provision of this order, subject to the Director-General being satisfied that certain criteria are met.
+
+### Approval by resolution required
+
+This order must be approved by a resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If this does not happen, the order is revoked on the expiry of that period.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 21 September 2021.
+
+This order is administered by the Ministry of Health.
