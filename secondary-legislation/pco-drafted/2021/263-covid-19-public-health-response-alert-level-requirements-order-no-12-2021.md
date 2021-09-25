@@ -10,9 +10,9 @@ gazetted: "2021-09-21"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2021
+**Version as at:** 25 September 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1661,12 +1661,18 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 
 [cl 6(1)](#LMS549817)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: replaced, at 11.59 pm on 25 September 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
+
+</details>
+
 **Alert level 3 area** means—
 
 - (a) the area within the boundaries of Auckland as shown on LGC-Ak-R1; and
 - (b) the area (bounded by the middle of the roads listed below)—
-  - (i) commencing on the mean high water mark of the west coast of the North Island at the southernmost point of the south-west corner of the area described in paragraph (a) (the boundaries of Auckland); then
-  - (ii) proceeding in a generally south-easterly direction along the mean high water mark (and across the mouth of the Waikato River) to the Kaawa Stream; then
+  - (i) commencing on the mean high-water mark of the west coast of the North Island at the southernmost point of the south-west corner of the area described in paragraph (a) (the boundaries of Auckland); then
+  - (ii) proceeding in a generally south-easterly direction along the mean high-water mark (and across the mouth of the Waikato River) to the Kaawa Stream; then
   - (iii) proceeding in a generally north-easterly direction along the north bank of the Kaawa Stream to the intersection with Port Waikato-Waikaretu Road; then
   - (iv) proceeding south along Port Waikato-Waikaretu Road to the intersection with Baker Road; then
   - (v) proceeding north-east along Baker Road to the intersection with Wairamarama-Onewhero Road; then
@@ -1679,14 +1685,11 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
   - (xii) proceeding in a generally north-easterly direction along the north bank of the Opuatia Stream to the Waikato River; then
   - (xiii) proceeding in a generally northerly direction along the west bank of the Waikato River to the intersection with Mercer Ferry Road; then
   - (xiv) proceeding north-east along Mercer Ferry Road to the intersection with Koheroa Road; then
-  - (xv) proceeding north-east along Koheroa Road to the intersection with State Highway 2; then
-  - (xvi) proceeding east, south-east along State Highway 2 to the intersection with the Hauraki District boundary (as shown on SO LG-012-2013-W-1); then
-  - (xvii) proceeding north along the Hauraki District boundary to the point at 175.3096, -37.2589; then
-  - (xviii) proceeding east to the point at 175.3163, -37.2584; then
-  - (xix) proceeding north, north-east to the intersection with the Hauraki District boundary at 175.3104, -37.2510; then
-  - (xx) proceeding in a north-east direction along the Hauraki District boundary to the intersection with the mean high water mark of the west coast of the Firth of Thames; then
-  - (xxi) proceeding north along the mean high water mark to the intersection with the area described in paragraph (a) (the boundaries of Auckland); then
-  - (xxii) proceeding in a generally westerly direction along the southern boundary of the boundaries of Auckland to the point of commencement described in subparagraph (i).
+  - (xv) proceeding north-east along Koheroa Road to the intersection with Mangatawhiri Road; then
+  - (xvi) proceeding north-west along Mangatawhiri Road to the intersection with Lyons Road; then
+  - (xvii) proceeding north-east along Lyons Road to the intersection with Paparimu Road; then
+  - (xviii) proceeding north-west along Paparimu Road to the intersection with the area described in paragraph (a) (the boundaries of Auckland); then
+  - (xix) proceeding in a generally westerly direction along the southern boundary of the boundaries of Auckland to the point of commencement described in subparagraph (i).
 
 <a id="LMS549938"></a>
 
@@ -1694,7 +1697,13 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 
 [cl 6(2)](#LMS549817)
 
-![Map of alert level 3 area](263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021/covidno12sch4g1v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 4: replaced, at 11.59 pm on 25 September 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
+
+</details>
+
+![Map of alert level 3 area](263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021/covpubno12g1v1.jpg)
 
 <a id="LMS549944"></a>
 
