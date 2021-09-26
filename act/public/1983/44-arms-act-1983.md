@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2021-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2021-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2021
+**Version as at:** 26 September 2021
 
 **Assent:** 29 November 1983
 
@@ -4124,42 +4124,6 @@ On application by way of originating application, a District Court Judge may mak
 
 #### 65I Duration of licences extended because of COVID-19 outbreak
 
-(1) This section applies despite [sections 8](#DLM72693) and [25(1)](#DLM72924).
-
-(2) Subsection (3) applies if—
-
-- (a) the period for which a licence (an **original licence**) was issued expired on or before 24 March 2020 (the **original expiry date**); and
-- (b) the holder of the original licence applied before the original expiry date for a new licence to replace the original licence; and
-- (c) the application referred to in paragraph (b) has not yet been determined.
-
-(3) If this subsection applies, the original licence, unless it is sooner surrendered or revoked, continues as if it had not expired on the original expiry date and must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the licence holder is notified of the determination made on their application for a new licence:
-- (b) the date that is 12 months after the original expiry date.
-
-(4) Subsection (5) applies if the period for which a licence (an **original licence**) was issued expires on a date during the period commencing on 25 March 2020 and ending on 25 September 2020 (the **original expiry date**).
-
-(5) If this subsection applies, the original licence, unless it is sooner surrendered or revoked, does not expire on its original expiry date but must be treated as continuing in force until the date that is 4 months after the original expiry date (the **extended expiry date**).
-
-(6) If the holder of a licence that continues in force under subsection (5) (an **extended licence**) applies for a new licence to replace the extended licence before the extended expiry date, the extended licence, unless it is sooner surrendered or revoked, does not expire on the extended expiry date but must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the licence holder is notified of the determination made on their application for a new licence:
-- (b) the date that is 12 months after the original expiry date.
-
-(7) While a licence is treated as continuing in force under subsection (3), (5), or (6),—
-
-- (a) any endorsement on the licence, and any condition to which that endorsement is subject, continues to apply unless sooner revoked; and
-- (b) any condition to which the licence is subject continues to apply.
-
-(8) In this section, **licence** means—
-
-- (a) any dealer’s licence; or
-- (b) a firearms licence (other than a licence referred to in [section 25(2)](#DLM72924) granted to a visitor to New Zealand).
-
-(9) If the holder of an extended licence applies before the end of the extended expiry date for a new licence to replace the licence that has been extended, the fee payable in respect of that application is the fee the holder would have been liable to pay had the holder made an application on 24 March 2020 to replace their licence.
-
-(10) This section is repealed on the close of 25 September 2021.
-
 2021-09-26
 
 [Arms Act 1983](#DLM72621)
@@ -4168,9 +4132,11 @@ Section 65I repealed.
 
 <details><summary>Amendment history</summary>
 
-- Section 65I: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 65I: repealed, on the close of 25 September 2021, by section 65I(10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM73354"></a>
 
@@ -5607,8 +5573,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Arms Legislation Act 2020 (2020 No 23): [Part 1](../2020/23-arms-legislation-act-2020.md#LMS256865)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -5651,4 +5615,4 @@ Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 
 Arms Amendment Act 1985 (1985 No 5)
 
-Arms Act 1983 (1983 No 44): [sections 65H(1)(a)](#DLM73351), [74C(3)(a)](#LMS187495)
+Arms Act 1983 (1983 No 44): [sections 65H(1)(a)](#DLM73351), [65I(10)](#LMS350711), [74C(3)(a)](#LMS187495)
