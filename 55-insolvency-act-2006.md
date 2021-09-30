@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2021-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 30 September 2021
 
 **Assent:** 7 November 2006
 
@@ -4296,7 +4296,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 #### 276 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $23,960 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $25,480 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
 
 (2) The sum stated in subsection (1) must be adjusted as follows:
 
@@ -4320,7 +4320,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 <details><summary>Amendment history</summary>
 
-- Section 276(1): $23,960 is the maximum priority amount, on 30 September 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md) of the Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147).
+- Section 276(1): $25,480 is the maximum priority amount, on 30 September 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) of the Insolvency (Maximum Priority Amount) Order 2021 (LI 2021/257).
 
 </details>
 
@@ -8646,6 +8646,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Insolvency (Maximum Priority Amount) Order 2021 (LI 2021/257): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md)
+
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
@@ -8655,8 +8657,6 @@ COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 50–96](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626), [98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
-
-Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) (as amended by [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55109) (2019 No 5))
 
