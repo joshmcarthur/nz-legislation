@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2021-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 30 September 2021
 
 **Assent:** 28 September 1993
 
@@ -17142,7 +17142,7 @@ A liquidator of a company has power to—
 
 #### 3 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $23,960 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $25,480 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
@@ -17164,7 +17164,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 3(1): $23,960 is the maximum priority amount, on 30 September 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md) of the Companies (Maximum Priority Amount) Order 2018 (LI 2018/146).
+- Schedule 7 clause 3(1): $25,480 is the maximum priority amount, on 30 September 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md) of the Companies (Maximum Priority Amount) Order 2021 (LI 2021/256).
 - Schedule 7 clause 3(2)(b): amended, on 30 May 2017, by [section 38](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971685) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
@@ -19435,6 +19435,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies (Maximum Priority Amount) Order 2021 (LI 2021/256): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md)
+
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 194](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352739)
 
 [Companies (COVID-19—Business Debt Hibernation) Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) (LI 2020/294)
@@ -19462,8 +19464,6 @@ Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [Part 1]
 New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25): [Part 1](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203588)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 6](../2018/27-statutes-amendment-act-2018.md#DLM7227073)
-
-Companies (Maximum Priority Amount) Order 2018 (LI 2018/146): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) (as amended by [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55109) (2019 No 5))
 
