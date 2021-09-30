@@ -10,7 +10,9 @@ gazetted: "2020-08-13"
 
 # Credit Contracts and Consumer Finance Amendment Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/205/en/2020-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/205/en/2021-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 10th day of August 2020
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 138](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213530) of the [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)—
 
@@ -39,7 +47,13 @@ These regulations are the Credit Contracts and Consumer Finance Amendment Regula
 
 (1) [Regulation 7](#LMS380755) comes into force on 3 September 2020.
 
-(2) The rest of these regulations come into force on 1 October 2021.
+(2) The rest of these regulations come into force on 1 December 2021.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: amended, on 30 September 2021, by [regulation 4](../2021/281-credit-contracts-and-consumer-finance-amendment-regulations-2020-amendment.md#LMS548808) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 Amendment Regulations 2021 (LI 2021/281).
+
+</details>
 
 <a id="LMS353995"></a>
 
@@ -387,78 +401,24 @@ After regulation 22, insert:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS354056"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations amend the [Credit Contracts and Consumer Finance Regulations 2004](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743) and most come into force on 1 October 2021.
-
-These regulations have 5 main effects, as follows.
-
-### Responsibility to ensure advertising complies with advertising standards
-
-*New regulations 4AAAP to 4AAAU* set advertising standards. Creditors have a responsibility to ensure that any advertising complies with the advertising standards set out in the regulations and is not, or is not likely to be, misleading, deceptive, or confusing to borrowers.
-
-### Disclosure
-
-*New regulation 4F* prescribes other information that creditors must disclose under [section 22](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212764) of the Credit Contracts and Consumer Finance Act 2003 (the **Act**) (which relates to variation disclosure if the parties to the contract agree to change the contract).
-
-*New regulation 4G* prescribes information that creditors must disclose about the rate of charge under a high-cost consumer credit contract if the rate changes after a creditor exercises a power under the contract to change certain matters.
-
-*New regulation 4H* prescribes information that creditors must disclose to every guarantor under a guarantee about the rate of charge under a high-cost consumer credit contract.
-
-The new rules apply to disclosures that must be made on or after 1 October 2021.
-
-### Disclosure under section 26B of the Act
-
-*Regulation 5A* is being inserted by [section 69](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 for the purposes of section 26B of the Act, which requires disclosure about dispute resolution schemes and financial mentoring services in certain circumstances relating to hardship applications, arrears, when credit is declined, and complaints.
-
-These regulations—
-
-- make amendments to that regulation 5A that further prescribe when and what must be disclosed:
-- give an exemption to certain contracts, in *new regulation 18G*, from the requirement to make disclosure about financial mentoring services if the debtor remedies the default within 10 working days.
-
-### Other provisions about securitisation or covered bond arrangements or similar arrangements
-
-*New regulation 22* relates to section 59B of the Act, which requires every director and senior manager of a creditor under a consumer credit contract to exercise due diligence to ensure that the creditor complies with its duties and obligations under the Act. However, section 59B(4) of the Act says that in any circumstances prescribed under [section 138(1)(da)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213530) (being circumstances that relate to securitisation or covered bond arrangements or similar arrangements), section 59B applies as stated in the regulations.
-
-*New regulation 22* prescribes circumstances for the purposes of section 59B(4) of the Act and how section 59B of the Act applies in those circumstances. In essence, in those circumstances, section 59B will apply by requiring the directors and senior managers of a contract manager (that is appointed by a creditor) to exercise due diligence to ensure that the duties and obligations of a creditor under the Act are complied with.
-
-To avoid doubt,—
-
-- if the circumstances prescribed in *new regulation 22* are not met, and arise because the rights of a person who provides credit under a consumer credit contract (an **original creditor**) are transferred (whether by assignment or by operation of law) to another creditor (the **new creditor**), section 59B of the Act applies to the directors and senior managers of the new creditor:
-- *new regulation 22* does not limit the obligations of any creditor (*see* [section 5](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Act). Regardless of whether the circumstances prescribed in *new regulation 22* are met, and how they arise, the creditor (whether the original creditor or any new creditor to whom the rights of a creditor are transferred, such as a securitisation trustee) remains liable as creditor under the Act (*see* [section 135](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213526) of the Act).
-
-### Disclosure before debt collection starts
-
-*New regulation 23* prescribes the information that must be disclosed under section 132A of the Act (which relates to disclosure before debt collection starts) concerning the contract, as is applicable.
-
-**Statement of reasons**
-
-*The following statement of reasons is published for the purposes of section 138(1B) of the Credit Contracts and Consumer Finance Act 2003*.
-
-The Minister of Commerce and Consumer Affairs, having had regard to the purposes of the Act set out in [section 3](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211518) of the Act as required by [section 138(1A)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213530) of the Act, and being satisfied as to the matters set out in section 138(1A)(b) and (c)(ii) of the Act, considers the exemption made in *new regulation 18G* to be appropriate because—
-
-- requiring creditors to provide disclosure about financial mentoring services with every payment reminder within 10 working days of a default in payment or the credit limit being exceeded would be unduly onerous or burdensome, because—
-  - the addition of a disclosure to a payment reminder may increase the cost of sending the payment reminder:
-  - creditors may send a number of payment reminders in the first 10 working days after a default, requiring a cumulatively large number of disclosures:
-  - the exempted disclosures would have minimal benefit to debtors, as short-term defaults (for example, dishonoured direct debits) are relatively common, but are usually quickly rectified and do not indicate that a borrower is in financial distress:
-- exempting those consumer credit contracts from the specified requirements will not cause significant detriment to debtors because the exemption is limited to defaults in payment that are rectified within 10 working days, and debtors with longer-term defaults (who are more likely to be in financial difficulty) will continue to receive details of financial mentoring services:
-- the purposes of the Act to protect the interests of consumers, to promote confident and informed participation by consumers in markets for credit, to promote fair, efficient, and transparent markets for credit, and to provide remedies for consumers in relation to oppressive conduct will continue to be met.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 24 September 2018 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of this impact statement can be found at—
-
-- https://www.mbie.govt.nz/assets/c09d5636b6/coversheet-consumer-credit-regulation-review.pdf
-- https://treasury.govt.nz/publications/risa/regulatory-impact-assessment-consumer-credit-regulation-review
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 August 2020.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Credit Contracts and Consumer Finance Amendment Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance Amendment Regulations 2020 Amendment Regulations 2021](../2021/281-credit-contracts-and-consumer-finance-amendment-regulations-2020-amendment.md#LMS548802) (LI 2021/281)
