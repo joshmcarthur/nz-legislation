@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 1 October 2021
 
 Jerry Mateparae, Governor-General
 
@@ -182,13 +182,18 @@ In these regulations, unless the context otherwise requires,—
 
 **CRA5** means the area defined as quota management area CRA5—Canterbury/Marlborough in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
 
-**PAU3** means the area defined as quota management area PAU3—South-East (Kaikoura Coast) in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
+**PAU3A** means the area defined as quota management area PAU3A—Kaikōura in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
+
+**PAU3B** means the area defined as quota management area PAU3B—Canterbury in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
 
 **PAU7** means the area defined as quota management area PAU7—Challenger (Nelson/Marlborough) in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 July 2020, by [regulation 5](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311482) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 7A **PAU3**: revoked, on 1 October 2021, by [clause 10](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503560) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
+- Regulation 7A **PAU3A**: inserted, on 1 October 2021, by [clause 10](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503560) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
+- Regulation 7A **PAU3B**: inserted, on 1 October 2021, by [clause 10](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503560) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 
 </details>
 
@@ -687,7 +692,7 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 
 - (a) 20 paua; or
 - (b) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 2.5 kg; or
-- (c) if any of the paua is taken from quota management area PAU3 or PAU7,—
+- (c) if any of the paua is taken from quota management area PAU3A, PAU3B, or PAU7,—
   - (i) 10 paua; or
   - (ii) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 1.25 kg.
 
@@ -705,6 +710,7 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Regulation 16(2)(c): inserted, on 12 December 2019, by [regulation 4](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276725) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 16(2)(c): amended, on 1 October 2021, by [clause 11](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503561) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 
 </details>
 
@@ -4267,10 +4273,10 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 | Mussel | 50 |
 | Dredge oyster | 50 |
 | Pacific oyster or rock oyster | 250 |
-| Ordinary paua (except ordinary paua taken from PAU3 or PAU7) | 10 |
-| Ordinary paua taken from PAU3 or PAU7 | 5 |
-| Yellowfoot paua (except yellowfoot paua taken from PAU3 or PAU7) | 10 |
-| Yellowfoot paua taken from PAU3 or PAU7 | 5 |
+| Ordinary paua (except ordinary paua taken from PAU3A, PAU3B, or PAU7) | 10 |
+| Ordinary paua taken from PAU3A, PAU3B, or PAU7 | 5 |
+| Yellowfoot paua (except yellowfoot paua taken from PAU3A, PAU3B, or PAU7) | 10 |
+| Yellowfoot paua taken from PAU3A, PAU3B, or PAU7 | 5 |
 | Pipi | 150 |
 | Scallop | 20 |
 | Tuatua | 150 |
@@ -4279,6 +4285,8 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 <details><summary>Amendment history</summary>
 
 - Schedule 1: replaced, on 12 December 2019, by [regulation 9](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276733) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Schedule 1: amended, on 1 October 2021, by [clause 12(1)](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503562) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
+- Schedule 1: amended, on 1 October 2021, by [clause 12(2)](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503562) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 
 </details>
 
@@ -6708,6 +6716,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [Part 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503563)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 1](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382941)
 
