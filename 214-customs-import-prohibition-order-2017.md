@@ -10,9 +10,9 @@ gazetted: "2017-08-10"
 
 # Customs Import Prohibition Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/214/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/214/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 1 October 2021
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs Import Prohibition Order 2017: revoked, on the close of 30 September 2021, by Schedule 1 [clause 7(1A)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245199) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 This order is made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)—
 
@@ -160,3 +166,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Subordinate Legislation Confirmation Act (No 2) 2018 (2018 No 56): [section 11(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md)
+
+Customs and Excise Act 2018 (2018 No 4): Schedule 1 [clause 7(1A)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245199)
