@@ -9,9 +9,9 @@ assent: "2019-12-19"
 
 # Credit Contracts Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 1 October 2021
 
 **Assent:** 19 December 2019
 
@@ -66,6 +66,7 @@ This Act is the Credit Contracts Legislation Amendment Act 2019.
 - Section 2(2): replaced, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(3): section 21 brought into force, on 1 October 2020, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382490) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
 - Section 2(3): sections 33, 36, 40(3), 45, 50 (except new sections 131B and 131C), 64, and 68 brought into force, on 1 June 2021, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382490) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
+- Section 2(3): sections 5(2), 50 (new sections 131B and 131C only), 59 to 63, and 65 to 67, and Schedule 2 brought into force, on 1 October 2021, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382490) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
 - Section 2(4): amended, on 30 April 2020, by [section 33(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
@@ -1802,7 +1803,7 @@ After [section 67](../2008/97-financial-service-providers-registration-and-dispu
 
 #### 67 Schedule 1AA amended
 
-In [Schedule 1AA](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS286279), insert the Part set out in Schedule 2 of this Act as the last Part in Schedule 1AA and make all necessary consequential amendments.
+In [Schedule 1AA](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS286279), insert the Part set out in [Schedule 2](#LMS184360) of this Act as the last Part in Schedule 1AA and make all necessary consequential amendments.
 
 <a id="LMS184344"></a>
 
