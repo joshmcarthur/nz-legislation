@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2021
+**Version as at:** 1 October 2021
 
 **Assent:** 1 November 2007
 
@@ -40413,7 +40413,7 @@ dispose, financial arrangement, owner’s interests, partner, partner’s intere
 - (a) [section GB 21](#DLM1516953) (Dealing that defeats intention of financial arrangements rules); or
 - (b) [section GC 7](#DLM1517093) (Excess amount payable by person); or
 - (c) [section GC 8](#DLM1517096) (Insufficient amount receivable by person); or
-- (d) sections GC 20 and GC 21 (which relate to purchase price allocation).
+- (d) [sections GC 20](#LMS519816) and [GC 21](#LMS519623) (which relate to purchase price allocation).
 
 **Consideration**
 
@@ -117264,39 +117264,28 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 | --- | --- | --- | --- |
 | 1 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.450 |
 | 2 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who opens a new account after 31 March 2010 and who is paid the interest; and |  |  |
-|  | - (b) has not received a payment rate election from the recipient of the interest: |  |  |
-|  | - (c) is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994. |  | 0.330 |
+|  | (a) | has been supplied with the tax file number of a person; and |  |
+|  | (b) | has not received a payment rate election from the recipient of the interest; and |  |
+|  | (c) | is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994. | 0.330 |
 | 3 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
-|  |  | - (i) before 1 October 2010, choosing the 0.390 or 0.380 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
-|  |  | - (ii) on or after 1 October 2010, choosing the 0.330 payment rate. | 0.330 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.390 payment rate. | 0.390 |
 | 4 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
-|  |  | - (i) before 1 October 2010, choosing the 0.330 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
-|  |  | - (ii) on or after 1 October 2010, choosing the 0.300 payment rate. | 0.300 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.330 payment rate. | 0.330 |
 | 5 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who has not opened a new account after 31 March 2010 and who is paid the interest; and |  |  |
-|  | - (b) has not received a payment rate election from the recipient of the interest; and |  |  |
-|  | - (c) is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994. |  | 0.175 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.300 payment rate. | 0.300 |
 | 6 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
-|  |  | - (i) before 1 October 2010, choosing the 0.195 or 0.210 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
-|  |  | - (ii) on or after 1 October 2010, choosing the 0.175 payment rate. | 0.175 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.175 payment rate. | 0.175 |
 | 7 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
-|  |  | - (i) before 1 October 2010, choosing the 0.125 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
-|  |  | - (ii) on or after 1 October 2010, choosing the 0.105 payment rate; and |  |
-|  | - (c) the recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. |  | 0.105 |
+|  | (a) | has been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate; and |  |
+|  | (c) | the recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. | 0.105 |
 | 8 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
-|  |  | - (i) before 1 October 2010, choosing the 0.125 payment rate, and the payer of the interest is not required to use a rate notified by the Commissioner under [section 26B](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
-|  |  | - (ii) on or after 1 October 2010, choosing the 0.105 payment rate. | 0.105 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate. | 0.105 |
 
 |  |
 | --- |
@@ -117306,15 +117295,7 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 
 - Schedule 1 part D clause 3: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by [section 50(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Schedule 1 part D table 2: substituted, on 1 October 2010, by [section 32](../2010/27-taxation-budget-measures-act-2010.md#DLM2981065) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 2 row 1: amended, on 1 April 2020, by [section 251(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 2: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 3: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 4: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 5: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 6: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 7: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 2 row 8: amended, on 1 April 2020, by [section 251(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 1 part D table 2: replaced, on 1 October 2021, by [section 19](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430768) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -117332,18 +117313,14 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 
 | **Row** | **Conditions** |  | **Payment rate** |
 | --- | --- | --- | --- |
-| 1 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid interest; and |  |  |
-|  | - (b) has not received a payment rate election from the recipient of the interest, ignoring the receipt of an election for the 0.33 payment rate before 1 October 2010 (if any). |  | 0.28 |
+| 1 | The payer of the interest has been supplied with the tax file number of a person who is paid the interest, and neither of rows 2 and 3 apply. |  | 0.280 |
 | 2 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest, choosing the 0.28 payment rate. |  | 0.28 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.330 payment rate. | 0.330 |
 | 3 | The payer of the interest— |  |  |
-|  | - (a) has been supplied with the tax file number of a person who is paid interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest,— |  |  |
-|  |  | - (i) on or after 1 October 2010, choosing the 0.33 payment rate: |  |
-|  |  | - (ii) before 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.33 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.45 |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.390 payment rate. | 0.390 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.450 |
 
 |  |
 | --- |
@@ -117352,16 +117329,7 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part D clause 4: replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 3 row 3: amended (with effect on 1 April 2011), on 29 August 2011, by [section 136(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Schedule 1 part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Schedule 1 part D table 3 row 4: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 1 part D table 3 row 4: amended, on 1 April 2020, by [section 251(2)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 part D table 3 row 4: amended (with effect on 1 April 2011), on 29 August 2011, by [section 136(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Schedule 1 part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 part D table 3: replaced, on 1 October 2021, by [section 20](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430770) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
 
@@ -136931,7 +136899,7 @@ Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021
 
 [Income Tax (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md#LMS433598) (LI 2020/308)
 
-Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [Part 1](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430788), [sections 37](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798), [38](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430800)
+Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [Part 1](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430788) (as amended by [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352573) (2021 No 8)), [sections 37](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798), [38](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430800)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
