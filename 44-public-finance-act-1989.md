@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2021
+**Version as at:** 1 October 2021
 
 **Assent:** 26 July 1989
 
@@ -2079,15 +2079,6 @@ The fiscal strategy report must—
 
 #### 26NAAA Extension of time limit for 2020 statement: COVID-19
 
-(1) This section applies in relation to the statement on the long-term fiscal position that, but for this section, would be required to be prepared and presented under [section 26N](#DLM161685) before 22 November 2020 (the **2020 statement**).
-
-(2) Despite [section 26N](#DLM161685), the 2020 statement—
-
-- (a) must be prepared and presented not later than the close of 30 September 2021; and
-- (b) must relate to a period commencing with the 2020/21 financial year (even if it is prepared or presented after the end of that year).
-
-(3) This section is repealed on 1 October 2021.
-
 2021-10-01
 
 [Public Finance Act 1989](#DLM160808)
@@ -2096,9 +2087,11 @@ Section 26NAAA is repealed on 1 October 2021
 
 <details><summary>Amendment history</summary>
 
-- Section 26NAAA: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 26NAAA: repealed, on 1 October 2021, by section 26NAAA(3).
 
 </details>
+
+*\[Repealed\]*
 
 ### Investment statement
 
@@ -6688,8 +6681,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Public Finance (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433771) (LI 2020/304)
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
-
 [Public Finance Amendment Act 2020](../2020/41-public-finance-amendment-act-2020.md#LMS378248) (2020 No 41)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -6810,4 +6801,4 @@ Public Finance Amendment Act 1991 (1991 No 6)
 
 Acts and Regulations Publication Act 1989 (1989 No 142): [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
-Public Finance Act 1989 (1989 No 44): [sections 19BA(2)](#LMS401992), [41AA(5)](#LMS344085), [44A(2)](#LMS401998), [45DA(2)](#LMS402001), Schedule 1 [clauses 7(3)](#DLM5472761), [9(4)](#DLM5603321)
+Public Finance Act 1989 (1989 No 44): [sections 19BA(2)](#LMS401992), [26NAAA(3)](#LMS401995), [41AA(5)](#LMS344085), [44A(2)](#LMS401998), [45DA(2)](#LMS402001), Schedule 1 [clauses 7(3)](#DLM5472761), [9(4)](#DLM5603321)
