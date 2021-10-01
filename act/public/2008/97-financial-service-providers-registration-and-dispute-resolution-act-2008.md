@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 1 October 2021
 
 **Assent:** 29 September 2008
 
@@ -120,13 +120,15 @@ In this Act, unless the context otherwise requires,—
 
 **credit contract**—
 
-- (a) has the meaning given by [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003; but
-- (b) does not include—
-  - (i) contracts specified in [section 15(1)(a) or (b)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753) of that Act:
-  - (ii) *\[Repealed\]*
-  - (iii) contracts under which no interest charges, and no credit fees, as defined in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of that Act are payable
+- (a) has the meaning given by [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003:
+- (b) includes a credit sale that is treated as a credit contract under [section 16A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352884) (mobile trader credit sales) of that Act:
+- (c) includes a contract that is declared to be a consumer credit contract under [Part 6](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213522) of that Act:
+- (d) does not include something that would otherwise be covered by paragraph (a), but that is not covered by paragraph (b) or (c), that—
+  - (i) is specified in [section 15(1)(a) or (b)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753) of that Act; or
+  - (ii) is a contract under which no interest charges, and no credit fees, as defined in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of that Act, are payable; or
+  - (iii) is declared not to be a credit contract under [Part 6](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213522) of that Act
 
-**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
+**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003 except that it also includes a person who is treated as a creditor under that Act in respect of a credit contract
 
 **director** has the meaning given by [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
@@ -203,6 +205,8 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**mobile trader** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
+
 **person** includes a corporation sole, a body corporate, and an unincorporated body
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
@@ -237,9 +241,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 **contract of insurance**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **conveyancing practitioner**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 **credit contract** paragraph (b)(ii): repealed, on 1 July 2014, by [section 6(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 4 **credit contract** paragraph (b)(iii): amended, on 1 July 2014, by [section 6(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 4 **creditor**: inserted, on 1 July 2014, by [section 6(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 **credit contract**: replaced, on 1 October 2021, by [section 60(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184325) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 4 **creditor**: replaced, on 1 October 2021, by [section 60(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184325) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 4 **director**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 **disciplinary committee**: inserted, on 15 March 2021, by [section 62(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386548) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 **engaged**: inserted, on 15 March 2021, by [section 62(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386548) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -256,6 +259,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **licensed service**: replaced, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **licensing authority**: replaced, on 15 March 2021, by [section 62(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386548) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 **licensing enactment**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **mobile trader**: inserted, on 1 October 2021, by [section 60(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184325) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 4 **person**: amended, on 1 July 2010, by [section 7(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 **regulated client money or property service**: inserted, on 15 March 2021, by [section 62(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386548) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -280,6 +284,7 @@ In this Act, unless the context otherwise requires,—
 - (c) being a registered bank:
 - (d) keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons:
 - (e) being a creditor under a credit contract:
+- (ea) being a mobile trader:
 - (f) operating a money or value transfer service:
 - (g) issuing or managing the means of payment (for example, credit or debit cards, cheques, travellers’ cheques, money orders, bankers’ drafts, or electronic money):
 - (h) giving financial guarantees:
@@ -319,6 +324,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5(1)(ab): replaced, on 15 March 2021, by [section 63(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(b): replaced, on 1 May 2015, by [section 91(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 5(1)(e): amended, on 6 June 2015, by [section 7](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109822) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 5(1)(ea): inserted, on 1 October 2021, by [section 61](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184326) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 5(1)(g): replaced, on 15 March 2021, by [section 63(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(i): replaced, on 15 March 2021, by [section 63(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(ia): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -570,16 +576,22 @@ The purpose of this Part is to—
 
 #### 13 Qualifications for registration as financial service provider
 
-A person is qualified to be registered as a financial service provider if—
+(1) A person is qualified to be registered as a financial service provider if—
 
 - (a) the person is not disqualified under [section 14](#DLM1109511); and
 - (b) *\[Repealed\]*
 - (c) if a licensing enactment requires the person to be a licensed provider, the person is, or will be (on and from commencing to be in the relevant business), a licensed provider.
 
+(2) However, subsection (3) applies to a person to whom [section 131B](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Credit Contracts and Consumer Finance Act 2003 applies (which relates to when a person needs to be certified).
+
+(3) The person is not qualified to be registered as a financial service provider for the service of being a creditor under a credit contract or a mobile trader unless the person is certified under [Part 5A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of that Act.
+
 <details><summary>Amendment history</summary>
 
-- Section 13(b): repealed, on 1 July 2014, by [section 12](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109827) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 13(c): replaced, on 1 July 2010, by [section 13](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053646) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 13(1)(b): repealed, on 1 July 2014, by [section 12](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109827) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 13(1)(c): replaced, on 1 July 2010, by [section 13](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053646) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 13(2): inserted, on 1 October 2021, by [section 62](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184327) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 13(3): inserted, on 1 October 2021, by [section 62](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184327) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -843,6 +855,8 @@ The FMA may give a direction under [section 15B](#DLM6197831) in relation to an 
 
 (2) The Registrar must deregister a financial service provider if the provider so requests in writing, with effect from any future date requested. The Registrar must notify any relevant licensing authority of this deregistration.
 
+(2A) The Registrar must deregister a financial service provider in respect of a particular service after a notice period in accordance with [sections 19](#DLM1109519) and [20](#DLM1109520) if the Registrar is satisfied that the provider is disqualified from being registered in respect of that service.
+
 (3) For the purposes of this section and [sections 19](#DLM1109519) and [20](#DLM1109520), **notice period** means 20 working days from the date of the Registrar’s notification under section 19.
 
 <details><summary>Amendment history</summary>
@@ -858,6 +872,7 @@ The FMA may give a direction under [section 15B](#DLM6197831) in relation to an 
 - Section 18(1A): inserted, on 1 July 2014, by [section 18(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 18(1B): replaced, on 15 March 2021, by [section 77(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386582) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 18(1C): inserted, on 15 March 2021, by [section 77(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386582) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 18(2A): inserted, on 1 October 2021, by [section 63](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184328) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -1228,6 +1243,9 @@ The purposes of the register are—
   - (i) the relevant licensed service:
   - (ii) the name and business address of the relevant licensing authority:
 - (ca) if the provider (**A**) is registered under [section 22C](#LMS464647), a statement as to whether A is engaged by a financial advice provider (**B**) to give regulated financial advice on B’s behalf and, if so, B’s name and business address:
+- (cb) in relation to a person that is certified under [Part 5A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003,—
+  - (i) whether the person is a creditor or a mobile trader:
+  - (ii) the name and business address of the Commerce Commission, as the certifying authority:
 - (d) any other information prescribed in regulations.
 
 (2) In addition to the information referred to in subsection (1), the Registrar may, if the Registrar thinks it is appropriate, insert a note of warning in the register in relation to a registered person if—
@@ -1242,6 +1260,7 @@ The purposes of the register are—
 - Section 27(1)(b): amended, on 1 July 2014, by [section 22(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109845) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 27(1)(ba): inserted, on 1 July 2010, by [section 20](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053658) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 27(1)(ca): inserted, on 15 March 2021, by [section 83](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386596) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 27(1)(cb): inserted, on 1 October 2021, by [section 65](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184332) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 27(2): inserted, on 1 July 2014, by [section 22(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109845) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 27(3): inserted, on 1 July 2014, by [section 22(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109845) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
@@ -2370,6 +2389,20 @@ The person responsible for an approved dispute resolution scheme must notify the
 
 </details>
 
+<a id="LMS563213"></a>
+
+#### 67A Duty to communicate information about mobile traders
+
+(1) The person responsible for an approved dispute resolution scheme (**A**) must, if A has reasonable grounds to believe that a member that is a mobile trader has contravened or is likely to contravene the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) in a material respect, communicate that fact to the Commerce Commission.
+
+(2) Communication under this section is treated as if it were communicated under [section 67](#DLM1585429).
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 1 October 2021, by [section 66](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS261281) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
 ### Annual reports and information requests by Minister
 
 <a id="DLM1109583"></a>
@@ -2792,7 +2825,7 @@ The enactment specified in [Schedule 1](#DLM1109607) is amended in the manner in
 
 (1) This clause applies to a person (**A**) if,—
 
-- (a) immediately before the commencement of section 7A, this Act does not apply to A; but
+- (a) immediately before the commencement of [section 7A](#LMS464569), this Act does not apply to A; but
 - (b) this Act applies to A on that commencement.
 
 (2) A is not required to be registered under this Act, or to be a member of an approved dispute resolution scheme, if A would not have been so required before the commencement of [section 7A](#LMS464569).
@@ -2824,6 +2857,34 @@ The enactment specified in [Schedule 1](#DLM1109607) is amended in the manner in
 - Schedule 1AA clause 3 (except for subclause (1)(b) and (c)): inserted, on 26 November 2019, by [section 95](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386620) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1AA clause 3(1)(b): inserted, on 15 March 2021, by [section 95](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386620) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1AA clause 3(1)(c): inserted, on 15 March 2021, by [section 95](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386620) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS563218"></a>
+
+## Part 2 Provision relating to Credit Contracts Legislation Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 October 2021, by [section 67](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184334) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS563217"></a>
+
+#### 4 Creditors registered as financial service providers before commencement
+
+(1) This clause applies to every creditor that is registered under this Act as at the close of the day before commencement and that is required to be certified under [Part 5A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003.
+
+(2) The date on and from which the creditor must be certified is the date in [clause 12(2) or (5)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS301573) (as the case may be) of Schedule 1AA of the Credit Contracts and Consumer Finance Act 2003, as amended by the [Credit Contracts Legislation Amendment Act 2019](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184162).
+
+(3) After that date, [section 18(1)(a)](#DLM1109518) (which relates to deregistration) applies if the person is not certified.
+
+(4) In this clause, **commencement** means the commencement of [section 131B](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Credit Contracts and Consumer Finance Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 October 2021, by [section 67](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184334) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -2899,7 +2960,7 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [section 64](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184331)
+Credit Contracts Legislation Amendment Act 2019 (2019 No 81): Part 2 [subpart 2](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184335) (as amended by [COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340883) (2020 No 10))
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8): [Part 2](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386545)
 
