@@ -10,9 +10,9 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 1 October 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, the Minister of Fisheries, acting after consultation with the Fishing Industry Board in the case of section 28B, and after allowing for the matters specified in section 28C, hereby gives the following notice.
+Pursuant to [sections 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the Minister of Fisheries, acting after consultation with the Fishing Industry Board in the case of section 28B, and after allowing for the matters specified in section 28C, hereby gives the following notice.
 
 **Notice**
 
@@ -245,7 +245,8 @@ In this notice, unless the context otherwise requires, all references to named f
 |  |  | E | Kermadec |  | 10 |
 | Paua (*Haliotis iris; Haliotis australis* but not *Haliotis virginea*) |  | A | Auckland |  | PAU 1 |
 |  |  | B | Central |  | PAU 2 |
-|  |  | C | South-East (Kaikoura Coast) |  | PAU 3 |
+|  |  | CA | Kaikōura |  | PAU3A |
+|  |  | CB | Canterbury |  | PAU3B |
 |  |  | D | South-East (Chatham Rise) |  | 4 |
 |  |  | E | Fiordland, Stewart Island, Southland, and Otago |  | PAU 5A |
 |  |  |  |  |  | PAU 5B |
@@ -377,6 +378,7 @@ In this notice, unless the context otherwise requires, all references to named f
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2021, by [clause 8](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503552) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(3)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(4)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(5)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
@@ -516,6 +518,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [clause 8](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503552)
 
 Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): [clauses 5](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245), [10](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256)
 
