@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 1 October 2021
 
 **Assent:** 13 October 2003
 
@@ -99,6 +99,7 @@ In this Act,—
 - (ca) [Part 3A](#DLM6501334) contains provisions relating to repossession of consumer goods under consumer credit contracts:
 - (d) [Part 4](#DLM213157) contains provisions relating to civil remedies, injunctions, offences, a defence, enforceable undertakings, pecuniary penalties, and certain provisions concerning the Commerce Commission:
 - (e) [Part 5](#DLM213506) contains provisions relating to the reopening of oppressive credit contracts, consumer leases, and buy-back transactions of land:
+- (ea) [Part 5A](#LMS502540) requires creditors under consumer credit contracts and mobile traders to be certified:
 - (f) [Part 6](#DLM213522) contains miscellaneous provisions, including provisions relating to contracting out, regulations, consequential amendments, and transitional arrangements.
 
 <details><summary>Amendment history</summary>
@@ -107,6 +108,7 @@ In this Act,—
 - Section 4(ca): inserted, on 6 June 2015, by [section 5(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4(ca): amended, on 13 January 2020, by [section 18](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207577) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 4(d): amended, on 1 June 2020, by [section 5(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 4(ea): inserted, on 1 October 2021, by [section 5(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -4330,10 +4332,10 @@ This subpart does not limit the jurisdiction of a dispute resolution scheme in r
 - (a) [section 9C(1)](#DLM6501318) with respect to the lender responsibilities in section 9C(3)(a) to (e) or (5):
 - (b) [sections 17 to 24](#DLM212757), [32 to 40](#DLM212777), and [70](#DLM213140):
 - (c) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
-- (d) section 131B (when person needs to be certified):
+- (d) [section 131B](#LMS564343) (when person needs to be certified):
 - (e) section 132A (disclosure about debt collection).
 
-(1AA) In the case of a breach of section 131B (when person needs to be certified), references in this Part to—
+(1AA) In the case of a breach of [section 131B](#LMS564343) (when person needs to be certified), references in this Part to—
 
 - (a) the creditor include references to a mobile trader:
 - (b) the debtor under a consumer credit contract include references to a person to whom a mobile trader service is provided.
@@ -5231,7 +5233,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
   - (iv) section 41A (duties in respect of records and reviews about how fees calculated):
   - (v) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
   - (vi) section 59B(1) (duty of directors and senior managers of creditors):
-  - (vii) section 131B (when person needs to be certified):
+  - (vii) [section 131B](#LMS564343) (when person needs to be certified):
   - (viii) [section 131D](#LMS502515) (prohibitions on holding out that person is certified):
   - (ix) [section 131R](#LMS502536) (duty to notify changes):
   - (x) an order made under [section 98A](#LMS347752) (compliance orders) or [section 98B](#LMS347754) (order to disclose information or publish advertisement); or
@@ -5794,6 +5796,44 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS564343"></a>
+
+#### 131B When person needs to be certified
+
+(1) A person must not provide any of the following services without holding a certification that covers that service:
+
+- (a) being a creditor under a consumer credit contract:
+- (b) being a mobile trader.
+
+(2) Subsection (1) applies unless an exemption applies under [section 131C](#LMS564345).
+
+2013 No 69 [s 388](../2013/69-financial-markets-conduct-act-2013.md#DLM4091564)
+
+<details><summary>Amendment history</summary>
+
+- Section 131B: inserted, on 1 October 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS564345"></a>
+
+#### 131C Exemptions from need for certification
+
+(1) A person is exempt from the certification requirement under [section 131B](#LMS564343) to the extent that the person—
+
+- (a) is a licensed provider that is licensed, registered, authorised, or otherwise approved to provide a licensed service by a licensing authority listed in [Schedule 2](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585437) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; or
+- (b) is a prescribed exempt person.
+
+(2) A person is also exempt from the certification requirement in respect of a service to the extent that a service is a prescribed exempt service.
+
+2013 No 69 [s 389](../2013/69-financial-markets-conduct-act-2013.md#DLM4702224)
+
+<details><summary>Amendment history</summary>
+
+- Section 131C: inserted, on 1 October 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -6396,7 +6436,7 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (h) prescribing, for the purposes of [section 52](#DLM213104), the procedure for calculating a proportionate rebate of any premium paid for any consumer credit insurance product financed under a consumer credit contract:
 - (ha) prescribing, for the purposes of [section 52A](#DLM6502084) or [52B](#DLM6502085), the procedure for calculating a proportionate rebate of any additional consideration paid for a repayment waiver or extended warranty:
 - (hb) prescribing matters relating to [Part 5A](#LMS502540) (certification and fit and proper person requirements), including—
-  - (i) persons who, or services that, are exempt for the purposes of section 131C:
+  - (i) persons who, or services that, are exempt for the purposes of [section 131C](#LMS564345):
   - (ii) matters that the Commission must have regard to for the purposes of [section 131H(2)](#LMS502521):
   - (iii) conditions that certifications are subject to, the kinds of conditions that the Commission may impose on those certifications, or matters to which conditions imposed by the Commission may relate, for the purposes of [sections 131K](#LMS502525) and [131L](#LMS502526):
   - (iv) persons for the purposes of [section 131I](#LMS502522) (notice of decisions):
@@ -6886,7 +6926,7 @@ C must make reasonable inquiries about suitability and affordability before maki
 
 (6) The amendments made by [section 48](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184268) of the 2019 Act (directors and senior managers may also be liable for statutory damages or compensation) apply, in respect of existing agreements, for breaches that occur after commencement of duties or obligations of the creditor that arise for performance after commencement or that continue to require performance after commencement.
 
-(7) Section 131B (when person needs to be certified) of the principal Act (as inserted by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the 2019 Act) applies in respect of creditors or mobile traders who enter into a new credit contract, or agree a variation to an existing credit contract, after commencement.
+(7) [Section 131B](#LMS564343) (when person needs to be certified) of the principal Act (as inserted by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the 2019 Act) applies in respect of creditors or mobile traders who enter into a new credit contract, or agree a variation to an existing credit contract, after commencement.
 
 (8) The amendments made by [section 51](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184312) of the 2019 Act (disclosure about debt collection) apply to all existing agreements to the extent that debt collection starts after commencement or a new person becomes a debt collector after commencement.
 
@@ -6940,18 +6980,18 @@ C starts debt collection on or after commencement. Section 132A will apply to th
 
 #### 12 Creditors registered as financial service providers before commencement and mobile traders
 
-(1) Subclause (2) applies to every creditor that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B and that is required to be certified under [Part 5A](#LMS502540) of this Act.
+(1) Subclause (2) applies to every creditor that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of [section 131B](#LMS564343) and that is required to be certified under [Part 5A](#LMS502540) of this Act.
 
-(2) Section 131B does not apply until the first due date on or after commencement of section 131B on which the person must supply to the Registrar its annual confirmation of details under [section 28](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+(2) [Section 131B](#LMS564343) does not apply until the first due date on or after commencement of section 131B on which the person must supply to the Registrar its annual confirmation of details under [section 28](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
 (3) Subclause (5) applies to every creditor—
 
 - (a) that has made an application to the Commerce Commission in accordance with [section 131F](#LMS502518) no less than 2 months before the first due date referred to in subclause (2); and
-- (b) that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of section 131B.
+- (b) that is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as at the close of the day before commencement of [section 131B](#LMS564343).
 
-(4) Subclause (5) also applies to every mobile trader that has made an application to the Commerce Commission in accordance with [section 131F](#LMS502518) before 2 months before commencement of section 131B.
+(4) Subclause (5) also applies to every mobile trader that has made an application to the Commerce Commission in accordance with [section 131F](#LMS502518) before 2 months before commencement of [section 131B](#LMS564343).
 
-(5) Section 131B does not apply to that person before the earlier of the following:
+(5) [Section 131B](#LMS564343) does not apply to that person before the earlier of the following:
 
 - (a) the close of the 20th working day after the person has failed to provide to the Commission any information that the Commission has required under [section 131F(3)](#LMS502518) to assist it in determining the application:
 - (b) the date on which the Commission gives a written notice of decision to the person under [section 131I](#LMS502522).
