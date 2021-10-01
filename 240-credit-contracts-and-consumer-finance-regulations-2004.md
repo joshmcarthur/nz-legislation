@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 1 October 2021
 
 Silvia Cartwright, Governor-General
 
@@ -1122,6 +1122,33 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+<a id="LMS564045"></a>
+
+#### 18H Exemptions for insurance premium funding agreements
+
+(1) A consumer credit contract is exempt from the application of [section 9C(3)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act to the extent that—
+
+- (a) the contract is a premium funding agreement; and
+- (b) the consumer is not required to pay default interest charges, default fees, or credit fees (except for establishment fees) in respect of the contract.
+
+(2) For the purposes of this regulation,—
+
+**insurance contract** means a contract of insurance within the meaning of the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
+
+**premium funding agreement** means an agreement under which—
+
+- (a) a creditor agrees to make an advance to the consumer that must be applied only to either or both of the following purposes:
+  - (i) to pay an amount payable for premiums under an insurance contract:
+  - (ii) to pay other amounts in connection with an insurance contract (including fees for advice or services provided in connection with the insurance contract and taxes payable in connection with the insurance contract); and
+- (b) if the consumer is required to provide a security interest, the property that is subject to the security interest is limited to the consumer’s rights and interests in the insurance contract; and
+- (c) the consumer has the right to cancel at any time, while incurring no further liability for payment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18H: inserted, on 1 October 2021, by [regulation 6](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550329) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
 ### Other circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
 
 <details><summary>Amendment history</summary>
@@ -1318,6 +1345,44 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+<a id="LMS564057"></a>
+
+#### 27 Exemption from certification if securitisation or covered bond arrangements or similar arrangements
+
+A person (**C**) is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act to the extent of services that C provides in the following circumstances:
+
+- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between C and a person (a **contract manager**) that meets the requirements set out in regulation 22(2); and
+- (b) the contract manager is either certified under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act or exempt from that certification requirement under [section 131C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS564061"></a>
+
+#### 28 Exemptions if credit provided, on interim basis, by non-financial service business
+
+(1) This regulation applies if—
+
+- (a) a person whose only or principal business is the provision of goods or services that are not financial services (within the meaning of [section 5](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) (**R**) provides credit under consumer credit contracts to its customers in order to facilitate the provision of goods or services to those customers; and
+- (b) R and another person (**C**) have agreed in writing that—
+  - (i) C will comply with, or ensure that R complies with, the lender responsibilities under [section 9C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act before the consumer credit contracts are entered into; and
+  - (ii) C will make the final lending decisions, including being satisfied that it is likely that the test in [section 9C(3)(a) or (5)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act (as the case may be) is met (for example, that it is likely that the credit or finance provided under the agreement will meet the borrower’s requirement and objectives and that the borrower will make the payments under the agreement without suffering substantial hardship); and
+- (c) it is a term of the consumer credit contracts that R will assign the consumer credit contracts to C; and
+- (d) it is within the ordinary course of R’s business for that assignment to take place within 1 working day of providing the credit; and
+- (e) C is registered as a creditor on the register of financial service providers, and is a member of a dispute resolution scheme, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); and
+- (f) C is certified under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act or exempt from that certification requirement under [section 131C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the Act.
+
+(2) To the extent of services that R provides under consumer credit contracts described in subclause (1), R is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
 <a id="DLM278407"></a>
 
 ## Schedule 1 Assumptions that may be used or applied when disclosing information under Act
@@ -1420,6 +1485,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550315) (LI 2021/279)
 
 [Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478769) (LI 2021/88)
 
