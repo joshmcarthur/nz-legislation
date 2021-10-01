@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 1 October 2021
 
 **Assent:** 13 August 1996
 
@@ -3947,12 +3947,9 @@ then each of person A and person B commits an offence and is liable to the penal
 
 (1) If the total amount of deemed values owed by any commercial fisher exceeds $1,000 and has not been satisfied within the time limit specified in [section 76(5)](#DLM396546), the current fishing permit of the commercial fisher and any person included with the commercial fisher under subsection (5), and any permit subsequently issued to the commercial fisher or included person, are, on the expiration of that time limit, to be treated as being suspended until the total amount of all outstanding deemed values owed by the commercial fisher is $1,000 or less.
 
-(1A) However, the chief executive may cease the suspension if—
+(1A) *\[Repealed\]*
 
-- (a) the total amount of deemed values owed by the commercial fisher includes an amount demanded under [section 76](#DLM396546) during the period that begins on 20 April 2020 and ends on 30 September 2021; and
-- (b) the chief executive and the commercial fisher enter into an agreement (a **repayment agreement**) for repayment of the total amount owed within a new specified time limit.
-
-(1B) For the purpose of subsection (1), any amount for which there is a repayment agreement does not count towards the total amount of deemed values owed by a commercial fisher, unless there has been a failure to pay the amount within the time limit specified in the agreement.
+(1B) *\[Repealed\]*
 
 (2) The chief executive must—
 
@@ -3961,7 +3958,7 @@ then each of person A and person B commits an offence and is liable to the penal
 
 but any delay or failure to give that notification or make that record does not affect the suspension or cessation.
 
-(2A) Subsection (2) also applies to the cessation of suspension of a fishing permit under subsection (1A).
+(2A) *\[Repealed\]*
 
 (3) A fishing permit suspended under this section does not authorise any person to take any fish, aquatic life, or seaweed under the authority of that permit, but all other provisions of this Act continue to apply as if the fishing permit had not been suspended.
 
@@ -3984,7 +3981,7 @@ but any delay or failure to give that notification or make that record does not 
 - (b) Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
 - (c) no bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
-(7) Subsections (1A), (1B), and (2A) and this subsection are repealed on 1 October 2021.
+(7) *\[Repealed\]*
 
 2021-10-01
 
@@ -3995,13 +3992,13 @@ Repeal of subsections (1A), (1B), (2A), and (7)
 <details><summary>Amendment history</summary>
 
 - Section 79: substituted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 79(1A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 79(1B): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 79(2A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79(1A): repealed, on 1 October 2021, by section 79(7).
+- Section 79(1B): repealed, on 1 October 2021, by section 79(7).
+- Section 79(2A): repealed, on 1 October 2021, by section 79(7).
 - Section 79(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 79(6)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)(b): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 79(7): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79(7): repealed, on 1 October 2021, by section 79(7).
 
 </details>
 
@@ -4038,7 +4035,7 @@ Repeal of subsections (1A), (1B), (2A), and (7)
 
 (7) A suspension of a fishing permit under subsection (1) ceases to be of effect once the total amount of all outstanding deemed values owed by the person who incurred the deemed value liability referred to in [section 79(1)](#DLM396575) is $1,000 or less.
 
-(7A) A suspension of a fishing permit under subsection (1) also ceases to be of effect if the chief executive ceases suspension of person A’s licence under [section 79(1A)](#DLM396575).
+(7A) *\[Repealed\]*
 
 (8) If—
 
@@ -4049,7 +4046,7 @@ then each of person A and person B commits an offence and is liable to the penal
 
 (9) If a person (**person B**) knowingly allows another person (**person A**) to conduct commercial fishing under person B's permit for the purpose of assisting person A to fish despite the suspension of person A's permit under [section 79(1)](#DLM396575), and person A does so, then each of person A and person B commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820).
 
-(10) Subsection (7A) and this subsection are repealed on 1 October 2021.
+(10) *\[Repealed\]*
 
 2021-10-01
 
@@ -4060,8 +4057,8 @@ Repeal of subsections (7A), and (10)
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 79A(7A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 79A(10): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79A(7A): repealed, on 1 October 2021, by section 79A(10).
+- Section 79A(10): repealed, on 1 October 2021, by section 79A(10).
 
 </details>
 
@@ -16048,17 +16045,29 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (i) proceeding in a generally easterly direction directly to the mean high-water mark of the North Island at the westernmost point of Tirua Point (approximately 38°23.3′S and 174°38.0′E); then
 - (j) proceeding in generally southerly, easterly, then northerly directions along the mean high-water mark of the North Island to the point of commencement.
 
-<a id="DLM4112119"></a>
+<a id="LMS561595"></a>
 
-##### Quota management area PAU3—South-East (Kaikoura Coast)
+##### Quota management area PAU3A—Kaikōura
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing on the mean high-water mark of the east coast of the South Island at 42°10.0′S near Clarence Point (longitude approximately 173°56.5′E); then
-- (b) proceeding in an easterly direction along the 42°10.0′S line of latitude to longitude 176°00.0′E; then
-- (c) proceeding south along the 176°00.0′E line of longitude to latitude 46°00.0′S; then
-- (d) proceeding in a generally south-westerly direction directly to a point 46°55.1′S and 173°57.0′E; then
-- (e) proceeding in a generally north-westerly direction directly to the mean high-water mark of the east coast of the South Island at the latitude of the Waitaki River South Head Aero Beacon (approximately 44°57.3′S and approximately 171°07.8′E); then
+- (a) commencing on the mean high-water mark of the east coast of the South Island at a point south of the Conway River mouth at 42°37.061′S and 173°27.937′E; then
+- (b) proceeding by a straight line in a south-easterly direction to the point of intersection with the 176°00.000′E line of longitude; then
+- (c) proceeding north along the 176°00.000′E line of longitude to latitude 42°10.000′S; then
+- (d) proceeding west along the 42°10.000′S line of latitude to a point on the mean high-water mark of the east coast of the South Island near Clarence Point at 42°10.000′S and 173°56.225′E; then
+- (e) proceeding in a generally south-westerly direction along the mean high-water mark of the South Island until reaching the point of commencement.
+
+<a id="LMS562083"></a>
+
+##### Quota management area PAU3B—Canterbury
+
+All that area of New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing on the mean high-water mark of the east coast of the South Island at a point south of the Conway River mouth at 42°37.061′S and 173°27.937′E; then
+- (b) proceeding by a straight line in a south-easterly direction to the point of intersection with the 176°00.000′E line of longitude; then
+- (c) proceeding south along the 176°00.000′E line of longitude to latitude 46°00.000′S; then
+- (d) proceeding by a straight line in a generally south-westerly direction to a point at 46°55.100′S and 173°57.000′E; then
+- (e) proceeding by a straight line in a generally north-westerly direction to the mean high-water mark of the east coast of the South Island at the latitude of the Waitaki River South Head Aero Beacon at approximately 44°57.300′S and 171°07.800′E; then
 - (f) proceeding in a generally north-easterly direction along the mean high-water mark of the South Island until reaching the point of commencement.
 
 <a id="DLM4112120"></a>
@@ -16274,6 +16283,7 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3: amended, on 1 October 2021, by [clause 5](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503546) (and see [clause 3](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 - Schedule 1 Part 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 11(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872259) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 1 Part 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 11(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872259) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
@@ -16850,7 +16860,8 @@ SFE17
 | OYS7 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
-| PAU3 | 1 |
+| PAU3A | 1 |
+| PAU3B | 1 |
 | PAU4 | 1 |
 | PAU5A | 1 |
 | PAU5B | 1 |
@@ -16864,6 +16875,7 @@ SFE17
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 Part 1: amended, on 1 October 2021, by [clause 6](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503548) (and see [clause 3](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 - Schedule 8 Part 1: amended, on 30 September 2018, by [clause 4(2)(a)](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72478) (and see [clause 3](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72477) for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
 - Schedule 8 Part 1: amended, on 30 September 2018, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72478) (and see [clause 3](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72477) for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
 - Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 5(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
@@ -19066,6 +19078,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [Part 1](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503549)
+
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
@@ -19265,6 +19279,8 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](160-resource-management-amendment-act-1996.md#DLM407465)
 
 [Fisheries Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223364) (SR 1996/235)
+
+Fisheries Act 1996 (1996 No 88): [section 79(7)](#DLM396575), [79A(10)](#DLM396579)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
