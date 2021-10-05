@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 5 October 2021
 
 **Assent:** 17 October 2011
 
@@ -8247,24 +8247,31 @@ A declaration containing the statement required by [section 82(1)(b)](#DLM336014
 
 ###### Terrorism Suppression Act 2002
 
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 6A](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) | Engaging in a terrorist act |
-| [Section 7](../2002/34-terrorism-suppression-act-2002.md#DLM152707) | Terrorist bombing |
-| [Section 8](../2002/34-terrorism-suppression-act-2002.md#DLM152710) | Financing of terrorism |
-| [Section 9](../2002/34-terrorism-suppression-act-2002.md#DLM152713) | Prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity |
-| [Section 10](../2002/34-terrorism-suppression-act-2002.md#DLM152716) | Prohibition on making property, or financial or related services, available to designated terrorist entity |
-| [Section 12](../2002/34-terrorism-suppression-act-2002.md#DLM152721) | Recruiting members of terrorist groups |
-| [Section 13](../2002/34-terrorism-suppression-act-2002.md#DLM152723) | Participating in terrorist groups |
-| [Section 13A](../2002/34-terrorism-suppression-act-2002.md#DLM152726) | Harbouring or concealing terrorists |
-| [Section 13B](../2002/34-terrorism-suppression-act-2002.md#DLM152730) | Offences involving use and movement of unmarked plastic explosives |
-| [Section 13C](../2002/34-terrorism-suppression-act-2002.md#DLM152732) | Offences involving physical protection of nuclear material |
-| [Section 13D](../2002/34-terrorism-suppression-act-2002.md#DLM152736) | Importation, acquisition, etc, of radioactive material |
-| [Section 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1108405) | Offences involving radioactive material and radioactive devices |
+| **Section** | **Offence** |  |
+| --- | --- | --- |
+| [Section 6A](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) | Terrorist act: credible threat, attempt, and carrying out |  |
+| [Section 6B](../2002/34-terrorism-suppression-act-2002.md#LMS564489) | Terrorist act: planning or other preparations to carry out (but, despite [section 6(2)(a) and (b)](#DLM3360039) of this Act, and in line with [section 6B(5)](../2002/34-terrorism-suppression-act-2002.md#LMS564489), this item does not make any of the following also a category 4 offence: |  |
+|  | (a) | conspiring to commit an offence against [section 6B](../2002/34-terrorism-suppression-act-2002.md#LMS564489): |
+|  | (b) | attempting to commit an offence against [section 6B](../2002/34-terrorism-suppression-act-2002.md#LMS564489): |
+|  | (c) | inciting or counselling or procuring or attempting to procure any person to commit an offence against [section 6B](../2002/34-terrorism-suppression-act-2002.md#LMS564489) that is not committed) |
+| [Section 7](../2002/34-terrorism-suppression-act-2002.md#DLM152707) | Terrorist bombing |  |
+| [Section 8](../2002/34-terrorism-suppression-act-2002.md#DLM152710) | Financing of, or provision of material support for, terrorism |  |
+| [Section 9](../2002/34-terrorism-suppression-act-2002.md#DLM152713) | Prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity |  |
+| [Section 10](../2002/34-terrorism-suppression-act-2002.md#DLM152716) | Prohibition on making property, or material support, available to designated terrorist entity |  |
+| [Section 12](../2002/34-terrorism-suppression-act-2002.md#DLM152721) | Recruiting members of terrorist groups |  |
+| [Section 13](../2002/34-terrorism-suppression-act-2002.md#DLM152723) | Participating in terrorist groups |  |
+| [Section 13AA](../2002/34-terrorism-suppression-act-2002.md#LMS565148) | Providing or receiving weapons or combat training for terrorist purposes |  |
+| [Section 13A](../2002/34-terrorism-suppression-act-2002.md#DLM152726) | Harbouring or concealing terrorists |  |
+| [Section 13B](../2002/34-terrorism-suppression-act-2002.md#DLM152730) | Offences involving use and movement of unmarked plastic explosives |  |
+| [Section 13C](../2002/34-terrorism-suppression-act-2002.md#DLM152732) | Offences involving physical protection of nuclear material |  |
+| [Section 13D](../2002/34-terrorism-suppression-act-2002.md#DLM152736) | Importation, acquisition, etc, of radioactive material |  |
+| [Section 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1108405) | Offences involving radioactive material and radioactive devices |  |
+| [Section 13F](../2002/34-terrorism-suppression-act-2002.md#LMS565156) | Travelling intending to commit specified offence |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 2 Maritime Crimes Act 1999: replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Schedule 1 Part 2 Terrorism Suppression Act 2002: replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -17491,6 +17498,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2002/34-terrorism-suppression-act-2002.md#DLM153326)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
