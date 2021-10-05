@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 5 October 2021
 
 **Assent:** 21 April 2009
 
@@ -153,7 +153,7 @@ This Act comes into force on 1 December 2009.
 **instrument of crime** means—
 
 - (a) property used (wholly or in part) to commit or facilitate the commission of a qualifying instrument forfeiture offence; and
-- (b) in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152710) or (2A) of the Terrorism Suppression Act 2002, includes funds (as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purposes of committing that offence; and
+- (b) in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1), (1A), (2A), or (2B)](../2002/34-terrorism-suppression-act-2002.md#DLM152710) of the Terrorism Suppression Act 2002, includes funds (as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purposes of committing that offence; and
 - (c) in relation to any property referred to in paragraphs (a) and (b), the proceeds of any disposition of that property or any other property into which that property is converted, after the commission of the qualifying instrument forfeiture offence, except to the extent provided otherwise by any order of a court under this Act or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), excluding any severable interest or granting relief
 
 **interest**, in relation to property of any kind (including, without limitation, restrained property or forfeited property), means—
@@ -232,6 +232,7 @@ This Act comes into force on 1 December 2009.
 
 - Section 5(1) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 5(1) **instrument of crime** paragraph (b): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 5(1) **lawyer**: replaced, on 25 February 2012, by [section 4](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014307) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 - Section 5(1) **prosecutor** paragraph (b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(1) **prosecutor** paragraph (b)(iii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -3643,6 +3644,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
