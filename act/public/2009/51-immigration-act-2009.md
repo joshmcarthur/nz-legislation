@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2021
+**Version as at:** 5 October 2021
 
 **Assent:** 16 November 2009
 
@@ -8184,10 +8184,10 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 **person of interest** means a person of interest to the chief executive of a specified agency because the chief executive believes on reasonable grounds that the person may attempt to leave New Zealand and that the person—
 
-- (a) poses a threat or risk to the security of New Zealand or another country because the person intends to engage in, or facilitate,—
-  - (i) a terrorist act within the meaning of [section 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002; or
-  - (ii) the proliferation of weapons of mass destruction; or
-  - (iii) any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; or
+- (a) poses a threat or risk to the security of New Zealand or another country because the person intends to—
+  - (i) carry out, or facilitate, a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002); or
+  - (ii) engage in, or facilitate, the proliferation of weapons of mass destruction; or
+  - (iii) engage in, or facilitate, any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; or
 - (b) is—
   - (i) a person under control or supervision (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004); or
   - (ii) on bail with an electronic monitoring condition granted under [section 30B](../2000/38-bail-act-2000.md#DLM5598937) of the Bail Act 2000; or
@@ -8220,6 +8220,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 <details><summary>Amendment history</summary>
 
 - Section 303A: inserted, on 28 September 2017, by [section 276](../2017/10-intelligence-and-security-act-2017.md#DLM6921359) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 303A(5) **person of interest** paragraph (a): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -14677,6 +14678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 [Immigration (COVID-19 Response) Amendment Act 2021](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473113) (2021 No 14)
 
