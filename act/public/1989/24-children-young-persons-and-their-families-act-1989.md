@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 5 October 2021
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -15517,11 +15517,17 @@ The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DL
 | Possession of any Class A or Class B controlled drug for the purpose of supplying or administering, or offering to supply or administer, to any other person, or otherwise dealing in any such controlled drug | Misuse of Drugs Act 1975, [section 6(1)(f)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
 | Conspiring to commit an offence specified in [sections 6(1)(a), (b), (c), or (f)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug | Misuse of Drugs Act 1975, [section 6(2A)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
 | Inducing or compelling persons to provide commercial sexual services or earnings from prostitution | Prostitution Reform Act 2003, [section 16](../2003/28-prostitution-reform-act-2003.md#DLM197866) |
-| Engaging in a terrorist act | Terrorism Suppression Act 2002, [section 6A](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) |
+| Terrorist act: credible threat and carrying out (but excluding an attempt) | Terrorism Suppression Act 2002, [section 6A(1)](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) (but excluding an attempt) |
 | Terrorist bombing | Terrorism Suppression Act 2002, [section 7](../2002/34-terrorism-suppression-act-2002.md#DLM152707) |
-| Financing of terrorism | Terrorism Suppression Act 2002, [section 8](../2002/34-terrorism-suppression-act-2002.md#DLM152710) |
+| Financing of, or provision of material support for, terrorism | Terrorism Suppression Act 2002, [section 8(1), (1A), (2A), or (2B)](../2002/34-terrorism-suppression-act-2002.md#DLM152710) |
 | Recruiting members of terrorist group | Terrorism Suppression Act 2002, [section 12](../2002/34-terrorism-suppression-act-2002.md#DLM152721) |
 | Participating in terrorist group | Terrorism Suppression Act 2002, [section 13](../2002/34-terrorism-suppression-act-2002.md#DLM152723) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM155349"></a>
 
@@ -15738,6 +15744,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
