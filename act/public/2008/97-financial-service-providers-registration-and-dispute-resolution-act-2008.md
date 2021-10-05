@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 5 October 2021
 
 **Assent:** 29 September 2008
 
@@ -617,7 +617,7 @@ The purpose of this Part is to—
 - (da) a person who, within the past year, has been deregistered, or been a director or senior manager of an entity that has been deregistered, under [section 18(1)(ca)](#DLM1109518):
 - (e) a person who has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961 within the past 5 years:
 - (ea) a person who has been convicted within the past 5 years, in a country, State, or territory outside New Zealand, of an offence that is substantially similar to an offence specified in paragraph (e):
-- (f) a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism, whether in New Zealand or elsewhere:
+- (f) a person who has been convicted of a money laundering offence or an offence relating to the financing of, or provision of material support for, terrorism, whether in New Zealand or elsewhere:
 - (g) a person who is subject to a forfeiture order under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) or to a substantially similar order in a country, State, or territory outside New Zealand.
 
 (3) A member of a local authority must be treated as if he or she is not disqualified.
@@ -631,7 +631,7 @@ The purpose of this Part is to—
 - Section 14(2)(da): inserted, on 15 March 2021, by [section 73(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386575) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 14(2)(e): amended, on 7 November 2015, by [section 4](../2015/102-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6603208) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2015 (2015 No 102).
 - Section 14(2)(ea): replaced, on 15 March 2021, by [section 73(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386575) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 14(2)(f): amended, on 1 July 2014, by [section 13(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109828) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 14(2)(f): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 14(2)(g): replaced, on 15 March 2021, by [section 73(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386575) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
@@ -2955,6 +2955,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
