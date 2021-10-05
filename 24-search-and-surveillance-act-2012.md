@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 5 October 2021
 
 **Assent:** 5 April 2012
 
@@ -449,22 +449,40 @@ A constable may stop a vehicle without a warrant to arrest a person if the const
 
 A constable may enter and search a place without a warrant if he or she has reasonable grounds—
 
-- (a) to suspect that an offence punishable by imprisonment for a term of 14 years or more has been committed, or is being committed, or is about to be committed; and
+- (a) to suspect that an offence punishable by imprisonment for a term of 14 years or more or an offence against [section 6B(1)](../2002/34-terrorism-suppression-act-2002.md#LMS564489) (terrorist act: planning or other preparations to carry out) of the Terrorism Suppression Act 2002 has been committed, or is being committed, or is about to be committed; and
 - (b) to believe—
   - (i) that evidential material relating to the offence is in that place; and
   - (ii) that, if entry is delayed in order to obtain a search warrant, the evidential material will be destroyed, concealed, altered, or damaged.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(a): amended, on 5 October 2021, by [section 39](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479418) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM2136650"></a>
 
 #### 16 Searching people in public place without warrant for evidential material relating to certain offences
 
-A constable may search a person without a warrant in a public place if the constable has reasonable grounds to believe that the person is in possession of evidential material relating to an offence punishable by imprisonment for a term of 14 years or more.
+A constable may search a person without a warrant in a public place if the constable has reasonable grounds to believe that the person is in possession of evidential material relating to an offence punishable by imprisonment for a term of 14 years or more or an offence against [section 6B(1)](../2002/34-terrorism-suppression-act-2002.md#LMS564489) (terrorist act: planning or other preparations to carry out) of the Terrorism Suppression Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 5 October 2021, by [section 40](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479419) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM2136651"></a>
 
 #### 17 Warrantless entry and search of vehicle for evidential material relating to certain offences
 
-A constable may, without a warrant, enter and search a vehicle that is in a public place if he or she has reasonable grounds to believe that evidential material relating to an offence punishable by imprisonment for a term of 14 years or more is in or on the vehicle.
+A constable may, without a warrant, enter and search a vehicle that is in a public place if he or she has reasonable grounds to believe that evidential material relating to an offence punishable by imprisonment for a term of 14 years or more or an offence against [section 6B(1)](../2002/34-terrorism-suppression-act-2002.md#LMS564489) (terrorist act: planning or other preparations to carry out) of the Terrorism Suppression Act 2002 is in or on the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 5 October 2021, by [section 41](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479420) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM2136652"></a>
 
@@ -980,7 +998,7 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 (2) The situations are as follows:
 
 - (a) the enforcement officer has reasonable grounds—
-  - (i) to suspect that an offence punishable by a term of imprisonment of 14 years or more has been, is being, or is about to be committed; and
+  - (i) to suspect that an offence punishable by a term of imprisonment of 14 years or more or an offence against [section 6B(1)](../2002/34-terrorism-suppression-act-2002.md#LMS564489) (terrorist act: planning or other preparations to carry out) of the Terrorism Suppression Act 2002 has been, is being, or is about to be committed; and
   - (ii) to believe that use of the surveillance device would obtain evidential material in relation to the offence:
 - (b) the enforcement officer has reasonable grounds—
   - (i) to suspect that any 1 or more of the circumstances set out in [section 14(2)](#DLM2136647) exist; and
@@ -1005,6 +1023,12 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 - (c) temporarily remove any vehicle or other thing from any place where it is found and return it to that place.
 
 (4) This section is subject to [section 45](#DLM3330212).
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2)(a)(i): amended, on 5 October 2021, by [section 42](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479421) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 ### Application for surveillance device warrant
 
@@ -6956,6 +6980,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479422)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
