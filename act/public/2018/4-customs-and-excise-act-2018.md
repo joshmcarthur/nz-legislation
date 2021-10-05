@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 5 October 2021
 
 **Assent:** 29 March 2018
 
@@ -6034,9 +6034,9 @@ A Customs officer may require the licensee of a Customs-controlled area to produ
 
 <a id="DLM7039543"></a>
 
-#### 249 Return of cash necessary to satisfy essential human needs
+#### 249 Return of cash necessary to satisfy basic needs
 
-(1) The power to detain goods under [section 244](#DLM7039537) does not extend to cash that is seized under that section if Customs is satisfied that the cash is necessary to satisfy essential human needs—
+(1) The power to detain goods under [section 244](#DLM7039537) does not extend to cash that is seized under that section if Customs is satisfied that the cash is necessary to satisfy basic needs (as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002)—
 
 - (a) of an individual from whom the cash was seized, or his or her dependants; and
 - (b) that arise during the investigation period.
@@ -6044,6 +6044,13 @@ A Customs officer may require the licensee of a Customs-controlled area to produ
 (2) Customs must, if practicable, immediately return any cash in relation to which it is satisfied as referred to in subsection (1).
 
 1996 No 27 [s 166B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 249 heading: amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 249(1): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM7039544"></a>
 
@@ -16148,6 +16155,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
