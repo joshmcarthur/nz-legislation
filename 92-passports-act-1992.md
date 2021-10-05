@@ -9,9 +9,9 @@ assent: "1992-10-13"
 
 # Passports Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 5 October 2021
 
 **Assent:** 13 October 1992
 
@@ -873,18 +873,18 @@ An emergency travel document is valid for—
 
 (1) The Minister may decide to take any action specified in subsection (3) in relation to a person if the Minister has reasonable cause to believe—
 
-- (a) the person is a danger to the security of New Zealand because the person intends to engage in, or facilitate,—
-  - (i) a terrorist act within the meaning of [section 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002; or
-  - (ii) the proliferation of weapons of mass destruction; or
-  - (iii) any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; and
+- (a) the person is a danger to the security of New Zealand because the person intends to—
+  - (i) carry out, or facilitate, a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002); or
+  - (ii) engage in, or facilitate, the proliferation of weapons of mass destruction; or
+  - (iii) engage in, or facilitate, any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; and
 - (b) the taking of that action will prevent or effectively impede the ability of the person to do any of the activities specified in paragraph (a); and
 - (c) the danger to the security of New Zealand cannot be effectively averted other than by taking an action specified in subsection (3).
 
 (2) The Minister may also decide to take any action specified in subsection (3) in relation to a person if the Minister has reasonable cause to believe—
 
-- (a) the person is a danger to the security of a country other than New Zealand because the person intends to engage in, or facilitate,—
-  - (i) a terrorist act within the meaning of [section 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002; or
-  - (ii) the proliferation of weapons of mass destruction; and
+- (a) the person is a danger to the security of a country other than New Zealand because the person intends to—
+  - (i) carry out, or facilitate, a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002); or
+  - (ii) engage in, or facilitate, the proliferation of weapons of mass destruction; and
 - (b) the taking of that action will prevent or effectively impede the ability of the person to do either of the activities specified in paragraph (a); and
 - (c) the danger to the security of that country cannot be effectively averted other than by taking an action specified in subsection (3).
 
@@ -914,6 +914,8 @@ An emergency travel document is valid for—
 <details><summary>Amendment history</summary>
 
 - Section 27GA: inserted, on 1 April 2017, by [section 303](../2017/10-intelligence-and-security-act-2017.md#DLM6921425) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27GA(1)(a): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 27GA(2)(a): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -1092,8 +1094,8 @@ An emergency travel document is valid for—
 <details><summary>Amendment history</summary>
 
 - Section 27I: inserted, on 30 November 2015, by [section 27](../2015/89-passports-amendment-act-2015.md#DLM6506247) of the Passports Amendment Act 2015 (2015 No 89).
-- Section 27I(1): replaced, on 1 April 2017, by [section 304](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 27I(2): replaced, on 1 April 2017, by [section 304](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27I(1): replaced, on 1 April 2017, by [section 304](../2017/10-intelligence-and-security-act-2017.md#DLM6921434) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27I(2): replaced, on 1 April 2017, by [section 304](../2017/10-intelligence-and-security-act-2017.md#DLM6921434) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -1184,7 +1186,7 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 - (a) an application to the High Court by the Minister under [section 27GD(4)](#DLM7208370) for an order extending the period during which a person is not entitled to obtain a New Zealand travel document, and any appeal under [section 29(1A)](#DLM278072) against such an order:
 - (b) an appeal under [section 28](#DLM278068) or [29](#DLM278072) relating to a decision of the Minister under [section 27GA](#DLM7208367) to refuse to issue a New Zealand passport or refugee travel document, or to cancel or retain a New Zealand travel document:
 - (c) an appeal under [section 28](#DLM278068) or [29](#DLM278072) relating to a decision of the Minister to refuse to issue a certificate of identity under [section 16](#DLM278024) or an emergency travel document under [section 23](#DLM278038), where the Minister certifies that he or she had reasonable cause to believe—
-  - (i) the person concerned was a danger to the security of New Zealand or another country because the person intended to engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
+  - (i) the person concerned was a danger to the security of New Zealand or another country because the person intended to carry out, engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
   - (ii) the refusal to issue the certificate of identity or emergency travel document concerned would prevent or effectively impede the ability of the person to carry out that intended activity; and
   - (iii) the danger to the security of New Zealand or the other country could not be effectively averted by other means:
 - (d) an application for judicial review of a decision made by the Minister under [section 27GA](#DLM7208367) or [27GD](#DLM7208370).
@@ -1193,7 +1195,7 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 - (a) the information that led to the decision is credible, having regard to its source or sources; and
 - (b) the information reasonably supports a finding that—
-  - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
+  - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
   - (ii) the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out that intended activity; and
   - (iii) the danger to the security of New Zealand or the other country cannot be effectively averted by other means.
 
@@ -1204,7 +1206,7 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 (5) In this section and [sections 29AB](#DLM278081) and [29AC](#DLM278083), **classified security information** means information—
 
 - (a) relevant to whether there are or may be grounds for believing that—
-  - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); or
+  - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
   - (ii) the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out the intended activity; or
   - (iii) the danger to the security of New Zealand or the other country cannot be effectively averted by other means; and
 - (b) held by an intelligence and security agency (as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002) or by the New Zealand Police; and
@@ -1232,8 +1234,11 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 - Section 29AA: inserted, on 21 April 2005, by [section 24](../2005/44-passports-amendment-act-2005.md#DLM347031) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 29AA heading: replaced, on 1 April 2017, by [section 308(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921439) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 29AA(1): replaced, on 1 April 2017, by [section 308(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921439) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AA(1)(c)(i): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 29AA(2): replaced, on 1 April 2017, by [section 308(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921439) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AA(2)(b)(i): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 29AA(5)(a): replaced, on 1 April 2017, by [section 308(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921439) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AA(5)(a)(i): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -1998,6 +2003,8 @@ see section 2
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS173134"></a>
+
 #### 29 New section substituted
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -2022,6 +2029,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Intelligence and Security Act 2017 (2017 No 10): [sections 284–311](../2017/10-intelligence-and-security-act-2017.md#DLM6921402)
 
