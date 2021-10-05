@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 5 October 2021
 
 **Assent:** 20 April 2005
 
@@ -422,7 +422,7 @@ The functions of the chief executive are—
 (5) Despite subsections (1) to (3), an entity does not qualify for registration as a charitable entity if—
 
 - (a) the entity is a designated terrorist entity as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002; or
-- (b) the entity has been convicted of any offence under [sections 6A to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) of the Terrorism Suppression Act 2002.
+- (b) the entity has been convicted of any offence under [sections 6A to 13F](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) of the Terrorism Suppression Act 2002.
 
 <details><summary>Amendment history</summary>
 
@@ -431,6 +431,7 @@ The functions of the chief executive are—
 - Section 13(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13(5)(b): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 13(5)(b): amended, on 20 November 2007, by [section 46(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
@@ -2715,6 +2716,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
