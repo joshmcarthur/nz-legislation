@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 5 October 2021
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -4571,12 +4571,13 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 | Abduction of child under 16 | [section 210](../1961/43-crimes-act-1961.md#DLM329781) |
 |  | *Terrorism Suppression Act 2002* |
 | Terrorist bombing | [section 7](../2002/34-terrorism-suppression-act-2002.md#DLM152707) |
-| Financing of terrorism | [section 8](../2002/34-terrorism-suppression-act-2002.md#DLM152710) |
+| Financing of, or provision of material support for, terrorism | [section 8](../2002/34-terrorism-suppression-act-2002.md#DLM152710) |
 | Recruiting members of terrorist groups | [section 12](../2002/34-terrorism-suppression-act-2002.md#DLM152721) |
 | Participating in terrorist groups | [section 13](../2002/34-terrorism-suppression-act-2002.md#DLM152723) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 1 Part 2: amended, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 
 </details>
@@ -4697,6 +4698,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
