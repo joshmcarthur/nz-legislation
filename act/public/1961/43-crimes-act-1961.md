@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 5 October 2021
 
 **Assent:** 1 November 1961
 
@@ -315,7 +315,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 #### 7A Extraterritorial jurisdiction in respect of certain offences with transnational aspects
 
-(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against this Act committed in the course of carrying out a terrorist act (as defined in [section 5(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002) or an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98C](#DLM328720), [section 98D](#DLM328722), any of [sections 100 to 104](#DLM328743), [section 105(2)](#DLM328753), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768)—
+(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against this Act committed in the course of carrying out a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002) or an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98C](#DLM328720), [section 98D](#DLM328722), any of [sections 100 to 104](#DLM328743), [section 105(2)](#DLM328753), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768)—
 
 - (a) if the person to be charged—
   - (i) is a New Zealand citizen; or
@@ -364,6 +364,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 7A(1): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 7A(1): amended, on 3 December 2018, by [section 22](../2018/47-family-violence-amendments-act-2018.md#LMS113477) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(a)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(b)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -382,7 +383,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 (2) A person over whom jurisdiction is claimed by virtue of [section 7A](#DLM328025) may be arrested for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 116](#DLM329005), [section 117](#DLM329007), or [section 243](#DLM330289), or a warrant for the person's arrest for the offence may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
 
-(3) Proceedings for an offence against this Act committed in the course of carrying out a terrorist act (as defined in [section 5(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed solely by virtue of [section 7A](#DLM328025).
+(3) Proceedings for an offence against this Act committed in the course of carrying out a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed solely by virtue of [section 7A](#DLM328025).
 
 <details><summary>Amendment history</summary>
 
@@ -394,6 +395,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 - Section 7B(2): amended, on 20 May 2005, by [section 5(a)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(2): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(3): inserted, on 17 November 2003, by [section 4(2)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 7B(3): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -10553,6 +10555,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 [Crimes (Definition of Female Genital Mutilation) Amendment Act 2020](../2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md#LMS289801) (2020 No 53)
 
