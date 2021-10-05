@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 5 October 2021
 
 **Assent:** 17 October 2002
 
@@ -61,11 +61,16 @@ The purpose of this Act is—
   - (iv) the Nuclear Material Convention; and
   - (v) the Plastic Explosives Convention; and
   - (vi) the Nuclear Terrorism Convention; and
-- (c) to make further provision to implement, in part, the Al-Qaida and the Taliban Sanctions Resolutions.
+  - (vii) Resolution 2178 (2014); and
+- (c) to make further provision to implement, in part,—
+  - (i) the ISIL (Da’esh) and Al-Qaida Sanctions Resolutions; and
+  - (ii) the Taliban Sanctions Resolutions.
 
 <details><summary>Amendment history</summary>
 
 - Section 3: substituted, on 20 November 2007, by [section 4](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034398) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 3(b)(vii): inserted, on 5 October 2021, by [section 4(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479306) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 3(c): replaced, on 5 October 2021, by [section 4(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479306) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -82,22 +87,39 @@ The purpose of this Act is—
 
 **Al-Qaida** means the Al-Qaida organisation
 
-**Al-Qaida and the Taliban Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999 and its successor resolutions, including Resolution 1333 (2000) of 19 December 2000 and Resolution 1390 (2002) of 16 January 2002
+**Al-Qaida entity**, for a measure that is set out, or referred to, in 1 or more ISIL (Da’esh) and Al-Qaida Sanctions Resolutions, and that is provided for in this Act, means Al-Qaida, or an entity that is not Al-Qaida but is designated, by or under those resolutions, as an entity that is—
 
-**Al-Qaida entity**, for a measure that is set out, or referred to, in 1 or more Al-Qaida and the Taliban Sanctions Resolutions, and that is provided for in this Act, means Al-Qaida, or an entity that is not Al-Qaida but is designated, by or under those resolutions, as an entity that is—
-
-- (a) associated with Usama bin Laden; and
+- (a) associated with Al-Qaida; and
 - (b) an entity to which that measure is to be applied
 
 **Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in [Schedule 4](#DLM154166)
 
+**basic needs** include, without limitation, needs satisfied by cash, funds, property, or support for all or any of the following:
+
+- (a) foodstuffs:
+- (b) rent or mortgage:
+- (c) medicines or medical treatment:
+- (d) taxes, insurance premiums, or public utility charges:
+- (e) reasonable professional fees, and reimbursement of incurred expenses, associated with the provision of legal services:
+- (f) fees or service charges for routine holding or maintenance of frozen funds or other financial assets or economic resources
+
 **Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in [Schedule 1](#DLM153382)
 
-**carried out**, in relation to a terrorist act, has the meaning given to it in [section 25(1)](#DLM152757)
+**carried out**, in relation to a terrorist act,—
+
+- (a) has the meaning given to it in [section 5A(1)](#LMS564264); but
+- (b) in [section 6A(1)](#DLM1106564), has, despite [section 5A(1)](#LMS564264), only the narrower meaning given to it in section 6A(2)
 
 **classified security information** has the meaning given to it in [section 32(1)](#DLM152767)
 
 **country** includes any State, territory, province, or other part of a country
+
+**critical infrastructure** means all or any of the following that provide the essential services of a population:
+
+- (a) assets:
+- (b) facilities:
+- (c) networks:
+- (d) systems
 
 **deal with**, in relation to any property,—
 
@@ -120,13 +142,13 @@ The purpose of this Act is—
   - (i) toxic chemicals, biological agents or toxins or similar substances; or
   - (ii) radiation or radioactive material
 
-**facility** and **financial institution** have the meanings referred to in [section 44(5)](#DLM152784)
+**facility** has the meaning referred to in [section 44(5)](#DLM152784)
 
 **Financing Convention** means the International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York on 9 December 1999, a copy of the English text of which is set out in [Schedule 2](#DLM153723)
 
-**financing of terrorism**—
+**financing of, or provision of material support for, terrorism**—
 
-- (a) means an offence against [section 8(1) or (2A)](#DLM152710); but
+- (a) means an offence against [section 8(1), (1A), (2A), or (2B)](#DLM152710); but
 - (b) despite paragraph (a), in [sections 18](#DLM152745), [68](#DLM153349), and [69](#DLM153351), means an offence of that kind involving a terrorist act of a kind referred to in [section 5(1)(b) or (c)](#DLM152702)
 
 **funds**—
@@ -144,9 +166,37 @@ The purpose of this Act is—
 
 **international organisation** means any organisation of States or Governments of States, or any organ or agency of any organisation of that kind
 
+**ISIL (Da’esh)** means the splinter group of Al-Qaida known as the Islamic State in Iraq and the Levant (ISIL), also known as the Islamic State in Iraq and al Sham (ISIS), and also known as Da’esh
+
+**ISIL (Da’esh) and Al-Qaida Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999 and its successor resolutions, including, without limitation,—
+
+- (a) Resolution 1333 (2000) adopted on 19 December 2000; and
+- (b) Resolution 1390 (2002) adopted on 16 January 2002; and
+- (c) Resolution 1989 (2011) adopted on 17 June 2011; and
+- (d) Resolution 2170 (2014) adopted on 15 August 2014; and
+- (e) Resolution 2253 (2015) adopted on 17 December 2015
+
+**ISIL (Da’esh) entity**, for a measure that is set out, or referred to, in 1 or more ISIL (Da’esh) and Al-Qaida Sanctions Resolutions, and that is provided for in this Act, means ISIL (Da’esh), or an entity that is not ISIL (Da’esh) but is designated, by or under those resolutions, as an entity that is—
+
+- (a) associated with ISIL (Da’esh); and
+- (b) an entity to which that measure is to be applied
+
 **make available** has the meaning given to it in [section 10(6)](#DLM152716)
 
 **manufacture** means any process, including reprocessing, that produces plastic explosives
+
+**material support**—
+
+- (a) means support that does, or may, assist in, contribute to, or make easier, the carrying out of 1 or more terrorist acts; and
+- (b) includes, without limiting the generality of paragraph (a), support that complies with that paragraph and that is all or any of the following:
+  - (i) advice given in making available financial or related services, or financial or related services:
+  - (ii) other advice, or other services, derived from acquired skills or knowledge (for example, agency, brokerage, translation, driving or pilotage, or training to impart skills):
+  - (iii) equipment, information, technology, or other property or resources (for example, false documentation or identification, communications equipment, facilities, weapons, lethal substances, explosives, or personnel (the assistance or efforts of 1 or more individuals who may be or include oneself)):
+  - (iv) accommodation, lodging, stockpiling, or storage:
+  - (v) transportation; but
+- (c) for the purposes of [section 8](#DLM152710) and of any other legislation that mentions section 8, excludes (despite paragraphs (a) and (b) of this definition) support specified in section 8(5)
+
+**New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **nuclear facility** means—
 
@@ -203,11 +253,17 @@ The purpose of this Act is—
 
 **relevant States Parties** has the meaning given to it in [section 63(2)](#DLM153337)
 
+**reporting entity** has the meaning referred to in [section 44(5)](#DLM152784)
+
 **Resolution 1267** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, a copy of the English text of which is set out in [Schedule 4A](#DLM1108939)
 
 **Resolution 1333** means Resolution 1333 (2000) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 19 December 2000, a copy of the English text of which is set out in [Schedule 4B](#DLM1108956)
 
 **Resolution 1390** means Resolution 1390 (2002) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 16 January 2002, a copy of the English text of which is set out in [Schedule 4C](#DLM1108982)
+
+**Resolution 2178 (2014)** means Resolution 2178 (2014) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 24 September 2014, a copy of which is set out in [Schedule 4D](#LMS565824)
+
+**service** has the meaning referred to in [section 44(5)](#DLM152784)
 
 **specified agency** means—
 
@@ -223,16 +279,22 @@ The purpose of this Act is—
 - (c) employees or officials of a State, or of any other public authority or entity:
 - (d) employees or officials of an intergovernmental organisation
 
-**suspicious property report** means a report under [section 43](#DLM152782) and that (except as provided in [section 44(2)](#DLM152784)) contains the details specified in [Schedule 5](#DLM154177)
+**suspicious activity report** has the meaning referred to in [section 44(5)](#DLM152784)
 
-**suspicious transaction report** has the meaning referred to in [section 44(5)](#DLM152784)
+**suspicious property report** means a report under [section 43](#DLM152782) and that (except as provided in [section 44(2)](#DLM152784)) contains the details specified in [Schedule 5](#DLM154177)
 
 **Taliban** means the Afghan faction known as the Taliban, which also calls itself the Islamic Emirate of Afghanistan
 
-**Taliban entity**, for a measure that is set out, or referred to, in 1 or more Al-Qaida and the Taliban Sanctions Resolutions, and that is provided for in this Act, means an entity that—
+**Taliban entity**, for a measure that is set out, or referred to, in 1 or more Taliban Sanctions Resolutions, and that is provided for in this Act, means an entity that—
 
-- (a) is not Usama bin Laden, an Al-Qaida entity, or the Taliban; but
+- (a) is not Al-Qaida, an Al-Qaida entity, or the Taliban; but
 - (b) is designated, by or under those resolutions, as an entity to which that measure is to be applied
+
+**Taliban Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, and its successor resolutions, including, without limitation,—
+
+- (a) Resolution 1333 (2000) adopted on 19 December 2000; and
+- (b) Resolution 1390 (2002) adopted on 16 January 2002; and
+- (c) Resolution 1988 (2011) adopted on 17 June 2011
 
 **terrorist act** is defined in [section 5(1)](#DLM152702)
 
@@ -249,10 +311,12 @@ The purpose of this Act is—
 
 **United Nations listed terrorist entity** means an entity that is—
 
-- (a) Usama bin Laden; or
+- (a) Al-Qaida; or
 - (b) an Al-Qaida entity; or
 - (c) the Taliban; or
-- (d) a Taliban entity
+- (d) a Taliban entity; or
+- (e) ISIL (Da’esh); or
+- (f) an ISIL (Da’esh) entity
 
 **unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in Part 2 of that annex.
 
@@ -267,15 +331,26 @@ The purpose of this Act is—
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **Al-Qaida**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) **Al-Qaida and the Taliban Sanctions Resolutions**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) **Al-Qaida entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **Al-Qaida and the Taliban Sanctions Resolutions**: repealed, on 5 October 2021, by [section 5(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **Al-Qaida entity**: replaced, on 5 October 2021, by [section 5(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **basic needs**: inserted, on 5 October 2021, by [section 5(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **carried out**: replaced, on 5 October 2021, by [section 5(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **critical infrastructure**: inserted, on 5 October 2021, by [section 5(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **deal with**: substituted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **designated terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **duly authorised military device**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **duly authorised military device**: amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 4(1) **financing of terrorism** paragraph (a): amended, on 22 June 2005, by [section 3](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358598) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 4(1) **facility**: inserted, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **facility** and **financial institution**: repealed, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **financing of, or provision of material support for, terrorism** (previously **financing of terrorism**): amended, on 5 October 2021, by [section 5(6)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **financing of, or provision of material support for, terrorism** (previously **financing of terrorism**) paragraph (a): amended, on 5 October 2021, by [section 5(7)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **intelligence and security agency** paragraph (c): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4(1) **ISIL (Da’esh)**: inserted, on 5 October 2021, by [section 5(8)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **ISIL (Da’esh) and Al-Qaida Sanctions Resolutions**: inserted, on 5 October 2021, by [section 5(8)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **ISIL (Da’esh) entity**: inserted, on 5 October 2021, by [section 5(8)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **manufacture**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **material support**: inserted, on 5 October 2021, by [section 5(9)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **New Zealand**: inserted, on 5 October 2021, by [section 5(9)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **nuclear facility**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **nuclear material**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **Nuclear Material Convention**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
@@ -287,13 +362,19 @@ The purpose of this Act is—
 - Section 4(1) **public transportation system**: amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 4(1) **radioactive device**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **radioactive material**: replaced, on 8 March 2016, by [section 98(2)](../2016/6-radiation-safety-act-2016.md#DLM6339758) of the Radiation Safety Act 2016 (2016 No 6).
+- Section 4(1) **reporting entity**: inserted, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **Resolution 1267**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1333**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1390**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **Resolution 2178 (2014)**: inserted, on 5 October 2021, by [section 5(9)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **service**: inserted, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **State or government facility**: amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 4(1) **suspicious activity report**: inserted, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **suspicious transaction report**: repealed, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **Taliban**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) **Taliban entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) **United Nations listed terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **Taliban entity**: replaced, on 5 October 2021, by [section 5(10)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **Taliban Sanctions Resolutions**: inserted, on 5 October 2021, by [section 5(10)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **United Nations listed terrorist entity**: replaced, on 5 October 2021, by [section 5(10)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **unmarked**: added, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(3): added, on 18 January 2004, by [section 4(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
@@ -309,18 +390,18 @@ The purpose of this Act is—
 - (b) the act is an act against a specified terrorism convention (as defined in [section 4(1)](#DLM152400)); or
 - (c) the act is a terrorist act in armed conflict (as defined in [section 4(1)](#DLM152400)).
 
-(2) An act falls within this subsection if it is intended to cause, in any 1 or more countries, 1 or more of the outcomes specified in subsection (3), and is carried out for the purpose of advancing an ideological, political, or religious cause, and with the following intention:
+(2) An act falls within this subsection if it is intended to cause, in any 1 or more countries, 1 or more of the outcomes specified in subsection (3), and is carried out for 1 or more purposes that are or include advancing an ideological, political, or religious cause, and with the following intention:
 
-- (a) to induce terror in a civilian population; or
-- (b) to unduly compel or to force a government or an international organisation to do or abstain from doing any act.
+- (a) to intimidate a population; or
+- (b) to coerce or to force a government or an international organisation to do or abstain from doing any act.
 
 (3) The outcomes referred to in subsection (2) are—
 
 - (a) the death of, or other serious bodily injury to, 1 or more persons (other than a person carrying out the act):
 - (b) a serious risk to the health or safety of a population:
 - (c) destruction of, or serious damage to, property of great value or importance, or major economic loss, or major environmental damage, if likely to result in 1 or more outcomes specified in paragraphs (a), (b), and (d):
-- (d) serious interference with, or serious disruption to, an infrastructure facility, if likely to endanger human life:
-- (e) introduction or release of a disease-bearing organism, if likely to devastate the national economy of a country.
+- (d) serious interference with, or serious disruption to, critical infrastructure, if likely to endanger human life:
+- (e) introduction or release of a disease-bearing organism, if likely to cause major damage to the national economy of a country.
 
 (4) However, an act does not fall within subsection (2) if it occurs in a situation of armed conflict and is, at the time and in the place that it occurs, in accordance with rules of international law applicable to the conflict.
 
@@ -330,6 +411,55 @@ The purpose of this Act is—
 - (b) intends to cause an outcome specified in subsection (3).
 
 1969 No 24 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); 1987 No 74 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); 1987 No 179 [s 2(1)](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124828); Terrorism Act 2000 s 1 (UK); Criminal Code s 83.01(1) (Canada)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 5 October 2021, by [section 6(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479349) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5(2)(a): amended, on 5 October 2021, by [section 6(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479349) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5(2)(b): amended, on 5 October 2021, by [section 6(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479349) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5(3)(d): amended, on 5 October 2021, by [section 6(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479349) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5(3)(e): amended, on 5 October 2021, by [section 6(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479349) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS564264"></a>
+
+#### 5A Carrying out and facilitating terrorist acts
+
+**Carrying out includes preparations, credible threats, and attempts**
+
+(1) For the purposes of this Act, a terrorist act is **carried out** if any 1 or more of the following occurs:
+
+- (a) planning or other preparations to carry out the act, whether it is actually carried out or not:
+- (b) a credible threat to carry out the act, whether it is actually carried out or not:
+- (c) an attempt to carry out the act:
+- (d) the carrying out of the act.
+
+**Facilitation requires some actual knowledge**
+
+(2) For the purposes of this Act, a terrorist act is **facilitated** only if the facilitator knows that a terrorist act is facilitated, but this does not require that—
+
+- (a) the facilitator knows that any specific terrorist act is facilitated:
+- (b) any specific terrorist act was foreseen or planned at the time it was facilitated:
+- (c) any terrorist act was actually carried out.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 5 October 2021, by [section 7](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479354) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS564265"></a>
+
+#### 5B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS565720) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 5 October 2021, by [section 7](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479354) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM152704"></a>
 
@@ -351,16 +481,72 @@ This Act binds the Crown.
 
 <a id="DLM1106564"></a>
 
-#### 6A Terrorist act
+#### 6A Terrorist act: credible threat, attempt, and carrying out
 
-(1) A person commits an offence who engages in a terrorist act.
+**Offence**
 
-(2) A person who commits a terrorist act is liable on conviction to imprisonment for life or a lesser term.
+(1) A person commits an offence if the person carries out a terrorist act.
+
+**Meaning, in subsection (1), of carried out**
+
+(2) In subsection (1), **carried out**, in relation to a terrorist act, has, despite [section 5A(1)](#LMS564264), only the meaning given in section 5A(1)(b), (c), and (d).
+
+**Effect of subsection (1) applying to attempt**
+
+(3) However, subsection (1) applying to an attempt to carry out the act (within the meaning of [section 5A(1)(c)](#LMS564264)) means only that the person may under [section 72](../1961/43-crimes-act-1961.md#DLM328517) of the Crimes Act 1961 be guilty of an attempt to commit the offence in that subsection as it applies to the carrying out of the act (within the meaning of section 5A(1)(d)).
+
+**Penalty**
+
+(4) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for life or a lesser term.
+
+(5) A person who attempts to commit the offence in subsection (1) as it applies to the carrying out of the act (within the meaning of [section 5A(1)(d)](#LMS564264)) is under [section 311(1)](../1961/43-crimes-act-1961.md#DLM330795) of the Crimes Act 1961 liable to imprisonment for a term not exceeding 10 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 20 November 2007, by [section 6](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034431) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 6A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6A heading: replaced, on 5 October 2021, by [section 8(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(1) heading: inserted, on 5 October 2021, by [section 8(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(1): amended, on 5 October 2021, by [section 8(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(2) heading: inserted, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(2): replaced, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(3) heading: inserted, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(3): inserted, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(4) heading: inserted, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(4): inserted, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6A(5): inserted, on 5 October 2021, by [section 8(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479357) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS564489"></a>
+
+#### 6B Terrorist act: planning or other preparations to carry out
+
+**Offence**
+
+(1) A person commits an offence if the person carries out a terrorist act (within the meaning of [section 5A(1)(a)](#LMS564264)) by planning or other preparations to carry out the act, whether it is actually carried out or not.
+
+(2) Subsection (1) applies only to planning done that is, or to other preparations made that are,—
+
+- (a) not carrying out a terrorist act within the meaning given in [section 5A(1)(b), (c), and (d)](#LMS564264); and
+- (b) for the purposes of [section 72(2)](../1961/43-crimes-act-1961.md#DLM328517) of the Crimes Act 1961, too remote to constitute an attempt to commit an offence against [section 6A(1)](#DLM1106564).
+
+(3) In a prosecution for an offence against subsection (1), the prosecutor—
+
+- (a) must prove that the planning done is, or the other preparations made are, for an act that is, or if it were actually carried out would be, a terrorist act as defined in [section 5(1)(a), (b), or (c)](#DLM152702); and
+- (b) in particular, if that act falls within [section 5(2)](#DLM152702) (in a case to which section 5(1)(a) applies), must prove the intention and purpose elements in section 5(2) and (3); but
+- (c) in a case to which [section 5(1)(a), (b), or (c)](#DLM152702) applies, need not prove a specific target, location, date, or time for that act.
+
+**Penalty**
+
+(4) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
+
+**Conspiring to commit offence, and attempt to commit or procure commission**
+
+(5) [Sections 72](../1961/43-crimes-act-1961.md#DLM328517), [310](../1961/43-crimes-act-1961.md#DLM330794), and [311](../1961/43-crimes-act-1961.md#DLM330795) of the Crimes Act 1961 do not apply to an offence against subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 6B: inserted, on 5 October 2021, by [section 9](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479359) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -396,23 +582,82 @@ This Act binds the Crown.
 
 <a id="DLM152710"></a>
 
-#### 8 Financing of terrorism
+#### 8 Financing of, or provision of material support for, terrorism
 
-(1) A person commits an offence who, directly or indirectly, wilfully and without lawful justification or reasonable excuse, provides or collects funds intending that they be used, or knowing that they are to be used, in full or in part, in order to carry out 1 or more acts of a kind that, if they were carried out, would be 1 or more terrorist acts.
+**Wilful provision or collection of funds for use to carry out terrorist acts**
+
+(1) A person commits an offence if the person provides or collects funds—
+
+- (a) directly or indirectly; and
+- (b) wilfully; and
+- (c) without lawful justification or reasonable excuse; and
+- (d) intending that the funds be used, or knowing that, or being reckless about whether, they will be used, in full or in part, in order to carry out 1 or more acts of a kind that, if they were carried out, would be 1 or more terrorist acts.
+
+**Wilful provision of material support for use to carry out terrorist acts**
+
+(1A) A person commits an offence if the person provides material support—
+
+- (a) directly or indirectly; and
+- (b) wilfully; and
+- (c) without lawful justification or reasonable excuse; and
+- (d) intending that the support be used, or knowing that, or being reckless about whether, it is to be used, in full or in part, in order to carry out 1 or more acts of a kind that, if they were carried out, would be 1 or more terrorist acts.
 
 (2) *\[Repealed\]*
 
-(2A) A person commits an offence who, directly or indirectly, wilfully and without lawful justification or reasonable excuse, provides or collects funds intending that they benefit, or knowing that they will benefit, an entity that the person knows is an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
+**Wilful provision or collection of funds for use by entity known to carry out or participate in carrying out of terrorist acts**
 
-(3) In a prosecution for financing of terrorism, it is not necessary for the prosecutor to prove that the funds collected or provided were actually used, in full or in part, to carry out a terrorist act.
+(2A) A person commits an offence if the person provides or collects funds—
 
-(4) A person who commits financing of terrorism is liable on conviction to imprisonment for a term not exceeding 14 years.
+- (a) directly or indirectly; and
+- (b) wilfully; and
+- (c) without lawful justification or reasonable excuse; and
+- (d) intending that the funds be used, or knowing that, or being reckless about whether, they will be used, by an entity that the person knows is an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
+
+**Wilful provision of material support for use by entity known to carry out or participate in carrying out of terrorist acts**
+
+(2B) A person commits an offence if the person provides material support—
+
+- (a) directly or indirectly; and
+- (b) wilfully; and
+- (c) without lawful justification or reasonable excuse; and
+- (d) intending that the material support be used, or knowing that, or being reckless about whether, it will be used, by an entity that the person knows is an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
+
+**Funds or material support need not be used to carry out terrorist act**
+
+(3) In a prosecution for financing of, or provision of material support for, terrorism, it is not necessary for the prosecutor to prove that the funds or material support collected or provided were or was actually used, in full or in part, to carry out a terrorist act.
+
+**Penalty**
+
+(4) A person who commits financing of, or provision of material support for, terrorism is liable on conviction to imprisonment for a term not exceeding—
+
+- (a) 14 years, if the mental element under subsection (1)(d), (1A)(d), (2A)(d), or (2B)(d) is intention:
+- (b) 10 years, if the mental element under subsection (1)(d), (1A)(d), (2A)(d), or (2B)(d) is knowledge or recklessness.
+
+**Material support excludes humanitarian support to satisfy basic needs**
+
+(5) For the purposes of this section and of any other legislation that mentions this section, **material support** excludes, despite paragraphs (a) and (b) of the definition of that term in [section 4(1)](#DLM152400), support that does, or may do, no more than provide support necessary to satisfy basic needs of those to whom, or for whose benefit, it is provided—
+
+- (a) in good faith for genuine humanitarian reasons; and
+- (b) impartially or neutrally as between people who have those needs.
 
 <details><summary>Amendment history</summary>
 
+- Section 8 heading: amended, on 5 October 2021, by [section 10(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(1) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(1): replaced, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(1A) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(1A): inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 8(2): repealed, on 20 November 2007, by [section 7](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034434) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 8(2A): inserted, on 22 June 2005, by [section 4](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358599) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
-- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(2A) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(2A): replaced, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(2B) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(2B): inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(3) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(3): replaced, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(4) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(4): replaced, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(5) heading: inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8(5): inserted, on 5 October 2021, by [section 10(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479361) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -427,10 +672,10 @@ This Act binds the Crown.
 - (a) property owned or controlled, directly or indirectly, by a designated terrorist entity; or
 - (b) property derived or generated from any property of the kind specified in paragraph (a).
 
-(2) For the purposes of subsection (1), examples of a reasonable excuse for dealing with property referred to in those provisions are—
+(2) For the purposes of subsection (1), examples of a reasonable excuse for dealing with property referred to in subsection (1) are—
 
-- (a) where the dealing with the property comprises an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act:
-- (b) where a financial institution acts to freeze assets of a designated terrorist entity.
+- (a) where the dealing with the property comprises an act that does no more than satisfy basic needs of (or of a dependant of) an individual designated under this Act:
+- (b) where a reporting entity acts to freeze assets of a designated terrorist entity.
 
 (3) Subsection (1) does not apply—
 
@@ -450,6 +695,9 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Section 9 heading: amended, on 20 November 2007, by [section 8(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(1)(a): amended, on 20 November 2007, by [section 8(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(2): substituted, on 20 November 2007, by [section 8(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(2): amended, on 5 October 2021, by [section 11(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479363) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 9(2)(a): amended, on 5 October 2021, by [section 11(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479363) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 9(2)(b): amended, on 5 October 2021, by [section 11(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479363) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 9(3)(b): amended, on 1 December 2009, by [section 219](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451477) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 9(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(5): repealed, on 20 November 2007, by [section 8(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -457,23 +705,33 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 </details>
 
-### Making property, or financial or related services, available
+### Making property, or material support, available
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 5 October 2021, by [section 12](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479365) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM152716"></a>
 
-#### 10 Prohibition on making property, or financial or related services, available to designated terrorist entity
+#### 10 Prohibition on making property, or material support, available to designated terrorist entity
 
-(1) A person commits an offence who makes available, or causes to be made available, directly or indirectly, without lawful justification or reasonable excuse, any property, or any financial or related services, either to, or for the benefit of, an entity, knowing that the entity is a designated terrorist entity.
+(1) A person commits an offence if the person makes available, or causes to be made available, to, or for the benefit of, a designated terrorist entity, any property, or any material support,—
+
+- (a) directly or indirectly; and
+- (b) without lawful justification or reasonable excuse; and
+- (c) knowing that, or being reckless about whether, the entity is a designated terrorist entity.
 
 (2) *\[Repealed\]*
 
-(3) An example of making property available with a reasonable excuse, for the purposes of subsection (1), is where the property (for example, items of food, clothing, or medicine) is made available in an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act.
+(3) An example of making property available with a reasonable excuse, for the purposes of subsection (1), is where the property (for example, items of food, clothing, or medicine) is made available in an act that does no more than satisfy basic needs of (or of a dependant of) an individual designated under this Act.
 
-(4) Subsection (1) does not apply if the Prime Minister has, under [section 11](#DLM152719), authorised the making available of the property or services.
+(4) Subsection (1) does not apply if the Prime Minister has, under [section 11](#DLM152719), authorised the making available of the property or support.
 
-(5) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
+(5) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years.
 
-(6) In this section, **make available**, in relation to any property or services, means to make the property or services available in any way and by any means (for example, to send, transfer, deliver, or provide the property or services).
+(6) In this section, **make available**, in relation to any property or support, means to make the property or support available in any way and by any means (for example, to send, transfer, deliver, or provide the property or support).
 
 (7) A reference in subsection (6) to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
 
@@ -481,14 +739,25 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <details><summary>Amendment history</summary>
 
+- Section 10 heading: amended, on 5 October 2021, by [section 13(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479366) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 10 heading: amended, on 20 November 2007, by [section 9(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034436) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 10(1): amended, on 20 November 2007, by [section 9(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034436) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10(1): replaced, on 5 October 2021, by [section 13(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479366) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 10(2): repealed, on 20 November 2007, by [section 9(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034436) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10(3): amended, on 5 October 2021, by [section 13(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479366) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 10(4): amended, on 5 October 2021, by [section 13(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479366) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 10(5): amended, on 5 October 2021, by [section 13(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479366) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 10(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(6): amended, on 5 October 2021, by [section 13(6)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479366) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
-### Authorisations to deal with property, or to make property, or financial or related services, available
+### Authorisations to deal with property, or to make property, or material support, available
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 5 October 2021, by [section 14](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479367) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM152719"></a>
 
@@ -550,6 +819,39 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - Section 13(1): amended, on 20 November 2007, by [section 11(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034438) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(1)(a): substituted, on 20 November 2007, by [section 11(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034438) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Weapons training or combat training for terrorist purposes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 October 2021, by [section 15](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479371) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS565148"></a>
+
+#### 13AA Providing or receiving weapons training or combat training for terrorist purposes
+
+**Offence**
+
+(1) A person commits an offence if the person—
+
+- (a) provides or receives weapons training or combat training; and
+- (b) knows that the training is provided or received for purposes that are or include 1 or both of the following purposes:
+  - (i) to carry out 1 or more terrorist acts (whether any or all of them are actually carried out or not):
+  - (ii) to enhance the ability of any entity to carry out, or to participate in the carrying out of, 1 or more terrorist acts (whether any or all of them are actually carried out or not).
+
+(2) In a prosecution for an offence against subsection (1), the prosecutor need not prove a specific target, location, date, or time for the 1 or more terrorist acts referred to in subsection (1)(b)(i) or (ii).
+
+**Penalty**
+
+(3) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 13AA: inserted, on 5 October 2021, by [section 15](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479371) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -710,15 +1012,98 @@ A person commits an offence and is liable on conviction to a term of imprisonmen
 
 </details>
 
+### Travelling intending to commit specified offence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 October 2021, by [section 16](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479376) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS565156"></a>
+
+#### 13F Travelling intending to commit specified offence
+
+**Offence**
+
+(1) A person commits an offence if the person—
+
+- (a) travels (by any means) to, from, or via New Zealand; and
+- (b) does so intending to do anything that, if done wholly in New Zealand, would be a specified offence.
+
+**Travel to, from, or via New Zealand**
+
+(2) A person is taken to have travelled to New Zealand, for the purposes of subsection (1), if the person, for the purpose of arriving in New Zealand,—
+
+- (a) disembarks from a craft through a Customs place; or
+- (b) disembarks from a craft and reports to a Customs officer, to a Police station, or to any other place as directed by a Customs officer.
+
+(3) A person is taken to have travelled from New Zealand, for the purposes of subsection (1) (*see also* subsection (8)(a)), if the person, for the purpose of departing from New Zealand,—
+
+- (a) goes towards a craft through a Customs place; or
+- (b) goes towards a craft as otherwise authorised by the chief executive of the New Zealand Customs Service, a Customs officer, the Customs and Excise Act 2018, or regulations made under that Act.
+
+(4) A person is taken to have travelled via New Zealand, for the purposes of subsection (1) (*see also* subsection (8)(a)), if the person, for the purpose of travelling via New Zealand,—
+
+- (a) disembarks from a craft through a Customs place; or
+- (b) disembarks from a craft and reports to a Customs officer, to a Police station, or to any other place as directed by a Customs officer.
+
+(5) Subsections (2) to (4) do not affect or limit—
+
+- (a) the generality of subsection (1) or (8)(a); or
+- (b) a prosecutor proving, without relying on subsection (2), (3), or (4), that a person has travelled to, from, or via New Zealand.
+
+(6) In subsections (2) to (4), **Customs officer** and **Customs place** have the meanings given to them in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
+
+**Specified offence**
+
+(7) In this section, **specified offence** means an offence against all or any of the following:
+
+- (a) [section 6A](#DLM1106564) (terrorist act: credible threat and carrying out (but excluding an attempt)):
+- (b) [section 6B](#LMS564489) (terrorist act: planning or other preparations to carry out):
+- (c) [section 7](#DLM152707) (terrorist bombing):
+- (d) [section 8](#DLM152710) (financing of, or provision of material support for, terrorism):
+- (e) [section 9](#DLM152713) (prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity):
+- (f) [section 10](#DLM152716) (prohibition on making property, or material support, available to designated terrorist entity):
+- (g) [section 12](#DLM152721) (recruiting members of terrorist groups):
+- (h) [section 13](#DLM152723) (participating in terrorist groups):
+- (i) [section 13AA](#LMS565148) (providing or receiving weapons training or combat training for terrorist purposes):
+- (j) [section 13A](#DLM152726) (harbouring or concealing terrorists):
+- (k) [section 13B](#DLM152730) (offences involving use and movement of unmarked plastic explosives):
+- (l) [section 13C](#DLM152732) (offences involving physical protection of nuclear material):
+- (m) [section 13D](#DLM152736) (importation, acquisition, etc, of radioactive material):
+- (n) [section 13E](#DLM1108405) (offences involving radioactive material and radioactive devices).
+
+**Application of offence**
+
+(8) Subsection (1) applies regardless of whether—
+
+- (a) the person, if travelling from, or via, New Zealand, departs from their original location, or reaches their intended ultimate destination:
+- (b) the person has the intention mentioned in subsection (1)(b) at any time or times, or at all times, during the travel concerned:
+- (c) the person intends to do wholly or in part in New Zealand, or wholly outside New Zealand, the thing that, if done in New Zealand, would be a specified offence:
+- (d) the person does the thing that, if done wholly in New Zealand, would be a specified offence.
+
+**Penalty**
+
+(9) A person who commits an offence against subsection (1) is liable on conviction to the highest of the applicable maximum penalties specified in [Schedule 4E](#LMS565836).
+
+1961 No 43 [s 311(1)](../1961/43-crimes-act-1961.md#DLM330795); Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Aust) s 57(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 13F: inserted, on 5 October 2021, by [section 16](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479376) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
 ### Extraterritorial jurisdiction
 
 <a id="DLM152739"></a>
 
 #### 14 Offences also apply in certain cases outside New Zealand
 
-(1) Each of [sections 7 to 13](#DLM152707) and [13B to 13E](#DLM152730) applies in respect of acts that occurred wholly outside New Zealand, as provided in [sections 15 to 18](#DLM152741).
+(1) Each of [sections 6A to 13F](#DLM1106564) applies in respect of acts that occurred wholly outside New Zealand, as provided in [sections 15 to 18](#DLM152741).
 
-(2) Subsection (1) does not affect the application of [sections 7 to 13](#DLM152707) in respect of—
+(2) Subsection (1) does not affect the application of [sections 6A to 13F](#DLM1106564) in respect of—
 
 - (a) acts that occurred wholly within New Zealand; or
 - (b) an offence that, under [section 7](../1961/43-crimes-act-1961.md#DLM328024) of the Crimes Act 1961, is deemed to be committed in New Zealand; or
@@ -726,7 +1111,8 @@ A person commits an offence and is liable on conviction to a term of imprisonmen
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): amended, on 20 November 2007, by [section 14](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034443) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 14(1): amended, on 5 October 2021, by [section 17(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479378) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 14(2): amended, on 5 October 2021, by [section 17(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479378) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -743,12 +1129,13 @@ Proceedings may be brought in a New Zealand court for any offence against this A
   - (ii) for the time being used as an aircraft of the New Zealand Defence Force:
 - (d) by any other person on board any ship—
   - (i) registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
-  - (ii) not registered under that Act but required to be registered under that Act; or
+  - (ii) not registered under that Act but required or entitled to be registered under that Act; or
   - (iii) for the time being used as a ship of the New Zealand Defence Force.
 
 <details><summary>Amendment history</summary>
 
 - Section 15: amended, on 12 December 2003, by [section 9(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 15(d)(ii): amended, on 5 October 2021, by [section 18](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479379) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -764,25 +1151,41 @@ Proceedings may also be brought in a New Zealand court for terrorist bombing if 
 
 <a id="DLM152744"></a>
 
-#### 17 Further acts outside New Zealand to which financing of terrorism applies
+#### 17 Further acts outside New Zealand to which financing of, or provision of material support for, terrorism applies
 
-Proceedings may also be brought in a New Zealand court for financing of terrorism if the acts alleged to constitute the offence occurred wholly outside New Zealand, but were directed towards, or resulted in, 1 or more terrorist acts being done—
+Proceedings may also be brought in a New Zealand court for financing of, or provision of material support for, terrorism if the acts alleged to constitute the offence occurred wholly outside New Zealand, but were directed towards, or resulted in, 1 or more terrorist acts being carried out (as defined in [sections 4(1)](#DLM152400) and [5A(1)](#LMS564264))—
 
 - (a) within New Zealand; or
 - (b) against a New Zealand citizen; or
 - (c) against a State or government facility of New Zealand abroad (for example, New Zealand diplomatic or consular premises); or
 - (d) in an attempt to compel the Government of New Zealand to do or abstain from doing any act.
 
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 5 October 2021, by [section 19(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479380) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 17: amended, on 5 October 2021, by [section 19(2)(a)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479380) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 17: amended, on 5 October 2021, by [section 19(2)(b)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479380) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
 <a id="DLM152745"></a>
 
 #### 18 Offences also apply to acts outside New Zealand if alleged offender is in New Zealand and is not extradited
 
-Even if the acts alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for terrorist bombing, financing of terrorism, a nuclear terrorism offence, or a nuclear material offence if the person to be charged has been found in New Zealand and has not been extradited.
+(1) Even if the acts alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for a specified offence if the person to be charged has been found in New Zealand and has not been extradited.
+
+(2) In this section, a **specified offence** means an offence that is—
+
+- (a) terrorist bombing; or
+- (b) financing of, or provision of material support for, terrorism; or
+- (c) a nuclear terrorism offence; or
+- (d) a nuclear material offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 18 January 2004, by [section 7](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219468) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 18: amended, on 20 November 2007, by [section 15](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034444) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 18(1): amended, on 5 October 2021, by [section 20(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479382) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 18(2): inserted, on 5 October 2021, by [section 20(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479382) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -917,18 +1320,13 @@ An entity may be designated under [section 20](#DLM152750) or [section 22](#DLM1
 
 #### 25 Carrying out and facilitating terrorist acts
 
-(1) For the purposes of this Act, a terrorist act is **carried out** if any 1 or more of the following occurs:
+<details><summary>Amendment history</summary>
 
-- (a) planning or other preparations to carry out the act, whether it is actually carried out or not:
-- (b) a credible threat to carry out the act, whether it is actually carried out or not:
-- (c) an attempt to carry out the act:
-- (d) the carrying out of the act.
+- Section 25: repealed, on 5 October 2021, by [section 21](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479384) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
-(2) For the purposes of this Act, a terrorist act is facilitated only if the facilitator knows that a terrorist act is facilitated, but this does not require that—
+</details>
 
-- (a) the facilitator knows that any specific terrorist act is facilitated:
-- (b) any specific terrorist act was foreseen or planned at the time it was facilitated:
-- (c) any terrorist act was actually carried out.
+*\[Repealed\]*
 
 <a id="DLM152758"></a>
 
@@ -984,7 +1382,13 @@ A notice under [section 21(d)(i)](#DLM152751) or [section 23(f)(i)](#DLM152754) 
 (2) The Prime Minister may, for the purposes of [section 21(d)(ii)](#DLM152751) or [section 23(f)(ii)](#DLM152754), direct that notice of the making of a designation under [section 20](#DLM152750) or [section 22](#DLM152753) be given (either in the prescribed manner or in any other manner that the Prime Minister thinks fit) to any persons or bodies that the Prime Minister thinks fit (for example, to any registered banks or other persons—
 
 - (a) who may possess property which may be property to which [section 9(1)](#DLM152713) relates; or
-- (b) who may make available property or services to which [section 10(1)](#DLM152716) may relate).
+- (b) who may make available property or support to which [section 10(1)](#DLM152716) may relate).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2)(b): amended, on 5 October 2021, by [section 22](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479385) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM152761"></a>
 
@@ -1089,7 +1493,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 (2) Without limiting subsection (1)(b), a party may have an interest in a designation apart from any interest in common with the public through—
 
 - (a) possessing or controlling, or having an interest in, property to which [section 9](#DLM152713) applies as a result of the designation; or
-- (b) making available property or services to which [section 10](#DLM152716) applies as a result of the designation; or
+- (b) making available property or support to which [section 10](#DLM152716) applies as a result of the designation; or
 - (c) having an especially close association with the designated entity or its interests or objectives.
 
 (3) An application under subsection (1) for revocation of a designation must be based on the grounds—
@@ -1102,6 +1506,12 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 (5) Except as provided in subsection (4), subsection (1) overrides every other provision of this Act.
 
 1987 No 74 [s 114N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(b): amended, on 5 October 2021, by [section 23](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479387) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM152772"></a>
 
@@ -1253,13 +1663,13 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 - (a) property owned or controlled, directly or indirectly, by a designated terrorist entity; and
 - (b) property derived or generated from any property of the kind specified in paragraph (a).
 
-(2) A financial institution or other person in possession or immediate control of property that the financial institution or other person suspects on reasonable grounds is or may be property to which this section applies must, as soon as practicable after forming that suspicion, report it to the Commissioner of Police, in accordance with [section 44](#DLM152784).
+(2) A reporting entity or other person in possession or immediate control of property that the reporting entity or other person suspects on reasonable grounds is or may be property to which this section applies must, as soon as practicable after forming that suspicion, report it to the Commissioner of Police, in accordance with [section 44](#DLM152784).
 
 (3) Nothing in subsection (2) requires any lawyer to disclose any privileged communication (as defined in [section 45](#DLM152785)).
 
 (4) Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year.
 
-(5) In this section, **financial institution** has the meaning referred to in [section 44(5)](#DLM152784).
+(5) In this section, **reporting entity** has the meaning referred to in [section 44(5)](#DLM152784).
 
 1996 No 9 [s 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
@@ -1267,7 +1677,9 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - Section 43 heading: amended, on 20 November 2007, by [section 24(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034455) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 43(1)(a): amended, on 20 November 2007, by [section 24(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034455) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43(2): amended, on 5 October 2021, by [section 24(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479391) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 43(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(5): amended, on 5 October 2021, by [section 24(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479391) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -1278,38 +1690,42 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 (1) Except as provided in subsection (2), every report under [section 43](#DLM152782) must—
 
 - (a) contain the details specified in [Schedule 5](#DLM154177); and
-- (b) if made by a financial institution or by a reporting entity, be signed by someone authorised to sign reports under [section 43](#DLM152782) on behalf of the financial institution or the reporting entity (unless the report is forwarded by email or another similar means of communication); and
+- (b) if made by a reporting entity, be signed by someone authorised to sign reports under [section 43](#DLM152782) on behalf of the reporting entity (unless the report is forwarded by email or another similar means of communication); and
 - (c) if made by any other person, be signed by the person or by someone authorised to sign reports under [section 43](#DLM152782) on behalf of the person (unless the report is forwarded by email or another similar means of communication); and
 - (d) be forwarded, in writing, to the Commissioner of Police at Police National Headquarters at Wellington—
   - (i) by way of transmission by fax; or
-  - (ii) by another means (including, without limitation, by email or another similar means of communication) that may be agreed from time to time between that Commissioner and the financial institution or reporting entity, as the case may be, or person concerned.
+  - (ii) by another means (including, without limitation, by email or another similar means of communication) that may be agreed from time to time between that Commissioner and the reporting entity or person concerned.
 
-(2) However, if the urgency of the situation requires, a report under [section 43](#DLM152782) may be made orally to any constable authorised for the purpose by the Commissioner of Police, but in any case of that kind the financial institution or the reporting entity or other person must, as soon as practicable, forward to that Commissioner a report that complies with the requirements of subsection (1).
+(2) However, if the urgency of the situation requires, a report under [section 43](#DLM152782) may be made orally to any constable authorised for the purpose by the Commissioner of Police, but in any case of that kind the reporting entity or other person must, as soon as practicable, forward to that Commissioner a report that complies with the requirements of subsection (1).
 
 (3) The Commissioner of Police may confer the authority to receive a report under subsection (2) on any specified constable or on constables of any specified level of position or class, or on any constable or constables for the time being holding any specified office or specified class of offices.
 
-(4) If a report under [section 43](#DLM152782) is made by or on behalf of a financial institution or reporting entity in respect of property that came into the possession or immediate control of the financial institution or reporting entity through a transaction conducted or proposed to be conducted through the financial institution or reporting entity, the financial institution or reporting entity need not make a suspicious activity report in respect of the transaction or proposed transaction unless asked to do so by or on behalf of the Commissioner of Police.
+(4) If a report under [section 43](#DLM152782) is made by or on behalf of a reporting entity in respect of property that came into the possession or immediate control of the reporting entity through a transaction or a service conducted or proposed to be conducted through the reporting entity, the reporting entity need not make a suspicious activity report in respect of the transaction or proposed transaction or service or proposed service unless asked to do so by or on behalf of the Commissioner of Police.
 
 (5) In this section, [section 47](#DLM152787), and [Schedule 5](#DLM154177),—
 
-- (a) in the case of a financial institution to which the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) applies, **facility**, **financial institution**, **suspicious activity report**, and **transaction** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act; and
-- (b) in the case of a reporting entity to which the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) applies, **facility**, **reporting entity**, **suspicious activity report**, and **transaction** have the meanings given to them in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act.
+- (a) **facility**, **reporting entity**, **suspicious activity report**, and **transaction** have the meanings given to them in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
+- (b) **service** has the meaning given to it in [section 39A](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407616) of that Act.
 
 1996 No 9 [s 15(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1)(b): amended, on 5 October 2021, by [section 25(1)(a)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 44(1)(b): amended, on 5 October 2021, by [section 25(1)(b)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 44(1)(b): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 44(1)(d)(ii): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 44(1)(d)(ii): amended, on 5 October 2021, by [section 25(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 44(2): amended, on 5 October 2021, by [section 25(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 44(2): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 44(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 44(4): amended, on 5 October 2021, by [section 25(4)(a)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 44(4): amended, on 5 October 2021, by [section 25(4)(b)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 44(4): amended, on 5 October 2021, by [section 25(4)(c)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 44(4): amended, on 24 October 2019, by [section 171(1)](../2019/56-statutes-amendment-act-2019.md#LMS59146) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 44(4): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 44(5): substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 44(5)(a): amended, on 24 October 2019, by [section 171(2)](../2019/56-statutes-amendment-act-2019.md#LMS59146) of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 44(5)(b): amended, on 24 October 2019, by [section 171(2)](../2019/56-statutes-amendment-act-2019.md#LMS59146) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 44(5): replaced, on 5 October 2021, by [section 25(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479397) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -1369,7 +1785,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - (a) any report under [section 43](#DLM152782):
 - (b) any information the disclosure of which will identify, or is reasonably likely to identify, any person—
-  - (i) as a person who, in his or her capacity as an officer, employee, or agent of a financial institution or reporting entity, has handled or identified property that was the subject of a report under [section 43](#DLM152782); or
+  - (i) as a person who, in his or her capacity as an officer, employee, or agent of a reporting entity, has handled or identified property that was the subject of a report under [section 43](#DLM152782); or
   - (ii) as a person who has prepared a report under [section 43](#DLM152782); or
   - (iii) as a person who has made a report under [section 43](#DLM152782):
 - (c) any information that discloses or is reasonably likely to disclose the existence of a report under [section 43](#DLM152782).
@@ -1386,6 +1802,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
+- Section 47(1)(b)(i): amended, on 5 October 2021, by [section 26](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479398) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 47(1)(b)(i): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 47(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1408,8 +1825,8 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - (a) the goods came to his or her attention, or into his or her possession, during a search, inspection, audit, or examination under—
   - (i) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
-  - (ia) [subpart 6](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 and [sections 114](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140998) and [115](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353130) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
-  - (ii) [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 (which relates to reporting of imports and exports of cash); and
+  - (ia) [subpart 6](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 and [sections 114](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140998) and [115](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353130) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
+  - (ii) *\[Repealed\]*
 - (b) the goods are in New Zealand and he or she is satisfied that they either—
   - (i) are being, or are intended to be, exported from New Zealand; or
   - (ii) are being, or have been, imported into New Zealand; and
@@ -1431,6 +1848,8 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 - Section 47A: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47A(1)(a)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47A(1)(a)(ia): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47(1)(a)(ia): amended, on 5 October 2021, by [section 27(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479400) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 47A(1)(a)(ii): repealed, on 5 October 2021, by [section 27(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479400) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 47A(1)(c)(ii): amended, on 20 November 2007, by [section 25(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(1)(d)(ii): substituted, on 20 November 2007, by [section 25(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -1439,9 +1858,9 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <a id="DLM153303"></a>
 
-#### 47B Return of cash necessary to satisfy essential human needs
+#### 47B Return of cash necessary to satisfy basic needs
 
-(1) The power to detain goods under [section 47A](#DLM152790) does not extend to, and the Customs must if practicable return immediately, cash seized under section 47A if the Customs is satisfied that the cash is (or that things for which it might be exchanged are) necessary to satisfy the essential human needs—
+(1) The power to detain goods under [section 47A](#DLM152790) does not extend to, and the Customs must if practicable return immediately, cash seized under section 47A if the Customs is satisfied that the cash is (or that things for which it might be exchanged are) necessary to satisfy the basic needs—
 
 - (a) of (or of a dependant of) an individual from whom the cash has been seized; and
 - (b) arising on, or within 7 days after, the date on which the detention would otherwise be effected.
@@ -1453,6 +1872,8 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 <details><summary>Amendment history</summary>
 
 - Section 47B: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47B heading: amended, on 5 October 2021, by [section 28(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS542500) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 47B(1): amended, on 5 October 2021, by [section 28(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS542500) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -1475,7 +1896,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - (a) [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (ab) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
-- (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
+- (b) *\[Repealed\]*
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
 - (d) [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
 
@@ -1485,6 +1906,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 - Section 47C(4): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47C(5)(a): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47C(5)(ab): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47C(5)(b): repealed, on 5 October 2021, by [section 29](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479401) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 47C(5)(d): substituted, on 1 December 2009, by [section 220](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451478) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
@@ -1796,8 +2218,8 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 - (a) [sections 70](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451210), [72](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451212), and [73](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451214) of the Criminal Proceeds (Recovery) Act 2009 (which relate to the effect of the order) except that—
   - (i) the reference in section 73(2) to the Official Assignee must be read as a reference to the Attorney-General, and the property may be disposed of or otherwise dealt with in accordance with any direction of the Attorney-General; and
-  - (ii) references in section 73 to an instrument forfeiture order must be read as reference to an order under [section 35(2)](#DLM152772) or [section 55](#DLM153324) of this Act:
-- (b) [section 85](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451234) of the Criminal Proceeds (Recovery) Act 2009 (which relates to the Official Assignee discharging the order), except that the relevant appeal period in relation to the making of an order under [section 35(2)](#DLM152772) or [section 55](#DLM153324) of this Act means the period ending—
+  - (ii) references in section 73 to an instrument forfeiture order must be read as reference to an order under [section 55](#DLM153324) of this Act:
+- (b) [section 85](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451234) of the Criminal Proceeds (Recovery) Act 2009 (which relates to the Official Assignee discharging the order), except that the relevant appeal period in relation to the making of an order under [section 55](#DLM153324) of this Act means the period ending—
   - (i) when the time for bringing an appeal against the decision of the court expires, if no such appeal has been brought; or
   - (ii) if an appeal against the decision of the court has been brought, when the appeal is finally determined or withdrawn, whichever occurs first:
 - (c) [section 142N(3)(a), (4), and (5)](9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002 (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it).
@@ -1805,6 +2227,8 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 <details><summary>Amendment history</summary>
 
 - Section 57: substituted, on 1 December 2009, by [section 223](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451482) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 57(a)(ii): amended, on 5 October 2021, by [section 30](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479403) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 57(b): amended, on 5 October 2021, by [section 30](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479403) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
@@ -1896,8 +2320,6 @@ If, on an application made under [section 52(3)](#DLM153320) in respect of any i
 #### 62 Certificates as to States Parties under Conventions
 
 A certificate that appears to be signed by, or on behalf of, the Secretary of Foreign Affairs and Trade, and that states that a State is, or is not, a State Party under the Bombings Convention, the Financing Convention, the Nuclear Material Convention, the Nuclear Terrorism Convention, or the Plastic Explosives Convention, is sufficient evidence of that matter unless the contrary is proved (for example, by the production of another certificate issued after the first certificate).
-
-amendment by s 33 (2007 No 102): 'the Nuclear Terrorism Convention,' inserted after the comma following 'the Nuclear Material Convention' rather than before it as drafted
 
 <details><summary>Amendment history</summary>
 
@@ -1997,7 +2419,13 @@ If the measures taken under New Zealand law to ensure the person's presence for 
 
 #### 68 Attorney-General to communicate outcome of prosecution
 
-If a person is prosecuted for terrorist bombing or financing of terrorism, the Attorney-General must communicate the final outcome of the proceedings promptly to the Secretary-General of the United Nations, so that he or she may transmit the information to other States Parties to the Bombings Convention or, as the case requires, the Financing Convention.
+If a person is prosecuted for terrorist bombing or financing of, or provision of material support for, terrorism, the Attorney-General must communicate the final outcome of the proceedings promptly to the Secretary-General of the United Nations, so that he or she may transmit the information to other States Parties to the Bombings Convention or, as the case requires, the Financing Convention.
+
+<details><summary>Amendment history</summary>
+
+- Section 68: amended, on 5 October 2021, by [section 31](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479405) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 ### Extradition
 
@@ -2005,7 +2433,7 @@ If a person is prosecuted for terrorist bombing or financing of terrorism, the A
 
 #### 69 Offences deemed to be included in extradition treaties
 
-(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, terrorist bombing, financing of terrorism, and any nuclear material offence or nuclear terrorism offence are each, if not already described in the treaty, deemed to be an offence described in any extradition treaty concluded before the relevant date and for the time being in force between New Zealand and any country that is a party to any of the following conventions, or to which any of the following conventions extends:
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, terrorist bombing, financing of, or provision of material support for, terrorism, and any nuclear material offence or nuclear terrorism offence are each, if not already described in the treaty, deemed to be an offence described in any extradition treaty concluded before the relevant date and for the time being in force between New Zealand and any country that is a party to any of the following conventions, or to which any of the following conventions extends:
 
 - (a) the [Bombings Convention](#DLM153382); or
 - (b) the [Financing Convention](#DLM153723); or
@@ -2014,23 +2442,31 @@ If a person is prosecuted for terrorist bombing or financing of terrorism, the A
 
 (2) If under subsection (1) an offence is deemed to be an offence described in an extradition treaty, no person may be surrendered for the offence in accordance with the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) if the conduct alleged to constitute the offence occurred before the relevant date.
 
-(3) Subsection (2) does not prevent the person from being surrendered for an offence (other than terrorist bombing, financing of terrorism, a nuclear material offence, or a nuclear terrorism offence) described in the extradition treaty and constituted by conduct that also constitutes or may constitute terrorist bombing, financing of terrorism, a nuclear material offence, or a nuclear terrorism offence.
+(3) Subsection (2) does not prevent the person from being surrendered for an offence (other than terrorist bombing, financing of, or provision of material support for, terrorism, a nuclear material offence, or a nuclear terrorism offence) described in the extradition treaty and constituted by conduct that also constitutes or may constitute terrorist bombing, financing of, or provision of material support for, terrorism, a nuclear material offence, or a nuclear terrorism offence.
 
-(4) In this section, **relevant date**,—
+(4) In this section, **relevant date** means,—
 
-- (a) in relation to terrorist bombing or financing of terrorism, means 5 December 2002; and
+- (a) in relation to terrorist bombing, 5 December 2002; and
+- (aa) in relation to an offence against [section 8(1A) or (2B)](#DLM152710), the commencement date of the [Counter-Terrorism Legislation Act 2021](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479291); and
+- (ab) in relation to any other financing of, or provision of material support for, terrorism, 5 December 2002; and
 - (b) in relation to a nuclear material offence, the date on which this section enters into force in relation to that offence; and
 - (c) in relation to a nuclear terrorism offence, the date on which this section enters into force in relation to that offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 69(1): substituted, on 18 January 2004, by [section 15(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 69(1): amended, on 5 October 2021, by [section 32(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479408) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 69(1): amended, on 20 November 2007, by [section 37(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(1)(c): amended, on 20 November 2007, by [section 37(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(1)(d): added, on 20 November 2007, by [section 37(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(3): substituted, on 18 January 2004, by [section 15(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 69(3): amended, on 5 October 2021, by [section 32(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479408) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 69(3): amended, on 20 November 2007, by [section 37(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(4): substituted, on 18 January 2004, by [section 15(3)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 69(4): amended, on 5 October 2021, by [section 32(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479408) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 69(4)(a): replaced, on 5 October 2021, by [section 32(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479408) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 69(4)(aa): inserted, on 5 October 2021, by [section 32(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479408) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 69(4)(ab): inserted, on 5 October 2021, by [section 32(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479408) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 69(4)(b): amended, on 20 November 2007, by [section 37(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(4)(c): added, on 20 November 2007, by [section 37(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -2090,7 +2526,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (b) prescribing methods for the giving or publication or service of notices, reports, or other documents required by this Act to be given or published or served:
 - (c) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-### Revocations and saving and transitional provision
+### Revocations
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 5 October 2021, by [section 33](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479410) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM153365"></a>
 
@@ -2114,41 +2556,95 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ### Amendment to Extradition Act 1999
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
 <a id="DLM153368"></a>
 
 #### 76 Amendment to Extradition Act 1999
 
-*Amendment(s) incorporated in the [Act(s)](../1999/55-extradition-act-1999.md#DLM27300)*.
+<details><summary>Amendment history</summary>
+
+- Section 76: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Financial Transactions Reporting Act 1996
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM2456107"></a>
 
 #### 77 Amendment to Financial Transactions Reporting Act 1996
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 77: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Immigration Act 1987
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM2456108"></a>
 
 #### 78 Amendment to Immigration Act 1987
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 78: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Mutual Assistance in Criminal Matters Act 1992
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37)
+
+</details>
 
 <a id="DLM2456109"></a>
 
 #### 79 Schedule amended to refer to Bombings Convention
 
-*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275002)*.
+<details><summary>Amendment history</summary>
+
+- Section 79: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2456110"></a>
 
 #### 80 Schedule amended to refer to Financing Convention
 
-*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275002)*.
+<details><summary>Amendment history</summary>
+
+- Section 80: repealed, on 5 October 2021, by [section 34](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479411) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Proceeds of Crime Act 1991
 
@@ -2169,6 +2665,56 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS565720"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5B](#LMS564265)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 5 October 2021, by [section 35](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479413) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS565738"></a>
+
+## Part 1 Provisions relating to Counter-Terrorism Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 5 October 2021, by [section 35](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479413) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS565737"></a>
+
+#### 1 Definitions
+
+In this Part,—
+
+**Amendment Act** means the [Counter-Terrorism Legislation Act 2021](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479291)
+
+**commencement** means the commencement of the Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 5 October 2021, by [section 35](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479413) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS565750"></a>
+
+#### 2 Amendments apply only to conduct after commencement
+
+The amendments made by the Amendment Act apply only to conduct after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 5 October 2021, by [section 35](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479413) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
 
 <a id="DLM153382"></a>
 
@@ -4138,6 +4684,276 @@ Protocol of 2005 to the Convention for the Suppression of Unlawful Acts Against 
 - (10.) *Requests* the Monitoring Group to report to the Committee by 31 March 2002 and thereafter every 4 months;
 - (11.) *Decides* to remain actively seized of the matter.
 
+<a id="LMS565824"></a>
+
+## Schedule 4D United Nations Security Council Resolution 2178 (2014)
+
+[s 4](#DLM152400)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4D: inserted, on 5 October 2021, by [section 36](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479414) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+**Resolution 2178 (2014)**
+
+**Adopted by the Security Council at its 7272nd meeting, on 24 September 2014**
+
+*The Security Council,*
+
+*Reaffirming* that terrorism in all forms and manifestations constitutes one of the most serious threats to international peace and security and that any acts of terrorism are criminal and unjustifiable regardless of their motivations, whenever and by whomsoever committed, and *remaining* determined to contribute further to enhancing the effectiveness of the overall effort to fight this scourge on a global level,
+
+*Noting with concern* that the terrorism threat has become more diffuse, with an increase, in various regions of the world, of terrorist acts including those motivated by intolerance or extremism, and *expressing* its determination to combat this threat,
+
+*Bearing in mind* the need to address the conditions conducive to the spread of terrorism, and *affirming* Member States’ determination to continue to do all they can to resolve conflict and to deny terrorist groups the ability to put down roots and establish safe havens to address better the growing threat posed by terrorism,
+
+*Emphasizing* that terrorism cannot and should not be associated with any religion, nationality or civilization,
+
+*Recognizing* that international cooperation and any measures taken by Member States to prevent and combat terrorism must comply fully with the Charter of the United Nations,
+
+*Reaffirming* its respect for the sovereignty, territorial integrity and political independence of all States in accordance with the Charter,
+
+*Reaffirming* that Member States must ensure that any measures taken to counter terrorism comply with all their obligations under international law, in particular international human rights law, international refugee law, and international humanitarian law, *underscoring* that respect for human rights, fundamental freedoms and the rule of law are complementary and mutually reinforcing with effective counter-terrorism measures, and are an essential part of a successful counter-terrorism effort and notes the importance of respect for the rule of law so as to effectively prevent and combat terrorism, and *noting* that failure to comply with these and other international obligations, including under the Charter of the United Nations, is one of the factors contributing to increased radicalization and fosters a sense of impunity,
+
+*Expressing grave concern* over the acute and growing threat posed by foreign terrorist fighters, namely individuals who travel to a State other than their States of residence or nationality for the purpose of the perpetration, planning, or preparation of, or participation in, terrorist acts or the providing or receiving of terrorist training, including in connection with armed conflict, and *resolving* to address this threat,
+
+*Expressing* grave concern about those who attempt to travel to become foreign terrorist fighters,
+
+*Concerned* that foreign terrorist fighters increase the intensity, duration and intractability of conflicts, and also may pose a serious threat to their States of origin, the States they transit and the States to which they travel, as well as States neighbouring zones of armed conflict in which foreign terrorist fighters are active and that are affected by serious security burdens, and *noting* that the threat of foreign terrorist fighters may affect all regions and Member States, even those far from conflict zones, and *expressing* grave concern that foreign terrorist fighters are using their extremist ideology to promote terrorism,
+
+*Expressing concern* that international networks have been established by terrorists and terrorist entities among States of origin, transit and destination through which foreign terrorist fighters and the resources to support them have been channelled back and forth,
+
+*Expressing* particular concern that foreign terrorist fighters are being recruited by and are joining entities such as the Islamic State in Iraq and the Levant (ISIL), the Al-Nusrah Front (ANF) and other cells, affiliates, splinter groups or derivatives of Al-Qaida, as designated by the Committee established pursuant to resolutions 1267 (1999) and 1989 (2011), *recognizing* that the foreign terrorist fighter threat includes, among others, individuals supporting acts or activities of Al-Qaida and its cells, affiliates, splinter groups, and derivative entities, including by recruiting for or otherwise supporting acts or activities of such entities, and *stressing* the urgent need to address this particular threat,
+
+*Recognizing* that addressing the threat posed by foreign terrorist fighters requires comprehensively addressing underlying factors, including by preventing radicalization to terrorism, stemming recruitment, inhibiting foreign terrorist fighter travel, disrupting financial support to foreign terrorist fighters, countering violent extremism, which can be conducive to terrorism, countering incitement to terrorist acts motivated by extremism or intolerance, promoting political and religious tolerance, economic development and social cohesion and inclusiveness, ending and resolving armed conflicts, and facilitating reintegration and rehabilitation,
+
+*Recognizing* also that terrorism will not be defeated by military force, law enforcement measures, and intelligence operations alone, and *underlining* the need to address the conditions conducive to the spread of terrorism, as outlined in Pillar I of the United Nations Global Counter-Terrorism Strategy (A/RES/60/288),
+
+*Expressing* concern over the increased use by terrorists and their supporters of communications technology for the purpose of radicalizing to terrorism, recruiting and inciting others to commit terrorist acts, including through the internet, and financing and facilitating the travel and subsequent activities of foreign terrorist fighters, and *underlining* the need for Member States to act cooperatively to prevent terrorists from exploiting technology, communications and resources to incite support for terrorist acts, while respecting human rights and fundamental freedoms and in compliance with other obligations under international law,
+
+*Noting* with appreciation the activities undertaken in the area of capacity building by United Nations entities, in particular entities of the Counter-Terrorism Implementation Task Force (CTITF), including the United Nations Office of Drugs and Crime (UNODC) and the United Nations Centre for Counter-Terrorism (UNCCT), and also the efforts of the Counter Terrorism Committee Executive Directorate (CTED) to facilitate technical assistance, specifically by promoting engagement between providers of capacity-building assistance and recipients, in coordination with other relevant international, regional and subregional organizations, to assist Member States, upon their request, in implementation of the United Nations Global Counter-Terrorism Strategy,
+
+*Noting* recent developments and initiatives at the international, regional and subregional levels to prevent and suppress international terrorism, and *noting* the work of the Global Counterterrorism Forum (GCTF), in particular its recent adoption of a comprehensive set of good practices to address the foreign terrorist fighter phenomenon, and its publication of several other framework documents and good practices, including in the areas of countering violent extremism, criminal justice, prisons, kidnapping for ransom, providing support to victims of terrorism, and community-oriented policing, to assist interested States with the practical implementation of the United Nations counter-terrorism legal and policy framework and to complement the work of the relevant United Nations counter-terrorism entities in these areas,
+
+*Noting* with appreciation the efforts of INTERPOL to address the threat posed by foreign terrorist fighters, including through global law enforcement information sharing enabled by the use of its secure communications network, databases, and system of advisory notices, procedures to track stolen, forged identity papers and travel documents, and INTERPOL’s counter-terrorism fora and foreign terrorist fighter programme,
+
+*Having regard to and highlighting* the situation of individuals of more than one nationality who travel to their states of nationality for the purpose of the perpetration, planning, preparation of, or participation in, terrorist acts or the providing or receiving of terrorist training, and *urging* States to take action, as appropriate, in compliance with their obligations under their domestic law and international law, including international human rights law,
+
+*Calling* upon States to ensure, in conformity with international law, in particular international human rights law and international refugee law, that refugee status is not abused by the perpetrators, organizers or facilitators of terrorist acts, including by foreign terrorist fighters,
+
+*Reaffirming* its call upon all States to become party to the international counter-terrorism conventions and protocols as soon as possible, whether or not they are a party to regional conventions on the matter, and to fully implement their obligations under those to which they are a party,
+
+*Noting* the continued threat to international peace and security posed by terrorism, and *affirming* the need to combat by all means, in accordance with the Charter of the United Nations, threats to international peace and security caused by terrorist acts, including those perpetrated by foreign terrorist fighters,
+
+*Acting* under Chapter VII of the Charter of the United Nations,
+
+<a id="LMS565794"></a>
+
+#### 1.
+
+*Condemns* the violent extremism, which can be conducive to terrorism, sectarian violence, and the commission of terrorist acts by foreign terrorist fighters, and *demands* that all foreign terrorist fighters disarm and cease all terrorist acts and participation in armed conflict;
+
+<a id="LMS565795"></a>
+
+#### 2.
+
+*Reaffirms* that all States shall prevent the movement of terrorists or terrorist groups by effective border controls and controls on issuance of identity papers and travel documents, and through measures for preventing counterfeiting, forgery or fraudulent use of identity papers and travel documents, *underscores*, in this regard, the importance of addressing, in accordance with their relevant international obligations, the threat posed by foreign terrorist fighters, and *encourages* Member States to employ evidence-based traveller risk assessment and screening procedures including collection and analysis of travel data, without resorting to profiling based on stereotypes founded on grounds of discrimination prohibited by international law;
+
+<a id="LMS565796"></a>
+
+#### 3.
+
+*Urges* Member States, in accordance with domestic and international law, to intensify and accelerate the exchange of operational information regarding actions or movements of terrorists or terrorist networks, including foreign terrorist fighters, especially with their States of residence or nationality, through bilateral or multilateral mechanisms, in particular the United Nations;
+
+<a id="LMS565797"></a>
+
+#### 4.
+
+*Calls upon* all Member States, in accordance with their obligations under international law, to cooperate in efforts to address the threat posed by foreign terrorist fighters, including by preventing the radicalization to terrorism and recruitment of foreign terrorist fighters, including children, preventing foreign terrorist fighters from crossing their borders, disrupting and preventing financial support to foreign terrorist fighters, and developing and implementing prosecution, rehabilitation and reintegration strategies for returning foreign terrorist fighters;
+
+<a id="LMS565798"></a>
+
+#### 5.
+
+*Decides* that Member States shall, consistent with international human rights law, international refugee law, and international humanitarian law, prevent and suppress the recruiting, organizing, transporting or equipping of individuals who travel to a State other than their States of residence or nationality for the purpose of the perpetration, planning, or preparation of, or participation in, terrorist acts or the providing or receiving of terrorist training, and the financing of their travel and of their activities;
+
+<a id="LMS565799"></a>
+
+#### 6.
+
+*Recalls* its decision, in resolution 1373 (2001), that all Member States shall ensure that any person who participates in the financing, planning, preparation or perpetration of terrorist acts or in supporting terrorist acts is brought to justice, and *decides* that all States shall ensure that their domestic laws and regulations establish serious criminal offenses sufficient to provide the ability to prosecute and to penalize in a manner duly reflecting the seriousness of the offense:
+
+- (a) their nationals who travel or attempt to travel to a State other than their States of residence or nationality, and other individuals who travel or attempt to travel from their territories to a State other than their States of residence or nationality, for the purpose of the perpetration, planning, or preparation of, or participation in, terrorist acts, or the providing or receiving of terrorist training;
+- (b) the wilful provision or collection, by any means, directly or indirectly, of funds by their nationals or in their territories with the intention that the funds should be used, or in the knowledge that they are to be used, in order to finance the travel of individuals who travel to a State other than their States of residence or nationality for the purpose of the perpetration, planning, or preparation of, or participation in, terrorist acts or the providing or receiving of terrorist training; and,
+- (c) the wilful organization, or other facilitation, including acts of recruitment, by their nationals or in their territories, of the travel of individuals who travel to a State other than their States of residence or nationality for the purpose of the perpetration, planning, or preparation of, or participation in, terrorist acts or the providing or receiving of terrorist training;
+
+<a id="LMS565800"></a>
+
+#### 7.
+
+*Expresses* its strong determination to consider listing pursuant to resolution 2161 (2014) individuals, groups, undertakings and entities associated with Al-Qaida who are financing, arming, planning, or recruiting for them, or otherwise supporting their acts or activities, including through information and communications technologies, such as the internet, social media, or any other means;
+
+<a id="LMS565801"></a>
+
+#### 8.
+
+*Decides* that, without prejudice to entry or transit necessary in the furtherance of a judicial process, including in furtherance of such a process related to arrest or detention of a foreign terrorist fighter, Member States shall prevent the entry into or transit through their territories of any individual about whom that State has credible information that provides reasonable grounds to believe that he or she is seeking entry into or transit through their territory for the purpose of participating in the acts described in paragraph 6, including any acts or activities indicating that an individual, group, undertaking or entity is associated with Al-Qaida, as set out in paragraph 2 of resolution 2161 (2014), provided that nothing in this paragraph shall oblige any State to deny entry or require the departure from its territories of its own nationals or permanent residents;
+
+<a id="LMS565802"></a>
+
+#### 9.
+
+*Calls upon* Member States to require that airlines operating in their territories provide advance passenger information to the appropriate national authorities in order to detect the departure from their territories, or attempted entry into or transit through their territories, by means of civil aircraft, of individuals designated by the Committee established pursuant to resolutions 1267 (1999) and 1989 (2011) (“the Committee”), and further *calls upon* Member States to report any such departure from their territories, or such attempted entry into or transit through their territories, of such individuals to the Committee, as well as sharing this information with the State of residence or nationality, as appropriate and in accordance with domestic law and international obligations;
+
+<a id="LMS565803"></a>
+
+#### 10.
+
+*Stresses* the urgent need to implement fully and immediately this resolution with respect to foreign terrorist fighters, *underscores* the particular and urgent need to implement this resolution with respect to those foreign terrorist fighters who are associated with ISIL, ANF and other cells, affiliates, splinter groups or derivatives of Al-Qaida, as designated by the Committee, and *expresses* its readiness to consider designating, under resolution 2161 (2014), individuals associated with Al-Qaida who commit the acts specified in paragraph 6 above;
+
+### International Cooperation
+
+<a id="LMS565805"></a>
+
+#### 11.
+
+*Calls upon* Member States to improve international, regional, and subregional cooperation, if appropriate through bilateral agreements, to prevent the travel of foreign terrorist fighters from or through their territories, including through increased sharing of information for the purpose of identifying foreign terrorist fighters, the sharing and adoption of best practices, and improved understanding of the patterns of travel by foreign terrorist fighters, and for Member States to act cooperatively when taking national measures to prevent terrorists from exploiting technology, communications and resources to incite support for terrorist acts, while respecting human rights and fundamental freedoms and in compliance with other obligations under international law;
+
+<a id="LMS565806"></a>
+
+#### 12.
+
+*Recalls* its decision in resolution 1373 (2001) that Member States shall afford one another the greatest measure of assistance in connection with criminal investigations or proceedings relating to the financing or support of terrorist acts, including assistance in obtaining evidence in their possession necessary for the proceedings, and *underlines* the importance of fulfilling this obligation with respect to such investigations or proceedings involving foreign terrorist fighters;
+
+<a id="LMS565807"></a>
+
+#### 13.
+
+*Encourages* Interpol to intensify its efforts with respect to the foreign terrorist fighter threat and to recommend or put in place additional resources to support and encourage national, regional and international measures to monitor and prevent the transit of foreign terrorist fighters, such as expanding the use of INTERPOL Special Notices to include foreign terrorist fighters;
+
+<a id="LMS565808"></a>
+
+#### 14.
+
+*Calls upon* States to help build the capacity of States to address the threat posed by foreign terrorist fighters, including to prevent and interdict foreign terrorist fighter travel across land and maritime borders, in particular the States neighbouring zones of armed conflict where there are foreign terrorist fighters, and *welcomes* and *encourages* bilateral assistance by Member States to help build such national capacity;
+
+### Countering Violent Extremism in Order to Prevent Terrorism
+
+<a id="LMS565810"></a>
+
+#### 15.
+
+*Underscores* that countering violent extremism, which can be conducive to terrorism, including preventing radicalization, recruitment, and mobilization of individuals into terrorist groups and becoming foreign terrorist fighters is an essential element of addressing the threat to international peace and security posed by foreign terrorist fighters, and *calls upon* Member States to enhance efforts to counter this kind of violent extremism;
+
+<a id="LMS565811"></a>
+
+#### 16.
+
+*Encourages* Member States to engage relevant local communities and non-governmental actors in developing strategies to counter the violent extremist narrative that can incite terrorist acts, address the conditions conducive to the spread of violent extremism, which can be conducive to terrorism, including by empowering youth, families, women, religious, cultural and education leaders, and all other concerned groups of civil society and adopt tailored approaches to countering recruitment to this kind of violent extremism and promoting social inclusion and cohesion;
+
+<a id="LMS565812"></a>
+
+#### 17.
+
+*Recalls* its decision in paragraph 14 of resolution 2161 (2014) with respect to improvised explosive devices (IEDs) and individuals, groups, undertakings and entities associated with Al-Qaida, and *urges* Member States, in this context, to act cooperatively when taking national measures to prevent terrorists from exploiting technology, communications and resources, including audio and video, to incite support for terrorist acts, while respecting human rights and fundamental freedoms and in compliance with other obligations under international law;
+
+<a id="LMS565813"></a>
+
+#### 18.
+
+*Calls upon* Member States to cooperate and consistently support each other’s efforts to counter violent extremism, which can be conducive to terrorism, including through capacity building, coordination of plans and efforts, and sharing lessons learned;
+
+<a id="LMS565814"></a>
+
+#### 19.
+
+*Emphasizes* in this regard the importance of Member States’ efforts to develop non-violent alternative avenues for conflict prevention and resolution by affected individuals and local communities to decrease the risk of radicalization to terrorism, and of efforts to promote peaceful alternatives to violent narratives espoused by foreign terrorist fighters, and *underscores* the role education can play in countering terrorist narratives;
+
+### United Nations Engagement on the Foreign Terrorist Fighter Threat
+
+<a id="LMS565816"></a>
+
+#### 20.
+
+*Notes* that foreign terrorist fighters and those who finance or otherwise facilitate their travel and subsequent activities may be eligible for inclusion on the Al-Qaida Sanctions List maintained by the Committee pursuant to resolutions 1267 (1999) and 1989 (2011) where they participate in the financing, planning, facilitating, preparing, or perpetrating of acts or activities by, in conjunction with, under the name of, on behalf of, or in support of, Al-Qaida, supplying, selling or transferring arms and related materiel to, or recruiting for, or otherwise supporting acts or activities of Al-Qaida or any cell, affiliate, splinter group or derivative thereof, and *calls upon* States to propose such foreign terrorist fighters and those who facilitate or finance their travel and subsequent activities for possible designation;
+
+<a id="LMS565817"></a>
+
+#### 21.
+
+*Directs* the Committee established pursuant to resolution 1267 (1999) and 1989 (2011) and the Analytical Support and Sanctions Monitoring Team, in close cooperation with all relevant United Nations counter-terrorism bodies, in particular CTED, to devote special focus to the threat posed by foreign terrorist fighters recruited by or joining ISIL, ANF and all groups, undertakings and entities associated with Al-Qaida;
+
+<a id="LMS565818"></a>
+
+#### 22.
+
+*Encourages* the Analytical Support and Sanctions Monitoring Team to coordinate its efforts to monitor and respond to the threat posed by foreign terrorist fighters with other United Nations counter-terrorism bodies, in particular the CTITF;
+
+<a id="LMS565819"></a>
+
+#### 23.
+
+*Requests* the Analytical Support and Sanctions Monitoring Team, in close cooperation with other United Nations counter-terrorism bodies, to report to the Committee established pursuant to resolutions 1267 (1999) and 1989 (2011) within 180 days, and provide a preliminary oral update to the Committee within 60 days, on the threat posed by foreign terrorist fighters recruited by or joining ISIL, ANF and all groups, undertakings and entities associated with Al-Qaida, including:
+
+- (a) a comprehensive assessment of the threat posed by these foreign terrorist fighters, including their facilitators, the most affected regions and trends in radicalization to terrorism, facilitation, recruitment, demographics, and financing; and
+- (b) recommendations for actions that can be taken to enhance the response to the threat posed by these foreign terrorist fighters;
+
+<a id="LMS565820"></a>
+
+#### 24.
+
+*Requests* the Counter-Terrorism Committee, within its existing mandate and with the support of CTED, to identify principal gaps in Member States’ capacities to implement Security Council resolutions 1373 (2001) and 1624 (2005) that may hinder States’ abilities to stem the flow of foreign terrorist fighters, as well as to identify good practices to stem the flow of foreign terrorist fighters in the implementation of resolutions 1373 (2001) and 1624 (2005), and to facilitate technical assistance, specifically by promoting engagement between providers of capacity-building assistance and recipients, especially those in the most affected regions, including through the development, upon their request, of comprehensive counter-terrorism strategies that encompass countering violent radicalization and the flow of foreign terrorist fighters, recalling the roles of other relevant actors, for example the Global Counterterrorism Forum;
+
+<a id="LMS565821"></a>
+
+#### 25.
+
+*Underlines* that the increasing threat posed by foreign terrorist fighters is part of the emerging issues, trends and developments related to resolutions 1373 (2001) and 1624 (2005), that, in paragraph 5 of resolution 2129 (2013), the Security Council directed CTED to identify, and therefore merits close attention by the Counter-Terrorism Committee, consistent with its mandate;
+
+<a id="LMS565822"></a>
+
+#### 26.
+
+*Requests* the Committee established pursuant to resolutions 1267 (1999) and 1989 (2011) and the Counter-Terrorism Committee to update the Security Council on their respective efforts pursuant to this resolution;
+
+<a id="LMS565823"></a>
+
+#### 27.
+
+*Decides* to remain seized of the matter.
+
+<a id="LMS565836"></a>
+
+## Schedule 4E Applicable maximum penalties for offence against section 13F(1)
+
+[s 13F(9)](#LMS565156)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4E: inserted, on 5 October 2021, by [section 36](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479414) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+| **Item** |  | **Offence against** | **Maximum penalty** |
+| --- | --- | --- | --- |
+| 1 |  | [Section 13F(7)(a)](#LMS565156)—[section 6A](#DLM1106564) (terrorist act: credible threat and carrying out (but excluding an attempt)) | Imprisonment for a term not exceeding 10 years |
+| 2 |  | [Section 13F(7)(b)](#LMS565156)—[section 6B](#LMS564489) (terrorist act: planning or other preparations to carry out) | Imprisonment for a term not exceeding 3 years and 6 months |
+| 3 |  | [Section 13F(7)(c)](#LMS565156)—[section 7](#DLM152707) (terrorist bombing) | Imprisonment for a term not exceeding 10 years |
+| 4 |  | [Section 13F(7)(d)](#LMS565156)—[section 8](#DLM152710) (financing of, or provision of material support for, terrorism) | Imprisonment for a term not exceeding— |
+| (a) | 7 years, if the mental element under [section 8(1)(d), (1A)(d), (2A)(d), or (2B)(d)](#DLM152710) is intention; or |  |  |
+| (b) | 5 years, if the mental element under [section 8(1)(d), (1A)(d), (2A)(d), or (2B)(d)](#DLM152710) is knowledge or recklessness |  |  |
+| 5 |  | [Section 13F(7)(e)](#LMS565156)—[section 9](#DLM152713) (prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity) | Imprisonment for a term not exceeding 3 years and 6 months |
+| 6 |  | [Section 13F(7)(f)](#LMS565156)—[section 10](#DLM152716) (prohibition on making property, or material support, available to designated terrorist entity) | Imprisonment for a term not exceeding 5 years |
+| 7 |  | [Section 13F(7)(g)](#LMS565156)—[section 12](#DLM152721) (recruiting members of terrorist groups) | Imprisonment for a term not exceeding 7 years |
+| 8 |  | [Section 13F(7)(h)](#LMS565156)—[section 13](#DLM152723) (participating in terrorist groups) | Imprisonment for a term not exceeding 7 years |
+| 9 |  | [Section 13F(7)(i)](#LMS565156)—[section 13AA](#LMS565148) (providing or receiving weapons training or combat training for terrorist purposes) | Imprisonment for a term not exceeding 3 years and 6 months |
+| 10 |  | [Section 13F(7)(j)](#LMS565156)—[section 13A](#DLM152726) (harbouring or concealing terrorists) | Imprisonment for a term not exceeding 3 years and 6 months |
+| 11 |  | [Section 13F(7)(k)](#LMS565156)—[section 13B](#DLM152730) (offences involving use and movement of unmarked plastic explosives) | Imprisonment for a term not exceeding 5 years or a fine not exceeding $250,000, or both |
+| 12 |  | [Section 13F(7)(l)](#LMS565156)—[section 13C](#DLM152732) (offences involving physical protection of nuclear material) | Imprisonment for a term not exceeding 5 years or a fine not exceeding $250,000, or both |
+| 13 |  | [Section 13F(7)(m)](#LMS565156)—[section 13D](#DLM152736) (importation, acquisition, etc, of radioactive material) | Imprisonment for a term not exceeding 5 years |
+| 14 |  | [Section 13F(7)(n)](#LMS565156)—[section 13E](#DLM1108405) (offences involving radioactive material and radioactive devices) | Imprisonment for a term not exceeding 5 years or a fine not exceeding $250,000, or both |
+
 <a id="DLM154177"></a>
 
 ## Schedule 5 Details to be included in suspicious property reports
@@ -4160,30 +4976,39 @@ The name, and (if available) the last known address, of the designated terrorist
 
 #### 2
 
-For property that came into the possession or immediate control of a financial institution or reporting entity through a transaction conducted or proposed to be conducted through the financial institution or reporting entity and involving a facility with the financial institution or reporting entity:
+For property that came into the possession or immediate control of a reporting entity through a transaction conducted or proposed to be conducted through the reporting entity and involving a facility with the reporting entity:
 
-- (a) the grounds on which the financial institution or reporting entity holds the suspicion referred to in [section 43(2)](#DLM152782) and the date on which that suspicion was formed:
-- (b) (to the best of the knowledge of the financial institution or reporting entity) the date on which the financial institution or reporting entity became aware of the existence of the property, and (if readily available to the financial institution or reporting entity) the type of, and all other available identifying information about, the property:
-- (c) (if readily available electronically to the financial institution or reporting entity)—
+- (a) the grounds on which the reporting entity holds the suspicion referred to in [section 43(2)](#DLM152782) and the date on which that suspicion was formed:
+- (b) (to the best of the knowledge of the reporting entity) the date on which the reporting entity became aware of the existence of the property, and (if readily available to the reporting entity) the type of, and all other available identifying information about, the property:
+- (c) (if readily available electronically to the reporting entity)—
   - (i) the nature of the transaction; and
   - (ii) the date of the transaction:
 - (d) the type and identifying number of the facility:
-- (e) the value of the property in the facility (if known to the person preparing the report for the financial institution or reporting entity):
-- (f) the name, address, date of birth (if applicable), and (if known to the person preparing the report for the financial institution or reporting entity) occupation (or, if appropriate, business or principal activity) of the person in whose name the facility is operated, and (if available to the person preparing the report for the financial institution or reporting entity) details of any documentary or other evidence held by the financial institution or reporting entity and used to establish the identity of that person:
-- (g) the names of the signatories to the facility and (if available to the person preparing the report for the financial institution or reporting entity) details of any documentary or other evidence held by the financial institution or reporting entity and used to establish the identity of the signatories to the facility:
-- (h) (if readily available electronically to the financial institution or reporting entity) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of each person conducting the transaction and of any person on whose behalf the transaction is conducted:
-- (i) (if applicable) the branch name, address, and telephone number of the financial institution or reporting entity which provided the facility involved in the transaction or the financial institution or reporting entity through which the transaction was conducted, as the case may be.
+- (e) the value of the property in the facility (if known to the person preparing the report for the reporting entity):
+- (f) the name, address, date of birth (if applicable), and (if known to the person preparing the report for the reporting entity) occupation (or, if appropriate, business or principal activity) of the person in whose name the facility is operated, and (if available to the person preparing the report for the reporting entity) details of any documentary or other evidence held by the reporting entity and used to establish the identity of that person:
+- (g) the names of the signatories to the facility and (if available to the person preparing the report for the reporting entity) details of any documentary or other evidence held by the reporting entity and used to establish the identity of the signatories to the facility:
+- (h) (if readily available electronically to the reporting entity) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of each person conducting the transaction and of any person on whose behalf the transaction is conducted:
+- (i) (if applicable) the branch name, address, and telephone number of the reporting entity which provided the facility involved in the transaction or the reporting entity through which the transaction was conducted, as the case may be.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 2: amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2: amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(a): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(a): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(b): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(b): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(c): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(c): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(e): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(e): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(f): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(f): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(g): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(g): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(h): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(h): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(i): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 2(i): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
@@ -4192,21 +5017,27 @@ For property that came into the possession or immediate control of a financial i
 
 #### 3
 
-For other property in the possession or immediate control of a financial institution or reporting entity or any other person—
+For other property in the possession or immediate control of a  reporting entity or any other person—
 
-- (a) the grounds on which the financial institution or reporting entity or other person holds the suspicion referred to in [section 43(2)](#DLM152782) and the date on which that suspicion was formed:
-- (b) (to the best of the knowledge of the financial institution or reporting entity or other person) the date on which the financial institution or reporting entity or other person became aware of the existence of the property, and (if readily available to the financial institution or reporting entity or other person) the type of, and all other available identifying information about, the property:
-- (c) the value of the property (if known to the financial institution or reporting entity or other person):
-- (d) (if available to the financial institution or reporting entity or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who owns the property (if it is not owned by the entity), and details of any documentary or other evidence held by the financial institution or reporting entity or other person and used to establish the identity of the person who owns the property:
-- (e) (if available to the financial institution or reporting entity or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who controls the property (if it is not controlled by the entity), and details of any documentary or other evidence held by the financial institution or reporting entity or other person and used to establish the identity of the person who controls the property.
+- (a) the grounds on which the  reporting entity or other person holds the suspicion referred to in [section 43(2)](#DLM152782) and the date on which that suspicion was formed:
+- (b) (to the best of the knowledge of the  reporting entity or other person) the date on which the  reporting entity or other person became aware of the existence of the property, and (if readily available to the  reporting entity or other person) the type of, and all other available identifying information about, the property:
+- (c) the value of the property (if known to the  reporting entity or other person):
+- (d) (if available to the  reporting entity or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who owns the property (if it is not owned by the entity), and details of any documentary or other evidence held by the  reporting entity or other person and used to establish the identity of the person who owns the property:
+- (e) (if available to the  reporting entity or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who controls the property (if it is not controlled by the entity), and details of any documentary or other evidence held by the  reporting entity or other person and used to establish the identity of the person who controls the property.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 3: amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 3: amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(a): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 3(a): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(b): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 3(b): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(c): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 3(c): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(d): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 3(d): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(e): amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 3(e): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
@@ -4215,10 +5046,11 @@ For other property in the possession or immediate control of a financial institu
 
 #### 4
 
-If the report is made in relation to property controlled or possessed by a financial institution or reporting entity, the name, position, and phone and fax number of the person authorised by the financial institution or reporting entity to prepare and submit the report. In all other cases, the name, position (if relevant), and phone and fax numbers of the person who prepared the report.
+If the report is made in relation to property controlled or possessed by a  reporting entity, the name, position, and phone and fax number of the person authorised by the  reporting entity to prepare and submit the report. In all other cases, the name, position (if relevant), and phone and fax numbers of the person who prepared the report.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 4: amended, on 5 October 2021, by [section 37](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479415) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Schedule 5 clause 4: amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
@@ -4269,6 +5101,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Counter-Terrorism Legislation Act 2021 (2021 No 37): [Part 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479416)
+
 Statutes Amendment Act 2019 (2019 No 56): [section 171](../2019/56-statutes-amendment-act-2019.md#LMS59146)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -4302,8 +5136,6 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-20
 [Terrorism Suppression Amendment Act 2007](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034390) (2007 No 102)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
-
-[Terrorism Suppression Amendment Act 2005](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358591) (2005 No 83)
 
 [Terrorism Suppression Amendment Act 2003](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219433) (2003 No 106)
 
