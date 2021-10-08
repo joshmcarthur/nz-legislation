@@ -10,9 +10,9 @@ gazetted: "2017-08-03"
 
 # Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2021-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 8 October 2021
 
 Patsy Reddy, Governor-General
 
@@ -169,9 +169,15 @@ This order comes into force on 31 August 2017.
 
 (1) The information sharing agreement described in subclause (2) is approved.
 
-(2) The agreement is the Information Sharing Agreement Between Ministry of Social Development And Inland Revenue Department made in July 2017.
+(2) The agreement is the Information Sharing Agreement Between Ministry of Social Development And Inland Revenue Department made in July 2017, as amended in September 2021.
 
-(3) The agreement comes into force on the day on which this order comes into force.
+(3) The amendments made in September 2021 come into force on 8 October 2021.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: replaced, on 8 October 2021, by [clause 4](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553868) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
+
+</details>
 
 ### Parties and lead agency
 
@@ -197,7 +203,14 @@ The agreement authorises the sharing of personal information for 1 or more of th
 - (a) assessing eligibility for, and entitlement to, benefits and subsidies (in relation to applicants for, and current and past recipients of, benefits and subsidies):
 - (b) assessing and enforcing any obligations related to benefits and subsidies, including recovering any associated debt (in relation to applicants for, and current and past recipients of, benefits and subsidies):
 - (c) assessing and enforcing tax obligations, including recovering any associated debt:
-- (d) registering new customers or updating customer contact information and identifying information (including in relation to taxpayers and applicants for, or current or past recipients of, benefits or subsidies).
+- (d) registering new customers or updating customer contact information and identifying information (including in relation to taxpayers and applicants for, or current or past recipients of, benefits or subsidies):
+- (e) assessing the potential costs to the Crown of policy proposals (at any stage of development) and modelling the impact of the proposals on individuals, or groups of individuals, who may be affected.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(e): inserted, on 8 October 2021, by [clause 5](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553869) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
+
+</details>
 
 ### Nature of modifications
 
@@ -227,7 +240,14 @@ The public services that the agreement is intended to facilitate are—
 
 - (a) the accurate and efficient assessment of eligibility for, and entitlement to, benefits and subsidies; and
 - (b) the accurate and efficient assessment and enforcement of tax obligations, including recovering any associated debt; and
-- (c) the accurate and efficient assessment and enforcement of obligations relating to benefits and subsidies, including recovering any associated debt.
+- (c) the accurate and efficient assessment and enforcement of obligations relating to benefits and subsidies, including recovering any associated debt; and
+- (d) the development of public policy using personal information to assess the potential costs to the Crown and the impact on individuals, or groups of individuals, who may be affected.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(d): inserted, on 8 October 2021, by [clause 6](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553870) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
+
+</details>
 
 ### Description of personal information shared under agreement
 
@@ -257,13 +277,21 @@ The following types of personal information may be shared under the agreement:
 
 (2) A party may use personal information for 1 or more of the purposes in [clause 6](#DLM7358731).
 
+(3) However, personal information that is shared solely for the purpose described in [clause 6(e)](#DLM7358731) may only be used for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(3): inserted, on 8 October 2021, by [clause 7](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553871) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
+
+</details>
+
 ### Adverse actions
 
 <a id="DLM7358923"></a>
 
 #### 12 Adverse actions
 
-(1) This clause states the adverse actions that the parties can reasonably be expected to take as a result of the sharing of personal information under the agreement.
+(1) This clause states the adverse actions that the parties can reasonably be expected to take as a result of the sharing of personal information for the purposes set out in [clause 6(a) to (d)](#DLM7358731).
 
 (2) The Ministry of Social Development can reasonably be expected to take steps to—
 
@@ -292,6 +320,15 @@ The following types of personal information may be shared under the agreement:
 - (c) reassessment of tax obligations (which may result in the requirement to pay a higher amount of tax):
 - (d) debt recovery:
 - (e) prosecution.
+
+(6) The parties may not take any adverse action as a result of the sharing of personal information solely for the purpose set out in [clause 6(e)](#DLM7358731).
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(1): amended, on 8 October 2021, by [clause 8(1)](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553872) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
+- Clause 12(6): inserted, on 8 October 2021, by [clause 8(2)](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553872) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
+
+</details>
 
 <a id="DLM7358924"></a>
 
@@ -394,6 +431,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553861) (LI 2021/300
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
