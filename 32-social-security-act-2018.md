@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 11 October 2021
 
 **Assent:** 28 September 2018
 
@@ -9677,6 +9677,153 @@ Clauses 3(c), 4, 5, and 9 to 14 of [Part 4](#DLM6784865) or [5](#LMS6013) of Sch
 
 </details>
 
+<a id="LMS566685"></a>
+
+## Part 7 Provisions relating to Social Security (Subsequent Child Policy Removal) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, on 11 October 2021, by [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
+
+<a id="LMS566679"></a>
+
+#### 89 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**Amendment Act** means the [Social Security (Subsequent Child Policy Removal) Amendment Act 2021](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466961)
+
+**changeover** means the commencement, at the start of 8 November 2021, of most of the Amendment Act
+
+**removal of the policy** means the changes to be made, or made, at the changeover, by the Amendment Act
+
+**transition period** means the 56-day period—
+
+- (a) starting on 11 October 2021; and
+- (b) ending with the close of 5 December 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 89: inserted, on 11 October 2021, by [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
+
+<a id="LMS566680"></a>
+
+#### 90 How MSD must decide transition period benefit application
+
+**Transition period benefit application**
+
+(1) This clause applies to an application—
+
+- (a) for a benefit that commences on a date in the transition period; and
+- (b) made in the transition period; and
+- (c) made under [section 297](#DLM6783764) of this Act.
+
+**How MSD must decide application**
+
+(2) MSD must decide the application in line with the removal of the policy.
+
+**Related provisions**
+
+(3) This clause applies—
+
+- (a) despite the rest of this Act as in force before the changeover; and
+- (b) whether MSD’s decision is made before or after the changeover.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 90: inserted, on 11 October 2021, by [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
+
+<a id="LMS566682"></a>
+
+#### 91 How MSD must, after the changeover, treat existing affected caregiver
+
+**Existing affected caregiver**
+
+(1) This clause applies to a person (**P**) if, immediately before the changeover, the additional dependent child rules in [section 222(2) and (3)](#DLM6783588)—
+
+- (a) apply to P, in relation to any dependent child or children, under [section 222(2) and (3)](#DLM6783588); or
+- (b) apply to P, in relation to any dependent child or children, under [section 223](#DLM6783591); or
+- (c) would apply to P, in relation to any dependent child or children, but for an election that is made by MSD under [section 224](#DLM6783593) and is in force.
+
+**How MSD must, after changeover, treat caregiver**
+
+(2) MSD must, after the changeover, treat P, in relation to the dependent child or children, in line with the removal of the policy.
+
+**Transfer from jobseeker support to sole parent support**
+
+(3) In particular, P’s jobseeker support expires, and is replaced with sole parent support in relation to the dependent child or children, on the changeover, if, immediately before the changeover, P—
+
+- (a) receives jobseeker support; and
+- (b) would be eligible for sole parent support, if [section 222(2)](#DLM6783588) did not apply to P, in relation to the dependent child or children.
+
+**No transfer if eligible person wants to continue to receive jobseeker support**
+
+(4) However, P is not transferred to sole parent support in relation to the dependent child or children under subclause (3), and so continues to receive jobseeker support, on the changeover, if P—
+
+- (a) is, after the changeover, eligible to continue to receive jobseeker support; and
+- (b) has notified MSD, before the changeover, that, after the changeover, P wants, if eligible to do so, to continue to receive jobseeker support.
+
+**Related provisions**
+
+(5) This clause applies—
+
+- (a) despite the rest of this Act, and despite any applicable election made by MSD under [section 224](#DLM6783593), as in force before the changeover; and
+- (b) whether P is entitled to receive the benefit in P’s own right or as the spouse or partner of the person granted the benefit; and
+- (c) whether or not, immediately before the changeover, MSD has reviewed, is reviewing, or is to review, under [subpart 3](#DLM6783773) of Part 6 of this Act, the benefit that P receives; and
+- (d) without affecting whether or how those additional dependent child rules apply, or do not apply, to P, in relation to any dependent child or children, before the changeover.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 91: inserted, on 11 October 2021, by [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
+
+<a id="LMS566684"></a>
+
+#### 92 How MSD must respond to transition period change of circumstances
+
+**Transition period change of circumstances**
+
+(1) This clause applies to a change in a person’s (**P’s**) circumstances that—
+
+- (a) affects, or may affect, all or any of the following:
+  - (i) whether P, or P’s spouse or partner, is entitled to receive a benefit:
+  - (ii) what benefit P, or P’s spouse or partner, is entitled to receive:
+  - (iii) work-preparation obligations imposed on P, or on P’s spouse or partner, under [sections 120 to 125](#DLM6783353):
+  - (iv) whether P, or P’s spouse or partner, falls within the definitions of any of the following terms (*see* [Schedule 2](#DLM6784375)):
+    - (A) part-time work-tested beneficiary:
+    - (B) work-tested sole parent support beneficiary:
+    - (C) work-tested spouse or partner; and
+- (b) occurs in the transition period; and
+- (c) is made known to MSD in the transition period, and by 1 or both of the following means:
+  - (i) P, or P’s spouse or partner, notifying the change under [section 113](#DLM6783340) of this Act:
+  - (ii) use of other information available to, or held by, MSD.
+
+**How MSD must respond to change**
+
+(2) MSD must respond to the change in line with the removal of the policy.
+
+**Related provisions**
+
+(3) This clause applies—
+
+- (a) despite the rest of this Act as in force before the changeover; and
+- (b) whether P is entitled to receive the benefit in P’s own right or as the spouse or partner of the person granted the benefit; and
+- (c) whether MSD’s response occurs before or after the changeover; and
+- (d) whether MSD’s response occurs in or apart from a review by MSD under [subpart 3](#DLM6783773) of Part 6 of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 92: inserted, on 11 October 2021, by [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -15100,6 +15247,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988)
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): [sections 4–8](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS376693), [14](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS376699)
 
