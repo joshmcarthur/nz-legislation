@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2021
+**Version as at:** 14 October 2021
 
 Jerry Mateparae, Governor-General
 
@@ -1570,7 +1570,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 19 November 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/240-veterans-support-amendment-regulations-no-2-2015.md) of the Veterans' Support Amendment Regulations (No 2) 2015 (LI 2015/240).
+- Schedule 1: replaced, on 14 October 2021, by [regulation 4](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542580) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
 
 </details>
 
@@ -1610,7 +1610,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | aortic stenosis | 21/2013 | 22/2013 |
 | aplastic anaemia | 58/2020 | 59/2020 |
 | arachnoid cyst | 91/2015 | 92/2015 |
-| asbestosis | 55/2013 | 56/2013 |
+| asbestosis | 59/2021 | 60/2021 |
 | ascariasis | 9/2017 | 10/2017 |
 | asthma | 31/2021 | 32/2021 |
 | atrial fibrillation and atrial flutter | 49/2014 | 50/2014 |
@@ -1633,7 +1633,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | cerebrovascular accident | 65/2015 | 66/2015 |
 | cervical spondylosis | 66/2014 | 67/2014 |
 | Charcot-Marie-Tooth disease | 21/2015 | 22/2015 |
-| chicken pox | 87/2015 | 88/2015 |
+| chickenpox | 87/2015 | 88/2015 |
 | chilblains | 29/2018 | 30/2018 |
 | chloracne | 62/2020 | 63/2020 |
 | cholelithiasis | 51/2016 | 52/2016 |
@@ -1679,7 +1679,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Dupuytren disease | 9/2019 | 10/2019 |
 | eating disorder | 13/2016 | 14/2016 |
 | electrical injury | 41/2018 | 42/2018 |
-| endometriosis | 41/2012 | 42/2012 |
+| endometriosis | 51/2021 | 52/2021 |
 | epicondylitis | 7/2015 | 8/2015 |
 | epilepsy | 75/2013 | 76/2013 |
 | epileptic seizure | 77/2013 | 78/2013 |
@@ -1698,7 +1698,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | frostbite | 11/2018 | 12/2018 |
 | ganglion | 71/2016 | 72/2016 |
 | gastric ulcer and duodenal ulcer | 61/2015 | 62/2015 |
-| gastro-oesophageal reflux disease | 65/2013 | 66/2013 |
+| gastro-oesophageal reflux disease | 61/2021 | 62/2021 |
 | Gaucher's disease | 27/2015 | 28/2015 |
 | giant cell arteritis | 11/2021 | 12/2021 |
 | gingivitis | 45/2013 | 46/2013 |
@@ -1732,8 +1732,10 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hypersensitivity pneumonitis | 7/2020 | 8/2020 |
 | hypertension | 63/2013 | 64/2013 |
 | hyperthyroidism and thyrotoxicosis | 27/2013 | 28/2013 |
+| hypogonadism | 73/2021 | 74/2021 |
 | hypopituitarism | 11/2019 | 12/2019 |
 | hypothyroidism | 29/2013 | 30/2013 |
+| IgA nephropathy | 63/2021 | 64/2021 |
 | iliotibial band syndrome | 3/2019 | 4/2019 |
 | immersion pulmonary oedema | 34/2017 | 35/2017 |
 | immune thrombocytopaenia | 63/2017 | 64/2017 |
@@ -1741,7 +1743,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | inflammatory bowel disease | 90/2020 | 91/2020 |
 | influenza | 44/2017 | 45/2017 |
 | ingrowing nail | 106/2015 | 107/2015 |
-| inguinal hernia | 5/2013 | 6/2013 |
+| inguinal hernia | 47/2021 | 48/2021 |
 | internal derangement of the knee | 7/2019 | 8/2019 |
 | intervertebral disc prolapse | 43/2016 | 44/2016 |
 | irritable bowel syndrome | 65/2019 | 66/2019 |
@@ -1778,7 +1780,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the lung | 92/2014 | 93/2014 |
 | malignant neoplasm of the nasopharynx | 9/2020 | 10/2020 |
 | malignant neoplasm of the oesophagus | 120/2015 | 121/2015 |
-| malignant neoplasm of the oral cavity, oropharynx and hypopharynx | 1/2013 | 2/2013 |
+| malignant neoplasm of the oral cavity, oropharynx and hypopharynx | 65/2021 | 66/2021 |
 | malignant neoplasm of the ovary | 9/2018 | 10/2018 |
 | malignant neoplasm of the pancreas | 73/2013 | 74/2013 |
 | malignant neoplasm of the prostate | 53/2014 | 54/2014 |
@@ -1793,7 +1795,6 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Marfan syndrome | 25/2015 | 26/2015 |
 | melioidosis | 60/2014 | 61/2014 |
 | Meniere’s disease | 108/2015 | 109/2015 |
-| mesangial IgA glomerulonephritis | 52/2012 | 53/2012 |
 | mesenteric panniculitis | 49/2018 | 50/2018 |
 | mesothelioma | 104/2015 | 105/2015 |
 | methaemoglobinaemia | 17/2019 | 18/2019 |
@@ -1819,7 +1820,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | non-melanotic malignant neoplasm of the skin | 7/2016 | 8/2016 |
 | obstructive and reflux nephropathy | 85/2019 | 86/2019 |
 | olecranon bursitis | 63/2018 | 64/2018 |
-| open-angle glaucoma | 27/2012 | 28/2012 |
+| open-angle glaucoma | 49/2021 | 50/2021 |
 | opisthorchiasis | 45/2016 | 46/2016 |
 | optochiasmatic arachnoiditis | 57/2016 | 58/2016 |
 | osteoarthritis | 61/2017 | 62/2017 |
@@ -1842,7 +1843,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | peripheral neuropathy | 74/2014 | 75/2014 |
 | peritoneal adhesions | 3/2016 | 4/2016 |
 | personality disorder | 17/2018 | 18/2018 |
-| pes planus | 45/2012 | 46/2012 |
+| pes planus | 67/2021 | 68/2021 |
 | photocontact dermatitis | 82/2020 | 83/2020 |
 | pilonidal sinus | 27/2019 | 28/2019 |
 | pinguecula | 118/2015 | 119/2015 |
@@ -1854,7 +1855,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | polymyalgia rheumatica | 19/2016 | 20/2016 |
 | popliteal cyst | 31/2018 | 32/2018 |
 | popliteal entrapment syndrome | 54/2017 | 55/2017 |
-| porphyria cutanea tarda | 43/2012 | 44/2012 |
+| porphyria cutanea tarda | 69/2021 | 70/2021 |
 | posterior adventitial heel bursitis | 47/2019 | 48/2019 |
 | posterior tibialis tendinopathy | 45/2021 | 46/2021 |
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
@@ -1917,6 +1918,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | tooth wear | 52/2017 | 53/2017 |
 | toxic retinopathy | 19/2018 | 20/2018 |
 | toxic vestibulopathy | 88/2020 | 89/2020 |
+| transverse myelitis | 71/2021 | 72/2021 |
 | trigeminal neuralgia | 77/2015 | 78/2015 |
 | trigeminal neuropathy | 79/2015 | 80/2015 |
 | trigger finger | 39/2019 | 40/2019 |
@@ -1930,274 +1932,6 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | warts | 70/2014 | 71/2014 |
 | Wilson's disease | 33/2015 | 34/2015 |
 | Zika virus infection | 15/2018 | 16/2018 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1: amended, on 5 August 2021, by [regulation 4](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510605) of the Veterans' Support Amendment Regulations (No 4) 2021 (LI 2021/181).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(1)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(2)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(3)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(3)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(4)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(4)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(5)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(5)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(6)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(6)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(7)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(7)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(8)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(8)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(9)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(9)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(10)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(10)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(11)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(11)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(12)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(12)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(13)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(13)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(14)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(14)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(15)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(15)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(16)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(16)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(17)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(17)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(18)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(18)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(19)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(19)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(20)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(21)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(21)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(22)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(23)(a)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(23)(b)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 10 June 2021, by [regulation 4(24)](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488192) of the Veterans' Support Amendment Regulations (No 3) 2021 (LI 2021/106).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(1)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(2)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(2)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(3)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(3)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(4)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(4)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(5)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(5)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(6)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(6)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(7)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(7)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(8)(a)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(8)(b)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(9)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 5 March 2021, by [regulation 4(10)](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435818) of the Veterans’ Support Amendment Regulations 2021 (LI 2021/5).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(1)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(2)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(2)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(3)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(3)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(4)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(4)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(5)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(5)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(6)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(6)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(7)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(7)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(8)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(8)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(9)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(9)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(10)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(10)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(11)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(11)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(12)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(12)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(13)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(13)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(14)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(14)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(15)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(15)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(16)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(16)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(17)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(18)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(18)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(19)(a)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(19)(b)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 3 September 2020, by [regulation 4(20)](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375761) of the Veterans’ Support Amendment Regulations (No 2) 2020 (LI 2020/184).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(1)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(1)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(2)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(2)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(3)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(3)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(4)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(4)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(5)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(5)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(6)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(6)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(7)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(7)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(8)(a)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(8)(b)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(9)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(10)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 2 January 2020, by [regulation 4(11)](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286126) of the Veterans’ Support Amendment Regulations (No 4) 2019 (LI 2019/312).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(1)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(2)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(2)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(3)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(3)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(4)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(4)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(5)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(5)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(6)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(6)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(7)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(7)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(8)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(8)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(9)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(9)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(10)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(10)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(11)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(11)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(12)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(12)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(13)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(13)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(14)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(14)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(15)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(16)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(17)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(17)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(18)(a)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 29 August 2019, by [regulation 4(18)(b)](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230783) of the Veterans' Support Amendment Regulations (No 3) 2019 (LI 2019/173).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(1)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(1)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(2)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(2)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(3)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(3)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(4)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(4)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(5)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(6)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(7)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(8)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(8)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(9)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(9)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(10)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(10)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(11)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(11)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(12)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(13)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(13)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(14)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(14)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(15)(a)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 9 May 2019, by [regulation 4(15)(b)](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170391) of the Veterans' Support Amendment Regulations (No 2) 2019 (LI 2019/73).
-- Schedule 1: amended, on 18 October 2018, by [regulation 4(1)](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79332) of the Veterans' Support Amendment Regulations (No 3) 2018 (LI 2018/167).
-- Schedule 1: amended, on 18 October 2018, by [regulation 4(2)](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79332) of the Veterans' Support Amendment Regulations (No 3) 2018 (LI 2018/167).
-- Schedule 1: amended, on 18 October 2018, by [regulation 4(3)](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79332) of the Veterans' Support Amendment Regulations (No 3) 2018 (LI 2018/167).
-- Schedule 1: amended, on 29 June 2018, by [regulation 4(1)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
-- Schedule 1: amended, on 29 June 2018, by [regulation 4(2)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
-- Schedule 1: amended, on 29 June 2018, by [regulation 4(3)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
-- Schedule 1: amended, on 19 January 2018, by [regulation 4(1)](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510008) of the Veterans' Support Amendment Regulations (No 4) 2017 (LI 2017/310).
-- Schedule 1: amended, on 19 January 2018, by [regulation 4(2)](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510008) of the Veterans' Support Amendment Regulations (No 4) 2017 (LI 2017/310).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(1)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(2)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(3)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(4)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(5)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(6)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(7)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(8)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 1 September 2017, by [regulation 4(9)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(1)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(2)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(3)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(4)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(5)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(6)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(7)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(8)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(9)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(10)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(11)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(12)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(13)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(14)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 8 June 2017, by [regulation 4(15)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 December 2016, by [regulation 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 15 September 2016, by [regulation 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 30 June 2016, by [regulation 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) of the Veterans' Support Amendment Regulations (No 3) 2016 (LI 2016/115).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-- Schedule 1: amended, on 24 March 2016, by [regulation 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) of the Veterans' Support Amendment Regulations 2016 (LI 2016/32).
-
-</details>
 
 <a id="DLM6316736"></a>
 
@@ -2343,6 +2077,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hyperthyroidism and thyrotoxicosis |
 | hypopituitarism |
 | hypothyroidism |
+| IgA nephropathy |
 | immune thrombocytopaenia |
 | inflammatory bowel disease |
 | inguinal hernia |
@@ -2384,7 +2119,6 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of unknown primary site |
 | Marfan syndrome |
 | melioidosis |
-| mesangial IgA glomerulonephritis |
 | mesothelioma |
 | methaemoglobinaemia |
 | microscopic polyangiitis |
@@ -2452,6 +2186,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 14 October 2021, by [regulation 5(1)](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542582) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
+- Schedule 2A: amended, on 14 October 2021, by [regulation 5(2)](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542582) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
 - Schedule 2A: amended, on 5 August 2021, by [regulation 5](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510606) of the Veterans' Support Amendment Regulations (No 4) 2021 (LI 2021/181).
 
 </details>
@@ -2591,48 +2327,18 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Veterans' Support Amendment Regulations (No 4) 2021](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510599) (LI 2021/181)
+[Veterans' Support Amendment Regulations (No 5) 2021](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542574) (LI 2021/260)
 
-[Veterans' Support Amendment Regulations (No 3) 2021](../2021/106-veterans-support-amendment-regulations-no-3-2021.md#LMS488180) (LI 2021/106)
+[Veterans' Support Amendment Regulations (No 4) 2021](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510599) (LI 2021/181)
 
 [Veterans’ Support Amendment Regulations (No 2) 2021](../2021/27-veterans-support-amendment-regulations-no-2-2021.md#LMS448255) (LI 2021/27)
 
-[Veterans’ Support Amendment Regulations 2021](../2021/5-veterans-support-amendment-regulations-2021.md#LMS435808) (LI 2021/5)
-
-[Veterans’ Support Amendment Regulations (No 2) 2020](../2020/184-veterans-support-amendment-regulations-no-2-2020.md#LMS375750) (LI 2020/184)
-
 [Veterans’ Support (Abatement) Amendment Regulations 2020](../2020/27-veterans-support-abatement-amendment-regulations-2020.md#LMS310497) (LI 2020/27)
-
-[Veterans' Support Amendment Regulations (No 4) 2019](../2019/312-veterans-support-amendment-regulations-no-4-2019.md#LMS286116) (LI 2019/312)
-
-[Veterans' Support Amendment Regulations (No 3) 2019](../2019/173-veterans-support-amendment-regulations-no-3-2019.md#LMS230771) (LI 2019/173)
-
-[Veterans' Support Amendment Regulations (No 2) 2019](../2019/73-veterans-support-amendment-regulations-no-2-2019.md#LMS170380)(LI 2019/73)
 
 [Veterans' Support Amendment Regulations 2019](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156063) (LI 2019/44)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
-[Veterans’ Support Amendment Regulations (No 3) 2018](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79323) (LI 2018/167)
-
-[Veterans' Support Amendment Regulations (No 2) 2018](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45675) (LI 2018/95)
-
-[Veterans' Support Amendment Regulations (No 4) 2017](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510000) (LI 2017/310)
-
-[Veterans' Support Amendment Regulations (No 3) 2017](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359388) (LI 2017/179)
-
-[Veterans' Support Amendment Regulations (No 2) 2017](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239611) (LI 2017/87)
-
 [Veterans' Support Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) (LI 2017/37)
 
-[Veterans' Support Amendment Regulations (No 5) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) (LI 2016/263)
-
-[Veterans' Support Amendment Regulations (No 4) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) (LI 2016/181)
-
-[Veterans' Support Amendment Regulations (No 3) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) (LI 2016/115)
-
-[Veterans' Support Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) (LI 2016/32)
-
 [Veterans' Support Amendment Regulations (No 3) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) (LI 2015/251)
-
-[Veterans' Support Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/240-veterans-support-amendment-regulations-no-2-2015.md) (LI 2015/240)
