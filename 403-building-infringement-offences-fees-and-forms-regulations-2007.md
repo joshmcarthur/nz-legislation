@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2021-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 October 2021
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 402(1)(y) to (za)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 402(1)(y) to (za)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -181,10 +181,6 @@ The infringement fee(s) is (*or* are) payable within 28 days after \[*date this 
 
 The infringement fee(s) is (*or* are) payable to \[*specify address of enforcement authority*\].
 
-###### Method for payment of infringement fee(s)
-
-Cheques or money orders must be made out to \[*specify enforcement authority*\] and must be crossed and marked “not transferable” or “account payee only”.
-
 Issued by: \[*signature and full name of enforcement officer*\].
 
 **Important:** Please read the summary of rights printed over the page.
@@ -280,9 +276,9 @@ Please read this summary. If you do not understand it, you should consult your l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 14 October 2021, by [regulation 4](../2021/254-building-infringement-offences-fees-and-forms-amendment-regulations-2021.md#LMS542536) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2021 (LI 2021/254).
 - Schedule 2: amended, on 8 June 2015, by [regulation 4(1)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 2: amended, on 8 June 2015, by [regulation 4(2)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
-- Schedule 2: amended, on 8 June 2015, by [regulation 4(3)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 2: amended, on 8 June 2015, by [regulation 4(4)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 2: amended, on 8 June 2015, by [regulation 4(5)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 2: amended, on 8 June 2015, by [regulation 4(6)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
@@ -350,10 +346,6 @@ The infringement fee(s) was (*or* were) payable within 28 days after \[*date inf
 ###### Place for payment of infringement fee(s)
 
 The infringement fee(s) remains (*or* remain) payable to \[*specify address of enforcement authority*\].
-
-###### Method for payment of infringement fee(s)
-
-Cheques or money orders must be made out to \[*specify enforcement authority*\] and must be crossed and marked “not transferable” or “account payee only”.
 
 Issued by: \[*signature and full name of enforcement officer*\].
 
@@ -426,10 +418,10 @@ Please read this summary. If you do not understand it, you should consult your l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 14 October 2021, by [regulation 5](../2021/254-building-infringement-offences-fees-and-forms-amendment-regulations-2021.md#LMS542537) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2021 (LI 2021/254).
 - Schedule 3: amended, on 8 June 2015, by [regulation 5(1)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 3: amended, on 8 June 2015, by [regulation 5(2)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 3: amended, on 8 June 2015, by [regulation 5(3)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
-- Schedule 3: amended, on 8 June 2015, by [regulation 5(4)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 3: amended, on 8 June 2015, by [regulation 5(5)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 - Schedule 3: amended, on 8 June 2015, by [regulation 5(6)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
 
@@ -456,6 +448,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2021](../2021/254-building-infringement-offences-fees-and-forms-amendment-regulations-2021.md#LMS542530) (LI 2021/254)
 
 [Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296868) (LI 2017/137)
 
