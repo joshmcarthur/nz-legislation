@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # International Crimes and International Criminal Court Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/39/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/39/en/2021-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 October 2021
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,6 +40,12 @@ This Act is the International Crimes and International Criminal Court Amendment 
 (2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council.
 
 (3) One or more orders may be made under subsection (2) bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): the rest of this Act brought into force, on 14 October 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/252-international-crimes-and-international-criminal-court-amendment-act-2020.md#LMS539223) of the International Crimes and International Criminal Court Amendment Act 2020 Commencement Order 2021 (LI 2021/252).
+
+</details>
 
 <a id="LMS245070"></a>
 
@@ -1552,18 +1566,20 @@ Replace the [Schedule](../2000/26-international-crimes-and-international-crimina
 >
 > DONE at Rome, this 17th day of July 1998.
 
-**Legislative history**
+**Reprints notes**
 
-2019-11-21 Introduction (Bill 190–1)
+### 1 General
 
-2019-12-03 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a reprint of the International Crimes and International Criminal Court Amendment Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-05-28 Reported from Foreign Affairs, Defence and Trade Committee
+### 2 Legal status
 
-2020-06-24 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-07-22 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2020-08-06 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+### 4 Amendments incorporated in this reprint
+
+[International Crimes and International Criminal Court Amendment Act 2020 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/252-international-crimes-and-international-criminal-court-amendment-act-2020.md#LMS539219) (LI 2021/252)
