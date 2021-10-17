@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2021
+**Version as at:** 17 October 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -57,10 +57,12 @@ In this order, unless the context otherwise requires,—
 - (a) an item (apart from cargo or freight) removed for cleaning, disposal, or re-use from an affected ship or a passenger area of an affected aircraft:
 - (b) an item removed for cleaning, disposal, or re-use from a managed quarantine facility or a managed isolation facility
 
-**affected person**, in relation to a place, means a person—
+**affected person**,—
 
-- (a) who belongs to a group; and
-- (b) who carries out work in any capacity (whether paid or unpaid) at the place
+- (a) in [Part 1A](#LMS573226), means a person described in [clause 12B](#LMS573220); and
+- (b) in the rest of this order, in relation to a place, means a person—
+  - (i) who belongs to a group; and
+  - (ii) who carries out work in any capacity (whether paid or unpaid) at the place
 
 **affected port**, in relation to a place, means a port where a ship arrives from a location outside New Zealand
 
@@ -146,7 +148,7 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **affected aircraft**: inserted, at 11.59 pm on 18 April 2021, by [clause 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4 **affected airport**: replaced, at 11.59 pm on 18 April 2021, by [clause 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 4 **affected item**: inserted, at 11.59 pm on 21 April 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/65-covid-19-public-health-response-required-testing-amendment-order-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
-- Clause 4 **affected person**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **affected person**: replaced, at 11.59 pm on 17 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
 - Clause 4 **affected port**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **aircraft**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 - Clause 4 **aircrew member**: inserted, at 11.59 pm on 4 October 2020, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
@@ -182,7 +184,15 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 6 Application of order
 
-This order applies to the whole of New Zealand.
+(1) [Part 1A](#LMS573226) applies to the alert level 3 area (as defined in [clause 12A](#LMS573219)).
+
+(2) The rest of this order applies to the whole of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: replaced, at 11.59 pm on 17 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
 
 <a id="LMS533722"></a>
 
@@ -375,6 +385,136 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 </details>
 
+<a id="LMS573226"></a>
+
+## Part 1A Testing requirements that apply to affected education services in alert level 3 area
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
+
+<a id="LMS573219"></a>
+
+#### 12A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**affected education service** means—
+
+- (a) an early childhood service, but does not include a playgroup:
+- (b) a registered school:
+- (c) a hostel
+
+**affected person** means a person described in [clause 12B](#LMS573220)
+
+**alert level 3 area** means the area that is for the time being described as such in [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021
+
+**early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**home-based education and care service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**hostel** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**registered school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**vaccinated** has the same meaning as in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12A: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
+
+<a id="LMS573220"></a>
+
+#### 12B Application of this Part
+
+This Part applies to the following persons in the alert level 3 area:
+
+- (a) every employee of an affected education service:
+- (b) every person who performs work or provides a service at an affected education service, including a volunteer or an unpaid worker, who may have contact with children or students in the course of performing the work or providing the service:
+- (c) in the case of a home-based education and care service, every person over the age of 12 years who resides in the home where the home-based education and care service is provided.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12B: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
+
+<a id="LMS573222"></a>
+
+#### 12C Affected persons required to return negative result from COVID-19 test
+
+(1) An affected person who is physically attending or performing work or providing a service onsite at an early childhood service, or a hostel, must provide to the relevant PCBU no later than 26 October 2021—
+
+- (a) a negative result from a test for COVID-19 obtained within the previous 5 days; or
+- (b) proof of a medical exemption under [clause 8(1)](#LMS400345) from the requirement to undergo testing.
+
+(2) An affected person must not physically attend or perform work or provide a service onsite at an affected education service, other than a home-based education and care service, unless the person has provided to the relevant PCBU—
+
+- (a) a negative result from a test for COVID-19 obtained within the previous 5 days; or
+- (b) proof of a medical exemption under [clause 8(1)](#LMS400345) from the requirement to undergo testing.
+
+(3) An affected person who provides a home-based education and care service (the **operator**) must not provide the service after 26 October 2021 unless every affected person who resides in the home where the service is provided has provided to the operator’s relevant PCBU—
+
+- (a) a negative result from a test for COVID-19 obtained within the previous 5 days; or
+- (b) proof of a medical exemption under [clause 8(1)](#LMS400345) from the requirement to undergo testing.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12C: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
+
+<a id="LMS573224"></a>
+
+#### 12D Weekly testing of affected persons not fully vaccinated
+
+(1) This clause applies to an affected person who—
+
+- (a) meets the relevant testing requirement in [clause 12C](#LMS573222); but
+- (b) has not been vaccinated.
+
+(2) In the case of a home-based education and care service,—
+
+- (a) before 1 January 2022, the affected person who provides the service (the **operator**) may continue to physically attend or perform work or provide a service onsite at the service; but
+- (b) paragraph (a) is subject to the condition that every affected person who resides in the home where the service is provided provides to the operator’s relevant PCBU—
+  - (i) a negative result from a test for COVID-19 at least once every 7 days until they have been vaccinated; or
+  - (ii) proof of an exemption under [clause 8(1)](#LMS400345) from the requirement to undergo testing.
+
+(3) Before 1 January 2022, any other affected person may continue to physically attend or perform work or provide a service onsite at an affected education service, subject to the condition that they provide to the relevant PCBU—
+
+- (a) a negative result from a test for COVID-19 at least once every 7 days until they have been vaccinated; or
+- (b) proof of an exemption under [clause 8(1)](#LMS400345) from the requirement to undergo testing.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12D: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
+
+<a id="LMS573225"></a>
+
+#### 12E Application of clauses 7, 9, 10, and 11
+
+(1) [Clause 7](#LMS400344) applies in relation to affected persons under this Part—
+
+- (a) as if the testing centre referred to in [clause 7(1)(a)](#LMS400344) were any community testing centre or other healthcare facility; and
+- (b) as if the testing period referred to in [clause 7(1)(b) and (3)](#LMS400344) were the period specified in [clause 12D](#LMS573224); and
+- (c) with any other necessary modifications.
+
+(2) [Clauses 8(1)](#LMS400345), [9](#LMS400346), [10](#LMS400347), and [11(1), (3), and (4)](#LMS400348) apply in relation to affected persons under this Part with the necessary modifications.
+
+(3) [Clauses 8(2) to (5)](#LMS400345), [11(2)](#LMS400348), and [12 to 14](#LMS429796) do not apply in relation to affected persons under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12E: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+
+</details>
+
 <a id="LMS533785"></a>
 
 ## Part 2 Requirements in relation to recurring saliva testing for COVID-19
@@ -448,11 +588,12 @@ If an affected person chooses to undergo recurring saliva testing for COVID-19 a
 
 #### 15 Infringement offences
 
-A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [13](#LMS533783), or [14](#LMS533784) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [12C](#LMS573222), [12D](#LMS573224), [13](#LMS533783), or [14](#LMS533784) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Clause 15: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 15: amended, at 11.59 pm on 17 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
 
 </details>
 
@@ -582,6 +723,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) (LI 2021/316)
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) (LI 2021/202)
 
