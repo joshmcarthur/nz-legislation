@@ -10,9 +10,9 @@ gazetted: "2016-06-02"
 
 # Teaching Council Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2021-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 22 October 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1567,6 +1567,106 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 </details>
 
+<a id="LMS578480"></a>
+
+## Part 9A Refresh process
+
+<details><summary>Amendment history</summary>
+
+- Part 9A: inserted, on 22 October 2021, by [rule 4](../2021/322-teaching-council-amendment-rules-2021.md#LMS567526) of the Teaching Council Amendment Rules 2021 (LI 2021/322).
+
+</details>
+
+<a id="LMS578471"></a>
+
+#### 66A Application of this Part
+
+This Part applies if—
+
+- (a) a teacher submits an application to renew a relevant practising certificate; and
+- (b) the teacher is unable to satisfy the requirements of [clause 10(6)(a)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171860) of Schedule 3 of the Act; and
+- (c) the Teaching Council must consider whether it is satisfied that the teacher meets the requirements of [clause 10(6)(b)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171860) of Schedule 3 of the Act, including the applicable refresh process specified in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Rule 66A: inserted, on 22 October 2021, by [rule 4](../2021/322-teaching-council-amendment-rules-2021.md#LMS567526) of the Teaching Council Amendment Rules 2021 (LI 2021/322).
+
+</details>
+
+<a id="LMS578476"></a>
+
+#### 66B Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**refresh process**, in relation to a relevant practising certificate, means the requirements specified in [rule 66C](#LMS578477), [66D](#LMS578478), or [66E](#LMS578479) for renewing the relevant practising certificate
+
+**relevant practising certificate** means—
+
+- (a) a provisional practising certificate:
+- (b) a full category 1 practising certificate:
+- (c) a full category 2 practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Rule 66B: inserted, on 22 October 2021, by [rule 4](../2021/322-teaching-council-amendment-rules-2021.md#LMS567526) of the Teaching Council Amendment Rules 2021 (LI 2021/322).
+
+</details>
+
+<a id="LMS578477"></a>
+
+#### 66C Refresh process for renewal of provisional practising certificates
+
+(1) A teacher must complete a new or beginning teacher practice plan before the Teaching Council may issue a renewed provisional practising certificate if the teacher—
+
+- (a) applies to renew their provisional practising certificate; and
+- (b) lacks satisfactory recent teaching experience; and
+- (c) has completed their teaching qualification less than 5 years before their application.
+
+(2) However, unless the Teaching Council grants an exemption, a teacher must complete a teacher education refresh programme before the Teaching Council may issue a renewed provisional practising certificate if the teacher—
+
+- (a) has been unable to gain satisfactory recent teaching experience for a period of 5 years or more; or
+- (b) has held a provisional practising certificate for a period 5 years or more.
+
+<details><summary>Amendment history</summary>
+
+- Rule 66C: inserted, on 22 October 2021, by [rule 4](../2021/322-teaching-council-amendment-rules-2021.md#LMS567526) of the Teaching Council Amendment Rules 2021 (LI 2021/322).
+
+</details>
+
+<a id="LMS578478"></a>
+
+#### 66D Refresh process for renewal of full category 1 practising certificates or full category 2 practising certificates
+
+(1) A teacher must complete a return to practice plan before the Teaching Council may issue a renewed full category 1 practising certificate or a renewed full category 2 practising certificate if the teacher—
+
+- (a) applies to renew their full category 1 practising certificate or full category 2 practising certificate; and
+- (b) lacks satisfactory recent teaching experience.
+
+(2) However, a teacher may be required to complete a teacher education refresh programme before the Teaching Council may issue a renewed full category 1 practising certificate or a renewed full category 2 practising certificate if the teacher has, over a period of 5 years or more, renewed their full category 1 practising certificate or full category 2 practising certificate by means of completing a return to practice plan.
+
+<details><summary>Amendment history</summary>
+
+- Rule 66D: inserted, on 22 October 2021, by [rule 4](../2021/322-teaching-council-amendment-rules-2021.md#LMS567526) of the Teaching Council Amendment Rules 2021 (LI 2021/322).
+
+</details>
+
+<a id="LMS578479"></a>
+
+#### 66E Refresh process for renewal of relevant practising certificates for teachers who taught overseas and lack satisfactory recent teaching experience
+
+Despite anything in [rules 66C](#LMS578477) and [66D](#LMS578478), unless the Teaching Council grants an exemption, a teacher must complete a teacher education refresh programme before the Teaching Council may issue a relevant practising certificate if the teacher—
+
+- (a) applies to renew a relevant practising certificate; and
+- (b) has taught overseas in a role (or roles) that is (or are) not equivalent to a teaching position in New Zealand; and
+- (c) lacks satisfactory recent teaching experience.
+
+<details><summary>Amendment history</summary>
+
+- Rule 66E: inserted, on 22 October 2021, by [rule 4](../2021/322-teaching-council-amendment-rules-2021.md#LMS567526) of the Teaching Council Amendment Rules 2021 (LI 2021/322).
+
+</details>
+
 <a id="DLM6851924"></a>
 
 ## Part 10 Revocations
@@ -1666,7 +1766,7 @@ Date of notification in *Gazette*: 2 June 2016.
 
 ### 1 General
 
-This is a reprint of the Education Council Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a reprint of the Teaching Council Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -1677,6 +1777,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Teaching Council Amendment Rules 2021](../2021/322-teaching-council-amendment-rules-2021.md#LMS567510) (LI 2021/322)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
