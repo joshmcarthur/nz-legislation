@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2021-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2021-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2021
+**Version as at:** 22 October 2021
 
 Patsy Reddy, Governor-General
 
@@ -5119,7 +5119,7 @@ No further provision is necessary to give effect to decisions made by the Minist
 
 ###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
 
-The Minister for the Environment has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the relevant Ministers, Auckland Council, and Auckland Transport. The Minister accepted the application for the following reasons:
+The Minister for the Environment has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the relevant Ministers, the Tauranga City Council, and the Bay of Plenty Regional Council. The Minister accepted the application for the following reasons:
 
 - the project will help to achieve the purpose of the Act:
 - the project will have positive effects on social well-being by providing more user-friendly and fit-for-purpose justice facilities:
@@ -5128,6 +5128,227 @@ The Minister for the Environment has accepted this application for referral. The
   - 40 full-time equivalent permanent jobs to be provided after that period ends:
 - the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any adverse effects arising from the project, and proposed mitigation measures, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 29: amended, on 22 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578051"></a>
+
+## Schedule 30 Oruku Landing
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578039"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578041"></a>
+
+#### 1 Name of project
+
+The name of the project is Oruku Landing (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 1: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578042"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Northland Development Corporation Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 2: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578043"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to construct and operate the following in Whangārei:
+
+- (a) a hotel and entertainment precinct:
+- (b) a marina:
+- (c) a mixed-use residential and commercial development.
+
+(2) The project may occur in stages, which may progress concurrently.
+
+(3) The development will include—
+
+- (a) a hotel that—
+  - (i) is approximately 22 metres high; and
+  - (ii) contains approximately 132 rooms for accommodation; and
+  - (iii) contains a restaurant, a bar, and a swimming pool; and
+  - (iv) has a section that is cantilevered above the water of the coastal marine area; and
+- (b) a mixed-use building that—
+  - (i) is approximately 18.5 metres high; and
+  - (ii) contains approximately 17 residential units, retail and commercial tenancies, and a car park for approximately 190 vehicles; and
+- (c) a marina that is located in the coastal marine area and provides for approximately 29 berths and a ferry terminal; and
+- (d) a multi-purpose conference and events centre that—
+  - (i) is approximately 16.5 metres high; and
+  - (ii) contains a hall, a theatre, back-of-house facilities, meeting rooms, a cafe, and other associated facilities; and
+- (e) a public plaza that is located between the hotel and the conference and events centre; and
+- (f) infrastructure for three waters services; and
+- (g) roads; and
+- (h) a section of the existing Hātea Loop walkway boardwalk that is widened and cantilevered partially above the water of the coastal marine area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 3: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578044"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) demolishing buildings and structures:
+- (b) clearing vegetation, including removing mangroves:
+- (c) carrying out earthworks and disturbing potentially contaminated soils:
+- (d) disturbing the coastal marine area, including by excavating and dredging the seabed for the purpose of constructing a marina:
+- (e) removing dredged material from the coastal marine area and depositing it onto other land:
+- (f) constructing buildings and structures on land, including in the coastal marine area:
+- (g) occupying the coastal marine area with a marina, a section of the Hātea Loop walkway boardwalk, and a section of a hotel:
+- (h) discharging stormwater and contaminants into the coastal marine area:
+- (i) constructing parking facilities in a mixed-use building:
+- (j) constructing or upgrading infrastructure for three waters services:
+- (k) constructing or upgrading roads:
+- (l) upgrading the Hātea Loop walkway boardwalk:
+- (m) constructing signage:
+- (n) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (m); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS578043) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 4: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578045"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 44 Riverside Drive, Whangārei.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 5: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578046"></a>
+
+#### 6 Further information to be submitted
+
+The following information must be submitted to the panel with any consent application relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) a planning assessment, including consideration (with supporting information) of the New Zealand Coastal Policy Statement 2010 (including Policies 6, 24, and 26 of that statement):
+- (b) a coastal hazard assessment, including—
+  - (i) information on how the climate change scenario used by the authorised person to determine appropriate finished floor levels aligns with guidance in *Coastal Hazards and Climate Change: Guidance for Local Government* (Ministry for the Environment, December 2017, ME 1341) on proposals to intensify an existing development or to change land use (*see* sections 5.6 and 5.7); and
+  - (ii) information on the effects of the project on natural hazards; and
+  - (iii) consideration of the fact that part of the project site is in Coastal Flood Hazard Zone 3 (100 years + Rapid Sea Level Rise Scenario), as shown on the Northland Regional Council’s coastal hazard maps (*see* link to maps at https://www.nrc.govt.nz/environment/river-flooding-and-coastal-hazards/coastal-hazards/update-to-coastal-hazard-maps/):
+- (c) an assessment of the potential greenhouse gas emissions resulting from the project, including—
+  - (i) information on the emissions resulting from the project, including from transport to or from the hotel or to or from the conference and events centre; and
+  - (ii) an assessment of options (additional to the solar panels or green roofs already included in the design of the hotel) to avoid, remedy, or mitigate those emissions:
+- (d) an integrated transport assessment, including—
+  - (i) an assessment of how the project will support both public modes of transport and active modes of transport (such as cycling and walking); and
+  - (ii) details of end-of-trip facilities at the project site to facilitate the use of bicycles, scooters, and electric vehicles (for example, changing facilities for cyclists, parking or storage facilities, and electric charging facilities); and
+  - (iii) modelling to determine traffic delays and queuing that may be connected with the intersection of Riverside Drive and Punga Grove Avenue (where traffic lights are to be installed):
+- (e) an assessment of the existing capacity of the infrastructure for three waters services, including consideration of the anticipated demand for land-based water and wastewater services associated with the proposed marina:
+- (f) evidence of easements or other access arrangements that confirms the authorised person’s right to access land in the project site that is not vested in it (including land in Part Lot 3 DP 50078).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 6: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578047"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act:
+
+- (a) representatives of Terenga Parāoa Marae:
+- (b) representatives of Ngāraratunua Marae:
+- (c) representatives of Takahiwai Marae:
+- (d) representatives of Pehiāweri Marae:
+- (e) representatives of Toetoe Marae:
+- (f) representatives of Te Rūnanga o Ngāti Whātua:
+- (g) representatives of Ngāti Kahu o Torongare hapū:
+- (h) the persons appointed by that hapū to the Oruku Landing governance committee established by the authorised person (including the person appointed by the hapū as a cultural design representative):
+- (i) the Minister for Economic and Regional Development:
+- (j) the Minister of Tourism.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 7: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578048"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 8: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578049"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021 (LI 2021/321).
+
+</details>
+
+<a id="LMS578050"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+Having considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers, local authorities, and iwi authorities, the Minister for the Environment has accepted this application for referral for the following reasons:
+
+- the project will help to achieve the purpose of the Act:
+- the project will have positive effects on social well-being by—
+  - providing a range of employment opportunities and flow-on economic benefits; and
+  - maintaining and enhancing public access to and enjoyment of the coastal marine area:
+- the project will provide up to—
+  - 395 direct full-time equivalent jobs per year over a 3-year construction period; and
+  - 223 direct part-time jobs per year over the construction period; and
+  - 123 direct full-time equivalent permanent jobs after the construction period ends:
+- the project will have positive effects on the local economy by bringing approximately $376 million into the local construction, tourism, and hospitality industries, which have been affected by COVID-19:
+- the project will increase housing supply through the construction of approximately 17 residential units:
+- the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any effects arising from the project, and proposed measures to mitigate adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -5150,6 +5371,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/321-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) (LI 2021/321)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/240-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-11.md) (LI 2021/240)
 
