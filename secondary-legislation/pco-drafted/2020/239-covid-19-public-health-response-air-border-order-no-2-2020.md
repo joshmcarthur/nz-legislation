@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 2021
+**Version as at:** 25 October 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -342,6 +342,46 @@ Nothing in this order limits or affects the immunities of any foreign military a
 
 - Clause 7D: inserted, at 11.59 pm on 18 April 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 7D(4): inserted, at 11.59 pm on 26 July 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
+
+</details>
+
+<a id="LMS580662"></a>
+
+## Part 1B Vaccination requirements
+
+<details><summary>Amendment history</summary>
+
+- Part 1B: inserted, at 11.59 pm on 25 October 2021, pursuant to [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/327-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-11-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 11) 2021 (LI 2021/327).
+
+</details>
+
+<a id="LMS580661"></a>
+
+#### 7G Director-General may grant exemption
+
+(1) The Director-General may, on the application of a person, exempt the person from the requirements in clause 7E(2).
+
+(2) The Director-General must not grant an exemption under subclause (1) unless the Director-General is satisfied that—
+
+- (a) the person has not satisfied the vaccination requirement because there is limited access to a COVID-19 vaccine in the place where the person has spent the 6 months before the date their journey to New Zealand began; or
+- (b) the person is travelling with a family member who is a New Zealand citizen and has not had sufficient time to satisfy the vaccination requirement before their journey to New Zealand began.
+
+(3) The Director-General must give the applicant written notice of the outcome of the application.
+
+(4) In this clause,—
+
+**dependent child** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
+
+**family member** in relation to a person, means—
+
+- (a) a spouse, civil union partner, or de facto partner of the person:
+- (b) a dependent child of the person:
+- (c) a parent of the person:
+- (d) a sibling of the person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7G: inserted, at 11.59 pm on 25 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/327-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-11-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 11) 2021 (LI 2021/327).
 
 </details>
 
@@ -1911,6 +1951,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/327-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-11-2021.md) (LI 2021/327)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/209-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-10-2021.md) (LI 2021/209)
 
