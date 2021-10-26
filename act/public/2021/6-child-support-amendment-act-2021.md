@@ -9,11 +9,19 @@ assent: "2021-03-24"
 
 # Child Support Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/6-child-support-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/6/en/2021-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/6-child-support-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/6/en/2021-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 October 2021
 
 **Assent:** 24 March 2021
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,6 +46,12 @@ This Act is the Child Support Amendment Act 2021.
 (5) In this section, **provision** includes any item, or any part of an item, in any of the schedules of this Act.
 
 (6) An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): sections 5, 6, 18 to 22, 23(2) to (4), 24 to 32, 34 to 37, 40, 41, and 55 brought into force, on 26 October 2021, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2021/301-child-support-amendment-act-2021-commencement-order-2021.md#LMS552690) of the Child Support Amendment Act 2021 Commencement Order 2021 (LI 2021/301).
+
+</details>
 
 <a id="LMS301930"></a>
 
@@ -944,20 +958,20 @@ Heading to [section 40](../1991/142-child-support-act-1991.md#DLM254018)
 >
 > The amendment to section 152B made by section 55 of the 2021 Amendment Act applies to all child support years, regardless of the period in which the liability to pay financial support arose or when an amount of financial support became due and payable.
 
-**Legislative history**
+**Reprints notes**
 
-2020-03-11 Introduction (Bill 228–1)
+### 1 General
 
-2020-05-06 First reading and referral to Social Services and Community Committee
+This is a reprint of the Child Support Amendment Act 2021 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2021-03-04 Reported from Social Services and Community Committee (Bill 228–2)
+### 2 Legal status
 
-2021-03-11 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2021-03-16 Committee of the whole House
+### 3 Editorial and format changes
 
-2021-03-18 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2021-03-24 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+[Child Support Amendment Act 2021 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/301-child-support-amendment-act-2021-commencement-order-2021.md#LMS552686) (LI 2021/301)
