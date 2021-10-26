@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2021
+**Version as at:** 26 October 2021
 
 **Assent:** 18 December 1991
 
@@ -413,7 +413,7 @@ The objects of this Act are—
 
 - (a) is under the age of 18, or is aged 18 and enrolled at and attending a school; and
 - (b) is not living with another person in a marriage, civil union or de facto relationship; and
-- (c) is not financially independent; and
+- (c) in the case of a person aged 16 or older, is not financially independent; and
 - (d) is a New Zealand citizen or is ordinarily resident in New Zealand.
 
 (2) In subsection (1)(a), **school** means—
@@ -423,16 +423,17 @@ The objects of this Act are—
 
 (3) A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
 
-(4) In relation to the child support year commencing on 1 April 2015, subsection (1) must be read as if the whole of paragraph (a) were replaced by a reference to a child under 19 years of age.
+(4) However, the latest that a child qualifies for child support is 31 December in the year in which they turn 18, regardless of whether they are still enrolled at and attending a school after that date.
 
 <details><summary>Amendment history</summary>
 
 - Section 5(1)(a): replaced, on 1 April 2015, by [section 9(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(1)(c): amended, on 26 October 2021, by [section 5(1)](../2021/6-child-support-amendment-act-2021.md#LMS301932) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 5(1)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 5(2): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 5(2)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5(3): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 5(4): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(4): replaced, on 26 October 2021, by [section 5(2)](../2021/6-child-support-amendment-act-2021.md#LMS301932) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -893,14 +894,47 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (2) If a parent becomes liable to pay child support to a person in relation to a child under a formula assessment, any existing liability of that parent to pay child support to the person in relation to that child under any voluntary agreement is suspended between the commencement of liability to pay under the formula assessment and the end of that liability.
 
-(3) If the Commissioner receives an application for a formula assessment that names a person as a parent of a qualifying child (**person P**), but person P is not at that time a parent of the child within the meaning of [section 7](#DLM253518), then, if the application is otherwise properly completed, liability by person P to pay child support in respect of the child starts from the day on which the application was received if—
+(3) Subsection (4) applies if the Commissioner receives an application for a formula assessment that names a person as a parent of a qualifying child (**person P**), but person P is not at that time a parent of the child within the meaning of [section 7](#DLM253518), if all of the following conditions are met:
 
-- (a) a court later declares person P to be the parent of the child, or person P is later declared to be a parent of the child by an order made by a court or a public authority in an overseas jurisdiction; and
-- (b) the Commissioner determines under this Part that person P is a liable parent of the child.
+- (a) a New Zealand court, or a court or public authority of any overseas jurisdiction, later finds person P to be a parent of the child:
+- (b) the Commissioner determines under this Part that person P is a liable parent of the child:
+- (c) the application is otherwise properly completed.
+
+(4) Liability by person P to pay child support under a formula assessment in respect of the child starts—
+
+- (a) on the day on which the application is received by the Commissioner if—
+  - (i) the application for the finding referred to in subsection (3)(a) (the **order**) is made no later than 60 days after the Commissioner receives the application for a formula assessment; and
+  - (ii) the Commissioner receives the order no later than 60 days after the order is made; or
+- (b) on the day on which the application is received by the Commissioner, if the Commissioner is satisfied that the time limits in paragraph (a) were not met because there was a reasonable cause; or
+- (c) on the day on which the Commissioner receives the order, in any other case.
+
+(5) Subsection (6) applies if the Commissioner receives an application for a formula assessment that names a person as a parent of a qualifying child (**person P**), but person P is not at that time a parent of the child within the meaning of [section 7](#DLM253518), if all of the following conditions are met:
+
+- (a) person P later, in any proceeding before any court in New Zealand, or before any court or public authority in an overseas jurisdiction, acknowledges that they are a parent of the child and a court has not made a finding of paternity of the child that is to the contrary of that acknowledgment:
+- (b) the Commissioner determines under this Part that person P is a liable parent of the child:
+- (c) the application is otherwise properly completed.
+
+(6) Liability by person P to pay child support under a formula assessment in respect of the child starts—
+
+- (a) on the day on which the application is received by the Commissioner if—
+  - (i) the acknowledgment is made no later than 60 days after the Commissioner receives the application for a formula assessment; and
+  - (ii) the Commissioner receives the acknowledgment no later than 60 days after it is made; or
+- (b) on the day on which the application is received by the Commissioner, if the Commissioner is satisfied that the time limits in paragraph (a) were not met because there was a reasonable cause; or
+- (c) on the day on which the Commissioner receives the acknowledgment, in any other case.
+
+(7) For the purposes of this section, **reasonable cause** means an event or circumstance in relation to an applicant that—
+
+- (a) is beyond the control of the applicant, including a serious illness, an accident, or a disaster; and
+- (b) caused, in the opinion of the Commissioner, the time limits not to be met.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 19(3): replaced, on 26 October 2021, by [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 19(4): inserted, on 26 October 2021, by [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 19(5): inserted, on 26 October 2021, by [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 19(6): inserted, on 26 October 2021, by [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 19(7): inserted, on 26 October 2021, by [section 6](../2021/6-child-support-amendment-act-2021.md#LMS301933) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -2637,6 +2671,31 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 
 </details>
 
+<a id="LMS580779"></a>
+
+#### 81A Amendments of assessments arising from living circumstances existing at time initial assessment made
+
+(1) This section applies if—
+
+- (a) the Commissioner made an assessment on the basis that certain living circumstances existed at the time of assessment; and
+- (b) the recipient of the assessment advises the Commissioner that the circumstances did not exist at the time of assessment; and
+- (c) [section 82](#DLM254391) does not apply.
+
+(2) The Commissioner may backdate any amendment made under [section 87](#DLM254702) to the time when the assessment begins if the recipient of the assessment advises the Commissioner within the period of 28 days beginning with the date of the notice of assessment.
+
+(3) The Commissioner may also backdate any amendment made under [section 87](#DLM254702) to the time when the assessment begins if the recipient of the assessment—
+
+- (a) is a liable parent, and the backdating has the effect of increasing the amount of the parent’s child support liability:
+- (b) is a receiving carer, and the backdating has the effect of decreasing the amount of child support payable in respect of that carer.
+
+(4) Otherwise, an amendment of the assessment under [section 87](#DLM254702) is effective only from the date on which the recipient advises the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 26 October 2021, by [section 18](../2021/6-child-support-amendment-act-2021.md#LMS301942) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
 <a id="DLM254391"></a>
 
 #### 82 Parents and receiving carers to advise Commissioner of changes
@@ -2781,6 +2840,8 @@ that person—
 
 and the Commissioner shall fix that date as the new due date for payment.
 
+(7) This section is subject to [section 87A](#LMS580782).
+
 Child Support (Assessment) Act 1989 s 75 (Aust)
 
 <details><summary>Amendment history</summary>
@@ -2792,6 +2853,42 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 - Section 87(3)(ea): amended, on 26 September 2006, by [section 16(2)](../2006/42-child-support-amendment-act-2006.md#DLM380693) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 87(6)(a): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 87(6)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 87(7): inserted, on 26 October 2021, by [section 19](../2021/6-child-support-amendment-act-2021.md#LMS304199) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS580782"></a>
+
+#### 87A Four-year time bar for amendment of certain assessments
+
+(1) Despite [section 87](#DLM254702), the Commissioner may amend an assessment only—
+
+- (a) before the expiry of the fourth child support year after the end of the child support year in which the assessment was given; or
+- (b) as a result of information or an application that was received by the Commissioner before the expiry of that fourth child support year; or
+- (c) if an exception in subsection (2) or (3) applies.
+
+(2) An exception applies if—
+
+- (a) the Commissioner is of the opinion that information provided by a person is fraudulent or wilfully misleading; or
+- (b) the Commissioner is of the opinion that information provided by a person does not mention income that is of a particular nature, or that was derived from a particular source, and in respect of which information is required to be provided; or
+- (c) an assessment is made under [subpart 4](#DLM254798) of Part 5A (which relates to victims of sex offences).
+
+(3) An exception also applies if—
+
+- (a) a liable person, child, or payee to whom the assessment relates has died; or
+- (b) a person is not a parent of the child; or
+- (c) reassessment is necessary to avoid double liability of a liable person who has paid financial support in an overseas jurisdiction in respect of the same child or payee and period; or
+- (d) a court order is received that applies to an earlier period; or
+- (e) a new assessment is made in relation to a qualifying child (for example, because a paternity order is provided) and it results in a reassessment of an existing child support assessment in relation to another qualifying child or children; or
+- (f) the Commissioner did not meet the requirements of [section 88](#DLM254708) (which relates to notice of assessment) or [section 89](#DLM254710) (which relates to notification).
+
+(4) This section does not otherwise restrict rights in respect of review, objection, or appeal under other Parts of this Act.
+
+1994 No 166 [s 108](../1994/166-tax-administration-act-1994.md#DLM354691)
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 26 October 2021, by [section 20](../2021/6-child-support-amendment-act-2021.md#LMS301943) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -2807,11 +2904,13 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
   - (ii) the respective amounts payable in respect of different receiving carers; and
 - (c) at the beginning of each later child support year.
 
-(2) As a minimum, the notice of assessment must set out, in relation to each qualifying child to whom the notice relates, the matters identified in section 88A so far as they are relevant to the assessment as it applies in respect of the child.
+(2) As a minimum, the notice of assessment must set out, in relation to each qualifying child to whom the notice relates, the matters identified in [section 88A](#DLM6439542) so far as they are relevant to the assessment as it applies in respect of the child.
 
 (2A) However, in no case may a notice of assessment reveal any more detail about another person who is a parent or carer than the person’s name (subject to subsection (5)) and, in relation to a qualifying child, the person’s proportion of care and care cost percentage.
 
 (3) Without limiting subsection (2), the notice of assessment must contain sufficient information to enable the recipient to exercise his or her rights to object under [section 90](#DLM255121) or [91](#DLM255129).
+
+(3A) Any notice of assessment to which [section 81A(2)](#LMS580779) could apply must specifically draw the attention of the recipient to the 28-day time limit for advising the Commissioner of any living circumstances that existed at the time when the assessment was made but that appear not to have been taken into account by the Commissioner.
 
 (4) The notice must also include, or be accompanied by, statements that specifically draw to the attention of the recipient the recipient's right to—
 
@@ -2829,6 +2928,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 - Section 88: replaced, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 88(2): replaced, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88(2A): inserted, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88(3A): inserted, on 26 October 2021, by [section 21](../2021/6-child-support-amendment-act-2021.md#LMS301944) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 88(4)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -2950,6 +3050,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 (1) This Part provides for exemptions from the payment of financial support in the following cases:
 
 - (a) for hospital patients, in respect of periods of long-term hospitalisation, if certain income criteria are met:
+- (aa) for persons suffering from long-term periods of illness, if certain income criteria are met:
 - (b) for prisoners, in respect of periods of long-term imprisonment, if certain income criteria are met:
 - (c) for liable parents under the age of 16 years, if certain income criteria are met:
 - (d) for victims of sex offences, regardless of income.
@@ -2961,6 +3062,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 89A: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89A(1)(aa): inserted, on 26 October 2021, by [section 22](../2021/6-child-support-amendment-act-2021.md#LMS301946) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -2976,6 +3078,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a patient in a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; or
 - (b) a resident in a treatment centre within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041); or
+- (c) a person in an overseas jurisdiction who is equivalent to a patient referred to in paragraph (a) or to a resident referred to in paragraph (b)
 
 **income**—
 
@@ -2989,6 +3092,8 @@ In this Part, unless the context otherwise requires,—
 - (a) means the continuous period during which a person is a hospital patient; and
 - (b) includes any lawful absence of the person from the hospital for not more than 7 days, or any other period that is, in the opinion of the Commissioner, reasonable in the circumstances of the case
 
+**period of illness** means the continuous period during which a person is suffering from an illness or injury
+
 **period of imprisonment**—
 
 - (a) means the continuous period during which a person is a prisoner; and
@@ -2997,7 +3102,8 @@ In this Part, unless the context otherwise requires,—
 **prisoner** means a person who is, for the time being,—
 
 - (a) in the legal custody of the Superintendent of any penal institution as defined in the Penal Institutions Act 1954; or
-- (b) in legal custody under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
+- (b) in legal custody under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); or
+- (c) in legal custody in an overseas jurisdiction that is equivalent to legal custody referred to in paragraph (a) or (b)
 
 **relevant minimum annual rate of financial support** means, in relation to a child support year,—
 
@@ -3010,27 +3116,32 @@ In this Part, unless the context otherwise requires,—
 
 - Section 89B: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89B **hospital patient** paragraph (b): replaced, on 1 April 2021, by [section 23(1)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89B **hospital patient** paragraph (c): inserted, on 26 October 2021, by [section 23(2)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B **income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B **period of illness**: inserted, on 26 October 2021, by [section 23(3)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89B **prisoner** paragraph (c): inserted, on 26 October 2021, by [section 23(4)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B **social security benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
 <a id="DLM254738"></a>
 
-### Subpart 2 Exemptions for hospital patients, prisoners, and persons under 16 years
+### Subpart 2 Exemptions for hospital patients, persons suffering from long-term periods of illness, prisoners, and persons under 16 years
 
 <details><summary>Amendment history</summary>
 
 - Subpart 2: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Subpart 2 heading: amended, on 26 October 2021, by [section 24](../2021/6-child-support-amendment-act-2021.md#LMS302037) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
-### Exemption for hospital patients
+### Exemption for hospital patients and persons suffering from long-term periods of illness
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Heading: amended, on 26 October 2021, by [section 25](../2021/6-child-support-amendment-act-2021.md#LMS304206) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -3042,7 +3153,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the person's income for that whole period, or that part, will be or was nil, or will be or was calculated only from income consisting solely of—
   - (i) income from investments; or
-  - (ii) a social security benefit payable to the person at the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients; and
+  - (ii) a social security benefit payable to the person at the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients or an equivalent benefit in an overseas jurisdiction; and
 - (b) the person's income from investments (if any) during that whole period, or that part, did not or will not—
   - (i) exceed an average amount per week in that whole period, or that part, that is equal to the relevant minimum annual rate of financial support, divided by 52; and
   - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period or that part, the relevant minimum annual rate of financial support; and
@@ -3055,8 +3166,32 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89C: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89C(1)(a)(ii): amended, on 26 October 2021, by [section 26](../2021/6-child-support-amendment-act-2021.md#LMS302038) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89C(1)(a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 89C(1A): inserted, on 1 April 2014, by [section 18](../2013/12-child-support-amendment-act-2013.md#DLM4837640) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="LMS580811"></a>
+
+#### 89CA Exemption for persons suffering from long-term periods of illness
+
+(1) A liable person is eligible for an exemption from the payment of financial support for the whole, or a part, of a long-term period of illness of that person if—
+
+- (a) the person’s income for that whole period, or that part, will be, or was, nil or will be, or was, calculated only from income consisting solely of income from investments; and
+- (b) the person’s income from investments (if any) during that whole period, or that part, did not, or will not,—
+  - (i) exceed an average amount per week in that whole period, or that part, that is equal to the relevant minimum annual rate of financial support, divided by 52; and
+  - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period, or that part, the relevant minimum annual rate of financial support; and
+- (c) the long-term period of illness results in the person being unable to engage in paid work; and
+- (d) the person applies for the exemption in accordance with [section 89H](#DLM254759).
+
+(2) For the purposes of subsection (1)(a), a liable person’s income during a long-term period of illness does not include any amounts received by the person during that period for, or in respect of, any time up to and including the day on which the long-term period of illness began.
+
+(3) This section is subject to [sections 89F](#DLM254750) and [89G](#DLM254756).
+
+<details><summary>Amendment history</summary>
+
+- Section 89CA: inserted, on 26 October 2021, by [section 27](../2021/6-child-support-amendment-act-2021.md#LMS302039) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -3076,7 +3211,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the person’s income for the whole period, or that part, will be or was nil or will include or included no income other than income from—
   - (i) investments:
-  - (ii) employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004; and
+  - (ii) employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004 or equivalent employment in an overseas jurisdiction; and
 - (b) the person's income from investments (if any) during that whole period, or that part, did not or will not—
   - (i) exceed an average amount per week in that whole period, or that part, that is equal to the relevant minimum annual rate of financial support, divided by 52; and
   - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period or that part, the relevant minimum annual rate of financial support; and
@@ -3090,6 +3225,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 89D: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89D(1)(a): replaced (with effect on 1 April 2017), on 29 March 2018, by [section 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 89D(1)(a)(ii): amended, on 26 October 2021, by [section 28](../2021/6-child-support-amendment-act-2021.md#LMS302040) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89D(1A): inserted, on 1 April 2014, by [section 19](../2013/12-child-support-amendment-act-2013.md#DLM4837641) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -3137,13 +3273,16 @@ In this Part, unless the context otherwise requires,—
 (1) An exemption under this subpart does not apply at any time during the whole of a child support year if,—
 
 - (a) at any time during the relevant period,—
-  - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients; or
-  - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income (subject to [sections 89C(1A)](#DLM254741) and 89D(1A)) other than from investments, or employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004; or
+  - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 or an equivalent benefit in an overseas jurisdiction as payable to long-term hospital patients; or
+  - (ia) in the case of an exemption under [section 89CA](#LMS580811), the person receives any income (subject to section 89CA(2)) other than from investments; or
+  - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income (subject to section 89D(1A)) other than from investments or from employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004 or equivalent employment in an overseas jurisdiction; or
 - (b) the person receives income from investments during the relevant period that—
   - (i) exceeds, if the relevant period is less than a full child support year in duration, an average amount per week in the relevant period that is equal to the relevant minimum annual rate of financial support, divided by 52; or
   - (ii) exceeds, if the relevant period is a full child support year in duration, the relevant minimum annual rate of financial support.
 
 (2) However, in the case of an exemption under [section 89C](#DLM254741), if a liable person is receiving a higher rate benefit at the start of that person's hospitalisation, that benefit does not prevent the exemption from applying after the person stops receiving that benefit for the whole or a part of the rest of the child support year in which that person became a hospital patient.
+
+(2A) Also, in the case of an exemption under [section 89CA](#LMS580811), if a liable person is receiving a benefit at the start of that person’s period of illness, that benefit does not prevent the exemption from applying after the person stops receiving that benefit for the whole, or a part of, the rest of the child support year in which that exemption applies.
 
 (3) For the purposes of this section,—
 
@@ -3152,17 +3291,21 @@ In this Part, unless the context otherwise requires,—
 **relevant period**, in relation to a child support year,—
 
 - (a) in the case of an exemption under [section 89C](#DLM254741), means the period of hospitalisation that is in the child support year and during which the person would, but for an exemption under this subpart, be liable to pay financial support; and
+- (aa) in the case of an exemption under [section 89CA](#LMS580811), means the period of illness that is in the child support year and during which the person would, but for an exemption under this subpart, be liable to pay financial support; and
 - (b) in the case of an exemption under [section 89D](#DLM254744), means the period of imprisonment that is in the child support year and during which the person would, but for an exemption under this subpart, be liable to pay financial support; and
 - (c) in the case of an exemption under [section 89E](#DLM254747), means the period before the person turns 16 that is in the child support year and during which the person would, but for an exemption under this subpart, be liable to pay child support.
 
 <details><summary>Amendment history</summary>
 
 - Section 89F: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89F(1)(a)(i): amended, on 26 October 2021, by [section 29(1)](../2021/6-child-support-amendment-act-2021.md#LMS302041) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89F(1)(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 89F(1)(a)(i): amended, on 1 April 2014, by [section 19A(1)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 89F(1)(a)(ii): amended (with effect on 1 April 2017), on 29 March 2018, by [section 405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 89F(1)(a)(ii): amended, on 1 April 2014, by [section 19A(2)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(1)(a)(ia): inserted, on 26 October 2021, by [section 29(2)](../2021/6-child-support-amendment-act-2021.md#LMS302041) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89F(1)(a)(ii): replaced, on 26 October 2021, by [section 29(3)](../2021/6-child-support-amendment-act-2021.md#LMS302041) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89F(2A): inserted, on 26 October 2021, by [section 29(4)](../2021/6-child-support-amendment-act-2021.md#LMS302041) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89F(3) **higher rate benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 89F(3) **relevant period** paragraph (aa): inserted, on 26 October 2021, by [section 29(5)](../2021/6-child-support-amendment-act-2021.md#LMS302041) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -3173,6 +3316,7 @@ In this Part, unless the context otherwise requires,—
 (1) An exemption under this subpart does not apply at any time after—
 
 - (a) the day on which the relevant period of hospitalisation ends (in the case of an exemption under [section 89C](#DLM254741)):
+- (aa) the day on which the relevant period of illness ends (in the case of an exemption under [section 89CA](#LMS580811)):
 - (b) the day on which the relevant period of imprisonment ends (in the case of an exemption under [section 89D](#DLM254744)):
 - (c) the day on which the person turns 16 (in the case of an exemption under [section 89E](#DLM254747)).
 
@@ -3181,11 +3325,14 @@ In this Part, unless the context otherwise requires,—
 (3) If an application for an exemption under—
 
 - (a) [section 89C](#DLM254741) is made under [section 89H](#DLM254759) after the day on which the relevant period of hospitalisation ends, the exemption does not apply at any time before the commencement of this section:
+- (aa) [section 89CA](#LMS580811) is made under [section 89H](#DLM254759) after the day on which the relevant period of illness ends, the exemption does not apply at any time before the commencement of this paragraph:
 - (b) [section 89E](#DLM254747) is made under [section 89H](#DLM254759) after the day on which the person turns 16, the exemption does not apply at any time before the commencement of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 89G: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89G(1)(aa): inserted, on 26 October 2021, by [section 30(1)](../2021/6-child-support-amendment-act-2021.md#LMS302042) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89G(3)(aa): inserted, on 26 October 2021, by [section 30(2)](../2021/6-child-support-amendment-act-2021.md#LMS302042) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -3206,20 +3353,26 @@ In this Part, unless the context otherwise requires,—
 - (a) be in the appropriate approved form; and
 - (b) be given to the Commissioner before—
   - (i) the expiry of 3 months after the day on which the relevant period of hospitalisation ends (in the case of an application for an exemption under [section 89C](#DLM254741)); or
+  - (ia) the expiry of 3 months after the day on which the relevant period of illness ends (in the case of an application for an exemption under [section 89CA](#LMS580811)); or
   - (ii) the relevant period of imprisonment ends (in the case of an application for an exemption under [section 89D](#DLM254744)); or
   - (iii) the expiry of 3 months after the day on which the person turns 16 (in the case of an application for an exemption under [section 89E](#DLM254747)); and
 - (c) specify the person's estimate of his or her weekly and total income for the periods specified on the form; and
+- (ca) in the case of an application for an exemption under [section 89CA](#LMS580811), include evidence, as reasonably required by the Commissioner, to satisfy the Commissioner that the applicant has a long-term period of illness during the period to which the application relates; and
 - (d) include the information that the approved form requires to be included.
 
 (2) An application for an exemption under—
 
 - (a) [section 89C](#DLM254741) may be made in relation to the whole of the long-term period of hospitalisation or 1 or more parts of that whole period:
+- (aa) [section 89CA](#LMS580811) may be made in relation to the whole of the long-term period of illness or 1 or more parts of that whole period:
 - (b) [section 89D](#DLM254744) may be made in relation to the whole of the long-term period of imprisonment or 1 or more parts of that whole period:
 - (c) [section 89E](#DLM254747) may be made in relation to the whole of the period before the person turns 16 or 1 or more parts of that whole period.
 
 <details><summary>Amendment history</summary>
 
 - Section 89H: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89H(1)(b)(ia): inserted, on 26 October 2021, by [section 31(1)](../2021/6-child-support-amendment-act-2021.md#LMS302043) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89H(1)(ca): inserted, on 26 October 2021, by [section 31(2)](../2021/6-child-support-amendment-act-2021.md#LMS302043) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89H(2)(aa): inserted, on 26 October 2021, by [section 31(3)](../2021/6-child-support-amendment-act-2021.md#LMS302043) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -3277,11 +3430,12 @@ In this Part, unless the context otherwise requires,—
 
 <a id="DLM254766"></a>
 
-### Subpart 3 Determinations in relation to exemptions for hospital patients, prisoners, and persons under 16 years
+### Subpart 3 Determinations in relation to exemptions for hospital patients, persons suffering from long-term periods of illness, prisoners, and persons under 16 years
 
 <details><summary>Amendment history</summary>
 
 - Subpart 3: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Subpart 3 heading: amended, on 26 October 2021, by [section 32](../2021/6-child-support-amendment-act-2021.md#LMS302044) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -3996,6 +4150,20 @@ Child Support (Assessment) Act 1989 s 98B (Aust); Child Support Legislation Amen
 
 </details>
 
+<a id="LMS580839"></a>
+
+#### 96BA Four-month time limit for certain applications that are time-barred under section 87A
+
+(1) An application under [section 96B](#DLM255143) that asks for a determination in relation to a time-barred period must be received by the Commissioner within 4 months after the date on which the latest notice of assessment in respect of that period is given by the Commissioner to the applicant.
+
+(2) In this section, a **time-barred period** means the period in [section 87A](#LMS580782) after which the Commissioner may not amend an assessment unless an exception under that section applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 96BA: inserted, on 26 October 2021, by [section 34](../2021/6-child-support-amendment-act-2021.md#LMS302233) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
 <a id="DLM255145"></a>
 
 #### 96C Matters as to which Commissioner must be satisfied before making determination
@@ -4045,7 +4213,7 @@ Child Support (Assessment) Act 1989 s 98C (Aust); Child Support Legislation Amen
 - (a) [section 98](#DLM255320) (which sets the minimum liability in respect of child support):
 - (b) [section 106(2) to (4)](#DLM255352) (which relate to the orders that may be made):
 - (ba) [section 106A](#DLM6762124) (further provision on orders for re-establishment costs situations if income increases):
-- (bb) [section 106B](#DLM6804019) (further provision on orders for offsetting of liabilities situations):
+- (bb) *\[Repealed\]*
 - (c) [section 107](#DLM255357) (which relates to implementation of orders):
 - (d) [section 119(1)(a)](#DLM255385) (which relates to the cessation of orders).
 
@@ -4061,7 +4229,7 @@ Child Support (Assessment) Act 1989 s 98D (Aust); Child Support Legislation Amen
 
 - Section 96D: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 96D(1)(ba): inserted, on 25 February 2016, by [section 31(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96D(1)(bb): inserted, on 1 April 2016, by [section 31(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96D(1)(bb): repealed, on 26 October 2021, by [section 35](../2021/6-child-support-amendment-act-2021.md#LMS302048) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 96D(1)(d): added, on 26 September 2006, by [section 20](../2006/42-child-support-amendment-act-2006.md#DLM380970) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 96D(1A): inserted, on 25 February 2016, by [section 31(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96D(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5175,11 +5343,8 @@ the court may make the order.
 
 - (d) that the application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of child support to be provided by the liable parent for the child in respect of a child support year because—
   - (i) the adjusted taxable income of a parent of the child for the child support year includes income from relevant additional work (*see* subsections (3A) to (3C)); and
-  - (ii) some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship; or
-
-**Offsetting of liabilities situation**
-
-- (e) that it would be just and equitable to offset one liability against another, if 2 persons are each liable to pay in respect of the other an amount of child support under a formula assessment (whether or not those amounts have become due and payable).
+  - (ii) some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
+- (e) *\[Repealed\]*
 
 (3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
 
@@ -5228,8 +5393,8 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 - Section 105(2)(d) heading: inserted, on 25 February 2016, by [section 40(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)(d): inserted, on 25 February 2016, by [section 40(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)(d)(ii): amended, on 1 April 2016, by [section 40(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 105(2)(e) heading: inserted, on 1 April 2016, by [section 40(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 105(2)(e): inserted, on 1 April 2016, by [section 40(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(2)(e) heading: repealed, on 26 October 2021, by [section 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 105(2)(e): repealed, on 26 October 2021, by [section 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 105(3): replaced, on 1 April 2015, by [section 25(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(3A): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(3B): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -5291,37 +5456,13 @@ The amount that an order under [section 106](#DLM255352) on the ground in [secti
 
 #### 106B Further provision on orders for offsetting of liabilities situations
 
-(1) An order under [section 106](#DLM255352) on the ground in [section 105(2)(e)](#DLM255350) may provide for the offsetting of liabilities in cases involving all or any of the following:
-
-- (a) liabilities in respect of the 2 persons caring at different times for the same child:
-- (b) liabilities in respect of the 2 persons caring at the same time for 2 or more different children:
-- (c) liabilities in respect of different child support years:
-- (d) liabilities in respect of child support years ending before 1 April 2016 (that is, the date of commencement of this section and [section 105(2)(e)](#DLM255350)):
-- (e) liabilities under different formula assessments.
-
-(2) Subsection (1) does not limit [section 105(2)(e)](#DLM255350).
-
-(3) An order under [section 106](#DLM255352) on the ground in [section 105(2)(e)](#DLM255350) may not apply in respect of—
-
-- (a) any liability of a person in respect of a period if during that period the other person is expected to be, or (as the case requires) was, a social security beneficiary; or
-- (b) a penalty payable under [section 134](#DLM256023).
-
-(4) Subsection (5) applies to an order under [section 106](#DLM255352) on the ground in [section 105(2)(e)](#DLM255350) if the liability of 1 of the persons in respect of the other to pay child support in respect of a particular month under 1 or more formula assessments (the **relevant liability**)—
-
-- (a) has been offset to any extent under [section 152B](#DLM6439592); or
-- (b) has been reduced to any extent by virtue of [section 34](#DLM253961) or [35](#DLM253965) as in force before 1 April 2015 (including as applied on and after that date by [clause 1A](#DLM6763116) of Schedule 1), if the relevant liability is in respect of a month before April 2015.
-
-(5) The order may not apply in respect of the relevant liability to any extent.
-
-(6) In relation to a liability in respect of a child support year ending before 1 April 2015, any order on the ground in [section 105(2)(e)](#DLM255350) is to be made under [section 106](#DLM255352) as in force before that date in accordance with [clause 1A](#DLM6763116) of Schedule 1 and the orders that may be made include an order varying the annual rate of child support payable by a parent in respect of that child support year.
-
-(7) An order under [section 106](#DLM255352) on the ground in [section 105(2)(e)](#DLM255350) may be made only on an application made on or after 1 April 2016.
-
 <details><summary>Amendment history</summary>
 
-- Section 106B: inserted, on 1 April 2016, by [section 41(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391564) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 106B: repealed, on 26 October 2021, by [section 37](../2021/6-child-support-amendment-act-2021.md#LMS302051) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM255357"></a>
 
@@ -5919,7 +6060,7 @@ Any amount of financial support payable under this Act (including any penalty or
 
 #### 129 Right to choose voluntary automatic deductions or other payment method
 
-(1) Subject to [sections 130](#DLM256014) and [131](#DLM256015), any person who is liable to pay financial support under this Act must pay the money so payable to the Commissioner—
+(1) Subject to [sections 129A to 131](#LMS580846), any person who is liable to pay financial support under this Act must pay the money so payable to the Commissioner—
 
 - (a) by way of automatic deduction under [Part 10](#DLM256550) from source deduction payments paid by an employer of the person, if the conditions in subsection (2) are met; or
 - (b) if those conditions are not met, by any other payment method acceptable to the Commissioner.
@@ -5933,6 +6074,27 @@ Any amount of financial support payable under this Act (including any penalty or
 <details><summary>Amendment history</summary>
 
 - Section 129: replaced, on 25 February 2016, by [section 43](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391569) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 129(1): amended, on 26 October 2021, by [section 40](../2021/6-child-support-amendment-act-2021.md#LMS302053) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS580846"></a>
+
+#### 129A Newly liable persons to pay financial support by automatic deduction
+
+(1) This section applies to a liable person who receives an assessment unless—
+
+- (a) the person is already paying financial support under this Act (for example, in respect of another child) by another payment method acceptable to the Commissioner; and
+- (b) the person is not in default of their obligations under this Act.
+
+(2) [Section 129](#DLM256013) does not apply and payments of financial support must be paid—
+
+- (a) by way of automatic deduction under [Part 10](#DLM256550) from source deduction payments paid by an employer of the person; or
+- (b) if the Commissioner considers automatic deduction inappropriate in the person’s case, by another payment method acceptable to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 129A: inserted, on 26 October 2021, by [section 41](../2021/6-child-support-amendment-act-2021.md#LMS302054) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -6955,14 +7117,28 @@ In any case where—
 
 #### 152B Offsetting child support payments
 
-(1) If 2 parents are each to be liable to pay the other an amount of child support, the Commissioner may at any time before both of the amounts of child support concerned become due and payable offset one liability against the other.
+(1) This section applies if 2 persons are each liable to pay in respect of the other an amount of child support under a formula assessment (whether or not those amounts have become due and payable).
 
-(2) However, the Commissioner cannot exercise this power in respect of any liability of a parent in respect of a period if during that period the other parent is expected to be a social security beneficiary (as defined in [section 2(1)](#DLM253157)).
+(1A) The Commissioner may at any time offset one amount against the other if the Commissioner is satisfied that it would be just and equitable to do so.
+
+(2) However, the Commissioner cannot exercise this power in respect of any amount in respect of a period if during that period the other parent is expected to be a social security beneficiary (as defined in [section 2(1)](#DLM253157)).
+
+(3) Subsection (4) applies if—
+
+- (a) the power to offset should not have been exercised because of subsection (2); and
+- (b) the reversal of the offsetting results in a requirement to pay an additional amount of child support.
+
+(4) The parent must pay the additional amount within 30 days after the date on which the notice of reversal is given to the parent.
 
 <details><summary>Amendment history</summary>
 
 - Section 152B: inserted, on 1 April 2015, by [section 28](../2013/12-child-support-amendment-act-2013.md#DLM4071845) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 152B(1): replaced, on 26 October 2021, by [section 55(1)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 152B(1A): inserted, on 26 October 2021, by [section 55(1)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 152B(2): amended, on 26 October 2021, by [section 55(2)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(2): amended, on 25 February 2016, by [section 49](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643901) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 152B(3): inserted, on 26 October 2021, by [section 55(3)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 152B(4): inserted, on 26 October 2021, by [section 55(3)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -10654,7 +10830,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [sections 8(1) and (3)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496044), [9(1)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496047)
 
-Child Support Amendment Act 2021 (2021 No 6): [sections 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931), [7](../2021/6-child-support-amendment-act-2021.md#LMS301934), [11](../2021/6-child-support-amendment-act-2021.md#LMS310176), [23(1)](../2021/6-child-support-amendment-act-2021.md#LMS301947), [33](../2021/6-child-support-amendment-act-2021.md#LMS310239), [38](../2021/6-child-support-amendment-act-2021.md#LMS302417), [39](../2021/6-child-support-amendment-act-2021.md#LMS301949), [42](../2021/6-child-support-amendment-act-2021.md#LMS302055), [44–54](../2021/6-child-support-amendment-act-2021.md#LMS426796), [56](../2021/6-child-support-amendment-act-2021.md#LMS302063), [57](../2021/6-child-support-amendment-act-2021.md#LMS302064)
+[Child Support Amendment Act 2021](../2021/6-child-support-amendment-act-2021.md#LMS301923) (2021 No 6)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
@@ -10672,7 +10848,7 @@ Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 5](../2018/27-statutes-amendment-act-2018.md#DLM7227065)
 
-Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404–406](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874)
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874), [406](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12394)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
