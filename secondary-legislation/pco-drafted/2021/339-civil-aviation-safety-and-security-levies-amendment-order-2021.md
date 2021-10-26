@@ -1,0 +1,104 @@
+---
+title: "Civil Aviation (Safety and Security) Levies Amendment Order 2021"
+work: "secondary-legislation/pco-drafted/2021/339"
+number: "LI 2021/339"
+made: "2021-10-26"
+gazetted: "2021-10-28"
+---
+
+<a id="LMS553670"></a>
+
+# Civil Aviation (Safety and Security) Levies Amendment Order 2021
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/339/en/2021-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Cindy Kiro, Governor-General
+
+**Order in Council**
+
+At Wellington this 26th day of October 2021
+
+Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+This order is made under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the Minister of Transport made—
+  - (i) at the request and with the concurrence of the Civil Aviation Authority; and
+  - (ii) after being satisfied of the matters specified in subsection (3)(b) and (c) of that section.
+
+**Order**
+
+<a id="LMS553673"></a>
+
+#### 1 Title
+
+This order is the Civil Aviation (Safety and Security) Levies Amendment Order 2021.
+
+<a id="LMS553674"></a>
+
+#### 2 Commencement
+
+This order comes into force on 1 November 2021.
+
+<a id="LMS553675"></a>
+
+#### 3 Principal order
+
+This order amends the [Civil Aviation (Safety and Security) Levies Order 2002](../2002/84-civil-aviation-safety-levies-order-2002.md#DLM117481).
+
+2021-11-01
+
+[Civil Aviation (Safety and Security) Levies Order 2002](../2002/84-civil-aviation-safety-levies-order-2002.md#DLM117481)
+
+<a id="LMS553677"></a>
+
+#### 4 Clause 10E amended (Domestic passenger security levies)
+
+Replace [clause 10E(4)](../2002/84-civil-aviation-safety-levies-order-2002.md#LMS228405) with:
+
+> (4) The domestic passenger security levies are as follows:
+>
+> | **Date of carriage of passenger** | **Domestic passenger security levy** |
+> | --- | --- |
+> | On or after 1 July 2019 but before 1 July 2020 | $6.23 |
+> | On or after 1 July 2020 but before 1 July 2021 | $6.42 |
+> | On or after 1 July 2021 but before 1 November 2021 | $6.57 |
+> | On or after 1 November 2021 but before 30 June 2022 | $6.42 |
+> | On or after 1 July 2022 | $6.57 |
+
+<a id="LMS553679"></a>
+
+#### 5 Clause 10G amended (International passenger security levies)
+
+Replace [clause 10G(3)](../2002/84-civil-aviation-safety-levies-order-2002.md#LMS228417) with:
+
+> (3) The international passenger security levies are as follows:
+>
+> | **Date of passenger departure or date passenger is in transit** | **International passenger security levy** |
+> | --- | --- |
+> | On or after 1 July 2019 but before 1 July 2020 | $11.98 |
+> | On or after 1 July 2020 but before 1 July 2021 | $12.59 |
+> | On or after 1 July 2021 but before 1 November 2021 | $13.12 |
+> | On or after 1 November 2021 but before 30 June 2022 | $12.59 |
+> | On or after 1 July 2022 | $13.12 |
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="LMS553681"></a>
+
+## Explanatory note
+
+**This note is not part of the order, but is intended to indicate its general effect.**
+
+This order, which comes into force on 1 November 2021, amends the [Civil Aviation (Safety and Security) Levies Order 2002](../2002/84-civil-aviation-safety-levies-order-2002.md#DLM117481).
+
+The amendments reduce the level of the domestic passenger and international passenger security levies for the period from 1 November 2021 until 30 June 2022.
+
+This order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked at the close of 31 December 2022, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 28 October 2021.
+
+This order is administered by the Ministry of Transport.
