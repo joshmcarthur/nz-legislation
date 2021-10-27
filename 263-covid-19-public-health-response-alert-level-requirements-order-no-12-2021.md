@@ -10,9 +10,9 @@ gazetted: "2021-09-21"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2021
+**Version as at:** 27 October 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1454,8 +1454,7 @@ LI 2021/227 [cl 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, at 11.59 pm on 5 October 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
-- Part 3A heading: replaced, at 11.59 pm on 19 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/317-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 8) 2021 (LI 2021/317).
+- Part 3A: revoked, at 11.59 pm on 27 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021 (LI 2021/332).
 
 </details>
 
@@ -1463,67 +1462,37 @@ LI 2021/227 [cl 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 32B Permissions for essential personal movement
 
-(1) In the Waikato part of the alert level 3 area, [clause 21(6) and (7)](#LMS549858) does not apply, and the following paragraphs apply instead:
-
-**Limited recreation purposes**
-
-- (6) to undertake exercise or other recreation if—
-  - (a) it is done in an outdoor place appropriate for that kind of exercise or recreation that is readily accessible (including by using their vehicle) from their home or place of residence; and
-  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gathering in outdoor places (*see* [clause 31](#LMS549884)); and
-  - (c) it does not involve scuba-diving, water-based activities involving boating, sailing boats, motorised craft, or motorised equipment, hunting in motorised vehicles, or flying manned aircraft; and
-  - (d) it does not involve any other activities that expose the participant to danger or may require search and rescue services:
-
-**Limited customary purposes**
-
-- (7) to exercise Māori customary rights to fishing and food gathering if—
-  - (a) it is done in an outdoor place that is readily accessible (including by using their vehicle) from their home or place of residence; and
-  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gathering in outdoor places (*see* [clause 31](#LMS549884)); and
-  - (c) it does not involve scuba-diving, water-based activities involving boating, sailing boats, motorised craft, or motorised equipment, hunting in motorised vehicles, or flying manned aircraft; and
-  - (d) it does not involve any other activities that expose the participant to danger or may require search and rescue services.
-
-(2) In the Waikato part of the alert level 3 area, [clause 21(24A)](#LMS549858) (which relates to limited outdoor gatherings) does not apply (*see also* [clause 32D](#LMS563992)).
-
 <details><summary>Amendment history</summary>
 
-- Clause 32B: inserted, at 11.59 pm on 5 October 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
-- Clause 32B(1): amended, at 11.59 pm on 19 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/317-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 8) 2021 (LI 2021/317).
-- Clause 32B(1): amended, at 11.59 pm on 8 October 2021, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
-- Clause 32B(2): amended, at 11.59 pm on 19 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/317-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 8) 2021 (LI 2021/317).
-- Clause 32B(2): amended, at 11.59 pm on 8 October 2021, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
+- Clause 32B: revoked, at 11.59 pm on 27 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021 (LI 2021/332).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS563991"></a>
 
 #### 32C Prohibition on gatherings in outdoor places: controlled gatherings
 
-**Gathering must be one at which no food or drink is served**
-
-In the Waikato part of the alert level 3 area, [clause 32(5)(e)](#LMS549888) does not apply, and the following paragraph applies instead:
-
-- (e) the gathering is one at which no food or drink is served.
-
 <details><summary>Amendment history</summary>
 
-- Clause 32C: inserted, at 11.59 pm on 5 October 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
-- Clause 32C: amended, at 11.59 pm on 19 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/317-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 8) 2021 (LI 2021/317).
-- Clause 32C: amended, at 11.59 pm on 8 October 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
+- Clause 32C: revoked, at 11.59 pm on 27 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021 (LI 2021/332).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS563992"></a>
 
 #### 32D Prohibition on gatherings in outdoor places: limited outdoor gatherings
 
-In the Waikato part of the alert level 3 area, [clauses 31(3)(ca)](#LMS549884) and [32A](#LMS563987) do not apply (*see also* [clause 32B(2)](#LMS563990)).
-
 <details><summary>Amendment history</summary>
 
-- Clause 32D: inserted, at 11.59 pm on 5 October 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
-- Clause 32D: amended, at 11.59 pm on 19 October 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/317-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 8) 2021 (LI 2021/317).
-- Clause 32D: amended, at 11.59 pm on 8 October 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
+- Clause 32D: revoked, at 11.59 pm on 27 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021 (LI 2021/332).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS549918"></a>
 
@@ -2388,6 +2357,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) (LI 2021/332)
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) (LI 2021/326)
 
