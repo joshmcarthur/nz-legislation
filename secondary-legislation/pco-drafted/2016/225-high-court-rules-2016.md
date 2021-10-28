@@ -9,13 +9,13 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2021
+**Version as at:** 28 October 2021
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Justice.
 
@@ -4300,7 +4300,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (2) Not later than 15 working days after the first statement of defence is filed, the parties must file a joint memorandum or each party must file a separate memorandum addressing the following matters:
 
-- (a) the Schedule 5 matters; and
+- (a) the [Schedule 5](#DLM6953330) matters; and
 - (b) the making of a discovery order under [rule 8.5](#DLM6951731); and
 - (c) the hearing and, if practicable, the disposal of any outstanding interlocutory application; and
 - (d) the fixing of—
@@ -19252,9 +19252,15 @@ The court may make a search order under [rule 33.2](#DLM6953068) only if the cou
 
 (1) A reference in these rules to an enactment not yet in force (**enactment A**) is, until enactment A comes into force, a reference to the provision that (with or without modification) enactment A will replace or that corresponds to enactment A.
 
-(2) To avoid doubt, subclause (1) does not affect the application of [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (references to repealed enactments).
+(2) To avoid doubt, subclause (1) does not affect the application of [section 38](../../../act/public/2019/58-legislation-act-2019.md#DLM7298290) of the Legislation Act 2019 (how to apply references to repealed legislation).
 
 (3) In this clause, **enactment** means the whole or a part of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202), the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [Interest on Money Claims Act 2016](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943300), the [Electronic Courts and Tribunals Act 2016](../../../act/public/2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505), or any other Act, regulations, or rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1(2): amended, on 28 October 2021, by [section 3](../../../act/public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7144577"></a>
 
@@ -27059,25 +27065,29 @@ In this schedule, unless the context otherwise requires,—
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the High Court Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the High Court Rules 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [High Court (Personal Property Securities) Amendment Rules 2021](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476633) (LI 2021/82)
 
 [High Court Amendment Rules 2021](../2021/81-high-court-amendment-rules-2021.md#LMS476559) (LI 2021/81)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../../act/public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [High Court Amendment Rules 2020](../2020/125-high-court-amendment-rules-2020.md#LMS361261) (LI 2020/125)
 
