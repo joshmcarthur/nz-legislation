@@ -2,28 +2,26 @@
 title: "Westland and Nelson Coal Fields Administration Act 1877"
 work: "act/local/1877/73"
 number: "1877 No 73"
-assent: "1877-12-08"
+assent: "1877-12-07"
 ---
 
 <a id="DLM13550"></a>
 
 # Westland and Nelson Coal Fields Administration Act 1877
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/73/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/73/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 8 December 1877
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to render certain Lands in the Provincial Districts of Westland and Nelson, known as the Grey Coal Field Reserves, Securities for the Construction of the Greymouth-Brunner Coal Field Railway, and to regulate the Sale, Leasing, Disposal, and Occupation of such Lands.
 
 <details><summary>Amendment history</summary>
 
-- The Title was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “and certain Lands in the Provincial District of Nelson, known as the Buller Coal Field and Westport Colliery Reserves, Securities for the Construction of the Westport-Ngakawau Coal Field Railway,”.
+- The Title was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) of the Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “and certain Lands in the Provincial District of Nelson, known as the Buller Coal Field and Westport Colliery Reserves, Securities for the Construction of the Westport-Ngakawau Coal Field Railway,”.
 
 </details>
 
@@ -41,7 +39,7 @@ The Acts and Ordinances and the parts of Acts and Ordinances specified in [Sched
 
 <details><summary>Amendment history</summary>
 
-- Section 2 was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “3 and 4”.
+- Section 2 was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) of the Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “3 and 4”.
 - Section 32 was amended, as from 14 January 1983, by [section 13(9)](../../public/1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) Reserves and Other Lands Disposal Act 1982 (1982 No 133) by substituting the words “Schedule 2” for the words “Schedules 1 and 2”.
 
 </details>
@@ -69,7 +67,7 @@ The several expressions following have in this Act the several meanings herein a
 
 <details><summary>Amendment history</summary>
 
-- Waste Lands Board: this definition was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “3 and 4”.
+- Waste Lands Board: this definition was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) of the Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “3 and 4”.
 - Waste Lands Board: this definition was amended, as from 14 January 1983, by [section 13(9)](../../public/1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) Reserves and Other Lands Disposal Act 1982 (1982 No 133) by substituting the words “Schedule 2” for the words “Schedule 1 and 2”.
 
 </details>
@@ -82,7 +80,7 @@ The pieces of land described in [Schedules 1](#DLM13750), [2](#DLM13751), hereto
 
 <details><summary>Amendment history</summary>
 
-- Section 4 heading was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “3, and 4”.
+- Section 4 heading was amended, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) of the Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “3, and 4”.
 - Section 4 was amended, as from 21 December 1977, by [section 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “and 4”.
 - Section 4 was amended, as from 21 December 1977, by [section 4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “and the pieces of land described in Schedule 3 hereto shall on the passing of this Act cease to be subject to the Public Reserves Act 1854, and to the trusts and purposes under and subject to which the same were Crown-granted, and shall become and be Crown lands”.
 - Section 4 was amended, as from 14 January 1983, by [section 13(9)](../../public/1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) Reserves and Other Lands Disposal Act 1982 (1982 No 133) by substituting the words “Schedule 2” for the words “Schedule 1 and 2”.
@@ -119,7 +117,7 @@ The pieces of land described in [Schedules 1](#DLM13750), [2](#DLM13751), hereto
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was repealed, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104).
+- Section 7 was repealed, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) of the Reserves and Other Lands Disposal Act 1977 (1977 No 104).
 
 </details>
 
@@ -165,7 +163,7 @@ No sale, lease, reserve, occupation, or disposal of the said pieces of land, or 
 <details><summary>Amendment history</summary>
 
 - The first paragraph was repealed, as from 1 April 1935, by section 6(1) Greymouth Harbour Board Amendment Act 1935 (1935 No 26).
-- Section 12 was repealed, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104).
+- Section 12 was repealed, as from 21 December 1977, by [sections 3(2)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15608) and [4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) of the Reserves and Other Lands Disposal Act 1977 (1977 No 104).
 
 </details>
 
@@ -253,12 +251,25 @@ And every such lease shall be read and construed as if such exceptions, reservat
 
 #### 20 Governor in Council may define what lands required for railways and stations to be reserved for that purpose and no other
 
-The Governor may, by Order in Council, from time to time reserve such portions of the said lands, whether the same shall now be or shall at any time hereafter be comprised in a coal-mining lease, as he shall consider necessary or to be required for the use of the said railways, or for railway stations, or for any railways, tramways, bridges, inclines, and staiths, or other means of transit between any railway or tramway and any of the mines on the said lands, which may be constructed by the Minister of Works and Development, or by the lessee of any coal-mining lease, under the authority hereinafter contained, and thereafter the same shall be reserved and held for the said purposes, and no other.
+(1) The Governor may, by Order in Council, from time to time reserve such portions of the said lands, whether the same shall now be or shall at any time hereafter be comprised in a coal-mining lease, as he shall consider necessary or to be required for the use of the said railways, or for railway stations, or for any railways, tramways, bridges, inclines, and staiths, or other means of transit between any railway or tramway and any of the mines on the said lands, which may be constructed by the Minister of Works and Development, or by the lessee of any coal-mining lease, under the authority hereinafter contained, and thereafter the same shall be reserved and held for the said purposes, and no other.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was amended by section 2(5) Ministry of Works Act 1943 (1943 No 3) by substituting the words “Minister of Works” for the words “Minister of Public Works”
-- Section 20 was amended by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44) by substituting the words “Minister of Works and Development” for the words “Minister of Works”
+- Section 20(1) was amended by section 2(5) Ministry of Works Act 1943 (1943 No 3) by substituting the words “Minister of Works” for the words “Minister of Public Works”
+- Section 20(1) was amended by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44) by substituting the words “Minister of Works and Development” for the words “Minister of Works”
+- Section 20(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -266,14 +277,27 @@ The Governor may, by Order in Council, from time to time reserve such portions o
 
 #### 21 Governor may authorize Minister of Works and Development or any lessee to use railways or tramways made over a coal-mining lease on conditions
 
-The Governor may, if he think fit, from time to time, by Order in Council, authorize the Minister of Works and Development, or any lessee under a lease granted or to be granted for coal-mining purposes, his or their servants and workmen, full and free liberty of making and using when so made any railways, tramways, bridges, inclines, staiths, or other means of transit over the lands described in  [Schedule 2](#DLM13751), hereto, or any part thereof, and whether the same shall be demised by any lease for coal-mining purposes or not, and whether such lease shall be that of the lessee so authorized or that of any other lessee, for the purpose of connecting any mines with a Government or district railway, subject, however, to the conditions hereinafter provided.
+(1) The Governor may, if he think fit, from time to time, by Order in Council, authorize the Minister of Works and Development, or any lessee under a lease granted or to be granted for coal-mining purposes, his or their servants and workmen, full and free liberty of making and using when so made any railways, tramways, bridges, inclines, staiths, or other means of transit over the lands described in  [Schedule 2](#DLM13751), hereto, or any part thereof, and whether the same shall be demised by any lease for coal-mining purposes or not, and whether such lease shall be that of the lessee so authorized or that of any other lessee, for the purpose of connecting any mines with a Government or district railway, subject, however, to the conditions hereinafter provided.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was amended by section 2(5) Ministry of Works Act 1943 (1943 No 3) by substituting the words “Minister of Works” for the words “Minister of Public Works”
-- Section 21 was amended by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44) by substituting the words “Minister of Works and Development” for the words “Minister of Works”
-- Section 21 was amended, as from 21 December 1977, by [section 4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “and 3”.
-- Section 21 was amended, as from 14 January 1983, by [section 13(9)](../../public/1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) Reserves and Other Lands Disposal Act 1982 (1982 No 133) by substituting the words “Schedule 2” for the words “Schedules 1 and 2”.
+- Section 21(1) was amended by section 2(5) Ministry of Works Act 1943 (1943 No 3) by substituting the words “Minister of Works” for the words “Minister of Public Works”
+- Section 21(1) was amended by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44) by substituting the words “Minister of Works and Development” for the words “Minister of Works”
+- Section 21(1) was amended, as from 21 December 1977, by [section 4(1)](../../public/1977/104-reserves-and-other-lands-disposal-act-1977.md#DLM15610) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by omitting the words “and 3”.
+- Section 21(1) was amended, as from 14 January 1983, by [section 13(9)](../../public/1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) Reserves and Other Lands Disposal Act 1982 (1982 No 133) by substituting the words “Schedule 2” for the words “Schedules 1 and 2”.
+- Section 21(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -356,9 +380,9 @@ The Minister of Works and Development or the lessee of a coal lease who shall un
 
 <a id="DLM13729"></a>
 
-#### 27 Governor, by warrant published in the New Zealand *Gazette*, may make, alter, and revoke regulations,
+#### 27 Governor, by warrant, may make, alter, and revoke regulations,
 
-The Governor may from time to time, by warrant to be published in the New Zealand *Gazette*, make, alter, and revoke regulations,—
+(1) The Governor may from time to time, by warrant, make, alter, and revoke regulations,—
 
 - Fixing the tolls, rates, fares, and rent to be charged by the Minister of Works and Development or the lessee for the carriage of passengers, produce, animals, goods, merchandise, articles matters, and things on such railway or tramway, and for the storage of goods in any of the sheds or warehouses used in connection therewith; and the tolls, fares, rates, and charges so fixed for the time being shall be deemed to be the tolls, fares, rates, and charges authorized to be taken by the Minister of Works and Development or the lessee;
 - Regulating the number of trains to run each day, and the time of their arrival and departure from the terminal and intermediate stations;
@@ -367,10 +391,25 @@ The Governor may from time to time, by warrant to be published in the New Zealan
 
 In and by any such regulations the Governor may affix a penalty of not exceeding £100 to the breach of any of the regulations so to be made as aforesaid.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 27 was amended by section 2(5) Ministry of Works Act 1943 (1943 No 3) by substituting the words “Minister of Works” for the words “Minister of Public Works”
-- Section 27 was amended by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44) by substituting the words “Minister of Works and Development” for the words “Minister of Works”
+- Section 27 heading: amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(1): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(1) was amended by section 2(5) Ministry of Works Act 1943 (1943 No 3) by substituting the words “Minister of Works” for the words “Minister of Public Works”
+- Section 27(1) was amended by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44) by substituting the words “Minister of Works and Development” for the words “Minister of Works”
+- Section 27(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -465,7 +504,11 @@ The Governor may, on the recommendation of the Waste Land Boards of the land dis
 
 ## Schedule 1 Westland—Grey Coal Field Reserve
 
-Five thousand acres, more or less, situate on the west coast of the Middle Island; bounded by a line commencing at a point on the south bank of the River Grey, in the Provincial District of Westland, the same being the north-west corner of the reserve for Native purposes containing 250 acres, and numbered 34 of the General Government reserves in the Grey District; thence southerly and easterly, following along the western and southern boundaries of the said reserves to the River Arnold; thence following the western bank of that river in a southerly direction to a point on the same, being 194 chains measured in a straight line from the confluence of the before-mentioned Rivers Grey and Arnold; thence westerly, following a right line to a point being 15 chains distant from and in continuation of the eastern boundary of the reserves for Native purposes, containing 250 acres, and numbered 33 of the General Government reserves; thence following a straight line to the south-eastern corner of that reserve, and onwards in the same straight line along the eastern boundary thereof to the River Grey aforesaid; and from thence returning along the southern bank of that river to the commencing point.
+<details><summary>Amendment history</summary>
+
+- Schedule 1: repealed, on 14 January 1983, by [section 13(9)](../../public/1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) Reserves and Other Lands Disposal Act 1982 (1982 No 133).
+
+</details>
 
 <a id="DLM13751"></a>
 
@@ -521,18 +564,18 @@ The whole of the Buller Reserves Administration Amendment Act 1866.
 
 The whole of the Buller Reserves Administration Amendment Act 1874.
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Westland and Nelson Coal Fields Administration Act 1877. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a consolidation of the Westland and Nelson Coal Fields Administration Act 1877 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this consolidation
 
-### 2 About this eprint
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this consolidation
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
