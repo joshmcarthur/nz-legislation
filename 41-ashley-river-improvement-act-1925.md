@@ -9,9 +9,15 @@ assent: "1925-10-01"
 
 # Ashley River Improvement Act 1925
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1925/41-ashley-river-improvement-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/41-ashley-river-improvement-act-1925.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1925/41-ashley-river-improvement-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1925/41-ashley-river-improvement-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/41-ashley-river-improvement-act-1925.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1925/41-ashley-river-improvement-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/41/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 1 October 1925
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Department of Internal Affairs.
 
 An Act to make Better Provision for the Improvement of the Waterway of the Ashley River, and the Protection of certain Land in Canterbury.
 
@@ -21,7 +27,25 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title and commencement
 
-This Act may be cited as the Ashley River Improvement Act 1925, and shall come into force on a date to be fixed in that behalf by the Governor-General by Order in Council.
+(1) This Act may be cited as the Ashley River Improvement Act 1925, and shall come into force on a date to be fixed in that behalf by the Governor-General by Order in Council.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM200614"></a>
 
@@ -144,7 +168,7 @@ Every drain, tidal or flood gate, and every box, valve, levee, or other applianc
 
 <details><summary>Amendment history</summary>
 
-- The words “one thousand dollars” were substituted, as from 10 July 1967, for the words “five hundred pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “one thousand dollars” were substituted, as from 10 July 1967, for the words “five hundred pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -156,7 +180,7 @@ The Trust may from time to time make by-laws concerning the taking or diverting 
 
 <details><summary>Amendment history</summary>
 
-- The words “one hundred dollars” were substituted, as from 10 July 1967, for the words “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “one hundred dollars” were substituted, as from 10 July 1967, for the words “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -217,7 +241,7 @@ In constructing any works under this Act the Trust shall not cut off from the As
 
 <details><summary>Amendment history</summary>
 
-- The reference to the Public Bodies Leases Act 1969 was substituted, as from 1 January 1970, for a reference to the Public Bodies Leases Act 1908, by section [28(a)](../1969/141-public-bodies-leases-act-1969.md#DLM395424) Public Bodies Leases Act 1969 (1969 No 141).
+- The reference to the Public Bodies Leases Act 1969 was substituted, as from 1 January 1970, for a reference to the Public Bodies Leases Act 1908, by [section 28(1)(a)](../1969/141-public-bodies-leases-act-1969.md#DLM395424) Public Bodies Leases Act 1969 (1969 No 141).
 
 </details>
 
@@ -285,7 +309,7 @@ SECTIONS in [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM1727
 
 | Title of Act. | Extent of Incorporation. |
 | --- | --- |
-| [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) \_\_\_\_ | Sections [26 to 46](../1908/165-river-boards-act-1908.md#DLM173267), [49](../1908/165-river-boards-act-1908.md#DLM173539), [51 to 82](../1908/165-river-boards-act-1908.md#DLM173542), [85 to 87](../1908/165-river-boards-act-1908.md#DLM173720), [89 to 92](../1908/165-river-boards-act-1908.md#DLM173734), [95 to 105](../1908/165-river-boards-act-1908.md#DLM173751), 107 (subsection [1](../1908/165-river-boards-act-1908.md#DLM173787)), [108](../1908/165-river-boards-act-1908.md#DLM173793), [110 to 117](../1908/165-river-boards-act-1908.md#DLM173900), [121](../1908/165-river-boards-act-1908.md#DLM173936), [122](../1908/165-river-boards-act-1908.md#DLM173938), [124 to 126](../1908/165-river-boards-act-1908.md#DLM173944). |
+| [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) \_\_\_\_ | Sections [26 to 46](../1908/165-river-boards-act-1908.md#DLM173267), [49](../1908/165-river-boards-act-1908.md#DLM173539), [51 to 82](../1908/165-river-boards-act-1908.md#DLM173542), [85 to 87](../1908/165-river-boards-act-1908.md#DLM173720), [89 to 92](../1908/165-river-boards-act-1908.md#DLM173734), [95 to 105](../1908/165-river-boards-act-1908.md#DLM173751), [107](../1908/165-river-boards-act-1908.md#DLM173787) (subsection 1), [108](../1908/165-river-boards-act-1908.md#DLM173793), [110 to 117](../1908/165-river-boards-act-1908.md#DLM173900), [121](../1908/165-river-boards-act-1908.md#DLM173936), [122](../1908/165-river-boards-act-1908.md#DLM173938), [124 to 126](../1908/165-river-boards-act-1908.md#DLM173944). |
 | [River Boards Amendment Act 1910](../1910/23-river-boards-amendment-act-1910.md#DLM176937) | Sections [2](../1910/23-river-boards-amendment-act-1910.md#DLM176943), [3](../1910/23-river-boards-amendment-act-1910.md#DLM176944), [4](../1910/23-river-boards-amendment-act-1910.md#DLM176946), [5](../1910/23-river-boards-amendment-act-1910.md#DLM176948), and [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954). |
 | [River Boards Amendment Act 1913](../1913/35-river-boards-amendment-act-1913.md#DLM180313) | Sections [6](../1913/35-river-boards-amendment-act-1913.md#DLM180324), [7](../1913/35-river-boards-amendment-act-1913.md#DLM180325), [8](../1913/35-river-boards-amendment-act-1913.md#DLM180327), [9](../1913/35-river-boards-amendment-act-1913.md#DLM180329), [10](../1913/35-river-boards-amendment-act-1913.md#DLM180334), and [11](../1913/35-river-boards-amendment-act-1913.md#DLM180336). |
 | River Boards Amendment Act 1917 | Sections 2, 3, 4, 5, and 6. |
@@ -317,3 +341,25 @@ All in Block VI, Rangiora Survey District, Canterbury Land District: as the said
 ## Schedule 5 Ashley Domain.
 
 ALL that area in the Canterbury Land District, containing by admeasurement 1,920 acres, more or less, being Reserve 3102, situate in Blocks IV, VI, VII, VIII, Rangiora Survey District, comprising all that portion of the Ashley River bed lying between Reserves 1380 and 1921 on the west and the South Pacific Ocean on the east: save and except thereout Reserves Nos 896 and 2486; also Rural Sections 1833, 10260, 11386, 12160, 14316, 23889, and 35072, which are included within the above-described boundaries; subject also to riparian ownership as regards part of Reserve 91 and Sections 10260, 11201, 11202, 19091, 23889, 33636, and 35072: as the same is delineated on the plan marked L 44025, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured pink.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Ashley River Improvement Act 1925 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+
+Public Bodies Leases Act 1969 (1969 No 141): [section 28(1)(a)](../1969/141-public-bodies-leases-act-1969.md#DLM395424)
+
+Decimal Currency Act 1964 (1964 No 27): [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265)
+
+Ashley River Improvement Amendment Act 1937 (1937 No 18(L))
+
+Ashley River Improvement Amendment Act 1927 (1927 No 59).
