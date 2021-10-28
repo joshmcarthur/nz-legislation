@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Former title:** Superannuation Act 1956
 
@@ -19,9 +19,9 @@ assent: "1956-10-24"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -334,9 +334,22 @@ provided that this subsection shall not apply with respect to any contributor wh
 - (a) means the body or institution, or the holder of the office, recognised under [section 2(1)](../1999/49-tokelau-amendment-act-1999.md#DLM25200) of the Tokelau Amendment Act 1999; and
 - (b) includes the successor for the time being of that body or institution, or the holder of that office, as employer for the Tokelau Public Service.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2C: inserted, on 1 July 2001, by [section 4](../1999/49-tokelau-amendment-act-1999.md#DLM25203) of the Tokelau Amendment Act 1999 (1999 No 49).
+- Section 2C(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1119,11 +1132,28 @@ The forecast financial statements of the Authority prepared each financial year 
 
 (1) This section applies if the Authority pays interest, out of the Fund, on any money held in error in the Fund.
 
-(2) The interest must be at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*.
+(2) The interest must be at a rate calculated using a method that has been determined by the Authority.
+
+(3) The Authority may not make a determination under this section unless the Minister has approved the proposed method.
+
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 18: replaced, on 2 October 2001, by [section 7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 18(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2136,23 +2166,41 @@ provided that the contributions payable by the contributor under [section 29](#D
 
 (2) Except as hereinafter provided, every refund under this section shall be without interest.
 
-(3) Where the retirement of any contributor entitled to a refund under this section is compulsory for any reason other than misconduct, he shall be entitled, in addition to the refund, to receive a further sum by way of interest computed in the same manner as if the contributions from time to time paid by him (after deducting all sums from time to time received by him from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*.
+(3) Where the retirement of any contributor entitled to a refund under this section is compulsory for any reason other than misconduct, he shall be entitled, in addition to the refund, to receive a further sum by way of interest computed in the same manner as if the contributions from time to time paid by him (after deducting all sums from time to time received by him from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority (*see* subsections (7) and (8)).
 
 (4) All such interest shall be computed as if all moneys paid into or out of the Fund during any financial year have been so paid on 30 June in that year; but interest shall be allowed as aforesaid for the broken period of the year in which the contributor retires.
 
 (5) For the purposes of this Act no retirement of a contributor from the Government service shall be deemed to be compulsory merely because the contributor is deprived of the position held by him in that service if at any time within 3 months before the deprivation he has been offered and has failed or refused to accept some other position in the Government service which the controlling authority considers suitable for him at a salary not less than that of the position so held by him.
 
-(6) Where any money has been received, whether before or after the commencement of this subsection, from any person, and the money, for whatever reason, was received in error, the Authority may in its discretion pay to that person, in addition to any refund, interest on the money refunded from the date of its receipt into the Fund at a rate, and on a basis, calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*.
+(6) Where any money has been received, whether before or after the commencement of this subsection, from any person, and the money, for whatever reason, was received in error, the Authority may in its discretion pay to that person, in addition to any refund, interest on the money refunded from the date of its receipt into the Fund at a rate, and on a basis, calculated using a method that has been determined by the Authority (*see* subsections (7) and (8)).
+
+(7) The Authority may not make a determination under this section unless the Minister has approved the proposed method.
+
+(8) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1947 No 57 s 37
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 42(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42(3): amended, on 2 October 2001, by [section 11(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98865) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 42(4): amended, on 1 July 1992, by [section 6(1)](../1992/61-government-superannuation-fund-amendment-act-no-2-1992.md#DLM268519) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 - Section 42(6): inserted, on 22 October 1959, by section 13(2) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
+- Section 42(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42(6): amended, on 2 October 2001, by [section 11(2)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98865) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 42(6): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 42(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2687,6 +2735,18 @@ provided also that the provisions of [section 36](#DLM446553) shall not apply du
 - (a) approve for the purposes of this section any scheme established to provide superannuation for employees of a university of a country within the Commonwealth (other than New Zealand), or of an organisation constituted in a country within the Commonwealth (other than New Zealand) being an organisation engaged in research or educational service:
 - (b) declare that this section shall apply to a teacher or group of teachers in the education service as if the teacher or group of teachers was employed by a university in New Zealand.
 
+(5) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 52B: inserted, on 22 October 1959, by section 17 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
@@ -2703,6 +2763,7 @@ provided also that the provisions of [section 36](#DLM446553) shall not apply du
 - Section 52B(3): amended, on 25 October 1960, by section 3(1)(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(4): inserted, on 25 October 1960, by section 3(2) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(4)(b): amended, on 1 November 1976, by [section 36(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439046) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 52B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3567,7 +3628,7 @@ where—
 - Section 61R(8)(b): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61R(9): amended, on 1 April 1988, by [section 10(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128797) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61R(9)(c): replaced, on 1 April 1988, by [section 10(3)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128797) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61R(9)(c): amended, on 1 April 1990, by [section 13(4)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129100) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 61R(9)(c): amended, on 1 April 1990, by [section 13(4)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207555) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 
 </details>
 
@@ -4409,8 +4470,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 71I: inserted, on 25 December 1986, by [section 15(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100513) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 71I(1): amended, on 1 April 1988, by [section 13(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100511) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 71I(2): amended, on 1 April 1988, by [section 13(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100511) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 71I(1): amended, on 1 April 1988, by [section 13(1)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129100) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 71I(2): amended, on 1 April 1988, by [section 13(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129100) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71I(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
@@ -4468,7 +4529,7 @@ Any contributor under this Part may, subject to regulations made under [section 
 (1) Where any contributor under this Part is discharged or released from the regular forces in circumstances where no retiring allowance is payable, the contributor shall be entitled to receive a refund of the total amount of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund), increased—
 
 - (a) in respect of contributions paid in respect of any period of contributory service under [Part 3](#DLM446995) or this Part by 0.25% for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part and the date of payment of the refund; and
-- (b) where the Chief of Defence Force and the Authority so agree, by a further sum by way of interest computed as if the contributions paid by the contributor (after deducting all sums from time to time received by the contributor from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*; and, except in the case of payments made during the financial year in which the contributor retires, that interest shall be computed as if all money paid into or out of the Fund in any financial year had been paid on 30 June in that year.
+- (b) where the Chief of Defence Force and the Authority so agree, by a further sum by way of interest computed as if the contributions paid by the contributor (after deducting all sums from time to time received by the contributor from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority (*see* subsections (11) and (12)); and, except in the case of payments made during the financial year in which the contributor retires, that interest shall be computed as if all money paid into or out of the Fund in any financial year had been paid on 30 June in that year.
 
 (2) For the purposes of determining the amount of any refund of contributions payable to any contributor under subsection (1), the amount of the refund shall include any amount payable to the contributor under [section 35(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439041) of the Government Superannuation Fund Amendment Act 1976.
 
@@ -4503,9 +4564,24 @@ and the entitlement of the spouse or partner to the refund or annuity shall not 
 
 (10) Where a contributor who has elected to leave contributions in the Fund under subsection (6) dies while any contributions are held in the Fund on his or her behalf and while not contributing and does not leave a spouse or partner, [sections 61O](#DLM446940) and [61Q](#DLM446947) shall not apply and there shall be paid out of the Fund to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or under the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period of contributory service under [Part 3](#DLM446995) or this Part by 0.25% for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part and the date of the contributor's death.
 
+(11) The Authority may not make a determination under subsection (1)(b) unless the Minister has approved the proposed method.
+
+(12) A determination under that subsection is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 71K: inserted, on 25 December 1986, by [section 15(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100513) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 71K(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 71K(1)(b): amended, on 2 October 2001, by [section 15](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98869) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71K(1)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71K(1)(b): amended, on 1 July 1992, by [section 10](../1992/61-government-superannuation-fund-amendment-act-no-2-1992.md#DLM268523) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
@@ -4519,6 +4595,8 @@ and the entitlement of the spouse or partner to the refund or annuity shall not 
 - Section 71K(9): amended, on 26 April 2005, by [section 4(3)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71K(10): inserted, on 1 April 1988, by [section 14](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129101) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(10): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71K(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 71K(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4721,9 +4799,9 @@ where—
 - Section 71P(2)(d)(ii): amended, on 9 June 1995, by [section 19(1)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366248) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 71P(2)(e): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71P(2)(e): amended, on 26 April 2005, by [section 4(3)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 71P(2)(e)(i): amended, on 1 April 1988, by [section 15(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100513) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 71P(2)(e)(i): amended, on 1 April 1988, by [section 15(1)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129102) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71P(2)(f): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 71P(4): amended, on 1 April 1988, by [section 15(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100513) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 71P(4): amended, on 1 April 1988, by [section 15(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129102) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 
 </details>
 
@@ -7260,7 +7338,7 @@ where—
 - Section 88F(5): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 88F(5): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 88F(6): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88F(7): repealed, on 1 April 1988, by [section 17(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100516) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 88F(7): repealed, on 1 April 1988, by [section 17(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129104) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 
 </details>
 
@@ -8617,12 +8695,26 @@ provided that, if the Minister of Finance so directs, the amount to be paid into
 
 #### 95A Timing of transfer of employee contributions to Fund
 
-Every person who deducts contributions to the Fund from remuneration or other money payable to another person, or who otherwise receives contributions payable to the Fund by any person, shall pay those contributions into the Fund at such time or times as are reasonably specified by the Authority in a written notice to the person or in a notice in the *Gazette*.
+(1) Every person who deducts contributions to the Fund from remuneration or other money payable to another person, or who otherwise receives contributions payable to the Fund by any person, shall pay those contributions into the Fund at such time or times as are reasonably specified by the Authority in a written notice to the person or in a notice published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(2) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 1 October 1995, by [section 17](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366246) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 95A: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 95A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 95A(1): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 95A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8630,16 +8722,33 @@ Every person who deducts contributions to the Fund from remuneration or other mo
 
 #### 95B Interest payable on overdue amounts
 
-Where a person who is required to pay an amount into the Fund under any provision of this Act fails to do so at the time required by this Act, the person shall pay into the Fund on demand by the Authority, in addition to that amount, interest on that amount—
+(1) Where a person who is required to pay an amount into the Fund under any provision of this Act fails to do so at the time required by this Act, the person shall pay into the Fund on demand by the Authority, in addition to that amount, interest on that amount—
 
 - (a) for the period from the time required by this Act for payment (or the date of commencement of this section, whichever is the later) until the time at which the amount is paid into the Fund; and
-- (b) at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*.
+- (b) at a rate calculated using a method that has been determined by the Authority.
+
+(2) The Authority may not make a determination under this section unless the Minister has approved the proposed method.
+
+(3) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 95B: inserted, on 1 October 1995, by [section 17](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366246) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 95B: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 95B(b): replaced, on 2 October 2001, by [section 18](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98874) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 95B(1): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 95B(1)(b): replaced, on 2 October 2001, by [section 18](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98874) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 95B(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 95B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 95B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8696,7 +8805,7 @@ Every person commits an offence and shall be liable on conviction to a fine not 
 
 #### 97 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) *\[Repealed\]*
 - (b) prescribing, for the purposes of all or any of [sections 28(1)(b)](#DLM446468), [61R(1)(b)](#DLM446956), [71JA](#DLM447188), [81OA](#DLM447480), [86FA](#DLM447700), and [88HA](#DLM447765),—
@@ -8715,13 +8824,26 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (h) prescribing the persons, or class of persons, who may make deductions from the salaries of contributors for payment into the Fund, and the time at which deductions shall cease in respect of contributors who retire, die, or cease to be contributors:
 - (i) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 97: replaced, on 1 October 1995, by [section 18](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366247) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 97(a): repealed, on 2 October 2001, by [section 20](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98876) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 97(ba): inserted, on 17 May 2005, by [section 4](../2005/55-government-superannuation-fund-amendment-act-no-2-2005.md#DLM348066) of the Government Superannuation Fund Amendment Act (No 2) 2005 (2005 No 55).
-- Section 97(c): replaced, on 2 October 2001, by [section 20](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98876) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 97(d): replaced, on 2 October 2001, by [section 20](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98876) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 97(1)(a): repealed, on 2 October 2001, by [section 20](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98876) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 97(1)(ba): inserted, on 17 May 2005, by [section 4](../2005/55-government-superannuation-fund-amendment-act-no-2-2005.md#DLM348066) of the Government Superannuation Fund Amendment Act (No 2) 2005 (2005 No 55).
+- Section 97(1)(c): replaced, on 2 October 2001, by [section 20](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98876) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 97(1)(d): replaced, on 2 October 2001, by [section 20](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98876) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 97(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8733,9 +8855,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (2) Any Order in Council under this section may be at any time amended or revoked by a subsequent Order in Council; and any such amending or revoking Order in Council may contain such transitional provisions as appear to the Governor-General to be necessary or expedient.
 
-(3) Every Order in Council made under this section shall be laid before Parliament within 28 days after the date of the making thereof if Parliament is then in session and, if not, shall be laid before Parliament within 28 days after the date of the commencement of the next ensuing session.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1947 No 57 s 89
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 98(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM448031"></a>
 
@@ -11386,9 +11524,12 @@ see section 1(2)
 
 (4) The Governor-General may, from time to time by Order in Council, increase the amount specified in subsection (3) with effect from any date specified in the order.
 
+(5) An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
 - Section 3(3): amended, on 1 July 2004, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2004/115-government-superannuation-fund-increased-amount-in-respect-of-adjustments-order.md#DLM256838) of the Government Superannuation Fund (Increased Amount in Respect of Adjustments) Order 2004 (SR 2004/115).
+- Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12238,21 +12379,25 @@ This Act comes into force on 26 April 2005.
 
 2001 No 47 s 35
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Government Superannuation Fund Act 1956 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Government Superannuation Fund Act 1956 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
