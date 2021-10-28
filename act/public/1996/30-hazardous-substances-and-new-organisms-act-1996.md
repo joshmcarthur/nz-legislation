@@ -9,17 +9,17 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 10 June 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -33,12 +33,25 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 (2) This Act shall come into force on a date to be fixed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made fixing different dates for different provisions and for different purposes.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): Parts 1 and 2, and sections 11, 14, 15, 16, 17, 18, 19, 145, 146, 147, 148, and Schedule 1 brought into force, on 8 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217344) of the Hazardous Substances and New Organisms Act Commencement Order 1996 (SR 1996/217).
 - Section 1(2): sections 10, 12, 13, 20–24, 25, 26, 27, 34–45, 46, 47, 48, 49, 50, 51, 52–61, 62, 63–65, 67, 68–73, 82, 83–86, 97–103, 104, 105–108, 109(1)(b)–(f), (i)–(l), (2), 114, 115, 116, 117, 118, 119, 120, 123, 125(1)(d)–(g), (i), (2)–(7), Part 8, Part 9, 140(1)(a), (b), (d), (h), (k)–(m), (o), (s), 141, 142(1), 149, 150, 151–158, 160–162, Part 16, and Schedules 2, 3, 4, 5, 6 brought into force, on 29 July 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) (and see [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) for application) of the Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220).
 - Section 1(2): section 152 brought into force, on 30 December 1999, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/403-hazardous-substances-and-new-organisms-act-commencement-of-section-152-order.md) (and see [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/403-hazardous-substances-and-new-organisms-act-commencement-of-section-152-order.md) for application) of the Hazardous Substances and New Organisms Act (Commencement of Section 152) Order 1999 (SR 1999/403).
 - Section 1(2): Hazardous Substances and New Organisms Act 1996 brought into force, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) (and see [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) for application) of the Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -182,7 +195,7 @@ An Act to restate and reform the law relating to the management of hazardous sub
 - (a) means any control imposed by the Authority under this Act for the purpose of controlling the adverse effects of hazardous substances on people or on the environment; and
 - (b) includes, but is not limited to, classification controls, content controls, disposal controls, and ecotoxic controls
 
-**EPA notice** means a notice issued in the *Gazette* by the Authority under [Part 6](#DLM384461) or under any other provision of this Act that applies [section 76C](#DLM6582768)
+**EPA notice** means a notice issued by the Authority under [Part 6](#DLM384461) or under any other provision of this Act that applies [section 76C](#DLM6582768)
 
 **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
 
@@ -426,6 +439,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **environmentally sound disposal**: inserted, on 23 December 2004, by [section 4](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198992) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) **EPA control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **EPA notice**: inserted, on 5 September 2015, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) **EPA notice**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **exportation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **exposure limit**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **exposure limit**: amended, on 1 December 2017, by [section 4(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -670,6 +684,24 @@ and the Minister shall have regard to those submissions and comments.
 (4) Notwithstanding [section 59](#DLM384091), the Authority shall not proceed to determine any application made under [Part 5](#DLM383157) until an Order in Council has been made under subsection (1).
 
 (5) No decision of the Authority under [Part 5](#DLM383157) shall be challenged on the adequacy or otherwise of the methodology developed and applied under subsection (1).
+
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 9(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM382999"></a>
 
@@ -1043,7 +1075,7 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 
 #### 21 Charges
 
-(1) The Authority may from time to time—
+(1) The Authority may from time to time, by notice,—
 
 - (a) fix the charges—
   - (i) on a scale of charges for exercising or performing any function, power, or duty under this Act; or
@@ -1059,11 +1091,31 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 - (b) allow such period of time as the Authority thinks fit for any person who may be liable to pay the proposed charge to comment in writing to the Authority on whether or not the proposed charges are reasonable; and
 - (c) consider any comments received in accordance with paragraph (b).
 
-(3) The Authority shall, after fixing any charges in accordance with this section, publicly notify the charges.
+(3) *\[Repealed\]*
 
 (4) Where the Authority fixes a scale of charges or a charge based on time, the Authority shall provide an estimate of the full charge payable by any person upon request by that person.
 
 (5) Any charge payable under this section by any person in respect of the completed exercise or performance of any function, power, or duty by the Authority shall, until paid in full and remitted to the Authority, constitute a debt due to the Authority, and may be recovered in any court of competent jurisdiction.
+
+(6) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publicly notify it (see [section 2](#DLM381228) definition of **public notice**) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM383142"></a>
 
@@ -1252,13 +1304,27 @@ otherwise than in accordance with an approval issued under this Act or in accord
 
 (2) However, subsection (1) does not apply to—
 
-- (a) a persistent organic pollutant stored in accordance with conditions specified by the Authority by notice in the *Gazette*; or
+- (a) a persistent organic pollutant stored in accordance with conditions specified by the Authority by notice; or
 - (b) a persistent organic pollutant in respect of which storage is specified in [Schedule 2A](#DLM386559).
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 25B: inserted, on 23 December 2004, by [section 7](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199401) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 25B(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 25B(2)(a): amended, on 22 December 2005, by [section 9](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363419) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 25B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1275,9 +1341,22 @@ otherwise than in accordance with an approval issued under this Act or in accord
 
 (2) The Authority may grant an extension of an exemption for the purposes of subsection (1)(b)(ii).
 
+(3) An extension under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 25C: inserted, on 23 December 2004, by [section 7](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199401) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 25C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1287,16 +1366,30 @@ otherwise than in accordance with an approval issued under this Act or in accord
 
 (1) This section applies to persistent organic pollutants imported or manufactured before the commencement of the [Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198983).
 
-(2) No person may use a persistent organic pollutant for a use not specified in [Schedule 2A](#DLM386559) if the Authority has issued a direction, by notice in the *Gazette*, restricting the use of the persistent organic pollutant to the use in that schedule for the persistent organic pollutant.
+(2) No person may use a persistent organic pollutant for a use not specified in [Schedule 2A](#DLM386559) if the Authority has issued a direction restricting the use of the persistent organic pollutant to the use in that schedule for the persistent organic pollutant.
 
 (3) This section does not prevent approvals being granted under—
 
 - (a) [section 30(a)](#DLM383506); and
 - (b) [section 30(ba)](#DLM383506), but only for research in a laboratory.
 
+(4) A direction under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 25D: inserted, on 23 December 2004, by [section 7](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199401) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 25D(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 25D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2106,11 +2199,29 @@ If the Authority has delegated to the responsible chief executive its power to a
 
 #### 41 Assessment of adverse effects of developing genetically modified organisms
 
-The Governor-General may, from time to time, by Order in Council, make regulations—
+(1) The Governor-General may, from time to time, by Order in Council, make regulations—
 
 - (a) specifying the procedures and methods for assessing the probability that an adverse effect will occur from genetic modification of an organism:
 - (b) specifying the probability that adverse effects will occur from specified development procedures:
 - (c) specifying the circumstances in which genetic modification of an organism is a low risk genetic modification.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM383571"></a>
 
@@ -2176,9 +2287,22 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (a) importing a new organism (other than a genetically modified organism) into containment; or
 - (b) developing or field testing a new organism (other than a genetically modified organism) in containment.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 42C: inserted, on 20 April 2010, by [section 12](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852894) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 42C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2462,10 +2586,7 @@ In [sections 49B to 49K](#DLM384019),—
 
 (1) A responsible Minister may declare an adverse event to be a special emergency if the adverse event is a matter that comes within the Minister's portfolio.
 
-(2) A declaration of a special emergency—
-
-- (a) must be notified or published in the *Gazette* as soon as practicable after the special emergency is declared; and
-- (b) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) A declaration of a special emergency must be notified or published in the *Gazette* as soon as practicable after the special emergency is declared.
 
 (3) A special emergency expires—
 
@@ -2475,7 +2596,7 @@ In [sections 49B to 49K](#DLM384019),—
 <details><summary>Amendment history</summary>
 
 - Section 49B: inserted, on 30 October 2003, by [section 29](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215448) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 49B(2)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 49B(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2705,7 +2826,17 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
 
 (4) The Authority, when making a recommendation under subsection (3), may advise the Minister that a group of organisms should be included in [Schedule 2](#DLM386556) if it is difficult for persons to distinguish between high-risk and low-risk members of that group.
 
-(5) An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2715,7 +2846,7 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
 - Section 50(2B): inserted, on 30 October 2003, by [section 30(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215475) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 50(3): amended, on 30 October 2003, by [section 30(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215475) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 50(4): amended, on 30 October 2003, by [section 30(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215475) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 50(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 50(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2884,6 +3015,18 @@ the information shall be held by the Authority on behalf of that person; and the
 - (a) trade secrets:
 - (b) information with a commercial value that would, or would be likely to, be diminished by disclosure of the information.
 
+(8) Regulations under subsection (6) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 55(3): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
@@ -2893,6 +3036,7 @@ the information shall be held by the Authority on behalf of that person; and the
 - Section 55(5): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 55(6): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 55(7): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3280,14 +3424,28 @@ Where any hazardous substance or new organism is reassessed in accordance with [
 
 #### 66A Disposal of persistent organic pollutants
 
-If [Schedule 2A](#DLM386559) does not specify a use for a persistent organic pollutant or a specified use has expired,—
+(1) If [Schedule 2A](#DLM386559) does not specify a use for a persistent organic pollutant or a specified use has expired,—
 
 - (a) no person may use the substance; and
-- (b) the Authority may issue a direction, by notice in the *Gazette*, requiring the environmentally sound disposal of the persistent organic pollutant.
+- (b) the Authority may issue a direction, by notice, requiring the environmentally sound disposal of the persistent organic pollutant.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 66A: inserted, on 23 December 2004, by [section 11](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199410) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 66A(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 66A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3318,16 +3476,34 @@ The Authority may, of its own motion, amend any approval given by it under this 
 
 #### 67B Revoking duplicated approvals
 
-(1) The Authority may, by notice in the *Gazette*, revoke an approval, a deemed approval, or a group standard for a substance if the Authority is satisfied that a corresponding approval to the same or a substantially similar effect applies to the substance under—
+(1) The Authority may, by notice, revoke an approval, a deemed approval, or a group standard for a substance if the Authority is satisfied that a corresponding approval to the same or a substantially similar effect applies to the substance under—
 
 - (a) a group standard; or
 - (b) a [Part 5](#DLM383157) approval that is not a deemed approval.
 
 (2) The Authority may, but is not required to, consult any person or organisation before revoking an approval, a deemed approval, or a group standard under this section.
 
+(3) A notice under this section—
+
+- (a) must be published in the *Gazette*, if the notice revokes an approval or a deemed approval; or
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), if the notice revokes a group standard.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 December 2017, by [section 20](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564961) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 67B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3704,9 +3880,9 @@ The Authority may, in accordance with [section 76C](#DLM6582768), issue an EPA n
 - (a) be signed by the chairperson of the Authority; and
 - (b) set out fully the requirements of the notice, except where certain information is incorporated in the notice by reference; and
 - (c) include a statement of the objective of the notice; and
-- (d) be published in the *Gazette*.
+- (d) *\[Repealed\]*
 
-(4) An EPA notice must be publicly notified, along with a statement stating the extent of consultation that took place before the notice was made.
+(4) *\[Repealed\]*
 
 (5) The Authority may amend or revoke any EPA notice and the amendment or revocation is subject to subsections (1) to (3), except as provided by subsection (6).
 
@@ -3717,18 +3893,35 @@ The Authority may, in accordance with [section 76C](#DLM6582768), issue an EPA n
 <details><summary>Amendment history</summary>
 
 - Section 76C: inserted, on 5 September 2015, by [section 24](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564967) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 76C(3)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76C(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM6582769"></a>
 
-#### 76D Application of Legislation Act 2012 to EPA notices
+#### 76D Application of Legislation Act 2019 to EPA notices
 
-An EPA notice is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(1) An EPA notice, or an amendment to or revocation of an EPA notice, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(2) A statement setting out the extent of the consultation under [section 76C](#DLM6582768) that took place before the notice was made must be published with it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publicly notify it with a statement stating the extent of consultation that took place before the notice was made (see [section 2](#DLM381228) definition of **public notice**). |  |
+|  | • comply with subsection (2) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 76D: inserted, on 5 September 2015, by [section 24](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564967) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 76D: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3907,7 +4100,7 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 #### 79 Codes may be approved by Authority
 
-(1) A code of practice for hazardous substances, an amendment to such a code, and a revocation of such a code, shall not have any force or effect until it has been approved by the Authority.
+(1) A code of practice for hazardous substances, an amendment to such a code, and a revocation of such a code, shall not have any force or effect until it has been approved by the Authority and published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (2) Subject to subsection (3), the Authority shall not approve any code, or any amendment or revocation of a code, unless—
 
@@ -3919,15 +4112,36 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 (4) *\[Repealed\]*
 
-(5) When the Authority approves a code of practice for hazardous substances or an amendment or revocation of that code, the Authority shall—
+(5) A code of practice, or an amendment to or revocation of a code of practice, approved under this section—
 
-- (a) publish a notice of the approval of the code of practice in the *Gazette*; and
-- (b) show the date of the approval of the code of practice on the code, amendment, or revocation and promulgate it in such manner as the Authority thinks fit.
+- (a) must show the date of the approval; and
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) That Act applies as if—
+
+- (a) the Authority were the maker of the code of practice, amendment, or revocation; and
+- (b) the code of practice, amendment, or revocation were made by the Authority approving it under this section.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(2)(b): amended, on 2 July 2001, by [section 29(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79547) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 79(4): repealed, on 2 July 2001, by [section 29(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79547) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 79(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3935,19 +4149,13 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 #### 80 Availability of codes
 
-(1) If the Authority approves a code of practice, the Authority must ensure that, so long as the code remains in force, copies of that code, and of all amendments to that code, are available—
-
-- (a) for inspection by members of the public free of charge; and
-- (b) for purchase by members of the public at a reasonable price.
-
-(2) The notice of approval published in the *Gazette* pursuant to [section 79](#DLM384484) shall show, in relation to the code, or the amendment to a code to which it relates, a place or places at which copies of the code or, as the case requires, the amendment, are available for public inspection and purchase.
-
 <details><summary>Amendment history</summary>
 
-- Section 80(1): substituted, on 2 July 2001, by [section 30(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79548) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 80(2): amended, on 2 July 2001, by [section 30(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79548) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 80: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM384490"></a>
 
@@ -4130,6 +4338,24 @@ Regulations made under this Act, EPA notices, approvals granted by the Authority
 (4) Any method specified in accordance with subsection (2)(a) may provide for the amount of a substance to be reduced or increased over a specified period of time.
 
 (5) Where any regulations made under this section specify a method for reducing the amount of substance available for importation or manufacture, no compensation shall be payable in respect of any such reduction.
+
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 87(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM384614"></a>
 
@@ -4338,7 +4564,7 @@ The purpose of this Part is to enable the Authority to issue, amend, and revoke 
 
 #### 96B Group standards
 
-(1) The Authority may, by notice in the *Gazette*, issue group standards that—
+(1) The Authority may issue group standards that—
 
 - (a) identify the group of hazardous substances or products (described in subsection (2)) concerned; and
 - (b) impose as conditions that apply to the identified group of hazardous substances or products any obligations and restrictions that the Authority thinks fit for the purpose of setting EPA controls.
@@ -4350,26 +4576,44 @@ The purpose of this Part is to enable the Authority to issue, amend, and revoke 
 - (c) a hazardous substance to which a notice or regulation under [Part 11](#DLM385162) applies, or a hazardous substance that has been approved under [Part 5](#DLM383157):
 - (d) a product (including, but not limited to, a manufactured article, a waste product, or a manufacturing by-product) that is, contains, incorporates, or includes a hazardous substance.
 
-(3) The Authority may, by notice in the *Gazette*, amend or revoke group standards that are issued under subsection (1).
+(3) The Authority may amend or revoke group standards that are issued under subsection (1).
 
 (4) The Authority may issue, amend, or revoke group standards under this section—
 
 - (a) on its own initiative; or
 - (b) on application by any person.
 
-(5) A notice issued under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) The following instruments made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-(6) As soon as practicable after issuing, amending, or revoking a group standard, the Authority must do the following:
+- (a) a group standard:
+- (b) an amendment to or a revocation of a group standard.
 
-- (a) publish the group standard, amendment, or revocation in a publication relevant to affected persons; and
-- (b) make the group standard, amendment, or revocation available to be inspected free of charge and purchased at a reasonable price; and
-- (c) give public notice of where the group standard, amendment, or revocation can be inspected or purchased.
+(6) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | • publish it in a publication relevant to affected persons |  |
+|  | • give public notice of where it can be inspected or purchased (see [section 2](#DLM381228) definition of **public notice**) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 96B: inserted, on 22 December 2005, by [section 25](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363455) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 96B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 96B(1)(b): replaced, on 1 December 2017, by [section 34](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564988) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 96B(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 96B(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96B(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96B(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5262,7 +5506,7 @@ Where any body corporate is convicted of an offence against this Act, every dire
 
 (3) It is a defence to prosecution for any offence specified in [section 109(1)(e)(ii) or (iii)](#DLM384904) that the defendant—
 
-- (a) complied with any code of practice approved under [section 79](#DLM384484) as a method of achieving the controls that it is alleged that the defendant failed to comply with; or
+- (a) complied with any code of practice approved under [section 79](#DLM384484) (and published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)) as a method of achieving the controls that it is alleged that the defendant failed to comply with; or
 - (b) was the holder of any current certificate issued by any certifier in accordance with [section 82](#DLM384492), certifying that the controls that it is alleged that the defendant failed to comply with had been met,—
 
 unless the defendant had reason to believe that the code of practice or the structure or goods covered by the certificate did not meet the relevant controls.
@@ -5275,6 +5519,7 @@ unless the defendant had reason to believe that the code of practice or the stru
 - Section 117(1): amended, on 23 December 2004, by [section 14](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199414) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 117(3): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 117(3): amended, on 7 May 1999, by [section 10](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23989) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 117(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 117(3)(b): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 117(4): repealed, on 1 December 2017, by [section 46](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565008) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
@@ -6028,9 +6273,22 @@ No action or proceedings shall be brought against any enforcement officer or any
 
 (7) Any regulation made under this section is not invalid merely because it confers a discretion on, or allows a matter to be determined or approved by, any person.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 140: replaced, on 1 December 2017, by [section 48](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565011) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 140(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6046,9 +6304,22 @@ No action or proceedings shall be brought against any enforcement officer or any
 
 (2) An Order in Council made under subsection (1) must be consistent with New Zealand's obligations under the Stockholm Convention.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 140A: inserted, on 23 December 2004, by [section 15](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199415) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 140A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6056,14 +6327,27 @@ No action or proceedings shall be brought against any enforcement officer or any
 
 #### 140B Schedule 1AA may be amended or substituted
 
-The Governor-General may, by Order in Council,—
+(1) The Governor-General may, by Order in Council,—
 
 - (a) amend [Schedule 1AA](#DLM385748) by making any amendments to the text of the Stockholm Convention set out in the schedule as are required to bring it up to date:
 - (b) revoke [Schedule 1AA](#DLM385748) and substitute a new schedule setting out in an up-to-date form the text of the Stockholm Convention.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 140B: inserted, on 23 December 2004, by [section 15](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199415) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 140B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6134,25 +6418,43 @@ and the Minister shall have regard to those submissions and comments received in
 
 #### 141B Amendment to, or replacement of, material incorporated by reference
 
-(1) An amendment to, or replacement of, material has legal effect as part of the regulations, EPA notice, group standard, or code of practice in which the material is incorporated by reference only if a notice is published in the *Gazette*—
+(1) An amendment to, or replacement of, material has legal effect as part of the regulations, EPA notice, group standard, or code of practice in which the material is incorporated by reference only if a notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)—
 
 - (a) stating that the amendment or replacement has that effect; and
-- (b) specifying the date of the notice, or a later date, as the date on which the amendment or replacement has that effect.
+- (b) specifying the date of publication of the notice, or a later date, as the date on which the amendment or replacement has that effect.
 
-(2) The following person may publish the notice:
+(2) The following person may make the notice:
 
 - (a) the Minister, in the case of material incorporated in regulations; or
 - (b) the Authority, in the case of material incorporated in an EPA notice or a group standard or code of practice.
 
-(3) The notice must not be published unless the amendment or replacement material is of the same general character as the material amended or replaced.
+(3) The notice must not be made unless the amendment or replacement material is of the same general character as the material amended or replaced.
 
 (4) An amendment to, or replacement of, material does not have legal effect as part of a notice of transfer in which the material is incorporated by reference.
+
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that, if it relates to a group standard, the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 141B: inserted, on 20 April 2010, by [section 31](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853421) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 141B(1): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 141B(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 141B(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 141B(2)(b): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 141B(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 141B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6184,23 +6486,40 @@ and the Minister shall have regard to those submissions and comments received in
 
 #### 141D Material incorporated by reference that ceases to have effect
 
-(1) If material ceases to have effect, it ceases to have legal effect as part of the regulations, EPA notice, group standard, or code of practice in which the material is incorporated by reference only if a notice is published in the *Gazette*—
+(1) If material ceases to have effect, it ceases to have legal effect as part of the regulations, EPA notice, group standard, or code of practice in which the material is incorporated by reference only if a notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)—
 
 - (a) stating that the material ceases to have that effect; and
-- (b) specifying the date of the notice, or a later date, as the date on which the material ceases to have that effect.
+- (b) specifying the date of publication of the notice, or a later date, as the date on which the material ceases to have that effect.
 
-(2) The following person may publish the notice:
+(2) The following person may make the notice:
 
 - (a) the Minister, in the case of material incorporated in regulations; or
 - (b) the Authority, in the case of material incorporated in an EPA notice or a group standard or code of practice.
 
 (3) Material that ceases to have effect does not cease to have legal effect as part of a notice of transfer in which the material is incorporated by reference.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that, if it relates to a group standard, the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 141D: inserted, on 20 April 2010, by [section 31](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853421) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141D(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 141D(1): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 141D(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 141D(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 141D(2)(b): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 141D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6208,28 +6527,23 @@ and the Minister shall have regard to those submissions and comments received in
 
 #### 141E Notice must be provided to committee responsible for examining regulations
 
-If a notice is published in the *Gazette* under [section 141B](#DLM2914553) or [141D](#DLM2914555) in relation to material incorporated in regulations, an EPA notice, or a group standard, the following person must promptly provide a copy of the notice to the chairperson of the committee of the House of Representatives responsible for examining regulations:
-
-- (a) the chief executive of the Ministry for the Environment, in the case of material incorporated in regulations; or
-- (b) the chief executive of the Authority, in the case of material incorporated in an EPA notice or a group standard.
-
 <details><summary>Amendment history</summary>
 
-- Section 141E: inserted, on 20 April 2010, by [section 31](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853421) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 141E: amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 141E(b): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 141E: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2914557"></a>
 
 #### 141F Requirement to consult on proposal to amend or replace material incorporated by reference
 
-(1) The Minister must comply with subsection (2) before publishing a notice in the *Gazette* under [section 141B](#DLM2914553) stating that an amendment to, or replacement of, material has legal effect as part of the regulations in which the material is incorporated by reference.
+(1) The Minister must comply with subsection (2) before making a notice under [section 141B](#DLM2914553) stating that an amendment to, or replacement of, material has legal effect as part of the regulations in which the material is incorporated by reference.
 
 (2) The Minister must notify and consult on the proposed amendment to, or replacement of, material in accordance with [section 141](#DLM385119) (with all necessary modifications) as if the proposed amendment or replacement were a proposed Order in Council.
 
-(3) The chief executive of the Authority must comply with subsection (4) before publishing a notice in the *Gazette* under [section 141B](#DLM2914553) stating that an amendment to, or replacement of, material has legal effect as part of the EPA notice or group standard or code of practice in which the material is incorporated by reference.
+(3) The chief executive of the Authority must comply with subsection (4) before making a notice under [section 141B](#DLM2914553) stating that an amendment to, or replacement of, material has legal effect as part of the EPA notice or group standard or code of practice in which the material is incorporated by reference.
 
 (4) The chief executive must notify and consult on the proposed amendment to, or replacement of, material,—
 
@@ -6244,6 +6558,8 @@ If a notice is published in the *Gazette* under [section 141B](#DLM2914553) or [
 <details><summary>Amendment history</summary>
 
 - Section 141F: inserted, on 20 April 2010, by [section 31](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853421) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141F(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 141F(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 141F(3): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 141F(4)(b): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 141F(4)(c): inserted, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -6360,20 +6676,15 @@ If a notice is published in the *Gazette* under [section 141B](#DLM2914553) or [
 
 <a id="DLM2914562"></a>
 
-#### 141I Application of Legislation Act 2012
+#### 141I Application of Legislation Act 2019
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in regulations, EPA notices, group standards, notices of transfer, or codes of practice, or to any amendment to, or replacement of, that material.
+(1) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations, EPA notices, group standards, notices of transfer, or codes of practice, or to any amendment to, or replacement of, that material merely because it is incorporated.
 
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations, EPA notices, group standards, and notices of transfer that incorporate material by reference, but does not apply to codes of practice that incorporate material by reference.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material (including any amendment to, or replacement of, that material) that is incorporated by reference in regulations, EPA notices, group standards, or notices of transfer to be presented to the House of Representatives.
+(2) [Subparts 1](../2019/58-legislation-act-2019.md#DLM7298428) and [2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019 apply to regulations, EPA notices, group standards, and notices of transfer that incorporate material by reference, but do not apply to codes of practice that incorporate material by reference.
 
 <details><summary>Amendment history</summary>
 
-- Section 141I: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 141I(1): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 141I(2): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 141I(3): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 141I: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9932,7 +10243,7 @@ An existing prescribed control has no legal effect to the extent that it is repl
 - (a) under the provision under which the approval was granted; or
 - (b) in the case of an approval described in subclause (1)(b), under [section 29](#DLM383198).
 
-(6) If the Authority reviews an approval under subclause (3) and considers it appropriate to identify a group of substances with approvals or deemed approvals that should be replaced with a group standard, the Authority may revoke the approvals or deemed approvals under [section 67B](#DLM7498905) and, by notice in the *Gazette*, issue a new group standard.
+(6) If the Authority reviews an approval under subclause (3) and considers it appropriate to identify a group of substances with approvals or deemed approvals that should be replaced with a group standard, the Authority may revoke the approvals or deemed approvals under [section 67B](#DLM7498905) and issue a new group standard.
 
 (7) If the Authority issues a group standard in accordance with this clause—
 
@@ -9942,6 +10253,7 @@ An existing prescribed control has no legal effect to the extent that it is repl
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 4: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 clause 4(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9956,7 +10268,7 @@ An existing prescribed control has no legal effect to the extent that it is repl
 - (a) reissued the group standard under subclause (3); or
 - (b) revoked the group standard under [section 67B](#DLM7498905).
 
-(3) The Authority may review and, by notice in the *Gazette*, amend and reissue a group standard for the purpose of updating the group standard to—
+(3) The Authority may review and amend and reissue a group standard for the purpose of updating the group standard to—
 
 - (a) take into account the new classification system, the revocation of existing prescribed controls, or the replacement of existing prescribed controls with new controls; or
 - (b) omit any condition imposed by the Authority under [section 96B](#DLM384637) if it is reasonable to conclude that the purpose of the condition is to address the adverse effects on people in the workplace and that any other aspect of the condition is only incidental to that purpose.
@@ -9971,6 +10283,7 @@ An existing prescribed control has no legal effect to the extent that it is repl
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 5: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 clause 5(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10227,21 +10540,25 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances and New Organisms Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Hazardous Substances and New Organisms Act 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426296) (LI 2020/286)
 
@@ -10276,8 +10593,6 @@ WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
