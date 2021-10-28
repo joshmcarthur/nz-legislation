@@ -9,17 +9,17 @@ assent: "1987-06-18"
 
 # New Zealand Horticulture Export Authority Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 18 June 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -753,12 +753,25 @@ but the fact that any other matter is agreed or specified under subsection (5) i
 
 (4) Subsection (1) is subject to [sections 25](#DLM117770) and [25A](#DLM7069788).
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 24(1): substituted, on 27 October 1992, by [section 5(1)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280624) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 24(1): amended, on 13 December 2016, by [section 14(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675665) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 24(2)(b): repealed, on 27 October 1992, by [section 5(2)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280624) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 24(4): inserted, on 13 December 2016, by [section 14(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675665) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 24(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1069,9 +1082,25 @@ refer the strategy or proposal, together with any recommendation of the Authorit
 
 (2) Notwithstanding subsection (1), or anything in [sections 32](#DLM118100) and [33](#DLM118108), the Governor-General may from time to time, by Order in Council, amend any Order in Council made under [section 24](#DLM117767) for the purpose of correcting any error or making any minor or technical amendment.
 
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an amendment under this section:
+- (b) a revocation under this section.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 31(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 31(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1920,9 +1949,22 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 (4) Before recommending that regulations be made under this section, the Minister must take reasonable steps to consult the persons who may have to pay the fee.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 62: replaced, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 62(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1964,9 +2006,22 @@ The Authority must ensure that, within 5 months after the end of the financial y
 - (a) the costs incurred by the Authority in carrying out its functions under this Act; and
 - (b) the amount of any income received by the Authority from any other source.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 62A: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 62A(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1983,9 +2038,25 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 (3) Regulations made under subsection (2) are to be administered under this Act.
 
+(4) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 62B: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 62B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2035,15 +2106,28 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 #### 62D Other regulations
 
-The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
 
 - (a) prescribing grade standards for prescribed products, recognition symbols or marks for those grade standards, and offences relating to the unauthorised or fraudulent use of those symbols or marks:
 - (b) prescribing offences for breaching regulations made under this Act and the fines for the offences, up to a maximum of $10,000:
 - (c) providing for matters contemplated by, or necessary for giving full effect to, the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 62D: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 62D(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2082,7 +2166,7 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: inserted, on 13 December 2016, by [section 36](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675710) of the  New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Schedule 1: inserted, on 13 December 2016, by [section 36](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675710) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -2099,21 +2183,25 @@ The holder of an export licence for a product is to be treated as holding each t
 - (a) the Authority granted the licence before the commencement of the [New Zealand Horticulture Export Authority Amendment Act 2016](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675602); and
 - (b) the export marketing strategy specifies 2 or more tiers of licence for that product.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Horticulture Export Authority Act 1987 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the New Zealand Horticulture Export Authority Act 1987 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
