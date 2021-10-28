@@ -9,17 +9,17 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2020-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 29 November 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -313,6 +313,18 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 (4) No modification under subsection (2)(b) relating to a less developed country or a least developed country may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7A: substituted, on 1 January 2010, by [section 6](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176053) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
@@ -321,6 +333,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - Section 7A(1)(bb): inserted, on 13 December 2020, by [section 5(1)](../2018/29-tariff-pacer-plus-amendment-act-2018.md#LMS18354) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
 - Section 7A(3): amended, on 13 December 2020, by [section 5(2)](../2018/29-tariff-pacer-plus-amendment-act-2018.md#LMS18354) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
 - Section 7A(3): amended, on 30 December 2018, by [section 81(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 7A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -368,17 +381,21 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 (2) The provisions may be incorporated in the Order in Council—
 
 - (a) in whole or in part; and
-- (b) with modifications, additions, or variations specified in the regulations.
+- (b) with modifications, additions, or variations specified in the Order in Council.
 
 (3) The incorporated provisions—
 
 - (a) are the provisions as they exist at the time that the Order in Council is made; and
 - (b) form part of the Order in Council for all purposes and have legal effect accordingly.
 
+(4) *See* [section 9C(3)](#DLM2681031) in relation to the application of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) to incorporated provisions.
+
 <details><summary>Amendment history</summary>
 
 - Section 7C: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 7C heading: amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 7C(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -438,22 +455,13 @@ An amendment to, or replacement of, provisions incorporated under [section 7C](#
 
 #### 7G Application of Legislation Act 2012 to provisions incorporated by reference: publication and disallowance
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to—
-
-- (a) provisions incorporated by reference under [section 7C](#DLM2680789) of this Act; or
-- (b) an amendment to, or replacement of, those provisions.
-
-(2) [Subpart 1 of Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 applies to an Order in Council that incorporates provisions under [section 7C](#DLM2680789) of this Act.
-
-(3) However, material incorporated by reference under [section 7C](#DLM2680789) of this Act does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(4) This section must be treated as applying on and from 5 August 2013.
-
 <details><summary>Amendment history</summary>
 
-- Section 7G: replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 7G: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2680794"></a>
 
@@ -492,7 +500,15 @@ the appropriate rate of duty or exemption specified in Part 2.
 
 (3) Any Order in Council under this section may relate generally to all goods or to goods of any specified class or classes or to goods imported from any specified country or from any specified person.
 
+(4) [Section 9C](#DLM2681031) applies to an order under this section.
+
 1966 No 19 ss 124, 125, 127, 128
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM137088"></a>
 
@@ -564,17 +580,42 @@ Examples of other information are—
 
 <a id="DLM2681031"></a>
 
-#### 9C Application of Legislation Act 2012
+#### 9C Application of Legislation Act 2019 to Orders in Council and notices
 
-Orders in Council amending or modifying the Tariff made under [section 9](#DLM137087) or [10](#DLM137091)—
+(1) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 9B](#DLM2681030) of this Act); and
-- (c) are not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) an order under [section 9](#DLM137087) or [10(1)](#DLM137091):
+- (b) a notice under [section 10(2)](#DLM137091).
+
+(2) [Section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act does not apply to an order or notice referred to in subsection (1).
+
+(3) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to provisions that are incorporated by reference under [section 7C](#DLM2680789) merely because they are incorporated.
+
+(4) An order under [section 9](#DLM137087) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)(a)** |  |  |
+| **Publication** | The maker must ensure that [section 9B](#DLM2681030) is complied with | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)(b)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 9C: replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 9C: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -615,19 +656,22 @@ Every copy of the documents referred to in [section 9B(2)](#DLM2681030) purporti
 
 (1) The Tariff may be amended, revoked, or revoked and replaced by an Act of Parliament as if it were an Act of Parliament.
 
-(2) The Tariff may be altered or amended by an Order in Council made under [section 9](#DLM137087) or [10](#DLM137091) as if it were a regulation.
+(2) The Tariff may be altered or amended by an Order in Council made under [section 9](#DLM137087) or [10](#DLM137091) as if it were secondary legislation.
 
-(3) The [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) applies to the Tariff as if it were an enactment.
+(3) [Part 2](../2019/58-legislation-act-2019.md#DLM7298188) of the Legislation Act 2019 applies to the Tariff as if it were legislation.
 
 (4) Nothing in this Act limits or affects the application of—
 
-- (a) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Act amending, revoking, or revoking and replacing the Tariff, this Act (either alone or with other enactments), or both; or
-- (b) the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Order in Council made under [section 9](#DLM137087) or [10](#DLM137091).
+- (a) [Part 2](../2019/58-legislation-act-2019.md#DLM7298188) of the Legislation Act 2019 to an Act amending, revoking, or revoking and replacing the Tariff, this Act (either alone or with other enactments), or both; or
+- (b) [Part 2](../2019/58-legislation-act-2019.md#DLM7298188) of the Legislation Act 2019 to an Order in Council made under [section 9](#DLM137087) or [10](#DLM137091).
 
 <details><summary>Amendment history</summary>
 
 - Section 9F: inserted, on 1 January 2010, by [section 8](../2009/62-tariff-amendment-act-2009.md#DLM2584126) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 9F(4)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 9F(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9F(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9F(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9F(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -656,42 +700,51 @@ Every reference in the following to the Tariff or to [Schedule 1](#DLM137538) of
 - (b) by revoking, suspending, or amending any provision of the notes forming part of the Tariff, or by inserting any new provision in the notes, for the purpose of ensuring the proper operation of the Tariff; or
 - (c) by revoking, suspending, or amending any statistical requirements of the Tariff.
 
-(2) Notwithstanding anything in subsection (1)(c), the Minister may, by notice in the *Gazette*, revoke, suspend, or amend any statistical requirement of the Tariff.
+(2) Notwithstanding anything in subsection (1)(c), the Minister may, by notice, revoke, suspend, or amend any statistical requirement of the Tariff.
 
 (3) The statistical requirements of the Tariff shall be those set out in the columns headed Statistical Key in the Tariff, including any amendment thereof that may hereafter be made.
 
 (4) No amendment made pursuant to this section shall alter the duties or exemptions from duty applicable to goods classified under any item or heading so amended.
 
+(5) [Section 9C](#DLM2681031) applies to an order under subsection (1) and a notice under subsection (2).
+
 1966 No 19 s 123
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM137092"></a>
 
 #### 11 Orders in Council relating to Tariff are confirmable instruments
 
-The explanatory note of an Order in Council made under [section 9](#DLM137087) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 11: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 11: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM6711401"></a>
 
-#### 11A Orders in Council may be revoked or varied by resolution of House of Representatives
+#### 11A Effect of disallowance or resolution to amend or replace Order in Council by House of Representatives
 
-If the House of Representatives resolves that any Order in Council made under this Act (other than an Order in Council made under [section 9](#DLM137087)) should be revoked or varied,—
+(1) This section applies if—
 
-- (a) the order must be treated as having been revoked or varied in accordance with the terms of the resolution; and
-- (b) any duty payable must, so far as that resolution provides, be refunded.
+- (a) an Order in Council is made under this Act (other than under [section 9](#DLM137087)); and
+- (b) the House of Representatives resolves to—
+  - (i) disallow the order under [section 116](../2019/58-legislation-act-2019.md#DLM7298432) of the Legislation Act 2019; or
+  - (ii) amend or replace the order under [section 119](../2019/58-legislation-act-2019.md#DLM7298436) of that Act.
+
+(2) Any duty collected under the order in excess of the duty otherwise payable must, so far as that resolution provides, be refunded.
 
 <details><summary>Amendment history</summary>
 
-- Section 11A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 11A: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -705,13 +758,32 @@ If the House of Representatives resolves that any Order in Council made under th
 
 (3) For the purpose of determining whether any act done by the Minister, or constable or any person to whom the powers under this Act have been delegated, was done in the execution of their duty under this Act, that duty shall be deemed to include the duty of acting at all times in accordance with any such resolution as if it had the force of law according to its tenor.
 
+(4) A resolution under subsection (1)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) may, if the terms of the resolution so provide, commence even if it is not yet published.
+
+(5) The Clerk of the House of Representatives must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
 1966 No 19 s 133
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 12(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - Section 12(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 12(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1062,22 +1134,41 @@ The Minister may extend a transitional safeguard or emergency action measure app
 
 #### 16 General provisions as to Orders in Council
 
-Without limiting the Acts Interpretation Act 1924, no Order in Council under this Act shall be invalid because it leaves any matter to the discretion of the Minister or any other person, or because it authorises the Minister or any other person to give a consent or approval on or subject to conditions to be imposed or approved by the Minister.
+No Order in Council under this Act is invalid because it leaves any matter to the discretion of the Minister or any other person, or because it authorises the Minister or any other person to give a consent or approval on or subject to conditions to be imposed or approved by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM137531"></a>
 
 #### 16A Fees
 
-The Governor-General may from time to time, by Order in Council, make regulations prescribing the fees to be paid in respect of—
+(1) The Governor-General may from time to time, by Order in Council, make regulations prescribing the fees to be paid in respect of—
 
 - (a) applications for any approval under [section 8(1)](#DLM137086) in respect of the entry of goods—
   - (i) of any of the classes specified in Part 2 of the Tariff; or
   - (ii) in any of the circumstances specified in Part 2 of the Tariff:
 - (b) applications for any withdrawal or modification, under [section 8(2)](#DLM137086), of any approval granted under section 8(1).
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 8 August 1990, by [section 2](../1990/88-tariff-amendment-act-1990.md#DLM214666) of the Tariff Amendment Act 1990 (1990 No 88).
+- Section 16A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1085,16 +1176,29 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 16B Regulations relating to goods temporarily imported and drawbacks of duty
 
-The Governor-General may from time to time, by Order in Council, make regulations—
+(1) The Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) declaring specified goods or classes of goods subject to duty under this Act to be goods in respect of which the provisions of [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Customs and Excise Act 2018 shall not be applied:
 - (b) declaring specified goods or classes of goods subject to duty under this Act to be goods in respect of which the provisions of [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Customs and Excise Act 2018 shall not be applied.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 16B: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 16B(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 16B(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 16B(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 16B(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 16B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1211,21 +1315,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Tariff Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Tariff Act 1988 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -1238,8 +1346,6 @@ Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-
 Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 8](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838393) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41))
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
-
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485202) (2015 No 88)
 
