@@ -9,17 +9,17 @@ assent: "1988-07-28"
 
 # Imperial Laws Application Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 28 October 2021
 
 **Assent:** 28 July 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -64,12 +64,22 @@ In this Act, unless the context otherwise requires,—
 
 the Governor-General may, by Order in Council, make such consequential amendments to that schedule as may be necessary to give effect to that revocation or declaration.
 
-(7) An Order in Council made under subsection (6) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) An order under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 3(4): repealed, on 1 November 1999, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
-- Section 3(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 3(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -83,14 +93,12 @@ the Governor-General may, by Order in Council, make such consequential amendment
 
 (3) Nothing in subsection (1) affects the question whether any provision of any Imperial enactment or Imperial subordinate legislation was part of the laws of New Zealand at any time before the commencement of this Act.
 
-(4) Where any Imperial enactment or any Imperial subordinate legislation ceases, on the commencement of this Act, to be part of the laws of New Zealand, the Acts Interpretation Act 1924 shall apply,—
-
-- (a) in the case of an Imperial enactment, as it would apply on the repeal of an Act of the Parliament of New Zealand:
-- (b) in the case of any Imperial subordinate legislation, as it would apply on the revocation of a regulation made under the authority of any such Act.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 4(2): amended, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
+- Section 4(4): repealed, on 28 October 2021, by [section 8](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265611) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
 
@@ -114,6 +122,33 @@ After the commencement of this Act, the common law of England (including the pri
 - (b) the Governor-General in Council shall have and may exercise that power for the purpose of making subordinate legislation that has effect as part of the laws of New Zealand.
 
 (2) Except as provided by subsection (1), no Imperial subordinate legislation made after the commencement of this Act shall have effect as part of the laws of New Zealand.
+
+<a id="LMS628152"></a>
+
+#### 6A Application of Legislation Act 2019 to Imperial legislation
+
+(1) For the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) and all other legislation, an Imperial enactment that is part of the laws of New Zealand is an **Act** (as if it were an Act enacted by the Parliament of New Zealand).
+
+(2) For the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) and all other legislation, Imperial subordinate legislation that is part of the laws of New Zealand is **secondary legislation** (*see* the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements) (as if it were secondary legislation made under the authority of an Act enacted by the Parliament of New Zealand).
+
+(3) For the purposes of applying the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) and other legislation to Imperial enactments and Imperial subordinate legislation,—
+
+- (a) if the effect of the Imperial enactment or Imperial subordinate legislation, as part of the laws of New Zealand, is modified, the modification must be treated as an amendment:
+- (b) if the Imperial enactment or Imperial subordinate legislation ceases to have effect, as part of the laws of New Zealand, the cessation must be treated as a repeal or revocation:
+- (c) an order made under [section 82](../2019/58-legislation-act-2019.md#DLM7298368) of the Legislation Act 2019 in respect of any Imperial subordinate legislation—
+  - (i) does not revoke it; but
+  - (ii) declares that it ceases to have effect as part of the laws of New Zealand.
+
+(4) Subsections (1) to (3) apply unless—
+
+- (a) the legislation provides otherwise; or
+- (b) the context of the legislation requires a different interpretation.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 28 October 2021, by [section 9](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265617) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 <a id="DLM135090"></a>
 
@@ -205,9 +240,9 @@ The English Laws Act 1908 is hereby repealed.
 
 *Items omitted*.
 
-(1837) 7 Will 4 and 1 Vict, c 26—[Wills Act 1837](../../imperial/1837/26-wills-act-1837-uk.md#DLM11561): [sections 1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3](../../imperial/1837/26-wills-act-1837-uk.md#DLM11579), [6](../../imperial/1837/26-wills-act-1837-uk.md#DLM11584), [9](../../imperial/1837/26-wills-act-1837-uk.md#DLM11588), [10](../../imperial/1837/26-wills-act-1837-uk.md#DLM11589), [13 to 31](../../imperial/1837/26-wills-act-1837-uk.md#DLM11593), and [33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818), for persons who die before 1 November 2007.
+(1837) 7 Will 4 and 1 Vict, c 26—Wills Act 1837: [sections 1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3](../../imperial/1837/26-wills-act-1837-uk.md#DLM11579), [6](../../imperial/1837/26-wills-act-1837-uk.md#DLM11584), [9](../../imperial/1837/26-wills-act-1837-uk.md#DLM11588), [10](../../imperial/1837/26-wills-act-1837-uk.md#DLM11589), [13 to 31](../../imperial/1837/26-wills-act-1837-uk.md#DLM11593), and [33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818), for persons who die before 1 November 2007.
 
-(1852) 15 and 16 Vict, c 24—[Wills Act Amendment Act 1852](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11852): [sections 1](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11858), [3](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11861), and [4](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11865), for persons who die before 1 November 2007.
+(1852) 15 and 16 Vict, c 24—Wills Act Amendment Act 1852: [sections 1](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11858), [3](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11861), and [4](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11865), for persons who die before 1 November 2007.
 
 *Items omitted*.
 
@@ -223,7 +258,7 @@ The English Laws Act 1908 is hereby repealed.
 - Schedule 1 Enactments relating to habeas corpus: (1816) 56 Geo 3, c 100—Habeas Corpus Act 1816 repealed, on 26 May 2001, by [section 22(2)](../2001/31-habeas-corpus-act-2001.md#DLM92209) of the Habeas Corpus Act 2001 (2001 No 31).
 - Schedule 1 Enactments relating to property heading: repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1267) 52 Hen 3 ([The Statute of Marlborough](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1267/23-statute-of-marlborough-1267.md)), c 23 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
-- Schedule 1 Enactments relating to property: (1289–90) 18 Edw 1, St 1—([*Quia Emptores*](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1289/1-quia-emptores-1289.md)), c 1, c 3 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+- Schedule 1 Enactments relating to property: (1289–90) 18 Edw 1, St 1—(*[Quia Emptores](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1289/1-quia-emptores-1289.md)*), c 1, c 3 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1539) 31 Hen 8, c 1—[Partition Act 1539](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1539/1-partition-act-1539.md) repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1540) 32 Hen 8, c 32—[Partition Act 1540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/32-partition-act-1540.md) repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1540) 32 Hen 8, c 34—[Grantees of Reversions Act 1540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/34-grantees-of-reversions-act-1540.md): except section 3 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
@@ -231,7 +266,7 @@ The English Laws Act 1908 is hereby repealed.
 - Schedule 1 Enactments relating to property: (1705) 4 and 5 Anne, c 3—[Administration of Justice Act 1705](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1705/3-administration-of-justice-act-1705.md): sections 9 and 10 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1709) 8 Anne, c 18—[Landlord and Tenant Act 1709](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1709/18-landlord-and-tenant-act-1709.md): sections 1, 4, 6, and 7 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1730) 4 Geo 2, c 28—[Landlord and Tenant Act 1730](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md): sections 2, 4, 5, and 6 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
-- Schedule 1 Enactments relating to property: (1737) 11 Geo 2, c 19—[Distress for Rent Act 1737](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1737/19-distress-for-rent-act-1737.md): sections 1, 2, 7, 8, 11, 14, 16, and 17 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+- Schedule 1 Enactments relating to property: (1737) 11 Geo 2, c 19—[Distress For Rent Act 1737](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1737/19-distress-for-rent-act-1737.md): sections 1, 2, 7, 8, 11, 14, 16, and 17 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1832) 2 and 3 Will 4, c 71—[Prescription Act 1832](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md): sections 1, 2, and 4–8 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to property: (1851) 14 and 15 Vict, c 25—[Landlord and Tenant Act 1851](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1851/25-landlord-and-tenant-act-1851.md): sections 1–4 repealed, on 1 January 2008, by [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
 - Schedule 1 Enactments relating to the Judicial Committee of the Privy Council heading: repealed, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
@@ -313,17 +348,27 @@ The English Laws Act 1908 is hereby repealed.
 
 see section 2
 
+<a id="LMS173841"></a>
+
 #### 1 Title
 
 This Act is the [Wills Act 2007](../2007/36-wills-act-2007.md#DLM413272).
+
+<a id="LMS173842"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 November 2007.
 
+<a id="LMS173845"></a>
+
 ## Part 2 Wills
 
+<a id="LMS173844"></a>
+
 ### Subpart 4 Transitional and amendment provisions
+
+<a id="LMS173843"></a>
 
 #### 39 Wills of persons who die before 1 November 2007
 
@@ -331,27 +376,31 @@ This Act comes into force on 1 November 2007.
 
 (3) Amendments to the Wills Act 1837 of the United Kingdom Parliament made by the New Zealand Parliament and in force when this Act commences continue to apply to the wills of persons who die before 1 November 2007.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Imperial Laws Application Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Imperial Laws Application Act 1988 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [sections 8](../2021/7-secondary-legislation-act-2021.md#LMS268932), [9](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265617)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
 Royal Succession Act 2013 (2013 No 149): [section 13](../2013/149-royal-succession-act-2013.md#DLM5025825)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Property Law Act 2007 (2007 No 91): [section 365(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
 
