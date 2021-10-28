@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Pacific Education Foundation Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Former title:** Pacific Islands Polynesian Education Foundation Act 1972
 
@@ -19,9 +19,9 @@ assent: "1972-10-19"
 
 **Commencement:** 20 October 1972
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Education.
 
@@ -725,11 +725,24 @@ The Board must ensure that, within 3 months after the end of the financial year,
 
 #### 34 Regulations
 
-The Governor-General may from time to time, by Order in Council, make all such regulations as the Governor-General deems to be necessary for the purpose of giving full effect to the provisions of this Act.
+(1) The Governor-General may from time to time, by Order in Council, make all such regulations as the Governor-General deems to be necessary for the purpose of giving full effect to the provisions of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 34: amended, on 29 October 2016, by [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 34(1): amended, on 29 October 2016, by [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 34(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -774,21 +787,25 @@ Despite [section 8A](#DLM7023558),—
 - (a) the first election of a chairperson and a deputy chairperson is not required to take place until the year after the year in which the amendment Act commences; and
 - (b) the chairman and deputy chairman of the Board before the commencement date continue to hold office (as chairperson and deputy chairperson) until the first election is held.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Pacific Education Foundation Act 1972 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Pacific Education Foundation Act 1972 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
