@@ -9,17 +9,17 @@ assent: "2019-10-28"
 
 # Legislation (Repeals and Amendments) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/59/en/2021-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/59/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 28 October 2019
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Parliamentary Counsel Office.
 
@@ -46,6 +46,7 @@ This Act is the Legislation (Repeals and Amendments) Act 2019.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1)(b)(i): Part 2 brought into force, on 28 October 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/251-legislation-repeals-and-amendments-act-commencement-order-2021.md#LMS540317) of the Legislation (Repeals and Amendments) Act Commencement Order 2021 (LI 2021/251).
 - Section 2(1)(b)(ii): amended, on 25 March 2021, by [section 6(2)](../2021/7-secondary-legislation-act-2021.md#LMS268934) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -933,20 +934,24 @@ Replace [section 120(2)](58-legislation-act-2019.md#DLM7298437) with:
 
 Repeal [section 147(1)(b) to (d)](58-legislation-act-2019.md#DLM7298481).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Legislation (Repeals and Amendments) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Legislation (Repeals and Amendments) Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Legislation (Repeals and Amendments) Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/251-legislation-repeals-and-amendments-act-commencement-order-2021.md#LMS540313) (LI 2021/251)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 6](../2021/7-secondary-legislation-act-2021.md#LMS268934)
