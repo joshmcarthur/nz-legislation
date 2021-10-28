@@ -9,19 +9,19 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 4 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-The Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM396781"></a>
 
@@ -37,13 +37,26 @@ This Act is the Plumbers, Gasfitters, and Drainlayers Act 2006.
 
 (2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC (SR 2010/46) 2010-04-01
 
 [Plumbers, Gasfitters, and Drainlayers Act 2006](#DLM396777): sections 3–27, 36–141, 146–171, 173–187, Schedule 1 & 2
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): the rest of the Act brought into force, on 1 April 2010, by the [Plumbers, Gasfitters, and Drainlayers Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md#DLM2755412) (SR 2010/46).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -329,7 +342,7 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 
 #### 12 Board may exempt person or class of persons from sections 8 to 10
 
-(1) The Board may, if it thinks fit, by notice in the *Gazette*, exempt any person or class of persons from compliance with any of [sections 8 to 10](#DLM397079) generally or in relation to a particular type of sanitary plumbing, gasfitting, or drainlaying.
+(1) The Board may, if it thinks fit, exempt any person or class of persons from compliance with any of [sections 8 to 10](#DLM397079) generally or in relation to a particular type of sanitary plumbing, gasfitting, or drainlaying.
 
 (2) The Board may grant the exemption subject to any terms and conditions that it thinks fit.
 
@@ -340,11 +353,22 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 - (c) the work is done in accordance with the terms and conditions of the exemption; and
 - (d) the work is carried out in a competent and safe manner.
 
-(4) A notice published under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 12(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 12(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -401,19 +425,41 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 
 (3) For the purposes of subsection (1), **owner**, in relation to any premises, means the person who (whether alone or as a joint tenant or tenant in common) would for the time being be entitled to receive the rack rent of the premises on his or her own account if the premises were let to a tenant at a rack rent.
 
-(4) Subsection (1) applies in the places that the Minister, after consultation with the appropriate local authority, specifies by notice in the *Gazette*.
+(4) Subsection (1) applies in the places that the Minister determines after consultation with the appropriate local authority.
 
 (5) Subsection (1) applies despite any bylaw that requires sanitary plumbing to be done only by specified persons or classes of persons.
 
 (6) Neither subsection (1) nor [section 17](#DLM397091) prohibits any person from completing any sanitary plumbing that the person has lawfully commenced.
 
+(7) A determination under subsection (4)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named places; or
+- (b) if it applies only to 1 or more named places, must be made by notice in the *Gazette*.
+
 1976 No 69 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 15(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397090"></a>
 
 #### 16 Exemption for sanitary plumbing in areas in rural districts
 
-(1) The Minister may, by notice in the *Gazette*, designate any area, other than an area that forms part of a city, a borough, or a town district, as an area where sanitary plumbing may be done by any person.
+(1) The Minister may, by notice, designate any area, other than an area that forms part of a city, a borough, or a town district, as an area where sanitary plumbing may be done by any person.
 
 (2) A person may do any sanitary plumbing in any area in respect of which a notice given under subsection (1) is in force.
 
@@ -427,7 +473,26 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 - (a) the variation or revocation of a notice under this section; or
 - (b) [section 17](#DLM397091).
 
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1976 No 69 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397091"></a>
 
@@ -599,7 +664,7 @@ A person may do, or assist in doing, any drainlaying if—
 
 #### 28 Classes of registration may be designated by Board
 
-(1) The Board may, by notice in the *Gazette*,—
+(1) The Board may, by notice,—
 
 - (a) designate classes of registration for the purposes of this subpart; and
 - (b) specify for each of those classes the sanitary plumbing, gasfitting, or drainlaying that a person is authorised to do, or assist in doing, by virtue of being a registered person of a particular class and holding a current practising licence.
@@ -613,6 +678,12 @@ A person may do, or assist in doing, any drainlaying if—
 (3) In specifying the work that may be carried out by registered persons who hold current practising licences, the Board may impose limitations on the circumstances in which a registered person may do, or assist in doing, that work.
 
 (4) For the purposes of this section and [sections 29 to 35](#DLM397110) and [142 to 145](#DLM397748), **Board** means the Plumbers, Gasfitters, and Drainlayers Board (whether constituted under the former Act or continued under [Part 4](#DLM397737)).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397110"></a>
 
@@ -640,7 +711,7 @@ A person may do, or assist in doing, any drainlaying if—
 
 #### 30 Board may prescribe other registration and licensing matters
 
-(1) The Board may, by notice in the *Gazette*,—
+(1) The Board may, by notice,—
 
 - (a) prescribe for each class of registration the minimum standards for registration (including standards relating to required competence, qualifications, and experience) that persons must meet in order to be registered as registered persons and to be issued with practising licences; and
 - (b) prescribe for each class of registration the terms and conditions subject to which persons are registered as registered persons; and
@@ -661,6 +732,12 @@ A person may do, or assist in doing, any drainlaying if—
 - (e) a condition that imposes limits on the work that the person may do, or assist in doing, under the practising licence.
 
 (3) The Board may make arrangements with the appropriate authorities controlling the registration, licensing, or recognition of sanitary plumbers, gasfitters, or drainlayers outside New Zealand for the reciprocal recognition of registration, licences, certificates, or other evidence of proficiency in sanitary plumbing, gasfitting, or drainlaying.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397112"></a>
 
@@ -693,22 +770,30 @@ In prescribing matters under [sections 28](#DLM397108) and [30](#DLM397111), the
 
 <a id="DLM397114"></a>
 
-#### 33 Board must consult before publishing notices
+#### 33 Board must consult before making notices
 
-(1) Before the Board publishes a notice under [section 28](#DLM397108) or [30(1)(a) to (e)](#DLM397111), the Board must have consulted about its proposal for the contents of the notice—
+(1) Before the Board makes a notice under [section 28](#DLM397108) or [30(1)(a) to (e)](#DLM397111), the Board must have consulted about its proposal for the contents of the notice—
 
 - (a) with persons who the Board considers are able to represent the views of plumbers, gasfitters, or drainlayers, or of classes of plumbers, gasfitters, or drainlayers, registered under this Part or the former Act; and
 - (b) with organisations—
   - (i) that the Board considers will be substantially affected by the proposal; or
   - (ii) whose members the Board considers will be substantially affected by the proposal.
 
-(2) A failure to comply with subsection (1) does not affect the validity of any notice published under [section 28](#DLM397108) or [30(1)(a) to (e)](#DLM397111).
+(2) A failure to comply with subsection (1) does not affect the validity of any notice made under [section 28](#DLM397108) or [30(1)(a) to (e)](#DLM397111).
+
+<details><summary>Amendment history</summary>
+
+- Section 33 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397115"></a>
 
-#### 34 Notices published under sections 28 and 30 must be approved by Minister
+#### 34 Notices under sections 28 and 30 must be approved by Minister
 
-(1) The Board must, before publishing a notice under [section 28](#DLM397108) or [30](#DLM397111), submit the proposed notice for the approval of the Minister.
+(1) The Board must, before making a notice under [section 28](#DLM397108) or [30](#DLM397111), submit the proposed notice for the approval of the Minister.
 
 (2) The Minister must, as soon as practicable after receiving a proposed notice under subsection (1), by written notice to the Board,—
 
@@ -721,24 +806,38 @@ In prescribing matters under [sections 28](#DLM397108) and [30](#DLM397111), the
 - (b) the Minister may direct the Board to prepare and submit a revised proposed notice; and
 - (c) the Board must, as soon as practicable after receiving a direction under paragraph (b), submit a revised proposed notice under subsection (1).
 
-(4) A proposed notice may be published under [section 28](#DLM397108) or [30](#DLM397111) after it is approved by the Minister.
-
-<a id="DLM397116"></a>
-
-#### 35 Other provisions relating to notices under sections 28 and 30
-
-(1) The Board must ensure that an up-to-date version of each notice that the Board has published under [section 28](#DLM397108) or [30](#DLM397111) is—
-
-- (a) available at all reasonable times on an Internet website maintained by or on behalf of the Board; and
-- (b) available at the office of the Board during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a copy of the notice for a reasonable fee.
-
-(2) A notice published under [section 28](#DLM397108) or [30](#DLM397111) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A proposed notice may be made under [section 28](#DLM397108) or [30](#DLM397111) after it is approved by the Minister.
 
 <details><summary>Amendment history</summary>
 
-- Section 35(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 34 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="DLM397116"></a>
+
+#### 35 Status of notices under sections 28 and 30
+
+A notice under [section 28](#DLM397108) or [30](#DLM397111) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • make an up to date version available at all reasonable times on a website maintained by, or on behalf of, the maker |  |
+|  | • make an up to date version available at the maker's office for inspection free of charge, and purchase for a reasonable fee |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 35: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1021,17 +1120,28 @@ A registered person is entitled to be issued with a practising licence under thi
 - (a) by written notice to a person, exempt the person from compliance with—
   - (i) the minimum standards for registration that the person must meet in order to be registered as a registered person or issued with a practising licence or to obtain a renewal of a practising licence; and
   - (ii) any terms and conditions imposed by notices published under [section 30](#DLM397111) that must be complied with by the person; and
-- (b) by notice in the *Gazette*, exempt any class of persons from compliance with—
+- (b) by notice, exempt any class of persons from compliance with—
   - (i) the minimum standards for registration that those persons must meet in order to be registered as registered persons or issued with practising licences or to obtain renewals of practising licences; and
   - (ii) the terms and conditions imposed by notices published under [section 30](#DLM397111) that must be complied with by those persons.
 
 (2) The Board may grant an exemption subject to any terms and conditions that it thinks fit.
 
-(3) A notice published in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 52(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 52(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1099,6 +1209,27 @@ A registered person is entitled to be issued with a practising licence under thi
 (5) The Board may specify a period within which the person to whom a competence programme applies must comply with the requirements of the programme.
 
 (6) The Board may exempt any person or class of persons from all or any of the requirements of a competence programme.
+
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless they apply only to 1 or more named persons:
+
+- (a) a competence programme set or recognised under this section:
+- (b) an exemption under subsection (6).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 55(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397142"></a>
 
@@ -2526,13 +2657,19 @@ The functions of the Board are—
 - (m) to present or issue, either independently or in conjunction with any other examining body, diplomas or certificates to persons in recognition of their proficiency in any of those trades:
 - (n) to make recommendations to any person or body concerned with the education or training of any person wishing to enter the sanitary plumbing, gasfitting, or drainlaying trades, or with regard to any other matter affecting those trades:
 - (o) to hear complaints about, and discipline, persons to whom [subpart 1](#DLM397182) of Part 3 applies:
-- (p) to institute prosecutions against persons for the breach of any Act or regulation relating to sanitary plumbing, gasfitting, or drainlaying:
+- (p) to institute prosecutions against persons for the breach of any legislation relating to sanitary plumbing, gasfitting, or drainlaying:
 - (q) to make recommendations to the Minister with respect to the making of regulations, or the making of regulations controlling sanitary plumbing or drainlaying under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
 - (r) to exercise and perform any other functions, duties, and powers as are conferred or imposed on the Board by or under this Act or by or under any other enactment:
 - (s) to do any other things as may, in the Board’s opinion, be necessary for the effective administration of this Act:
 - (t) to carry out any functions that are incidental and related to, or consequential on, its functions stated in this section.
 
 1976 No 69 [s 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 137(p): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397744"></a>
 
@@ -2556,7 +2693,13 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 - (a) amend or revoke those terms or conditions:
 - (b) revoke those terms or conditions and replace them with other terms or conditions.
 
-(3) This section does not limit [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+(3) This section does not limit [section 48](../2019/58-legislation-act-2019.md#DLM7298307) of the Legislation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 139(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397746"></a>
 
@@ -2614,7 +2757,7 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 
 #### 142 Board may prescribe fees
 
-(1) The Board may, by notice in the *Gazette*, prescribe the fees payable in respect of the following matters:
+(1) The Board may, by notice, prescribe the fees payable in respect of the following matters:
 
 - (a) an application for registration or the issue of any licence under [Part 2](#DLM397105):
 - (b) an application for the renewal of any licence under [Part 2](#DLM397105):
@@ -2639,6 +2782,7 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 
 <details><summary>Amendment history</summary>
 
+- Section 142(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 142(1)(ea): inserted, on 8 September 2018, by [section 74](../2018/27-statutes-amendment-act-2018.md#DLM7227161) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
@@ -2647,11 +2791,11 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 
 #### 143 Disciplinary and prosecution levy
 
-(1) The Board may, by notice in the *Gazette*, impose on every registered person a disciplinary and prosecution levy of any amount it thinks fit for the purpose of funding the costs arising out of—
+(1) The Board may, by notice, impose on every registered person a disciplinary and prosecution levy of any amount it thinks fit for the purpose of funding the costs arising out of—
 
 - (a) investigations into allegations or complaints against registered persons; and
 - (b) proceedings concerning discipline under [Part 3](#DLM397181); and
-- (c) investigations into, and prosecutions against persons for, the breach of any Act or regulation relating to sanitary plumbing, gasfitting, or drainlaying.
+- (c) investigations into, and prosecutions against persons for, the breach of any legislation relating to sanitary plumbing, gasfitting, or drainlaying.
 
 (2) Any notice imposing any levy under this section may exempt from liability to pay the levy any class or classes of registered person, and may provide for the waiver or refund of any levy.
 
@@ -2661,6 +2805,8 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 
 - Section 143 heading: amended, on 14 September 2013, by [section 4(1)](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073018) of the Plumbers, Gasfitters, and Drainlayers Amendment Act 2013 (2013 No 73).
 - Section 143(1): replaced, on 14 September 2013, by [section 4(2)](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073018) of the Plumbers, Gasfitters, and Drainlayers Amendment Act 2013 (2013 No 73).
+- Section 143(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 143(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2677,9 +2823,14 @@ The Board may, by notice in the *Gazette*,—
 
 #### 145 Further provisions relating to fees, levy, and forms
 
-(1) Every notice under [sections 142 to 144](#DLM397748) comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+(1AAA) A notice under [section 142](#DLM397748) or [143](#DLM397749)—
 
-(2) A notice under [sections 142 to 144](#DLM397748) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) despite [section 26](../2019/58-legislation-act-2019.md#DLM7298273) of that Act, comes into force on a date specified in it, being not less than 28 days after the notice is published.
+
+(1) Every notice under [section 144](#DLM397750) comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+
+(2) *\[Repealed\]*
 
 (3) Every fee prescribed under [section 142](#DLM397748), and every levy imposed under [section 143](#DLM397749), is payable, and recoverable as a debt due, to the Board.
 
@@ -2690,9 +2841,21 @@ The Board may, by notice in the *Gazette*,—
 
 1976 No 69 [s 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1AAA)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 145(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 145(1AAA): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 145(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 145(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3175,7 +3338,25 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 
 (4) All regulations made under subsection (1)(l) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1976 No 69 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 172(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Transitional provisions
 
@@ -3224,11 +3405,11 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 - (a) sanitary plumbing under the direction of a craftsman plumber, that work may be done under the direction of—
   - (i) a person who, immediately before the commencement of this section, was a craftsman plumber and who holds a current practising licence under this Act; or
   - (ii) a person authorised by the Board for the purposes of this paragraph by written notice to the authorised person; or
-  - (iii) a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice in the *Gazette*:
+  - (iii) a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice (*see* subsection (9)):
 - (b) gasfitting under the direction of a craftsman gasfitter, that work may be done under the direction of—
   - (i) a person who, immediately before the commencement of this section, was a craftsman gasfitter and who holds a current practising licence under this Act; or
   - (ii) a person authorised by the Board for the purposes of this paragraph by written notice to the authorised person; or
-  - (iii) a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice in the *Gazette*.
+  - (iii) a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice (*see* subsection (9)).
 
 (5) The practising licence that a person is deemed to hold under subsection (1) may be renewed if the Board is satisfied that—
 
@@ -3243,6 +3424,26 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 
 - (a) cancelling or suspending the registration or practising licence of a person who is deemed to be a registered person who holds a practising licence issued under [subpart 1](#DLM397106) of Part 2; or
 - (b) exercising any other power in relation to that registration or licence under this Act.
+
+(9) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 174(4)(a)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174(4)(b)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM397787"></a>
 
@@ -3735,21 +3936,25 @@ Definition of **infringement notice** in [section 2(1)](../1957/87-summary-proce
 
 > - (da) section 129 of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Plumbers, Gasfitters, and Drainlayers Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Plumbers, Gasfitters, and Drainlayers Act 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
@@ -3772,8 +3977,6 @@ Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Plumbers, Gasfitters, and Drainlayers Amendment Act 2013](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073000) (2013 No 73)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
