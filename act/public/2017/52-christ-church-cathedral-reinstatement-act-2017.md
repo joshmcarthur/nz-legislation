@@ -9,11 +9,19 @@ assent: "2017-12-21"
 
 # Christ Church Cathedral Reinstatement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 21 December 2017
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of the Prime Minister and Cabinet.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -72,7 +80,7 @@ This Act comes into force on the day after the date of Royal assent.
 
 **CWG Report** means the Cathedral Working Group Recommendation Report dated November 2016, including its appendices
 
-**enactment** has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999, and also includes any plan, programme, bylaw, or rule made under any Act or regulations
+**enactment** has the same meaning as in [section 13](../2019/58-legislation-act-2019.md#DLM7298197) of the Legislation Act 2019, and also includes any plan, programme, bylaw, or rule made under any Act or regulations
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -93,6 +101,12 @@ This Act comes into force on the day after the date of Royal assent.
 - (i) any activity that is ancillary to any activity described in paragraphs (b) to (h).
 
 (2) An activity in relation to any part of the Cathedral does not cease to be reinstatement for the purpose of this Act merely because the activity is neither full reinstatement nor reinstatement to the original condition or state.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **enactment**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7504631"></a>
 
@@ -134,7 +148,25 @@ This Act binds the Crown.
 - (c) in relation to a provision, includes to replace, disapply, or suspend the provision:
 - (d) includes to limit or exclude the jurisdiction of a court under an enactment.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2016 No 102 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Key restrictions on orders
 
@@ -358,7 +390,25 @@ Every order is revoked on the close of the period of 15 years beginning with the
 
 (4) Where a draft of the order has been subject to the process under subsection (2)(b) or (c), that paragraph applies to a subsequent draft of the order only if the Minister considers that, given the differences between the drafts, it would be appropriate to repeat the process.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2016 No 102 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7504652"></a>
 
@@ -369,11 +419,17 @@ Every order is revoked on the close of the period of 15 years beginning with the
 (2) The **relevant period** is the longer of the following:
 
 - (a) the period of 10 sitting days of the House of Representatives after the date on which the order is made:
-- (b) the period of 28 days after the date on which notice that the order has been made is given in the *Gazette*.
+- (b) the period of 28 days after the date on which the order is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (3) An order under [section 8](#DLM7504634) that relates to an Act specified by an Order in Council under [section 19](#DLM7504651) that is revoked under subsection (1) is also revoked at the same time.
 
 2016 No 102 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7504654"></a>
 
@@ -385,15 +441,23 @@ If the Minister makes a recommendation under [section 19](#DLM7504651), the Mini
 
 ### Application of Legislation Act 2012
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM7504656"></a>
 
 #### 22 Application of Legislation Act 2012
 
-(1) Despite [section 17(2)](#DLM7504648), an Order in Council made under this Act is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+<details><summary>Amendment history</summary>
 
-(2) An Order in Council made under this Act is also a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- Section 22: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-2016 No 102 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)
+</details>
+
+*\[Repealed\]*
 
 ### Time restriction on judicial review
 
@@ -467,7 +531,7 @@ There are no transitional, savings, or related provisions relating to this Act a
 
 <a id="DLM7504667"></a>
 
-## Schedule 2 Enactments referred to in section 7
+## Schedule 2 Enactments referred to in section 8
 
 [s 8](#DLM7504634)
 
@@ -494,18 +558,22 @@ The enactments referred to in [section 8](#DLM7504634) are—
 
 ![Indicative map of Cathedral area](52-christ-church-cathedral-reinstatement-act-2017/christchurchsch3g2v1.jpg)
 
-**Legislative history**
+**Notes**
 
-2017-12-04 Introduction (Bill 2–1)
+### 1 General
 
-2017-12-05 First reading and referral to Environment Committee
+This is a consolidation of the Christ Church Cathedral Reinstatement Act 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2017-12-18 Reported from Environment Committee (Bill 2–2)
+### 2 Legal status
 
-2017-12-19 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2017-12-20 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2017-12-21 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Department of the Prime Minister and Cabinet.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
