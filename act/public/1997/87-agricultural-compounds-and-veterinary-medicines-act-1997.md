@@ -9,17 +9,17 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 21 November 1997
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -38,9 +38,22 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 
 (2) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): this Act brought into force, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27746) of the Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -199,7 +212,17 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 
 for the purposes of this Act.
 
-(3) An Order in Council made under subsection (2) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -224,7 +247,7 @@ for the purposes of this Act.
 - Section 2(1) **specified functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453023) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 2(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -522,11 +545,22 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 - (a) the list is available to the public for inspection free of charge; and
 - (b) copies can be taken on payment of a reasonable charge (if any).
 
-(5) The Director-General must by notice in the *Gazette* notify the making of any addition or amendment to, or deletion from, the list, but the substances concerned need not be specified in the notice.
+(5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 8B: inserted, on 18 October 2007, by [section 11](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970100) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 8B(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -706,8 +740,8 @@ the Director-General must make all reasonable efforts to contact and notify imme
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(b): replaced, on 18 October 2007, by [section 13](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970106) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 15(2): replaced, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
-- Section 15(3): inserted, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(2): replaced, on 30 October 2003, by [section 4](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215839) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3): inserted, on 30 October 2003, by [section 4](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215839) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
 - Section 15(3)(b)(i): amended, on 7 July 2010, by [section 4](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567562) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
 
 </details>
@@ -2511,13 +2545,28 @@ If the Director-General is required to consult a person or a category or class o
   - (iii) by a recognised agency, recognised person, or recognised class:
 - (c) performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person or recognised class when it is carrying out, its specified functions and activities.
 
-(2) Notices must be issued in accordance with the process set out in [section 76A(2) to (7)](#DLM1102969) (applied with all necessary modifications).
+(2) Notices must be issued in accordance with the process set out in [section 76A(2) to (4B)](#DLM1102969) (applied with all necessary modifications).
 
-(3) Notices that are issued under this section are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) or the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* specifying where copies of it may be inspected or obtained and make it available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines |  |
+|  | • The Director-General must also comply with [section 76A(4B)](#DLM1102969) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 44ZN: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44ZN(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 44ZN(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2770,7 +2819,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - Section 56(1A): inserted, on 18 October 2007, by [section 31(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 56(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 56(3): amended, on 8 November 2016, by [section 7(1)](../../../secondary-legislation/pco-drafted/2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808686) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 56(3): amended, on 8 November 2016, by [section 7(1)](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554422) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 56(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(4): repealed, on 8 November 2016, by [section 7(2)](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554422) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
@@ -3056,7 +3105,7 @@ may issue a search warrant.
 
 - Section 70(1): replaced, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 70(2): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 70(3): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2 012 (2012 No 24).
+- Section 70(3): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 70(4): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 70(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -3421,6 +3470,33 @@ In this Part, **protected period** means,—
 - (a) without an adequate description of the contents; or
 - (b) consistently and significantly below the contents described in consumer information.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations authorise the issuing or imposing of any specifications or other requirements under subsection (1A)(b),—
+
+- (a) an instrument issuing or imposing those specifications or requirements is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 75(1)(a): amended, on 18 October 2007, by [section 44(1)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970155) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -3438,6 +3514,8 @@ In this Part, **protected period** means,—
 - Section 75(1)(i): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 75(1A): inserted, on 18 October 2007, by [section 44(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970155) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(3A): inserted, on 18 October 2007, by [section 44(4)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970155) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3456,9 +3534,19 @@ In this Part, **protected period** means,—
 
 (4) A failure to comply with subsection (2) does not affect the validity of a notice issued under this section.
 
-(5) Where a notice under this section affects only 1 person or a small number of persons, and the identity of those persons is known, the Director-General must—
+**Secondary legislation**
 
-- (a) notify the persons individually in writing, whether personally by post or facsimile addressed to the person, or by electronic means acceptable to the person; and
+(4A) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons.
+
+(4B) In addition to complying with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the Director-General must, if the Director-General considers it practicable, cause a notice that is secondary legislation to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
+
+**Other notices**
+
+(4C) Subsections (5) to (7) apply if a notice is not secondary legislation.
+
+(5) The Director-General must—
+
+- (a) notify the persons affected by the notice individually in writing, whether personally by post or facsimile addressed to the person, or by electronic means acceptable to the person; and
 - (b) either—
   - (i) supply them with a copy of the specifications or other requirements; or
   - (ii) notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
@@ -3473,10 +3561,31 @@ In this Part, **protected period** means,—
 - (a) the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines; and
 - (b) the *Gazette* notice must specify where a copy may be inspected or obtained.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* specifying where copies of it may be inspected or obtained and make it available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines |  |
+|  | • The Director-General must also comply with subsection (4B) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 76A: inserted, on 18 October 2007, by [section 45](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970156) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 76A(2): amended, on 31 August 2012, by [section 17](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453116) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 76A(4A) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4C) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4C): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3726,9 +3835,22 @@ The methods by which costs may be recovered under the cost recovery sections are
 
 (6) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 81](#DLM415179) and [81B](#DLM1102995) have been met.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 81D: inserted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81D(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3754,9 +3876,25 @@ The methods by which costs may be recovered under the cost recovery sections are
 
 (4) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 81](#DLM415179) and [81B](#DLM1102995) have been met.
 
+(5) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 81E: inserted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81E(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3809,9 +3947,38 @@ The methods by which costs may be recovered under the cost recovery sections are
 
 (2) Any such regulations may authorise the Director-General to grant an exemption, waiver, or refund in any particular case or class of case.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) If regulations under this section authorise the Director-General to grant an exemption, waiver, or refund,—
+
+- (a) the instrument by which the power is exercised is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 81H: inserted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81H(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81H(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3868,17 +4035,13 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 
 #### 81L Levy regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 81E](#DLM1103801) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 81L: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 81L: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM415180"></a>
 
@@ -4820,21 +4983,25 @@ This Act amends the Agricultural Compounds and Veterinary Medicines Act 1997.
 
 A person who, immediately before the commencement of this Act, was recognised to carry out specified functions under section 62 of the principal Act is deemed to have been recognised to carry out those specified functions under Part 3A of the principal Act, and anything evidencing the recognition is valid as a notice of recognition under Part 3A of the principal Act until it expires or is suspended or revoked.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Agricultural Compounds and Veterinary Medicines Act 1997 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -4846,15 +5013,11 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
-
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) and [18(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Agricultural Compounds and Veterinary Medicines Amendment Act 2012](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453000) (2012 No 58)
 
