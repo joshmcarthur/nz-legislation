@@ -9,17 +9,17 @@ assent: "2013-12-03"
 
 # Non-bank Deposit Takers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 3 December 2013
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Reserve Bank of New Zealand.
 
@@ -44,10 +44,23 @@ This Act is the Non-bank Deposit Takers Act 2013.
 
 (3) Subsections (2) and (4) of [section 91](#DLM3919125) come into force on the date that is 1 year after the date on which [section 11](#DLM3919001) comes into force.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2(1)(a): this Act (except section 91(2) and (4), and sections 94–101) brought into force, on 1 May 2014, by the [Non-bank Deposit Takers Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/14-non-bank-deposit-takers-act-commencement-order-2014.md#DLM5905609) (LI 2014/14).
-- Section 2(1)(a): sections 94–101 brought into force, on 1 December 2014, by the [Non-bank Deposit Takers Act Commencement Order (No 2) 2014](../../../secondary-legislation/pco-drafted/2014/321-non-bank-deposit-takers-act-commencement-order-no-2-2014.md#DLM6284600) (LI 2014/321).
+- Section 2(1)(a): this Act (except section 91(2) and (4), and sections 94–101) brought into force, on 1 May 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/14-non-bank-deposit-takers-act-commencement-order-2014.md#DLM5905614) of the Non-bank Deposit Takers Act Commencement Order 2014 (LI 2014/14).
+- Section 2(1)(a): sections 94–101 brought into force, on 1 December 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/321-non-bank-deposit-takers-act-commencement-order-no-2-2014.md#DLM6284605) of the Non-bank Deposit Takers Act Commencement Order (No 2) 2014 (LI 2014/321).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -486,7 +499,7 @@ This Act binds the Crown.
 
 (4) A licensed NBDT commits an offence if it fails to comply with a condition of its licence and is liable on conviction to a level 3 penalty.
 
-2010 No 111 [ss 21](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1758258), [23](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478288)
+2010 No 111 [ss 21](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478286), [23](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478288)
 
 <a id="DLM3919012"></a>
 
@@ -593,14 +606,32 @@ The Bank may cancel a licence if it is satisfied—
 
 #### 24 Regulations relating to credit ratings
 
-The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for either or both of the following purposes:
+(1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for either or both of the following purposes:
 
 - (a) providing for the following matters in relation to ratings of creditworthiness required to be held by licensed NBDTs:
   - (i) the type of rating (for example, whether it is a short-term or long-term rating):
   - (ii) what the rating relates to (for example, whether it indicates the creditworthiness of an NBDT with respect to a specific financial obligation or applies to the NBDT’s overall creditworthiness):
 - (b) requiring a licensed NBDT to have a rating of creditworthiness of the borrowing group of which it is part.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 157 [s 157K](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607356)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Governance requirements
 
@@ -690,7 +721,7 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 (4) A licensed NBDT that breaches this section commits an offence and is liable on conviction to a level 3 penalty.
 
-1989 No 157 [ss 157O](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607397), [157ZR(e)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607401)
+1989 No 157 [ss 157O](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323061), [157ZR(e)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607401)
 
 ### Minimum capital requirements
 
@@ -708,7 +739,25 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 - (b) require that trust deeds define capital for the purpose of calculating the minimum capital required:
 - (c) specify a definition of capital for that purpose.
 
-1989 No 157 [s 157P](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607398)
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+1989 No 157 [s 157P](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607365)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919031"></a>
 
@@ -720,7 +769,7 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 (3) A trustee that breaches this section commits an offence and is liable on conviction to a level 1 penalty.
 
-1989 No 157 [ss 157Q](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607399), [157ZR(f)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607401), [157ZW(1)(a)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607407), [157ZX](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607408)
+1989 No 157 [ss 157Q](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607366), [157ZR(f)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607401), [157ZW(1)(a)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607407), [157ZX](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607408)
 
 <a id="DLM3919032"></a>
 
@@ -749,7 +798,25 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 - (c) prescribe the framework in accordance with which the capital ratio must be calculated:
 - (d) provide for variation (whether as to content or otherwise) of the framework to apply to particular licensed NBDTs or classes of licensed NBDTs.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 157 [s 157S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607369)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919035"></a>
 
@@ -792,7 +859,25 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 (3) If subsection (2)(d) applies, the regulations must specify the framework (for example, covering matters as to the identification and measurement of credit exposures) in accordance with which licensed NBDTs and trustees must fix the maximum agreed limit.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 157 [s 157V](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607373)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 36(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919039"></a>
 
@@ -832,7 +917,25 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 - (d) requirements in respect of a licensed NBDT that require the liquidity of the borrowing group of which it is part to be taken into account:
 - (e) other measures relating to liquidity management, including the management of stress situations.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 157 [s 157Z](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607378)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919043"></a>
 
@@ -1465,9 +1568,15 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (e) exposures to related parties:
 - (f) liquidity.
 
-(4) The Bank may amend or revoke an exemption in the same way as an exemption may be granted, and [section 71](#DLM3919095) applies to any amendment or revocation as if it were an exemption.
+(4) *\[Repealed\]*
 
 1978 No 103 [ss 70B–70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); 1989 No 157 [s 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351)
+
+<details><summary>Amendment history</summary>
+
+- Section 70(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919095"></a>
 
@@ -1478,19 +1587,45 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (a) state the date on which it comes into force, which must be a date after the date on which the exemption is granted; and
 - (b) include a statement of the Bank's reasons for granting the exemption (including why the exemption is appropriate).
 
-(2) An exemption that applies to a class of licensed NBDTs (a **class exemption**) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An exemption under [section 70](#DLM3919094) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) An exemption that is not a class exemption is not a legislative instrument but is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and—
+(3) *\[Repealed\]*
 
-- (a) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (b) must, as soon as practicable after it is granted,—
-  - (i) be published on an Internet site maintained by or on behalf of the Bank; and
-  - (ii) be notified in the *Gazette*; and
-  - (iii) be made available in printed form on request by members of the public.
-
-(4) A notification in the *Gazette* for the purpose of subsection (3)(b)(ii) does not have to include the text of the exemption.
+(4) *\[Repealed\]*
 
 1978 No 103 [s 70C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2) that applies to a class of licensed NBDTs** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for any other secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on their website |  |
+|  | • make it available in printed form on request by members of the public |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 71(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 71(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919097"></a>
 
@@ -1534,7 +1669,25 @@ A person does not breach a requirement of this Act if—
 
 (3) The Bank must not recommend the making of regulations under subsection (1)(e), declaring certain securities to be debt securities, unless it is satisfied that the securities are similar in substance to debt securities.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 157 [ss 157B(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607317), [157C(5), (6)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607346)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 73(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919100"></a>
 
@@ -1771,19 +1924,23 @@ An obligation imposed on a person by any other Act or instrument does not preven
 (1) An exemption granted under [section 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989 that is in force immediately before this section comes into force—
 
 - (a) continues in force as if it were granted under [section 70](#DLM3919094) of this Act; and
-- (b) may be amended or revoked as if it were granted under that section.
+- (b) may be amended or revoked as if it were granted under that section, and [section 71](#DLM3919095) applies to the amendment or revocation accordingly.
 
-(2) Any amendment to or revocation of the following exemption notices granted under [section 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989 must be treated as being an amendment to or revocation of a class exemption, and therefore be treated in accordance with [section 71(2)](#DLM3919095):
+(2) *\[Repealed\]*
 
-- (a) [Deposit Takers (Charitable and Religious Organisations) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/112-deposit-takers-charitable-and-religious-organisations-exemption-notice-2010.md):
-- (b) [Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md):
-- (c) [Deposit Takers (Non-trustee Entities Risk Management) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/222-deposit-takers-non-trustee-entities-risk-management-exemption-notice-2009.md).
-
-(3) Any amendment to or revocation of any other exemption granted under [section 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989 must be treated in accordance with [section 71(3)](#DLM3919095).
+(3) *\[Repealed\]*
 
 (4) A reference in an exemption granted under [section 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989 to any provision in [Part 5D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989 (ie, to any of [sections 157A to 157ZZ](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607316) of that Act) must be taken as a reference to a provision in this Act that corresponds (with or without modification) to that provision.
 
 2011 No 6 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4487621"></a>
 
@@ -2061,13 +2218,15 @@ If material incorporated by reference in regulations expires or is revoked,—
 
 <a id="DLM5742522"></a>
 
-#### 7 Application of Legislation Act 2012
+#### 7 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in regulations.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
 
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to a regulation that incorporates material by reference.
+<details><summary>Amendment history</summary>
 
-(3) Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, material incorporated by reference in regulations need not be presented to the House of Representatives.
+- Schedule 1 clause 7: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3919138"></a>
 
@@ -2077,13 +2236,13 @@ If material incorporated by reference in regulations expires or is revoked,—
 
 <a id="DLM3919139"></a>
 
-#### [Section 39](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200028)
+#### Section 39
 
 Insert “, the Non-bank Deposit Takers Act 2013,” after “of this Act”.
 
 <a id="DLM3919140"></a>
 
-#### [Section 41](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200032)
+#### Section 41
 
 Subsection (1)(c): repeal and substitute:
 
@@ -2096,13 +2255,13 @@ Subsection (2): repeal and substitute:
 
 <a id="DLM3919141"></a>
 
-#### [Section 46(1)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200037)
+#### Section 46(1)(b)
 
 Omit “or of a deposit taker as defined in section 157C” and substitute “or of a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013”.
 
 <a id="DLM4487627"></a>
 
-#### [Section 47](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200042)
+#### Section 47
 
 Subsection (1): add “or the Non-bank Deposit Takers Act 2013”.
 
@@ -2110,19 +2269,19 @@ Subsection (4): add “or the Non-bank Deposit Takers Act 2013”.
 
 <a id="DLM3919142"></a>
 
-#### [Section 49(2)(h)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200045)
+#### Section 49(2)(h)(iii)
 
 Omit “or a deposit taker as defined in section 157C” and substitute “or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013”.
 
 <a id="DLM3919143"></a>
 
-#### [Section 50(2)(d)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200046)
+#### Section 50(2)(d)(iii)
 
 Omit “or a deposit taker as defined in section 157C” and substitute “or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013”.
 
 <a id="DLM3919144"></a>
 
-#### [Section 51](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200048)
+#### Section 51
 
 Subsection (5): omit “under either of” and substitute “under any of”.
 
@@ -2136,19 +2295,19 @@ Subsection (9): add:
 
 <a id="DLM3919145"></a>
 
-#### [Section 53(3)(f)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200051)
+#### Section 53(3)(f)(iii)
 
 Omit “or a deposit taker as defined in section 157C” and substitute “or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013”.
 
 <a id="DLM3919146"></a>
 
-#### [Section 58(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200060)
+#### Section 58(b)
 
 Insert “or a licensed NBDT (as defined in the Non-bank Deposit Takers Act 2013)” after “licensed insurer”.
 
 <a id="DLM4487628"></a>
 
-#### [Section 66G(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200309)
+#### Section 66G(2)
 
 Paragraph (e): insert “or under the Non-bank Deposit Takers Act 2013” after “under this Act”.
 
@@ -2160,7 +2319,7 @@ Omit “Parts 5B to 5D” and substitute “Parts 5B and 5C”.
 
 <a id="DLM3919148"></a>
 
-#### [Section 81AA(3)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200390)
+#### Section 81AA(3)
 
 Repeal and substitute:
 
@@ -2178,7 +2337,7 @@ Subsection (1): insert after paragraph (e):
 
 <a id="DLM3919150"></a>
 
-#### [Section 162AB(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607578)
+#### Section 162AB(1)
 
 Paragraph (a): omit “and Parts 5B to 5D and under” and substitute “, Parts 5B and 5C, and under the Non-bank Deposit Takers Act 2013 and”.
 
@@ -2186,19 +2345,19 @@ Paragraph (b): omit “and Parts 5B to 5D and under” and substitute “, Parts
 
 <a id="DLM3919151"></a>
 
-#### [Part 5D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314)
+#### Part 5D
 
 Repeal.
 
 <a id="DLM3919152"></a>
 
-#### [Schedule 3](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608204)
+#### Schedule 3
 
 Repeal.
 
 <a id="DLM3919153"></a>
 
-#### [Schedule 4](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608212)
+#### Schedule 4
 
 Repeal.
 
@@ -2214,13 +2373,13 @@ Repeal.
 
 <a id="DLM3919156"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): definition of **approved rating agency**: omit “Reserve Bank of New Zealand Act 1989” and substitute “Non-bank Deposit Takers Act 2013”.
 
 <a id="DLM4487630"></a>
 
-#### [Local Government Borrowing Act 2011](../2011/77-local-government-borrowing-act-2011.md#DLM3620700) (2011 No 77)
+#### Local Government Borrowing Act 2011 (2011 No 77)
 
 Heading above section 7 and [section 7](../2011/77-local-government-borrowing-act-2011.md#DLM3620720): repeal and substitute:
 
@@ -2232,7 +2391,7 @@ Heading above section 7 and [section 7](../2011/77-local-government-borrowing-ac
 
 <a id="DLM5742523"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950): insert in its appropriate alphabetical order:
 
@@ -2244,7 +2403,7 @@ Item relating to the Reserve Bank of New Zealand Act 1989 in the [Schedule](../2
 
 <a id="DLM3919159"></a>
 
-#### [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) (2011 No 10)
+#### Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10)
 
 Definition of **deposit taker** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125): repeal and substitute:
 
@@ -2264,7 +2423,7 @@ Paragraph (f) of the definition of **licensee obligation** in [section 4(1)](../
 
 <a id="DLM3919166"></a>
 
-#### [Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3032712) (SR 2010/167)
+#### Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010 (SR 2010/167)
 
 Enacting statement: omit “sections 157B, 157K, 157S, 157V, and 157ZY of the Reserve Bank of New Zealand Act 1989” and substitute “sections 24, 33, 36, and 74 of the Non-bank Deposit Takers Act 2013”.
 
@@ -2320,7 +2479,7 @@ Definition of **substantial interest** in [regulation 3(1)](../../../secondary-l
 
 <a id="DLM3919181"></a>
 
-#### [Deposit Takers (Liquidity Requirements) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md#DLM3245406) (SR 2010/351)
+#### Deposit Takers (Liquidity Requirements) Regulations 2010 (SR 2010/351)
 
 Enacting statement: omit “section 157Z of the Reserve Bank of New Zealand Act 1989” and substitute “section 39 of the Non-bank Deposit Takers Act 2013”.
 
@@ -2342,7 +2501,7 @@ New regulation 2A: insert after [regulation 2](../../../secondary-legislation/pc
 
 <a id="DLM5742526"></a>
 
-#### [Financial Markets Conduct Act 2013](69-financial-markets-conduct-act-2013.md#DLM4090503) (2013 No 69)
+#### Financial Markets Conduct Act 2013 (2013 No 69)
 
 [Section 6(1)](69-financial-markets-conduct-act-2013.md#DLM4090590): insert in its appropriate alphabetical order:
 
@@ -2360,13 +2519,13 @@ Definition of **approved rating agency** in [section 60(3)](69-financial-markets
 
 <a id="DLM5742531"></a>
 
-#### [Financial Markets (Repeals and Amendments) Act 2013](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103) (2013 No 70)
+#### Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70)
 
 Items relating to [sections 157B(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607317), [157C(1)(a)(i) and (c)(i) and (2) to (4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607346), and [157D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607348) of the Reserve Bank of New Zealand Act 1989 in the [Schedule](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561604): omit.
 
 <a id="DLM5742532"></a>
 
-#### [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) (2011 No 10)
+#### Financial Markets Supervisors Act 2011 (2011 No 10)
 
 Paragraph (g) of the definition of **issuer obligation** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125): repeal and substitute:
 
@@ -2376,21 +2535,25 @@ Paragraph (g) of the definition of **licensee obligation** in [section 4(1)](../
 
 > - (g) the Non-bank Deposit Takers Act 2013:
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Non-bank Deposit Takers Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Non-bank Deposit Takers Act 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
