@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 28 October 2021
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -19,9 +19,9 @@ assent: "2001-09-19"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1300,7 +1300,7 @@ This Part uses and defines the following key terms:
 
 (7) It is irrelevant to the decision whether the person suffered a work-related personal injury that, when the event causing the injury occurred, he or she—
 
-- (a) may have been acting in contravention of any Act or regulations applicable to the employment, or in contravention of any instructions, or in the absence of instructions; or
+- (a) may have been acting in contravention of any legislation applicable to the employment, or in contravention of any instructions, or in the absence of instructions; or
 - (b) may have been working under an illegal contract; or
 - (c) may have been indulging in, or may have been the victim of, misconduct, skylarking, or negligence; or
 - (d) may have been the victim of a force of nature.
@@ -1313,6 +1313,7 @@ This Part uses and defines the following key terms:
 
 - Section 28(4A): inserted, on 1 October 2008, by [section 9](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107508) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 28(5): amended, on 1 July 2005, by [section 11](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347082) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 28(7)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1697,20 +1698,27 @@ In [sections 40](#DLM100963) and [45](#DLM100969), **Corporation** includes—
 
 <a id="DLM100968"></a>
 
-#### 44 Approval of draft Code by Minister
+#### 44 Approval of Code by Minister
 
-(1) After considering the report and making any amendments (whether recommended or not) to the draft Code, the Minister must,—
+(1) After considering the report and making any amendments (whether recommended or not) to the draft Code, the Minister must approve the Code.
 
-- (a) by notice in the *Gazette*, approve the Code; and
-- (b) present the Code to the House of Representatives within 12 sitting days after approving the Code; and
-- (c) arrange for the approval of the Code to be notified in daily newspapers published in Auckland, Hamilton, Wellington, Christchurch and Dunedin.
+(2) The Code is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(2) A notice given under subsection (1)(c) must state where copies of the Code may be obtained.
+**Example**
 
-(3) The Code comes into force—
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
-- (a) on the date specified for that purpose in the Code, being a date after the date on which the Code is approved; or
-- (b) if no such date is specified, the day after the date on which the Code is approved.
+<details><summary>Amendment history</summary>
+
+- Section 44: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM100969"></a>
 
@@ -1729,26 +1737,33 @@ In [sections 40](#DLM100963) and [45](#DLM100969), **Corporation** includes—
 
 #### 46 Application of Legislation Act 2012 to Code
 
-The Code is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 46: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 46: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM100971"></a>
 
 #### 47 Amendments to Code
 
-(1) The Code may be amended by the Minister approving, by notice in the *Gazette*, 1 or more amendments to the Code proposed by the Minister or the Corporation.
+(1) The Code may be amended by the Minister approving 1 or more amendments to the Code proposed by the Minister or the Corporation.
 
 (2) [Sections 42(2) to (5)](#DLM100965), [43](#DLM100967), and [44](#DLM100968) apply, with all necessary modifications, in relation to an amendment to the Code as if the amendment were the preparation of a draft Code.
 
-(3) However, those provisions do not apply to an amendment if—
+(3) However, [sections 42(2) to (5)](#DLM100965) and [43](#DLM100967) do not apply to an amendment if—
 
 - (a) the amendment is a minor or technical amendment; and
 - (b) the Minister considers that compliance with those provisions is unnecessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Claims process
 
@@ -4704,28 +4719,43 @@ SR 1999/196 r 6G
 
 #### 174D Establishment of workplace incentive programmes
 
-(1) The Corporation may, by notice in the *Gazette*, establish a workplace incentive programme.
+(1) The Corporation may establish a workplace incentive programme.
 
-(2) A notice in the *Gazette* under subsection (1) must set out the terms and conditions of the workplace incentive programme, including—
+(2) A workplace incentive programme must set out the terms and conditions of the programme, including—
 
 - (a) any criteria that must be met before an employer or a self-employed person may participate in the programme; and
 - (b) the basis and conditions on which, and periods for which, Work Account levies may be adjusted for participants in the programme; and
 - (c) the level or levels of levy adjustment that may apply to participants in the programme.
 
-(3) Without limiting subsection (2), a notice in the *Gazette* under subsection (1) may provide for audits or assessments of participants in the workplace incentive programme, including—
+(3) Without limiting subsection (2), a workplace incentive programme may provide for audits or assessments of participants in the programme, including—
 
 - (a) the order in which applications for audits or assessments are to be dealt with:
 - (b) the approval of auditors and assessors:
 - (c) requirements that audits or assessments be conducted in accordance with an audit tool or audit tools developed or approved by the Corporation:
 - (d) the frequency of audits or assessments and the circumstances under which additional audits or assessments may be required.
 
-(4) A notice in the *Gazette* under subsection (1), and an audit tool developed for the purposes of subsection (3)(c), may incorporate by reference any material referred to in [section 176](#DLM102420), and that section and [section 177](#DLM102421) apply as if the notice were a regulation made for the purposes of [section 175](#DLM102418), the audit tool were an audit tool referred to in section 175(4), and the reference to the Minister in section 176(3) were a reference to the Corporation.
+(4) A workplace incentive programme, and an audit tool developed for the purposes of subsection (3)(c), may incorporate by reference any material referred to in [section 176](#DLM102420), and that section and [section 177](#DLM102421) apply as if the programme were regulations made for the purposes of [section 175](#DLM102418), the audit tool were an audit tool referred to in section 175(4), and the reference to the Minister in section 176(3) were a reference to the Corporation.
 
-(5) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) A workplace incentive programme is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 174D: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 174D(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174D(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174D(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174D(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174D(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4739,11 +4769,12 @@ SR 1999/196 r 6G
 
 (3) Despite subsection (2), [sections 174B(2)](#DLM6807043) and [174C(3)](#DLM6807035) do not apply if the amendment is a minor or technical amendment.
 
-(4) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 174E: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 174E(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4817,9 +4848,12 @@ The Corporation must include in its annual report under [section 150](../2004/11
 
 (3) Any material incorporated in the audit tool by reference is to be regarded for all purposes as forming part of the audit tool, but any amendment made to the material after the commencement of the audit tool does not have effect until the amendment has been approved for incorporation in the audit tool by the Minister.
 
+(4) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
+
 <details><summary>Amendment history</summary>
 
 - Section 176(1)(a): replaced, on 4 April 2016, by [section 10](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564823) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 176(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4928,21 +4962,33 @@ by allowing accredited employers (after consulting their employees or their empl
 
 #### 183 Framework to be established
 
-(1) The Minister must, by notice in the *Gazette*, establish a framework under which the Corporation and an employer may agree that for an agreed period the employer will provide entitlements in relation to work-related personal injuries suffered by the employer's employees in that employer's employment.
+(1) The Minister must establish a framework under which the Corporation and an employer may agree that for an agreed period the employer will provide entitlements in relation to work-related personal injuries suffered by the employer's employees in that employer's employment.
 
 (2) The framework must not contain any provision that is inconsistent with any provision of [sections 181 to 189](#DLM102427).
 
-(3) The Minister may, by notice in the *Gazette*, change or replace the framework, after such consultation as the Minister considers appropriate has been undertaken.
+(3) The Minister may change or replace the framework, after such consultation as the Minister considers appropriate has been undertaken.
 
-(4) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A framework is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) Any framework established under Part 10A of the Accident Insurance Act 1998 that is in force immediately before the commencement of this section is a framework under this section.
 
 1998 No 114 s 326C
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 183(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 183(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 183(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 183(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8053,7 +8099,19 @@ A person who commits an offence against this Act or any regulations made under i
 
 (3) The Minister may not make any recommendation under subsection (1) or subsection (2) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 399
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8061,6 +8119,7 @@ A person who commits an offence against this Act or any regulations made under i
 - Section 322(1)(f): replaced, on 1 October 2019, by [section 52(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 322(1)(fa): inserted, on 1 October 2019, by [section 52(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 322(1)(g): repealed, on 1 July 2005, by [section 52(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347243) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 322(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8068,7 +8127,7 @@ A person who commits an offence against this Act or any regulations made under i
 
 #### 322A Definition of health practitioner may be limited
 
-(1) The Minister may, from time to time, by notice in the *Gazette*, declare that a person is not a health practitioner of a particular health profession for any purposes of this Act that are specified in the notice if—
+(1) The Minister may, from time to time, by notice, declare that a person is not a health practitioner of a particular health profession for any purposes of this Act that are specified in the notice if—
 
 - (a) the person is a member of a class described in the notice; and
 - (b) the person's registration or deemed registration as a practitioner of that health profession under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) is related to the person's membership of that class.
@@ -8080,14 +8139,26 @@ A person who commits an offence against this Act or any regulations made under i
 - (c) by reference to the fact that the persons are not permitted to perform services of a stated kind under their scopes of practice:
 - (d) by reference to the fact that the persons lack qualifications of a stated kind.
 
-(3) The Minister may not give a notice in the *Gazette* under this section without first consulting any persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed notice.
+(3) The Minister may not give a notice under this section without first consulting any persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed notice.
 
-(4) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 322A: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 322A(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 322A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 322A(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 322A(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8102,7 +8173,25 @@ A person who commits an offence against this Act or any regulations made under i
 
 (2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 401
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 323(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM103487"></a>
 
@@ -8147,16 +8236,43 @@ A person who commits an offence against this Act or any regulations made under i
 
 (6) An approval under subsection (5)—
 
-- (a) must be given by notice in the *Gazette*; and
+- (a) must be given by notice; and
 - (b) has effect as if it were prescribed by regulations made under subsection (1); and
 - (c) lapses on the expiration of the period for which the approval is given.
 
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under subsection (1):
+- (b) a notice under subsection (5).
+
 1998 No 114 s 402
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (5)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 324(2): substituted, on 1 August 2008, by [section 28](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107529) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 324(3)(d)(i): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 324(6)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 324(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8213,9 +8329,22 @@ A person who commits an offence against this Act or any regulations made under i
   - (vii) the geographic location in which the person lives:
 - (c) provide that the Corporation is to make payments only if specified service thresholds have been exceeded.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 325(1A): inserted, on 5 December 2013, by [section 6](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM5265202) of the Accident Compensation Amendment Act (No 2) 2013 (2013 No 105).
+- Section 325(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8243,6 +8372,27 @@ A person who commits an offence against this Act or any regulations made under i
 
 (5) The Corporation must allow a claimant to inspect any material referred to or incorporated by reference in regulations under this section. The inspection must be free of charge and take place at one of the Corporation's offices.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference under subsection (2)(a), (b), or (c) merely because it is incorporated.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 326(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 326(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS609"></a>
 
 #### 326A Regulations relating to interest on late payments of weekly compensation
@@ -8258,9 +8408,22 @@ A person who commits an offence against this Act or any regulations made under i
 - (b) realistic and fair compensation for claimants:
 - (c) encouraging the Corporation to calculate and pay claims for weekly compensation as soon as practicable.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 326A: inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 326A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8268,7 +8431,7 @@ A person who commits an offence against this Act or any regulations made under i
 
 #### 327 Regulations relating to indexation
 
-For the purposes of this Act, the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) For the purposes of this Act, the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing the formula or formulas for indexation under [section 115](#DLM101478):
 - (b) prescribing the formula or formulas for indexation under [section 116](#DLM101480):
@@ -8276,11 +8439,24 @@ For the purposes of this Act, the Governor-General may, on the recommendation of
 - (d) prescribing the formula or formulas for indexation of the independence allowance under this Act or a former Act that is payable under this Act.
 - (e) *\[Repealed\]*
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 404
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 327(e): repealed, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 327(1)(e): repealed, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 327(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8288,7 +8464,7 @@ For the purposes of this Act, the Governor-General may, on the recommendation of
 
 #### 328 Regulations relating to reviews and appeals
 
-For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing rules for the conduct of reviews:
 - (b) prescribing rules for the lodging of notices in the District Court relating to appeals:
@@ -8298,12 +8474,25 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 - (e) prescribing rules for the conduct of appeals:
 - (f) prescribing a scale of costs for the purposes of [section 148](#DLM101840).
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 405
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 328(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 328(ca): inserted, on 14 November 2018, by [section 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374137) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 328(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 328(1)(ca): inserted, on 14 November 2018, by [section 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374137) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 328(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8319,9 +8508,22 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 
 (2) In the absence of regulations for the time being in force under subsection (1)(a), the use of alternative dispute resolution and the manner in which it is to be conducted is a matter for agreement between the Corporation and the claimant.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 328A: inserted, on 1 July 2005, by [section 55](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347246) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 328A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8369,7 +8571,19 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 - (a) specify the types of claims to which the system or systems of experience rating or of risk sharing referred to in [section 169(2)](#DLM101885) apply; and
 - (b) make different provision for different classes of levy payers or in respect of different industries or levies.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 407
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8390,6 +8604,7 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 - Section 329(1)(n): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(o): added, on 1 April 2006, by [section 56(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347248) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 329(2): added, on 3 March 2010, by [section 45(7)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8447,7 +8662,7 @@ The Minister may not make any recommendation in respect of regulations made unde
   - (i) the long-term projections for the relevant Account of solvency rates, levy rates, Account balances, and the lifetime costs of claims in relation to injuries that occur in the year for which the levies apply; and
   - (ii) the key assumptions on which the projections are based, including the assumptions made about claims numbers, trends in underlying costs, growth of the units to which levy rates apply (for example, numbers of vehicles), investment returns, and assumptions about economic conditions and rehabilitation performance; and
 - (b) be prepared in accordance with generally accepted practice within the insurance sector in New Zealand; and
-- (c) be published at the time the regulations prescribing the rates of levies are made in the *Gazette* and on an Internet site maintained by or on behalf of the Corporation.
+- (c) be published at the time the regulations prescribing the rates of levies are published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (6) The consultation procedure contained in subsection (2) constitutes a code that sets out all the obligations of the Corporation in relation to consultation over the process of recommending to the Minister that regulations be made.
 
@@ -8461,6 +8676,7 @@ The Minister may not make any recommendation in respect of regulations made unde
 - Section 331(3): replaced, on 24 September 2015, by [section 6(3)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 331(5A): inserted, on 24 September 2015, by [section 6(4)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 331(5B): inserted, on 24 September 2015, by [section 6(4)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 331(5B)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8474,6 +8690,24 @@ The Minister may not make any recommendation in respect of regulations made unde
 - (b) requiring the prescribed information to be provided and collected in the prescribed manner and by the prescribed due date (if any).
 
 (2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 332(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM104112"></a>
 
@@ -8493,7 +8727,25 @@ The Minister may not make any recommendation in respect of regulations made unde
 
 (2) For the purposes of the consultation requirements of this Part, the Minister may take into account any relevant consultation undertaken before the commencement of this section.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 412
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 333(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM104113"></a>
 
@@ -8507,14 +8759,32 @@ No regulation is invalid on the ground that it delegates to, or confers on, any 
 
 #### 335 Regulations may prescribe offences and fines
 
-The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing offences in respect of the breach of, or non-compliance with,—
   - (i) any regulations made under this Act; or
   - (ii) any requirement or direction made or given under any such regulations; and
 - (b) prescribing fines not exceeding $500 in respect of any offences prescribed under this section.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 114 s 414
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 335(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM104115"></a>
 
@@ -8529,9 +8799,22 @@ The Governor-General may, on the recommendation of the Minister, by Order in Cou
 
 (2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed order.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 336(1)(a): substituted, on 1 August 2008, by [section 30](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107532) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 336(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8563,7 +8846,7 @@ The Governor-General may, on the recommendation of the Minister, by Order in Cou
 
 > (1) For the purpose of setting levies payable under sections 168, 168B, and 211, the Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act.
 
-(4) A notice under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 OIC LI 2015/221 2015-09-26
 
@@ -8571,10 +8854,21 @@ OIC LI 2015/221 2015-09-26
 
 Cl 3 of the notice: The effective date for the purposes of sections \*\*\* 336A(1)(b) \*\*\* , 336B(1)(b), and 336C(1)(b) of the Accident Compensation Act 2001 is 26 September 2015.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 336A: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 336A(1)(b): 26 September 2015 appointed as the effective date, on 26 September 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716) of the Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221).
+- Section 336A(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8593,7 +8887,7 @@ Cl 3 of the notice: The effective date for the purposes of sections \*\*\* 336A(
 - (b) repeal [section 215](#DLM102823):
 - (c) repeal [section 329(1)(m)(ii)](#DLM103497).
 
-(3) A notice under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 OIC LI 2015/221 2015-09-26
 
@@ -8601,10 +8895,21 @@ OIC LI 2015/221 2015-09-26
 
 Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), \*\*\* 336B(1)(b) \*\*\* , and 336C(1)(b) of the Accident Compensation Act 2001 is 26 September 2015.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 336B: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 336B(1)(b): 26 September 2015 appointed as the effective date, on 26 September 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716) of the Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221).
+- Section 336B(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8623,7 +8928,7 @@ Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 
 - (b) repeal [section 220A](#DLM2794626):
 - (c) repeal [section 329(1)(m)(iii)](#DLM103497).
 
-(3) A notice under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 OIC LI 2015/221 2015-09-26
 
@@ -8631,10 +8936,21 @@ OIC LI 2015/221 2015-09-26
 
 Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 336B(1)(b), and \*\*\* 336C(1)(b) \*\*\* of the Accident Compensation Act 2001 is 26 September 2015.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 336C: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 336C(1)(b): 26 September 2015 appointed as the effective date, on 26 September 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716) of the Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221).
+- Section 336C(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8820,6 +9136,24 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 - (c) specified provisions of any regulations, Orders in Council, or notices made or given under the 1998 Act continue to apply, with any specified amendments, during a specified transitional period.
 
 (4) No regulations may be made under subsection (1)(f) after 31 March 2005.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 349(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM104145"></a>
 
@@ -9291,13 +9625,33 @@ Section 439 of the Accident Insurance Act 1998 continues to apply in respect of 
 
 (2) The amounts referred to in clause 62(1) of Schedule 1 of the Accident Insurance Act 1998, as adjusted under section 103 of that Act, must be adjusted in accordance with [section 388](#DLM104516).
 
-(3) Despite [section 339](#DLM104119), for the purposes of this section, section 403 of the Accident Insurance Act 1998 continues to apply as if subsection (2) were repealed, and the following subsection were substituted:
+(3) Despite [section 339](#DLM104119), for the purposes of this section, section 403 of the Accident Insurance Act 1998 continues to apply as if subsection (2) were repealed, and the following subsections were substituted:
 
 > - (2) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for the purposes of clauses 60 and 61 of Schedule 1 that—
 >   - (a) refer to, or incorporate by reference, in whole or in part, the American Medical Association Guides to the Evaluation of Permanent Impairment:
 >   - (b) refer to, or incorporate by reference, guides, frameworks, or other standards:
 >   - (c) prescribe an assessment tool that in itself may refer to, or incorporate by reference, in whole or in part, anything referred to in paragraph (a) or paragraph (b):
 >   - (d) do any of a combination of things referred to in paragraph (a) or paragraph (b) or paragraph (c).
+> - (2A) Regulations under subsection (2) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+> - (2B) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference under subsection (2)(a), (b), or (c) merely because it is incorporated.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under substituted section 403(2) of the Accident Insurance Act 1998** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 378(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 378(3): new subsection (2A) inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 378(3): new subsection (2B) inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM104193"></a>
 
@@ -13672,23 +14026,27 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 (2) In this section, **member** includes the chair of the ministerial advisory panel referred to in section 31 or 291 of the principal Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Accident Compensation Act 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
@@ -13747,8 +14105,6 @@ Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [sect
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018)
 
 Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8): [section 6](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
