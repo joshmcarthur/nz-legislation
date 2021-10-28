@@ -9,17 +9,17 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 16 May 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -37,11 +37,24 @@ This Act is the Criminal Records (Clean Slate) Act 2004.
 
 #### 2 Commencement
 
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Criminal Records (Clean Slate) Act 2004 brought into force, on 29 November 2004, by the Criminal Records (Clean Slate) Act Commencement Order 2004 (SR 2004/377).
+- Section 2(1): Criminal Records (Clean Slate) Act 2004 brought into force, on 29 November 2004, by the Criminal Records (Clean Slate) Act Commencement Order 2004 (SR 2004/377).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -200,8 +213,8 @@ In this Act, unless the context otherwise requires,—
 
 **traffic offence** includes—
 
-- (a) any offence against the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the Transport Act 1949, the Motor Vehicles Act 1924, the Motor Regulation Act 1908, or against any regulation, rule, or bylaw made under any of those Acts; and
-- (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
+- (a) any offence against the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the Transport Act 1949, the Motor Vehicles Act 1924, the Motor Regulation Act 1908, or against any secondary legislation made under any of those Acts; and
+- (b) any offence against any secondary legislation made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
 
 **use** in relation to a criminal record, means to make a decision in relation to the record, or take any action in reliance on the record.
 
@@ -224,6 +237,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **security officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4 **specified offence**: substituted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 4 **traffic offence** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4 **traffic offence** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -605,6 +620,8 @@ This Act binds the Crown.
 
 (3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) or the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) (whichever is applicable) apply, with all necessary modifications, to the practice and procedure of courts under this Act.
 
+(4) *See* [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 and [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, which provide that court rules are secondary legislation.
+
 <details><summary>Amendment history</summary>
 
 - Section 22(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -614,6 +631,7 @@ This Act binds the Crown.
 - Section 22(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 22(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 22(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 22(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -641,21 +659,25 @@ The clean slate scheme applies—
 - (a) to an answer given on or after the commencement of this Act by an eligible individual to a question asked about his or her criminal record before the commencement of this Act; and
 - (b) to a response given on or after the commencement of this Act to a request made before the commencement of this Act for the disclosure of an individual's criminal record or information about an individual's criminal record if, on the commencement of this Act, the individual to whom the request relates has become an eligible individual.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Records (Clean Slate) Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Criminal Records (Clean Slate) Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
