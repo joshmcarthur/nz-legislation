@@ -9,17 +9,17 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2021-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 28 April 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -2058,7 +2058,7 @@ In this Part, unless the context otherwise requires,—
 
 **information disclosure requirement** means a requirement that applies to a supplier of goods or services that are subject to information disclosure regulation, and is specified in a [section 52P](#DLM1685455) determination
 
-**input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in [section 52T](#DLM1685460) and that is published by the Commission under [section 52W](#DLM1685463); and, in relation to particular goods or services, means any input methodology, or all input methodologies, that relate to the supply, or to suppliers, of those goods or services
+**input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in [section 52T](#DLM1685460) and that is published as referred to in [section 52W](#DLM1685463); and, in relation to particular goods or services, means any input methodology, or all input methodologies, that relate to the supply, or to suppliers, of those goods or services
 
 **inquiry** means,—
 
@@ -2088,6 +2088,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 52C: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52C **input methodology**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 52C **inquiry**: replaced, on 26 October 2018, by [section 5(1)](../2018/42-commerce-amendment-act-2018.md#LMS25531) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 52C **publicly available**: repealed, on 26 October 2018, by [section 5(2)](../2018/42-commerce-amendment-act-2018.md#LMS25531) of the Commerce Amendment Act 2018 (2018 No 42).
 
@@ -2373,12 +2374,22 @@ In this Part, unless the context otherwise requires,—
 
 (5) The order must include an expiry date, which must be a date not later than 20 years after its date of commencement.
 
-(6) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 52N: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 52N(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 52N(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2436,15 +2447,24 @@ In this Part, unless the context otherwise requires,—
 
 (6) A determination under this section may require a supplier to comply with the requirements set out in any other determination that has been made under this section in respect of regulated goods or services of the same type.
 
-(7) The Commission must, as soon as practicable after making a determination under this section,—
-
-- (a) give a copy of the determination to each supplier to whom the determination relates; and
-- (b) publish a summary of it in the *Gazette*; and
-- (c) make the whole determination publicly available.
+(7) The Commission must, as soon as practicable after making a determination under this section, give to each supplier to whom the determination relates notice of the determination and where it is available.
 
 (8) Each supplier to whom the determination relates must comply with the requirements imposed by the determination.
 
-(9) A determination under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+(9) A determination under this section and an amendment to a determination are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish a summary of it in the *Gazette* |  |
+|  | • make it publicly available (see definition in [section 2](#DLM87631)) |  |
+|  | • comply with subsection (7) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2452,7 +2472,8 @@ In this Part, unless the context otherwise requires,—
 - Section 52P(2)(b): amended, on 26 October 2018, by [section 6(1)(a)](../2018/42-commerce-amendment-act-2018.md#LMS25532) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 52P(2)(b): amended, on 26 October 2018, by [section 6(1)(b)](../2018/42-commerce-amendment-act-2018.md#LMS25532) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 52P(2)(c): inserted, on 26 October 2018, by [section 6(2)](../2018/42-commerce-amendment-act-2018.md#LMS25532) of the Commerce Amendment Act 2018 (2018 No 42).
-- Section 52P(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 52P(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52P(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2464,19 +2485,18 @@ In this Part, unless the context otherwise requires,—
 
 (2) However, the Commission is not required to conduct an inquiry before amending a determination.
 
-(3) An amendment forms part of the determination it amends.
+(3) As soon as practicable after making an amendment, the Commission must give to each supplier to whom the determination relates notice of the amendment and where it is available.
 
-(4) An amendment comes into force on the date specified in the amendment, which must be (except in the case of an amendment relating to a customised price-quality path that takes effect under [section 53ZA(3)](#DLM1685634)) a date on or after the date on which it, or a summary of it, is published in the *Gazette*.
+(4) An amendment relating to a customised price-quality path that takes effect under [section 53ZA(3)](#DLM1685634) may come into force before it is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
-(5) The Commission must, as soon as practicable after making an amendment,—
-
-- (a) give a copy of the amendment to each supplier to whom the determination relates; and
-- (b) publish the amendment, or a summary of the amendment, in the *Gazette*; and
-- (c) make a copy of the determination, as amended by the amendment, publicly available.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 52Q: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52Q(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52Q(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52Q(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2506,7 +2526,7 @@ The purpose of input methodologies is to promote certainty for suppliers and con
 
 #### 52S How published input methodologies apply
 
-Every relevant input methodology relating to the supply of particular goods or services that is published under [section 52W](#DLM1685463) must be applied,—
+Every relevant input methodology relating to the supply of particular goods or services that is published as referred to in [section 52W](#DLM1685463) must be applied,—
 
 - (a) if the goods or services are regulated, by every regulated supplier of the goods or services in accordance with the relevant [section 52P](#DLM1685455) determination; and
 - (b) in all cases, by every person entitled or required under this Act to recommend, decide, or determine—
@@ -2516,6 +2536,7 @@ Every relevant input methodology relating to the supply of particular goods or s
 <details><summary>Amendment history</summary>
 
 - Section 52S: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52S: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2599,27 +2620,39 @@ Every relevant input methodology relating to the supply of particular goods or s
 
 <a id="DLM1685463"></a>
 
-#### 52W Publication of input methodologies
+#### 52W Status of input methodologies, amendments, and revocations
 
-(1) The Commission must publish every input methodology, and every amendment to an input methodology,—
+(1) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) within 10 working days after the Commission determines the input methodology or amendment; and
-- (b) if the input methodology or an amendment is determined by the High Court on appeal, within 10 working days after the Commission receives a copy of the decision of the High Court.
+- (a) an input methodology:
+- (b) an amendment to an input methodology:
+- (c) the revocation by the Commission of an input methodology.
 
-(2) The publication must be by way of a notice in the *Gazette* setting out—
+(2) The secondary legislation must be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104),—
 
-- (a) a brief description of the nature of the methodology and the goods or services to which it applies; and
-- (b) the reasons for determining that methodology; and
-- (c) how it is publicly available.
+- (a) if it is made by the Commission, within 10 working days after the Commission makes its determination; or
+- (b) if it is made by the High Court on appeal, within 10 working days after the Commission receives a copy of the High Court’s decision.
 
-(3) The Commission must make every input methodology, and every amended input methodology, publicly available as soon as the input methodology or amendment is published.
+(3) If an input methodology or amendment is made by the High Court on appeal, the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) applies as if the Commission were the maker of the secondary legislation.
 
-(4) A published input methodology is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+(4) When a methodology or an amendment (but not a revocation) is published, the Commission must publish its reasons for determining the methodology, or for amending it, on an Internet site maintained by or on behalf of the Commission.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* setting out a brief description of the nature of the methodology and the goods or services to which it applies, the reasons for making it, and how it is publicly available |  |
+|  | • make it publicly available (see definition in [section 2](#DLM87631)) |  |
+|  | • comply with subsections (2) and (4) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 52W: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 52W(4): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 52W: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2627,11 +2660,14 @@ Every relevant input methodology relating to the supply of particular goods or s
 
 #### 52X Amendment of input methodologies
 
-If the Commission proposes to amend an input methodology by making a material change, [section 52V](#DLM1685462) applies as if the amendment were a new input methodology.
+(1) If the Commission proposes to amend an input methodology by making a material change, [section 52V](#DLM1685462) applies as if the amendment were a new input methodology.
+
+(2) *See also* [section 52W](#DLM1685463).
 
 <details><summary>Amendment history</summary>
 
 - Section 52X: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52X(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2641,15 +2677,17 @@ If the Commission proposes to amend an input methodology by making a material ch
 
 (1) The Commission must review each input methodology no later than 7 years after its date of publication and, after that, at intervals of no more than 7 years.
 
-(2) The date of publication of an input methodology is the date on which it is published under [section 52W(1)(a)](#DLM1685463) or, if it is subsequently published under section 52W(1)(b), the date of that later publication.
+(2) The **date of publication** of an input methodology is the date on which it is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (3) [Section 52V](#DLM1685462) applies, with all necessary modifications, as if the review were a new input methodology.
 
-(4) [Section 52W](#DLM1685463) applies if, following a review, an input methodology is replaced or amended.
+(4) *See also* [section 52W](#DLM1685463).
 
 <details><summary>Amendment history</summary>
 
 - Section 52Y: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52Y(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52Y(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2717,13 +2755,15 @@ If the Commission proposes to amend an input methodology by making a material ch
 
 #### 53 Input methodology applies pending outcome of appeal
 
-(1) The High Court may not stay the application of [section 52S](#DLM1685459) with respect to any input methodology published under [section 52W](#DLM1685463) until any appeal against it is finally determined.
+(1) The High Court may not stay the application of [section 52S](#DLM1685459) with respect to any input methodology published as referred to in [section 52W](#DLM1685463) until any appeal against it is finally determined.
 
-(2) [Section 52S](#DLM1685459) continues to apply with respect to every input methodology published under [section 52W](#DLM1685463) until any appeal against the input methodology is finally determined.
+(2) [Section 52S](#DLM1685459) continues to apply with respect to every input methodology published as referred to in [section 52W](#DLM1685463) until any appeal against the input methodology is finally determined.
 
 <details><summary>Amendment history</summary>
 
 - Section 53: substituted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2813,9 +2853,26 @@ The purpose of information disclosure regulation is to ensure that sufficient in
 
 (4) The [section 52P](#DLM1685455) determination may not require a supplier to publicly disclose any provision of an existing contract that, immediately before the goods or services became subject to information disclosure regulation, was not required by or under [Part 4A](#DLM88458) (as defined in [section 54B](#DLM1940001)) or any other enactment to be publicly disclosed.
 
+(5) If a [section 52P](#DLM1685455) determination authorises a person to grant exemptions referred to in subsection (3)(d),—
+
+- (a) an instrument granting or revoking an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the determination must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |  |
+| **Publication** |  | If the [section 52P](#DLM1685455) determination under which it is made was made before 28 October 2021, the maker must comply with any requirements to publish, notify, or otherwise make it available that applied under this Act or the section 52P determination immediately before that date | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122) |
+|  | If the [section 52P](#DLM1685455) determination under which it is made was made on or after 28 October 2021, the maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) |  |  |
+| **Presentation** |  | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) or [clause 32](../2019/58-legislation-act-2019.md#LMS7911) of Schedule 1 of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** |  | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 53C: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53C(5): inserted, on 28 October 2021, by [regulation 42](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526016) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -3040,11 +3097,12 @@ The purpose of default/customised price-quality regulation is to provide a relat
 
 (6) Subsections (4) and (5) are subject to [section 53W](#DLM1685630).
 
-(7) No default price-quality path applies to a supplier until the date specified in the relevant [section 52P](#DLM1685455) determination, which must be a date at least 4 months after a summary of the determination is published in the *Gazette* under section 52P(7)(b).
+(7) No default price-quality path applies to a supplier until the date specified in the relevant [section 52P](#DLM1685455) determination, which must be a date at least 4 months after the determination is published as referred to in [section 52P(9)](#DLM1685455).
 
 <details><summary>Amendment history</summary>
 
 - Section 53M: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53M(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3473,6 +3531,33 @@ The time frames specified in [sections 53S](#DLM1685626) and [53T](#DLM1685627) 
 
 (4) The Minister must consult with the suppliers of regulated goods or services, or representatives of those suppliers, before making a recommendation for the purposes of subsection (2).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If regulations authorise a person to grant exemptions or waivers referred to in subsection (2)(i),—
+
+- (a) an instrument granting an exemption or a waiver is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 53ZE: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
@@ -3484,6 +3569,8 @@ The time frames specified in [sections 53S](#DLM1685626) and [53T](#DLM1685627) 
 - Section 53ZE(2)(h): amended, on 1 July 2019, by [section 10(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 53ZE(2A): inserted, on 1 July 2019, by [section 10(7)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 53ZE(2B): inserted, on 1 July 2019, by [section 10(7)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53ZE(6): inserted, on 28 October 2021, by [regulation 43](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526018) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -3510,18 +3597,29 @@ The time frames specified in [sections 53S](#DLM1685626) and [53T](#DLM1685627) 
 
 (2) The Commission may grant the exemption on any terms and conditions that it thinks fit.
 
-(3) The exemption must be granted by notice in the *Gazette*, and takes effect from the date specified in the exemption (which must not be earlier than the date of the *Gazette* notice).
+(3) *\[Repealed\]*
 
 (4) The Commission may, in like manner, vary or revoke any exemption.
 
 (5) The Commission must keep a list of all current exemptions made by it under this section available for public inspection free of charge during normal office hours of the Commission at the offices of the Commission.
 
-(6) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An exemption, and any variation or revocation of it, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 53ZG: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 53ZG(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 53ZG(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53ZG(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3802,6 +3900,18 @@ All electricity lines services are subject to information disclosure regulation 
 
 (6) The Governor-General may, on the recommendation of the Minister, make an Order in Council in accordance with this section.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 54H: inserted, on 1 April 2009, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
@@ -3810,6 +3920,7 @@ All electricity lines services are subject to information disclosure regulation 
 - Section 54H(3)(b): substituted, on 1 November 2010, by [section 152(2)](../2010/116-electricity-industry-act-2010.md#DLM2634586) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 54H(3)(c): substituted, on 1 November 2010, by [section 152(2)](../2010/116-electricity-industry-act-2010.md#DLM2634586) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 54H(3A): inserted, on 1 November 2010, by [section 152(3)](../2010/116-electricity-industry-act-2010.md#DLM2634586) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 54H(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3978,13 +4089,14 @@ All electricity lines services are subject to information disclosure regulation 
 
 #### 54P Proposals for customised price-quality paths
 
-(1) A supplier of electricity lines services may not propose a customised price-quality path until an input methodology setting out the requirements and criteria for proposals for customised price-quality paths (as required by [section 52T(1)(d)](#DLM1685460)) is published under [section 52W](#DLM1685463).
+(1) A supplier of electricity lines services may not propose a customised price-quality path until an input methodology setting out the requirements and criteria for proposals for customised price-quality paths (as required by [section 52T(1)(d)](#DLM1685460)) is published as referred to in [section 52W](#DLM1685463).
 
 (2) However, in accordance with [section 53V(2)](#DLM1685629), the Commission may apply claw-back when setting any customised price-quality path.
 
 <details><summary>Amendment history</summary>
 
 - Section 54P: inserted, on 1 April 2009, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 54P(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 54P(1): amended, on 1 November 2010, by [section 154(a)](../2010/116-electricity-industry-act-2010.md#DLM3120002) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 54P(1): amended, on 1 November 2010, by [section 154(b)](../2010/116-electricity-industry-act-2010.md#DLM3120002) of the Electricity Industry Act 2010 (2010 No 116).
 
@@ -4026,7 +4138,7 @@ The Commission must promote incentives, and must avoid imposing disincentives, f
 
 (2) Subsection (1) applies both to proposals made on and after the commencement date and to any proposals that were requested or under consideration by the Electricity Commission before the commencement date.
 
-(3) Until the input methodology required by [section 54S](#DLM1940057) is determined and published under [section 52W](#DLM1685463),—
+(3) Until the input methodology required by [section 54S](#DLM1940057) is determined and published as referred to in [section 52W](#DLM1685463),—
 
 - (a) Transpower must comply with Part F of the Electricity Governance Rules, as that Part relates to grid upgrade plan proposals; and
 - (b) when considering grid upgrade plan proposals, the Commission—
@@ -4054,6 +4166,7 @@ The Commission must promote incentives, and must avoid imposing disincentives, f
 <details><summary>Amendment history</summary>
 
 - Section 54R: substituted, on 1 November 2010, by [section 155](../2010/116-electricity-industry-act-2010.md#DLM2634588) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 54R(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4263,9 +4376,22 @@ Any information disclosure requirements published by the Commission under [subpa
 - (c) in the case of a recommendation to delete a pipeline, the gas pipeline services are supplied in a market where the owner of the pipeline has a substantial degree of market power; and
 - (d) the Commission has consulted (without necessarily holding an inquiry) with interested parties.
 
+(7) An order under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 55A: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 55A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4751,11 +4877,22 @@ A specified airport company must, as soon as practicable after disclosing inform
 
 (3) Despite subsection (2), the order may be earlier revoked in the manner in which it was made.
 
-(4) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 56K: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 56K(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4797,9 +4934,22 @@ A specified airport company must, as soon as practicable after disclosing inform
 - (a) must assess the benefits, in meeting the purpose of this Part, of declaring the services to be specified airport services against the costs of declaring the services to be specified airport services; and
 - (b) must be satisfied that the services are supplied in a market where 1 or more of the specified airport companies have a substantial degree of market power.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 56M: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 56M(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6010,11 +6160,11 @@ as the case may be, to which the application relates, will in all the circumstan
 
 This section and [sections 65AA to 65AD](#LMS348997) are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-06-19
+2022-12-17
 
 [Commerce Act 1986](#DLM87622)
 
-Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (19 December 2021 (renewed by https://gazette.govt.nz/notice/id/2021-go3885), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
+Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (17 June 2022 (renewed by https://gazette.govt.nz/notice/id/2022-sl842)), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
 
 <details><summary>Amendment history</summary>
 
@@ -8490,7 +8640,7 @@ For the purposes of this Act, judicial notice shall be taken in all courts and f
 
 #### 108 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the procedure to be followed under this Act in respect of applications and notices to, and proceedings of, the Commission:
 - (b) prescribing forms of applications, notices, and other documents required for the purposes of this Act, and requiring the use of such forms:
@@ -8501,16 +8651,29 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (cd) prescribing a class or classes of persons who are exempt from the requirement to pay any fee prescribed for an application under [section 58](#DLM89031) or [65A](#DLM7415570) or for a notice under [section 66(1)](#DLM89059) or [67(1)](#DLM89064):
 - (d) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1975 No 113 s 132
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 108(ca): replaced, on 15 August 2017, by [section 31(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 108(cb): repealed, on 15 August 2017, by [section 31(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 108(cc): inserted, on 24 October 2012, by [section 7](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576374) of the Commerce (International Co-operation, and Fees) Amendment Act 2012 (2012 No 84).
-- Section 108(cc): amended, on 15 August 2017, by [section 31(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 108(cd): inserted, on 24 October 2012, by [section 7](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576374) of the Commerce (International Co-operation, and Fees) Amendment Act 2012 (2012 No 84).
-- Section 108(cd): amended, on 15 August 2017, by [section 31(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 108(1)(ca): replaced, on 15 August 2017, by [section 31(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 108(1)(cb): repealed, on 15 August 2017, by [section 31(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 108(1)(cc): inserted, on 24 October 2012, by [section 7](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576374) of the Commerce (International Co-operation, and Fees) Amendment Act 2012 (2012 No 84).
+- Section 108(1)(cc): amended, on 15 August 2017, by [section 31(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 108(1)(cd): inserted, on 24 October 2012, by [section 7](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576374) of the Commerce (International Co-operation, and Fees) Amendment Act 2012 (2012 No 84).
+- Section 108(1)(cd): amended, on 15 August 2017, by [section 31(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335541) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 108(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9090,7 +9253,13 @@ In this schedule, unless the context otherwise requires,—
 **Part 4 determination** means either of the following:
 
 - (a) a determination made under [section 52P](#DLM1685455); or
-- (b) an input methodology published under [section 52W](#DLM1685463).
+- (b) an input methodology published as referred to in [section 52W](#DLM1685463).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1 **Part 4 determination** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1690603"></a>
 
@@ -9141,22 +9310,60 @@ In this schedule, unless the context otherwise requires,—
 
 #### 5 Effect of amendments to, or replacements of, material incorporated by reference
 
-An amendment to, or replacement of, material incorporated by reference in a [Part 4](#DLM88433) determination has legal effect as part of the determination only if—
+(1) An amendment to, or replacement of, material incorporated by reference in a [Part 4](#DLM88433) determination has legal effect as part of the determination only if—
 
 - (a) the amendment or replacement material is made by the person or organisation that made the original material; and
 - (b) the amendment or replacement material is of the same general character as the original material; and
 - (c) either—
   - (i) a subsequent [Part 4](#DLM88433) determination states that the particular amendment or replacement material has legal effect as part of the determination; or
-  - (ii) the chairperson, by notice in the *Gazette*, adopts the amendment or replacement material as having legal effect as part of the determination.
+  - (ii) the chairperson, by notice, adopts the amendment or replacement material as having legal effect as part of the determination.
+
+(2) A notice under subclause (1)(c)(ii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5(1)(c)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 5 clause 5(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1690607"></a>
 
 #### 6 Effect of expiry of material incorporated by reference
 
-Material incorporated by reference in a [Part 4](#DLM88433) determination that expires, is revoked, or ceases to have effect, ceases to have legal effect as part of the Part 4 determination only if—
+(1) Material incorporated by reference in a [Part 4](#DLM88433) determination that expires, is revoked, or ceases to have effect, ceases to have legal effect as part of the Part 4 determination only if—
 
 - (a) a subsequent [Part 4](#DLM88433) determination states that the material ceases to have that legal effect; or
-- (b) the chairperson, by notice in the *Gazette*, states that the material ceases to have that legal effect.
+- (b) the chairperson, by notice, states that the material ceases to have that legal effect.
+
+(2) A notice under subclause (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 5 clause 6(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1690608"></a>
 
@@ -9166,7 +9373,7 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 
 - (a) the Commission proposes to incorporate material by reference into any [Part 4](#DLM88433) determination; or
 - (b) the Commission proposes to make a [Part 4](#DLM88433) determination adopting amended or replacement material; or
-- (c) the chairperson proposes to publish a notice in the *Gazette* adopting amended or replacement material.
+- (c) the chairperson proposes to make a notice adopting amended or replacement material.
 
 (2) If any of the things referred to in subclause (1) are proposed, the Commission—
 
@@ -9179,17 +9386,21 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 
 (3) A failure to comply with this clause does not invalidate a [Part 4](#DLM88433) determination.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1690609"></a>
 
-#### 8 Application of Legislation Act 2012 to material incorporated by reference
+#### 8 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a [Part 4](#DLM88433) determination or to any amendment to, or replacement of, that material.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 does not apply to material incorporated by reference in a [Part 4](#DLM88433) determination or to any amendment to, or replacement of, that material.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in a [Part 4](#DLM88433) determination merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 8: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Schedule 5 clause 8: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9238,21 +9449,27 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Commerce Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Commerce Act 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 42](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526016), [43](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526018)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
