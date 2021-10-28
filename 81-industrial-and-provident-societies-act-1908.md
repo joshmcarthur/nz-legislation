@@ -9,13 +9,13 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 4 August 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -142,14 +142,28 @@ For the purposes of this Act there shall from time to time be appointed under th
 
 (1) A society which may be registered under this Act (in this Act called **an industrial and provident society**) is a society for carrying on any industry, business, or trade, whether wholesale or retail, specified in or authorised by its rules, including dealings of any description with land, but excepting the business of banking.
 
-(2) However, no member (other than a registered society) may have or claim any interest in the shares of the society exceeding $4,000 or such higher amount as may be specified, in respect of any particular society, by notice in the *Gazette* given by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
+(2) However, no member (other than a registered society) may have or claim any interest in the shares of the society exceeding $4,000 or such higher amount as may be specified, in respect of any particular society, by notice given by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
 
 (3) This section is subject to [section 33](../1939/39-statutes-amendment-act-1939.md#DLM228617) of the Statutes Amendment Act 1939 (which limits the registration of societies, and is deemed to be part of this Act).
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 4 was repealed, as from 22 August 1923, by section 2(2) Industrial and Provident Societies Amendment Act 1923 (1923 No 20).
 - A new section 4 was inserted, as from 22 October 2003, by [section 3(1)](../2003/78-industrial-and-provident-societies-amendment-act-2003.md#DLM217094) Industrial and Provident Societies Amendment Act 2003 (2003 No 78). *See* [section 3(2)](../2003/78-industrial-and-provident-societies-amendment-act-2003.md#DLM217094) of that Act as to notices made under section 2(1) of the Industrial and Provident Societies Amendment Act 1923.
+- Section 4(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -585,7 +599,7 @@ Registered societies shall be entitled to the following privileges:
 
 #### 10 Property and funds of societies
 
-With respect to the property and funds of registered societies the following provisions shall have effect:
+(1) With respect to the property and funds of registered societies the following provisions shall have effect:
 
 - (a) a society may (if its rules do not direct otherwise) invest the funds of the society or any part thereof, to any amount, in any of the following ways:
   - (i) in the purchase or lease, in its own name, of any land or buildings, and may hold, sell, exchange, mortgage, lease, or build upon the same (with power to alter and pull down buildings and again rebuild); and no purchaser, assignee, mortgagee, or tenant shall be bound to inquire as to the authority for any sale, exchange, mortgage, or lease by the society, and the receipt of the society shall be a discharge for all money arising from or in connection with such sale, exchange, mortgage, or lease:
@@ -601,15 +615,28 @@ With respect to the property and funds of registered societies the following pro
 - (h) every society shall from time to time forward to the Registrar-General of Land a return setting forth the names of every member of the committee and of the secretary; and also notice in writing of the death, resignation, or removal of existing, and the appointment of new, members and secretary respectively; also a copy of the rules and of every amendment thereof. Every such return and notice shall be accompanied by a statutory declaration made by the secretary or a member of the committee stating that the declarant is the secretary or a member of the committee and verifying the statement contained in such return or notice. When any instrument is presented for registration affecting the land included in any mortgage or encumbrance registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and purports to be signed by 4 persons, 3 of whom appear to the Registrar-General of Land to be members of the committee and the other the secretary of the society at the time of the execution of such instrument, he shall register the same, and no person claiming under any such instrument shall be affected by notice, direct or constructive, that the persons signing the same were not such members or secretary respectively, nor that such instrument was executed in contravention of the rules of the society or the terms of the mortgage or encumbrance, and no claim on the assurance fund shall arise from the fact that such persons were not members of the committee or secretary respectively:
 - (i) *\[Repealed\]*
 
+(2) An order under subsection (1)(a)(ii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1877 No 11 s 11
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (a)(ii) was substituted, as from 21 November 1973, by section 2 Industrial and Provident Societies Amendment Act 1973 (1973 No 68).
 - Paragraph (c) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 10(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 10(h): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 10(i): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(1)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 10(1)(h): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(1)(i): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1081,11 +1108,24 @@ Section 15A is repealed on the close of 31 May 2022.
 
 (2) All fees received by any Registrar under or by virtue of this Act shall be paid into the Public Account and shall form part of the Consolidated Account.
 
+(3) An instrument prescribing a scale of fees under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1877 No 11 s 21
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - The words “Consolidated Revenue Account” were substituted for the words “Consolidated Fund”, as from 1 April 1964, pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46). These words were in turn substituted by the words “Consolidated Account”, as from 1 April 1978, pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). The words “Public Account” and “Consolidated Account” were in turn substituted by the words “Crown Bank Account”, as from 1 July 1989, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- Section 20(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1107,12 +1147,25 @@ Section 15A is repealed on the close of 31 May 2022.
 
 (1) The Governor-General may from time to time make regulations respecting registry and procedure under this Act, and the seal and forms to be used for such registry, and the duties and functions of the Registrar, and the inspection of documents kept by the Registrar under this Act, and generally for carrying this Act into effect.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (2) *\[Repealed\]*
 
 1877 No 11 s 23
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 22(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Subsection (2) was repealed, as from 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -1366,17 +1419,19 @@ Sections 99 to 102 amend the Industrial and Provident Societies Act 1908 (the **
 
 (3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Industrial and Provident Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Industrial and Provident Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
