@@ -9,17 +9,17 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 24 December 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -500,11 +500,24 @@ Section 5A repealed
 
 (7) A local authority may, at any time, revoke an exemption it has granted.
 
+(8) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 28 June 2006, by [section 5(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373921) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 7(2): substituted, on 28 June 2006, by [section 5(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373921) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 7(6)(b): replaced, on 8 August 2014, by [section 5](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6105101) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 7(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -936,7 +949,25 @@ The role of a local authority is to—
 
 (2) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM174248) to add or delete any Act.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 66 [s 2A](../1974/66-local-government-act-1974.md#DLM416131)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM171825"></a>
 
@@ -1117,6 +1148,8 @@ The purpose of the local government reorganisation provisions of this Act is to 
 - (a) beginning on the date on which public notice is given of the reorganisation plan under [clause 13](#DLM4927104) of Schedule 3; and
 - (b) ending on the close of the date that is 6 months after the date on which that public notice is given.
 
+(7) An order under subsection (3) must be published in the *Gazette*.
+
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 5 December 2012, by [section 13](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499228) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
@@ -1124,6 +1157,7 @@ The purpose of the local government reorganisation provisions of this Act is to 
 - Section 24A(1): replaced, on 22 October 2019, by [section 10(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868154) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 24A(2): replaced, on 22 October 2019, by [section 10(3)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868154) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 24A(6) **specified period**: replaced, on 22 October 2019, by [section 10(4)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868154) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 24A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1158,9 +1192,22 @@ The purpose of the local government reorganisation provisions of this Act is to 
 - (c) the omission of explanatory material or other material that is not necessary to give legal effect to the reorganisation plan; or
 - (d) matters of a format or referential nature that do not alter the substance or effect of the reorganisation plan.
 
+(6) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [s 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 22 October 2019, by [section 11](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868158) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 25(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1197,9 +1244,22 @@ The purpose of the local government reorganisation provisions of this Act is to 
 
 (6) [Clauses 47 to 60A](#DLM4927158) of Schedule 3 apply to each reorganisation implementation scheme that is given effect to by Order in Council.
 
+(7) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [s 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 22 October 2019, by [section 11](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868158) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 25A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1273,10 +1333,23 @@ The purpose of the local government reorganisation provisions of this Act is to 
 
 (4) The Order in Council may consequentially amend [Part 2](#DLM174261) of Schedule 2.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [s 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 22 October 2019, by [section 14](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868164) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 27(2)(b): amended, on 8 August 2014, by [section 15](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706846) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 27(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1290,9 +1363,22 @@ The purpose of the local government reorganisation provisions of this Act is to 
 
 (3) The Order in Council may consequentially amend [Part 2](#DLM174261) of Schedule 2.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [s 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27A: inserted, on 5 December 2012, by [section 17](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499235) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 27A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1300,13 +1386,13 @@ The purpose of the local government reorganisation provisions of this Act is to 
 
 #### 27B Orders in Council to be published in *Gazette*
 
-An Order in Council made under any of [sections 24A to 27A](#DLM4923272) must be published in the *Gazette*.
-
 <details><summary>Amendment history</summary>
 
-- Section 27B: inserted, on 5 December 2012, by [section 17](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499235) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 27B: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM171838"></a>
 
@@ -4947,10 +5033,23 @@ A local government organisation may only transfer a water service under [section
 - (a) by name and legal description, if it is practicable to do so; or
 - (b) by name and a detailed description of the location of the land, in any other case.
 
+(8) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 139: substituted, on 28 June 2006, by [section 14](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373936) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 139(5)(b): replaced, on 8 August 2014, by [section 45](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707232) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 139(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5563,9 +5662,26 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 
 #### 154 Power of exemption
 
-(1) The Minister of Local Government may, by written notice to the relevant local authority, exempt the Crown from any bylaw by which it is bound under [section 153](#DLM172998) if the Minister is satisfied, in his or her discretion, that the exemption is in the national interest.
+(1) The Minister of Local Government may, by a notice copied to the relevant local authority, exempt the Crown from any bylaw by which it is bound under [section 153](#DLM172998) if the Minister is satisfied, in his or her discretion, that the exemption is in the national interest.
 
-(2) If a notice is given under subsection (1), the Minister must, as soon as practicable after giving the notice, publish in the *Gazette* and present to the House of Representatives a copy of the notice.
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 154(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Procedure for making bylaws
 
@@ -5754,6 +5870,100 @@ Section 160B repealed
 (3) The provisions of [section 17](#DLM171822) apply in relation to a transfer under this section.
 
 (4) A local authority must not transfer or delegate the power to make bylaws, except as provided for in this section.
+
+<a id="LMS599193"></a>
+
+### Subpart 1A Local authority legislation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 28 October 2021, by [section 14](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265638) of the Legislation (Repeals and Amendments) Act 2019 (LI 2021/247).
+
+</details>
+
+<a id="LMS599195"></a>
+
+#### 161A What is local authority legislation
+
+(1) A bylaw that is made by a local authority or a council-controlled organisation is secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(2) Any other instrument (whatever it is called) that is made by a local authority or a council-controlled organisation is secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) if it has significant legislative effect.
+
+(3) Subsection (1) applies whether or not the empowering legislation expressly states that the instrument is secondary legislation.
+
+(4) However,—
+
+- (a) for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the secondary legislation has a presentation exemption (and so does not need to be presented to the House of Representatives), unless the empowering legislation (or other legislation) expressly requires presentation; and
+- (b) the secondary legislation need not be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
+- (c) the secondary legislation is disallowable by the House of Representatives unless it is made by bylaws as defined by [section 2](../1910/28-by-laws-act-1910.md#DLM176987) of the Bylaws Act 1910 (*see* [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019).
+
+<details><summary>Amendment history</summary>
+
+- Section 161A: inserted, on 28 October 2021, by [section 14](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265638) of the Legislation (Repeals and Amendments) Act 2019 (LI 2021/247).
+
+</details>
+
+<a id="LMS599198"></a>
+
+#### 161B Instruments that have significant legislative effect
+
+(1) An instrument has a significant legislative effect for the purposes of this subpart if the effect of the instrument is to do both of the following:
+
+- (a) create, alter, or remove rights or obligations; and
+- (b) determine or alter the content of the law applying to the public or a class of the public.
+
+(2) For the purposes of subsection (1),—
+
+- (a) an instrument that determines or alters the temporal application of rights or obligations must be treated as having the effect described in paragraph (a) of that subsection; and
+- (b) an instrument that determines or alters the temporal application of the law applying to the public or a class of the public must be treated as having the effect described in paragraph (b) of that subsection.
+
+(3) In applying subsection (1), the following must be disregarded:
+
+- (a) the description, form, and maker of the instrument:
+- (b) whether all or a portion of the instrument needs to be confirmed by an Act:
+- (c) whether the instrument also contains provisions that are administrative.
+
+(4) An instrument does not have a significant legislative effect if it explains or interprets rights or obligations in a non-binding way, as long as the instrument does not do anything else that would bring it within subsection (1).
+
+(5) An instrument that is made in the exercise of a statutory power and imposes obligations in an individual case does not determine or alter the content of the law just because the statutory power applies generally or to a class of persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 161B: inserted, on 28 October 2021, by [section 14](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265638) of the Legislation (Repeals and Amendments) Act 2019 (LI 2021/247).
+
+</details>
+
+<a id="LMS599200"></a>
+
+#### 161C Other supporting definitions
+
+(1) For the purposes of this subpart, an instrument that **determines or alters the temporal application of rights or obligations** includes (without limitation) one that does 1 or more of the following to the legislation that directly or indirectly confers or imposes those rights or obligations:
+
+- (a) appoints or prescribes a date on which, or other time at which, they come into force:
+- (b) defers the date on which, or other time at which, they apply or come into force:
+- (c) suspends, or in any way cancels, for a period or until a time, their application or operation:
+- (d) continues or extends (with or without a break), for a period or until a time, their application or operation:
+- (e) defers the date on which, or other time at which, they are abolished, repealed, or revoked:
+- (f) on a date, or at any other time, abolishes, repeals, or revokes them.
+
+(2) For the purposes of this subpart,—
+
+**obligations** includes—
+
+- (a) duties or liabilities:
+- (b) obligations to comply with prohibitions:
+- (c) ineligibility for rights, benefits, entitlements, interests, powers, or privileges
+
+**rights** includes—
+
+- (a) benefits, entitlements, interests, powers, or privileges:
+- (b) eligibility for rights, benefits, entitlements, interests, powers, or privileges.
+
+<details><summary>Amendment history</summary>
+
+- Section 161C: inserted, on 28 October 2021, by [section 14](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265638) of the Legislation (Repeals and Amendments) Act 2019 (LI 2021/247).
+
+</details>
 
 <a id="DLM173420"></a>
 
@@ -9394,7 +9604,19 @@ The Minister must notify any change in the membership of a Ministerial body by n
 
 (4) The Minister may recommend the making of regulations under subsection (1)(dc) only if the content of the recommendation has been developed in consultation with the New Zealand Local Government Association Incorporated.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 66 [s 37ZZZI](../1974/66-local-government-act-1974.md#DLM417168)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9410,6 +9632,7 @@ The Minister must notify any change in the membership of a Ministerial body by n
 - Section 259(2): added, on 27 November 2010, by [section 39(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(3): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(4): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9558,20 +9781,13 @@ Financial reporting standards incorporated by reference in regulations made unde
 
 <a id="DLM4926341"></a>
 
-#### 259I Application of Legislation Act 2012 to standards incorporated by reference
+#### 259I Application of Legislation Act 2019 to standards incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to—
-
-- (a) financial reporting standards incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083); or
-- (b) an amendment to, or replacement of, those standards.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations made under [section 259(1)(dc)](#DLM174083) that incorporate financial reporting standards by reference.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and section 114 of the Legislation Act 2019 do not apply to financial reporting standards that are incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) of this Act merely because they are incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Section 259I: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 259I: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9609,11 +9825,24 @@ Financial reporting standards incorporated by reference in regulations made unde
 
 (3) Without limiting subsection (2), an Order in Council under that subsection may be combined with an Order in Council made under [section 25](#DLM171834), or any other matter, under this or any other Act.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 260(1)(b): amended, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 260(1)(c): added, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 260(3): amended, on 5 December 2012, by [section 34](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900770) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 260(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9621,12 +9850,30 @@ Financial reporting standards incorporated by reference in regulations made unde
 
 #### 261 Circumstances when Order in Council may extend time or validate action taken
 
-The Governor-General may, by Order in Council, do 1 or more of the following:
+(1) The Governor-General may, by Order in Council, do 1 or more of the following:
 
 - (a) extend the time for completing an action, step, or procedure that is required by or under this Act and that is not done or cannot be done by the time required:
 - (b) validate an action, step, or procedure taken after the time required under or by this Act:
 - (c) validate an irregularity of form in an action, step, or procedure required by or under this Act:
 - (d) make provision for a situation for which sufficient provision is not made by or under this Act.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 261(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Rules for performance measures
 
@@ -9675,21 +9922,28 @@ The purpose of rules made under [section 261B](#DLM3415420) is to provide standa
 - (c) give interested persons a reasonable time, which must be specified in the notice, to make submissions on the proposal; and
 - (d) consult any other persons or groups as the Secretary considers appropriate.
 
-(4) The Secretary must—
+(4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) make copies of the rules available for purchase at a reasonable price; and
-- (b) make copies of the rules available free of charge, at all reasonable times, on the Secretary’s Internet site; and
-- (c) give notice in the *Gazette* that—
-  - (i) the rules have been made; and
-  - (ii) copies of the rules may be purchased and the place at which they may be purchased; and
-  - (iii) the rules are available on an Internet site, free of charge, and state the Internet site address.
+(5) A rule comes into force 28 days after the date of its publication or on such later date as may be specified in the rule.
 
-(5) A rule comes into force 28 days after the date of its notification in the *Gazette* or on such later date as may be specified in the rule.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement that copies of it may be purchased and the place at which it may be purchased and that it is available, free of charge, on the maker's website and stating the website address |  |
+|  | • publish it on their website |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 261B: inserted, on 27 November 2010, by [section 42](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922468) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 261B(4)(b): amended, on 21 March 2019, by [section 22](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49067) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 261B(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 261B(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9697,13 +9951,13 @@ The purpose of rules made under [section 261B](#DLM3415420) is to provide standa
 
 #### 261C Status of rules
 
-A rule made under [section 261B](#DLM3415420) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 261C: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 261C: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Incorporation by reference
 
@@ -9857,18 +10111,33 @@ A rule made under [section 261B](#DLM3415420) is a disallowable instrument, but 
 - (b) publish in the *Gazette* a notice of his or her intention to make the rules; and
 - (c) give interested persons a reasonable time, which must be specified in the notice, to make submissions on the proposal.
 
-(4) After making such rules, the Secretary must—
+(4) *\[Repealed\]*
 
-- (a) make the rules available, at all reasonable times, on the Secretary’s Internet site; and
-- (b) give notice in the *Gazette* stating that the rules have been made and are available on the Secretary’s Internet site and specifying the Internet site address.
+(5) Rules made under this section are effective 28 days after the date of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date that is specified in the rules.
 
-(5) Rules made under this section are effective 28 days after the date on which the notice is given in the *Gazette*, or on any later date that is specified in the rules.
+(6) Rules under this section—
 
-(6) A rule made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commence in accordance with subsection (5).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement that it is available on the maker's website and specifying the website address |  |
+|  | • publish it on their website |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 261I: inserted, on 21 March 2019, by [section 25](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49072) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 261I(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 261I(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 261I(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13781,14 +14050,27 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 (6) [Clause 7A](#DLM4929927) applies to determinations made under this clause.
 
-(7) A determination by the Remuneration Authority under this clause is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) A determination by the Remuneration Authority under this clause—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) comes into force in accordance with [clause 7A](#DLM4929927), even if it is not yet published.
 
 (8) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 6: replaced, on 5 December 2012, by [section 38(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Schedule 7 clause 6(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Schedule 7 clause 6(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 6(8): repealed, on 22 October 2019, by [section 34(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM7290981) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
 </details>
@@ -13866,9 +14148,22 @@ The Remuneration Authority must—
   - (i) the deduction of over-recoveries for a financial year from a levy payable in subsequent financial years; and
   - (ii) the addition of under-recoveries for a financial year to a levy payable in a subsequent year.
 
+(3) Regulations under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 10: substituted, on 7 July 2004, by [section 26(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 10(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -21141,25 +21436,29 @@ If before the commencement of this Act proposals for a bylaw under section 147(2
 - (a) the bylaw may be made as if section 4 had not been enacted; but
 - (b) it expires 5 years after it is made.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Local Government Act 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29): [Part 2](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517874)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598), [78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
@@ -21176,6 +21475,8 @@ COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
 [Local Government (Ōpōtiki District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md#LMS291894) (LI 2019/331)
 
 [Local Government (Ōtorohanga District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/330-local-government-otorohanga-district-council-order-2019.md#LMS291879) (LI 2019/330)
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 14](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265638)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [Part 1](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868113)
 
@@ -21212,8 +21513,6 @@ Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-mari
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Local Government (Alcohol Reform) Amendment Act 2012](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925704) (2012 No 121)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Local Government Act 2002 Amendment Act (No 2) 2012](../2012/107-local-government-act-2002-amendment-act-no-2-2012.md#DLM4990305) (2012 No 107)
 
