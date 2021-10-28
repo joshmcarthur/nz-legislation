@@ -9,9 +9,9 @@ assent: "2016-11-21"
 
 # Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 28 October 2021
 
 **Former title:** Trans-Pacific Partnership Agreement Amendment Act 2016
 
@@ -19,9 +19,9 @@ assent: "2016-11-21"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -1479,19 +1479,17 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 >
 > (5) A failure to comply with subsection (2)(a) or (b) does not affect the validity of any regulations made under subsection (1)(qa) or (qb).
 >
-> (6) The explanatory note of regulations made under subsection (1)(qa) or (qb) must indicate that—
+> (6) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 >
-> - (a) they are a confirmable instrument under section 47B of the Legislation Act 2012; and
-> - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-> - (c) the stated time is the applicable deadline under section 47C(1)(a) or (b) of that Act.
+> (7) Regulations under subsection (1)(qa) or (qb) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
 (3) Subsection (4) consequentially amends the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (4) In Schedule 4, [Part 1](../2019/58-legislation-act-2019.md#DLM7298609), insert in its appropriate alphabetical order:
 
-|  |  |
-| --- | --- |
-| Copyright Act 1994 | 234(qa) and (qb) |
+> |  |  |
+> | --- | --- |
+> | Copyright Act 1994 | 234(qa) and (qb) |
 
 OIC
 
@@ -1501,6 +1499,7 @@ See s 2.
 
 <details><summary>Amendment history</summary>
 
+- Section 43(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 43(3): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 43(4): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
@@ -2309,6 +2308,8 @@ In Part 3, after [subpart 10](../2013/68-patents-act-2013.md#DLM1419342), insert
 > - (b) the period by which period B exceeds 3 years:
 > - (c) 2 years.
 >
+> (5) Regulations under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
 > **Example**
 >
 > **Example**
@@ -2328,6 +2329,16 @@ In Part 3, after [subpart 10](../2013/68-patents-act-2013.md#DLM1419342), insert
 > - 2 years.
 >
 > Patents Act 1994 s 36A (Singapore); Patents Rules 1995 r 51A (Singapore)
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
 >
 > ### Extension of term of patents relating to pharmaceutical substances
 >
@@ -2537,6 +2548,12 @@ In Part 3, after [subpart 10](../2013/68-patents-act-2013.md#DLM1419342), insert
 > the term of the patent of addition expires at the end of the unextended term of the patent for the main invention.
 >
 > Patents Act 1990 s 83(2)–(4) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 75: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6838386"></a>
 
@@ -3122,21 +3139,25 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
