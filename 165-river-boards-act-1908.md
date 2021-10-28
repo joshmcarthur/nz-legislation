@@ -9,15 +9,13 @@ assent: "1908-08-04"
 
 # River Boards Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to consolidate certain enactments of the General Assembly relating to the constitution of River Boards and the construction of river works
 
@@ -347,7 +345,25 @@ The provisions of this Act respecting election of members shall have no applicat
 
 (3) If the name of any such local authority or association is changed, but such body or association in other respects remains unaltered, such change of name shall not affect the right of such body or association to elect a member.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1884 No 49 s 20
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM173257"></a>
 
@@ -430,7 +446,7 @@ Subject to the provisions of this Act, all elections under this Act must be cond
 - The reference to the Local Elections and Polls Act 1908 was substituted, as from 1 April 1926, by a reference to the Local Elections and Polls Act 1925 by section 84 Local Elections and Polls Act 1925 (1925 No 35).
 - That Act was in turn repealed, as from 27 August 1953, by section 103(1) Local Elections and Polls Act 1953 (1953 No 16).
 - That Act was in turn repealed, as from 26 October 1966, by section 92(1) Local Elections and Polls Act 1966 (1966 No 101).
-- That Act was in turn repealed, as from 1 April 1977, by section 124(1) Local Elections and Polls Act 1976 (1976 No 144). *See* [section 6](../1913/35-river-boards-amendment-act-1913.md#DLM180324) of the [River Boards Amendment Act 1913](../1913/35-river-boards-amendment-act-1913.md#DLM180313) (1913 No 35) as to action on failure to elect.
+- That Act was in turn repealed, as from 1 April 1977, by section 124(1) Local Elections and Polls Act 1976 (1976 No 144). *See* [section 6](../1913/35-river-boards-amendment-act-1913.md#DLM180324) of the River Boards Amendment Act 1913 (1913 No 35) as to action on failure to elect.
 - Section 26 was substituted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
@@ -2005,17 +2021,19 @@ In case any River Board neglects or refuses to make and levy or to direct the ma
 
 </details>
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the River Boards Act 1908. It incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a consolidation of the River Boards Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
