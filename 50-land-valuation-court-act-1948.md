@@ -9,9 +9,9 @@ assent: "1948-11-26"
 
 # Land Valuation Proceedings Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/50-land-valuation-court-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/50/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/50-land-valuation-court-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Former title:** Land Valuation Court Act 1948
 
@@ -19,9 +19,9 @@ assent: "1948-11-26"
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -225,6 +225,24 @@ Before entering upon the exercise of the duties of their office, the additional 
 (1) The Governor-General may from time to time, by Order in Council, make rules for regulating the practice and procedure of the court in all matters within its jurisdiction, and prescribing the fees payable in respect of any matters relating to the proceedings of the court.
 
 (2) Subject to the provisions of this Act and of any rules made under the authority of this section, the practice and procedure of the court shall be determined by the court as it thinks proper.
+
+(3) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 11(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM249262"></a>
 
@@ -542,7 +560,7 @@ provided that nothing contained in this subsection shall in any way restrict the
 
 #### 26 Appeals to court against orders of Land Valuation Tribunals
 
-(1) Within the prescribed time after the making of any final order of a Land Valuation Tribunal or within such further time as may be allowed by the court, Her Majesty (acting by any Minister or by a Crown representative appointed under [section 36](#DLM249645)) or any person affected by the order may, in accordance with the rules of the court, appeal to the court from the order or from any part thereof. Every such appeal shall be by way of rehearing.
+(1) Within the prescribed time after the making of any final order of a Land Valuation Tribunal or within such further time as may be allowed by the court, the Sovereign (acting by any Minister or by a Crown representative appointed under [section 36](#DLM249645)) or any person affected by the order may, in accordance with the rules of the court, appeal to the court from the order or from any part thereof. Every such appeal shall be by way of rehearing.
 
 (2) The prescribed time for the purposes of this section shall be—
 
@@ -564,6 +582,7 @@ provided that nothing contained in this subsection shall in any way restrict the
 
 - Section 26 heading: replaced, on 1 April 1969, by [section 11](../1968/42-land-valuation-proceedings-amendment-act-1968.md#DLM388243) of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 - Section 26 heading: amended, on 1 September 1977, pursuant to [section 6(7)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 26(1): editorial change, made by the PCO, on 1 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 26(1): amended, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 26(2): replaced, on 1 April 1969, by [section 11(1)](../1968/42-land-valuation-proceedings-amendment-act-1968.md#DLM388243) of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 - Section 26(2)(a): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -717,6 +736,18 @@ provided that where the hearing of any such claim has not commenced before a Com
 
 (5) Subject to the provisions of any Order in Council under subsection (1), or of any agreement between the parties to any proceedings referred to a Tribunal under subsection (2) or subsection (3), the Tribunal may make such order as it thinks fit as to the costs of any proceedings heard by the Tribunal under this section.
 
+(6) An Order in Council under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 33 heading: amended, on 1 September 1977, pursuant to [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
@@ -726,6 +757,7 @@ provided that where the hearing of any such claim has not commenced before a Com
 - Section 33(3): amended, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 33(4): replaced, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 33(5): amended on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 33(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -837,11 +869,12 @@ For the purpose of enforcing any order of a Land Valuation Tribunal (other than 
 
 #### 39 Members of court or of Land Valuation Tribunals not to be deemed to be public servants
 
-No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the court or of any Land Valuation Tribunal.
+No person shall be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the court or of any Land Valuation Tribunal.
 
 <details><summary>Amendment history</summary>
 
 - Section 39 heading: amended, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 39: editorial change, made by the PCO, on 1 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 39: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 39: amended, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 39: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
@@ -856,11 +889,24 @@ No person shall be deemed to be employed in the service of Her Majesty for the p
 
 (1A) Without limiting the general power to make regulations conferred by subsection (1), regulations may be made under that subsection prescribing the fees payable in respect of any matters relating to proceedings before Land Valuation Tribunals.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (2) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 40(1A): inserted, on 20 October 1978, by section 2 of the Land Valuation Proceedings Amendment Act 1978 (1978 No 137).
+- Section 40(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 40(2): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -937,21 +983,25 @@ All awards and orders of a Compensation Court under the Public Works Act 1928, o
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Valuation Proceedings Act 1948 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Land Valuation Proceedings Act 1948 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
