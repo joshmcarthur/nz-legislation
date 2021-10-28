@@ -9,17 +9,17 @@ assent: "2008-07-14"
 
 # Land Transport Management Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/47/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 28 October 2021
 
 **Assent:** 14 July 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -60,8 +60,6 @@ This Act amends the Land Transport Management Act 2003.
 (2) [Section 3(2)](../2003/118-land-transport-management-act-2003.md#DLM226236) is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) provides the Agency with a broad land transport focus; and
-
-.
 
 (3) [Section 3(2)(d)](../2003/118-land-transport-management-act-2003.md#DLM226236) is amended by inserting “, including planning and investment in coastal shipping and rail” after “transport”.
 
@@ -120,8 +118,6 @@ This Act amends the Land Transport Management Act 2003.
 > - (b) any part of an intersection that is within the route of the State highway; and
 > - (c) for the purposes of regional land transport programmes, the national land transport programme, and any expenditures approved under section 20 by the Agency, a proposed State highway
 
-.
-
 (4) [Section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **combination of activities** means 2 or more activities from—
@@ -144,8 +140,6 @@ This Act amends the Land Transport Management Act 2003.
 > **road** includes a motorway
 >
 > **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002
-
-.
 
 (5) The definition of **administration** in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) is amended by omitting “Authority” and substituting “Agency”.
 
@@ -215,7 +209,7 @@ The heading to [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227
 
 #### 10 Heading to subpart 1 of Part 2 amended
 
-The heading to [subpart 1](../2003/118-land-transport-management-act-2003.md#DLM227127) of Part 2 is amended by omitting “Funding” and substituting “Planning and funding”.
+The heading to [subpart 1](../2003/118-land-transport-management-act-2003.md#DLM227128) of Part 2 is amended by omitting “Funding” and substituting “Planning and funding”.
 
 <a id="DLM1313389"></a>
 
@@ -942,8 +936,6 @@ The heading above [section 12](../2003/118-land-transport-management-act-2003.md
 (5) [Section 26(c)](../2003/118-land-transport-management-act-2003.md#DLM227502) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
 > - (ii) undertaken by the Agency or an approved organisation using the Agency's or approved organisation’s own staff and assets; or
-
-.
 
 <a id="DLM1313458"></a>
 
@@ -2895,9 +2887,22 @@ Subject to clause 42, approvals in effect under sections 20 and 21 of the Land T
 
 (5) To avoid doubt, compliance by the new Agency with this clause does not constitute a breach of section 95(2) of the Land Transport Management Act 2003.
 
+(6) An order under subclause (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 14(1): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Schedule 2 clause 14(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3325,13 +3330,9 @@ Definition of **Board** in section 2: repeal and substitute:
 
 > **Board** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Section 2(1): insert in its appropriate alphabetical order:
 
 > **New Zealand Transport Agency** means the Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Transit** in section 2: repeal.
 
@@ -3346,8 +3347,6 @@ Section 6(2)(a): omit “Account” and substitute “balance of the fund within
 Section 6(2)(b): repeal and substitute:
 
 > - (b) all money payable to the Authority or the Board is payable to the New Zealand Transport Agency and is to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003:
-
-.
 
 Section 6(2)(c): omit “Transit New Zealand” and substitute “the New Zealand Transport Agency”.
 
@@ -3492,8 +3491,6 @@ Schedule 1: insert in its appropriate alphabetical order:
 Section 2(1): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **approved taxi organisation** in section 2(1): omit “Director” and substitute “Agency”.
 
@@ -3893,8 +3890,6 @@ Section 152(g): repeal and substitute:
 >   - (iii) the Agency’s objective under section 94 of the Land Transport Management Act 2003:
 >   - (iv) the Agency’s functions under section 95 of the Land Transport Management Act 2003:
 
-.
-
 Section 154(h): omit “Director” and substitute “Agency”.
 
 Section 157(e)(ii): omit “Director” and substitute “Agency”.
@@ -4216,8 +4211,6 @@ Paragraph (gb) of the definition of **specified agency** in section 97: repeal a
 
 > - (gb) the New Zealand Transport Agency:
 
-.
-
 Schedule 5: omit “Land Transport New Zealand” in each place where it appears and substitute in each case “New Zealand Transport Agency”.
 
 Schedule 5: insert “Ministry of Transport” after “Ministry of Justice” in each place where it appears in the column headed “**Access Available to**”.
@@ -4253,8 +4246,6 @@ Section 224(18): omit “Transit New Zealand” and substitute “the New Zealan
 Section 4(1): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **approved safety case** in section 4(1): omit “Director” and substitute “Agency”.
 
@@ -4604,8 +4595,6 @@ Section 2(1): insert in their appropriate alphabetical order:
 >
 > **State highway** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
-.
-
 Definitions of **Authority**, **Board**, **Director of Land Transport**, **Land Transport Authority**, **national land transport strategy** or **strategy**, and **regional land transport strategy** in section 2(1): repeal.
 
 Section 2(4): omit “Authority” and substitute “Agency”.
@@ -4854,8 +4843,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Authority** in section 2(1): repeal.
 
 Definition of **Director** in section 2(1): repeal.
@@ -4897,8 +4884,6 @@ Section 77(1)(ga): omit “Director” in each place where it appears and substi
 Section 77(1)(p)(iii): repeal and substitute:
 
 > - (iii) authorising the Agency to grant exemptions relating to speed limits for specified heavy vehicles or classes of heavy vehicles and to impose conditions relating to such exemptions:
-
-.
 
 Section 77(1)(za): omit “Director” in each place where it appears and substitute in each case “Agency”.
 
@@ -4990,8 +4975,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **approved taxi organisation** in section 2(1): omit “Director” and substitute “Agency”.
 
 Definition of **Authority** in section 2(1): repeal.
@@ -5004,8 +4987,6 @@ Definition of **enforcement officer** in section 2(1): repeal and substitute:
 >
 > - (a) means any constable or traffic officer; and
 > - (b) includes any officer of the Agency acting pursuant to a delegation from the Agency, and any person claiming or appearing to be acting pursuant to any such delegation is, in the absence of evidence to the contrary, presumed to be so acting
-
-.
 
 Definition of **Transit** in section 2(1): repeal.
 
@@ -5090,8 +5071,6 @@ Regulation 1(4): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Authority** in regulation 1(4): revoke.
 
 Definition of **Director** in regulation 1(4): revoke.
@@ -5117,8 +5096,6 @@ Regulation 51(1): omit “Director of Land Transport” and substitute “New Ze
 Regulation 2(1): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Authority** in regulation 2(1): revoke.
 
@@ -5177,8 +5154,6 @@ Definition of **Corporation's agent** in regulation 3: omit “Land Transport of
 Definition of **exempted vehicle** in regulation 3: revoke and substitute:
 
 > **exempted vehicle** has the same meaning as in regulation 3(1) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
-
-.
 
 <a id="DLM1313905"></a>
 
@@ -5616,8 +5591,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **dangerous goods endorsement** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Director** in Part 2: revoke.
@@ -5631,8 +5604,6 @@ Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit “Dir
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit “Director” and substitute “Agency”.
 
@@ -5651,8 +5622,6 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit “Director
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit “Director” and substitute “Agency”.
 
@@ -5684,8 +5653,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **certifier** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Director** in Part 2: revoke.
@@ -5708,8 +5675,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit “Director” and substitute “Agency”.
@@ -5725,8 +5690,6 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit “Director
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit “Director” and substitute “Agency”.
 
@@ -5761,8 +5724,6 @@ Clause 8.6(4): omit “Director” and substitute “Agency”.
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Bolster Attachment Code** in Part 2: omit “Director” and substitute “Agency”.
 
@@ -5809,8 +5770,6 @@ Clause 10.6(8): omit “Director” and substitute “Agency”.
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -5864,8 +5823,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **certifier** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Director** in Part 2: revoke.
@@ -5893,8 +5850,6 @@ Clause 4.6(3): omit “Director has reason to believe” and substitute “Agenc
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -6132,8 +6087,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **New Zealand Transport Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **approved taxi organisation** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Authority** in Part 2: revoke.
@@ -6182,8 +6135,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **chassis rating** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Director** in Part 2: revoke.
@@ -6216,8 +6167,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit “Director” and substitute “Agency”.
@@ -6233,8 +6182,6 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit “Director
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -6322,8 +6269,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Clause 1.2 of Schedule 1: omit “Director” and substitute “Agency”.
@@ -6339,8 +6284,6 @@ Table SLNZ1 in clause 3.2 of Schedule 1: omit “Director” and substitute “A
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit “Director” and substitute “Agency”.
 
@@ -6426,8 +6369,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 <a id="DLM1314059"></a>
@@ -6449,8 +6390,6 @@ Clause 4.6(3): omit “Director” and substitute “Agency”.
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -6504,8 +6443,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit “Director” and substitute “Agency”.
@@ -6530,8 +6467,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 <a id="DLM1314082"></a>
 
 #### Land Transport Rule: Vehicle Lighting 2004 (32005)
@@ -6547,8 +6482,6 @@ Clause 13.7: omit “Director” and substitute “Agency”.
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -6569,8 +6502,6 @@ Clause 3.2: omit “Director” and substitute “Agency”.
 Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -6772,8 +6703,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Annex B conditional permit** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Annex C conditional permit** in Part 2: omit “Director” and substitute “Agency”.
@@ -6896,8 +6825,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **alternative fatigue management scheme** in Part 2: omit “Director” and substitute “Agency”.
 
 Definition of **Director** in Part 2: revoke.
@@ -6928,8 +6855,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Paragraph (b) of the definition of **motor vehicle** in regulation 2(1): omit “Director” and substitute “Agency”.
 
 <a id="DLM1314121"></a>
@@ -6954,8 +6879,6 @@ Regulation 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **automotive surveyor** in regulation 2: omit “Director” and substitute “Agency”.
 
 Definition of **Director** in regulation 2: revoke.
@@ -6964,8 +6887,6 @@ Regulation 3(a): revoke and substitute:
 
 > - (a) all motor vehicles that are exempted vehicles (as defined in regulation 3(1) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004):
 
-.
-
 <a id="DLM1314127"></a>
 
 #### Traffic Regulations 1976 (SR 1976/227)
@@ -6973,8 +6894,6 @@ Regulation 3(a): revoke and substitute:
 Regulation 2: insert in its appropriate alphabetical order:
 
 > **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **approved** in regulation 2: omit “Authority” in each place where it appears and substitute in each case “Agency”.
 
@@ -7031,8 +6950,6 @@ Item 1 in Schedule 1A: omit “Director” and substitute “Agency”.
 Clause 2: insert in its appropriate alphabetical order:
 
 > **Agency** has the same meaning as it has in section 2(1) of the Act
-
-.
 
 Definition of **Director** in clause 2: revoke.
 
@@ -7096,21 +7013,25 @@ Clause 6(c) of Part 2 of Schedule 1: omit “Transit New Zealand” and substitu
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Amendment Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Land Transport Management Amendment Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Land Transport Management Amendment Act 2008 Amendment Act 2015](../2015/18-land-transport-management-amendment-act-2008-amendment-act-2015.md#DLM6402942) (2015 No 18)
 
