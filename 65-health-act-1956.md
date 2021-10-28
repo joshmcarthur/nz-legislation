@@ -9,17 +9,17 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 25 October 1956
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -49,7 +49,7 @@ An Act to consolidate and amend the law relating to public health
 
 **cleansing**, in relation to any building, includes lime-washing, papering, painting, and the destruction of vermin
 
-**communicable disease** includes any infectious disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act
+**communicable disease** includes any infectious disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act (*see* subsection (5))
 
 **contact**, in relation to any infectious disease, means any person who has been exposed to risk of infection from an infectious disease
 
@@ -139,11 +139,26 @@ An Act to consolidate and amend the law relating to public health
 
 (2) If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection (1), the question shall be determined in accordance with the opinion of the medical officer of health.
 
-(3) The Governor-General may, by Order in Council, amend [Part 3](#DLM308744) of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease.
+(3) The Governor-General may, by Order in Council, amend [Part 3](#DLM308744) of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease (*see* subsection (5)).
 
 (4) In this Act, a reference to an individual who has an infectious disease includes an individual who is infected or colonised by, or is a carrier of, an organism capable of causing the disease, even if the individual does not exhibit any of the symptoms of the disease.
 
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under the definition of communicable disease in subsection (1):
+- (b) an order under subsection (3).
+
 1920 No 45 s 2; 1940 No 17 ss 4, 9, 11(1), 16, 18; SR 1951/282
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -151,6 +166,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **Board**: repealed, on 1 October 1988, by [section 4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **chemical works**: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 2(1) **communicable disease**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **communicable disease**: amended, on 4 January 2017, by [section 4(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **contact**: amended, on 4 January 2017, by [section 4(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **craft**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
@@ -191,7 +207,9 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **quarantinable disease**: replaced, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **venereal disease**: repealed, on 4 January 2017, by [section 4(5)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(3): inserted, on 19 December 2006, by [section 4(2)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(4): inserted, on 4 January 2017, by [section 4(6)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -199,14 +217,32 @@ An Act to consolidate and amend the law relating to public health
 
 #### 3 Power of Governor-General in Council to amend Schedules
 
-The Governor-General may from time to time, by Order in Council,—
+(1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) add to or omit from any of the lists of notifiable infectious diseases, infectious diseases, and notifiable diseases set out in [Schedules 1](#DLM308729) and [2](#DLM308746) the name or description of any disease; or
 - (b) add to or omit from the list of offensive trades set out in [Schedule 3](#DLM308754), or the list of chemical works set out in [Schedule 4](#DLM308761), or the list of noxious or offensive gases set out in [Schedule 5](#DLM308763), the name or description of any trade, business, manufacture, undertaking, works, gas, or fumes,—
 
 or otherwise amend any such list, and every such Order in Council shall have effect according to its tenor.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1920 No 45 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM306473"></a>
 
@@ -452,7 +488,19 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 (5) Subject to the provisions of this section and to any regulations for the time being in force thereunder, all expenses incurred by the Ministry in the exercise of its powers and functions under this section shall be paid out of money to be appropriated by Parliament.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1940 No 17 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -461,6 +509,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 - Section 8(2): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
 - Section 8(4): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
 - Section 8(5): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
+- Section 8(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1029,7 +1078,7 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 - (h) cemeteries;
 - (i) crematoria;
 - (j) disinfecting and cleansing stations established under this Act; and
-- (k) any other works declared by the Governor-General by Order in Council to be sanitary works,
+- (k) any other works declared by the Governor-General by Order in Council to be sanitary works (*see* subsection (14)),
 
 and includes all lands, buildings, machinery, reservoirs, dams, tanks, pipes, and appliances used in connection with any such sanitary works.
 
@@ -1062,11 +1111,24 @@ provided that—
 
 (13) The obligation of a local authority to comply with the provisions of this section and with any requisition issued under this section shall not be limited by the fact that the local authority may not be empowered by any Act other than this Act to undertake works of the kind referred to in the requisition.
 
+(14) An order under subsection (1)(k) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1920 No 45 s 22; SR 1937/103; SR 1938/129; SR 1941/16; 1951 No 44 s 4
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 25(1)(g): repealed, on 23 November 1973, by section 3(1) of the Health Amendment Act 1973 (1973 No 111).
+- Section 25(1)(k): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 25(2): amended, on 23 March 1987, by [section 7(1)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(2): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(3): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
@@ -1079,6 +1141,7 @@ provided that—
 - Section 25(9): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(10): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(11): replaced, on 1 July 1993, by [section 12](../1993/24-health-amendment-act-1993.md#DLM296607) of the Health Amendment Act 1993 (1993 No 24).
+- Section 25(14): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2066,6 +2129,18 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 - (a) supplies drinking water from a supply that is smaller than a neighbourhood drinking-water supply; and
 - (b) is not a water carrier.
 
+(9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 69C: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
@@ -2082,6 +2157,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 - Section 69C(6): 1 July 2016 appointed as date for the purposes of section 69C(6), on 26 June 2009, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
 - Section 69C(7): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69C(7): 1 July 2016 appointed as date for the purposes of section 69C(7), on 26 June 2009, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2584,14 +2660,26 @@ In this Part, unless the context otherwise requires,—
 
 (4) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1).
 
-(5) Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) Standards issued or adopted under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement giving a general indication of its nature and the places where current copies of the standard are available for inspection (but that statement is not required for a revocation) |  |
+|  | • ensure that current copies of the standards are available for inspection by members of the public free of charge |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 69O: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 69O(3)(b): amended, on 1 August 2019, by [section 21](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53642) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69O(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 69O(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 69O(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2633,30 +2721,23 @@ In this Part, unless the context otherwise requires,—
 
 #### 69Q Drinking-water standards must be notified and made available
 
-(1) As soon as practicable after drinking-water standards are issued, adopted, or amended, the Minister must ensure that a notice is published in the *Gazette* that—
-
-- (a) gives a general indication of the nature of the standards or amendments; and
-- (b) shows the place or places at which copies of the current drinking-water standards are available for inspection free of charge or for purchase or both.
-
-(2) As soon as practicable after drinking-water standards are revoked, the Minister must ensure that a notice of that revocation is published in the *Gazette*.
-
-(3) The Director-General must ensure that current copies of drinking-water standards are available for inspection by members of the public free of charge.
-
 <details><summary>Amendment history</summary>
 
-- Section 69Q: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69Q: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410275"></a>
 
 #### 69R Commencement of drinking-water standards
 
-Drinking-water standards (and any amendments to those standards) come into force on a day specified in a notice under [section 69Q(1)](#DLM1410274) that is at least 28 days after the date of publication of that notice in the *Gazette*.
+Drinking-water standards (and any amendments to those standards) come into force on a day that is at least 28 days after the date of publication.
 
 <details><summary>Amendment history</summary>
 
-- Section 69R: replaced, on 1 August 2019, by [section 7](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53621) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69R: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3185,7 +3266,7 @@ Every drinking-water supplier who receives a complaint about the quality (includ
 
 (2) The functions referred to in subsection (1)(e) and (f) do not apply in relation to any recognised laboratory.
 
-(3) A notice under subsection (1)(j)(ii) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3194,7 +3275,7 @@ Every drinking-water supplier who receives a complaint about the quality (includ
 - Section 69ZL(1)(e): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZL(1)(f): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZL(1)(g): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZL(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 69ZL(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3705,12 +3786,25 @@ No drinking-water emergency declaration may remain in force for longer than 28 d
 
 (6) Regulations made under this section—
 
-- (a) come into force on the date of their notification in the *Gazette* or at the time specified in the regulations, whichever is the later; and
+- (aaa) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (a) come into force on the date of their publication in accordance with paragraph (aaa) or at the time specified in the regulations, whichever is the later; and
 - (b) continue in force until revoked or until a date not later than the day 2 years after the regulations came into force, on which date the regulations expire and are deemed to have been revoked.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZF: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZF(6)(aaa): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69ZZF(6)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4168,9 +4262,22 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (2) Regulations may not be made for the purpose described in subsection (1)(a) except on the advice of the Minister provided after consultation with those bodies or organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 69ZZY: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZY(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4310,7 +4417,7 @@ This Part does not apply to any water—
 
 #### 70 Special powers of medical officer of health
 
-(1) For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force,—
+(1) For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force, by notice,—
 
 - (a) declare any land, building, or thing to be insanitary, and prohibit its use for any specified purpose:
 - (b) cause any insanitary building to be pulled down, and the timber and other materials thereof to be destroyed or otherwise disposed of as he thinks fit:
@@ -4326,29 +4433,31 @@ This Part does not apply to any water—
 - (j) prohibit the keeping of animals or of any species of animal in any specified part of the health district:
 - (k) forbid the discharge of sewage, drainage, or insanitary matter of any description into any watercourse, stream, lake, or source of water supply:
 - (l) use or authorise any local authority to use as a temporary site for a special hospital or place of isolation any reserve or endowment suitable for the purpose, notwithstanding that such use may conflict with any trust, enactment, or condition affecting the reserve or endowment:
-- (la) by written order to the person appearing to be in charge of the premises concerned, do either or both of the following:
-  - (i) require to be closed immediately, until further order or for a fixed period, any premises within the health district (or a stated area of the district):
-  - (ii) require to be closed immediately, until further order or for a fixed period, any premises within the health district (or a stated area of the district) in which infection control measures described in the order are not operating:
-- (m) by order published in a newspaper circulating in the health district or by announcement broadcast by a television channel or radio station that can be received by most households in the health district, do any of the following:
-  - (i) require to be closed, until further order or for a fixed period, all premises within the district (or a stated area of the district) of any stated kind or description:
-  - (ii) require to be closed, until further order or for a fixed period, all premises within the district (or a stated area of the district) of any stated kind or description in which infection control measures described in the order are not operating:
-  - (iii) forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within the district (or a stated area of the district):
-  - (iv) forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within the district (or a stated area of the district) in which infection control measures described in the order are not operating.
+- (la) in writing to the person appearing to be in charge of the premises concerned, do either or both of the following:
+  - (i) require to be closed immediately, until further notice or for a fixed period, any premises within the health district (or a stated area of the district):
+  - (ii) require to be closed immediately, until further notice or for a fixed period, any premises within the health district (or a stated area of the district) in which infection control measures described in the notice are not operating:
+- (m) require to be closed, until further notice or for a fixed period, all premises within a health district (or stated area of a health district) of any stated kind or description:
+- (n) require to be closed, until further notice or for a fixed period, all premises within a health district (or a stated area of a health district) of any stated kind or description in which infection control measures described in the notice are not operating:
+- (o) forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within a health district (or a stated area of a health district):
+- (p) forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within a health district (or a stated area of a health district) in which infection control measures described in the notice are not operating.
 - (n) *\[Repealed\]*
 - (o) *\[Repealed\]*
 
-(1A) An order under paragraph (la) or (m) of subsection (1) does not apply to—
+(1A) A notice under paragraph (la), (m), (n), (o), or (p) of subsection (1) does not apply to—
 
 - (a) any premises that are, or any part of any premises that is, used solely as a private dwellinghouse; or
 - (b) any premises within the parliamentary precincts (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000); or
 - (c) any premises whose principal or only use is as a courtroom or judge's chambers, or a court registry; or
 - (d) any premises that are, or are part of, a prison (within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004).
 
-(1B) An order under paragraph (la) or (m) of subsection (1) may exempt people engaged in necessary work in the premises to which it relates.
+(1B) A notice under paragraph (la), (m), (n), (o), or (p) of subsection (1) may exempt people engaged in necessary work in the premises to which it relates.
 
-(1C) If the medical officer of health publishes an order under subsection (1)(m) in a newspaper circulating in the health district, he or she must also make reasonable efforts to have the contents or gist of the order published by announcement broadcast by a television channel or radio station that can be received by most households in the health district.
+(1C) A notice under subsection (1)—
 
-(1D) The medical officer of health may publish in any other manner he or she thinks appropriate an order under paragraph (la) or (m) of subsection (1) or its gist.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) may come into force when it is made, even if it is not yet published.
+
+(1D) *\[Repealed\]*
 
 (2) The medical officer of health, and any environmental health officer or other person authorised in that behalf by the medical officer of health, may at any time, with or without assistants, enter on any lands, buildings, or ships, and inspect the same and all things thereon or therein; and may do, with respect to any persons, places, lands, buildings, ships, animals, or things, whatever in the opinion of the medical officer of health is necessary or expedient for the purpose of carrying out the foregoing provisions of this section.
 
@@ -4358,8 +4467,23 @@ This Part does not apply to any water—
 
 1920 No 45 s 76
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | If it is made under subsection (1)(m) to (p), the maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in a newspaper circulating in the health district; or |  |
+|  | • cause it to be announced in a broadcast by a television channel or radio station that can be received by most households in the health district |  |
+|  | If it is published in a newspaper, the maker must make reasonable efforts to also have its contents or gist announced in such a broadcast |  |
+|  | If it is made under any other paragraph, it is not required to be published |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1): amended, on 19 December 2006, by [section 5(1)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 70(1): amended, on 3 November 1964, by [section 3](../1964/34-health-amendment-act-1964.md#DLM352241) of the Health Amendment Act 1964 (1964 No 34).
@@ -4369,14 +4493,22 @@ This Part does not apply to any water—
 - Section 70(1)(g): amended, on 19 December 2006, by [section 5(5)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1)(h): amended, on 19 December 2006, by [section 5(6)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1)(i): amended, on 19 December 2006, by [section 5(5)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(la): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1)(la): inserted, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
-- Section 70(1)(m): replaced, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(la)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1)(la)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1)(m): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1)(n): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1)(n): repealed, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(o): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1)(o): repealed, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(p): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1A): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1B): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
-- Section 70(1C): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
-- Section 70(1D): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1B): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1C): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1D): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(2): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 70(3): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 70(4): inserted, on 19 December 2006, by [section 5(9)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
@@ -4607,7 +4739,7 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 (2) While an epidemic notice is in force,—
 
-- (a) the Director-General may, if satisfied that there is or is likely to be a shortage of medicines because of the outbreak of the disease stated in the epidemic notice, in accordance with a policy devised under subsection (1) for the medicines, by notice in the *Gazette* require persons administering, dispensing, prescribing, or supplying stated medicines that are under the control of the Crown or a Crown entity to administer, dispense, prescribe, or supply them in accordance with priorities, and subject to any conditions, stated in the notice; and
+- (a) the Director-General may, if satisfied that there is or is likely to be a shortage of medicines because of the outbreak of the disease stated in the epidemic notice, in accordance with a policy devised under subsection (1) for the medicines, by notice require persons administering, dispensing, prescribing, or supplying stated medicines that are under the control of the Crown or a Crown entity to administer, dispense, prescribe, or supply them in accordance with priorities, and subject to any conditions, stated in the notice; and
 - (b) every person administering, dispensing, prescribing, or supplying medicines stated in the notice that are under the control of the Crown or a Crown entity must—
   - (i) comply with the priorities; and
   - (ii) comply with any conditions, stated in the notice.
@@ -4624,9 +4756,23 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 (6) In this section, **medicine** means any substance used or capable of being used to prevent, treat, or palliate a disease, or the symptoms or effects of a disease.
 
+(7) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 74C: inserted, on 19 December 2006, by [section 9](../2006/86-health-amendment-act-2006.md#DLM404636) of the Health Amendment Act 2006 (2006 No 86).
+- Section 74C(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74C(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4891,12 +5037,25 @@ Where any article dealt with by a local authority or any environmental health of
 
 (6) Notwithstanding anything in the preceding provisions of this section, or in any Order in Council made hereunder nothing in those provisions shall apply in respect of any animal found to be suffering from a communicable disease in the course of any campaign for the eradication of that disease conducted by or at the instance of the responsible Ministry.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 3 November 1964, by [section 6](../1964/34-health-amendment-act-1964.md#DLM352245) of the Health Amendment Act 1964 (1964 No 34).
 - Section 87A(3A): repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 87A(6): inserted, on 20 October 1972, by section 2 of the Health Amendment Act 1972 (1972 No 65).
 - Section 87A(6): amended, on 1 July 1995, pursuant to [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 87A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7695,10 +7854,23 @@ Despite [section 112U](#DLM307930), the Director-General must not designate a pe
 - (a) incorporate standards by reference; or
 - (b) state that an amendment to, or replacement of, standards incorporated by reference has legal effect as part of the regulations.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 112ZF: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 - Section 112ZF(1)(b): amended, on 29 June 2021, by [section 8](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13689) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112ZF(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7831,17 +8003,13 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 <a id="DLM307977"></a>
 
-#### 112ZM Application of Legislation Act 2012 to standards incorporated by reference
+#### 112ZM Application of Legislation Act 2019 to standards incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to standards incorporated by reference in regulations or to an amendment to, or replacement of, those standards.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate standards by reference.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires standards incorporated by reference in regulations to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to standards that are incorporated by reference in regulations merely because they are incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Section 112ZM: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 112ZM: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8105,7 +8273,34 @@ A person who is alleged to have committed an infringement offence may either—
 
 (4) Nothing in any provision of this Part shall be construed to limit the generality of any other provision of this Part.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If regulations referred to in subsection (1A)(c) empower the Director-General to fix fees or costs,—
+
+- (a) the instrument fixing the fees or costs is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
 1920 No 45 s 132(1)(a)–(t), (z), (ac)–(ae), (2), (3); 1940 No 17 s 15(1)(c), (2)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8125,6 +8320,10 @@ A person who is alleged to have committed an infringement offence may either—
 - Section 117(2): amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 117(3): amended, on 1 July 1993, by [section 31](../1993/24-health-amendment-act-1993.md#DLM296630) of the Health Amendment Act 1993 (1993 No 24).
 - Section 117(3): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 117(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 117(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 117(6): amended, on 28 October 2021, by [regulation 75(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507398) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 117(6)(a): amended, on 28 October 2021, by [regulation 75(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507398) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -8357,7 +8556,7 @@ Regulations made under this Act may provide for all or any of the following matt
 
 #### 122 Special provisions as to regulations
 
-(1) Any regulations made under this Act may apply generally, or may apply, or be applied from time to time by the Minister by notice in the *Gazette*, within any specified district or subdivision of a district of any local authority, or within any specified part of New Zealand; and any such notice may be revoked or varied at any time in like manner.
+(1) Any regulations made under this Act may apply generally, or may apply, or be applied from time to time by the Minister by notice, within any specified district or subdivision of a district of any local authority, or within any specified part of New Zealand; and any such notice may be revoked or varied at any time in like manner.
 
 (2) If at any time while any such regulations apply within any specified district or subdivision of a district of any local authority the boundaries of the district or subdivision are altered, the regulations, unless the context thereof or of any such notice as aforesaid otherwise requires, shall thereafter apply within the district or subdivision as so altered.
 
@@ -8369,13 +8568,27 @@ Regulations made under this Act may provide for all or any of the following matt
 
 (6) The Minister, before recommending the making of any regulations under [section 117](#DLM307994) or [section 119](#DLM308408) relating to hazardous substances (as defined in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996), must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011 about the contents of any such regulations, and shall take into account any submissions made by the Authority.
 
+(7) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1920 No 45 s 133
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 122(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 122(5): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 - Section 122(6): inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 122(6): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 122(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8809,11 +9022,28 @@ An amendment to, or replacement of, material incorporated by reference in this A
 
 #### 137D Effect of expiry of material incorporated by reference
 
-Material incorporated by reference in this Act or an instrument that expires or that is revoked or that ceases to have effect ceases to have legal effect as part of the Act or the instrument only if the Minister or, as appropriate, the Director-General, by notice in the *Gazette*, states that the material ceases to have legal effect.
+(1) Material incorporated by reference in this Act or an instrument that expires or that is revoked or that ceases to have effect ceases to have legal effect as part of the Act or the instrument only if the Minister or, as appropriate, the Director-General, by notice, states that the material ceases to have legal effect.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the material is incorporated by reference in a compliance document.
+
+(3) If the material is incorporated by reference in a compliance document, the Director-General must publish the notice in the *Gazette*.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 137D: inserted, on 1 July 2008, by [section 10](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970031) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 137D(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137D(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137D(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8886,15 +9116,13 @@ Material incorporated by reference in this Act or an instrument that expires or 
 
 <a id="DLM1412385"></a>
 
-#### 137G Application of Legislation Act 2012 to material incorporated by reference
+#### 137G Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in this Act or in an instrument or to an amendment to, or replacement of, that material.
-
-(2) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in this Act or in an instrument made or issued under this Act to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in this Act or in an instrument merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Section 137G: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 137G: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9835,23 +10063,29 @@ This Act is the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1
 
 (2) On and after that repeal, those appointments must be treated as if they were made under section 63 (appointed entities to collect and distribute blood and controlled human substances), and may be revoked, varied, or added to, under that section accordingly.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health Act 1956 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Health Act 1956 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 75](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507398)
 
 [Health (National Cervical Screening Programme) Amendment Act 2021](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13666) (2021 No 26)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Infectious and Notifiable Diseases Order 2021](../../../secondary-legislation/pco-drafted/2021/35-infectious-and-notifiable-diseases-order-2021.md#LMS454193) (LI 2021/35)
 
