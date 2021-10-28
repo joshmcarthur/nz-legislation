@@ -9,17 +9,17 @@ assent: "1966-10-18"
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 19 October 1966
 
 **Commencement:** 19 October 1966
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -35,7 +35,7 @@ This Act may be cited as the Airport Authorities Act 1966.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **aircraft and freight activities** means the activities undertaken (including the facilities and services provided) to enable, within a security area or areas of the relevant airport, the servicing and maintenance of aircraft and the handling of freight transported, or to be transported, by aircraft; and includes—
 
@@ -83,7 +83,7 @@ In this Act, unless the context otherwise requires,—
 
 **security area** means an area of an airport that the Director has declared to be a security area under [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
-**specified airport company** means an airport company that, in its last accounting period, received revenue that exceeded $10 million, or such other amount of revenue that the Governor-General may from time to time prescribe for the purposes of this definition by Order in Council
+**specified airport company** means an airport company that, in its last accounting period, received revenue that exceeded $10 million, or such other amount of revenue that the Governor-General may from time to time prescribe for the purposes of this definition by Order in Council (*see* subsection (2))
 
 **specified passenger terminal activities** means the activities undertaken (including the facilities and services provided) in relation to aircraft passengers while those passengers are in a security area or areas of the relevant airport; and includes—
 
@@ -100,25 +100,39 @@ but does not include the provision of any space for retail activities
 
 **substantial customer** has the meaning given to that term by [section 2A](#DLM379879).
 
+(2) An order made for the purpose of the definition of specified airport company in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2 **aircraft and freight activities**: inserted, on 26 November 1997, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **airfield activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **airport company**: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2 **airport company**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2 **charge**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2 **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2 **identified airport activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **lease**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **Minister**: replaced, on 20 July 1973, by section 6(1) of the Ministry of Transport Amendment Act 1973 (1973 No 6).
-- Section 2 **Minister**: amended, on 1 September 1990, pursuant to [section 102(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2 **security area**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **security area**: amended, on 10 August 1992, pursuant to [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2 **specified airport company**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **specified passenger terminal activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 **substantial customer**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **aircraft and freight activities**: inserted, on 26 November 1997, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **airfield activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **airport company**: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **airport company**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **charge**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **identified airport activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **lease**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **Minister**: replaced, on 20 July 1973, by section 6(1) of the Ministry of Transport Amendment Act 1973 (1973 No 6).
+- Section 2(1) **Minister**: amended, on 1 September 1990, pursuant to [section 102(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **security area**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **security area**: amended, on 10 August 1992, pursuant to [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) **specified airport company**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **specified airport company**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **specified passenger terminal activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(1) **substantial customer**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -154,11 +168,24 @@ but does not include the provision of any space for retail activities
 
 (4) Any Order in Council under this section may be at any time in like manner amended or revoked.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (5) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(5): repealed, on 1 July 1998, by [section 16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 
 </details>
@@ -521,10 +548,10 @@ provided that an airport authority which is an airport company shall not have th
 
 (5) A bylaw made under this section by an airport authority which is not a local authority shall not have any force or effect until it has been approved by the Governor-General by Order in Council.
 
-(6) Every Order in Council made under subsection (5) shall—
+(6) An order under subsection (5)—
 
-- (a) set out the bylaw approved in a schedule to the order; and
-- (b) be a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) must set out the approved bylaw in a schedule of the order; and
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) For the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), any bylaw made under subsection (1)(e) or (g) is to be treated as being made by the authority under [section 22AB](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998.
 
@@ -538,6 +565,16 @@ provided that an airport authority which is an airport company shall not have th
 - (b) where the person is convicted of such an offence, either,—
   - (i) in the proceedings for the offence, in substitution for or in addition to any penalty awarded for the offence; or
   - (ii) in subsequent proceedings.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -553,9 +590,8 @@ provided that an airport authority which is an airport company shall not have th
 - Section 9(4): replaced, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(4A): repealed, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(5): replaced, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
-- Section 9(6): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
-- Section 9(6)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 9(7): replaced, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231152) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 9(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9(7): replaced, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 9(8): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(9): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
@@ -597,14 +633,46 @@ provided that an airport authority which is an airport company shall not have th
 
 (3) No guidelines are permitted to be made pursuant to regulations made under subsection (1)(h) except after consultation with such persons, representative groups within the aviation industry or elsewhere, substantial customers of airport companies, government departments, and Crown agencies as the person or persons making the guidelines think appropriate.
 
-(4) Any guidelines made under subsection (1)(h) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations under subsection (1)(h) enable the making of guidelines by specified persons,—
+
+- (a) the guidelines are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+(6) If the regulations under subsection (1)(k) authorise a person to grant exemptions,—
+
+- (a) an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a) and (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 26 November 1998, by [section 6](../1997/90-airport-authorities-amendment-act-1997.md#DLM417064) of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 9A(1AAA): inserted, on 14 October 2008, by [section 32(3)](../2008/70-commerce-amendment-act-2008.md#DLM1194784) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 9A(1AAB): inserted, on 14 October 2008, by [section 32(3)](../2008/70-commerce-amendment-act-2008.md#DLM1194784) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 9A(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 9A(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9A(6): inserted, on 28 October 2021, by [regulation 89](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506595) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -692,21 +760,27 @@ A failure by a specified airport company to comply with [section 4C](#DLM380030)
 
 *Amendment(s) incorporated in the [Act(s)](../1936/58-statutes-amendment-act-1936.md#DLM221336).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Airport Authorities Act 1966 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Airport Authorities Act 1966 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 89](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506595)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 2](../2016/104-statutes-amendment-act-2016.md#DLM7017908)
 
@@ -716,11 +790,9 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231152)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Commerce Amendment Act 2008 (2008 No 70): [section 32](../2008/70-commerce-amendment-act-2008.md#DLM1194784)
 
