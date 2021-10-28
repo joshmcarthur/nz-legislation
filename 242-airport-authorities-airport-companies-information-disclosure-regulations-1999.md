@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Airport Authorities (Airport Companies Information Disclosure) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 28 October 2021
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 26th day of July 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380065) of the Airport Authorities Act 1966, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380065) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -321,7 +321,7 @@ The disclosure financial statements of an airport company that is not a specifie
 
 #### 17 Secretary for Transport may issue guidelines
 
-(1) The Secretary for Transport may, by notice in the *Gazette*, issue guidelines for the completion of disclosure financial statements under these regulations.
+(1) The Secretary for Transport may issue guidelines for the completion of disclosure financial statements under these regulations.
 
 (2) Without limiting subclause (1), the guidelines may provide for the use of methodologies for 1 or more of the following matters:
 
@@ -329,13 +329,28 @@ The disclosure financial statements of an airport company that is not a specifie
 - (b) the allocation in disclosure financial statements of revenue, costs, assets, liabilities, and other items to an identified airport activity:
 - (c) the calculation of the weighted average cost of capital.
 
-(3) The Secretary for Transport may, by notice in the *Gazette*, amend or revoke a guideline.
+(3) The Secretary for Transport may amend or revoke a guideline.
 
 (4) Before issuing or amending a guideline, the Secretary for Transport must consult the External Reporting Board (continued under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)), if the Secretary considers that the guideline or amendment may limit or affect the application, under these regulations, of generally accepted accounting practice to airport companies.
 
+(5) Guidelines made under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Regulation 17(1): amended, on 28 October 2021, by [regulation 123(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509252) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 17(3): amended, on 28 October 2021, by [regulation 123(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509252) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 17(4): amended, on 1 April 2014, by [regulation 13](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944059) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 17(5): inserted, on 28 October 2021, by [regulation 123(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509252) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -505,9 +520,9 @@ If an asset used in the specified airport company's identified airport activitie
 
 - (a) the number of passengers arriving and departing on domestic flights:
 - (b) the number of passengers arriving and departing on international flights:
-- (c) the number of scheduled landings of international flights expressed as a number for each type of aircraft in respect of each category of charge specified in clause 2(1)(a), (b), and (c):
-- (d) the number of scheduled landings of domestic flights expressed as a number for each type of aircraft of 3 tonnes or more in respect of each category or charge specified in clause 2(1)(a), (b), and (c):
-- (e) the number of scheduled landings of domestic flights in respect of aircraft of less than 3 tonnes in respect of each category of charge specified in clause 2(1)(a), (b), and (c):
+- (c) the number of scheduled landings of international flights expressed as a number for each type of aircraft in respect of each category of charge specified in [clause 2(1)(a), (b), and (c)](#DLM2095104):
+- (d) the number of scheduled landings of domestic flights expressed as a number for each type of aircraft of 3 tonnes or more in respect of each category or charge specified in [clause 2(1)(a), (b), and (c)](#DLM2095104):
+- (e) the number of scheduled landings of domestic flights in respect of aircraft of less than 3 tonnes in respect of each category of charge specified in [clause 2(1)(a), (b), and (c)](#DLM2095104):
 - (f) the total number of landings for all other types of aircraft to which paragraphs (c) to (e) do not apply, including (but not by way of limitation) freight aircraft, military aircraft, and non-scheduled passenger aircraft:
 - (g) the total number and total duration (to the nearest 15 minutes) of planned interruptions to each of the following services:
   - (i) runway services:
@@ -528,25 +543,29 @@ If an asset used in the specified airport company's identified airport activitie
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 July 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 123](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509252)
 
 [Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944026) (LI 2014/27)
 
