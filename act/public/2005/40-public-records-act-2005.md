@@ -9,17 +9,17 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -270,9 +270,22 @@ In this Act, unless the context otherwise requires,—
 
 (7) This Act continues to apply to a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that was a public office immediately before becoming a mixed ownership model company, as if it were still a public office, but only in respect of its affairs before it ceased to be a public office (regardless of when the records of those affairs are created).
 
+(8) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343)of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 5(7): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 5(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -755,7 +768,29 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 
 (2) Before issuing a mandatory standard, the Chief Archivist must make a copy of the draft standard available to, and have a process in place for consulting with, every public office, approved repository, local authority, or other person to which the Chief Archivist considers that the proposed standard will apply, and to any other interested person.
 
-(3) The Chief Archivist must ensure that every standard issued under this section is published in a manner that the Chief Archivist considers appropriate.
+(3) The Chief Archivist must ensure that every standard issued under this section that is not secondary legislation is published in a manner that the Chief Archivist considers appropriate.
+
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) mandatory standards under this section, unless they apply only to 1 or more named persons:
+- (b) an amendment to, or a revocation of, mandatory standards that are secondary legislation.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It must be published in a manner that the Chief Archivist considers appropriate | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM345748"></a>
 
@@ -1299,7 +1334,7 @@ Every person commits an offence who wilfully or negligently—
 
 #### 63 Regulations
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) regulating the transfer of public records from any public office to Archives New Zealand or to an approved repository:
 - (b) regulating the manner of destruction or other disposal of public records:
@@ -1307,6 +1342,24 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (d) providing for the custody and preservation of Ministers’ papers and private records deposited in Archives New Zealand, and prescribing the fees (if any) to be charged for that custody and preservation:
 - (e) prescribing forms for the purposes of this Act:
 - (f) providing for matters that are contemplated by this Act or are necessary for its administration or for giving it full effect.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Savings and transitional provisions
 
@@ -1590,21 +1643,25 @@ This Act comes into force on 1 February 2011.
 
 (2) For the purposes of subsection (1), sections 30E, 30F, and 30G of the State Sector Act 1988 apply as if they had been declared to apply by Order in Council under section 30C of that Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Public Records Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Public Records Act 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
