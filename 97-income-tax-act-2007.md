@@ -9,17 +9,17 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 1 November 2007
 
 **Commencement:** see section A 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -82,13 +82,19 @@ net income, tax
 
 **Aids to interpretation**
 
-(1) Diagrams, flowcharts, readers’ notes, and the lists of defined terms following sections are included in this Act only as interpretational aids. If there is conflict between an interpretational aid and a provision of this Act, the provision prevails.
+(1) Diagrams, examples, flowcharts, readers’ notes, and the lists of defined terms following sections are included in this Act only as interpretational aids. If there is conflict between an interpretational aid and a provision of this Act, the provision prevails.
 
 **Defined terms**
 
 (2) If a defined term is used in a section and is not included in the list of defined terms following the section, the term is nevertheless used in the section as defined.
 
 1994 No 164 s AA 2
+
+<details><summary>Amendment history</summary>
+
+- Section AA 2(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1512311"></a>
 
@@ -98,11 +104,18 @@ net income, tax
 
 (1) Definitions of terms that apply generally for the purposes of this Act, and general provisions on the interpretation and construction of this Act, appear in [Part Y](#DLM1520573) (Definitions and related matters).
 
-**Role of Interpretation Act**
+**Role of Legislation Act 2019, Part 2**
 
-(2) The [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) also contains definitions of terms, including in particular the term **person**, and other provisions that apply to the interpretation and construction of this Act.
+(2) The [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), [Part 2](../2019/58-legislation-act-2019.md#DLM7298188), also contains definitions of terms, including in particular the term **person**, and other provisions that apply to the interpretation and construction of this Act.
 
 2004 No 35 s [AA 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section AA 3(2) heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section AA 3(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1512312"></a>
 
@@ -671,6 +684,10 @@ Commissioner, income tax, tax avoidance arrangement
 
 (3) An agreement to which subsection (1)(a) and (b) apply comes into force as declared by the Governor-General by Order in Council and on the date determined under the agreement.
 
+**Secondary legislation**
+
+(3B) An Order in Council under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Overriding effect**
 
 (4) Despite anything in this Act, except subsection (5), or [section RF 11C](#LMS58049) (Interest paid by non-resident companies to non-residents) or (5B) or [section BG 1](#DLM1512382) or [GB 54](#LMS66439) (which relate to tax avoidance) or, or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), a double tax agreement has effect in relation to—
@@ -699,10 +716,22 @@ associated, business, double tax agreement, income, income tax, Inland Revenue A
 
 2004 No 35 s [BH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section BH 1(1)(b)(i): amended (with effect on 21 October 2013), on 21 February 2017, by [section 4](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(3): replaced, on 30 March 2017, by [section 6(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(3B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section BH 1(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section BH 1(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section BH 1(4): amended, on 1 July 2018, by [section 4(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by [section 4(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -5323,9 +5352,26 @@ income, pay, replacement payment, returning share transfer
 - (a) come into force on a date that is not earlier than 1 April 2015:
 - (b) apply for income years that do not precede the 2015–16 income year.
 
+**Secondary legislation**
+
+(6) An Order in Council under subsection (4)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with subsection (5), even if it is not yet published.
+
 accommodation, amount, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment
 
 2004 No 35 s [CE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5349,6 +5395,8 @@ accommodation, amount, employee share scheme, employer, employment income inform
 - Section CE 1(4): inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5) heading: inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5): inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(6) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CE 1(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CE 1 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 24(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1 list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 17(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1 list of defined terms **employer**: inserted, on 1 April 2019, by [section 17(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -8458,21 +8506,39 @@ associated mining operations, income, initial treatment, listed industrial miner
 (1) **Listed industrial mineral**—
 
 - (a) means alumina minerals (for example, bauxite, corundum, diaspore, and gibbsite), aluminous refractory clays containing over 30% alumina in the fired state, aluminous refractory fireclays containing over 30% alumina in the fired state, andalusite, antimony, asbestos, barite, bentonite (except bentonite mined in the area formerly known as Malvern County), bituminous shale, chromite, copper, diatomite, dolomite, feldspar, fluorite, gold, halloysite, kaolin, kyanite, lead, magnesite, manganese, mercury, mica, molybdenite, nickel, perlite, phosphate, platinum group, pyrite, silica in lump form used only in producing silicon carbide or silicon metal or ferro silicon, silica in sand form used only in producing silicon carbide, sillimanite, silver, sodium chloride, sulphur, talc, tin, titanium, titanomagnetite, tungsten, uranium, wollastonite, zeolite, zinc, and zircon:
-- (b) includes a mineral that is declared to be an industrial mineral in a *Gazette* notice given by the Minister.
+- (b) includes a mineral that is declared to be an industrial mineral in a notice given by the Minister.
 
 **Minister to consider**
 
-(2) Before giving a *Gazette* notice about a particular mineral, the Minister must consider whether the mineral is or is likely to be of importance—
+(2) Before giving a notice about a particular mineral, the Minister must consider whether the mineral is or is likely to be of importance—
 
 - (a) in the industrial development of New Zealand:
 - (b) as a means of reducing the quantity of industrial minerals or industrial rock required to be imported into New Zealand:
 - (c) as an item of export from New Zealand.
 
+**Secondary legislation**
+
+(3) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 listed industrial mineral, mineral, Minister, New Zealand
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section CU 8: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CU 8(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CU 8(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CU 8(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CU 8(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8928,9 +8994,33 @@ amount, Australian wine producer rebate, income, New Zealand resident
 
 **wine** has the meaning given in section 31-1 of A New Tax System (Wine Equalisation Tax) Act 1999 (Aust) and regulations made under that Act.
 
+**Secondary legislation**
+
+(4) An Order in Council under subsection (1)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with subsection (2), even if it is not yet published.
+
 Australian financial year, Australian wine producer rebate, Inland Revenue Acts, New Zealand resident, pay, wine
 
 2004 No 35 s [CV 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section CV 8(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CV 8(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1513107"></a>
 
@@ -9607,9 +9697,23 @@ company, council-controlled organisation, dividend, exempt income, foreign compa
 - (a) approve a territory for the purpose of this section:
 - (b) withdraw the approval of a territory for the purpose of this section.
 
+**Secondary legislation**
+
+(7) An Order in Council under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, associated, business, company, dividend, double tax agreement, exempt income, foreign exempt entity, foreign exempt partnership, foreign exempt person, income, insurance, interest, land, pay, personal property lease payment, qualifying foreign equity investor, recognised exchange, resident in New Zealand, royalty, share, tax
 
 2004 No 35 s [CW 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9617,6 +9721,8 @@ amount, associated, business, company, dividend, double tax agreement, exempt in
 - Section CW 12(4) **qualifying foreign equity investor**: inserted (with effect on 1 April 2008), on 27 February 2014, by [section 17](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198168) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CW 12(5)(a): substituted, on 1 April 2008, by [section 328(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172396) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 12(5)(b): substituted, on 1 April 2008, by [section 328(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172396) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(7) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CW 12(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CW 12 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -11158,13 +11264,29 @@ amount, Crown Research Institute, exempt income, income, mixed-ownership enterpr
 - (a) the company has been removed from the register of companies kept under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (b) the company no longer meets the criteria set out in subsection (4)(a).
 
+**Secondary legislation**
+
+(6) An Order in Council under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, company, exempt income, group of persons, income, income tax, local authority, public purpose Crown-controlled company, trustee, voting interest
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section CW 38B: inserted, on 18 March 2019, by [section 139](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55483) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 38B(1) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by [section 98(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217810) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38B(2) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by [section 98(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217810) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 38B(6) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CW 38B(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12060,9 +12182,30 @@ amount, cancellation, company, exempt income, income, share
 - (a) has been or will be entered upon wholly or mainly for the purpose of developing Niue; or
 - (b) is or will be important in the development of Niue.
 
+**Secondary legislation**
+
+(8) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, attributed CFC income, business, company, controlled foreign company, dividend, exempt income, FIF, FIF rules, foreign company, income, income year, resident in New Zealand, settlor, source in New Zealand, trustee
 
 2004 No 35 s [CW 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section CW 59(8) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CW 59(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1618713"></a>
 
@@ -17228,9 +17371,23 @@ amount, capital limitation, deduction, depreciable intangible property, deprecia
 - (b) an activity that is neither research nor development for the purposes of [section DB 34](#DLM1513660):
 - (c) the date from which the expenditure or the activity is excluded from being research or development.
 
+**Secondary legislation**
+
+(3) An Order in Council under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 development, income year, new reporting standard, old reporting standard, research
 
 2004 No 35 s [DB 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -17241,6 +17398,8 @@ development, income year, new reporting standard, old reporting standard, resear
 - Section DB 35(1) **old reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) **research**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 97(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391650) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 35(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DB 35(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section DB 35 list of defined terms **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35 list of defined terms **old reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35 list of defined terms **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -19707,13 +19866,30 @@ kilometre rate × kilometres travelled × business proportion.
 
 **Setting kilometre rates**
 
-(4) For the purposes of this section, the Commissioner must from time to time set and publish kilometre rates.
+(4) For the purposes of this section, the Commissioner must from time to time set kilometre rates.
+
+**Secondary legislation**
+
+(5) An instrument that sets kilometre rates under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 amount, business, business use, Commissioner, deduction, income year, motor vehicle
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section DE 12: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 77(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912569) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 12(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DE 12(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DE 12(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -21706,9 +21882,30 @@ schedule 20 percentage × diminished value.
 
 (8) The Governor-General may by Order in Council make regulations amending [schedule 20](#DLM1523373) to vary the categories of improvements and percentages of diminished value of those improvements allowed as a deduction.
 
+**Secondary legislation**
+
+(9) An Order in Council under subsection (8) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, New Zealand, non-listed horticultural plant, own
 
 2004 No 35 s [DO 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section DO 4(9) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DO 4(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1513926"></a>
 
@@ -26774,6 +26971,10 @@ business, closing stock, cost, financial statements, income year, low-turnover t
 
 (5) The Governor-General may make an Order in Council increasing the sum specified in subsection (4).
 
+**Secondary legislation**
+
+(5B) An Order in Council under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Not retailers**
 
 (6) If the person is not a retailer, the discounted selling price for each category of goods is the total market selling value of the goods minus the normal gross profit margin for the category of goods.
@@ -26789,9 +26990,21 @@ closing stock, cost, financial statements, income year, NZIAS 2, trading stock, 
 
 2004 No 35 s [EB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section EB 9(3)(a): amended, on 1 April 2008, by [section 350(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172442) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 9(5B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EB 9(5B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EB 9 list of defined terms **NZIAS 2**: inserted, on 1 April 2008, by [section 350(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172442) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -26899,13 +27112,29 @@ closing stock, cost, NZIAS 8
 
 (3) The Governor-General may make an Order in Council increasing the sum specified in subsection (2)(a).
 
+**Secondary legislation**
+
+(4) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 associated person, business, closing stock, income year, low-turnover trader, turnover
 
 2004 No 35 s [EB 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section EB 13(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 113(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400282) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EB 13(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EB 13(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -27782,9 +28011,30 @@ class, Commissioner, herd scheme, income year, notice, specified livestock, type
 
 (2) The value applies to the income year for which it is determined, whether the income year started before, on, or after the date on which the determination is made.
 
+**Secondary legislation**
+
+(3) A determination under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 class, Commissioner, income year, national average market value, specified livestock
 
 2004 No 35 s [EC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section EC 15(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 15(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1514379"></a>
 
@@ -27892,9 +28142,30 @@ assessment, Commissioner, herd value ratio, income tax, income year, type
 
 (3) The Commissioner must set and may vary from time to time the level of Chatham Islands adjustment to the herd value ratio that applies in an income year.
 
+**Secondary legislation**
+
+(4) The instrument that sets or varies an adjustment under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Commissioner, herd livestock, herd scheme, herd value, herd value ratio, income year, livestock on the Chatham Islands, notice, type
 
 2004 No 35 s [EC 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section EC 19(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 19(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1514392"></a>
 
@@ -27975,9 +28246,30 @@ Commissioner, national standard cost scheme, specified livestock
 
 (2) The national standard costs apply to the income year for which they are determined, whether the income year started before, on, or after the date on which the determination is made.
 
+**Secondary legislation**
+
+(3) A determination under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Commissioner, income year, specified livestock
 
 2004 No 35 s [EC 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section EC 23(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 23(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1514402"></a>
 
@@ -27999,13 +28291,29 @@ Commissioner, income year, specified livestock
 
 (3) The matters that may be included in the determination are set out in [section 91AAD](../1994/166-tax-administration-act-1994.md#DLM353636) of the Tax Administration Act 1994.
 
+**Secondary legislation**
+
+(4) A determination under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Commissioner, income year, national standard cost scheme, specified livestock
 
 2004 No 35 s [EC 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section EC 24(2)(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 24(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 24(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -28155,9 +28463,30 @@ non-specified livestock
 
 (2) A standard value applies to the income year for which it is determined, whether the income year started before, on, or after the date on which the standard value is determined.
 
+**Secondary legislation**
+
+(3) A determination under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Commissioner, income year, non-specified livestock, standard value, type
 
 2004 No 35 s [EC 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section EC 29(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 29(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1514426"></a>
 
@@ -28253,9 +28582,30 @@ Commissioner, high-priced livestock, income year, notice, return of income
 - (b) the estimated useful life of the livestock; and
 - (c) the average estimated residual market value of the livestock.
 
+**Secondary legislation**
+
+(4) A determination under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 class, Commissioner, depreciation percentage, estimated residual market value, estimated useful life, high-priced livestock, income year, type
 
 2004 No 35 s [EC 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section EC 33(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 33(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1514436"></a>
 
@@ -30910,15 +31260,31 @@ adjusted tax value, building, depreciable property, diminishing value method, im
 
 (8) The Governor-General may make an Order in Council increasing the sum specified in subsection (1)(a) and (f).
 
+**Secondary legislation**
+
+(9) An Order in Council under subsection (8) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 acquire, amount, assessable income, business, deduction, depreciable property, depreciation loss, depreciation recovery income, dispose, fringe benefit tax, income year, property, return of income, trading stock
 
 2004 No 35 s [EE 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section EE 38(2)(b): amended (with effect on 17 March 2020), on 25 March 2020, by [section 8(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327182) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 38(2)(c): inserted (with effect on 17 March 2020), on 25 March 2020, by [section 8(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327182) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 38(2)(d): inserted (with effect on 17 March 2020), on 25 March 2020, by [section 8(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327182) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 38(9) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EE 38(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -32178,13 +32544,29 @@ Commissioner, depreciable property, excluded depreciable property, income year, 
 
 (2) The Governor-General may make an Order in Council increasing the sum specified in subsection (1)(a).
 
+**Secondary legislation**
+
+(3) An Order in Council under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 depreciable property, maximum pooling value
 
 2004 No 35 s [EE 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section EE 65(1)(a): the sum specified in this paragraph was increased, on 1 July 2015 (applying for the 2015–16 income year and later income years), by [clause 3(1)](../../../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md#DLM6481016) of the Income Tax (Maximum Pooling Value) Order 2015 (LI 2015/141).
+- Section EE 65(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EE 65(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -33493,14 +33875,30 @@ income, income from forestry, New Zealand, own, permanent forestry income, perso
 - (a) an amount calculated in the manner specified in the order; or
 - (b) an unlimited amount.
 
+**Secondary legislation**
+
+(7) An Order in Council under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 accounting year, amount, business, corresponding income year, deposit, farmer, fisher, fishing business, forester, income, main income equalisation account, main maximum deposit, net income, income year, pay, person, tax year
 
 2004 No 35 s [EH 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section EH 35(2)(a): amended (with effect on 1 April 2017), on 30 March 2021, by [section 39(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468358) (and see [section 39(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468358) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 35(3)(b)(ii): repealed, on 18 March 2019, by [section 168(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55496) (and see [section 168(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55496) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EH 35(7) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EH 35(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -38975,15 +39373,31 @@ amount, financial arrangement, IFRS, income year
 
 (3) The Governor-General may make an Order in Council increasing the sum specified in subsection (1).
 
+**Secondary legislation**
+
+(4) An Order in Council under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, financial arrangement, financial arrangements rules, fixed principal financial arrangement, IFRS, income year, old financial arrangements rules, variable principal debt instrument
 
 2004 No 35 s [EW 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section EW 17(1)(a): amended, on 1 April 2009, by [section 7(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825904) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 17(1)(b): amended, on 1 April 2008, by [section 368(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172481) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 17(1)(c): added, on 1 April 2008, by [section 368(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172481) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EW 17(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EW 17 list of defined terms **IFRS**: inserted, on 1 April 2008, by [section 368(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172481) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -39597,8 +40011,6 @@ consideration − income + expenditure + amount remitted.
   - (i) the IFRS financial reporting method in [section EW 15D](#DLM1629852):
   - (ii) the modified fair value method in [section EW 15G](#DLM1629862).
 
-Dear Pedant: I know that subs (7) ended in a fullstop rather than “; and” as suggested in the amendment Act (s 379(1) of 2007 No 109), but it seemed churlish to be a stickler about this in view of the circumstances. (CB)
-
 **Consideration in particular cases**
 
 (8) If any of [sections EW 32 to EW 48](#DLM1515313), or [EZ 52D](#DLM3282602) applies, the consideration referred to in subsection (7) is adjusted under the relevant section.
@@ -40211,6 +40623,10 @@ amount, consideration, income, pay
 
 (3) The Governor-General may make an Order in Council declaring a class of loan that meets the criteria in subsection (2) to be a social assistance suspensory loan.
 
+**Secondary legislation**
+
+(3B) An Order in Council under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Consideration**
 
 (4) The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
@@ -40219,10 +40635,22 @@ amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand, 
 
 2004 No 35 s [EW 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section EW 45(1)(b)(iii): amended, on 30 April 2020, by [section 6(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340895) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section EW 45(1)(b)(iv): inserted, on 30 April 2020, by [section 6(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340895) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section EW 45(3B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EW 45(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EW 45 list of defined terms **small business cashflow scheme**: inserted, on 30 April 2020, by [section 6(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340895) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
@@ -40845,9 +41273,23 @@ cash basis person, financial arrangement, spreading method
 
 (10) The Governor-General may make an Order in Council increasing a sum specified in any of subsections (1) to (3).
 
+**Secondary legislation**
+
+(11) An Order in Council under subsection (10) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 absolute value, amount, cash basis person, Commissioner, financial arrangement, fixed principal financial arrangement, income, income year, old financial arrangements rules, spreading method, variable principal debt instrument
 
 2004 No 35 s [EW 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -40856,6 +41298,8 @@ absolute value, amount, cash basis person, Commissioner, financial arrangement, 
 - Section EW 57(3): amended, on 1 April 2009, by [section 11(3)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825911) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 57(10) heading: added, on 1 April 2009, by [section 11(4)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825911) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 57(10): added, on 1 April 2009, by [section 11(4)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825911) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(11) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EW 57(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -41748,8 +42192,6 @@ person’s income interest in CFC for accounting period × taxable distribution.
 accounting period, amount, attributed CFC income, CFC, income interest, income tax, loss, net attributable CFC income, non-complying trust, taxable distribution
 
 2004 No 35 s [EX 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-Subsection amended in same fashion twice; amendment from s 562 not recorded
 
 <details><summary>Amendment history</summary>
 
@@ -45070,7 +45512,7 @@ opening book value × deemed rate.
 (4) In the standard formula,—
 
 - (a) **opening book value** is the book value of the interest at the end of the previous income year, calculated under subsection (7):
-- (b) **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year.
+- (b) **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year (*see* subsection (15)).
 
 **Part-year formula**
 
@@ -45086,7 +45528,7 @@ opening book value × deemed rate.
 - (b) **costs** is the total for the part of the income year of—
   - (i) all expenditure, if any, that the person incurs in acquiring or increasing the interest:
   - (ii) income tax on the income of the FIF for which the person is liable under the laws of a country or territory outside New Zealand and which is paid by the person in the part of the income year:
-- (c) **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year:
+- (c) **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year (*see* subsection (15)):
 - (d) **days** is the number of days in the part of the income year; and for this purpose, an acquisition or increase is treated as occurring at the start of a day, and a disposition or reduction is treated as occurring at the end of a day.
 
 **Closing book value formula**
@@ -45144,15 +45586,33 @@ opening book value + costs + deemed income + top-up amounts − gains.
   - (ii) its market value, in any other case; and
 - (c) the gain that the person derived from disposing of the interest or part-interest is not income, or is income only to the extent to which it gives rise to FIF income.
 
+**Secondary legislation**
+
+(15) An Order in Council under subsection (4)(b) or (6)(c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, attributing interest, calculation method, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, pay, tax
 
 2004 No 35 s [EX 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section EX 55(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(4)(b): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496546) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
+- Section EX 55(6)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(6)(c): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496546) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 55(15) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EX 55(15): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -50390,6 +50850,8 @@ provided that the Commissioner must accept an alternative method to the yield to
 
 and any amount calculated in respect of a financial arrangement in accordance with this subsection is income deemed to be derived by or expenditure deemed to be incurred by the person in respect of the financial arrangement for the relevant income year.
 
+(3B) An Order in Council under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (4) For the purposes of subsection (3), a person must take into account financial arrangements to which [subpart EW](#DLM1515229) applies.
 
 (5) For the purposes of subsection (3),—
@@ -50470,9 +50932,20 @@ provided that where income or expenditure in respect of a financial arrangement 
 
 2004 No 35 s [EZ 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section EZ 35(3)(c): amended, on 2 June 2016, by [section 43](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516052) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 35(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EZ 35(9)(c)(i): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -50492,12 +50965,12 @@ The amount of the income deemed to be derived or the expenditure deemed to be in
 (1) Subject to this section, a natural person is a cash basis holder in respect of financial arrangements held by that person in any income year, where—
 
 - (a) either—
-  - (i) the income derived by that person in that income year in respect of those financial arrangements, calculated in accordance with [subpart EW](#DLM1515229) or [section EZ 35](#DLM1516110) or [EZ 38](#DLM1516116), as the case may be, does not exceed $70,000 (or such greater amount as the Governor-General may by Order in Council declare); or
-  - (ii) the total value of financial arrangements held by the person in the income year does not exceed at any time in the income year $600,000 (or such greater amount as the Governor-General may by Order in Council declare), the value in respect of each financial arrangement being,—
+  - (i) the income derived by that person in that income year in respect of those financial arrangements, calculated in accordance with [subpart EW](#DLM1515229) or [section EZ 35](#DLM1516110) or [EZ 38](#DLM1516116), as the case may be, does not exceed $70,000 (or such greater amount as the Governor-General may by Order in Council declare (*see* subsection (10))); or
+  - (ii) the total value of financial arrangements held by the person in the income year does not exceed at any time in the income year $600,000 (or such greater amount as the Governor-General may by Order in Council declare (*see* subsection (10))), the value in respect of each financial arrangement being,—
     - (A) in the case of a fixed principal financial arrangement, the greater of the acquisition price of the arrangement or the nominal or face value of the arrangement; and
     - (B) in the case of a variable principal debt instrument, the amount of money owing to the person according to the arrangement; and
     - (C) in the case of a financial arrangement to which [subpart EW](#DLM1515229) applies, the value determined under that subpart; and
-- (b) the difference between the following amounts does not exceed $20,000 (or such greater amount as the Governor-General may by Order in Council declare):
+- (b) the difference between the following amounts does not exceed $20,000 (or such greater amount as the Governor-General may by Order in Council declare (*see* subsection (10))):
   - (i) the amount of income that would be calculated by the person for the income year—
     - (A) using, at the option of the person, either the yield to maturity method or the straight-line method referred to in [section EZ 35(3)](#DLM1516110) (regardless of whether or not the person is entitled or has opted to use that method) or in accordance with [subpart EW](#DLM1515229), as the case may be, or, where it is not possible to calculate an amount of income or expenditure in respect of the financial arrangements by using either of those methods, an alternative method approved by the Commissioner; and
     - (B) under either [section EW 31](#DLM1515304) or [EZ 38](#DLM1516116)—
@@ -50566,12 +51039,28 @@ provided that the person is deemed not to be a cash basis holder in relation to 
 
 and for the purposes of subsections (4) and (5), any trustee of an estate who is a cash basis holder under this subsection is deemed to be the same person as the deceased cash basis holder.
 
+(10) An Order in Council under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (10) *\[Repealed\]*
 
 2004 No 35 s [EZ 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section EZ 37(1)(a)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EZ 37(1)(a)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EZ 37(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EZ 37(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EZ 37(10): repealed, on 1 April 2008, by [section 15(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185041) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 </details>
@@ -50660,13 +51149,26 @@ the surety or any person with whom the surety was, during the term of the securi
   - (iv) the financial arrangement is a debt that is disposed of at a discount to a person associated with the debtor under the circumstances described in [section EZ 41](#DLM1516128); and
 - (e) where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
 
+(9) An Order in Council under subsection (8)(c)(iii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2004 No 35 s [EZ 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section EZ 38(6)(a)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 197(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178530) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 38(8)(d)(ii): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section EZ 38(8)(d)(iv): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 38(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -55867,14 +56369,30 @@ amount, associated person, business, company, comparative value method, cost met
   - (ii) 7%, if no interest rate of return is set under subparagraph (i):
 - (e) **months** is the number of months beginning on or after 1 July 2005 in the corresponding income year.
 
+**Secondary legislation**
+
+(4) An Order in Council under subsection (3)(b)(i) or (d)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, attributed CFC income, corresponding income year, FIF income, income, income tax liability, income year, interest, New Zealand banking group, notional offshore investment amount, tax year
 
 2004 No 35 s [FG 8G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section FE 22(3)(b)(ii): amended (with effect on 1 April 2008), on 30 March 2021, by [section 66](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352645) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 22(3)(c): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FE 22(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section FE 22(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -55937,9 +56455,33 @@ corresponding income year, deduction, financial arrangement, financial value, in
   - (i) are in the 2005–06 income year or a later income year; and
   - (ii) commence on or after 1 July 2005.
 
+**Secondary legislation**
+
+(4) An Order in Council under subsection (2)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with subsection (3), even if it is not yet published.
+
 amount, group of persons, income year, interest, measurement period, quarter
 
 2004 No 35 s [FG 8G(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section FE 24(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section FE 24(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Determining membership of groups
 
@@ -64449,13 +64991,29 @@ CFC, direct income interest, FIF, income interest, qualifying company
 - (a) from the start of the income year in which it is made; or
 - (b) to amounts of income derived after the date on which the order is made.
 
+**Secondary legislation**
+
+(3) An Order in Council under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, foreign non-dividend income, gross, income, income year, qualifying company
 
 2004 No 35 s [OB 3(1)(d), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section HA 9(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 253(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178560) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 9(3) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section HA 9(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -75870,11 +76428,27 @@ amount, company, deduction, group of companies, loan, loss balance, pay, share, 
 
 (4) The order may specify a period or periods to which it applies. If no period is specified, the order applies to the whole commonality period.
 
+**Secondary legislation**
+
+(5) An Order in Council under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 business, commonality period, company, group of companies, income
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section IC 13: added (with effect on 1 April 2008), on 6 October 2009, by [section 299](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400819) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 13(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section IC 13(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -81963,15 +82537,31 @@ company, continuity period, corresponding income year, exempt income, group of p
 
 (4) An addition or removal by Order in Council under this section must apply for the income year corresponding to the tax year after the tax year in which it is made, and subsequent income years.
 
+**Secondary legislation**
+
+(4B) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Sunset**
 
 (5) An Order in Council under this section expires on the date that is 3 years after the last day of the tax year that the Order first applies for.
 
 eligible research and development expenditure, income year, loss, research and development activity, research and development tax credits, tax year
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section LY 9: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 9(4B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section LY 9(4B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -82481,8 +83071,6 @@ In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 - (c) [section MG 1](#LMS63782) (Best Start tax credit entitlement)
 
 abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, family tax credit, in-work payment, main benefit, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
-
-I've gone for family support credit repealed by 455(1)(f), and family tax credit substituted by 455(1)(g).
 
 <details><summary>Amendment history</summary>
 
@@ -84399,8 +84987,6 @@ daily parental tax credit abatement × extra entitlement days.
 
 amount, entitlement period, family credit abatement, parental entitlement period, parental tax credit, pay, tax year
 
-s KD 2B does not exist in ITA 04 (SH)
-
 <details><summary>Amendment history</summary>
 
 - Section MD 16: added, on 1 April 2008, by [section 478](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172791) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -85006,7 +85592,11 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 
 **Timing of Order in Council**
 
-(3) An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
+(3) An Order in Council made under this section must be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) no later than 1 December in each year and must apply from 1 April following that date.
+
+**Secondary legislation**
+
+(3B) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Review of in-work tax credit**
 
@@ -85022,6 +85612,16 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 amount, family tax credit, in-work tax credit, minimum family tax credit
 
 2004 No 35 s [KD 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -85047,6 +85647,9 @@ amount, family tax credit, in-work tax credit, minimum family tax credit
 - Section MF 7(2B): amended, on 1 July 2018, by [section 21(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 7(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section MF 7(3B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section MF 7(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section MF 7(4) heading: amended, on 30 March 2021, by [section 123(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 30 March 2021, by [section 123(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -88095,8 +88698,6 @@ ASC per share excess × tax rate ÷ (1 − tax rate).
 amount, available subscribed capital, ICA company, imputation debit, on-market cancellation, ordering rule, RWT, share
 
 2004 No 35 s [ME 5(1)(c), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-no s 562 history note as was extra irrelevant seeing as paragraph already substituted (SH)
 
 <details><summary>Amendment history</summary>
 
@@ -96733,13 +97334,29 @@ amalgamated company, amalgamating company, amalgamation, amount of tax, close co
 
 (4) When regulations referred to in subsection (3) are made, they apply to quarters starting from a date at least 1 month following the date the regulations were made. Regulations that reduce the rate of interest from the prescribed rate of interest at the time, if made at least 1 month before the quarter ends, may apply for that quarter.
 
+**Secondary legislation**
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount of tax, ask, employment-related loan, extra pay, income, income tax liability, interest, notify, pay, prescribed rate of interest, quarter, salary or wages, schedular payment, tax
 
 2004 No 35 ss [NC 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md),[ND 1F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section RA 21(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 494(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178690) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 21(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section RA 21(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RA 21 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -98664,12 +99281,28 @@ assessable income, business, early-payment discount, income year, pay, provision
 - (a) 6.7%, if no rate is set under paragraph (b):
 - (b) the rate set by the Governor-General by Order in Council.
 
+**Secondary legislation**
+
+(5) An Order in Council under subsection (4)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, apply, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax
 
 2004 No 35 s [MBB 2(1)(b), (c), (2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section RC 38(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section RC 38(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -98946,11 +99579,24 @@ amount, close company, employee, income, income year, pay, pay period, PAYE inco
 
 (7) The Governor-General may, on the recommendation of the Minister of Revenue, make an Order in Council amending the threshold amount referred to in subsection (2). Before making the recommendation, the Minister must undertake consultation on the proposed amendment that is appropriate and reasonable for the purposes of this section.
 
+(8) An Order in Council under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, amount of tax, business, Commissioner, company, employee, employer, gross, group of companies, partner, partnership, pay, PAYE income payment, PAYE intermediary, payment periodtax year, trustee
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section RD 4: replaced, on 1 April 2019, by [section 189](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175436) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 4(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -100890,9 +101536,30 @@ contribution, employee, employer, fringe benefit, income year, quarter
 
 (4) The Governor-General by Order in Council may determine the amount of the thresholds referred to in [section RD 47](#DLM1520080), setting out the first tax year in which the threshold is to apply.
 
+**Secondary legislation**
+
+(5) An Order in Council under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 amount, employee, employer, fringe benefit, subsidised transport, tax year
 
 2004 No 35 ss [ND 3(4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section RD 49(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section RD 49(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1520086"></a>
 
@@ -112695,7 +113362,7 @@ and **trustee** has a corresponding meaning and includes—
   - (vii) a superannuation fund:
   - (viii) an employee share purchase scheme:
   - (ix) a fund that meets the requirements of [section CW 45](#DLM1513277) (Funeral trusts):
-  - (x) any other trust of any specified kind that is declared by the Governor-General, by Order in Council, not to be a unit trust for the purposes of [section HD 13](#DLM1517409) (Unit trusts)
+  - (x) any other trust of any specified kind that is declared not to be a unit trust for the purposes of [section HD 13](#DLM1517409) (Unit trusts) by the Governor-General by Order in Council (and such an order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **unit trust manager** is defined in [section CD 16(4)](#DLM1512574) (Certain dividends not increased by tax credits) for the purposes of that section
 
@@ -112833,6 +113500,16 @@ and **trustee** has a corresponding meaning and includes—
 **zero-rated portfolio investor**
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made for the definition of unit trust, paragraph (b)(x)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -114173,6 +114850,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **turnover**: amended, on 1 April 2008, by [section 23(14)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **unit trust** paragraph (b)(x): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section YA 1 **unpriced aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(117)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 278(40)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **unsupported child’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(13)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
@@ -116667,6 +117345,10 @@ accounting year, corresponding income year, early balance date, income year, lat
 - (a) set by the Commissioner for general use for the purposes of this section:
 - (b) calculated using a method approved by the Commissioner for general use for the purposes of this section.
 
+**Secondary legislation**
+
+(5B) An instrument that sets a rate, or sets out an approved method, for general use under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Specific conversion rates and calculation methods approved by Commissioner**
 
 (6) Despite subsection (2), a person may convert the amount into New Zealand currency by applying a rate—
@@ -116675,6 +117357,17 @@ accounting year, corresponding income year, early balance date, income year, lat
 - (b) calculated using a method approved by the Commissioner for use in the circumstances of the person.
 
 amount, close of trading spot exchange rate, Commissioner, New Zealand, pay
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -116685,6 +117378,8 @@ amount, close of trading spot exchange rate, Commissioner, New Zealand, pay
 - Section YF 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 575(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YF 1(5) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YF 1(5): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YF 1(5B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section YF 1(5B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section YF 1(6) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YF 1(6): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -136871,21 +137566,23 @@ This Part amends the Income Tax Act 2007.
 - (a) the person makes the payment before the date on which the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 receives the Royal assent; and
 - (b) the person withholds from the payment an amount required by the law that would apply to the payment in the absence of subsection (2).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Income Tax Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Income Tax Act 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
 
@@ -136894,6 +137591,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 1](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496042)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [Part 2](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352697)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1): [Part 2](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452956)
 
