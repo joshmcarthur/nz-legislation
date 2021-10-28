@@ -9,17 +9,17 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 16 November 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -43,15 +43,28 @@ This Act is the Immigration Act 2009.
 
 (5) [Section 474](#DLM1441432) comes into force on the day after the date on which the [Immigration Act 2009 Amendment Act 2010](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847300) receives the Royal assent.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): remaining sections not in force immediately before 2 am on 29 November 2010 (except sections 30, 31, 60, 100, 104, 111, 120, 149(1)(e), 278, 283–291, 312, and 400(l)) brought into force, at 2 am on 29 November 2010, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
-- Section 2(1): amended, on 9 April 2010, by [section 4(1)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
 - Section 2(2): sections 30, 31, and 149(1)(e) brought into force, on 20 December 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md#DLM3345705) of the Immigration Act 2009 Commencement Order (No 2) 2010 (SR 2010/410).
 - Section 2(2): sections 60, 111, 120, and 288–291 brought into force, on 20 October 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/316-immigration-act-2009-commencement-order-2011.md#DLM3985600) of the Immigration Act 2009 Commencement Order 2011 (SR 2011/316).
 - Section 2(2): sections 278, 283–287, and 312 brought into force, on 3 September 2012, by the [Immigration Act 2009 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/197-immigration-act-2009-commencement-order-2012.md#DLM4613920) (SR 2012/197).
 - Section 2(3): section 477 brought into force, on 2 August 2010, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
+- Section 2(1): amended, on 9 April 2010, by [section 4(1)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
 - Section 2(5): added, on 9 April 2010, by [section 4(2)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
+- Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -981,17 +994,14 @@ A person who is unlawfully in New Zealand may not—
 
 (7) Any conditions referred to in subsection (5)(h) that relate to resident visas (other than conditions relating to travel) must specify the maximum period, not exceeding 5 years, for which they may be imposed.
 
-(8) Immigration instructions certified by the Minister under subsection (1)—
-
-- (a) are statements of government policy:
-- (b) are neither legislative instruments nor disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(8) Immigration instructions certified by the Minister under subsection (1) are statements of Government policy.
 
 1987 No 74 [s 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 22(5)(b): amended, on 7 May 2015, by [section 12](../2015/48-immigration-amendment-act-2015.md#DLM5655047) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 22(8)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 22(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1627,8 +1637,9 @@ At any one time, a person may hold only 1 current visa.
 
 (4D) A special direction under subsection (4A)—
 
-- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction.
 
 (4E) This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
@@ -1643,12 +1654,24 @@ At any one time, a person may hold only 1 current visa.
 
 Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* along with an explanation of its effect |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Department along with an explanation of its effect |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 50(4A): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4B): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4C): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 50(4D): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4D): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 50(4E): inserted, on 16 May 2020, by [section 5](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342883) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4E): amended, on 11 May 2021, by [section 4](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473123) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
@@ -1714,8 +1737,9 @@ Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
 
 (4D) A special direction under subsection (4A)—
 
-- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction.
 
 (4E) This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
@@ -1727,12 +1751,24 @@ Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
 
 Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* along with an explanation of its effect |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Department along with an explanation of its effect |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 52(4A): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 52(4B): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 52(4C): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 52(4D): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 52(4D): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 52(4E): inserted, on 16 May 2020, by [section 6](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342884) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 52(4E): amended, on 11 May 2021, by [section 5](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473124) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
@@ -1788,8 +1824,9 @@ Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
 
 (4D) A special direction under subsection (4A)—
 
-- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction.
 
 (4E) This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
@@ -1801,12 +1838,24 @@ Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
 
 Section 53(4A) to (4E) are repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* along with an explanation of its effect |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Department along with an explanation of its effect |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 53(4A): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 53(4B): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 53(4C): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 53(4D): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 53(4D): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 53(4E): inserted, on 16 May 2020, by [section 7](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342885) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 53(4E): amended, on 11 May 2021, by [section 6](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473125) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
@@ -1913,8 +1962,9 @@ Section 53(4A) to (4E) are repealed at the close of 15 May 2023.
 
 (6) A special direction under subsection (3)—
 
-- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction.
 
 (7) This subsection and subsections (3) to (6) are repealed at the close of 15 May 2023.
 
@@ -1924,6 +1974,18 @@ Section 53(4A) to (4E) are repealed at the close of 15 May 2023.
 
 Section 57(3) to (7) are repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* along with an explanation of its effect |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Department along with an explanation of its effect |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 57(2): replaced, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -1932,7 +1994,7 @@ Section 57(3) to (7) are repealed at the close of 15 May 2023.
 - Section 57(4): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(4): repealed, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 57(5): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 57(6): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 57(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 57(7): inserted, on 16 May 2020, by [section 8](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342886) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(7): amended, on 11 May 2021, by [section 7](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473126) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
@@ -2045,8 +2107,9 @@ Where an application for a visa is made by or for a person under 18 years of age
 
 (6) A special direction under subsection (2)—
 
-- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction.
 
 (7) This section is repealed at the close of 15 May 2023.
 
@@ -2056,9 +2119,22 @@ Where an application for a visa is made by or for a person under 18 years of age
 
 Section 61A is repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* along with an explanation of its effect |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Department along with an explanation of its effect |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 16 May 2020, by [section 9](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342888) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 61A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 61A(7): amended, on 11 May 2021, by [section 8](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473127) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
@@ -2216,9 +2292,9 @@ An immigration officer may cancel a visa that the officer believes on reasonable
 
 (4) Any special direction made under subsection (2)(a) or (b)—
 
-- (a) must be published in the *Gazette*, and notified in writing through diplomatic channels to any country concerned:
+- (a) must be notified in writing through diplomatic channels to any country concerned:
 - (b) expires at the end of the period of 3 months (or such shorter period as is specified in the direction) following the day on which the direction was made, unless sooner cancelled by the Minister by a further special direction, or by regulations:
-- (c) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), but commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published.
 
 (5) A special direction under subsection (2)(a) or (b) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
@@ -2226,9 +2302,22 @@ An immigration officer may cancel a visa that the officer believes on reasonable
 
 1987 No 74 [ss 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • comply with subsection (4)(a) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 69(4)(c): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 69(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69(4)(c): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2443,8 +2532,9 @@ Section 78(2A) and (2B) are repealed at the close of 15 May 2023.
 
 (6) A special direction under subsection (1)—
 
-- (a) must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction.
 
 (7) This section is repealed at the close of 15 May 2023.
 
@@ -2454,9 +2544,22 @@ Section 78(2A) and (2B) are repealed at the close of 15 May 2023.
 
 Section 78A is repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* along with an explanation of its effect |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Department along with an explanation of its effect |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 78A: inserted, on 16 May 2020, by [section 11](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342891) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 78A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 78A(7): amended, on 11 May 2021, by [section 10](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473129) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 
 </details>
@@ -2632,9 +2735,9 @@ The following persons may apply for a limited visa:
 
 (5) A special direction made under subsection (4)—
 
-- (a) must be published in the *Gazette* and notified in writing through diplomatic channels to any country concerned; and
+- (a) must be notified in writing through diplomatic channels to any country concerned; and
 - (b) expires at the end of the period of 3 months following the day on which it was made, unless sooner cancelled by the Minister by a further special direction, or by regulations; and
-- (c) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), but commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published.
 
 (6) A special direction made under subsection (4) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
@@ -2648,14 +2751,27 @@ The following persons may apply for a limited visa:
 
 Section 86(4A) to (4C) are repealed at the close of 15 May 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • comply with subsection (5)(a) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 86(4A): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4B): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4C): inserted, on 16 May 2020, by [section 12](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342892) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4C): amended, on 11 May 2021, by [section 11](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473130) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 86(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(5)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 86(5)(c): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 86(5)(c): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(7): repealed, on 6 November 2015, by [section 22](../2015/48-immigration-amendment-act-2015.md#DLM5655060) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -7621,7 +7737,19 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) a warrant to arrest the person has been issued in respect of the non-payment of the whole, or of any part, of any amount referred to in paragraph (a); and
 - (c) the warrant has not been withdrawn or executed.
 
+(5) An order under paragraph (a)(i) of the definition of serious default in subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1987 No 74 [ss 141AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [141AE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7630,6 +7758,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - Section 295(4) **fine**: replaced, on 13 February 2012, by [section 4(1)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 295(4) **reparation**: repealed, on 13 February 2012, by [section 4(2)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10292,7 +10421,7 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 
 (8) The decision whether to grant a special direction is in the absolute discretion of the Minister.
 
-(9) A special direction is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act, unless this Act otherwise provides.
+(9) *\[Repealed\]*
 
 1987 No 74 [s 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -10311,7 +10440,7 @@ Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed
 - Section 378(2)(ba): inserted, on 16 May 2020, by [section 14(2)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2A): inserted, on 16 May 2020, by [section 14(3)](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342895) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2A): amended, on 11 May 2021, by [section 13](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473132) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
-- Section 378(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 378(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11089,7 +11218,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 #### 400 Regulations generally
 
-The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
 
 - (a) prescribing the manner of application and any procedural matters in relation to any applications for visas or other applications under this Act:
 - (ab) providing that the chief executive may require that certain applications for visas must be made electronically, in which case the chief executive must maintain a list of such requirements and the regulations must prescribe how that list is to be publicly available:
@@ -11111,13 +11240,25 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 - (l) exempting classes of persons from the requirement to allow biometric information to be collected from them:
 - (m) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 400(ab): inserted, on 7 May 2015, by [section 103(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 400(j): amended, on 7 May 2015, by [section 103(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 400(ka): inserted, on 7 May 2015, by [section 103(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 400(l): not yet in force.
-- Section 400(l): amended, on 7 May 2015, by [section 103(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(1)(ab): inserted, on 7 May 2015, by [section 103(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(1)(j): amended, on 7 May 2015, by [section 103(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(1)(ka): inserted, on 7 May 2015, by [section 103(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(1)(l): amended, on 7 May 2015, by [section 103(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11311,10 +11452,10 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 
 (2) Any regulations made under the following provisions may, if they relate to appeals or other matters in the Tribunal, be made only on the recommendation of the Minister for Courts, after consultation with the Minister:
 
-- (a) [section 400(d)](#DLM1441233):
-- (b) [section 400(e)](#DLM1441233):
-- (c) [section 400(f)](#DLM1441233):
-- (d) [section 400(i)](#DLM1441233).
+- (a) [section 400(1)(d)](#DLM1441233):
+- (b) [section 400(1)(e)](#DLM1441233):
+- (c) [section 400(1)(f)](#DLM1441233):
+- (d) [section 400(1)(i)](#DLM1441233).
 
 <details><summary>Amendment history</summary>
 
@@ -14663,25 +14804,29 @@ In [section 400(b)](#DLM1441233), the reference to “section 401” must be rea
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Immigration Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Immigration Act 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 [Immigration (COVID-19 Response) Amendment Act 2021](../2021/14-immigration-covid-19-response-amendment-act-2021.md#LMS473113) (2021 No 14)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
