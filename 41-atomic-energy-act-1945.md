@@ -2,24 +2,24 @@
 title: "Atomic Energy Act 1945"
 work: "act/public/1945/41"
 number: "1945 No 41"
-assent: "1945-12-07"
+assent: "1945-12-06"
 ---
 
 <a id="DLM239212"></a>
 
 # Atomic Energy Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 7 December 1945
 
 **Commencement:** 7 December 1945
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -35,7 +35,7 @@ This Act may be cited as the Atomic Energy Act 1945.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **atomic energy** means the energy released from atomic nuclei as a result of any process, including the fission process; but does not include energy released in any process of natural transmutation or radioactive decay which is not accelerated or influenced by external means
 
@@ -45,22 +45,36 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand** includes any territory subject to the protection, mandate, trusteeship, or authority of the Government of the Dominion of New Zealand, including the Cook Islands
 
-**prescribed substance** means uranium, thorium, plutonium, neptunium, or any of their respective compounds, or any such other substance as the Minister may prescribe by notice in the *Gazette*, being a substance which in his opinion is or may be used for the production of atomic energy or research into matters connected therewith
+**prescribed substance** means uranium, thorium, plutonium, neptunium, or any of their respective compounds, or any such other substance as the Minister may prescribe by notice, being a substance which in his opinion is or may be used for the production of atomic energy or research into matters connected therewith (*see* subsection (2))
 
 **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **uranium** includes thorium and all natural substances, chemical compounds, and physical combinations of uranium or thorium.
 
+(2) A notice under the definition of prescribed substance is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2 **atomic energy**: replaced, on 4 October 1957, by section 2(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).
-- Section 2 **Minister**: replaced, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
-- Section 2 **Minister for Scientific and Industrial Research**: repealed, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Section 2 **Minister of Research, Science, and Technology**: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Section 2 **Minister of Research, Science, and Technology**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Section 2 **prescribed substance**: inserted, on 4 October 1957, by section 2(3) of the Atomic Energy Amendment Act 1957 (1957 No 12).
-- Section 2 **Secretary**: inserted, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
-- Section 2 **uranium**: replaced, on 4 October 1957, by section 2(2) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 2(1) **atomic energy**: replaced, on 4 October 1957, by section 2(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 2(1) **Minister**: replaced, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Section 2(1) **Minister for Scientific and Industrial Research**: repealed, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 2(1) **Minister of Research, Science, and Technology**: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 2(1) **Minister of Research, Science, and Technology**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
+- Section 2(1) **prescribed substance**: inserted, on 4 October 1957, by section 2(3) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 2(1) **prescribed substance**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **Secretary**: inserted, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Section 2(1) **uranium**: replaced, on 4 October 1957, by section 2(2) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -262,18 +276,33 @@ provided that samples of any minerals containing any prescribed substance may be
 
 (2) The amount of uranium and of thorium that may be possessed and used as provided in the last preceding subsection shall be 1 pound each of uranium and of thorium, calculated by metal content, in the case of a school providing secondary instruction, and 20 pounds each of uranium and of thorium, calculated by metal content, in any other case:
 
-provided that the Minister of Research, Science, and Technology may from time to time by notice in the *Gazette* increase or reduce the amounts that may be possessed and used as aforesaid.
+provided that the Minister of Research, Science, and Technology may from time to time by notice increase or reduce the amounts that may be possessed and used as aforesaid.
 
-(3) Notwithstanding anything to the contrary in the foregoing provisions of this Act any university in New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1 000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice in the *Gazette*, and may retain and use for experimental purposes the products produced thereby.
+(3) Notwithstanding anything to the contrary in the foregoing provisions of this Act any university in New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1 000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice, and may retain and use for experimental purposes the products produced thereby.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 13 heading: amended, on 16 October 1957, pursuant to section 3(2)(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
 - Section 13(1): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 13(1): amended, on 1 January 1962, by section 59(1) of the Universities Act 1961 (1961 No 54).
+- Section 13(2) proviso: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 13(2) proviso: amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 13(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 13(3): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 13(3): amended, on 1 January 1962, pursuant to section 59(1) of the Universities Act 1961 (1961 No 54).
+- Section 13(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -342,52 +371,45 @@ Any person who fails to comply with, or contravenes, any provision, prohibition,
 
 #### 19 Regulations
 
-The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+(1) The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Atomic Energy Act 1945. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Atomic Energy Act 1945 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
