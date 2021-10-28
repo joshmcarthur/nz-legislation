@@ -9,17 +9,17 @@ assent: "1990-09-07"
 
 # National Provident Fund Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 7 September 1990
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -65,7 +65,7 @@ In this Act, unless the context otherwise requires,—
 - (b) whose contributions are made solely for the purpose of subsidising the contributions of a natural person or obtaining a benefit for a natural person; and
 - (c) who does not, as a result of those contributions, personally become eligible to receive a benefit
 
-**Crown** means Her Majesty the Queen in right of New Zealand
+**Crown** means the Sovereign in right of New Zealand
 
 **DBP annuitants scheme** means the scheme to be established under [section 41(2)(a)](#DLM226040)
 
@@ -196,6 +196,7 @@ and **manage** and **manager** have corresponding meanings
 - Section 2 **actuary**: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 **Crown**: editorial change made by the PCO, on 14 August 2024 under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **existing scheme** or **scheme** paragraph (b): amended, on 29 October 1997, by [section 3](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413643) of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 - Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -288,11 +289,21 @@ give written advice to the Board as to whether the Minister requires changes to 
 (3) The Order in Council under this section—
 
 - (a) shall identify the draft proposal approved, but need not incorporate it in the order; and
-- (b) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 9(3)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -310,11 +321,21 @@ give written advice to the Board as to whether the Minister requires changes to 
 (3) Any Order in Council under this section—
 
 - (a) shall identify the amendment approved, but need not incorporate it in the order; and
-- (b) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 10(3)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 10(3)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -333,14 +354,26 @@ give written advice to the Board as to whether the Minister requires changes to 
 (3) Any Order in Council under this section—
 
 - (a) shall identify the amendment approved, but need not incorporate it in the order; and
-- (b) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (c) comes into effect in accordance with subsection (4), even if it is not yet published.
 
 (4) Every amendment approved under this section shall be deemed to have effect on and from the transfer day and the provisions of this Act shall apply to the proposal as so amended accordingly.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 10A: inserted, on 7 November 1991, by [section 2](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250131) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
-- Section 10A(3)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 10A(3)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10A(3)(c): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -972,7 +1005,7 @@ On the transfer day the aircrew superannuation scheme shall be deemed to—
 
 the Board shall give notice to that effect to the Minister, with a statement of the Board's view as to what action would be required to rectify the position.
 
-(2) The Minister may, by notice in writing to the Board, direct the Board to increase or decrease the contributions required to be made by any corporate contributor to the DBP contributors scheme or the aircrew superannuation scheme, and the Board shall take all such steps as are reasonably necessary to implement any such increase or decrease.
+(2) The Minister may, by notice, direct the Board to increase or decrease the contributions required to be made by any corporate contributor to the DBP contributors scheme or the aircrew superannuation scheme, and the Board shall take all such steps as are reasonably necessary to implement any such increase or decrease.
 
 (3) The Minister may give such notice whether or not the Board has recommended that there be any change to those contributions but shall not do so without prior consultation with the Board.
 
@@ -981,11 +1014,26 @@ the Board shall give notice to that effect to the Minister, with a statement of 
 - (a) are necessary in order to ensure that any trust fund in respect of the DBP contributors scheme or aircrew superannuation scheme is not in a deficit or surplus position, or to reduce such deficit or surplus position, taking account of the scheme's projected liabilities, the value of its property, and the projected level of future contributions to the scheme; and
 - (b) will result in contributions being at a level which, on reasonable assumptions, is likely to achieve neither a surplus nor a deficit in the trust fund of the DBP contributors scheme or aircrew superannuation scheme at the time that the last contributor to that scheme ceases to so contribute.
 
-(5) Any notice under subsection (2) shall specify the date on which such increases or decreases are to be implemented, but that date shall not be less than 3 months after the date of the notice.
+(5) Any notice under subsection (2) shall specify the date on which such increases or decreases are to be implemented, but that date shall not be less than 3 months after the date on which the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(6) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify the Board in writing | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 44(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 44(4): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 44(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 44(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1290,7 +1338,7 @@ Notwithstanding any other Act, any trust deed prepared in respect of an existing
 - (a) participatory securities must be read as a reference to managed investment products; and
 - (b) a registered superannuation scheme or a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) must be read as a reference to a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
-(3) This Act continues to apply to a scheme, as if it had not been amended by the [Financial Markets (Repeals and Amendments) Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (except in respect of this subsection and subsection (4)), until the effective date for the scheme.
+(3) This Act continues to apply to a scheme, as if it had not been amended by the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103) (except in respect of this subsection and subsection (4)), until the effective date for the scheme.
 
 (4) [Schedule 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Financial Markets Conduct Act 2013 applies to the global asset trust and an existing scheme (other than [clauses 21 to 25](../2013/69-financial-markets-conduct-act-2013.md#DLM4702401), [27](../2013/69-financial-markets-conduct-act-2013.md#DLM4702408) and [28](../2013/69-financial-markets-conduct-act-2013.md#DLM5155381), [30](../2013/69-financial-markets-conduct-act-2013.md#DLM4702411), and [31](../2013/69-financial-markets-conduct-act-2013.md#DLM4702413) of that schedule).
 
@@ -1597,13 +1645,34 @@ The old public schemes shall, on and after 1 April 1990, be deemed to be superan
 
 #### 78 Regulations
 
-The Governor-General may from time to time, by Order in Council,—
+(1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) amend [Schedule 3](#DLM226635) for the purpose of substituting any name of a group identified in the schedule with—
   - (i) any new name of the group; or
   - (ii) a reference to any group with which the group has amalgamated, or by which the group has been taken over; or
   - (iii) a reference to any other group that has substantially similar responsibilities to the group identified in that schedule:
 - (b) make regulations providing for such matters, not inconsistent with this Act, as are contemplated by or necessary for giving full effect to the restructuring of the Fund or of the existing schemes, or for giving full effect to any of the provisions of this Act.
+
+(2) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under subsection (1)(a):
+- (b) regulations under subsection (1)(b).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 78(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM226615"></a>
 
@@ -1641,6 +1710,24 @@ The enactments specified in [Schedule 6](#DLM226658) are hereby consequentially 
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) All determinations, payments, and credits made or purported to be made by the Board under section 67A of the National Provident Fund Act 1950 before the date on which this section comes into force are hereby validated and deemed to have been lawfully made.
+
+(4) A determination under subsection (1)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 82(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Savings
 
@@ -2804,7 +2891,7 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 
 #### 21 Approval of proposal by Minister
 
-(1) The Minister may, by notice in the *Gazette*, approve a draft amalgamation proposal submitted in accordance with section 20.
+(1) The Minister may, by notice, approve a draft amalgamation proposal submitted in accordance with section 20.
 
 (2) Section 26 applies to the giving of approval.
 
@@ -2813,11 +2900,12 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 - (a) identify the draft amalgamation proposal approved, but need not incorporate it in the notice; and
 - (b) state the appointed day for that proposal.
 
-(4) The notice is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 <details><summary>Amendment history</summary>
 
-- Section 21(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 21(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2825,7 +2913,7 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 
 #### 22 Amendment of proposal
 
-(1) The Minister may, by notice in the *Gazette*, approve an amendment to an amalgamation proposal at any time or times after it has been approved under section 21 (whether before or after the appointed day).
+(1) The Minister may, by notice, approve an amendment to an amalgamation proposal at any time or times after it has been approved under section 21 (whether before or after the appointed day).
 
 (2) Section 26 applies to the giving of approval.
 
@@ -2836,11 +2924,12 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 - (a) identify the amendment approved, but need not incorporate it in the notice; and
 - (b) state the day on and from which the amendment has effect, which may be the appointed day or any later day.
 
-(5) The notice is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 <details><summary>Amendment history</summary>
 
-- Section 22(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 22(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2848,11 +2937,17 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 
 #### 23 Implementation of proposal
 
-(1) The Board must arrange for the implementation of an amalgamation proposal, or of an amendment of a proposal, as soon as practicable after the proposal or amendment has been approved by a notice in the *Gazette*.
+(1) The Board must arrange for the implementation of an amalgamation proposal, or of an amendment of a proposal, as soon as practicable after the proposal or amendment has been approved by the Minister.
 
 (2) Any documents executed, and all other arrangements made, for the purpose of implementing an amalgamation proposal, become effective as at the appointed day for that proposal.
 
 (3) Any documents executed, and all other arrangements made, for the purpose of implementing an amendment to an amalgamation proposal become effective as at the day stated under section 22(4)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3696077"></a>
 
@@ -2953,11 +3048,19 @@ A certificate required by this Act to be given by the Board to the Minister on a
 
 #### 31 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for the transfer of pensioners to a new pension scheme under Part 3; or
 - (b) providing for the amalgamation of existing schemes under Part 3; or
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to this Act, and for its due administration.
+
+(2) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3696633"></a>
 
@@ -3128,29 +3231,31 @@ The vesting in accordance with an amalgamation proposal of property or liabiliti
 
 Nothing in clause 8 or clause 9 limits the generality of clause 7.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the National Provident Fund Restructuring Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the National Provident Fund Restructuring Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
