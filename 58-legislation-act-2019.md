@@ -9,17 +9,17 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2021-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 28 October 2019
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Parliamentary Counsel Office.
 
@@ -47,10 +47,24 @@ This Act is the Legislation Act 2019.
 
 (2) One or more Orders in Council may set different dates for different provisions (and, for that purpose, may commence a provision only for the purpose of giving effect to some, but not other, parts of this Act).
 
+(3) An Order In Council made under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1)(aa): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1)(b)(i): the rest of this Act (except Part 4, section 148, and provisions already in force) brought into force, on 28 October 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/249-legislation-act-2019-commencement-order-2021.md#LMS539253) of the Legislation Act 2019 Commencement Order 2021 (LI 2021/249).
 - Section 2(1)(b)(ii): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(3): inserted, on 28 October 2021, by [regulation 103](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504322) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -914,7 +928,7 @@ A form is not invalid just because it contains minor differences from an approve
 
 (6) If this subsection applies,—
 
-- (a) the instrument by which the person approves or prescribes the form is secondary legislation (*see* [Part 3](#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (a) the instrument by which the person approves or prescribes the form is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements); and
 - (b) the secondary legislation referred to in subsection (5)(b) must contain a statement to that effect.
 
 1995 No 16 [s 87B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); 2002 No 35 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md); 2008 No 91 [s 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md); 2013 No 69 [ss 543(1)(e)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804), [544(1)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091805), [546(1)(g), (i)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091807), [548(1)(i)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810)
@@ -1185,6 +1199,16 @@ The main functions of the PCO, in relation to drafting legislation, are—
 
 2012 No 119 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 ### Key publishing responsibilities
 
 <a id="DLM7298353"></a>
@@ -1350,6 +1374,16 @@ The PCO must ensure that,—
 
 2012 No 119 [ss 36E(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36F(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | [s 74(1)(aa)](#LMS260122) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](#DLM7298525) | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <a id="LMS260423"></a>
 
 #### 77 Definitions for purposes of international transparency obligations
@@ -1475,6 +1509,16 @@ All courts and persons acting judicially must take judicial notice of all legisl
 (4) An order under this section is secondary legislation (*see* this Part for publication requirements).
 
 2012 No 119 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 ### Attorney-General directions
 
@@ -1670,6 +1714,16 @@ The following changes may be made under this subpart:
 (2) An order under this section is secondary legislation (*see* this Part for publication requirements).
 
 2012 No 119 [s 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <a id="DLM7298381"></a>
 
@@ -1995,7 +2049,17 @@ In this Part, unless the context otherwise requires,—
 - (a) specify 1 or more classes of secondary legislation to which [section 103](#DLM7298414) applies:
 - (b) in addition to the information referred to in subsection (2)(a), require a disclosure statement to contain, or have a link to, other information about specified matters (for example, information about the drafting of the legislation or about plans for the implementation, monitoring, or review of the legislation).
 
-(4) A notice under this section is secondary legislation (*see* Part 3 for publication requirements).
+(4) A notice under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | [s 74(1)(aa)](#LMS260122) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](#DLM7298525) | Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <a id="DLM7298420"></a>
 
@@ -2072,7 +2136,7 @@ The purpose of this Part is to support Parliament in overseeing and controlling 
 (2) However,—
 
 - (a) if a presentation exemption applies to secondary legislation (or a part of secondary legislation) under [Schedule 3](#DLM7298606), this requirement does not apply to that legislation or part; and
-- (b) *see also* section 161A of the Local Government Act 2002, which provides that this requirement does not apply to secondary legislation made by a local authority or a council-controlled organisation unless the empowering legislation (or other legislation) expressly requires presentation to the House of Representatives.
+- (b) *see also* [section 161A](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002, which provides that this requirement does not apply to secondary legislation made by a local authority or a council-controlled organisation unless the empowering legislation (or other legislation) expressly requires presentation to the House of Representatives.
 
 2012 No 119 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -2172,13 +2236,23 @@ This subpart applies to secondary legislation other than—
 
 #### 120 Resolution or motion is secondary legislation
 
-(1) A resolution or a motion that (whether itself or as a result of [section 117](#DLM7298433)) disallows, amends, or replaces secondary legislation under this subpart is secondary legislation (*see* Part 3 for publication requirements).
+(1) A resolution or a motion that (whether itself or as a result of [section 117](#DLM7298433)) disallows, amends, or replaces secondary legislation under this subpart is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
 (2) For that purpose, the Clerk of the House of Representatives must lodge a copy of the resolution or notice of the motion with the PCO, and the PCO must publish it as if it had been drafted by the PCO, under [section 69(3)](#DLM7298353).
 
 (3) However, [sections 116(2)](#DLM7298432) and [117(2)](#DLM7298433) apply even if the copy or notice is not yet published.
 
 2012 No 119 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](#DLM7298525) | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It is not disallowable | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <a id="DLM7298438"></a>
 
@@ -2432,9 +2506,19 @@ The Chief Parliamentary Counsel has all the powers that are reasonably necessary
 
 (4) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, specify countries and jurisdictions for the purposes of subsections (1)(b) and (2)(b).
 
-(5) An order under this section is secondary legislation (*see* Part 3 for publication requirements).
+(5) An order under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
 2012 No 119 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <a id="DLM7298469"></a>
 
@@ -2624,16 +2708,36 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 (7) Any fee, charge, or cost payable to the PCO is recoverable by the PCO in any court of competent jurisdiction as a debt due to the PCO.
 
-(7A) Regulations made under this section are secondary legislation (*see* Part 3 for publication requirements).
+(7A) Regulations made under this section are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
 (7B) If regulations made under subsection (1)(i) authorise the PCO to determine or prescribe matters by notice,—
 
-- (a) a notice made under the regulations is secondary legislation (*see* Part 3 for publication requirements); and
+- (a) a notice made under the regulations is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements); and
 - (b) the regulations must contain a statement to that effect.
 
 (8) References to sections of this Act (or to terms) in subsection (1)(f) to (l) are to sections as in force (and to terms as defined) on and after the publication commencement date.
 
 (9) In this section, **main commencement date** and **publication commencement date** have the meanings set out in [clause 2](#DLM7298528) of Schedule 1.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation referred to in subsection (7A)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation referred to in subsection (7B)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (7A) | [ss 73](#LMS260120), [74](#LMS260122), Sch 1 [cl 14](#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](#DLM7298525) | [s 114](#DLM7298429), Sch 1 [cl 32](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2665,7 +2769,17 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 (4) The only facts, circumstances, or preconditions that must exist or be satisfied before those amendments are made are those that apply under this section.
 
-(5) Regulations made under this section are secondary legislation (*see* Part 3 for publication requirements).
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3068,7 +3182,7 @@ The following sections do not apply to minimum legislative information lodged, o
 - (a) consulting the committee of the House of Representatives that is responsible for the review of secondary legislation; and
 - (b) having regard to the purpose of this clause.
 
-(4) Regulations made under this clause are secondary legislation (*see* Part 3 for publication requirements).
+(4) Regulations made under this clause are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
 (5) This clause is repealed on the publication commencement date.
 
@@ -3077,6 +3191,16 @@ The following sections do not apply to minimum legislative information lodged, o
 [Legislation Act 2019](#DLM7298104)
 
 Or earlier by OIC otherwise 28 October 2024 plus 3 years. See section 2(1)(b) of Legislation (Repeals and Amendments) Act 2019 (2019 No 59) and subs (5) above and definition of ‘main commencement date’ in clause 2 of this schedule.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3128,7 +3252,17 @@ Or earlier by OIC otherwise 28 October 2024 plus 3 years. See section 2(1)(b) of
 - (b) the provision provides for all or part of the Act to be brought into force by Order in Council; and
 - (c) the commencement provision does not state that a commencement order under the provision is secondary legislation.
 
-(2) A commencement order made under the provision is secondary legislation (*see* Part 3 for publication requirements).
+(2) A commencement order made under the provision is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation referred to in subclause (2)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <a id="DLM7298578"></a>
 
@@ -3606,21 +3740,27 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Social Security Act 2018 | [452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [clause 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) |
 | Veterans’ Support Act 2014 | [190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Legislation Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Legislation Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Legislation Act 2019 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/249-legislation-act-2019-commencement-order-2021.md#LMS539249) (LI 2021/249)
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 103](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504322)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 4](../2021/7-secondary-legislation-act-2021.md#LMS268933)
 
