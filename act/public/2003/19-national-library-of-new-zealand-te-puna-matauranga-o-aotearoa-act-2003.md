@@ -9,17 +9,17 @@ assent: "2003-05-05"
 
 # National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 5 May 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -540,7 +540,7 @@ The department must provide administrative services for the Commission and any a
 
 (1) In this Part, unless the context otherwise requires,—
 
-**authorisation**, in relation to an Internet document, means an authorisation notified under [section 31(3)](#DLM192257)
+**authorisation**, in relation to an Internet document, means an authorisation under [section 31(3)](#DLM192257)
 
 **electronic document** means a public document in which information is stored or displayed by means of an electronic recording device, computer, or other electronic medium, and includes an Internet document
 
@@ -570,10 +570,10 @@ The department must provide administrative services for the Commission and any a
 - (b) in relation to any other public document other than an Internet document, the person who produced in New Zealand, or commissioned the production outside New Zealand of, the copies of the document issued to, or available on request by, the public; and
 - (c) in relation to an Internet document, the person who has control over the content of the website, or part of the website, on which the document is located
 
-**requirement** means a requirement notified by the Minister under [section 31(1)](#DLM192257); and includes—
+**requirement** means a requirement under [section 31(1)](#DLM192257); and includes—
 
-- (a) an authorisation notified under [section 31(3)](#DLM192257); and
-- (b) an amendment notified under [section 31(4)](#DLM192257)
+- (a) an authorisation under [section 31(3)](#DLM192257); and
+- (b) an amendment under [section 31(4)](#DLM192257)
 
 **restriction**, in relation to the acquisition, use, or availability of, or access to, a public document of any kind,—
 
@@ -584,7 +584,11 @@ The department must provide administrative services for the Commission and any a
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1) **authorisation**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 29(1) **public document** paragraph (d)(i): amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Section 29(1) **requirement**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 29(1) **requirement** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 29(1) **requirement** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -598,7 +602,7 @@ The purpose of this Part is to assist in preserving New Zealand's documentary he
 
 #### 31 Notice of requirement for public documents
 
-(1) The Minister may, by notice in the *Gazette*, require a publisher of a public document (other than an Internet document) to give to the National Librarian, at the publisher's own expense, a specified number of copies (not exceeding 3) of—
+(1) The Minister may, by notice, require a publisher of a public document (other than an Internet document) to give to the National Librarian, at the publisher's own expense, a specified number of copies (not exceeding 3) of—
 
 - (a) the public document in printed form; and
 - (b) if the document is an electronic document, the medium that contains the document.
@@ -608,9 +612,33 @@ The purpose of this Part is to assist in preserving New Zealand's documentary he
 - (a) within 20 working days from the date of first publication of the document (or a longer period, if any, that is specified in the notice); and
 - (b) on, or in accordance with, any terms and conditions as to format, public access, or other matters that are specified in the notice.
 
-(3) The Minister may, by notice in the *Gazette*, authorise the National Librarian to make a copy, at any time or times and at his or her discretion, of public documents that are Internet documents in accordance with any terms and conditions as to format, public access, or other matters that are specified in the notice.
+(3) The Minister may, by notice, authorise the National Librarian to make a copy, at any time or times and at his or her discretion, of public documents that are Internet documents in accordance with any terms and conditions as to format, public access, or other matters that are specified in the notice.
 
-(4) The Minister may, by notice in the *Gazette*, amend or revoke a requirement notified under subsection (1) or subsection (3).
+(4) The Minister may amend or revoke a requirement.
+
+(5) A requirement—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with [section 32](#DLM192258) (even if it is not yet published, in the case of a requirement referred to in section 32(2)).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM192258"></a>
 
@@ -618,11 +646,18 @@ The purpose of this Part is to assist in preserving New Zealand's documentary he
 
 (1) A requirement must specify—
 
-- (a) the date on which it comes into force, which, subject to subsection (2), must be at least 3 months after the date on which the notice is published in the *Gazette*; and
+- (a) the date on which it comes into force, which, subject to subsection (2), must be at least 3 months after the date on which the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
 - (b) whether it applies to all classes of public documents or only to a specified class or classes of public documents; and
-- (c) in the case of a requirement notified under [section 31(1)](#DLM192257), whether it applies to all publishers of those public documents or only to a specified class or classes of publishers of those documents.
+- (c) in the case of a requirement under [section 31(1)](#DLM192257), whether it applies to all publishers of those public documents or only to a specified class or classes of publishers of those documents.
 
 (2) Despite subsection (1)(a), a requirement that relates to books to which section 30A of the National Library Act 1965 would have applied if that Act had not been repealed by this Act is not subject to the minimum period of 3 months specified in subsection (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 32(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM192259"></a>
 
@@ -659,38 +694,50 @@ The purpose of this Part is to assist in preserving New Zealand's documentary he
 
 #### 35 Application of Legislation Act 2012 to requirements
 
-A requirement is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 35: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 35: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM192262"></a>
 
 #### 36 Consultation
 
-(1) Before the Minister notifies a requirement, the Minister must consult the publishers or representatives of the publishers likely to be affected by the proposed requirement about the terms and conditions referred to in [section 31(2)(b) or (3)](#DLM192257).
+(1) Before the Minister publishes a requirement under [section 31](#DLM192257), the Minister must consult the publishers or representatives of the publishers likely to be affected by the proposed requirement about the terms and conditions referred to in [section 31(2)(b) or (3)](#DLM192257).
 
 (2) Subsection (1) does not apply in respect of a requirement that relates to books to which section 30A of the National Library Act 1965 would have applied if that Act had not been repealed by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM192263"></a>
 
 #### 37 Copies of document
 
-Except as otherwise expressly provided in a requirement, copies of a public document given to the National Librarian in accordance with a requirement notified under [section 31(1)](#DLM192257) must be—
+Except as otherwise expressly provided in a requirement, copies of a public document given to the National Librarian in accordance with a requirement  must be—
 
 - (a) identical copies of the document; and
 - (b) of the same standard as the best copy of the document that has been published in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 37: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM192264"></a>
 
 #### 38 Exemption from requirement
 
-(1) A requirement may authorise the Minister to exempt, by notice in the *Gazette*, a public document or class of public documents from the requirement on the basis of criteria set out in the requirement.
+(1) A requirement may authorise the Minister to exempt, by notice, a public document or class of public documents from the requirement on the basis of criteria set out in the requirement.
 
-(2) The Minister may, by notice in the *Gazette*, exempt a public document or class of public documents from a requirement if—
+(2) The Minister may, by notice, exempt a public document or class of public documents from a requirement if—
 
 - (a) the requirement authorises the Minister to grant exemptions from it; and
 - (b) a written application for the exemption has been made to the Minister; and
@@ -700,18 +747,48 @@ Except as otherwise expressly provided in a requirement, copies of a public docu
 
 (4) An exemption takes effect on the date, and on the terms and conditions, specified in the notice.
 
+(5) If a requirement authorises the Minister to grant exemptions,—
+
+- (a) an exemption granted under that authority is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the requirement must contain a statement to that effect; and
+- (c) the exemption takes effect in accordance with subsection (4), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 38(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 38(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM192265"></a>
 
 #### 39 Obligations to comply with requirement
 
 (1) A publisher to whom a requirement applies must comply with that requirement.
 
-(2) A publisher to whom a requirement notified under [section 31(3)](#DLM192257) applies must permit the National Librarian to make a copy of that document in accordance with that requirement.
+(2) A publisher to whom a requirement under [section 31(3)](#DLM192257) applies must permit the National Librarian to make a copy of that document in accordance with that requirement.
 
 (3) If the name of the publisher does not appear on a printed public document and the printer of that document is resident in New Zealand or has its principal place of business in New Zealand,—
 
 - (a) the printer is under the same duty to comply with a requirement as the publisher; and
 - (b) if the printer complies with a requirement, the printer is entitled to recover the cost of doing so from the publisher.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM192266"></a>
 
@@ -777,7 +854,25 @@ This Part does not limit any power or right that the National Librarian has in r
 
 #### 45 Regulations
 
-The Governor-General may, by Order in Council, make regulations providing for matters that are contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+(1) The Governor-General may, by Order in Council, make regulations providing for matters that are contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Repeal, revocations, and amendments
 
@@ -877,9 +972,13 @@ I desire (but without imposing any trust)—
 
 see section 2
 
+<a id="LMS215519"></a>
+
 #### 1 Title
 
 This Act is the [National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430002).
+
+<a id="LMS215520"></a>
 
 #### 2 Commencement
 
@@ -887,29 +986,33 @@ This Act comes into force on 1 February 2011.
 
 ### Transfer of employees of National Library and related matters
 
+<a id="LMS215522"></a>
+
 #### 17 Transfer of National Library employees to department
 
 (1) Sections 30E, 30F, and 30G of the State Sector Act 1988 apply to every person who was, immediately before the commencement of this Act, an employee in the National Library.
 
 (2) For the purposes of subsection (1), sections 30E, 30F, and 30G of the State Sector Act 1988 apply as if they had been declared to apply by Order in Council under section 30C of that Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
