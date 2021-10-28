@@ -9,11 +9,19 @@ assent: "2014-02-14"
 
 # Subantarctic Islands Marine Reserves Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/2/en/2014-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/2/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 14 February 2014
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Conservation.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -118,6 +126,24 @@ This Act binds the Crown.
 
 (13) For reference, the area declared to be a marine reserve is indicated on the map in [Schedule 3](#DLM5256505), but the Survey Office plan overrides the map if they conflict.
 
+(14) An order under subsection (10) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(14): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM3852427"></a>
 
 #### 9 Effect of declaration of marine reserves
@@ -140,7 +166,7 @@ A marine reserve declared by [section 5(1)](#DLM3852423), [6(1)](#DLM3852424), [
 - (a) give notice of the name only in accordance with [section 21(2)(b)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of the NZGB Act; and
 - (b) state in the notice the date on which the name took effect, which is the date on which the name was assigned by the relevant subsection of this Act.
 
-(4) The Minister of Conservation may alter the name of a marine reserve declared by this Act by giving notice of the name in the *Gazette*, despite anything in the [NZGB Act](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400).
+(4) The Minister of Conservation may alter the name of a marine reserve declared by this Act by giving notice of the name in the *Gazette*, despite anything in the NZGB Act.
 
 (5) The Board must then give notice of the name only in accordance with [section 21(2)(b)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of the NZGB Act.
 
@@ -191,20 +217,22 @@ A marine reserve declared by [section 5(1)](#DLM3852423), [6(1)](#DLM3852424), [
 
 ![Graphic Indicative map of Moutere Ihupuku / Campbell Island Marine Reserve](2-subantarctic-islands-marine-reserves-act-2014/subantsch3v1.jpg)
 
-**Legislative history**
+**Notes**
 
-2011-07-07 Introduction (Bill 310–1)
+### 1 General
 
-2012-12-04 First reading and referral to Local Government and Environment Committee
+This is a consolidation of the Subantarctic Islands Marine Reserves Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2013-06-04 Reported from the Local Government and Environment Committee (Bill 310–2)
+### 2 Legal status
 
-2014-01-28 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2014-01-29 Committee of the whole House (Bill 310–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2014-02-11 Third reading
+### 3 Editorial and format changes
 
-2014-02-14 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Department of Conservation.
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
