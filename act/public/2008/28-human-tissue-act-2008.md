@@ -9,17 +9,17 @@ assent: "2008-04-18"
 
 # Human Tissue Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 18 April 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -41,9 +41,22 @@ This Act is the Human Tissue Act 2008.
 
 (3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608005) of the Human Tissue Act 2008 Commencement Order 2008 (SR 2008/311).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -992,7 +1005,7 @@ A person who performs a post-mortem or anatomical examination, or collects tissu
 
 #### 55 Interpretation
 
-In [sections 57 to 65](#DLM1154241), unless the context otherwise requires,—
+(1) In [sections 57 to 65](#DLM1154241), unless the context otherwise requires,—
 
 **appointed entity** means an entity appointed under [section 63](#DLM1154253)
 
@@ -1005,19 +1018,40 @@ In [sections 57 to 65](#DLM1154241), unless the context otherwise requires,—
   - (iv) human haematopoietic stem cells, or a constituent of human haematopoietic stem cells, that may be used therapeutically or in the preparation of a substance for therapeutic use:
 - (b) does not include the following:
   - (i) any substance derived from blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that is intended for use in quality control or as a diagnostic product:
-  - (ii) any substance containing a fraction of blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that the Governor-General by Order in Council declares not to be blood for the purposes of [sections 57 to 65](#DLM1154241)
+  - (ii) any substance containing a fraction of blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that the Governor-General by Order in Council (*see* subsection (2)) declares not to be blood for the purposes of [sections 57 to 65](#DLM1154241)
 
 **controlled human substance**—
 
 - (a) means—
   - (i) human bone marrow (other than human bone marrow referred to in paragraph (a)(ii) of the definition of blood in this section) that may be used therapeutically or in the preparation of a substance for therapeutic use; or
   - (ii) a constituent of human bone marrow described in subparagraph (i); or
-  - (iii) any other substance of the human body that may be used therapeutically or in the preparation of a substance for therapeutic use and that the Governor-General by Order in Council declares to be included in this definition; but
+  - (iii) any other substance of the human body that may be used therapeutically or in the preparation of a substance for therapeutic use and that the Governor-General by Order in Council (*see* subsection (2)) declares to be included in this definition; but
 - (b) does not include—
   - (i) a product derived from any controlled human substance that is intended for use in quality control or as a diagnostic product; or
-  - (ii) a substance containing a fraction of any controlled human substance that the Governor-General by Order in Council declares not to be a controlled human substance for the purposes of [sections 57 to 65](#DLM1154241).
+  - (ii) a substance containing a fraction of any controlled human substance that the Governor-General by Order in Council (*see* subsection (2)) declares not to be a controlled human substance for the purposes of [sections 57 to 65](#DLM1154241).
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1956 No 65 [s 92A](../1956/65-health-act-1956.md#DLM307400)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1) **blood** paragraph (b)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 55(1) **controlled human substance** paragraph (a)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 55(1) **controlled human substance** paragraph (b)(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 55(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1154238"></a>
 
@@ -1136,12 +1170,33 @@ In [sections 57 to 65](#DLM1154241), unless the context otherwise requires,—
 
 (2) The Minister may in the same manner vary or revoke an exemption under subsection (1).
 
-(3) After giving a notice under this section, the Minister must—
+(3) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+(4) After giving a notice under this section that is not secondary legislation, the Minister must—
 
 - (a) publish a copy in the *Gazette* as soon as practicable; and
-- (b) present a copy to the House of Representatives no later than its 16th sitting day after the day on which the notice was given.
+- (b) present a copy to the House of Representatives no later than the 16th sitting day after the day on which the notice is given.
 
 1956 No 65 [s 92E](../1956/65-health-act-1956.md#DLM307422)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 60(3): replaced, on 28 October 2021, by [regulation 77](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504291) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 60(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 60(4): replaced, on 28 October 2021, by [regulation 77](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504291) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 60(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1154245"></a>
 
@@ -1227,14 +1282,32 @@ In [sections 57 to 65](#DLM1154241), unless the context otherwise requires,—
 
 #### 64 Exemption from Part 2 of Commerce Act 1986
 
-Nothing in [Part 2](../1986/5-commerce-act-1986.md#DLM88261) of the Commerce Act 1986 applies to—
+(1) Nothing in [Part 2](../1986/5-commerce-act-1986.md#DLM88261) of the Commerce Act 1986 applies to—
 
 - (a) a contract, arrangement, understanding, or covenant in relation to blood or controlled human substances that—
   - (i) at the time it is entered into is, or is of a class that is, approved for the purposes of this section by the Governor-General by Order in Council; or
   - (ii) is entered into by a person who (at the time it is entered into) is, or is of a class that is, approved for the purposes of this section by the Governor-General by Order in Council; or
 - (b) an act done to give effect to a provision of a contract, arrangement, understanding, or covenant to which paragraph (a) applies.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1956 No 65 [s 92I](../1956/65-health-act-1956.md#DLM307440)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 64(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1154255"></a>
 
@@ -1436,6 +1509,24 @@ Every person commits an offence, and is liable on conviction to imprisonment for
 
 (5) However, the standards or the regulations may identify research, or classes or kinds of research, using human tissue to which some or all of the requirements for ethical approval do not apply, or apply subject to conditions or modifications.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 74(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1154281"></a>
 
 #### 75 Regulations prescribing or approving requirements and quality, safety, and other standards for export and import of human tissue
@@ -1451,6 +1542,24 @@ Every person commits an offence, and is liable on conviction to imprisonment for
 
 (4) Subsections (2) and (3) do not limit subsection (1).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 75(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1154282"></a>
 
 #### 76 Regulations may incorporate standards by reference
@@ -1461,12 +1570,30 @@ Regulations under [section 74](#DLM1154280) or [75](#DLM1154281) may incorporate
 
 #### 77 Orders authorising establishment of schools of anatomy
 
-The Governor-General may, by Order in Council, authorise the establishment of a school of anatomy where the study and practice of the science of anatomy may be carried on—
+(1) The Governor-General may, by Order in Council, authorise the establishment of a school of anatomy where the study and practice of the science of anatomy may be carried on—
 
 - (a) in connection with a university, or a school of medicine, specified in the order; and
 - (b) at the place or places, and on the conditions (if any), specified in the order.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 19 [s 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 77(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1154284"></a>
 
@@ -1491,9 +1618,22 @@ The Governor-General may, by Order in Council, authorise the establishment of a 
 
 (6) Subsection (5) does not limit subsection (4).
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 78(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 78(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1689,6 +1829,24 @@ Section 89 of this Act is the commencement prov for this section.
 (4) A date appointed under subsection (1) or (2) must be the same as, or after, the date appointed under [section 2(3)](#DLM1152944).
 
 (5) Dates appointed under [section 2(3)](#DLM1152944) or subsection (1) or (2) of this section may be appointed by the same order or different orders.
+
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 89(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Amendment ensuring taking of tissue from live donor for transplantation, etc, is health treatment
 
@@ -2012,22 +2170,25 @@ Standards incorporated by reference in regulations under [section 74](#DLM115428
 
 #### 7 Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to—
+<details><summary>Amendment history</summary>
 
-- (a) standards incorporated by reference in regulations under [section 74](#DLM1154280) or [75](#DLM1154281); or
-- (b) an amendment to, or replacement of, those standards.
+- Schedule 5 clause 7: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-1956 No 65 [s 112ZM](../1956/65-health-act-1956.md#DLM307977)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1154350"></a>
 
 #### 8 Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference
 
-(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires standards that are incorporated by reference in regulations to be laid before the House of Representatives.
+<details><summary>Amendment history</summary>
 
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subclause (1) of this clause, applies to regulations under [section 74](#DLM1154280) or [75](#DLM1154281) that incorporate standards by reference.
+- Schedule 5 clause 8: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-1956 No 65 [s 112ZN](../1956/65-health-act-1956.md#DLM307979)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1154351"></a>
 
@@ -2129,21 +2290,27 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 [Schedule 1](../2005/3-relationships-statutory-references-act-2005.md#DLM334005): repeal so much as relates to the Human Tissue Act 1964.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Human Tissue Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Human Tissue Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 77](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504291)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
