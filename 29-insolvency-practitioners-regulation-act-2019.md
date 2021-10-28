@@ -9,17 +9,17 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 17 June 2019
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -48,10 +48,23 @@ This Act is the Insolvency Practitioners Regulation Act 2019.
 
 (3) Any provision that is not earlier brought into force under subsection (2) comes into force on 1 June 2021.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): the rest of this Act brought into force, on 1 September 2020, by [clause 2](../../../secondary-legislation/pco-drafted/2020/144-insolvency-practitioners-regulation-act-commencement-order-2020.md#LMS358667) of the Insolvency Practitioners Regulation Act Commencement Order 2020 (LI 2020/144).
 - Section 2(3): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -147,7 +160,7 @@ The purpose of this Act is to regulate insolvency practitioners and to establish
 
 **qualified statutory accountant** has the meaning given to it by [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**recognised jurisdiction** means a jurisdiction that is recognised, by notice in the *Gazette*, by the Registrar in accordance with subsection (3) for the purposes of this Act
+**recognised jurisdiction** means a jurisdiction that is recognised, by notice, by the Registrar in accordance with subsection (3) for the purposes of this Act
 
 **register** means the register kept under [subpart 3](#LMS205615) of Part 2
 
@@ -170,7 +183,7 @@ The purpose of this Act is to regulate insolvency practitioners and to establish
 
 **relevant authority** has the meaning given to it by [section 16(1)](#LMS205593)
 
-**solvent company** means a company to which section 243A of the Companies Act 1993 applies
+**solvent company** means a company to which [section 243A](../1993/105-companies-act-1993.md#LMS411967) of the Companies Act 1993 applies
 
 **solvent company liquidator** means a liquidator appointed in respect of a solvent company.
 
@@ -180,6 +193,25 @@ The purpose of this Act is to regulate insolvency practitioners and to establish
 - (b) compliance with the statutory duties of insolvency practitioners.
 
 (3) The Registrar may recognise a jurisdiction for the purposes of this Act only if the Registrar is satisfied that the law or other regulatory requirements of the jurisdiction for the regulation of persons carrying out insolvency work are substantially the same as the requirements set out in this Act or sufficiently equivalent to the requirements set out in this Act.
+
+(4) A notice recognising a jurisdiction made in accordance with subsection (3) is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74(1)(a)](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **recognised jurisdiction**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS205572"></a>
 
@@ -492,7 +524,7 @@ An accredited body must send to the Registrar notification of the issue of a lic
 
 #### 22 Registrar may prescribe licensing and other matters
 
-(1) The Registrar may, by notice in the *Gazette*, prescribe—
+(1) The Registrar may, by notice, prescribe—
 
 - (a) the minimum standards for licensing (including standards relating to required competence, qualifications, and experience) that a person must meet in order to be issued with a licence by an accredited body; and
 - (b) conditions, or the kinds of conditions, to which licences—
@@ -510,7 +542,28 @@ An accredited body must send to the Registrar notification of the issue of a lic
 
 (3) Conditions prescribed under subsection (1)(b)(ii) may relate to a licensed insolvency practitioner carrying out solvent company liquidations.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2011 No 21 [s 32](../2011/21-auditor-regulation-act-2011.md#DLM3231466)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74(1)(a)](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • ensure that an up-to-date version of it is available at all reasonable times on a website maintained by or on behalf of the maker |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS205602"></a>
 
@@ -547,9 +600,9 @@ In prescribing matters under this subpart, the Registrar must be guided by the f
 
 <a id="LMS205604"></a>
 
-#### 25 Registrar must consult before publishing notices
+#### 25 Registrar must consult before making notices
 
-(1) The Registrar must, before publishing a notice in the *Gazette* under [section 22](#LMS205601), consult—
+(1) The Registrar must, before making a notice under [section 22](#LMS205601), consult—
 
 - (a) persons who the Registrar considers are able to represent the views of insolvency practitioners; and
 - (b) organisations—
@@ -560,15 +613,24 @@ In prescribing matters under this subpart, the Registrar must be guided by the f
 
 2011 No 21 [s 36](../2011/21-auditor-regulation-act-2011.md#DLM3231469)
 
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 25(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS205605"></a>
 
 #### 26 Other provisions relating to notices under section 22
 
-(1) The Registrar must ensure that an up-to-date version of each notice under [section 22](#LMS205601) is available at all reasonable times on an Internet site maintained by or on behalf of the Registrar.
+<details><summary>Amendment history</summary>
 
-(2) A notice under [section 22](#LMS205601) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- Section 26: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-2011 No 21 [s 37](../2011/21-auditor-regulation-act-2011.md#DLM3231470)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS205615"></a>
 
@@ -769,12 +831,26 @@ The Registrar must amend the register if—
 
 (3) The accredited body must, not later than 5 working days after amending or replacing its rules, provide a copy of the new or amended rules to the Registrar for registration.
 
-(4) The rules of an accredited body that relate to the matters referred to in subsection (1) are a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) The rules of an accredited body that relate to the matters referred to in subsection (1) are secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(5) If the New Zealand Institute of Chartered Accountants is accredited as an accredited body,—
+(5) If the New Zealand Institute of Chartered Accountants is accredited as an accredited body, subsections (1) to (4) do not apply to rules described under [section 6(1)(c), (e), or (jb)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405) of the New Zealand Institute of Chartered Accountants Act 1996.
 
-- (a) subsections (1) to (4) do not apply in relation to the rules or the code of ethics described in [section 8](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391407) of the New Zealand Institute of Chartered Accountants Act 1996; and
-- (b) in relation to the Institute, a reference in this Act to the rules or to a code of ethics must be read as a reference to the rules or to the code of ethics described in [section 8](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391407) of the New Zealand Institute of Chartered Accountants Act 1996.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 36(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS205619"></a>
 
@@ -1161,9 +1237,28 @@ Every person required to provide information and documents to the Registrar unde
   - (i) has satisfactory competence, qualifications, and experience to act as an insolvency practitioner; and
   - (ii) is otherwise a fit and proper person to be an insolvency practitioner.
 
-(2) In this section, a **recognised body** is a person (for example, an incorporated professional body or industry group) that is recognised, by notice in the *Gazette*, by the Registrar for the purposes of this section.
+(2) In this section, a **recognised body** is a person (for example, an incorporated professional body or industry group) that is recognised, by notice, by the Registrar for the purposes of this section.
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 2013 No 101 [ss 36R](../2013/101-financial-reporting-act-2013.md#DLM6521251), [36S](../2013/101-financial-reporting-act-2013.md#DLM6521253)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74(1)(a)](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 57(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 57(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS205649"></a>
 
@@ -1629,7 +1724,41 @@ The Registrar may refuse to accept a document under this Act if that document—
 
 (3) Any fee, charge, cost, or other amount payable to the Registrar by or under this Act is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Registrar.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations authorise the Registrar to refund or waive a payment under subsection (2)(b),—
+
+- (a) the instrument refunding or waiving the payment is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
 2011 No 21 [s 84](../2011/21-auditor-regulation-act-2011.md#DLM3231527)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 80(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 80(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS205687"></a>
 
@@ -1663,7 +1792,25 @@ The Registrar may refuse to accept a document under this Act if that document—
 
 (7) The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Registrar, or to any other person prescribed for the purposes of this subsection, on behalf of the Crown.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2011 No 5 [s 68](../2011/5-financial-markets-authority-act-2011.md#DLM3231763)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431) , [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 81(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS205688"></a>
 
@@ -1845,21 +1992,25 @@ In this Part,—
 > | --- | --- |
 > | Insolvency Practitioners Regulation Act 2019 | Section 27 |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Insolvency Practitioners Regulation Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Insolvency Practitioners Regulation Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
