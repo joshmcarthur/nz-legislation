@@ -9,17 +9,17 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 26 August 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -382,11 +382,23 @@ and includes an acting chief executive
 
 **written** or **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax, email, or other electronic means.
 
+(2) An order under paragraph (d) of the definition of organism in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -473,6 +485,7 @@ and includes an acting chief executive
 - Section 2(1) **working day** paragraph (ab): inserted, on 26 November 1997, by [section 2(6)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **working day** paragraph (ac): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **written** or **in writing**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(2): repealed, on 18 September 2012, by [section 4(17)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(3): repealed, on 18 September 2012, by [section 4(17)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(4): repealed, on 8 July 2003, by [section 3](../2003/38-biosecurity-amendment-act-2003.md#DLM199734) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -733,13 +746,27 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (2) The responsible Minister must not make a recommendation for the purposes of subsection (1) unless he or she considers that it is necessary to continue the action to attempt to eradicate or manage the organism beyond the duration of the exemption.
 
-(3) Regulations made under this section come into force on the date of notification in the *Gazette*, or at the time specified in the regulations, whichever is the later.
+(3) *\[Repealed\]*
 
 (4) The regulations expire on the day that is 2 years after the date on which the regulations come into force unless they are revoked earlier.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 7D: inserted, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 7D(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7D(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1555,9 +1582,26 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (3) The Director-General is not required to issue a standard for goods of a particular class or description if the Director-General considers that the requirements that could be imposed in the standard would not be sufficient to enable the purpose of this Part to be achieved.
 
+(4) A standard under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with subsection (2), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must make it available for the public to read free of charge at the office of the maker during normal office hours or on an Internet site maintained by or on behalf of the Ministry | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1615,6 +1659,24 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (11) After receiving the officer’s recommendation, the Director-General may reinstate the standard in relation to those goods.
 
+**Secondary legislation**
+
+(12) An amendment, revocation, suspension, or reinstatement of an import health standard—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with [section 24A(2)](#DLM4757515), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must make it available for the public to read free of charge at the office of the maker during normal office hours or on an Internet site maintained by or on behalf of the Ministry | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -1629,6 +1691,8 @@ and every person disembarking from the craft shall, on request by an inspector, 
 - Section 24B(9): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(10): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(11): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(12) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24B(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1636,18 +1700,13 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 #### 24C Publication
 
-(1) The Director-General must maintain a register of current import health standards.
-
-(2) The register must be available for the public to read free of charge—
-
-- (a) at the office of the Director-General during normal office hours; or
-- (b) on an Internet site maintained by or on behalf of the Ministry.
-
 <details><summary>Amendment history</summary>
 
-- Section 24C: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24C: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4757518"></a>
 
@@ -1776,9 +1835,25 @@ and every person disembarking from the craft shall, on request by an inspector, 
 - (a) decide on the date on which the standard is to come into force; and
 - (b) issue the standard with the date in it.
 
+(3) A standard under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with subsection (2), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must make it available for the public to read free of charge at the office of the maker during normal office hours or on an Internet site maintained by or on behalf of the Ministry | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 24G: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24G(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1811,9 +1886,28 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (8) After receiving the officer's recommendation, the Director-General may reinstate the standard.
 
+**Secondary legislation**
+
+(9) An amendment, revocation, suspension, or reinstatement of a craft risk management standard—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with [section 24G(2)](#DLM4757522), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must make it available for the public to read free of charge at the office of the maker during normal office hours or on an Internet site maintained by or on behalf of the Ministry | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 24H: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24H(9) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24H(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1821,18 +1915,13 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 #### 24I Publication
 
-(1) The Director-General must maintain a register of current craft risk management standards.
-
-(2) The register must be available for the public to read free of charge—
-
-- (a) at the office of the Director-General during normal office hours; or
-- (b) on an Internet site maintained by or on behalf of the Ministry.
-
 <details><summary>Amendment history</summary>
 
-- Section 24I: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24I: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4757525"></a>
 
@@ -2440,10 +2529,32 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 - (a) may, for the purpose of subsection (1), approve standards relating to the operation of arrangements, facilities, and systems at a port to be approved as a place of first arrival; and
 - (b) must, before approving the standard, consult the persons that the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard.
 
+(11) If the Director-General approves a standard under subsection (10)(a), the Director-General must—
+
+- (a) decide on the date on which the standard is to come into force; and
+- (b) approve the standard with the date in it.
+
+(12) A standard under subsection (10)(a)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with subsection (11), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 37(10): inserted, on 8 September 2018, by [section 16](../2018/27-statutes-amendment-act-2018.md#DLM7227058) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 37(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2558,9 +2669,9 @@ The Director-General must not take any action under [sections 37](#DLM315317), [
 
 #### 39 Approval and cancellation of approval of transitional facilities and containment facilities
 
-(1) The Director-General may approve standards for building, maintaining, or operating transitional facilities.
+(1) *\[Repealed\]*
 
-(1A) The Director-General must consult the persons the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard before approving the standard.
+(1A) *\[Repealed\]*
 
 (2) Any person may apply in an approved form and manner to the Director-General for the approval of any place as a transitional facility or a containment facility.
 
@@ -2574,7 +2685,7 @@ the Director-General may approve the place as a containment facility.
 (3) The Director-General must consider every application for approval of a place as a transitional facility made under subsection (2) and—
 
 - (a) if the application complies with the requirements of this Act; and
-- (b) if the place meets the relevant standards approved under subsection (1),—
+- (b) if the place meets the relevant standards approved under subsection (10),—
 
 the Director-General may approve the place as a transitional facility for the purpose specified in the approval.
 
@@ -2597,20 +2708,52 @@ the Director-General may approve the place as a transitional facility for the pu
 
 (9) The Director-General may, if he or she thinks fit and without an application from any person, declare specified parts of ports approved as places of first arrival to be transitional facilities.
 
+**Standards for transitional facilities**
+
+(10) The Director-General may approve standards for building, maintaining, or operating transitional facilities.
+
+(11) The Director-General must consult the persons the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard before approving the standard.
+
+(12) If the Director-General approves a standard, the Director-General must—
+
+- (a) decide on the date on which the standard is to come into force; and
+- (b) approve the standard with the date in it.
+
+(13) A standard under subsection (10)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commences in accordance with subsection (12), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 26 November 1997, by [section 20](../1997/89-biosecurity-amendment-act-1997.md#DLM415956) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39 heading: replaced, on 18 September 2012, by [section 33(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 39(1): replaced, on 18 September 2012, by [section 33(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 39(1A): inserted, on 18 September 2012, by [section 33(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(1A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(2): amended, on 18 September 2012, by [section 33(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(2A): inserted, on 29 July 1998, by [section 131(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3): amended, on 29 July 1998, by [section 131(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3): amended, on 29 July 1998, by [section 131(1)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(3A): inserted, on 18 September 2012, by [section 33(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(3A): amended, on 8 September 2018, by [section 17](../2018/27-statutes-amendment-act-2018.md#DLM7227059) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 39(3B): inserted, on 18 September 2012, by [section 33(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(7): amended, on 18 September 2012, by [section 33(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(10) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(13): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3172,11 +3315,24 @@ The purpose of this Part is to provide for the continuous monitoring of New Zeal
 
 (5) The responsible Minister must not recommend the making of an order under subsection (2) in respect of any organism which has been approved for release in New Zealand by the Authority in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) unless that Minister has first consulted with the Authority.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 45(1): repealed, on 26 November 1997, by [section 35(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 45(3): amended, on 18 September 2012, by [section 37](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388248) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 45(5): inserted, on 29 July 1998, by [section 132](../1997/89-biosecurity-amendment-act-1997.md#DLM417049) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 45(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3475,19 +3631,28 @@ The purpose of this Part is to provide for the eradication or effective manageme
 
 (7) The Governor-General in Council may approve the national policy direction.
 
-(8) As soon as practicable after the Governor-General in Council has approved the national policy direction, the Minister must—
+(8) As soon as practicable after the Governor-General in Council has approved the national policy direction, the Minister must send a copy of the direction to every management agency and regional council.
 
-- (a) publish in the *Gazette* the Order in Council approving the direction; and
-- (b) publicly notify the direction in whatever form he or she thinks appropriate; and
-- (c) send a copy of the direction to every management agency and regional council.
+(9) A national policy direction approved under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(9) The national policy direction is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publicly notify it in whatever form they think appropriate |  |
+|  | • publish the order made under subsection (7) in the *Gazette* |  |
+|  | • comply with subsection (8) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 57: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 57(8)(a): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 57(9): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 57(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 57(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3503,18 +3668,49 @@ The purpose of this Part is to provide for the eradication or effective manageme
 (2) If the national policy direction is to be amended in a way that the Minister does not consider would materially alter the direction, the Minister must—
 
 - (a) approve the amendment; and
-- (b) publish a notice in the *Gazette* stating that the amendment has been approved; and
-- (c) publicly notify the amendment in whatever form he or she thinks appropriate; and
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) send a copy of the amendment to every management agency and regional council.
 
 (3) If the national policy direction is to be revoked and replaced, the Minister must follow the process in [section 57(1) to (8)](#DLM315375).
 
-(4) An amendment under subsection (1) or (2) or a replacement direction under subsection (3) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an amendment under subsection (1) or (2):
+- (b) a replacement direction under subsection (3).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1) or (3)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publicly notify it in whatever form they think appropriate |  |
+|  | • publish the order made under [section 57(7)](#DLM315375) in the *Gazette* |  |
+|  | • comply with [section 57(8)](#DLM315375) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (2)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publicly notify it in whatever form they think appropriate |  |
+|  | • notify the approval in the *Gazette* |  |
+|  | • comply with subsection (2)(d) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 58: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 58(4): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 58(2)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3797,12 +3993,22 @@ If the Minister is satisfied that [section 64](#DLM315397) has been complied wit
 
 (1) If the Minister is satisfied of the matters in [section 65](#DLM315399), the Minister may recommend to the Governor-General that an Order in Council be made making the plan.
 
-(2) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 66: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 66(2): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 66(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3829,26 +4035,37 @@ If the Minister is satisfied that [section 64](#DLM315397) has been complied wit
 
 (6) The Minister must determine the period of an exemption that the Minister grants.
 
-(7) As soon as practicable after granting an exemption, the Minister must publish a notice in the *Gazette* giving—
-
-- (a) a description of the exemption; and
-- (b) the reasons for the exemption; and
-- (c) the period of the exemption.
+(7) *\[Repealed\]*
 
 (8) The following apply to the extension of the period of an exemption:
 
 - (a) the Minister may grant an extension of the period; and
 - (b) the extension must be granted before the end of the period; and
 - (c) the extended period becomes the period of the exemption; and
-- (d) the Minister may exercise the power in paragraph (a) more than once; and
-- (e) extensions of the period of an exemption must be notified in the *Gazette*.
+- (d) the Minister may exercise the power in paragraph (a) more than once.
+- (e) *\[Repealed\]*
 
-(9) An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(9) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an exemption under subsection (1) or (3) (which must specify the period of the exemption and be published together with the reasons):
+- (b) an extension under subsection (8).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 67: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 67(9): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 67(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(8)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4546,12 +4763,22 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 
 (1) If the Minister is satisfied of the matters in [section 85](#DLM315781), the Minister may recommend to the Governor-General that an Order in Council be made making the plan.
 
-(2) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 86: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 86(2): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 86(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4598,21 +4825,30 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 
 (8) The Minister must determine the period of an exemption that the Minister grants.
 
-(9) As soon as practicable after granting an exemption, the Minister must publish a notice in the *Gazette* giving—
-
-- (a) a description of the exemption; and
-- (b) the reasons for the exemption; and
-- (c) the period of the exemption.
+(9) *\[Repealed\]*
 
 (10) The following apply to the extension of the period of an exemption:
 
 - (a) the Minister may grant an extension of the period; and
 - (b) the extension must be granted before the end of the period; and
 - (c) the extended period becomes the period of the exemption; and
-- (d) the Minister may exercise the power in paragraph (a) more than once; and
-- (e) extensions of the period of an exemption must be notified in the *Gazette*.
+- (d) the Minister may exercise the power in paragraph (a) more than once.
+- (e) *\[Repealed\]*
 
-(11) An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(11) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an exemption under subsection (3) or (5) (which must specify the period of the exemption and be published together with the reasons):
+- (b) an extension under subsection (10).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4620,7 +4856,9 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 - Section 87(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 87(11): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 87(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 87(10)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 86(11): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5332,7 +5570,7 @@ A plan ceases to have effect when the earliest of the following occurs:
 
 (2) The Governor-General may make the order.
 
-(3) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Regional pest management plan or regional pathway management plan**
 
@@ -5341,10 +5579,20 @@ A plan ceases to have effect when the earliest of the following occurs:
 - (a) does not have a significant effect on any person's rights and obligations; and
 - (b) is not inconsistent with the national policy direction.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 100G: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100G(3): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 100G(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5503,12 +5751,31 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 (6) A levy order may be made from time to time.
 
-(7) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+2023-07-01
+
+[Biosecurity (National Kiwifruit Pathway Management Plan—Kiwifruit Levy) Order 2022](../../../secondary-legislation/pco-drafted/2022/39-biosecurity-national-kiwifruit-pathway-management-plankiwifruit-levy-order-2022.md#LMS643222)
+
+This order deemed revoked on the close of 30 June 2023 unless confirmed prior to that date.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 100L: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100L(7): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 100L(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5723,23 +5990,13 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 #### 100S Orders are confirmable instruments
 
-The explanatory note of a levy order made under [section 100L](#DLM4758114) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2022-01-01
-
-[Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362148)
-
-This order deemed revoked at the close of 31 December 2021 unless confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
-- Section 100S: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 100S: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Funding from rates
 
@@ -6062,12 +6319,25 @@ The purpose of this Part is to provide a framework that enables the government a
 
 (8) A levy order may be made from time to time.
 
-(9) A levy order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(9) The order—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 100ZB: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100ZB(9): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 100ZB(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6268,53 +6538,13 @@ The purpose of this Part is to provide a framework that enables the government a
 
 #### 100ZH Orders are confirmable instruments
 
-The explanatory note of a readiness or response levy order made under [section 100ZB](#DLM4758148) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2022-01-01
-
-[Biosecurity (Readiness and Response—Fresh Vegetables Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/152-biosecurity-readiness-and-responsefresh-vegetables-levy-order-2020.md#LMS362646)
-
-This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
-2022-01-01
-
-[Biosecurity (Readiness and Response—Process Vegetables Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/153-biosecurity-readiness-and-responseprocess-vegetables-levy-order-2020.md#LMS362536)
-
-This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
-2022-01-01
-
-[Biosecurity (Response—Apples and Pears Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md#LMS362926)
-
-This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
-2022-01-01
-
-[Biosecurity (Response—Winegrapes and Grape Wine Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/202-biosecurity-responsewinegrapes-and-grape-wine-levy-order-2020.md#LMS381341)
-
-This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
-2022-01-01
-
-[Biosecurity (Readiness and Response—Horses and Horse Germplasm Levy) Order 2020](../../../secondary-legislation/pco-drafted/2020/203-biosecurity-readiness-and-responsehorses-and-horse-germplasm-levy-order-2020.md#LMS382329)
-
-This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
-2022-01-01
-
-[Biosecurity (Response—Apples and Pears Levy) Amendment Order 2020](../../../secondary-legislation/pco-drafted/2020/229-biosecurity-responseapples-and-pears-levy-amendment-order-2020.md#LMS389283)
-
-This Order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
-- Section 100ZH: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 100ZH: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM316048"></a>
 
@@ -7265,14 +7495,24 @@ to assist in the exercise of the power.
 
 (4) For the purposes of this section **a test** means a test carried out for any of the purposes specified in [section 121(1A)](#DLM316321).
 
-(5) An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 121B: inserted, on 26 November 1997, by [section 82](../1997/89-biosecurity-amendment-act-1997.md#DLM416571) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 121B(1)(a): amended, on 18 September 2012, by [section 51(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388423) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121B(4): amended, on 18 September 2012, by [section 51(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388423) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121B(5): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 121B(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7500,11 +7740,11 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (6) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-06-17
 
 [Biosecurity Act 1993](#DLM314622)
 
-Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice 2022 (https://gazette.govt.nz/notice/id/2022-sl842) comes into force on 17 March 2022, and renews the principal notice until 17 June 2022, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -7531,14 +7771,35 @@ Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 e
 - (a) the movement into, within, or from the controlled area of such organisms, organic material, risk goods or other goods as are specified in the notice is restricted, regulated, or prohibited in the manner, to the extent and subject to the conditions specified in the notice:
 - (b) the organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
 
-(4) A notice given under subsection (3) may be revoked or may from time to time be replaced or amended.
+(4) A notice given under subsection (2) or (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements). (However, section 161A(4) of the Local Government Act 2002 applies if the notice is given by a management agency that is a council or territorial authority.)
+
+(5) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the notice is not required to be published,—
+
+- (a) the chief technical officer or management agency may serve a copy of it on the persons (if any) whom the chief technical officer or management agency considers appropriate; and
+- (b) it comes into force in relation to that person immediately after it is served on that person or at a later time specified in the notice (even though it is not published).
+
+(6) Service may be done in any way the chief technical officer or management agency considers effective and appropriate.
 
 1967 No 50 ss 13A, 29; 1969 No 53 ss 13, 16, 30, 31; 1982 No 42 s 79
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The notice is made by giving public notice in accordance with subsection (2) or (3). There are no further publication requirements | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 131(2): amended, on 8 July 2003, by [section 23](../2003/38-biosecurity-amendment-act-2003.md#DLM199756) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 131(3)(b): replaced, on 26 November 1997, by [section 90](../1997/89-biosecurity-amendment-act-1997.md#DLM416583) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 131(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 131(4): amended, on 28 October 2021, by [regulation 17](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508165) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 131(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 131(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7709,7 +7970,10 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 (1) The Governor-General may from time to time, on the recommendation of the responsible Minister, by Order in Council impose a levy payable to the Director-General for the purposes of wholly or partially funding a service provided or function performed by the department for the purposes of this Act.
 
-(2) A levy order made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 (3) The fact that [Part 5A](#DLM4758162) provides for levies to be made to fund readiness or response activities does not prevent this section imposing a levy to which both the following apply:
 
@@ -7718,10 +7982,20 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 1967 No 50 s 107
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 137(1): amended, on 8 July 2003, by [section 25](../2003/38-biosecurity-amendment-act-2003.md#DLM199758) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 137(2): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 137(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 137(3): inserted, on 18 September 2012, by [section 57](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388428) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -7730,17 +8004,13 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 #### 138 Orders are confirmable instruments
 
-The explanatory note of a levy order made under [section 137](#DLM316373) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 138: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 138: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM316376"></a>
 
@@ -7808,16 +8078,24 @@ The Minister shall not recommend the making of an order under [section 137](#DLM
 
 (5) A levy order must not be made in respect of the costs that are otherwise recovered or otherwise to be recovered under this Act or the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502).
 
-(6) A levy order made under this section—
-
-- (a) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) To avoid doubt, this section does not limit [section 135](#DLM316371) or [137](#DLM316373).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 140AA: inserted, on 28 May 2015, by [section 5](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477614) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 140AA(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8673,9 +8951,9 @@ In [sections 142M to 142S](#DLM4759433),—
 
 #### 142S Effect of other enactments
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated in a biosecurity document.
+(1) [Sections 69 to 100](../2019/58-legislation-act-2019.md#DLM7298353) of the Legislation Act 2019 do not apply to material incorporated in a biosecurity document.
 
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material, but the requirement in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) to present a disallowable instrument to the House of Representatives does not apply to material incorporated in regulations.
+(2) [Subparts 1](../2019/58-legislation-act-2019.md#DLM7298428) and [2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019 apply to secondary legislation under this Act that incorporates material, but the requirement in [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of that Act does not apply to the material incorporated in the secondary legislation.
 
 (3) [Sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015 are not affected by [sections 142L to 142R](#DLM4759419).
 
@@ -8683,7 +8961,8 @@ In [sections 142M to 142S](#DLM4759433),—
 
 - Section 142S: inserted, on 18 September 2012, by [section 59](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388430) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 142S(1): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 142S(2): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 142S(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 142S(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 142S(3): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
@@ -8745,19 +9024,36 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 #### 145 Emergency powers
 
-(1) The Minister may, in the area or areas in which a declaration of biosecurity emergency is in force, take such measures, and do all such acts and things and give all such directions, and require all such acts to be done or not to be done, as the Minister believes on reasonable grounds to be necessary or desirable for the purpose of eradicating or managing the organism in respect of which the emergency has been declared.
+(1) The Minister may, in the area or areas in which a declaration of biosecurity emergency is in force by notice, take such measures, and do all such acts and things and give all such directions, and require all such acts to be done or not to be done, as the Minister believes on reasonable grounds to be necessary or desirable for the purpose of eradicating or managing the organism in respect of which the emergency has been declared.
 
 (2) Without prejudice to the generality of the powers conferred by subsection (1), the Minister, or any person authorised by the Minister for the purpose, may require the owner of any goods or premises or craft (being a craft registered in New Zealand, or chartered by a company (within the meaning of [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993)) that is anywhere in New Zealand and that the Minister or person authorised by the Minister believes on reasonable grounds to be necessary or would be of assistance in eradicating or limiting the spread of the organism to transfer the goods to or permit the premises or craft to be used for a specified period by the Minister or any other person.
 
+(3) A notice under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) comes into force when it is made, even if it is not yet published.
+
 1967 No 50 ss 30, 31; 1970 No 151 [s 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 145(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 145(1): amended, on 18 September 2012, by [section 62(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388454) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 145(1): amended, on 26 November 1997, by [section 98](../1997/89-biosecurity-amendment-act-1997.md#DLM416598) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 145(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 145(2): amended, on 18 September 2012, by [section 62(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388454) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 145(2): amended, on 26 November 1997, by [section 98](../1997/89-biosecurity-amendment-act-1997.md#DLM416598) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 145(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8783,12 +9079,13 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 (6) A resolution revoking a declaration has effect from the time of the resolution or a later time specified in the resolution.
 
-(7) An extension under subsection (2)(b) or a revocation under subsection (5)(b) must be published as provided in [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+(7) An extension under subsection (2)(b) or a revocation under subsection (5)(b) must be published under [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 (and [section 120(2)](../2019/58-legislation-act-2019.md#DLM7298437) of that Act applies to the extension or revocation for that purpose).
 
 <details><summary>Amendment history</summary>
 
 - Section 146: replaced, on 18 September 2012, by [section 63](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388455) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 146(7): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 146(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8863,9 +9160,24 @@ The purpose of this Part is to provide for the effective prevention, eradication
 - (e) *\[Repealed\]*
 - (f) prescribe procedures for arbitration or resolution of disputes.
 
-(4) A biosecurity emergency regulation comes into force at the time at which the regulation is made, or the time specified in the regulation, whichever is the later.
+(4) The following apply to biosecurity emergency regulations:
 
-(5) The responsible Minister shall lay all biosecurity emergency regulations before the House of Representatives not later than the second sitting day after they are made.
+- (a) they are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+- (b) they commence when the regulations are made or at a later time specified in the regulations, even if they are not yet published:
+- (c) they must be presented to the House of Representatives no later than the second sitting day after they are made:
+- (d) they must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+(5) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8876,6 +9188,8 @@ The purpose of this Part is to provide for the effective prevention, eradication
 - Section 150(3)(c): repealed, on 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)(d): repealed, on 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)(e): repealed, on 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 150(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 150(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8883,17 +9197,13 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 #### 151 Emergency regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 150](#DLM316704) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 151: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 151: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM316708"></a>
 
@@ -10682,11 +10992,44 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 (24) The Governor-General may from time to time, by Order in Council, make regulations providing for matters that are contemplated by this Act or necessary to give it full effect or necessary for its administration.
 
+**Regulations are secondary legislation**
+
+(25) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(26) If regulations under subsection (12)(e) authorise a person to waive or remit costs, in whole or in part,—
+
+- (a) the instrument by which the power is exercised is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (25)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (26)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (25) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 165: replaced, on 18 September 2012, by [section 78](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388523) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 165(1A): inserted, on 24 June 2014, by [section 14](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965837) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 165(12A): inserted, on 15 February 2014, by [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
+- Section 165(25) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 165(25): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 165(26): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 165(26): amended, on 28 October 2021, by [regulation 18](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507300) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -10694,15 +11037,28 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 #### 165A Regulations relating to definition of Ministry-related border management function in section 41A(1)
 
-The Governor-General may, by Order in Council, make regulations specifying any Act to be an Act for the purposes of the definition of **Ministry-related border management function** in [section 41A(1)](#DLM4417002).
+(1) The Governor-General may, by Order in Council, make regulations specifying any Act to be an Act for the purposes of the definition of **Ministry-related border management function** in [section 41A(1)](#DLM4417002).
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 165A: inserted, on 6 April 2012, by [section 5](../2012/26-biosecurity-amendment-act-2012.md#DLM4330644) of the Biosecurity Amendment Act 2012 (2012 No 26).
 - Section 165A heading: amended, on 24 June 2014, by [section 15(1)(a)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 165A heading: amended, on 24 June 2014, by [section 15(1)(b)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 165A: amended, on 24 June 2014, by [section 15(2)(a)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 165A: amended, on 24 June 2014, by [section 15(2)(b)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 165A(1): amended, on 24 June 2014, by [section 15(2)(a)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 165A(1): amended, on 24 June 2014, by [section 15(2)(b)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 165A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10710,7 +11066,9 @@ The Governor-General may, by Order in Council, make regulations specifying any A
 
 #### 166 General provisions as to regulations
 
-(1) Any regulation made under this Act may apply generally or may apply or be applied from time to time by the Minister by notice in the *Gazette* within any specified district or region of any local authority or within any specified part of New Zealand or may apply to any specified category or categories of persons.
+(1) Any regulation made under this Act may apply generally or may apply or be applied from time to time by the Minister by notice within any specified district or region of any local authority or within any specified part of New Zealand or may apply to any specified category or categories of persons.
+
+(2) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (2) *\[Repealed\]*
 
@@ -10734,11 +11092,39 @@ The Governor-General may, by Order in Council, make regulations specifying any A
 
 from any requirement of those regulations, or any other regulations made under this Act, if satisfied that, in the circumstances, the imposition of the requirement on that conveyance, those conveyances, that place, those places, that person, or those persons, is not necessary.
 
+(5) If regulations made under this Act authorise the granting of an exemption under subsection (4)(b), (d), or (f),—
+
+- (a) the instrument granting an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
 1967 No 50 s 107
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 166(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 166(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 166(2): repealed, on 18 September 2012, by [section 79](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388525) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 166(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11810,10 +12196,7 @@ Section 162A of the principal Act, as it was immediately before its repeal by se
 
 (2) The Governor-General may, by Order in Council, extend the period referred to in subsection (1).
 
-(3) The order—
-
-- (a) is a regulation for the purposes of the Regulations (Disallowance) Act 1989; and
-- (b) is a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+(3) The order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (4) Subsections (5) to (7) apply to a permit, licence, or other authority (**permission**) that—
 
@@ -11827,21 +12210,33 @@ Section 162A of the principal Act, as it was immediately before its repeal by se
 
 (7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
 
-**Reprints notes**
+<details><summary>Amendment history</summary>
+
+- Section 92(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Biosecurity Act 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 17](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508165), [18](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507300)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -11862,8 +12257,6 @@ Intelligence and Security Act 2017 (2017 No 10): [section 244](../2017/10-intell
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
-
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
