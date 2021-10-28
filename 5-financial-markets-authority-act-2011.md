@@ -9,17 +9,17 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -54,7 +54,7 @@ The purpose of this Act is to—
 
 #### 4 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **associate member** means a member appointed under [section 11(1)](#DLM3231071)
 
@@ -87,7 +87,7 @@ In this Act, unless the context otherwise requires,—
   - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013); or
   - (ii) a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
   - (iii) a person who was previously a person referred to in any of paragraphs (a), (b), or (c)(i) or (ii), in respect of any action, event, or circumstance while the person was such a person; but
-- (d) does not include any class or classes of persons declared by the Governor-General by Order in Council not to be financial markets participants
+- (d) does not include any class or classes of persons declared by the Governor-General by Order in Council not to be financial markets participants (*see* subsection (2))
 
 **financial products** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
 
@@ -128,27 +128,41 @@ In this Act, unless the context otherwise requires,—
 
 **regulated product** has the same meaning as in [section 41(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013.
 
+(2) An order under paragraph (d) of the definition of financial markets participant in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 4 **dealing**: inserted, on 1 December 2014, by [section 63(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **dealings in securities**: repealed, on 1 December 2014, by [section 63(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **financial markets participant** paragraph (a): amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 4 **financial markets participant** paragraph (b)(i): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **financial markets participant** paragraph (b)(ii): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **financial markets participant** paragraph (b)(iii): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **financial markets participant** paragraph (b)(iiia): inserted, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **financial markets participant** paragraph (b)(iiib): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Section 4 **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 4 **financial markets participant** paragraph (c)(i): replaced, on 1 December 2014, by [section 63(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **financial products**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **involved in a contravention**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **issuer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **law enforcement or regulatory agency** paragraph (i): inserted, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 4 **offeror**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **product holder**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **regulated offer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **regulated product**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 **securities**: repealed, on 1 December 2014, by [section 63(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **dealing**: inserted, on 1 December 2014, by [section 63(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **dealings in securities**: repealed, on 1 December 2014, by [section 63(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial markets participant** paragraph (a): amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4(1) **financial markets participant** paragraph (b)(i): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial markets participant** paragraph (b)(ii): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial markets participant** paragraph (b)(iii): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial markets participant** paragraph (b)(iiia): inserted, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial markets participant** paragraph (b)(iiib): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 4(1) **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(1) **financial markets participant** paragraph (c)(i): replaced, on 1 December 2014, by [section 63(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial markets participant** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(1) **financial products**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **involved in a contravention**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **issuer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **law enforcement or regulatory agency** paragraph (i): inserted, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4(1) **offeror**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **product holder**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **regulated offer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **regulated product**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **securities**: repealed, on 1 December 2014, by [section 63(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1380,11 +1394,48 @@ Nothing in this Part limits the [Privacy Act 2020](../2020/31-privacy-act-2020.m
 - (b) prescribing the amounts of those fees and charges or the manner in which those fees and charges are to be calculated:
 - (c) authorising the FMA to require payment of any costs incurred by the FMA in connection with an application or a request referred to in paragraph (a)(ii).
 
-(2) Any Order in Council made under subsection (1) may authorise the FMA to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee, charge, or cost payable in relation to any person or class of persons.
+(2) Regulations under subsection (1) may authorise the FMA to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee, charge, or cost payable in relation to any person or class of persons.
 
 (3) The FMA may refuse to perform or exercise a function, power, or duty until the prescribed fee, charge, or cost is paid.
 
 (4) Any fee, charge, or cost payable to the FMA is recoverable by the FMA in any court of competent jurisdiction as a debt due to the FMA.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations authorise the FMA under subsection (2) to grant a refund or waiver,—
+
+- (a) the instrument granting the refund or waiver is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(6): amended, on 28 October 2021, by [regulation 51(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508193) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 67(6)(a): amended, on 28 October 2021, by [regulation 51(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508193) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 <a id="DLM3231763"></a>
 
@@ -1430,9 +1481,38 @@ Nothing in this Part limits the [Privacy Act 2020](../2020/31-privacy-act-2020.m
 - (a) each levy payment is paid into a Crown Bank Account and is separately accounted for; or
 - (b) by the 20th day of the month after the month in which the FMA or other person receives a levy payment, the levy payment is paid into a Crown Bank Account.
 
+(11) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(12) If regulations authorise a person to grant waivers or refunds referred to in subsection (6)(j),—
+
+- (a) an instrument granting a waiver or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (11)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (12)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (11) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 68(10): replaced, on 1 April 2014, by [section 71](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561325) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 68(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 68(12): inserted, on 28 October 2021, by [regulation 52](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506586) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -3830,23 +3910,29 @@ Clause 7 of Part 1 of the [Schedule](https://github.com/joshmcarthur/nz-legislat
 
 Clause 1 of Part 2 of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Markets Authority Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Financial Markets Authority Act 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 51](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508193), [52](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506586)
 
 Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
