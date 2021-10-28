@@ -9,9 +9,13 @@ assent: "1924-09-29"
 
 # Rhodes Memorial Convalescent Home Act 1924
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1924/5-rhodes-memorial-convalescent-home-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1924/5-rhodes-memorial-convalescent-home-act-1924.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1924/5-rhodes-memorial-convalescent-home-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/private/1924/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1924/5-rhodes-memorial-convalescent-home-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1924/5-rhodes-memorial-convalescent-home-act-1924.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1924/5-rhodes-memorial-convalescent-home-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/private/1924/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 29 September 1924
+
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to incorporate the Committee of Management of the Rhodes Memorial Convalescent Home.
 
@@ -73,7 +77,28 @@ The Committee shall have and may exercise all and singular the powers and author
 
 #### 8 Power to make regulations
 
-The Committee shall, in addition to making regulations for the election of its successors in office, have power to make all such regulations as it may deem necessary for the continuity, maintenance, improvement, and good government of the home, and on such regulations being approved by the Governor-General in Council the same shall have the same force and effect as if they had been incorporated in this Act.
+(1) The Committee shall, in addition to making regulations for the election of its successors in office, have power to make all such regulations as it may deem necessary for the continuity, maintenance, improvement, and good government of the home, and on such regulations being approved by the Governor-General in Council the same shall have the same force and effect as if they had been incorporated in this Act.
+
+(2) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commence in accordance with subsection (1), even if they are not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM94032"></a>
 
@@ -88,3 +113,17 @@ As from the date of the passing of this Act all that the moneys, goods, furnitur
 ALL that parcel of land, containing by admeasurement 26 acres 1 rood 34 perches, more or less, being part of rural sections numbered 562 and 1335, situate in the Christchurch district, in the Provincial District of Canterbury: commencing at a point on the south-east side of the Hill Road, the said point being the northernmost corner of rural section numbered 562; thence easterly along the north-eastern boundary of that section a distance of 7 chains 93.5 links to its junction with the Dyer's Pass Road; and thence following south-westerly along that road distances on an average of 25 chains 65 links; and from thence through section numbered 1335 at a bearing of 166° 03′, 11 chains 20.2 links; and from thence at a bearing of 164° 04′, 6 chains 31.4 links; and from thence north-westerly along section numbered 551 to the Hill Road before mentioned; and from thence by a line in continuation of the last-mentioned line to the River Heathcote Road; and from thence returning along the north-eastern boundary of section numbered 562 to the commencing-point: be all the aforesaid linkages more or less.
 
 And also all that parcel of land, situate in the Christchurch district aforesaid, containing by admeasurement 16 perches, more or less, being the rural section numbered 815 on the map of the Chief Surveyor setting out and describing the rural land in the Christchurch district aforesaid.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Rhodes Memorial Convalescent Home Act 1924 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
