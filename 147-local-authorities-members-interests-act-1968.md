@@ -9,17 +9,17 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 18 December 1968
 
 **Commencement:** 18 December 1968
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -54,12 +54,25 @@ This Act may be cited as the Local Authorities (Members' Interests) Act 1968.
 
 (3) The Governor-General may from time to time, by Order in Council, amend [Schedule 1](#DLM390061) by including therein the name of any class of local authorities or public bodies or the name of any specified local authority or public body.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1954 No 49 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **incorporated company**: amended, on 1 July 1997, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993 (1993 No 126).
 - Section 2(1) **partner**: inserted, on 13 October 2007, by [section 4(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -180,7 +193,25 @@ provided that nothing in this subsection shall apply with respect to the spouse 
 
 (2) Every person whose office is vacated pursuant to subsection (1) shall thereby be disqualified for being elected or appointed as a member of the local authority or committee, as the case may be, until the next general or ordinary election or appointment, as the case may be, of members thereof.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1954 No 49 s 4
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM390046"></a>
 
@@ -296,11 +327,24 @@ shall be entitled to take part in the discussion before that body, or any commit
 - (a) the office of the member shall be vacated; and
 - (b) the vacancy shall be deemed an extraordinary vacancy, and shall be dealt with in the manner (if any) provided by law for dealing with extraordinary or casual vacancies in the membership of that local authority or committee. If no provision exists for dealing with extraordinary or casual vacancies, the vacancy may be dealt with in such manner as the Governor-General, by Order in Council, prescribes.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1954 No 49 s 5(2); 1957 No 60 s 2(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -513,7 +557,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | The New Zealand Wheat Board | Wheat Board Act 1965 (1965 No 60) |
 |  |  |
-| The Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board | Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
+| The Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Board | Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
 |  |  |
 | The North Shore Drainage Board | North Shore Drainage Act 1963 (1963 No 15 (L)) |
 |  |  |
@@ -551,7 +595,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 - Schedule 1 Part 2: amended, on 6 May 2003, by [section 36](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM87708) of the Masterton Trust Lands Act 2003 (2003 No 1 (L)).
 - Schedule 1 Part 2: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Schedule 1 Part 2: amended, on 1 October 2002, by [section 5(3)](../2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
-- Schedule 1 Part 2: amended, on 1 April 2000, by [section 28(2)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260271) of the Museum of Transport and Technology Act 2000 (2000 No 1 (P)).
+- Schedule 1 Part 2: amended, on 1 April 2000, by [section 28(2)](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119840) of the Museum of Transport and Technology Act 2000 (2000 No 1 (P)).
 - Schedule 1 Part 2: amended, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 1 Part 2: amended, on 8 October 1998, by [section 20(2)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
 - Schedule 1 Part 2: amended, on 17 July 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/112-local-authorities-members-interests-order-1997.md#DLM233555) of the Local Authorities (Members' Interests) Order 1997 (SR 1997/112).
@@ -581,7 +625,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 - Schedule 1 Part 2: amended, on 22 October 1981, pursuant to section 2(3) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Schedule 1 Part 2: amended, on 22 October 1981, pursuant to section 3(4) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Schedule 1 Part 2: amended, on 13 January 1981, by section 3(2) of the New Zealand Film Commission Amendment Act 1980 (1980 No 125).
-- Schedule 1 Part 2: amended, on 1 December 1978, by [section 4(8)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) of the New Zealand Airways Corporation Dissolution Act 1978 (1978 No 48).
+- Schedule 1 Part 2: amended, on 1 December 1978, by [section 4(8)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) of the New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48).
 - Schedule 1 Part 2: amended, on 12 October 1978, by section 16 of the Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978 (1978 No 29).
 - Schedule 1 Part 2: amended, on 21 December 1977, by [section 14(2)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8884) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
 - Schedule 1 Part 2: amended, on 1 February 1977, by section 101(2) of the Broadcasting Act 1976 (1976 No 132).
@@ -831,21 +875,25 @@ Local Authorities (Members' Contracts) Order 1963 (SR 1963/53)
 
 Local Authorities (Members' Contracts) Order 1965 (SR 1965/130)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Local Authorities (Members' Interests) Act 1968 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Local Authorities (Members' Interests) Act 1968 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
@@ -891,7 +939,7 @@ Museum of Transport and Technology Act 2000 (2000 No 1 (P)): [section 28(2)](../
 
 Children's Health Camps Board Dissolution Act 1999 (1999 No 141): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md)
 
-Local Authorities (Members' Interests) Order 1997 (SR 1997/112)
+[Local Authorities (Members' Interests) Order 1997](../../../secondary-legislation/pco-drafted/1997/112-local-authorities-members-interests-order-1997.md#DLM233550) (SR 1997/112)
 
 Auckland War Memorial Museum Act 1996 (1996 No 4 (L)): [section 32(2)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83638)
 
@@ -931,7 +979,7 @@ School Trustees Act 1989 (1989 No 3): section 24(2)
 
 Local Authorities (Members’ Interests) Amendment Act 1988 (1988 No 197)
 
-Testing Laboratory Registration Amendment Act 1988 (1988 No 167): section 13
+Testing Laboratory Registration Amendment Act 1988 (1988 No 167): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md)
 
 Wool Testing Authority Dissolution Act 1988 (1988 No 166): section 21
 
@@ -1019,7 +1067,7 @@ National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11): section 31
 
 Wellington Regional Water Board Act 1972 (1972 No 3 (L)): [sections 120(1)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70937), [123(4)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70940)
 
-Local Authorities (Members' Interests) Order 1971 (SR 1971/111)
+[Local Authorities (Members' Interests) Order 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1971/111-local-authorities-members-interests-order-1971.md) (SR 1971/111)
 
 Agricultural Pests Destruction Amendment Act 1971 (1971 No 74): section 5(4)
 
