@@ -9,7 +9,7 @@ assent: "1962-11-07"
 
 # Forestry Encouragement Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/20-farm-forestry-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/20-farm-forestry-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/20-farm-forestry-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/20/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/20-farm-forestry-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/20-farm-forestry-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/20-farm-forestry-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/20/en/2021-10-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 28 October 2021
 
