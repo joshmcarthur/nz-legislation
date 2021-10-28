@@ -9,17 +9,17 @@ assent: "1990-07-03"
 
 # Wellington Airport Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/56-wellington-airport-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/56-wellington-airport-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/56-wellington-airport-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/56/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/56-wellington-airport-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/56-wellington-airport-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/56-wellington-airport-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/56/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 3 July 1990
 
 **Commencement:** 3 July 1990
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -72,9 +72,9 @@ In this Act, unless the context otherwise requires,—
 
 **Ministers** means the Minister of Finance and the Minister for State-Owned Enterprises acting on behalf of the Crown
 
-**vesting day** means the date specified in the first [Order in Council](../../../secondary-legislation/pco-drafted/1990/293-wellington-airport-vesting-order-1990.md#DLM142342) made by the Governor-General under [section 7](#DLM212340).
+**vesting day** means the date specified in the first Order in Council made by the Governor-General under [section 7](#DLM212340).
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 2](../1987/195-auckland-airport-act-1987.md#DLM125376); 1988 No 18 s 2
+1987 No 195 [s 2](../1987/195-auckland-airport-act-1987.md#DLM125376); 1988 No 18 s 2
 
 <details><summary>Amendment history</summary>
 
@@ -88,7 +88,7 @@ In this Act, unless the context otherwise requires,—
 
 This Act shall bind the Crown.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 3](../1987/195-auckland-airport-act-1987.md#DLM125616)
+1987 No 195 [s 3](../1987/195-auckland-airport-act-1987.md#DLM125616)
 
 <a id="DLM212331"></a>
 
@@ -113,7 +113,7 @@ This Act shall bind the Crown.
 
 (8) Nothing in section 134 of the Companies Act 1955 or [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966 applies to the company.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 4](../1987/195-auckland-airport-act-1987.md#DLM125617); [1988 No 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) [s 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md)
+1987 No 195 [s 4](../1987/195-auckland-airport-act-1987.md#DLM125617); 1988 No 128 [s 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -170,7 +170,7 @@ and shall cease to have effect upon the transfer of any equity securities in the
 
 <details><summary>Amendment history</summary>
 
-- Section 5: expired, on 1 May 1992, by clause 2 of the Wellington Airport Act Order 1992 (SR 1992/67).
+- Section 5: expired, on 1 May 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/67-wellington-airport-act-order-1992.md) of the Wellington Airport Act Order 1992 (SR 1992/67).
 
 </details>
 
@@ -183,6 +183,24 @@ and shall cease to have effect upon the transfer of any equity securities in the
 (1) [Section 5](#DLM212337) shall expire with the close of the date appointed for its expiry by the Governor-General by Order in Council.
 
 (2) Nothing in [section 4](#DLM212331) shall limit the persons who may subscribe for, hold, acquire, or dispose of any equity securities or debt securities issued by the company on or after the expiry of [section 5](#DLM212337).
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM212340"></a>
 
@@ -228,14 +246,14 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (10) Land to which any assets are fixed, and land under or over which are any assets, may vest in the company under this Act notwithstanding that no interest in the assets also vests in the company under this Act and in any such case the asset and the land shall be regarded as separate assets each capable of separate ownership.
 
-(11) An Order in Council made under subsection (3) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(11) *\[Repealed\]*
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 7](../1987/195-auckland-airport-act-1987.md#DLM125631); 1988 No 18 s 3
+1987 No 195 [s 7](../1987/195-auckland-airport-act-1987.md#DLM125631); 1988 No 18 s 3
 
 <details><summary>Amendment history</summary>
 
 - Section 7(2)(d): amended, on 1 February 1998, by [section 3](../1996/95-wellington-airport-amendment-act-1996.md#DLM403242) of the Wellington Airport Amendment Act 1996 (1996 No 95).
-- Section 7(11): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 7(11): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -269,7 +287,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (7) Where by virtue of this Act any land vests in the company the land shall vest in the company for an estate in fee simple subject to all leases, agreements to lease, and easements existing in respect of any part of that land immediately before the land vests in the company but otherwise freed and discharged from all trusts and reservations affecting it.
 
-[1986 No 124](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) [s 24(3)](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); [1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 7](../1987/195-auckland-airport-act-1987.md#DLM125631)
+1986 No 124 [s 24(3)](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); 1987 No 195 [s 7](../1987/195-auckland-airport-act-1987.md#DLM125631)
 
 <details><summary>Amendment history</summary>
 
@@ -293,7 +311,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (3) Nothing in the Local Authorities (Employment Protection) Act 1963 (as applied by subsection (1)) shall affect any rights or liabilities under any provident, benefit, superannuation, or retirement fund or scheme of any person to whom that Act applies.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 8](../1987/195-auckland-airport-act-1987.md#DLM125633)
+1987 No 195 [s 8](../1987/195-auckland-airport-act-1987.md#DLM125633)
 
 <a id="DLM212345"></a>
 
@@ -303,7 +321,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (2) Nothing in subsection (1) limits or affects the liability of any person for breach of the joint venture agreement by reason of any act or omission before the vesting day.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 9](../1987/195-auckland-airport-act-1987.md#DLM125634)
+1987 No 195 [s 9](../1987/195-auckland-airport-act-1987.md#DLM125634)
 
 <a id="DLM212346"></a>
 
@@ -339,7 +357,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (12) Any amount paid on redemption of such securities or on the sale or other disposition of such securities and any interest received in respect of such securities, may, notwithstanding the Civil Aviation Act 1964, any other enactment, rule of law, deed or agreement, be used for such purposes as the Council thinks fit.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 10(1)–(4)](../1987/195-auckland-airport-act-1987.md#DLM125635), [(6)–(13)](../1987/195-auckland-airport-act-1987.md#DLM125635)
+1987 No 195 [s 10(1)–(4), (6)–(13)](../1987/195-auckland-airport-act-1987.md#DLM125635)
 
 <details><summary>Amendment history</summary>
 
@@ -366,7 +384,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 - (b) enter into, or grant, any lease, licence, concession or other franchise agreement or arrangement of more than 12 months duration relating to an airport asset; or
 - (c) extend the term of any lease, licence, concession or other franchise agreement or arrangement relating to an airport asset for a period exceeding 12 months.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 12](../1987/195-auckland-airport-act-1987.md#DLM125640)
+1987 No 195 [s 12](../1987/195-auckland-airport-act-1987.md#DLM125640)
 
 <a id="DLM212348"></a>
 
@@ -376,7 +394,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (2) All information required to be made available under this section shall be made available in a form in which it may be readily understood.
 
-[1987 No 195](../1987/195-auckland-airport-act-1987.md#DLM125370) [s 13](../1987/195-auckland-airport-act-1987.md#DLM125641)
+1987 No 195 [s 13](../1987/195-auckland-airport-act-1987.md#DLM125641)
 
 <details><summary>Amendment history</summary>
 
@@ -384,23 +402,25 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Wellington Airport Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Wellington Airport Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
