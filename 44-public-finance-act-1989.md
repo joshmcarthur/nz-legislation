@@ -9,17 +9,17 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 26 July 1989
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -548,9 +548,22 @@ This Act shall bind the Crown.
   - (i) the trust has been wound up; or
   - (ii) the Crown no longer has the power to appoint a majority of the trustees.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3A: replaced, on 18 July 2013, by [section 7](../2013/50-public-finance-amendment-act-2013.md#DLM5326050) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 3A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -574,9 +587,22 @@ This Act shall bind the Crown.
 - (a) the company has been removed from the register of companies kept under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (b) the company no longer meets the criteria set out in subsection (1)(a).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3AB: inserted, on 18 July 2013, by [section 7](../2013/50-public-finance-amendment-act-2013.md#DLM5326050) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 3AB(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -584,11 +610,24 @@ This Act shall bind the Crown.
 
 #### 3B Power to amend Schedule 5 to reflect name changes
 
-The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to replace the name of any company in recognition of a change in its name.
+(1) The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to replace the name of any company in recognition of a change in its name.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 30 June 2012, by [section 6](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538217) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 3B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -605,9 +644,22 @@ The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to
 
 (3) An Order in Council may be made under this section only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that 100% of the issued ordinary shares in the company are held by Ministers of the Crown on behalf of the Crown.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3C: inserted, on 30 June 2012, by [section 6](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538217) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 3C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -615,11 +667,24 @@ The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to
 
 #### 3D Power to amend Schedule 6 to reflect name changes
 
-The Governor-General may, by Order in Council, on the recommendation of the Minister following consultation with the person with statutory responsibility for performing or exercising the rights, powers, and duties of the legal entity, amend [Schedule 6](#DLM163731) to replace the name of an entity in recognition of a change to its name.
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister following consultation with the person with statutory responsibility for performing or exercising the rights, powers, and duties of the legal entity, amend [Schedule 6](#DLM163731) to replace the name of an entity in recognition of a change to its name.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 3D: inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Section 3D(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1148,10 +1213,23 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 **permanent appropriation** means an appropriation authorised by a permanent legislative authority.
 
+(6) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 15D: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 15D(2)(a): amended, on 7 August 2020, by [section 9](../2020/41-public-finance-amendment-act-2020.md#LMS378277) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 15D(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1642,10 +1720,23 @@ Section 19BA is repealed at the close of 30 June 2021
 - (a) an appropriation for 1 category of output expenses:
 - (b) a multi-category appropriation that includes only categories of output expenses.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 26A: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 26A(4): inserted, on 8 September 2018, by [section 83](../2018/27-statutes-amendment-act-2018.md#DLM7227176) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 26A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5986,9 +6077,21 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (5) Any instructions issued under this section for the purposes of [section 81(1)(ba)](#DLM163155) must be consistent, in the opinion of the Minister, with generally accepted accounting practice and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those instructions.
 
-(6) Instructions issued under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) Instructions under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(7) The Minister must notify the instructions in the *Gazette*, and publish them on the Internet, as soon as practicable after issuing them.
+(7) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on the Internet |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5999,7 +6102,8 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - Section 80A(4): replaced, on 18 July 2013, by [section 47(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 80A(4): amended, on 7 August 2020, by [section 36(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 80A(4): amended, on 7 August 2020, by [section 36(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
-- Section 80A(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 80A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 80A(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6032,7 +6136,19 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (4) Any regulations made under this section must be consistent, in the opinion of the Minister, with generally accepted accounting practice, and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those regulations.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1977 No 65 s 113(1), (1A), (3); 1986 No 67 s 9
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6051,6 +6167,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - Section 81(1)(bd): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 81(4): added, on 25 January 2005, by [section 26(5)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 81(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6071,7 +6188,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (5) In the case of regulations or instructions to which subsection (1)(b) applies, the Minister may recommend that the regulations be made or may issue the instructions only after they have been approved by resolution of the House of Representatives.
 
-(6) The Minister must, as soon as practicable after issuing instructions to which subsection (1) applies, present them to the House of Representatives.
+(6) *\[Repealed\]*
 
 2001 No 10 [s 36](../2001/10-public-audit-act-2001.md#DLM88925)
 
@@ -6080,6 +6197,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - Section 82: substituted, on 25 January 2005, by [section 27](../2004/113-public-finance-amendment-act-2004.md#DLM328853) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 82(1)(a): amended, on 7 August 2020, by [section 38](../2020/41-public-finance-amendment-act-2020.md#LMS378313) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 82(1)(a): amended, on 18 July 2013, by [section 49](../2013/50-public-finance-amendment-act-2013.md#DLM5326324) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 82(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6620,6 +6738,14 @@ This Act comes into force on 25 January 2005.
 
 (4) In this section, **existing provisions of the principal Act** means the provisions of the principal Act that were in force immediately before the commencement of this Act.
 
+(5) An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 32(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS6173"></a>
 
 #### 33 Reporting obligations in respect of financial year
@@ -6655,29 +6781,41 @@ This Act comes into force on 25 January 2005.
 
 (2) Any transitional or savings provisions prescribed in regulations made under subsection (1) may be in addition to or in place of any of the provisions of sections 32 to 34.
 
+(3) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS6176"></a>
 
 #### 36 References in trust deeds to section 25 of principal Act
 
 Every reference to section 25 of the principal Act that is in a trust deed at the date of commencement of this section must be read as a reference to section 161 of the Crown Entities Act 2004.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Public Finance Act 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Public Finance (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511923) (LI 2021/177)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Public Finance (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433771) (LI 2020/304)
 
@@ -6738,8 +6876,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 [Public Finance Amendment Act 2013](../2013/50-public-finance-amendment-act-2013.md#DLM5326004) (2013 No 50)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679012) (SR 2012/250)
 
