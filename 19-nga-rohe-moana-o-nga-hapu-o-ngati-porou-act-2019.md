@@ -9,11 +9,19 @@ assent: "2019-05-29"
 
 # Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2019-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 29 May 2019
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -219,7 +227,7 @@ In this Act, unless the context otherwise requires,—
 
 **plan** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**prohibition or restriction**, in relation to a wāhi tapu or wāhi tapu area, means a prohibition or restriction imposed by the *Gazette* notice, court order, or agreement by which the wāhi tapu or wāhi tapu area is recognised
+**prohibition or restriction**, in relation to a wāhi tapu or wāhi tapu area, means a prohibition or restriction imposed by the notice, court order, or agreement by which the wāhi tapu or wāhi tapu area is recognised
 
 **proposed plan** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
@@ -265,7 +273,7 @@ In this Act, unless the context otherwise requires,—
 
 **wāhi tapu** or **wāhi tapu area** means a wāhi tapu or wāhi tapu area recognised in relation to 1 or more hapū of ngā hapū o Ngāti Porou—
 
-- (a) by a *Gazette* notice published under [section 103](#LMS16941); or
+- (a) by a notice published under [section 103](#LMS16941); or
 - (b) by a court order made under [section 109](#LMS16947); or
 - (c) under [clause 1](#LMS16681) of Schedule 1
 
@@ -277,6 +285,13 @@ In this Act, unless the context otherwise requires,—
 **wildlife matter** means the body or a part of the body of dead wildlife
 
 **working day** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+<details><summary>Amendment history</summary>
+
+- Section 9 **prohibition or restriction**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9 **wāhi tapu** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16771"></a>
 
@@ -967,7 +982,7 @@ In this subpart,—
 - (h) provide for fisheries management committees to propose bylaws for any of the following areas that are covered by a fisheries management plan:
   - (i) a customary marine title area:
   - (ii) an area of the New Zealand fisheries waters in the relevant area of interest of Ngāti Porou:
-- (i) provide for the Minister of Fisheries to consider and, by notice in the *Gazette*, make bylaws that are proposed by a fisheries management committee, after the Minister satisfies the relevant requirements in the deed of agreement:
+- (i) provide for the Minister of Fisheries to consider and make bylaws that are proposed by a fisheries management committee, after the Minister satisfies the relevant requirements in the deed of agreement:
 - (j) provide for record keeping, document management, and reporting requirements for fisheries management plans, written and oral authorisations, and bylaws to which this subsection applies:
 - (k) provide for offences, defences, and penalties:
 - (l) provide, in certain situations, for arrangements (as defined in [section 51(7)](#LMS16844)) that are made under the Fisheries (Kaimoana Customary Fishing) Regulations 1998 within the customary fishing area of ngā hapū o Ngāti Porou in respect of ngā hapū o Ngāti Porou to be treated as arrangements under the regulations made under this section:
@@ -984,8 +999,19 @@ In this subpart,—
 
 - (a) [section 186(3)(a) to (c)](../1996/88-fisheries-act-1996.md#DLM397972) of that Act applies to bylaws made under the regulations as if—
   - (i) it referred to persons (including individuals and bodies corporate), not merely individuals; but
-  - (ii) it provided that the bylaws allow a person to take fisheries resources for the purpose of sustaining the functions of a marae in accordance with an authorisation granted for that purpose by a fisheries management committee; and
-- (b) the notice in the *Gazette* for bylaws made under the regulations is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+  - (ii) it provided that the bylaws allow a person to take fisheries resources for the purpose of sustaining the functions of a marae in accordance with an authorisation granted for that purpose by a fisheries management committee.
+- (b) *\[Repealed\]*
+
+(7) For the status under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104) of regulations and bylaws under this section, *see* [section 186(4) and (5)](../1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 and [Schedule 3](58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(3)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(6)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(7): amended, on 28 October 2021, by [regulation 109](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504330) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 <a id="LMS16842"></a>
 
@@ -1741,7 +1767,7 @@ A customary marine title hapū may not charge for the exercise of its rights und
 
 (2) The public notice must be given by publishing a notice—
 
-- (a) in the *Gazette*; and
+- (a) under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104) (*see* subsection (5)); and
 - (b) in a newspaper circulating in the vicinity of the area covered by the agreement; and
 - (c) in any other way, if the Minister considers it desirable.
 
@@ -1751,7 +1777,7 @@ A customary marine title hapū may not charge for the exercise of its rights und
 - (b) name each hapū recognised as a protected customary activity hapū; and
 - (c) describe the boundaries of the area where each activity is performed; and
 - (d) describe any limitations on the scale, extent, or frequency of each activity; and
-- (e) state that, on and from the date of publication of the notice in the *Gazette*, each activity described in the notice is a protected customary activity.
+- (e) state that, on and from the date of publication of the notice under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104), each activity described in the notice is a protected customary activity.
 
 (4) The responsible Minister must give a copy of the notice to—
 
@@ -1763,19 +1789,44 @@ A customary marine title hapū may not charge for the exercise of its rights und
 - (f) the chief executive of Land Information New Zealand; and
 - (g) the Director-General.
 
-(5) The notice published in the *Gazette*—
+(5) A notice under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74(1)(a)](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • comply with subsection (2)(b) and (c) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 96(2)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96(3)(e): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16934"></a>
 
 #### 97 Effective date for protected customary activity agreement
 
-A protected customary activity described in a *Gazette* notice published under [section 96](#LMS16933)—
+A protected customary activity described in a notice published under [section 96](#LMS16933)—
 
-- (a) has effect on and from the date of publication of the notice; and
-- (b) ceases to have effect if the *Gazette* notice is revoked.
+- (a) has effect on and from the date of publication of the notice under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104); and
+- (b) ceases to have effect if the notice is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 97: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16935"></a>
 
@@ -1891,7 +1942,7 @@ The following activities cannot be recognised as protected customary activities:
 
 (2) The public notice must be given by publishing a notice—
 
-- (a) in the *Gazette*; and
+- (a) under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104) (*see* subsection (4)); and
 - (b) in a newspaper circulating in the vicinity of the wāhi tapu or wāhi tapu area; and
 - (c) in any other way, if the Minister considers it desirable.
 
@@ -1904,9 +1955,32 @@ The following activities cannot be recognised as protected customary activities:
   - (i) the individuals, or class of individuals, who are exempt when performing certain protected customary activities in relation to the wāhi tapu or wāhi tapu area; and
   - (ii) the protected customary activities that the individuals may perform; and
   - (iii) any conditions that apply to the performance of the protected customary activities; and
-- (e) state that, on and from the date of publication of the notice in the *Gazette*,—
+- (e) state that, on and from the date of publication of the notice under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104),—
   - (i) the wāhi tapu or wāhi tapu area is recognised; and
   - (ii) the specified prohibitions or restrictions are imposed, subject to any specified exemptions.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74(1)(a)](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • comply with subsection (2)(b) and (c) |  |
+|  | • Also, the chief executive of the Ministry of Justice must also comply with [section 129(c)](#LMS16981) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103(3)(e): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16942"></a>
 
@@ -1914,7 +1988,7 @@ The following activities cannot be recognised as protected customary activities:
 
 (1) The responsible Minister may, on application, agree the following with the 1 or more hapū of ngā hapū o Ngāti Porou in relation to which a particular wāhi tapu or wāhi tapu area has been recognised under this Act:
 
-- (a) to vary the recognition of the wāhi tapu or wāhi tapu area in respect of any matter specified in the *Gazette* notice by which it was recognised, including by adding, removing, or changing any prohibitions, restrictions, or exemptions; or
+- (a) to vary the recognition of the wāhi tapu or wāhi tapu area in respect of any matter specified in the notice by which it was recognised, including by adding, removing, or changing any prohibitions, restrictions, or exemptions; or
 - (b) to cancel the recognition of the wāhi tapu or wāhi tapu area.
 
 (2) An application may be made at any time after the commencement of this Act.
@@ -1926,6 +2000,12 @@ The following activities cannot be recognised as protected customary activities:
 
 (4) The responsible Minister may agree to vary the wāhi tapu or wāhi tapu area only if the Minister is satisfied that the evidence establishes the matters described by subsection (3)(b).
 
+<details><summary>Amendment history</summary>
+
+- Section 104(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS16943"></a>
 
 #### 105 Public notice for variation or cancellation of wāhi tapu or wāhi tapu area
@@ -1934,44 +2014,84 @@ The following activities cannot be recognised as protected customary activities:
 
 (2) The public notice must be given by publishing a notice—
 
-- (a) in the *Gazette*; and
+- (a) under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104) (*see* subsection (4)); and
 - (b) in a newspaper circulating in the vicinity of the wāhi tapu or wāhi tapu area; and
 - (c) in any other way, if the Minister considers it desirable.
 
 (3) The notice must,—
 
 - (a) for a variation, specify all of the information required to give effect to the variation, including the reasons for any additional or changed prohibitions or restrictions; and
-- (b) state that, on and from the date of publication of the notice in the *Gazette*,—
+- (b) state that, on and from the date of publication of the notice under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104),—
   - (i) the recognition of the wāhi tapu or wāhi tapu area is varied or cancelled, as the case may be; and
   - (ii) the specified prohibitions or restrictions are imposed, subject to any specified exemptions.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](58-legislation-act-2019.md#LMS260120), [74(1)(a)](58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • comply with subsection (2)(b) and (c) |  |
+|  | • Also, the chief executive of the Ministry of Justice must also comply with [section 129(c)](#LMS16981) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16944"></a>
 
 #### 106 Effective date of prohibitions, restrictions, and exemptions
 
-The prohibitions or restrictions specified in a *Gazette* notice published under section 103 or 105 that recognises or varies a wāhi tapu or wāhi tapu area—
+The prohibitions or restrictions specified in a notice published under [section 103](#LMS16941) or [105](#LMS16943) that recognises or varies a wāhi tapu or wāhi tapu area—
 
-- (a) have effect, subject to the exemptions specified in the notice, on and from the date of publication of the notice; and
-- (b) cease to have effect if the *Gazette* notice is revoked or if the wāhi tapu or wāhi tapu area is cancelled by a *Gazette* notice published under section 105.
+- (a) have effect, subject to the exemptions specified in the notice, on and from the date of publication of the notice under the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104); and
+- (b) cease to have effect if the notice is revoked or if the wāhi tapu or wāhi tapu area is cancelled by a notice published under [section 105](#LMS16943).
+
+<details><summary>Amendment history</summary>
+
+- Section 106: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16945"></a>
 
 #### 107 Notice to relevant hapū and Council
 
-The responsible Minister must, as soon as practicable after a *Gazette* notice is published under section 103 or 105, provide a copy of the notice to—
+The responsible Minister must, as soon as practicable after a notice is published under [section 103](#LMS16941) or [105](#LMS16943), provide a copy of the notice to—
 
 - (a) the relevant hapū; and
 - (b) Gisborne District Council; and
 - (c) the chief executive under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
 
+<details><summary>Amendment history</summary>
+
+- Section 107: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS16946"></a>
 
 #### 108 *Gazette* notice is disallowable instrument
 
-A *Gazette* notice published under [section 103](#LMS16941) or [105](#LMS16943)—
+<details><summary>Amendment history</summary>
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- Section 108: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS16947"></a>
 
@@ -1992,13 +2112,20 @@ A *Gazette* notice published under [section 103](#LMS16941) or [105](#LMS16943)�
 
 **Crown’s recognition**
 
-(1) The responsible Minister must, when providing a copy of a *Gazette* notice to the chief executive under [section 107(c)](#LMS16945), include any other information required by the chief executive of Land Information New Zealand for the purposes of registration under subsection (2).
+(1) The responsible Minister must, when providing a copy of a notice to the chief executive under [section 107(c)](#LMS16945), include any other information required by the chief executive of Land Information New Zealand for the purposes of registration under subsection (2).
 
-(2) The details of the wāhi tapu or wāhi tapu area recognised by the *Gazette* notice must be registered under [section 114](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597416) of the Marine and Coastal Area (Takutai Moana) Act 2011 as if the wāhi tapu or wāhi tapu area were recognised in an agreement to which that section applied.
+(2) The details of the wāhi tapu or wāhi tapu area recognised by the notice must be registered under [section 114](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597416) of the Marine and Coastal Area (Takutai Moana) Act 2011 as if the wāhi tapu or wāhi tapu area were recognised in an agreement to which that section applied.
 
 **Court order for recognition**
 
 (3) *See* [section 115(3)](#LMS16954) for how a court order (including an order that sets out wāhi tapu conditions) is registered under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 110(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16957"></a>
 
@@ -2042,6 +2169,24 @@ A *Gazette* notice published under [section 103](#LMS16941) or [105](#LMS16943)�
 (3) The Governor-General may make the Order in Council on the recommendation of the responsible Minister.
 
 (4) To avoid doubt, the Order in Council may do the things recommended under subsection (2) by amending another Order in Council.
+
+(5) An Order in Council under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 112(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16952"></a>
 
@@ -2211,6 +2356,24 @@ To avoid doubt, customary marine title recognised by an Order in Council made un
 - (a) a reference in this section to **ngā hapū o Ngāti Porou** or **relevant hapū** includes any hapū that is to become ngā hapū o Ngāti Porou by that Order in Council; and
 - (b) a reference in this section to **ngā rohe moana** includes any area that is to become ngā rohe moana by that Order in Council.
 
+(4) An Order in Council under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 123(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS16972"></a>
 
 #### 124 Changes to ngā hapū o Ngāti Porou and ngā rohe moana
@@ -2233,6 +2396,24 @@ To avoid doubt, customary marine title recognised by an Order in Council made un
 
 - (a) a reference in this section to a Part of [Schedule 2](#LMS17024) includes a Part that is to be inserted by that Order in Council, and that Part may be inserted as amended in accordance with this section; and
 - (b) a reference in this section to a management arrangement includes an entity or trustees that are to become a management arrangement by that Order in Council.
+
+(4) An Order in Council under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 124(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Limitations on effect of this Act
 
@@ -2303,9 +2484,16 @@ The chief executive of the Ministry of Justice must make copies of the deed of a
 
 The chief executive of the Ministry of Justice must make copies of the following publicly available:
 
-- (a) any protected customary activity agreement in relation to which a *Gazette* notice has been published under [section 96](#LMS16933):
+- (a) any protected customary activity agreement in relation to which a notice has been published under [section 96](#LMS16933):
 - (b) any agreement on controls made under [section 38](#LMS16817) for a protected customary activity:
-- (c) any *Gazette* notice published under [section 103](#LMS16941) or [105](#LMS16943) in relation to a wāhi tapu or a wāhi tapu area.
+- (c) any notice published under [section 103](#LMS16941) or [105](#LMS16943) in relation to a wāhi tapu or a wāhi tapu area.
+
+<details><summary>Amendment history</summary>
+
+- Section 129(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 129(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS16982"></a>
 
@@ -2743,20 +2931,24 @@ After [regulation 4(1A)(b),](../../../secondary-legislation/pco-drafted/1998/434
 
 > - (c) section 49 of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019.
 
-**Legislative history**
+**Notes**
 
-2018-04-12 Introduction (Bill 31–1)
+### 1 General
 
-2018-05-10 First reading and referral to Māori Affairs Committee
+This is a consolidation of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2018-11-14 Reported from Māori Affairs Committee (Bill 31–2)
+### 2 Legal status
 
-2018-12-06 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2019-05-21 Committee of the whole House (Bill 31–3)
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2019-05-23 Third reading
+### 3 Editorial and format changes
 
-2019-05-29 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 109](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504330)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
