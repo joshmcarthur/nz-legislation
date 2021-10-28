@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2021
+**Version as at:** 28 October 2021
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -19,9 +19,9 @@ assent: "1995-10-24"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -54,10 +54,23 @@ An Act—
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 1(1): amended, on 15 April 2004, by [section 4(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221446) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 1(2): this Act brought into force, on 12 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/189-criminal-investigations-blood-samples-act-commencement-order-1996.md#DLM216647) of the Criminal Investigations (Blood Samples) Act Commencement Order 1996 (SR 1996/189).
+- Section 1(1): amended, on 15 April 2004, by [section 4(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221446) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -169,7 +182,7 @@ and **convicted** has a corresponding meaning
 **specified date** means—
 
 - (a) 30 June 2000; or
-- (b) such later date (being not later than 30 June 2005) as may be specified for the purposes of [sections 60](#DLM369599) and [62](#DLM369806) by the Governor-General by Order in Council,—
+- (b) such later date (being not later than 30 June 2005) as may be specified for the purposes of [sections 60](#DLM369599) and [62](#DLM369806) by the Governor-General by Order in Council (*see* subsection (3)),—
 
 whichever is the later
 
@@ -202,6 +215,18 @@ whichever is the later
 **young person** means a person of or over 14 years of age but under 18 years of age.
 
 (2) For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
+
+(3) An order under paragraph (b) of the definition of specified date in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -247,12 +272,14 @@ whichever is the later
 - Section 2(1) **relevant offence** paragraph (c): amended, on 6 September 2010, by [section 4(5)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **relevant offence** paragraph (d): amended, on 1 July 2019, by [section 43(3)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158719) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) **relevant offence** paragraph (d): amended, on 6 September 2010, by [section 4(5)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) **specified date** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **suitably qualified person**: inserted, on 15 April 2004, by [section 5(11)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **suitably qualified person** paragraph (a)(ii): amended, on 15 December 2005, by [section 3](../2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361190) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 - Section 2(1) **triggering offence**: inserted, on 6 September 2010, by [section 4(6)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **video record**: added, on 27 March 2008, by [section 4](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209407) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 - Section 2(1) **young person**: added, on 6 September 2010, by [section 4(6)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **young person**: amended, on 1 July 2019, by [section 39](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS161834) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -389,17 +416,28 @@ This Act binds the Crown.
 
 #### 4B Approval of agency to determine training criteria for dealing with, and device or other means for taking, buccal samples
 
-(1) The Minister of Justice may, by notice in the *Gazette*, approve the following:
+(1) The Minister of Justice may, by notice, approve the following:
 
 - (a) an agency to determine the training criteria for persons taking, supervising the taking of, or dealing with buccal samples:
 - (b) a device for taking, or other means of providing, buccal samples.
 
-(2) A notice in the *Gazette* made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 31 October 2003, by [section 9](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221485) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 4B(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 4B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4B(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4044,7 +4082,7 @@ No proceedings for contempt of court shall be brought in respect of any refusal 
 
 #### 80 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing procedures for the analysis of bodily samples taken pursuant to this Act:
 - (b) prescribing procedures for the storage of bodily samples taken pursuant to this Act:
@@ -4055,11 +4093,24 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (g) prescribing the amounts payable to any lawyer appointed pursuant to [section 21](#DLM369096) or [section 41C(3)](#DLM369506):
 - (h) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 80(a): amended, on 31 October 2003, by [section 49(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222173) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 80(b): amended, on 31 October 2003, by [section 49(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222173) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 80(g): amended, on 31 October 2003, by [section 49(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222173) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 80(1)(a): amended, on 31 October 2003, by [section 49(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222173) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 80(1)(b): amended, on 31 October 2003, by [section 49(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222173) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 80(1)(g): amended, on 31 October 2003, by [section 49(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222173) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 80(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4067,7 +4118,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 81 Rules
 
-The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of courts in proceedings under this Act.
+(1) The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of courts in proceedings under this Act.
+
+(2) *See* [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016, [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, and [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980, which provide that court rules are secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM369871"></a>
 
@@ -4683,23 +4742,27 @@ This Act is the [Criminal Investigations (Bodily Samples) Amendment Act 2009](..
 
 For the purposes of Part 3 of the principal Act, a conviction entered by any court before the commencement of section 30 of this Act for an offence described in Part 3 of the Schedule of the principal Act (as added by section 30) is not a conviction for a relevant offence.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Criminal Investigations (Bodily Samples) Act 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -4718,8 +4781,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 [Criminal Investigations (Bodily Samples) Amendment Act 2015](../2015/98-criminal-investigations-bodily-samples-amendment-act-2015.md#DLM6602702) (2015 No 98)
 
 [Criminal Investigations (Bodily Samples) Amendment Act 2013](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621200) (2013 No 112)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
