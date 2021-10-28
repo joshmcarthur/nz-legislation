@@ -9,25 +9,27 @@ assent: "1891-09-24"
 
 # Wanganui River Trust Act 1891
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1891/19-wanganui-river-trust-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/local/1891/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1891/19-wanganui-river-trust-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/local/1891/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 24 September 1891
 
-An Act for the Conservation of the Natural Scenery of the Upper Waters of the Wanganui River, and for the Protection of the Navigation of the said Waters.
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act for the conservation of the natural scenery of the upper saters of the Wanganui River, and for the protection of the navigation of the said waters.
 
 <a id="DLM22935"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is the Wanganui River Trust Act 1891. It shall come into operation on the first day of January, one thousand eight hundred and ninety-two.
+The Short Title of this Act is the Wanganui River Trust Act 1891. It shall come into operation on 1 January 1892.
 
 <a id="DLM22936"></a>
 
 #### 2 Wanganui River Trust constituted
 
-A Trust, to be called **The Wanganui River Trust**, is hereby constituted consisting of the persons following, for the time being:—
+A Trust, to be called the **Wanganui River Trust**, is hereby constituted consisting of the persons following, for the time being:
 
 - The Mayor of the Borough of Wanganui;
 - The Chairman for the time being of the Wanganui Chamber of Commerce;
@@ -41,15 +43,15 @@ Every official member of the Trust shall continue as member thereof, notwithstan
 
 #### 3 Upper Wanganui River District constituted
 
-A river district under the River Boards Act 1884, is hereby constituted by the name of the **Upper Wanganui River District**, and shall be deemed to have been so constituted under section six of the last-mentioned Act, and shall form the district over which the Trust shall have jurisdiction under such Act.
+A river district under the River Boards Act 1884, is hereby constituted by the name of the **Upper Wanganui River District**, and shall be deemed to have been so constituted under section 6 of the last-mentioned Act, and shall form the district over which the Trust shall have jurisdiction under such Act.
 
 The boundaries of the said district shall comprise—
 
-- All that area included within a line commencing at the point where the southern boundary of the Raorikia Maori Reserve strikes the right bank of the Wanganui River, and running thence across the said river in a direction S 46° E to a point one mile from the left bank of the said river, and continued from the aforesaid point parallel to and distant one mile from the said river to a point four miles from the source of the said river, thence by a line due north to a point one mile from the right bank, and thence continued parallel to and one mile distant from the right bank of the said river to a line bearing N 46° W from Raorikia, and thence by the said line to the commencing-point.
+- All that area included within a line commencing at the point where the southern boundary of the Raorikia Maori Reserve strikes the right bank of the Wanganui River, and running thence across the said river in a direction S 46° E to a point 1 mile from the left bank of the said river, and continued from the aforesaid point parallel to and distant 1 mile from the said river to a point 4 miles from the source of the said river, thence by a line due north to a point 1 mile from the right bank, and thence continued parallel to and 1 mile distant from the right bank of the said river to a line bearing N 46° W from Raorikia, and thence by the said line to the commencing-point.
 
 <details><summary>Amendment history</summary>
 
-- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59)
+- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to [section 2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59)
 
 </details>
 
@@ -57,7 +59,7 @@ The boundaries of the said district shall comprise—
 
 #### 4 Trust to be a River Board with certain powers
 
-The Trust shall be deemed to be a River Board under the River Boards Act 1884, and may exercise all or any of the powers conferred upon River Boards by that Act, excepting the powers conferred by sections eighty-eight to one hundred and twenty, relating to the levying of rates and the borrowing of moneys respectively, which shall not be exercisable by the Trust.
+The Trust shall be deemed to be a River Board under the River Boards Act 1884, and may exercise all or any of the powers conferred upon River Boards by that Act, excepting the powers conferred by sections 88 to 120, relating to the levying of rates and the borrowing of moneys respectively, which shall not be exercisable by the Trust.
 
 <a id="DLM22940"></a>
 
@@ -73,17 +75,23 @@ In addition to the aforesaid authorities, the Trust shall have full power and au
 
 (4) Nothing in this section shall charge with any fees or tolls—
 
-- (a) Any person in the service of Her Majesty or the Government of the colony, travelling on public service, or his luggage;
-- (b) Goods of or for the service of Her Majesty in the colony, including goods consigned to and the property of the Colonial Government;
-- (c) Any of Her Majesty's military forces, or of the Militia or volunteer forces, or any constables while travelling on duty, or their luggage.
+- (a) any person in the service of Her Majesty or the Government of the colony, travelling on public service, or his luggage;
+- (b) goods of or for the service of Her Majesty in the colony, including goods consigned to and the property of the Colonial Government;
+- (c) any of Her Majesty's military forces, or of the Militia or volunteer forces, or any constables while travelling on duty, or their luggage.
 
-If any person claims and takes, or endeavours to take, the benefit of any exemption under this subsection without being entitled thereto, he shall be liable for every such offence to a penalty not exceeding ten pounds.
+If any person claims and takes, or endeavours to take, the benefit of any exemption under this subsection without being entitled thereto, he shall be liable for every such offence to a penalty not exceeding $20.
+
+<details><summary>Amendment history</summary>
+
+- The reference to “twenty dollars” was substituted, as from 10 July 1967, for a reference to “ten pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
+
+</details>
 
 <a id="DLM22941"></a>
 
 #### 6 Lands in the Waimarino Block set apart as an endowment for Trust
 
-The Governor may, by Order in Council, set apart not exceeding ten thousand acres of land within that part of the Waimarino Block which is situated within the Wellington Land District as endowment for the Trust, subject to such lands being administered by the Land Board of the land district in which they are situated under any provisions of the Land Act 1885 except that none of the said lands shall be disposed of absolutely in freehold.
+The Governor may, by Order in Council, set apart not exceeding 10 000 acres of land within that part of the Waimarino Block which is situated within the Wellington Land District as endowment for the Trust, subject to such lands being administered by the Land Board of the land district in which they are situated under any provisions of the Land Act 1885 except that none of the said lands shall be disposed of absolutely in freehold.
 
 After deducting all costs of administration of the said lands, and also the aliquot parts of the price or rental payable to local authorities for road-making under the last-mentioned Act, the Receiver of Land Revenue of the aforesaid district shall pay from time to time the proceeds of such land to the Trust, who shall apply the said proceeds to the purposes of this Act.
 
@@ -97,7 +105,7 @@ Notwithstanding the setting apart of such lands as aforesaid, they shall be deem
 
 #### 8 Lands within district may be placed under control of Trust
 
-The Governor from time to time, by Order in Council, may declare any Crown lands within the district under the jurisdiction of the Trust to be vested in such Trust for an estate in fee-simple, subject that they shall not be absolutely alienated at any time by the Trust, who shall have power to let any of such lands from time to time for any period not exceeding twenty-one years, or may lay out any of such lands into townships, for occupation on perpetual lease; and may make reserves for any purpose of public utility in the said townships, which shall be subject to the general law relating to public reserves.
+The Governor from time to time, by Order in Council, may declare any Crown lands within the district under the jurisdiction of the Trust to be vested in such Trust for an estate in fee-simple, subject that they shall not be absolutely alienated at any time by the Trust, who shall have power to let any of such lands from time to time for any period not exceeding 21 years, or may lay out any of such lands into townships, for occupation on perpetual lease; and may make reserves for any purpose of public utility in the said townships, which shall be subject to the general law relating to public reserves.
 
 <a id="DLM22944"></a>
 
@@ -115,11 +123,11 @@ The Governor may from time to time, by Proclamation, declare any lands lying out
 
 #### 11 Act not to apply to Maori or private lands
 
-Nothing in this Act contained shall affect any rights conferred upon the Maoris by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or shall be deemed to confer upon the Trust any jurisdiction over private lands, or over any Maori lands the title to which has not been investigated by the Maori Land Court; but as soon as the title to any Maori lands has been ascertained as aforesaid, and the same are acquired by or on behalf of Her Majesty, the Governor may from time to time declare any such lands to be subject to the jurisdiction of the Trust, either for an estate in fee-simple subject to section [eight](#DLM22943), or as a public domain under section nine; and any lands so acquired by the Trust shall be subject to the provisions of this Act.
+Nothing in this Act contained shall affect any rights conferred upon the Maoris by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or shall be deemed to confer upon the Trust any jurisdiction over private lands, or over any Maori lands the title to which has not been investigated by the Maori Land Court; but as soon as the title to any Maori lands has been ascertained as aforesaid, and the same are acquired by or on behalf of Her Majesty, the Governor may from time to time declare any such lands to be subject to the jurisdiction of the Trust, either for an estate in fee-simple subject to [section 8](#DLM22943), or as a public domain under [section 9](#DLM22944); and any lands so acquired by the Trust shall be subject to the provisions of this Act.
 
 <details><summary>Amendment history</summary>
 
-- The references to “Maori” was substituted, as from 27 November 1947, for references to “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59)
+- The references to “Maori” was substituted, as from 27 November 1947, for references to “Native” pursuant to [section 2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59)
 
 </details>
 
@@ -127,4 +135,36 @@ Nothing in this Act contained shall affect any rights conferred upon the Maoris 
 
 #### 12 Governor may make regulations for administration of Act
 
-The Governor in Council from time to time may make, alter, or revoke any regulations which he may think necessary for the better administration of this Act, and for the management, control, and use of any lands of beautiful natural scenery, or containing mineral springs, in addition to any powers he may possess under the Public Domains Act 1881.
+(1) The Governor in Council from time to time may make, alter, or revoke any regulations which he may think necessary for the better administration of this Act, and for the management, control, and use of any lands of beautiful natural scenery, or containing mineral springs, in addition to any powers he may possess under the Public Domains Act 1881.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Wanganui River Trust Act 1891 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
