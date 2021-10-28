@@ -9,17 +9,17 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 8 December 1998
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -44,6 +44,18 @@ An Act—
 
 (5) The rest of this Act comes into force on 1 March 1999.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): sections 5(4), 23, 24, 25, 28, 31(1)(c), 95, 96(1), (2), (3), and (5), and 199 brought into force, on 3 May 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md#DLM279589) of the Land Transport (Commencement of Provisions) Order 1999 (SR 1999/96).
@@ -51,6 +63,7 @@ An Act—
 - Section 1(3): Schedule 2 Part 4 clauses 3, 5, and 13 brought into force, on 3 May 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/97-land-transport-commencement-of-repeals-order-no-2-1999.md#DLM279597) of the Land Transport (Commencement of Repeals) Order (No 2) 1999 (SR 1999/97).
 - Section 1(3): Schedule 2 Part 4 clause 1 brought into force, on 27 February 2005, by [clause 2](../../../secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md#DLM306188) of the Land Transport (Commencement of Repeals) Order 2004 (SR 2004/452).
 - Section 1(4): repealed, on 29 June 2009, by [section 4](../2009/17-land-transport-amendment-act-2009.md#DLM2014908) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 1(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -72,7 +85,7 @@ An Act—
 
 - (a) is a part of the starting system of a motor vehicle; and
 - (b) uses breathalyser technology to determine whether the starting system should start the motor vehicle; and
-- (c) is, for the purposes of [sections 65AB to 65AK](#LMS63089), approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
+- (c) is, for the purposes of [sections 65AB to 65AK](#LMS63089), approved by the Minister of Transport (after consulting the Science Minister) by notice (*see* subsection (6))
 
 **alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under [section 65AC](#LMS61395)
 
@@ -86,16 +99,16 @@ An Act—
 
 **approved analyst** means—
 
-- (a) a person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
+- (a) a person who is designated by the Science Minister, by notice (*see* subsection (6)), as the analyst in charge of an approved laboratory; or
 - (b) a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case
 
 **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of [section 209](#DLM435639)
 
-**approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
+**approved laboratory** means a laboratory approved by the Science Minister, by notice (*see* subsection (6)), for the purposes of analysing blood specimens taken for the purposes of this Act
 
 **approved provider**, in relation to alcohol interlock devices, means a person approved by the Director to install, maintain, or remove alcohol interlock devices
 
-**approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice in the *Gazette*
+**approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice (*see* subsection (6))
 
 **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
@@ -110,19 +123,19 @@ An Act—
 **blood specimen collecting instrument** means—
 
 - (a) a needle and syringe; or
-- (b) an instrument of a kind designed for the taking of blood specimens approved by the Minister of Police (after consulting the Science Minister and the Minister of Transport) by notice in the *Gazette*
+- (b) an instrument of a kind designed for the taking of blood specimens approved by the Minister of Police (after consulting the Science Minister and the Minister of Transport) by notice (*see* subsection (6))
 
-**blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
+**blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice (*see* subsection (6)), for the purpose of supplying or causing to be supplied blood specimen collecting kits
 
-**blood specimen collecting procedure** means the taking of a blood specimen by a blood specimen collecting instrument in a manner prescribed by the Minister of Police by notice in the *Gazette*
+**blood specimen collecting procedure** means the taking of a blood specimen by a blood specimen collecting instrument in a manner prescribed by the Minister of Police by notice (*see* subsection (6))
 
 **blood test** means the analysis of a blood specimen
 
-**blood test fee** means the fee for the analysis of a blood specimen prescribed by the Minister of Police, by notice in the *Gazette*, under [section 67](#DLM434825)
+**blood test fee** means the fee for the analysis of a blood specimen prescribed by the Minister of Police under [section 67](#DLM434825)
 
-**breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*
+**breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice (*see* subsection (6))
 
-**breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
+**breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice (*see* subsection (6))
 
 **carriage** includes haulage
 
@@ -134,7 +147,7 @@ An Act—
 
 **Commissioner** means the Commissioner of Police
 
-**compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
+**compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice (*see* subsection (6)), to determine whether a person’s capacity to drive is impaired
 
 **concurrent offence** means an offence—
 
@@ -196,9 +209,9 @@ An Act—
 
 **evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
-**evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
+**evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice (*see* subsection (6))
 
-**evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
+**evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice (*see* subsection (6))
 
 **facilitate**, in relation to a small passenger service,—
 
@@ -207,7 +220,7 @@ An Act—
 
 **facilitated cost-sharing arrangement** means a small passenger service that is facilitated by a facilitator (whether or not the facilitator is paid) under which a passenger is carried in return for the driver’s costs being reimbursed, which costs—
 
-- (a) may be up to a maximum amount per kilometre set by the Minister by notice in the *Gazette* (for example, the costs of fuel and reasonable vehicle wear and tear); but
+- (a) may be up to a maximum amount per kilometre set by the Minister by notice (*see* subsection (6)) (for example, the costs of fuel and reasonable vehicle wear and tear); but
 - (b) may not include—
   - (i) payment for the driver’s driving or travelling time; or
   - (ii) any infringement fee incurred in the course of the journey; or
@@ -264,7 +277,7 @@ An Act—
 **heavy traffic** means—
 
 - (a) the use of any heavy motor vehicle; or
-- (b) any other traffic declared to be heavy traffic by the Agency by notice in the *Gazette*
+- (b) any other traffic declared to be heavy traffic by the Agency by notice (*see* subsection (6))
 
 **hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
@@ -452,7 +465,7 @@ in which case **owner** means the person who, but for the bailment or letting on
   - (i) a vehicle designed or adapted to carry 12 or fewer persons (including the driver) provided by one of the passengers being carried; or
   - (ii) a vehicle specified as an exempt passenger service vehicle in the regulations or the rules
 
-**passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
+**passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice (*see* subsection (6))
 
 **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
 
@@ -583,8 +596,6 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910)
 
-**secondary legislation** means regulations within the meaning of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
-
 **Secretary** means the chief executive of the Ministry
 
 **service**, in [Part 4A](#DLM434587), includes—
@@ -624,9 +635,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **stationary vehicle offence** means—
 
-- (a) parking in any portion of a road in breach of—
-  - (i) any Act or regulation; or
-  - (ii) any bylaw made under [section 22AB(1)(m) to (o)](#DLM2609705):
+- (a) parking in any portion of a road in breach of any legislation (including, without limitation, any bylaw made under [section 22AB(1)(m) to (o)](#DLM2609705)):
 - (b) any offence specified as a stationary vehicle offence in regulations made under this Act
 
 **storage provider** means a person who stores vehicles impounded under this Act
@@ -637,7 +646,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **toll offence** means an offence against [section 54(1)](../2003/118-land-transport-management-act-2003.md#DLM227560) of the Land Transport Management Act 2003
 
-**towage fee**, in respect of a parking offence, means an amount specified as the towage fee in respect of that offence by the Secretary by notice in the *Gazette*; and, for the purposes of this definition, the Secretary may prescribe different rates of towage fees in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis
+**towage fee**, in respect of a parking offence, means an amount specified as the towage fee in respect of that offence by the Secretary by notice (*see* subsection (6)); and, for the purposes of this definition, the Secretary may prescribe different rates of towage fees in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis
 
 **traction engine** means a vehicle that—
 
@@ -738,7 +747,7 @@ used on a road for the purpose of traffic control
 
 **weight**,—
 
-- (a) in relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice in the *Gazette*, and used in a manner prescribed by the Minister of Police, by notice in the *Gazette*:
+- (a) in relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice (*see* subsection (6)), and used in a manner prescribed by the Minister of Police, by notice (*see* subsection (6)):
 - (b) in relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight
 
 **work time** includes (but is not limited to) all the time spent—
@@ -757,9 +766,9 @@ used on a road for the purpose of traffic control
 
 (1A) If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
-(2) A notice or replacement notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in [section 75A(5)](#DLM434846), and a corresponding notice given under any former enactment and continued in force by this Act, is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and may be amended from time to time, or revoked or replaced, by the responsible Minister in the same manner.
+(2) *\[Repealed\]*
 
-(3) A notice or replacement notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
+(3) A notice under subsection (1) that is given by the Minister of Police for the purposes of approving a kind of device or a test may—
 
 - (a) define an approved device as a device that bears or is associated by its manufacturer with such trade name or number or other expression, or any combination of those things, as may be specified in the notice:
 - (b) provide for a test, or part of a test, to be carried out in accordance with instructions displayed or printed on or by a specified kind of device.
@@ -778,31 +787,54 @@ used on a road for the purpose of traffic control
 - (a) begins from the commencement of any work time; and
 - (b) ends only after a continuous period of rest of at least 10 hours is taken.
 
+(6) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 135 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [57A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **alcohol interlock device**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **alcohol interlock device** paragraph (c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **alcohol interlock device** paragraph (c): amended, on 1 July 2018, by [section 5(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **alcohol interlock licence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **alcohol interlock licence**: amended, on 1 July 2018, by [section 5(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **alcohol interlock sentence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **approved analyst** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **approved laboratory**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **approved provider**: amended, on 1 April 2021, by [section 24(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **approved taxi organisation**: repealed, on 1 October 2017, by [section 61(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **approved vehicle surveillance equipment**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **approved vehicle surveillance equipment**: amended, on 1 September 2020, by [section 24(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **blood specimen collecting instrument**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **blood specimen collecting instrument** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **blood specimen collecting kit**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **blood specimen collecting procedure**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **blood specimen collecting procedure**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **blood test**: amended, on 1 November 2009, by [section 5(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) **blood test fee**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **blood test fee**: amended, on 1 November 2009, by [section 5(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **Board** and **Transfund**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) **breath screening device**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **breath screening test**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **certificate of compliance**: inserted, on 29 December 2001, by [section 4(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **class exemption**: inserted, on 1 April 2021, by [section 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290325) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) **commercial public transport service**: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) **compulsory impairment test**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) **compulsory impairment test**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **conclusive evidential breath-testing device**: repealed, on 29 December 2001, by [section 4(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **concurrent offence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **control**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -828,9 +860,12 @@ used on a road for the purpose of traffic control
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (d): inserted, on 1 September 2020, by [section 24(7)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **evidential breath test**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **evidential breath-testing device**: amended, on 28 October 2021, by [regulation 91](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504311) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 2(1) **facilitate**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **facilitated cost-sharing arrangement**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **facilitated cost-sharing arrangement**: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906) of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
+- Section 2(1) **facilitated cost-sharing arrangement** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **facilitator**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **financial year**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **fire brigade**: replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -846,6 +881,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **health practitioner**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **heavy motor vehicle**: amended, on 11 August 2017, by [section 46(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **heavy traffic**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **heavy traffic** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **hospital**: substituted, on 10 May 2011, by [section 4(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (ab): inserted, on 10 May 2011, by [section 4(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (b): amended, on 11 August 2017, by [section 46(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -910,6 +946,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **passenger service** paragraph (b)(iii): amended, on 10 May 2011, by [section 4(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **passenger service licence**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **passenger service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **passive breath-testing device**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **permanent speed limit**: replaced, on 1 September 2020, by [section 24(12)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **positive**: inserted, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -945,7 +982,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **rest time**: inserted, on 1 October 2007, by [section 4(5)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **road** paragraph (e): amended, on 10 May 2011, by [section 4(11)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **Science Minister**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Section 2(1) **secondary legislation**: inserted, on 1 September 2020, by [section 24(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **secondary legislation**: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **service charter**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **small passenger service**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -955,12 +992,14 @@ used on a road for the purpose of traffic control
 - Section 2(1) **special vehicle lane**: inserted, on 28 June 2006, by [section 4(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **speed limit**: replaced, on 1 September 2020, by [section 24(13)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **stationary vehicle offence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **stationary vehicle offence** paragraph (a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **taxi**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **taxi service**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **toll**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **toll offence**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **towage fee**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **towage fee**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **traction engine**: inserted, on 22 June 2005, by [section 4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **traction engine** paragraph (b): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **Transit** and **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -981,16 +1020,15 @@ used on a road for the purpose of traffic control
 - Section 2(1) **vehicle recovery service** paragraph (b)(vii): amended, on 1 April 2021, by [section 24(14)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **vehicle recovery service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **vehicle recovery service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **weight** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **work time**: substituted, on 10 May 2011, by [section 4(16)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **zero alcohol licence**: added, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **zero alcohol licence** paragraph (a): amended, on 1 July 2018, by [section 5(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1A): inserted, on 1 October 2007, by [section 4(13)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(2): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 2(2): amended, on 10 May 2011, by [section 4(19)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(2): amended, on 10 May 2011, by [section 4(20)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(2): amended, on 29 December 2001, by [section 4(4)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 2(3): amended, on 10 May 2011, by [section 4(21)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(5): added, on 10 May 2011, by [section 4(22)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1631,7 +1669,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (3) A bylaw made under subsection (1) may leave any matter or thing to be regulated, controlled, or prohibited by the road controlling authority by resolution generally, for any specified classes of case, or in a particular case.
 
-(3A) A relevant road controlling authority may, by resolution that is publicly notified, limit a parking place or transport station or any specified part of that parking place or transport station to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes.
+(3A) A relevant road controlling authority may, by resolution, limit a parking place or transport station or any specified part of that parking place or transport station to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes.
 
 (3B) If, under subsection (3A), a parking place or transport station is limited to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes, no person in charge of any other vehicle may allow the vehicle to stand in the parking place or transport station.
 
@@ -1657,6 +1695,8 @@ If an enforcement officer, acting in the course of his or her official duties, b
 **railway** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
 **transport station** has the same meaning as in [section 591(6)](../1974/66-local-government-act-1974.md#DLM422372) of the Local Government Act 1974.
+
+(7) Bylaws and resolutions made under this section are secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but section 161A of the Local Government Act 2002 applies to all bylaws and resolutions made under this section as if they were made by a local authority.
 
 <details><summary>Amendment history</summary>
 
@@ -1707,8 +1747,10 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 22AB(1)(zk) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(zk): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3A): inserted, on 10 May 2011, by [section 10(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(3A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22AB(3B): inserted, on 10 May 2011, by [section 10(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(6): substituted, on 10 May 2011, by [section 10(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1716,7 +1758,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 #### 22AC Minister may amend, replace, or disallow bylaws
 
-(1) The Minister may, by notice published in the *Gazette*, amend, replace, or disallow, either wholly or in part, any bylaw made by a road controlling authority under [section 22AB](#DLM2609705) or any other enactment (whether before or after the commencement of this section) if the bylaw—
+(1) The Minister may, by notice, amend, replace, or disallow, either wholly or in part, any bylaw made by a road controlling authority under [section 22AB](#DLM2609705) or any other enactment (whether before or after the commencement of this section) if the bylaw—
 
 - (a) is inconsistent with any enactment; or
 - (aa) is inconsistent with or duplicates any land transport record included in the register established by [section 200E](#LMS411539); or
@@ -1724,12 +1766,27 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (2) On any disallowance under subsection (1), the bylaw must, to the extent to which it is disallowed, be treated as having been revoked.
 
-(3) Any disallowance under subsection (1) takes effect either on the day of the publication of the notice of disallowance in the *Gazette* or on a later date that may be specified in the notice.
+(3) Any disallowance under subsection (1) takes effect either on the day after the notice of disallowance is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (*see* subsection (4)) or on a later date that may be specified in the notice.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 22AC: inserted, on 1 December 2009, by [section 8](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095527) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 22AC(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22AC(1)(aa): inserted, on 1 September 2020, by [section 28](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350276) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 22AC(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22AC(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2308,8 +2365,8 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 (1) A holder of a transport service licence must ensure that—
 
-- (a) every vehicle to be used in the service is maintained in a fit and proper condition and that the requirements of any Act, regulation, or rule made for this purpose are met:
-- (b) no vehicle is used in the service unless and until all fees payable in respect of the vehicle and the service under any Act, regulation, or bylaw have been duly paid or appropriate arrangements have been made for payment.
+- (a) every vehicle to be used in the service is maintained in a fit and proper condition and that the requirements of any legislation (including bylaws) made for this purpose are met:
+- (b) no vehicle is used in the service unless and until all fees payable in respect of the vehicle and the service under any legislation (including bylaws) have been duly paid or appropriate arrangements have been made for payment.
 
 (2) The holder of any transport service licence must, whenever required to do so by the Director, present for inspection any transport service vehicle used in the service.
 
@@ -2332,7 +2389,9 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30A(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30A(1)(a): amended, on 1 October 2017, by [section 62(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30A(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30A(1)(b): amended, on 1 October 2017, by [section 62(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30A(2): amended, on 1 April 2021, by [section 39](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286709) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30A(2): amended, on 1 October 2017, by [section 62(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -4936,11 +4995,23 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
     - (B) an injury, sustained in a motor vehicle accident that gave rise to the obligation to undergo the test; or
   - (ii) was taken under [section 73](#DLM434836).
 
-(2) For the purposes of subsection (1), the Minister of Police may from time to time, by notice in the *Gazette*, prescribe a fee for each type of blood test that is carried out under this Act.
+(2) For the purposes of subsection (1), the Minister of Police may from time to time, by notice, prescribe a fee for each type of blood test that is carried out under this Act.
 
 (3) The medical expenses referred to in subsection (1) may not exceed the actual and reasonable medical expenses associated with the taking of a blood specimen.
 
+(4) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 135 [s 30AB(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4949,7 +5020,9 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 - Section 67(1B): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1C): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(2): substituted, on 1 November 2009, by [section 14(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 67(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 67(3): added, on 1 November 2009, by [section 14(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 67(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5428,7 +5501,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (a) must be treated as such a certificate or certified copy; and
 - (b) is conclusive evidence of the sufficiency of the authority of the person who signed the document.
 
-(5) After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice in the *Gazette*, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
+(5) After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
 
 (6) Without limiting subsection (5),—
 
@@ -5437,10 +5510,24 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (c) a notice under subsection (5) must specify the maximum period permitted between the date on which a certificate of compliance is issued and the date by which a test result must be obtained, and must require a certificate of compliance to specify the date on which the certificate of compliance was issued:
 - (d) a notice under subsection (5) must require a certificate of compliance to include a statement to the effect that the device is being maintained within the manufacturer's specifications.
 
+(7) A notice under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 75A: inserted, on 29 December 2001, by [section 8](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128661) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 75A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 75A(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6718,8 +6805,8 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 
 **traffic offence** means—
 
-- (a) any offence against this Act, the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any regulation, rule, or bylaw made under any of those Acts:
-- (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
+- (a) any offence against this Act, the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any secondary legislation (including bylaws) made under any of those Acts:
+- (b) any offence against any secondary legislation (including bylaws) made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
 **warning notice** means a notice served under [section 91D](#DLM5706324).
 
@@ -6727,7 +6814,9 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 
 - Section 91A: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 91A **defendant**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 91A **traffic offence** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 91A **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/17-land-transport-amendment-act-2015.md#DLM6402933) of the Land Transport Amendment Act 2015 (2015 No 17).
+- Section 91A **traffic offence** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9941,13 +10030,19 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <a id="DLM435178"></a>
 
-## Part 11 Land transport subordinate legislation
+## Part 11 Land transport secondary legislation
+
+<details><summary>Amendment history</summary>
+
+- Part 11 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM435179"></a>
 
 #### 152 Power of Minister to make ordinary rules
 
-The Minister may make rules (**ordinary rules**) for all or any of the following purposes:
+(1) The Minister may make rules (**ordinary rules**) for all or any of the following purposes:
 
 - (a) safety and licensing for any form of transport within the land transport system, including (but not limited to) technical requirements and standards:
 - (b) assisting land transport safety and security, including (but not limited to) personal security:
@@ -9964,12 +10059,38 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
   - (v) the Director’s functions under [section 104B](../2003/118-land-transport-management-act-2003.md#LMS475880) of the Land Transport Management Act 2003:
 - (h) any other matter contemplated by a provision of this Act.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 152: substituted, on 1 December 2004, by [section 4](../2004/96-land-transport-amendment-act-2004.md#DLM321264) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 152(ba): inserted, on 11 August 2017, by [section 57](../2017/34-land-transport-amendment-act-2017.md#DLM6960820) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 152(g): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 152(g)(v): inserted, on 1 April 2021, by [section 112](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286792) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 152(1)(ba): inserted, on 11 August 2017, by [section 57](../2017/34-land-transport-amendment-act-2017.md#DLM6960820) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 152(1)(g): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 152(1)(g)(v): inserted, on 1 April 2021, by [section 112](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286792) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 152(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9983,23 +10104,48 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 
 (3) [Section 161(1)(a) and (2)](#DLM435195) do not apply to an ordinary rule made by Order in Council under subsection (1).
 
-(4) An ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) must (despite [section 161(3)](#DLM435195)) be notified and made available in accordance with section 161(3) as if the Minister had made the rule or the amendment to the rule.
+(4) *\[Repealed\]*
 
 (5) The Minister may amend or revoke an ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) as if the Minister had made the ordinary rule or the amendment to the ordinary rule under this Part.
 
-(6) An Order in Council under subsection (1)—
+(6) An order under this section—
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (4), and [section 161(3)](#DLM435195) of this Act); and
-- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) is not to be drafted by the PCO under [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
 
 1990 No 98 [s 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | The maker must: | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cls 14](../2019/58-legislation-act-2019.md#LMS208655), [23](../2019/58-legislation-act-2019.md#LMS8841) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 152A: inserted, on 10 May 2011, by [section 81](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231264) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 152A(4): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 152A(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 152A(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 152A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10007,20 +10153,50 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 
 #### 153 Rules concerning road user behaviour
 
-Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
+(1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
 
 - (a) set out standards and requirements concerning road user behaviour, including standards and requirements concerning the conduct of drivers, pedestrians, and other persons using roads:
 - (b) regulate traffic of all classes (including vehicular, pedestrian, and animal traffic), and prohibit traffic or a class of traffic, either absolutely or conditionally, on a specified road or specified class of road:
 - (c) set out standards and requirements concerning the use of vehicle safety equipment by drivers, and passengers in or on vehicles:
 - (d) regulate the movement of animals on roads.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1993 No 88 s 5(c), (f)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 153(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM435183"></a>
 
 #### 154 Rules concerning driver licensing
 
-Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
+(1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
 
 - (a) put in place a system or provide for the licensing of drivers of motor vehicles, including provisions for the issue, endorsement, alteration, replacement, renewal, surrender, suspension, expiry, and revocation of licences:
 - (b) specify different requirements for drivers of different age groups or experience, including requirements concerning the issue and expiry of licences:
@@ -10034,11 +10210,36 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (j) prescribe the form and content of temporary driver licences for the purposes of this Act:
 - (k) give effect to any international convention concerning the recognition of driver licences and permits issued outside New Zealand and the recognition of international driving permits.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1986 No 6 [ss 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 154(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 154(1)(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 154(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10046,7 +10247,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 #### 155 Rules concerning vehicles
 
-Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
+(1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
 
 - (a) set out standards and requirements concerning vehicles, including their construction, mass and dimensions, emissions, environmental requirements, loading requirements, identification, repair, maintenance, modification, inspection, and fuel systems:
 - (b) set out standards and requirements concerning systems, components, devices, fittings, or equipment to be incorporated in the construction of, fitted to, or carried in or on motor vehicles, or to be used by the driver or any other person:
@@ -10062,12 +10263,38 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (ii) set out procedures to verify compliance with standards and requirements of the regulations and the rules:
   - (iii) provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment).
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1993 No 88 s 5(d), (e)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 155(ea): inserted, on 16 January 2006, by [section 75](../2005/77-land-transport-amendment-act-2005.md#DLM352969) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 155(f): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 155(1)(ea): inserted, on 16 January 2006, by [section 75](../2005/77-land-transport-amendment-act-2005.md#DLM352969) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 155(1)(f): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 155(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10075,13 +10302,43 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 #### 156 Rules concerning dangerous goods
 
-Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may set out requirements and provisions concerning the packing, loading, consignment, and carriage of dangerous goods within the land transport system.
+(1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may set out requirements and provisions concerning the packing, loading, consignment, and carriage of dangerous goods within the land transport system.
+
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM435187"></a>
 
 #### 157 Rules concerning roads
 
-Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
+(1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
 
 - (a) regulate the use of roads, and empower road controlling authorities to control, restrict, and prohibit traffic, and to close roads in specified circumstances or on specified occasions, in accordance with the rules:
 - (b) set out standards, specifications, or codes of practice for the design, construction, alteration, or maintenance of roads and related property:
@@ -10094,11 +10351,36 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (g) provide for the design, construction, maintenance, and operation of traffic control devices:
 - (h) regulate or prohibit the use of reflective material on signs, hoardings, and similar structures that may pose a traffic hazard on any road.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 157(e): amended, on 1 September 2020, by [section 113](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286793) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 157(e)(ii): amended, on 1 April 2021, by [section 8](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448659) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
-- Section 157(e)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 157(1)(e): amended, on 1 September 2020, by [section 113](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286793) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 157(1)(e)(ii): amended, on 1 April 2021, by [section 8](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448659) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 157(1)(e)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 157(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10106,7 +10388,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 #### 158 Rules concerning licensing, standard-setting, etc
 
-Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
+(1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
 
 - (a) provide for the identification, classification, registration, licensing, inspection, and audit of all or any of the following:
   - (i) vehicles:
@@ -10152,39 +10434,65 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (c) provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
 - (d) set out the procedure for appeals under this Act to the District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to the District Court under any other enactment.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1993 No 88 s 6
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 158(a)(ix): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Section 158(b)(vi)(A): amended, on 22 June 2005, by [section 76(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(vi)(C): amended, on 1 October 2017, by [section 87(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 158(b)(vii): substituted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 158(b)(vii): amended, on 1 October 2017, by [section 87(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 158(b)(viia): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 158(b)(viib): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 158(b)(viic): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 158(b)(viic): amended, on 1 October 2017, by [section 87(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 158(b)(viii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(viii): amended, on 1 April 2021, by [section 114](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286794) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 158(b)(viii): amended, on 1 October 2017, by [section 87(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 158(b)(viii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 158(b)(ix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(ix): amended, on 1 April 2021, by [section 114](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286794) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 158(b)(ix): amended, on 1 October 2017, by [section 87(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 158(b)(ix): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 158(b)(x): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xi): repealed, on 1 October 2017, by [section 87(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 158(b)(xii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xiii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xiv): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xv): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xvi): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xvii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xviii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xx): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 158(1)(a)(ix): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 158(1)(b)(vi)(A): amended, on 22 June 2005, by [section 76(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(vi)(C): amended, on 1 October 2017, by [section 87(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 158(1)(b)(vii): substituted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(1)(b)(vii): amended, on 1 October 2017, by [section 87(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 158(1)(b)(viia): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(1)(b)(viib): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(1)(b)(viic): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(1)(b)(viic): amended, on 1 October 2017, by [section 87(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 158(1)(b)(viii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(viii): amended, on 1 April 2021, by [section 114](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286794) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 158(1)(b)(viii): amended, on 1 October 2017, by [section 87(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 158(1)(b)(viii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(1)(b)(ix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(ix): amended, on 1 April 2021, by [section 114](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286794) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 158(1)(b)(ix): amended, on 1 October 2017, by [section 87(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 158(1)(b)(ix): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(1)(b)(x): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xi): repealed, on 1 October 2017, by [section 87(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 158(1)(b)(xii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xiii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xiv): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xv): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xvi): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xvii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xviii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(b)(xx): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 158(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10215,7 +10523,32 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (5) Subject to the rules, a land transport document may be issued or a document may be recognised as a land transport document, as the case may be, by the Director for such period and subject to such conditions as the Director considers appropriate in each particular case.
 
+(6) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1994 No 104 [s 34](../1994/104-maritime-transport-act-1994.md#DLM335685)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -10223,6 +10556,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 159(3): amended, on 1 April 2021, by [section 115(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286795) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 159(3)(a): amended, on 1 October 2007, by [section 77](../2005/77-land-transport-amendment-act-2005.md#DLM352971) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 159(5): amended, on 1 April 2021, by [section 115(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286795) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 159(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10255,10 +10589,35 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (5) [Section 96C](../2003/118-land-transport-management-act-2003.md#LMS475430) of the Land Transport Management Act 2003 applies to any committee established by a rule under this section.
 
+(6) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge and for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 159A: inserted, on 1 September 2020, by [section 116](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 159A(2)(c)(iia): inserted, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 159A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10270,7 +10629,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (2) An ordinary rule may apply generally throughout New Zealand or within a specified part or parts of New Zealand.
 
-(3) The commencement of an ordinary rule may be wholly suspended until it is applied by the Minister, by notice in the *Gazette*.
+(3) The commencement of an ordinary rule may be wholly suspended until it is applied by the Minister, by notice (*see* subsection (9)).
 
 (4) An ordinary rule may—
 
@@ -10284,24 +10643,35 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (5) An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](#DLM2214226).
 
-(6) An ordinary rule (except for an ordinary rule made by an Order in Council under [section 152A(1)](#DLM3820364))—
-
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 161(3)](#DLM435195) of this Act).
+(6) *\[Repealed\]*
 
 (7) If a bylaw of a local authority is inconsistent with or repugnant to any ordinary rules in force in the same locality, the rules override the bylaws.
 
 (8) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate his or her power to make ordinary rules under this Act.
 
+(9) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1993 No 88 s 4
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 160(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 160(4)(a): replaced, on 1 April 2021, by [section 117](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286799) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 160(4)(aa): inserted, on 1 April 2021, by [section 117](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286799) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 160(5): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 160(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 160(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 160(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 160(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10321,11 +10691,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (b) give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 - (c) consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Minister in each case considers appropriate.
 
-(3) If an ordinary rule (except for an ordinary rule made by an Order in Council under [section 152A(1)](#DLM3820364)) is made under this Act,—
-
-- (a) notice of the making of the rule must be given in the *Gazette*; and
-- (b) the rule must be made available for purchase by members of the public at a reasonable price; and
-- (c) the notice must specify a place where the rule is available for inspection free of charge and for purchase.
+(3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
@@ -10334,7 +10700,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 <details><summary>Amendment history</summary>
 
 - Section 161(2)(a): substituted, on 10 May 2011, by [section 83(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 161(3): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 161(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161(4): repealed, on 10 May 2011, by [section 83(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -10349,14 +10715,38 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (2) The Agency may not make emergency rules unless it is impracticable in the circumstances of the particular case for the Minister to make ordinary rules, or recommend that ordinary rules be made, to effectively alleviate or minimise the risk concerned.
 
-(3) The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
+(3) The Minister may revoke any emergency rule made under subsection (1).
 
-(4) An emergency rule—
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 163(2) to (4)](#DLM435198) of this Act).
+- (a) emergency rules under subsection (1):
+- (b) a revocation under subsection (3).
+
+(5) If, for reasons of safety, it is impracticable or inappropriate to publish immediately an emergency rule or revocation under that Act, the Agency must serve a copy of it on the persons (if any) whom the Agency considers appropriate.
+
+(6) An emergency rule or revocation to which subsection (5) applies—
+
+- (a) has effect only in relation to a person on whom it is served under subsection (5); and
+- (b) comes into force in relation to that person immediately after it is served on the person (even if it is not yet published).
+
+(7) Service under subsection (5) may be effected in any way the Agency considers appropriate.
 
 1993 No 88 s 7
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+|  | However, that requirement does not apply if, for reasons of safety, it is impracticable or inappropriate to comply with that requirement. In that case, subsections (5) to (7) apply |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -10364,7 +10754,11 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 162(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 162(2): amended, on 10 May 2011, by [section 84](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231268) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 162(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 162(4): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 162(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 162(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 162(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 162(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 162(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10374,14 +10768,11 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (1) Before making an emergency rule, the Agency must consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Agency in each case considers appropriate.
 
-(2) Every emergency rule must be notified in the *Gazette* and be made available by the Agency for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
+(2) *\[Repealed\]*
 
-(3) Every emergency rule comes into force immediately on being notified in the *Gazette*, or, where notified by service on a person under subsection (4), immediately on service of notification upon that person and in respect of that person only.
+(3) *\[Repealed\]*
 
-(4) If, for reasons of safety, it is impracticable or inappropriate to notify an emergency rule in accordance with subsection (2),—
-
-- (a) the Agency must notify such persons as the Agency considers appropriate or necessary in the circumstances and service of such notification may be effected by fax, telephone, or such other manner as the Agency considers appropriate or necessary in the circumstances; and
-- (b) subsection (2) does not apply.
+(4) *\[Repealed\]*
 
 (5) An emergency rule may be in force for a period not exceeding 90 days, and may be renewed once only for a further period not exceeding 90 days.
 
@@ -10392,8 +10783,9 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 <details><summary>Amendment history</summary>
 
 - Section 163(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 163(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 163(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 163(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10474,9 +10866,9 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (6) All material incorporated by reference under subsection (1) or (2) must be made available at the Agency for inspection by the public free of charge.
 
-(7) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a rule, or to an amendment to, or a replacement of, that material.
+(7) [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 does not apply to material incorporated by reference in a rule, or to an amendment to, or a replacement of, that material.
 
-(8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+(8) Nothing in [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 (8) *\[Repealed\]*
 
@@ -10490,7 +10882,9 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 165(1)(b): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 165(1)(d): amended, on 17 December 2016, by [section 62](../2016/104-statutes-amendment-act-2016.md#DLM6623831) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 165(7): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 165(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 165(8): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 165(8): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 165(8): repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 165(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
@@ -10547,7 +10941,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (h) creating offences against any regulations made under this Act; and setting the maximum penalty for each offence, which,—
   - (i) in the case of an individual, may not exceed $10,000; or
   - (ii) in the case of a body corporate, may not exceed $50,000:
-- (i) declaring which offences against any rules, regulations, or bylaws made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) are—
+- (i) declaring which offences against any secondary legislation (including bylaws) under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) are—
   - (i) moving vehicle offences:
   - (ii) stationary vehicle offences:
   - (iii) special vehicle lane offences:
@@ -10583,7 +10977,21 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (iv) a first or second offence against [section 32(1)](#DLM434641) (which relates to offences involving driving while disqualified or contrary to a limited licence or contrary to an alcohol interlock licence or a zero alcohol licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
 - (b) is 50 demerit points in the case of any other offence.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) Regulations that identify fees or charges as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 1962 No 135 [ss 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1993 No 88 s 33
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -10594,6 +11002,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(1)(f): amended, on 11 August 2017, by [section 60(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)(fa): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(1)(ia): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ib): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ib): amended, on 1 April 2021, by [section 118(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -10610,6 +11019,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(2)(a)(iv): amended, on 10 May 2011, by [section 87(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 167(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10726,35 +11137,29 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 #### 168AAB Certain orders are confirmable instruments
 
-(1) This section applies to regulations made by Order in Council under this Part that identify fees or charges as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
-
-(2) The explanatory note of the Order in Council must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 2023-01-01
 
 [Land Transport (Railway Track User Charges) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/278-land-transport-railway-track-user-charges-regulations-2021.md#LMS518937)
 
-This is a confirmable instrument and will be revoked at the close of 31 December 2022 unless earlier confirmed by an Act of Parliament.
+This is a confirmable instrument and will be revoked at the close of 31 December 2022 unless earlier confirmed by an Act of Parliament. Subpart 1A of Part 3 of the Legislation Act 2012 (which covers confirmable instruments and when they are revoked if not confirmed) continues to apply under clause 34 of Schedule 1 of the Legislation Act 2019, therefore I have not closed off this amends note (SHR/20211105)
 
 <details><summary>Amendment history</summary>
 
-- Section 168AAB: inserted, on 1 July 2020, by [section 19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 168AAB: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM435415"></a>
 
 #### 168A Agency may declare that vehicle is mobility device or is not motor vehicle
 
-(1) If a vehicle or type of vehicle is powered solely by a motor that has a maximum power output not exceeding 1 500 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is a mobility device.
+(1) If a vehicle or type of vehicle is powered solely by a motor that has a maximum power output not exceeding 1 500 W, the Agency may, by notice, declare that the vehicle or type of vehicle is a mobility device.
 
-(2) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output not exceeding 300 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
+(2) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output not exceeding 300 W, the Agency may, by notice, declare that the vehicle or type of vehicle is not a motor vehicle.
 
-(3) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output greater than 300 W but not exceeding 600 W, the Agency may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
+(3) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output greater than 300 W but not exceeding 600 W, the Agency may, by notice, declare that the vehicle or type of vehicle is not a motor vehicle.
 
 (4) If the Agency makes a declaration under subsection (3), the Agency may—
 
@@ -10763,17 +11168,30 @@ This is a confirmable instrument and will be revoked at the close of 31 December
   - (ii) the equipment required on the vehicle or type of vehicle; and
 - (b) specify those conditions in the notice.
 
-(5) A notice given under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 168A: inserted, on 22 June 2005, by [section 80](../2005/77-land-transport-amendment-act-2005.md#DLM352974) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168A heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 168A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168A(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 168A(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168A(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 168A(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 168A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 168A(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 168A(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12278,7 +12696,7 @@ OIC
 
 #### 216 Transitional regulations
 
-Without limiting the powers conferred by [section 167](#DLM435407), the Governor-General may from time to time, by Order in Council, make regulations—
+(1) Without limiting the powers conferred by [section 167](#DLM435407), the Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) prescribing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this Part:
 - (b) to facilitate the bringing into force of any rules under this Act; and to remove any inconsistency between regulations or orders made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md):
@@ -12288,10 +12706,23 @@ Without limiting the powers conferred by [section 167](#DLM435407), the Governor
   - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply:
 - (d) prescribing matters that would otherwise be covered by rules made under [section 158](#DLM435188).
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 216(b): amended, on 29 June 2009, by [section 28](../2009/17-land-transport-amendment-act-2009.md#DLM2014953) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 216(d): added, on 22 June 2005, by [section 88](../2005/77-land-transport-amendment-act-2005.md#DLM352988) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 216(1)(b): amended, on 29 June 2009, by [section 28](../2009/17-land-transport-amendment-act-2009.md#DLM2014953) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 216(1)(d): added, on 22 June 2005, by [section 88](../2005/77-land-transport-amendment-act-2005.md#DLM352988) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 216(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12645,7 +13076,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 
 **tractor** means a motor vehicle (other than a traction engine) designed principally for traction at speeds not exceeding 50 kilometres per hour
 
-**trade plate** means a registration plate issued to a person or class of persons for the purposes specified by the Minister by notice in the *Gazette*
+**trade plate** means a registration plate issued to a person or class of persons for the purposes specified by the Minister by notice under [section 261](#DLM3705505)
 
 **trailer** means a vehicle without its own power source that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable, but does not include—
 
@@ -12664,6 +13095,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - Section 233(1) **moped**: repealed, on 10 May 2011, by [section 96(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) **motor vehicle (synthetic greenhouse gas) levy**: inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) **motorcycle**: repealed, on 10 May 2011, by [section 96(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 233(1) **trade plate**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13346,15 +13778,29 @@ The Registrar may cancel the registration of a registered motor vehicle in accor
 
 #### 261 Eligibility for trade plates
 
-The Minister may, by notice in the *Gazette*,—
+(1) The Minister may, by notice,—
 
 - (a) declare the persons or classes of persons who are eligible to apply for and receive trade plates; and
 - (b) prescribe the purpose for which trade plates may be used; and
 - (c) remove the eligibility of persons or classes of persons to apply for and receive or to use trade plates.
 
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 261: inserted, on 1 May 2011, by [section 32(12)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 261(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 261(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13373,7 +13819,7 @@ The Minister may, by notice in the *Gazette*,—
 
 (3) Trade plates must be issued and used in accordance with any regulations made under this Part.
 
-1986 No 6 [s 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (3)
+1986 No 6 [s 30(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -13617,7 +14063,36 @@ An enforcement authority may, in relation to infringement offences against regul
 - (b) a statutory entity (within the meaning of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)):
 - (c) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations authorise the Registrar to exercise a power under subsection (1)(b), (c), (h), or (ha) (other than a power that relates only to 1 or more individually identified motor vehicles or named persons),—
+
+- (a) the instrument by which the Registrar exercises the power is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+(7) Any regulations that prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) in accordance with subsection (1)(r) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 1986 No 6 [s 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -13628,6 +14103,9 @@ An enforcement authority may, in relation to infringement offences against regul
 - Section 269(1)(ha): inserted, on 11 August 2017, by [section 101(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)(sa): inserted, on 1 December 2009, by [section 36](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2353707) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 269(4)(c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 269(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 269(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 269(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13650,9 +14128,25 @@ An enforcement authority may, in relation to infringement offences against regul
 
 (3) An additional fee prescribed under subsection (1) may be set at different levels for different classes of vehicles (whether licensed or operating under trade plates).
 
+(4) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 269A: inserted, on 23 April 2014, by [section 4](../2014/22-land-transport-amendment-act-2014.md#DLM5438715) of the Land Transport Amendment Act 2014 (2014 No 22).
+- Section 269A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13662,22 +14156,18 @@ An enforcement authority may, in relation to infringement offences against regul
 
 (1) This section applies to regulations made by Order in Council under [section 269](#DLM2214275) or [269A](#DLM6087601) that prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (**relevant regulations**).
 
-(2) The explanatory note of relevant regulations must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
-(4) If relevant regulations are revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, the fees or charges replaced or altered by those regulations are, from the revocation of those regulations and until the fees or charges are again replaced or altered, the same as they were immediately before those regulations came into force.
+(4) If relevant regulations are revoked under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019, the fees or charges replaced or altered by those regulations are, from the revocation of those regulations and until the fees or charges are again replaced or altered, the same as they were immediately before those regulations came into force.
 
 (5) The reference in subsection (4) to fees or charges replaced or altered by relevant regulations includes fees or charges—
 
 - (a) prescribed (or having effect as if prescribed) under [section 167](#DLM435407) or [168B](#DLM1481681) in respect of the same or substantially the same matter; and
 - (b) in force immediately before the commencement of this section.
 
-(6) If relevant regulations are revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, any fees and charges collected by virtue of those regulations in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
+(6) If relevant regulations are revoked under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019, any fees and charges collected by virtue of those regulations in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
 
 (7) Relevant regulations that the House of Representatives resolves should be revoked or varied are revoked or varied in accordance with the terms of the resolution, and any fees and charges collected under the relevant regulations in excess of the fees and charges otherwise payable are, so far as that resolution provides, to be refunded.
 
@@ -13688,10 +14178,11 @@ An enforcement authority may, in relation to infringement offences against regul
 - Section 270: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 270(1): amended, on 23 April 2014, by [section 5(a)](../2014/22-land-transport-amendment-act-2014.md#DLM5438717) of the Land Transport Amendment Act 2014 (2014 No 22).
 - Section 270(1): amended, on 23 April 2014, by [section 5(b)](../2014/22-land-transport-amendment-act-2014.md#DLM5438717) of the Land Transport Amendment Act 2014 (2014 No 22).
-- Section 270(2): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 270(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 270(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 270(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 270(4): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 270(6): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 270(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 270(8): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
@@ -14579,23 +15070,29 @@ This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009
 
 In the period commencing on the commencement of this section and ending immediately before the commencement of section 32(2) of the Land Transport Amendment Act 2009, any reference to a registered person in sections 96(2A), 98(1), and 98A(2) of the Land Transport Act 1998 (as inserted or substituted by this Act) must be read as a reference to a registered owner within the meaning of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Land Transport Act 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 91](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504311)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 1](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290341)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 2](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286831)
 
