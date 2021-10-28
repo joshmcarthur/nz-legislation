@@ -9,17 +9,17 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 23 December 1977
 
 **Commencement:** 23 December 1977
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -53,7 +53,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 
 **conservation management strategy** means a conservation management strategy approved under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**Crown-owned land**, except where otherwise stated, means unoccupied land vested in Her Majesty and administered by a Minister for the time being charged with the administration of the department of State that has control of the land; and includes all land for the time being forming part of any national park or maritime park
+**Crown-owned land**, except where otherwise stated, means unoccupied land vested in the Sovereign and administered by a Minister for the time being charged with the administration of the department of State that has control of the land; and includes all land for the time being forming part of any national park or maritime park
 
 **defence area** means any land that is set apart, used, or occupied for the purposes of the Armed Forces within the meaning of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972), and on which any species of wild animal is normally present
 
@@ -147,7 +147,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
     - (A) held behind effective fences or otherwise constrained; and
     - (B) identified in accordance with an animal identification device approved under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act:
   - (iv) any pig that is living in a wild state and is not being herded or handled as a domestic animal or kept within an effective fence or enclosure for farming purposes:
-  - (v) any member of any species or class of land mammals that the Governor-General may from time to time, by Order in Council, declare to be wild animals for the purposes of this Act; and
+  - (v) any member of any species or class of land mammals that the Governor-General may from time to time, by Order in Council, declare to be wild animals for the purposes of this Act (*see* subsection (3)); and
 - (b) includes the whole or any part of the carcass of any such animal:
 - (c) except for deer lawfully kept in captivity for the purposes of farming, does not include any animal kept in captivity pursuant to a permit or licence that is effective for the purposes of [section 12](#DLM17209) during the currency of the permit or licence and the observance of all conditions under which the permit or licence has been issued:
 - (d) does not include an animal that is part of a herd designated to be a herd of special interest under [section 16](../2013/98-game-animal-council-act-2013.md#DLM4105078) of the Game Animal Council Act 2013
@@ -160,7 +160,19 @@ This Act may be cited as the Wild Animal Control Act 1977.
 
 (2) Every reference in any regulations made under this Act to the Director-General of Forests, a Forest Officer, the Forest Service, the Minister of Forests, or State forest land, shall be read, respectively, as a reference to the Director-General, a warranted officer, the Department, the Minister of Conservation, or a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
+(3) An order under paragraph (a)(v) of the definition of wild animal in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1956 No 6 s 2; 1967 No 143 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -172,6 +184,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **Conservancy**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Conservator**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **Crown-owned land**: editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **Department**: inserted, 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **Director-General**: substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **firearm**: amended, on 12 October 1982, by section 2(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
@@ -193,12 +206,14 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **wild animal** paragraph (a)(iii): substituted, on 25 November 1994, by [section 2(2)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341465) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 7 May 1999, by [section 2](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25228) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
+- Section 2(1) **wild animal** paragraph (a)(v): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **wild animal** paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) **wild animal** paragraph (d): inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 2(1) **wild animal recovery operation**: added, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal recovery service**: repealed, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal recovery service licence**: repealed, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(2): added, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -372,13 +387,13 @@ provided that the Director-General shall not delegate any power delegated to him
 
 (2) Except as provided in [section 16](#DLM17263), and section 56 of the Agricultural Pests Destruction Act 1967, nothing in subsection (1) shall authorise any person to hunt or kill or have in his possession any wild animal on any land, or discharge a firearm into or over or across any land, without the express authority of the owner or occupier of that land. Every person commits an offence against this Act who hunts or kills or has in his possession any wild animal on any land, or discharges a firearm into or over or across any land, without the express authority of the owner or occupier of that land.
 
-(3) Where the Minister considers that hunting by other persons is likely to interfere with any wild animal control operations, studies, investigations, or research carried out by the Department or any other person or body with his authority, he may, by public notification, declare that any specified species of wild animal may not be hunted or killed or held in possession in such area and during such period as are specified in the notification.
+(3) Where the Minister considers that hunting by other persons is likely to interfere with any wild animal control operations, studies, investigations, or research carried out by the Department or any other person or body with his authority, he may, by notice, declare that any specified species of wild animal may not be hunted or killed or held in possession in such area and during such period as are specified in the notice.
 
-(4) The Minister may also, by public notice, from time to time advise that, so far as hunting is concerned, specified areas are to be used for recreational, or guided, or commercial hunting, or wild animal recovery operations, as the case may be, or for any combination or all or some of these hunting purposes:
+(4) The Minister may also, by notice, from time to time advise that, so far as hunting is concerned, specified areas are to be used for recreational, or guided, or commercial hunting, or wild animal recovery operations, as the case may be, or for any combination or all or some of these hunting purposes:
 
-provided that the Minister shall, following prior consultation with the person or authority in charge of any land other than land administered by the Department of Conservation under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other enactment, at all times retain the right, by public notice, to do all or any of the following things:
+provided that the Minister shall, following prior consultation with the person or authority in charge of any land other than land administered by the Department of Conservation under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other enactment, at all times retain the right, by notice, to do all or any of the following things:
 
-- (a) to vary or revoke his previous public notification as to the area of land concerned, or the hunting purposes for which the specified hunting area may be used, or the periods or times during which the area may be hunted:
+- (a) to vary or revoke his previous notice as to the area of land concerned, or the hunting purposes for which the specified hunting area may be used, or the periods or times during which the area may be hunted:
 - (b) to direct that wild animal control operations shall be under the direction of the Department:
 - (c) to specify conditions as to the rights of any person to enter, remain on, or use the specified hunting area:
 - (d) to specify conditions as to the hunting, killing, or capturing of any species of wild animal:
@@ -387,19 +402,36 @@ provided that the Minister shall, following prior consultation with the person o
 
 (5) Notwithstanding anything in the foregoing provisions of this section the Minister shall at all times retain the right, after giving prior notification to the land controlling authority, to enter onto any land in any specified hunting area with such assistants as he thinks fit to survey the condition and trend of vegetation or wild animal communities and to do such other things as he thinks necessary.
 
-(6) No person shall, in any specified hunting area and during any period specified in any notification under subsection (3), hunt or kill or have in his possession any wild animal to which the notification refers.
+(6) No person shall, in any specified hunting area and during any period specified in any notice under subsection (3), hunt or kill or have in his possession any wild animal to which the notice refers.
+
+(7) A notice under subsection (3) or (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1956 No 6 s 3
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* or in 1 or more newspapers circulating in the place or area to which it relates | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 8(2): amended, on 14 December 1979, by section 3(a) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 8(2): amended, on 14 December 1979, by section 3(b) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 8(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 8(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(4): amended, on 1 October 1999, by [section 5](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413170) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 8(4) proviso: amended, on 7 July 2010, by [section 4](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045005) of the Wild Animal Control Amendment Act 2010 (2010 No 92).
 - Section 8(4) proviso: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 8(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(4)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 8(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 8(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1730,7 +1762,19 @@ Items that are forfeited to the Crown may be disposed of as the Minister directs
 
 (2) Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1956 No 6 s 25
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1741,6 +1785,7 @@ Items that are forfeited to the Crown may be disposed of as the Minister directs
 - Section 40(1)(ia): inserted, on 21 December 2018, by [section 63](../2018/61-conservation-infringement-system-act-2018.md#DLM7116378) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 40(1)(ib): inserted, on 21 December 2018, by [section 63](../2018/61-conservation-infringement-system-act-2018.md#DLM7116378) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 40(1)(ic): inserted, on 21 December 2018, by [section 63](../2018/61-conservation-infringement-system-act-2018.md#DLM7116378) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 40(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1861,21 +1906,25 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Wild Animal Control Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Wild Animal Control Act 1977 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
