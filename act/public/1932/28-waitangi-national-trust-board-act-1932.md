@@ -9,17 +9,17 @@ assent: "1932-12-09"
 
 # Waitangi National Trust Board Act 1932
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/28/en/2015-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2015
+**Version as at:** 28 October 2021
 
 **Assent:** 9 December 1932
 
 **Commencement:** 9 December 1932
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -47,7 +47,7 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 (2) The Board shall as soon as practicable after the commencement of this subsection appoint as a representative member of the Board a suitable person as a representative of the family of the late James Busby. The appointment shall be made by resolution duly passed at a meeting specially called for the purpose and confirmed at a subsequent meeting of the Board, and upon that confirmation all the provisions of the said declaration or deed of trust relating to members of the Board shall, as far as they are applicable and with any necessary modifications, apply with respect to the person so appointed as if he had been appointed by the said declaration or deed of trust to be a representative member of the Board.
 
-(3) When the term of office of the representative member holding the position first held by Riri Maihi Kawiti ends in accordance with [section 11(2)](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714427) of the Waitangi National Trust Board Amendment Act 2015,—
+(3) When the term of office of the representative member holding the position first held by Riri Maihi Kawiti ends in accordance with section 11(2) of the Waitangi National Trust Board Amendment Act 2015,—
 
 - (a) that position is disestablished; and
 - (b) the Board must appoint as representative members of the Board—
@@ -218,16 +218,30 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 (2) Such bylaws shall be made by resolution of the Board.
 
-(3) No such bylaw shall have any force or effect under this Act unless and until it is approved by the Governor-General and published as provided in the next succeeding subsection.
+(3) The Board may not make bylaws under this section unless the Governor-General has approved the proposed bylaws.
 
 (4) Bylaws shall be published by being displayed and kept displayed at 1 or more of the principal entrances to the said lands and in a conspicuous place within some building erected thereon.
 
+(4A) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (5) In all legal proceedings sufficient proof of the due making of a bylaw and the terms thereof may be given by production of a copy thereof bearing the common seal of the Board, and it shall be presumed until the contrary is proved that the Governor-General's approval has been given to such bylaw and that the same is still in force and is published as hereinbefore provided.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must comply with subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 7(1)(e): repealed, on 13 December 1979, by section 2(2) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
 - Section 7(1A): inserted, on 13 December 1979, by section 3(2) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
+- Section 7(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -617,13 +631,19 @@ All that area in the North Auckland Land District, situated in Block IV, Kawakaw
 
 see section 2
 
+<a id="LMS285221"></a>
+
 #### 1 Title
 
 This Act is the [Waitangi National Trust Board Amendment Act 2015](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714401).
 
+<a id="LMS285222"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS285223"></a>
 
 #### 3 Principal Act
 
@@ -649,21 +669,25 @@ The deed or declaration of trust referred to in the principal Act has effect as 
 
 (3) A person who, at the end of his or her term in office under subsection (2), has served 9 or more years as a representative member is eligible for reappointment for 1 further term of 3 years despite clause 9A(e) of the trust deed.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Waitangi National Trust Board Act 1932 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Waitangi National Trust Board Act 1932 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Waitangi National Trust Board Amendment Act 2015](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714401) (2015 No 115)
 
