@@ -9,11 +9,19 @@ assent: "2020-03-16"
 
 # Election Access Fund Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/4-election-access-fund-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/4-election-access-fund-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/4-election-access-fund-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/4/en/2020-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/4-election-access-fund-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/4-election-access-fund-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/4-election-access-fund-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 16 March 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -84,11 +92,30 @@ This Act binds the Crown.
 
 #### 7 Eligibility for funding for election access
 
-(1) The Electoral Commission must, by notice in the *Gazette*, set out the basis on which a person listed in subsection (3) may be eligible for a payment out of the fund.
+(1) The Electoral Commission must, by notice, set out the basis on which a person listed in subsection (3) may be eligible for a payment out of the fund.
 
 (2) The Electoral Commission must not issue a notice under subsection (1) without first consulting persons and organisations that the Commission considers appropriate, having regard to the purpose of the fund.
 
 (3) A person may be eligible for a payment out of the fund if the person is a disabled person who is standing as a candidate in, or seeking selection as a candidate in, a general election or a by-election.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS243803"></a>
 
@@ -149,20 +176,22 @@ After [section 8(1)(d)](../1993/87-electoral-act-1993.md#DLM308116), insert:
 
 > - (da) the funding provided under the Election Access Fund Act 2020 to disabled persons standing as candidates, or seeking selection as candidates, to facilitate their participation in the election; and
 
-**Legislative history**
+**Notes**
 
-2018-02-22 Introduction (Bill 27–1)
+### 1 General
 
-2018-05-16 First reading and referral to Governance and Administration Committee
+This is a consolidation of the Election Access Fund Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2019-09-24 Reported from Governance and Administration Committee (Bill 27–2)
+### 2 Legal status
 
-2019-12-04 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2019-12-10 Committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2020-03-11 Third reading
+### 3 Editorial and format changes
 
-2020-03-16 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
