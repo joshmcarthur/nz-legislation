@@ -2,20 +2,22 @@
 title: "Rotorua Town Lands Act 1920"
 work: "act/public/1920/57"
 number: "1920 No 57"
-assent: "1920-11-05"
+assent: "1920-11-04"
 ---
 
 <a id="DLM192059"></a>
 
 # Rotorua Town Lands Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/57-rotorua-town-lands-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/57-rotorua-town-lands-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/57-rotorua-town-lands-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/57/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/57-rotorua-town-lands-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/57-rotorua-town-lands-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/57-rotorua-town-lands-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/57/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 5 November 1920
 
-An Act to confer on Crown Tenants in the Town of Rotorua the Right to acquire the Freehold.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to confer on Crown tenants in the Town of Rotorua the right to acquire the freehold
 
 <a id="DLM192064"></a>
 
@@ -31,31 +33,31 @@ In this Act, if not inconsistent with the context,—
 
 **Commissioner** means the Director-General of Lands
 
+**lessee** means a lessee who is registered as the proprietor of an estate of leasehold, whether by assignment or otherwise, under a lease direct from the Crown
+
+**sublessee** means a person who is registered as the proprietor of an estate of leasehold, whether by assignment or otherwise, under a lease direct from a lessee for a term expiring not earlier than 14 days before the expiry of the lease from the Crown
+
+**underlessee** means a person, not being a lessee or sublessee, who is registered as the proprietor of an estate of leasehold, whether by assignment or otherwise, under a lease for a term expiring not earlier than 14 days before the expiry of the lease from the Crown
+
+**notice** means a notice in writing signed by a lessee of his intention to purchase the fee-simple of the land comprised in his lease
+
+**original unimproved value** means the value of the land without improvements as at the date of the grant of the lease from the Crown
+
+**present unimproved value** means the value of the land without improvements as at the date of the notice of intention to purchase
+
+**price** means the price at which the lands may be purchased, ascertained in the manner hereinafter prescribed.
+
 <details><summary>Amendment history</summary>
 
-- Commissioner: this definition was amended, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65) by substituting the words “Director-General of Lands” for the words “Commissioner of Crown Lands for the Auckland Land District”.
+- Section 2 **Commissioner**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
-
-**Lessee** means a lessee who is registered as the proprietor of an estate of leasehold, whether by assignment or otherwise, under a lease direct from the Crown
-
-**Sublessee** means a person who is registered as the proprietor of an estate of leasehold, whether by assignment or otherwise, under a lease direct from a lessee for a term expiring not earlier than fourteen days before the expiry of the lease from the Crown
-
-**Underlessee** means a person, not being a lessee or sublessee, who is registered as the proprietor of an estate of leasehold, whether by assignment or otherwise, under a lease for a term expiring not earlier than fourteen days before the expiry of the lease from the Crown
-
-**Notice** means a notice in writing signed by a lessee of his intention to purchase the fee-simple of the land comprised in his lease
-
-**Original unimproved value** means the value of the land without improvements as at the date of the grant of the lease from the Crown
-
-**Present unimproved value** means the value of the land without improvements as at the date of the notice of intention to purchase
-
-**Price** means the price at which the lands may be purchased, ascertained in the manner hereinafter prescribed.
 
 <a id="DLM192083"></a>
 
 #### 3 Lessees of Crown lands in Rotorua may acquire fee-simple
 
-(1) The lessee of any Crown lands described in Schedule [1](#DLM192409) or Schedule [2](#DLM192410) hereto may at any time during the currency of the lease purchase the fee-simple of the land comprised therein at a price ascertained and determined in the manner hereinafter provided.
+(1) The lessee of any Crown lands described in [Schedule 1](#DLM192409) or [Schedule 2](#DLM192410) may at any time during the currency of the lease purchase the fee-simple of the land comprised therein at a price ascertained and determined in the manner hereinafter provided.
 
 (2) The right of purchase hereby conferred shall be exercised by the lessee giving to the Commissioner notice of his intention to purchase.
 
@@ -71,21 +73,21 @@ In this Act, if not inconsistent with the context,—
 
 (2) From the capital value ascertained by such valuation there shall be deducted the value of the improvements aforesaid. The resulting sum is hereinafter referred to as the present unimproved value.
 
-Provided that the lessee shall have the same right of objection to a valuation made pursuant to subsection [(1)](#DLM192084) of this section as he would have in respect of a valuation made under the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296); and where, pursuant to any such objection, the appropriate Land Valuation Tribunal has determined a new value for the capital value of or improvements on the land or both, the present unimproved value shall be calculated accordingly.
+provided that the lessee shall have the same right of objection to a valuation made pursuant to subsection (1) as he would have in respect of a valuation made under the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296); and where, pursuant to any such objection, the appropriate Land Valuation Tribunal has determined a new value for the capital value of or improvements on the land or both, the present unimproved value shall be calculated accordingly.
 
-(3) For the purposes of this section the annual rent reserved by the lease shall be deemed to be five per centum of the original unimproved value of the land comprised in the lease, and the original unimproved value shall be determined accordingly.
+(3) For the purposes of this section the annual rent reserved by the lease shall be deemed to be 5 per centum of the original unimproved value of the land comprised in the lease, and the original unimproved value shall be determined accordingly.
 
 (4) In no case shall the present unimproved value be less than the original unimproved value.
 
-(5) An actuarial computation shall be made of the present value of the Crown's interest in the land. The rate of interest for the purpose of such computation shall be five per centum per annum, payable half-yearly.
+(5) An actuarial computation shall be made of the present value of the Crown's interest in the land. The rate of interest for the purpose of such computation shall be 5 per centum per annum, payable half-yearly.
 
-(6) The present value of the rent for the unexpired period of the term of the lease shall be ascertained by actuarial computation, and the rate of interest for such computation shall be five per centum per annum, payable half-yearly.
+(6) The present value of the rent for the unexpired period of the term of the lease shall be ascertained by actuarial computation, and the rate of interest for such computation shall be 5 per centum per annum, payable half-yearly.
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subsection (2) was inserted, as from 23 December 1977, by section 2(1) Rotorua Town Lands Amendment Act 1977 (1977 No 174).
-- References to Rating Valuations Act 1998, being the corresponding enactment, were substituted for references to Valuation of Land Act 1951, as from 1 July 1998, by section [53](../1998/69-rating-valuations-act-1998.md#DLM427716) Rating Valuations Act 1998 (1998 No 69).
-- The Valuation of Land Act 1925 was substituted, as from 1 April 1926, for a reference to the Valuation of Land Act 1908 by section 60 Valuation of Land Act 1925 (1925 No 31). This reference was in turn substituted, as from 1 January 1952, by a reference to the Valuation of Land Act 1951 by section 50(1) Valuation of Land Act 1951 (1951 No 19).
+- Section 4(1): amended, on 1 July 1998, by [section 53](../1998/69-rating-valuations-act-1998.md#DLM427716) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 4(2) proviso: inserted, on 23 December 1977, by section 2(1) of the Rotorua Town Lands Amendment Act 1977 (1977 No 174).
+- Section 4(2) proviso: amended, on 1 July 1998, by [section 53](../1998/69-rating-valuations-act-1998.md#DLM427716) of the Rating Valuations Act 1998 (1998 No 69).
 
 </details>
 
@@ -93,16 +95,16 @@ Provided that the lessee shall have the same right of objection to a valuation m
 
 #### 5 Computation of the price
 
-The price shall be the aggregate of the following sums, namely:—
+The price shall be the aggregate of the following sums, namely:
 
-- (a) The amount of the present value of the rent for the unexpired period of the term of the lease:
-- (b) Twelve per centum of the difference between the original unimproved value and the present unimproved value in the case of lands described in Schedule [1](#DLM192409) hereto:
-- (c) Eight per centum of the difference between the original unimproved value and the present unimproved value in the case of lands described in Schedule [2](#DLM192410) hereto:
-- (d) The present value of the Crown's reversionary interest in the land.
+- (a) the amount of the present value of the rent for the unexpired period of the term of the lease:
+- (b) 12 per centum of the difference between the original unimproved value and the present unimproved value in the case of lands described in [Schedule 1](#DLM192409):
+- (c) 8 per centum of the difference between the original unimproved value and the present unimproved value in the case of lands described in [Schedule 2](#DLM192410):
+- (d) the present value of the Crown's reversionary interest in the land.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was amended, as from 31 October 1922, by inserting the word “reversionary” before the word “interest” pursuant to section [76](../1922/50-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1922.md#DLM196146) Reserves and Other Lands Disposal Act 1922 (1922 No 50).
+- Section 5(d): amended, on 31 October 1922, pursuant to [section 76](../1922/50-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1922.md#DLM196146) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1922 (1922 No 50).
 
 </details>
 
@@ -110,7 +112,7 @@ The price shall be the aggregate of the following sums, namely:—
 
 #### 6 Purchase for cash
 
-If the lessee elects to purchase for cash, he shall, within six months after the date of a notice signed by the Commissioner fixing the price ascertained as aforesaid, pay the price, together with all rent accrued and accruing due under the lease up to the date of the delivery of the notice of intention to purchase, and also interest at five per centum per annum on the price from that date to the date of payment, and upon such payments being made in full the purchase shall be deemed to have been completed.
+If the lessee elects to purchase for cash, he shall, within 6 months after the date of a notice signed by the Commissioner fixing the price ascertained as aforesaid, pay the price, together with all rent accrued and accruing due under the lease up to the date of the delivery of the notice of intention to purchase, and also interest at 5 per centum per annum on the price from that date to the date of payment, and upon such payments being made in full the purchase shall be deemed to have been completed.
 
 <a id="DLM192091"></a>
 
@@ -118,25 +120,19 @@ If the lessee elects to purchase for cash, he shall, within six months after the
 
 If the lessee elects to purchase upon deferred payments,—
 
-- (a) He shall, within six months after the date of a notice from the Commissioner as aforesaid, pay a deposit equal to five per centum of the price, together with all rent accrued and accruing due under the lease up to the date of the delivery of the notice of intention to purchase.
-- (b) Upon such payment the lease shall determine, and he shall hold the land under license to occupy, but such license shall be subject to any right, title, interest, or encumbrance existing or vested in any person other than the lessee affecting the lease at the time of such determination.
-- (c) The license to occupy shall provide for the payment of the balance of ninety-five per centum of the price by equal annual instalments extending over a period of nineteen years, with a right to the licensee to pay off at any time the whole or any part of the price then remaining unpaid, and shall also provide for the payment by the licensee of interest half-yearly at the rate of five per centum per annum from the date of the delivery of the notice upon such part of the price as for the time being remains unpaid.
-- (d) The first annual instalment of the price shall be payable on the first day of January or the first day of July, as the case may be, after the expiration of twelve months from the date of notice from the Commissioner as provided for in the last preceding section, and the succeeding instalments shall be payable on the same day in each year thereafter.
-- (e) The first payment of interest shall be payable on the first day of January or the first day of July, as the case may be, after the expiration of six months from the date of the notice from the Commissioner as aforesaid, and the succeeding half-yearly payments shall be payable on each first day of January and July thereafter.
-- (f) The license to occupy shall be in the prescribed form, and shall contain such provisions for the forfeiture of the right and interest of the licensee in the event of his failure to pay any instalment of the price or to make any payment of interest as may be prescribed, and the right of the licensee shall be subject accordingly to the provisions of the said license.
-- (g) Upon payment of the price in full and of all interest the purchase shall be deemed to be completed.
+- (a) he shall, within 6 months after the date of a notice from the Commissioner as aforesaid, pay a deposit equal to 5 per centum of the price, together with all rent accrued and accruing due under the lease up to the date of the delivery of the notice of intention to purchase.
+- (b) upon such payment the lease shall determine, and he shall hold the land under license to occupy, but such license shall be subject to any right, title, interest, or encumbrance existing or vested in any person other than the lessee affecting the lease at the time of such determination.
+- (c) the license to occupy shall provide for the payment of the balance of 95 per centum of the price by equal annual instalments extending over a period of 19 years, with a right to the licensee to pay off at any time the whole or any part of the price then remaining unpaid, and shall also provide for the payment by the licensee of interest half-yearly at the rate of 5 per centum per annum from the date of the delivery of the notice upon such part of the price as for the time being remains unpaid.
+- (d) the first annual instalment of the price shall be payable on 1 January or 1 July, as the case may be, after the expiration of 12 months from the date of notice from the Commissioner as provided for in the last preceding section, and the succeeding instalments shall be payable on the same day in each year thereafter.
+- (e) the first payment of interest shall be payable on 1 January or 1 July, as the case may be, after the expiration of 6 months from the date of the notice from the Commissioner as aforesaid, and the succeeding half-yearly payments shall be payable on each 1 January and July thereafter.
+- (f) the license to occupy shall be in the prescribed form, and shall contain such provisions for the forfeiture of the right and interest of the licensee in the event of his failure to pay any instalment of the price or to make any payment of interest as may be prescribed, and the right of the licensee shall be subject accordingly to the provisions of the said license.
+- (g) upon payment of the price in full and of all interest the purchase shall be deemed to be completed.
 
 <a id="DLM192092"></a>
 
 #### 8 Cancellation of contract of purchase on default being made by purchaser
 
-If any lessee who is entitled to acquire the fee-simple of the land comprised in his lease fails to pay the purchase-money or the prescribed deposit, as the case may be, within the time hereinbefore mentioned, the Commissioner may, in his discretion, cancel and determine the contract of purchase, and the lessee shall continue to hold the land under his lease, but in such case the lessee shall not be entitled to again give notice of intention to purchase until the expiration of five years from the date of the delivery of his original notice, save with the consent of the Minister of Lands, and on payment of such fee (being not less than ten dollars) as may be prescribed.
-
-<details><summary>Amendment history</summary>
-
-- The words “ten dollars” were substituted, as from 10 July 1967, for the words “five pounds” pursuant to section [7(1)](../1946/27-local-elections-and-polls-amendment-act-1946.md#DLM240582) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
+If any lessee who is entitled to acquire the fee-simple of the land comprised in his lease fails to pay the purchase-money or the prescribed deposit, as the case may be, within the time hereinbefore mentioned, the Commissioner may, in his discretion, cancel and determine the contract of purchase, and the lessee shall continue to hold the land under his lease, but in such case the lessee shall not be entitled to again give notice of intention to purchase until the expiration of 5 years from the date of the delivery of his original notice, save with the consent of the Minister of Lands, and on payment of such fee (being not less than 5 pounds) as may be prescribed.
 
 <a id="DLM192094"></a>
 
@@ -148,20 +144,20 @@ The computation of the price and of all other payments to be made as herein prov
 
 #### 10 Lessee may acquire freehold of portion of land comprised in lease
 
-The lessee may, if he so desires, acquire the freehold of part of the land comprised in the lease, and in such case the following provisions shall apply:—
+The lessee may, if he so desires, acquire the freehold of part of the land comprised in the lease, and in such case the following provisions shall apply:
 
-- (a) The lessee shall continue to hold the balance of the land comprised in the lease on the same terms and conditions as those upon which he held the land comprised in the original lease, save that the rent payable under the lease shall be proportionately abated.
-- (b) A plan of the part proposed to be acquired shall be submitted to the Commissioner for his approval, and such approval shall be given only in cases where the Commissioner is satisfied that the interest of the Crown in the balance of the land will not be injuriously affected by the severance.
-- (c) The price of any land proposed to be acquired under this section shall be ascertained in the manner prescribed by sections [four](#DLM192084) and [five](#DLM192088) hereof, with such necessary modifications as may be prescribed in that behalf by regulations under this Act.
+- (a) the lessee shall continue to hold the balance of the land comprised in the lease on the same terms and conditions as those upon which he held the land comprised in the original lease, save that the rent payable under the lease shall be proportionately abated.
+- (b) a plan of the part proposed to be acquired shall be submitted to the Commissioner for his approval, and such approval shall be given only in cases where the Commissioner is satisfied that the interest of the Crown in the balance of the land will not be injuriously affected by the severance.
+- (c) the price of any land proposed to be acquired under this section shall be ascertained in the manner prescribed by [sections 4](#DLM192084) and [5](#DLM192088), with such necessary modifications as may be prescribed in that behalf by regulations under this Act.
 
 <a id="DLM192096"></a>
 
 #### 11 Value of lands comprised in roads and streets to be added to price
 
-(1) Where a road or street has been laid off on any portion of the land comprised in any lease the following provisions shall apply:—
+(1) Where a road or street has been laid off on any portion of the land comprised in any lease the following provisions shall apply:
 
-- (a) Where the lessee proposes to acquire the whole of the land comprised in his lease the price shall be ascertained in respect of the area originally included in the lease:
-- (b) Where the lessee proposes to acquire part only of the land comprised in his lease there shall be added to the price as ascertained pursuant to the last preceding section such proportion of the value of the land comprised in such road or street as the Commissioner may determine.
+- (a) where the lessee proposes to acquire the whole of the land comprised in his lease the price shall be ascertained in respect of the area originally included in the lease:
+- (b) where the lessee proposes to acquire part only of the land comprised in his lease there shall be added to the price as ascertained pursuant to the last preceding section such proportion of the value of the land comprised in such road or street as the Commissioner may determine.
 
 (2) Nothing in this section shall be so construed as to confer on the lessee any estate or interest in the property in any such road or street.
 
@@ -189,21 +185,15 @@ The fee-simple granted to any lessee under this Act shall continue to be subject
 
 #### 15 Limitation of rights of purchaser with respect to mineral springs, etc
 
-Nothing in this Act shall authorize the acquisition of the fee-simple of any land which is known to contain any mineral spring, hot spring, mud spring, geyser, or natural gas; and in the event of any such spring, geyser, or natural gas appearing on any of the lands to which this Act relates after the completion of the contract to purchase, and whether before or after the issue of the title in fee-simple, the Crown shall have the right at any time to resume the said lands or any portion thereof on payment of compensation. Such compensation shall be determined in the manner prescribed by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and shall be assessed as if the land did not contain any mineral spring, hot spring, mud spring, geyser, or natural gas.
-
-<details><summary>Amendment history</summary>
-
-- The Public Works Act 1908 (1908 No 160) was repealed, as from 6 October 1928, by section 346 Public Works Act 1928 (1928 No 21). That Act was in turn repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
-
-</details>
+Nothing in this Act shall authorise the acquisition of the fee-simple of any land which is known to contain any mineral spring, hot spring, mud spring, geyser, or natural gas; and in the event of any such spring, geyser, or natural gas appearing on any of the lands to which this Act relates after the completion of the contract to purchase, and whether before or after the issue of the title in fee-simple, the Crown shall have the right at any time to resume the said lands or any portion thereof on payment of compensation. Such compensation shall be determined in the manner prescribed by the Public Works Act 1908, and shall be assessed as if the land did not contain any mineral spring, hot spring, mud spring, geyser, or natural gas.
 
 <a id="DLM192402"></a>
 
 #### 16 Sublessee or underlessee may acquire fee-simple in certain cases
 
-(1) The sublessee or underlessee, as defined by section [two](#DLM192065) hereof, of any Crown lands described in Schedule [1](#DLM192409) or Schedule [2](#DLM192410) hereto may at any time during the currency of his sublease or underlease, as the case may be, purchase the fee-simple of the land comprised therein, and the foregoing provisions as to the purchase of the fee-simple by lessees shall, with the necessary modifications, apply to the purchase by any such sublessee or underlessee:
+(1) The sublessee or underlessee, as defined by [section 2](#DLM192065), of any Crown lands described in [Schedule 1](#DLM192409) or [Schedule 2](#DLM192410) may at any time during the currency of his sublease or underlease, as the case may be, purchase the fee-simple of the land comprised therein, and the foregoing provisions as to the purchase of the fee-simple by lessees shall, with the necessary modifications, apply to the purchase by any such sublessee or underlessee:
 
-Provided that notice by a sublessee or underlessee of his intention to purchase shall be accompanied by the consent in writing of the lessee, and of all other persons, if any, holding any intermediate sublease or underlease; such consent shall not be withheld arbitrarily or without sufficient cause and reason. No person giving such consent shall have any claim on the Crown, or on any officer in the service of the Crown, in respect of his interest in the land to which such consent relates.
+provided that notice by a sublessee or underlessee of his intention to purchase shall be accompanied by the consent in writing of the lessee, and of all other persons, if any, holding any intermediate sublease or underlease; such consent shall not be withheld arbitrarily or without sufficient cause and reason. No person giving such consent shall have any claim on the Crown, or on any officer in the service of the Crown, in respect of his interest in the land to which such consent relates.
 
 (2) It shall be a condition precedent to the completion of the purchase by a sublessee or underlessee, either for cash or on deferred payment, that he shall cause to be produced such evidence as the Commissioner may require of his having satisfied the claims of the lessee, and of all other persons holding any interest in the land proposed to be purchased by him.
 
@@ -211,15 +201,9 @@ Provided that notice by a sublessee or underlessee of his intention to purchase 
 
 #### 17 Sale of undisposed lands
 
-(1) Subject to the provisions of section [fifteen](#DLM192400) hereof, any unsold Crown lands within the area described in Schedules [1](#DLM192409) and [2](#DLM192410) hereto may be disposed of at auction either for cash or on deferred payment.
+(1) Subject to the provisions of [section 15](#DLM192400), any unsold Crown lands within the area described in [Schedules 1](#DLM192409) and [2](#DLM192410) may be disposed of at auction either for cash or on deferred payment.
 
-(2) All the provisions of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), relating to sales by auction shall apply to sales under this section; and in the case of sales on deferred payment the provisions of this Act as to the purchase of land by lessees on deferred payment shall so far as applicable apply.
-
-<details><summary>Amendment history</summary>
-
-- The Land Act 1908 (1908 No 94) was repealed, as from 1 January 1925, by section 390 Land Act 1924 (1924 No 31). That Act was in turn repealed, as from 1 April 1949, by section [185(1)](../1948/64-land-act-1948.md#DLM253252) Land Act 1948 (1948 No 64).
-
-</details>
+(2) All the provisions of the Land Act 1908, relating to sales by auction shall apply to sales under this section; and in the case of sales on deferred payment the provisions of this Act as to the purchase of land by lessees on deferred payment shall so far as applicable apply.
 
 <a id="DLM192405"></a>
 
@@ -237,33 +221,57 @@ The holder of a deferred-payment license under this Act shall not be entitled to
 
 #### 20 Certain lands declared to be public streets
 
-The lands described in Schedule [3](#DLM192411) hereto are hereby declared to be public streets:
+The lands described in [Schedule 3](#DLM192411) are hereby declared to be public streets:
 
-Provided that the liability of the respective lessees of the lands whereof the said streets form part for the formation and metalling of such streets, and for the construction of kerbing, footpaths, drainage, or other works necessary to put such streets in proper order for traffic, shall not be deemed to be hereby waived, limited, or otherwise affected.
+provided that the liability of the respective lessees of the lands whereof the said streets form part for the formation and metalling of such streets, and for the construction of kerbing, footpaths, drainage, or other works necessary to put such streets in proper order for traffic, shall not be deemed to be hereby waived, limited, or otherwise affected.
 
 <a id="DLM192408"></a>
 
 #### 21 Regulations
 
-The Governor-General may, by Order in Council, make such regulations as he considers necessary for carrying into effect the provisions of this Act.
+(1) The Governor-General may, by Order in Council, make such regulations as he considers necessary for carrying into effect the provisions of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM192409"></a>
 
-## Schedule 1 Town lands.
+## Schedule 1 Town lands
 
-ALL that area of land in the Tarawera Survey District, in the Auckland Land District, bounded generally towards the north and north-east by Lake Rotorua; towards the north-west by Utuhina Stream; towards the west and south-west by the railway-line from the Utuhina Stream to the railway-station reserve; and towards the south by a line through the said reserve, being the production of the centre-line of Perehika Street and the centre of the road on the south side of the Town Belt to Lake Rotorua.
+[ss 3](#DLM192083), [5](#DLM192088), [16](#DLM192402), [17](#DLM192403)
+
+All that area of land in the Tarawera Survey District, in the Auckland Land District, bounded generally towards the north and north-east by Lake Rotorua; towards the north-west by Utuhina Stream; towards the west and south-west by the railway-line from the Utuhina Stream to the railway-station reserve; and towards the south by a line through the said reserve, being the production of the centre-line of Perehika Street and the centre of the road on the south side of the Town Belt to Lake Rotorua.
 
 <a id="DLM192410"></a>
 
-## Schedule 2 Suburban lands.
+## Schedule 2 Suburban lands
 
-ALL that area of land in the Horohoro and Tarawera Survey Districts, in the Auckland Land District, bounded towards the north and north-east by the land described in Schedule [1](#DLM192409) hereto; towards the west by the Utuhina Stream and the western boundary of Sections 52, 53, and 54, Rotorua Suburbs; towards the south generally by the Tihiotonga Block and the State forest reserve to the southernmost corner of Section 4, Rotorua Suburbs (State forest reserve); thence towards the north-east by the said Section 4 to the Puarenga Stream; thence by the said stream to the crossing of the Rotorua-Maketu Road; thence by the centre-line of the said road to its junction with the area described in Schedule [1](#DLM192409) hereto.
+[ss 3](#DLM192083), [5](#DLM192088), [16](#DLM192402), [17](#DLM192403)
+
+All that area of land in the Horohoro and Tarawera Survey Districts, in the Auckland Land District, bounded towards the north and north-east by the land described in [Schedule 1](#DLM192409); towards the west by the Utuhina Stream and the western boundary of Sections 52, 53, and 54, Rotorua Suburbs; towards the south generally by the Tihiotonga Block and the State forest reserve to the southernmost corner of Section 4, Rotorua Suburbs (State forest reserve); thence towards the north-east by the said Section 4 to the Puarenga Stream; thence by the said stream to the crossing of the Rotorua-Maketu Road; thence by the centre-line of the said road to its junction with the area described in [Schedule 1](#DLM192409).
 
 <a id="DLM192411"></a>
 
-## Schedule 3
+## Schedule 3 Certain lands declared to be public streets
 
-ALL those areas in the Auckland Land District being—
+[s 20](#DLM192407)
+
+All those areas in the Auckland Land District being—
 
 - (1) Elizabeth Street, Ann Street, James Street, and Pretoria Street, intersecting Sections 1, 2, 3, 4, and 12, Suburbs of Rotorua;
 - (2) Pretoria Street and King Street, intersecting Sections 7 and 16, Suburbs of Rotorua;
@@ -275,22 +283,38 @@ ALL those areas in the Auckland Land District being—
 - (8) Phillips Street, Miller Street, King Street, Carlton Street, and Duncan Street, intersecting Section 33, Block I, Tarawera Survey District;
 - (9) Konene Street and Rutland Street, intersecting Sections 74 and 75, Suburbs of Rotorua:
 
-as the same are delineated and coloured red on the plan marked L and S 43985 deposited in the Head Office, Department of Lands and Survey, at Wellington;
+as the same are delineated and coloured red on the plan marked L and S 43985 deposited in the Head Office, Department of Lands and Survey, at Wellington.
+
+Also all those areas in the Auckland Land District, being—
 
 - (10) Seddon Street and James Street intersecting Section 37, Suburbs of Rotorua;
 - (11) Victoria Street between Ranolf Street and Fenton Street, passing through Sections 17, 18, 19, and 20 Suburbs of Rotorua;
-- (12) Strips twenty-five links wide on the eastern side of the Old Tauranga-Taupo Road, passing through Sections 1, 12, and 37, Suburbs of Rotorua, and lying between Pererika Street and Elizabeth Street, between Elizabeth Street and Pretoria Street, between Pretoria Street and Malfroy Street, and between Malfroy Street and the northern boundary of Section 36, Suburbs of Rotorua;
-- (13) Strips twenty-five links wide on the western side of Old Tauranga-Taupo Road, passing through Sections 74 and 75, Suburbs of Rotorua, and lying between the northern boundary of Section 74, Suburbs of Rotorua and Konene Street, between Konene Street and Rutland Street, and between Rutland Street and Malfroy Street;
-- (14) Strips twenty-five links wide on the eastern side of Old Tauranga-Taupo Road, passing through Section 33, Suburbs of Rotorua, and lying between Devon Street and Duncan Street, and between Duncan Street and Carlton Street, and between Carlton Street and Sophia Street;
-- (15) Strips twenty-five links wide on the southern side of Devon Street passing through Section 33, Suburbs of Rotorua, and lying between the last described street widening and Phillips Street, between Phillips Street and Miller Street between Miller Street and King Street, and between King Street and the eastern side of Ranolf Street;
-- (16) Strips fifty links wide on the northern side of Sophia Street, passing through Section 33, Suburbs of Rotorua, and lying between the twenty-five link widening of Old Tauranga-Taupo Road previously described and Phillips Street, between Phillips Street and Miller Street, between Miller Street and King Street, and between King Street and the eastern side of Ranolf Street;
-- (17) A strip twenty-five links wide on the northern side of Sophia Street, passing through Section 31, Suburbs of Rotorua, and lying between the Western side of Fenton Street and the eastern boundary of Lot 6 on Deposited Plan 2494;
-- (18) Strips fifty links wide on the western side of Nursery Road, passing through Section 25, Suburbs of Rotorua, and lying between the northern boundary of Section 95 aforesaid and Marguerita Street between Marguerita Street and Peace Street, and between Peace Street and Maida Vale Street:
+- (12) Strips 25 links wide on the eastern side of the Old Tauranga-Taupo Road, passing through Sections 1, 12, and 37, Suburbs of Rotorua, and lying between Pererika Street and Elizabeth Street, between Elizabeth Street and Pretoria Street, between Pretoria Street and Malfroy Street, and between Malfroy Street and the northern boundary of Section 36, Suburbs of Rotorua;
+- (13) Strips 25 links wide on the western side of Old Tauranga-Taupo Road, passing through Sections 74 and 75, Suburbs of Rotorua, and lying between the northern boundary of Section 74, Suburbs of Rotorua and Konene Street, between Konene Street and Rutland Street, and between Rutland Street and Malfroy Street;
+- (14) Strips 25 links wide on the eastern side of Old Tauranga-Taupo Road, passing through Section 33, Suburbs of Rotorua, and lying between Devon Street and Duncan Street, and between Duncan Street and Carlton Street, and between Carlton Street and Sophia Street;
+- (15) Strips 25 links wide on the southern side of Devon Street passing through Section 33, Suburbs of Rotorua, and lying between the last described street widening and Phillips Street, between Phillips Street and Miller Street between Miller Street and King Street, and between King Street and the eastern side of Ranolf Street;
+- (16) Strips 50 links wide on the northern side of Sophia Street, passing through Section 33, Suburbs of Rotorua, and lying between the 25 link widening of Old Tauranga-Taupo Road previously described and Phillips Street, between Phillips Street and Miller Street, between Miller Street and King Street, and between King Street and the eastern side of Ranolf Street;
+- (17) A strip 25 links wide on the northern side of Sophia Street, passing through Section 31, Suburbs of Rotorua, and lying between the Western side of Fenton Street and the eastern boundary of Lot 6 on Deposited Plan 2494;
+- (18) Strips 50 links wide on the western side of Nursery Road, passing through Section 25, Suburbs of Rotorua, and lying between the northern boundary of Section 95 aforesaid and Marguerita Street between Marguerita Street and Peace Street, and between Peace Street and Maida Vale Street:
 
 as the same are delineated and coloured sepia on the plan numbered 27004, deposited in the office of the Chief Surveyor at Auckland.
 
 <details><summary>Amendment history</summary>
 
-- The descriptions numbered (10) to (18) were inserted, as from 15 March 1938, by section [5](../1937/39-reserves-and-other-lands-disposal-act-1937.md#DLM223606) Reserves and Other Lands Disposal Act 1937 (1937 No 39).
+- Schedule 3 clauses (10) to (18): inserted, on 15 March 1938, by [section 5](../1937/39-reserves-and-other-lands-disposal-act-1937.md#DLM223606) of the Reserves and other Lands Disposal Act 1937 (1937 No 39).
 
 </details>
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Rotorua Town Lands Act 1920 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
