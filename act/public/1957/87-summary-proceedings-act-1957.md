@@ -9,17 +9,17 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 24 October 1957
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -1986,7 +1986,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - (c) an order made in respect of a young person, or any parent or guardian of that young person, under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
 - (d) an order that—
   - (i) requires the payment of any amount as compensation or restitution to the victim of an offence against any enactment; and
-  - (ii) is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of this Part
+  - (ii) is declared by the Governor-General, by Order in Council (*see* subsection (6)), to be an order of reparation for the purposes of this Part
 
 **overdue**, in relation to a fine, means—
 
@@ -2039,8 +2039,8 @@ Where a document is served on any person who is a Maori within the meaning of [T
 
 **traffic offence** means—
 
-- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
-- (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
+- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any secondary legislation made under any of those Acts:
+- (b) any offence against any secondary legislation made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
 **use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
 
@@ -2063,11 +2063,24 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - (a) is not to acquire any rights, or only limited rights, in the motor vehicle; and
 - (b) will, in relation to the motor vehicle, act on behalf of the defendant or a substitute for the defendant.
 
+(6) An order under paragraph (d)(ii) of the definition of order of reparation in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 79(1) **order of reparation** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 79(1) **order of reparation** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 79(1) **order of reparation** paragraph (d)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(1) **property**: replaced, on 14 November 2018, by [section 55(1)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **resolved** paragraph (a)(i): amended, on 14 November 2018, by [section 55(2)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **resolved** paragraph (a)(ii): amended, on 14 November 2018, by [section 55(3)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
@@ -2076,7 +2089,10 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - Section 79(1) **secured party**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **security agreement**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **security interest**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **traffic offence** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(1) **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404904) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 79(1) **traffic offence** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3780,11 +3796,24 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 (4) This section does not limit [section 212](#DLM314098).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 92I: inserted, on 23 July 2011, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 92I(1)(n): amended, on 26 March 2015, by [section 9(a)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404908) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 92I(1)(n): amended, on 26 March 2015, by [section 9(b)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404908) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 92I(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7691,14 +7720,27 @@ No summons, sentence, order, bond, warrant, or other document under this Act, an
   - (vi) any matter related to the items in subparagraphs (i) to (v):
 - (i) providing for any other matters in respect of which rules or regulations are contemplated under this Act.
 
+(3) Rules and regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) *\[Repealed\]*
 
 1927 No 37 s 378(1); 1948 No 20 ss 2(5), 11
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 212(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 212(2): replaced, on 14 November 2018, by [section 88](../2018/50-courts-matters-act-2018.md#DLM7371785) of the Courts Matters Act 2018 (2018 No 50).
+- Section 212(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 212(3): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -7888,21 +7930,25 @@ This Act amends the Crimes Act 1961.
 
 (2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Act 1957 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Summary Proceedings Act 1957 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
