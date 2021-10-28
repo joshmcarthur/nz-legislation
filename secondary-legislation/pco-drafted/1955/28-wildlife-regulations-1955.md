@@ -10,9 +10,9 @@ gazetted: "1955-03-24"
 
 # Wildlife Regulations 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/28/en/2021-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 2021
+**Version as at:** 28 October 2021
 
 C W M Norrie, Governor-General
 
@@ -22,9 +22,9 @@ At the Government Buildings at Wellington this 21st day of March 1955
 
 Present:<br>The Right Hon S G Holland presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Conservation.
 
@@ -799,11 +799,24 @@ In this Part the term **mark** includes any band, ring, clip, tag, or paint, or 
 - (a) an infringement fee of $400; or
 - (b) a fine imposed by a court not exceeding $800.
 
+(3) An authorisation made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Regulation 39 heading: inserted, on 3 February 2020, by [regulation 115(1)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190080) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 - Regulation 39(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Regulation 39(2): inserted, on 3 February 2020, by [regulation 115(2)](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS190080) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
+- Regulation 39(3): inserted, on 28 October 2021, by [regulation 4](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473396) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -1356,25 +1369,29 @@ T J Sherrard,<br>Clerk of the Executive Council.
 
 <br>
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 March 1955.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Wildlife Regulations 1955 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Wildlife Regulations 1955 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 4](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473396)
 
 [Wildlife Amendment Regulations 2021](../2021/129-wildlife-amendment-regulations-2021.md#LMS494169) (LI 2021/129)
 
