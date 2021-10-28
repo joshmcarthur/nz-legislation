@@ -9,17 +9,17 @@ assent: "2009-11-06"
 
 # Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/50/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 6 November 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -35,7 +35,7 @@ This Act is administered by Te Puni Kōkiri.
 
 - (a) the fee simple estate in the Southern Arikikapakapa Reserve is vested in the Crown:
 - (b) the fee simple estate in the Whakarewarewa Thermal Springs Reserve was vested in the Crown but, under the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500), is being vested in the Te Pūmautanga trustees:
-- (c) the fee simple estate in the Roto-a-Tamaheke Reserve was vested in the Crown but, under the Affiliate Te Arawa Act, is being vested in the Te Pūmautanga trustees:
+- (c) the fee simple estate in the Roto-a-Tamaheke Reserve was vested in the Crown but, under the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500), is being vested in the Te Pūmautanga trustees:
 
 (4) The Whakarewarewa Valley Land is subject to certain leases that are being granted to MACI in connection with the vesting of the fee simple estate in the Whakarewarewa Thermal Springs Reserve under the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500):
 
@@ -67,11 +67,24 @@ This Act is the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009.
 
 #### 2 Commencement
 
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 brought into force, on 19 November 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md#DLM3291831) of the Whakarewarewa and Roto-a-Tamaheke Vesting Act Commencement Order 2010 (SR 2010/372).
+- Section 2(1): Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 brought into force, on 19 November 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md#DLM3291831) of the Whakarewarewa and Roto-a-Tamaheke Vesting Act Commencement Order 2010 (SR 2010/372).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -163,7 +176,7 @@ This Act binds the Crown.
 (1) The fee simple estate in the Southern Arikikapakapa Reserve vests in the joint trustees subject to—
 
 - (a) the provisions of this Act; and
-- (b) the encumbrances and other matters listed in respect of the [Southern Arikikapakapa Reserve](#DLM1570005) in Schedule 2.
+- (b) the encumbrances and other matters listed in respect of the Southern Arikikapakapa Reserve in [Schedule 2](#DLM1370345).
 
 (2) The vesting is subject to the joint trustees doing the things required by [section 13](#DLM1569954).
 
@@ -222,7 +235,7 @@ This Act binds the Crown.
 (1) The fee simple estate in the Whakarewarewa Thermal Springs Reserve vests in the joint trustees subject to—
 
 - (a) the provisions of this Act; and
-- (b) the encumbrances and other matters listed in respect of the [Whakarewarewa Thermal Springs Reserve](#DLM1570007) in Schedule 2.
+- (b) the encumbrances and other matters listed in respect of the Whakarewarewa Thermal Springs Reserve in [Schedule 2](#DLM1370345).
 
 (2) The vesting is subject to the joint trustees doing the things required by [section 13](#DLM1569954).
 
@@ -240,7 +253,7 @@ This Act binds the Crown.
 (1) The fee simple estate in the Roto-a-Tamaheke Reserve vests in the joint trustees subject to—
 
 - (a) the provisions of this Act; and
-- (b) the encumbrances and other matters listed in respect of the [Roto-a-Tamaheke Reserve](#DLM1570006) in Schedule 2.
+- (b) the encumbrances and other matters listed in respect of the Roto-a-Tamaheke Reserve in [Schedule 2](#DLM1370345).
 
 (2) The vesting is subject to the joint trustees doing the things required by [section 13](#DLM1569954).
 
@@ -271,7 +284,7 @@ The joint trustees must—
 (1) The Minister of Tourism may execute any of the following documents on behalf of MACI as lessee:
 
 - (a) a deed of surrender referred to in [section 13(a)](#DLM1569954):
-- (b) a lease referred to in section 13(b) or (c).
+- (b) a lease referred to in [section 13(b) or (c)](#DLM1569954).
 
 (2) If the Minister does so, the document has effect as if it were properly executed by MACI as lessee in accordance with the [New Zealand Maori Arts and Crafts Institute Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) and any rules made under that Act.
 
@@ -745,21 +758,25 @@ The encumbrances and other matters are—
 - (d) that the land is subject to [sections 112(4)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375888) and [117](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375895) of the Affiliate Te Arawa Act; and
 - (e) that the land is subject to [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
