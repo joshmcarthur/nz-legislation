@@ -10,9 +10,9 @@ gazetted: "2007-11-22"
 
 # Forests (Permanent Forest Sink) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/354/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/354/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2020
+**Version as at:** 28 October 2021
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 19th day of November 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -296,7 +296,25 @@ The fees, charges, and levies specified in [Schedule 1](#DLM1035060) are exclusi
 
 #### 16 Exemptions and waivers
 
-The Secretary may grant an exemption from, or waive or refund, in whole or in part, any fee, charge, or levy specified in these regulations in any appropriate case or class of cases.
+(1) The Secretary may grant an exemption from, or waive or refund, in whole or in part, any fee, charge, or levy specified in these regulations in any appropriate case or class of cases.
+
+(2) An exemption, a waiver, or a refund granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2): inserted, on 28 October 2021, by [regulation 61](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473709) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM1035059"></a>
 
@@ -788,25 +806,29 @@ Witness address:\*
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 November 2007.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Forests (Permanent Forest Sink) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Forests (Permanent Forest Sink) Regulations 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 61](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473709)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
