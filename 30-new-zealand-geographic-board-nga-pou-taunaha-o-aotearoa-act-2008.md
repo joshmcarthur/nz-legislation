@@ -9,17 +9,17 @@ assent: "2008-05-22"
 
 # New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/30/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/30/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 28 October 2021
 
 **Assent:** 22 May 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Land Information New Zealand.
 
@@ -38,12 +38,25 @@ This Act is the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2
 
 #### 2 Commencement
 
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes.
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 1–31 and 34–38 brought into force, on 1 November 2008, by the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/301-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md#DLM1595900) (SR 2008/301).
-- Section 2: sections 32 and 33 brought into force, on 1 November 2009, by the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md#DLM2184808) (SR 2009/196).
+- Section 2(1): sections 1–31 and 34–38 brought into force, on 1 November 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/301-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md#DLM1595905) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2008 (SR 2008/301).
+- Section 2(1): sections 32 and 33 brought into force, on 1 November 2009, by [clause 2](../../../secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md#DLM2184813) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2009 (SR 2009/196).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -994,21 +1007,25 @@ Section 5: insert after subsection (7):
 
 > (1A) Before the Minister gives notice in the *Gazette* under subsection (1), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under section 27(2) or 30 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665)
 
