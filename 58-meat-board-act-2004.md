@@ -9,17 +9,17 @@ assent: "2004-07-01"
 
 # Meat Board Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 1 July 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -103,7 +103,7 @@ The purpose of this Act is—
 **livestock**—
 
 - (a) means animals that are cattle, goats, or sheep; and
-- (b) includes animals of any other kind that are for the time being declared by the Governor-General by Order in Council to be livestock for the purposes of this Act
+- (b) includes animals of any other kind that are for the time being declared by the Governor-General by Order in Council to be livestock for the purposes of this Act (*see* subsection (4))
 
 **livestock farmer** means person engaged in New Zealand in the business of farming livestock for the purpose of producing meat (whether in conjunction with any other business or not)
 
@@ -158,7 +158,26 @@ The purpose of this Act is—
 - (a) that company has ceased to carry out substantially the functions relating to the meat industry for which it was set up; and
 - (b) the organisation is carrying out substantially the same functions relating to the meat industry as those for which the company was set up.
 
+(4) An order under the definition of livestock in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 105 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **livestock** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM301775"></a>
 
@@ -471,9 +490,27 @@ The Crown owns the rights to secure the economic benefits deriving from quota ma
 
 #### 23 Board to consider establishment of quota allocation mechanisms in certain circumstances
 
-Where a quota market exists, the Board must establish and operate a mechanism for the allocation of access to that quota market if satisfied that the operation of an allocation mechanism would be consistent with the Board's objects.
+(1) Where a quota market exists, the Board must establish and operate a mechanism for the allocation of access to that quota market if satisfied that the operation of an allocation mechanism would be consistent with the Board's objects.
+
+(2) An allocation mechanism under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1997 No 105 s 26
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* with a statement specifying the matters referred to in [section 24(3)](#DLM301797) and indicating that copies are available from the maker | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM301797"></a>
 
@@ -562,7 +599,25 @@ The Board must not establish any particular allocation mechanism without consult
 - (b) no impact on whether or not a person receives any allocation in any subsequent year, and
 - (c) no significant financial impact on any person to whom quota has been allocated.
 
+(3) An amendment to an allocation mechanism under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 105 s 30
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* with a statement specifying the matters referred to in [section 24(3)](#DLM301797) and indicating that copies are available from the maker | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM302008"></a>
 
@@ -605,7 +660,25 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 - (b) subject to paragraph (a)(i), does not revoke or otherwise affect any allocation already made or set aside under it; and
 - (c) does not affect the enforcement of any breach of the allocation mechanism occurring before its revocation.
 
+(3) A revocation of an allocation mechanism under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 105 s 32
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM302011"></a>
 
@@ -613,16 +686,16 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 
 (1) As soon as practicable after establishing or amending an allocation mechanism, the Board must—
 
-- (a) publish in the *Gazette* a notice that it has done so; and
+- (a) *\[Repealed\]*
 - (b) give a written description of the mechanism (in the case of an amendment to a mechanism, indicating the amendment) to—
   - (i) all meat industry organisations the Board thinks appropriate; and
   - (ii) every other person the Board thinks likely to be directly affected by the mechanism or amendment.
 
-(2) Every notice must specify the matters referred to in [section 24(3)](#DLM301797), and indicate that copies of a description of the mechanism are available from the Board.
+(2) *\[Repealed\]*
 
 (3) As soon as practicable after revoking an allocation mechanism, the Board must—
 
-- (a) publish in the *Gazette* a notice that it has done so; and
+- (a) *\[Repealed\]*
 - (b) give written notice that it has done so to—
   - (i) all meat industry organisations the Board thinks appropriate; and
   - (ii) every other person the Board thinks likely to be directly affected by the revocation.
@@ -630,6 +703,14 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 (4) As soon as practicable after any access is allocated under an allocation mechanism, the Board must publish in the *Gazette* and give to every person who has applied for market access under that mechanism, and to every other person the Board thinks likely to be directly affected by the allocation, in writing, notice that it has done so, specifying the mechanism and, in respect of each allocation, its amount and the name of the person to whom it was made.
 
 1997 No 105 s 33
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(3)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM302012"></a>
 
@@ -748,7 +829,7 @@ would have any of the effects specified in subsection (5), the decision maker co
 - (a) are fair and reasonable; and
 - (b) provide the Board with adequate funding to carry out its quota management function for the relevant quota management system, including general administration costs.
 
-(2) The Board must publish any fees set under this section, and any changes to the fees, by notice in the *Gazette*.
+(2) The Board must publish any fees set under this section, and any changes to the fees, by notice.
 
 (3) The Board must take all reasonable steps to consult with registered exporters on the initial level of the fees, and on any increase in the fees.
 
@@ -758,13 +839,24 @@ would have any of the effects specified in subsection (5), the decision maker co
 
 (6) In subsection (1), **adequate funding** includes funding for and in relation to any liability or possible liability of the Board in respect of its quota management function arising from events occurring after the commencement of this Act.
 
-(7) A notice under subsection (2) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 36(1): amended (with effect on 1 July 2004), on 6 September 2006, by [section 6(1)](../2006/39-meat-board-amendment-act-2006.md#DLM378368) of the Meat Board Amendment Act 2006 (2006 No 39).
+- Section 36(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(3): amended (with effect on 1 July 2004), on 6 September 2006, by [section 6(2)](../2006/39-meat-board-amendment-act-2006.md#DLM378368) of the Meat Board Amendment Act 2006 (2006 No 39).
-- Section 36(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -974,25 +1066,65 @@ Except as provided in [sections 49 to 51](#DLM302040), a person must not export 
 
 #### 49 Exemptions for cooked and processed products
 
-[Section 48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting a cooked or processed meat product of any kind to a market at any time if, before that time, the Board (or the former Board)—
+(1) [Section 48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting a cooked or processed meat product of any kind to a market at any time if, before that time, the Board (or the former Board)—
 
-- (a) has by notice in the *Gazette* authorised the export of product of that kind to that market by persons not registered as exporters; and
-- (b) has not by notice in the *Gazette* revoked the notice.
+- (a) has by notice authorised the export of product of that kind to that market by persons not registered as exporters; and
+- (b) has not by notice revoked the notice.
+
+(2) A notice under subsection (1)(a) or (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1997 No 105 s 19
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM302041"></a>
 
 #### 50 Exemptions for limited consignments
 
-[Section 48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting a consignment of meat product of any kind to a market at any time if—
+(1) [Section 48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting a consignment of meat product of any kind to a market at any time if—
 
 - (a) before that time, the Board (or the former Board)
-  - (i) has by notice in the *Gazette* authorised the export by persons not registered as exporters to that market of consignments of product of that kind no larger than a size specified in the notice; and
-  - (ii) has not by notice in the *Gazette* revoked the notice; and
+  - (i) has by notice authorised the export by persons not registered as exporters to that market of consignments of product of that kind no larger than a size specified in the notice; and
+  - (ii) has not by notice revoked the notice; and
 - (b) the consignment is no larger than the size specified.
 
+(2) A notice under subsection (1)(a)(i) or (ii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 105 s 20
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1)(a)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50(1)(a)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM302042"></a>
 
@@ -1049,15 +1181,26 @@ The Board must revoke a person's registration as an exporter if the person so re
 - (a) are fair and reasonable; and
 - (b) provide the Board with adequate funding to carry out its registration function.
 
-(2) The Board must publish any fees set under this section, and any changes to the fees, by notice in the *Gazette*.
+(2) The Board must publish any fees set under this section, and any changes to the fees, by notice.
 
 (3) The Board must take all reasonable steps to consult with meat exporters on the initial level of the fees if they are proposed to be higher than those charged under the Meat Board Regulations 1998, and on any increase in the fees.
 
-(4) A notice under subsection (2) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 55(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 55(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 55(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1571,7 +1714,7 @@ The Crown is not liable to any person for any amounts owing by the Board.
 
 #### 81 Regulations
 
-The Governor-General may by Order in Council make regulations for all or any of the following purposes:
+(1) The Governor-General may by Order in Council make regulations for all or any of the following purposes:
 
 - (a) prescribing matters of the kind referred to in [section 13(5)](#DLM301784) in relation to elections or appointments of directors in the circumstances described in section 13(4):
 - (b) prescribing the manner and circumstances in which meetings held under [section 58](#DLM302052) may or must be called:
@@ -1583,7 +1726,25 @@ The Governor-General may by Order in Council make regulations for all or any of 
 - (d) prescribing fees payable in respect of quota compliance audits, or a means of establishing or determining fees for quota compliance audits:
 - (e) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 105 s 77
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM302081"></a>
 
@@ -2254,29 +2415,31 @@ the director is personally liable to the Board for the cost of effecting the ins
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Meat Board Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Meat Board Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 282](../2012/24-search-and-surveillance-act-2012.md#DLM2137038), [283](../2012/24-search-and-surveillance-act-2012.md#DLM2137039)
 
