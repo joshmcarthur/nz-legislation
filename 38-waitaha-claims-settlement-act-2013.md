@@ -9,17 +9,17 @@ assent: "2013-06-12"
 
 # Waitaha Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/38/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 12 June 2013
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -591,7 +591,7 @@ In this Act, unless the context otherwise requires,—
 - (a) prescribe or restrict the period during which—
   - (i) Te Kapu o Waitaha may exist in law; or
   - (ii) the trustees may hold or deal with property (including income derived from property); or
-- (b) apply to a protocol, deed of recognition, or other document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+- (b) apply to a protocol, deed of recognition, or other document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
 (2) However, if Te Kapu o Waitaha is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
 
@@ -1160,7 +1160,7 @@ The only purposes of the declaration of Te Whakairinga Kōrero and of the Crown'
 
 #### 53 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for the following purposes:
 
 - (a) to provide for the implementation of objectives incorporated in a strategy or plan under [section 52(1)](#DLM4732551):
 - (b) to regulate or prohibit activities by or conduct of members of the public on a Te Whakairinga Kōrero site:
@@ -1168,6 +1168,24 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (d) to provide for the following fines to be imposed:
   - (i) for an offence referred to in paragraph (c), a fine not exceeding $5,000; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4732553"></a>
 
@@ -1182,14 +1200,21 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) for an offence referred to in paragraph (c), a fine not exceeding $1,000; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
 
-(2) Bylaws made under this section—
+(2) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 54(2): replaced, on 5 August 2013, by [section 55](#DLM5072308).
+- Section 54(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1197,15 +1222,19 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 55 Amendment relating to Legislation Act 2012
 
-(1) This section amends this Act and takes effect on the repeal by the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
-
-(2) *Amendment(s) incorporated in the [Act(s)](#DLM4732553)*.
+*\[Repealed\]*
 
 2013-08-05
 
 [Waitaha Claims Settlement Act 2013](#DLM4732300)
 
 Section 55(2) amends section 54(2) in this Act once the Legislation Act 2012 comes into force which is believed to be 5 August 2013
+
+<details><summary>Amendment history</summary>
+
+- Section 55: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4732554"></a>
 
@@ -1239,6 +1268,14 @@ Section 55(2) amends section 54(2) in this Act once the Legislation Act 2012 com
 - (b) there is a change in the statutory management regime that applies to all or part of Ōtawa or Te Ara a Hei.
 
 (4) The Crown must take reasonable steps to try to ensure that the trustees continue to have the opportunity to contribute to the management of the area concerned.
+
+(5) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4732556"></a>
 
@@ -1468,6 +1505,24 @@ In this subpart, unless the context otherwise requires,—
 - (c) Ngāti Rangiwewehi:
 - (d) Ngāti Pūkenga:
 - (e) Tapuika.
+
+(4) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 73(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5072324"></a>
 
@@ -2044,21 +2099,25 @@ The registered proprietors of a reserve site must not mortgage, or give a securi
 | Ōtanewainuku | 35.5 hectares, approximately, being Part Section 3 Block XVI Ōtanewainuku Survey District. Part *Gazette* 1947 page 481. Subject to survey.<br>52.5 hectares, approximately, being Part Section 4 Block XVI Ōtanewainuku Survey District. Part *Gazette* 1920 page 2119. Subject to survey.<br>27.0 hectares, approximately, being Part Te Puke Block. Part *Gazette* 1879 page 781. Subject to survey.<br>5.0 hectares, approximately, being Part Waitaha 1. Part *Gazette* 1884 page 238.<br>As shown on deed plan OTS-075-21. | Scenic reserve subject to<br>section 19(1)(a)<br>of the Reserves Act 1977.<br>Subject to an unregistered guiding permit with concession number PAC 04-06-40 to Golden Fern Trust (dated 22/9/10).<br>Subject to an unregistered guiding permit with concession number PAC 10-06-229 to Black Sheep Touring Company Ltd (dated 19/10/07).<br>Subject to an easement in gross in favour of the Minister of Conservation referred to in[section 74](#DLM5072324).<br>Subject to a memorandum of understanding with the Kokako Trust with number DOCDM 382280 (dated 21/5/09). |
 | Pūwhenua | 52.0 hectares, approximately, being Part Lot 4 DPS 85782. Part Computer Freehold Register SA68A/371. Subject to survey.<br>15.5 hectares, approximately, being Part Section 5 Block XIV Ōtanewainuku Survey District. Part *Gazette* 1940 page 1059. Subject to survey.<br>As shown on deed plan OTS-075-22. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Waitaha Claims Settlement Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Waitaha Claims Settlement Act 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
