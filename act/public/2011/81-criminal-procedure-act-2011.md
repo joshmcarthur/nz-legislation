@@ -9,17 +9,17 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 17 October 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -47,6 +47,8 @@ This Act is the Criminal Procedure Act 2011.
 
 (3) Any provision that has not earlier been brought into force comes into force on the day that is 2 years after the date on which this Act receives the Royal assent.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC SR 2011/413 2012-03-05
 
 [Criminal Procedure Act 2011](#DLM3359902)
@@ -59,10 +61,21 @@ OIC 2013/162 2013-07-01
 
 Any provision that has not earlier been brought into force was brought into force by the above regulation,
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 5, 7, 8, 60–65, 115(2), 116, 245, 252, 388, and 389, subpart 3 of Part 5, sections 390–393, 386, 387, 407, 408, and 409 brought into force, on 5 March 2012, by [clause 2](../../../secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md#DLM4153831) of the Criminal Procedure Act Commencement Order 2011 (SR 2011/413).
 - Section 2(2): sections 3, 4, 6, 9–59, 66–114, 115(1), 117–193, 212–244, 246–251, 253–385, 394–406 and 410–413 brought into force, on 1 July 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194841) of the Criminal Procedure Act Commencement Order 2013 (SR 2013/162).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7290,7 +7303,7 @@ A Registrar who is also a constable has no jurisdiction to exercise any power or
 - (a) must not convict the defendant; but
 - (b) may order the defendant to pay any fine and costs and may make any other order that the court would be authorised to order or make as if the court were able to convict a defendant of the offence.
 
-(2) Every reference in this or any other Act, or in any regulation or bylaw, to a conviction for an offence is, in relation to an infringement offence, deemed to be a reference to—
+(2) Every reference in this or any other Act, or in any secondary legislation, to a conviction for an offence is, in relation to an infringement offence, deemed to be a reference to—
 
 - (a) an order that the defendant pay a fine and costs under subsection (1)(b); or
 - (b) a deemed order that the defendant pay a fine and costs under [section 21(5) or (5A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
@@ -7306,6 +7319,7 @@ A Registrar who is also a constable has no jurisdiction to exercise any power or
 <details><summary>Amendment history</summary>
 
 - Section 375(1)(b): amended, on 24 October 2019, by [section 32(1)](../2019/56-statutes-amendment-act-2019.md#LMS153223) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 375(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 375(3A): inserted, on 24 October 2019, by [section 32(2)](../2019/56-statutes-amendment-act-2019.md#LMS153223) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -7587,7 +7601,21 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 
 (5) Regulations made under subsection (1)(k) must not be made without the concurrence of the Chief Justice and the Chief District Court Judge.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) Regulations under subsection (1)(i) or (j) must be confirmed by an Act (see [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 1957 No 87 [s 212](../1957/87-summary-proceedings-act-1957.md#DLM314098)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7596,6 +7624,8 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 - Section 387(1)(h): amended, on 30 December 2014, by [section 29(2)](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230712) of the Victims' Orders Against Violent Offenders Act 2014 (2014 No 45).
 - Section 387(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 387(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 387(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 387(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7603,17 +7633,13 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 
 #### 387A Regulations under section 387(1)(i) or (j) are confirmable instruments
 
-The explanatory note of regulations made under [section 387(1)(i) or (j)](#DLM3360606) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 387A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 387A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3360607"></a>
 
@@ -17483,23 +17509,27 @@ Schedule, paragraph 2: omit “An information \[*or* charge\] has been laid” a
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Procedure Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Criminal Procedure Act 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2002/34-terrorism-suppression-act-2002.md#DLM153326)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
