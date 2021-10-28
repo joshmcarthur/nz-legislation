@@ -9,19 +9,19 @@ assent: "1992-12-14"
 
 # Treaty of Waitangi (Fisheries Claims) Settlement Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/121/en/2004-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/121/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2004
+**Version as at:** 28 October 2021
 
 **Assent:** 14 December 1992
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Fisheries.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act—
 
@@ -35,16 +35,16 @@ An Act—
 
 Whereas—
 
-- (a) by the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) the Crown confirms and guarantees to the Chiefs, tribes, and individual Maori full exclusive and undisturbed possession and te tino rangatiratanga of their fisheries; and
+- (a) by the Treaty of Waitangi the Crown confirms and guarantees to the Chiefs, tribes, and individual Maori full exclusive and undisturbed possession and te tino rangatiratanga of their fisheries; and
 - (b) [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 provides that nothing in that Act shall affect any Maori fishing rights; and
 - (c) there has been uncertainty and dispute between the Crown and Maori as to the nature and extent of Maori fishing rights in the modern context and as to whether they derive from the Treaty or common law or both (such as by customary law or aboriginal title or otherwise) and as to the import of [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and its predecessors; and
-- (d) Maori have claimed in proceedings in the High Court and in various claims to the Waitangi Tribunal that the quota management system introduced by the Fisheries Amendment Act 1986 is unlawful and in breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or has no application to Maori fisheries (including commercial fisheries), and have obtained from the High Court and Court of Appeal, by way of interim relief, a declaration declaring that the Crown ought not take further steps to bring the fisheries within the quota management system; and
+- (d) Maori have claimed in proceedings in the High Court and in various claims to the Waitangi Tribunal that the quota management system introduced by the Fisheries Amendment Act 1986 is unlawful and in breach of the principles of the Treaty of Waitangi, or has no application to Maori fisheries (including commercial fisheries), and have obtained from the High Court and Court of Appeal, by way of interim relief, a declaration declaring that the Crown ought not take further steps to bring the fisheries within the quota management system; and
 - (e) at a national hui held at Wellington in June 1988 the Maori principals were given a mandate by Maori claiming rights and interests in the fisheries of New Zealand to secure a just and honourable settlement of their claims with the Crown; and
 - (f) the Maori Fisheries Act 1989, an Act “to make better provision for the recognition of Maori fishing rights secured by the Treaty of Waitangi” (which came into force on 20 December 1989) provides for the transfer from the Crown to the Maori Fisheries Commission of quota totalling 10% of the total allowable commercial catches for all species then subject to the quota management system (which transfer was required to be effected in instalments over the period ending with the close of 31 October 1992); and
-- (g) on 27 February 1990, the Crown and Maori agreed that there should be discussions between them to ensure that the evolution of the quota management system, including the term of quota, met both conservation requirements and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and further agreed that all substantive court proceedings should stand adjourned *sine die* to allow discussions to continue, and the Crown agreed that no further species would be brought within the quota management system pending agreement or court resolution; and
+- (g) on 27 February 1990, the Crown and Maori agreed that there should be discussions between them to ensure that the evolution of the quota management system, including the term of quota, met both conservation requirements and the principles of the Treaty of Waitangi and further agreed that all substantive court proceedings should stand adjourned *sine die* to allow discussions to continue, and the Crown agreed that no further species would be brought within the quota management system pending agreement or court resolution; and
 - (h) there remain disputes between the Crown and Maori as to the nature and extent of Maori fishing rights and interests and their status, and the litigation between the plaintiffs and the Crown is still outstanding with interim declarations in relation to squid and paua and the Crown undertaking not to bring further species within the quota management system still in force; and
 - (i) on 26 and 27 August 1992, representatives of the Crown and Maori met to discuss their differences with a view to settling outstanding claims and Treaty grievances of Maori in relation to fisheries, and, therefore, the outstanding litigation; and, on 27 August 1992, agreement was reached on a proposal for settlement; and
-- (j) the Crown and Maori wish to resolve their disputes in relation to the fishing rights and interests and the quota management system and seek a just and honourable solution in conformity with the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+- (j) the Crown and Maori wish to resolve their disputes in relation to the fishing rights and interests and the quota management system and seek a just and honourable solution in conformity with the principles of the Treaty of Waitangi; and
 - (k) the Crown recognises that traditional fisheries are of importance to Maori and that the Crown's Treaty duty is to develop policies to help recognise use and management practices and provide protection for and scope for exercise of rangatiratanga in respect of traditional fisheries; and
 - (l) a deed dated 23 September 1992 was entered into between the Crown and Sir Graham Latimer, the Honourable Matiu Rata, Richard Dargaville, Tipene O'Regan, Cletus Maanu Paul, and Whatarangi Winiata, together with other persons who have negotiated with the Crown on behalf of iwi, the New Zealand Maori Council, the National Maori Congress, and other representatives of iwi, whereby it was agreed between the parties that—
   - (i) Maori would enter into a joint venture with Brierley Investments Limited to acquire Sealord Products Limited, a major fishing company; and
@@ -54,7 +54,7 @@ Whereas—
   - (v) the Crown would introduce legislation to reconstitute the Maori Fisheries Commission as the Treaty of Waitangi Fisheries Commission; and
   - (vi) the Treaty of Waitangi Fisheries Commission would consider the resolutions in respect of the assets held by the Commission at the settlement date specified in the deed, as adopted by the Annual General Meeting of the Commission on 25 July 1992, and consider how best to give effect to the resolutions, and would be empowered to allocate those assets; and
   - (vii) following consultation with Maori, the Treaty of Waitangi Fisheries Commission would devise and report to the Crown on a scheme for the distribution of the Commission's assets other than those referred to in subparagraph (vi); and
-  - (viii) the implementation of the deed through legislation and the continuing relationship between the Crown and Maori would constitute a full and final settlement of all Maori claims to commercial fishing rights and would change the status of non-commercial fishing rights so that they no longer give rise to rights in Maori or obligations on the Crown having legal effect but would continue to be subject to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and give rise to Treaty obligations on the Crown.
+  - (viii) the implementation of the deed through legislation and the continuing relationship between the Crown and Maori would constitute a full and final settlement of all Maori claims to commercial fishing rights and would change the status of non-commercial fishing rights so that they no longer give rise to rights in Maori or obligations on the Crown having legal effect but would continue to be subject to the principles of the Treaty of Waitangi and give rise to Treaty obligations on the Crown.
 
 <a id="DLM281439"></a>
 
@@ -66,9 +66,22 @@ Whereas—
 
 (3) [Section 8](#DLM281459) shall come into force on the day on which this Act receives the Royal assent.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 brought into force, on 23 December 1992, by the [Treaty of Waitangi (Fisheries Claims) Settlement Act Commencement Order 1992](../../../secondary-legislation/pco-drafted/1992/370-treaty-of-waitangi-fisheries-claims-settlement-act-commencement-order-1992.md#DLM169626) (SR 1992/370).
+- Section 1(2): Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 brought into force, on 23 December 1992, by the Treaty of Waitangi (Fisheries Claims) Settlement Act Commencement Order 1992 (SR 1992/370).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -142,7 +155,7 @@ The Crown shall pay out of money appropriated by Parliament, in accordance with 
 It is hereby declared that—
 
 - (a) all claims (current and future) by Maori in respect of commercial fishing—
-  - (i) whether such claims are founded on rights arising by or in common law (including customary law and aboriginal title), the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), statute, or otherwise; and
+  - (i) whether such claims are founded on rights arising by or in common law (including customary law and aboriginal title), the Treaty of Waitangi, statute, or otherwise; and
   - (ii) whether in respect of sea, coastal, or inland fisheries, including any commercial aspect of traditional fishing; and
   - (iii) whether or not such claims have been the subject of adjudication by the courts or any recommendation from the Waitangi Tribunal,—
 
@@ -157,15 +170,15 @@ It is hereby declared that—
 
 It is hereby declared that claims by Maori in respect of non-commercial fishing for species or classes of fish, aquatic life, or seaweed that are subject to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)—
 
-- (a) shall, in accordance with the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), continue to give rise to Treaty obligations on the Crown; and in pursuance thereto
-- (b) the Minister, acting in accordance with the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), shall—
+- (a) shall, in accordance with the principles of the Treaty of Waitangi, continue to give rise to Treaty obligations on the Crown; and in pursuance thereto
+- (b) the Minister, acting in accordance with the principles of the Treaty of Waitangi, shall—
   - (i) consult with tangata whenua about; and
   - (ii) develop policies to help recognise—
 
   use and management practices of Maori in the exercise of non-commercial fishing rights; and
 
 - (c) the Minister shall recommend to the Governor-General in Council the making of regulations pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 to recognise and provide for customary food gathering by Maori and the special relationship between tangata whenua and those places which are of customary food gathering importance (including tauranga ika and mahinga mataitai), to the extent that such food gathering is neither commercial in any way nor for pecuniary gain or trade; but
-- (d) the rights or interests of Maori in non-commercial fishing giving rise to such claims, whether such claims are founded on rights arising by or in common law (including customary law and aboriginal title), the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), statute, or otherwise, shall henceforth have no legal effect, and accordingly—
+- (d) the rights or interests of Maori in non-commercial fishing giving rise to such claims, whether such claims are founded on rights arising by or in common law (including customary law and aboriginal title), the Treaty of Waitangi, statute, or otherwise, shall henceforth have no legal effect, and accordingly—
   - (i) are not enforceable in civil proceedings; and
   - (ii) shall not provide a defence to any criminal, regulatory, or other proceeding,—
 
@@ -550,7 +563,7 @@ This section and the next succeeding section shall be read together with and dee
 
 #### 40 Jurisdiction of Tribunal to consider claims
 
-*Amendment(s) incorporated in the [Act(s)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515).*
+*Amendment(s) incorporated in the Act(s).*
 
 ### Fishing Industry Board
 
@@ -584,7 +597,7 @@ This section and the next succeeding section shall be read together with and dee
 
 #### 45 Guardians of Lakes Manapouri, Monowai, and Te Anau
 
-*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM104245).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM281830"></a>
 
@@ -598,46 +611,21 @@ This section and the next succeeding section shall be read together with and dee
 
 ### 1 General
 
-This is a reprint of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992. The reprint incorporates all the amendments to the Act as at 29 November 2004, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Maori Fisheries Act 2004 (2004 No 78): [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622)
 
