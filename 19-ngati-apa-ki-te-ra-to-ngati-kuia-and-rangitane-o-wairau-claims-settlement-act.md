@@ -9,17 +9,17 @@ assent: "2014-04-22"
 
 # Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/19/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 22 April 2014
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -472,9 +472,9 @@ It is the intention of Parliament that the provisions of this Act are interprete
   - (i) the deed of settlement for Ngāti Apa ki te Rā Tō dated 29 October 2010, entered into by the Crown, Ngāti Apa ki te Rā Tō, and the Ngāti Apa ki te Rā Tō Trust:
   - (ii) te whakatau (the deed of settlement) for Ngāti Kuia dated 23 October 2010, entered into by the Crown, Ngāti Kuia, and the Te Runanga o Ngāti Kuia Trust:
   - (iii) the deed of settlement for Rangitāne o Wairau dated 4 December 2010, entered into by the Crown, Rangitāne o Wairau, and the Rangitāne o Wairau Settlement Trust; but
-- (b) in section 161 and Schedule 4,—
-  - (i) for a related settlement iwi, means the deed of settlement for that iwi defined by section 21(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014; or
-  - (ii) for Ngati Toa Rangatira, means the deed of settlement for Ngati Toa Rangatira defined by section 12(1) of the Ngati Toa Rangatira Claims Settlement Act 2014
+- (b) in [section 161](#DLM5214868) and [Schedule 4](#DLM5216207),—
+  - (i) for a related settlement iwi, means the deed of settlement for that iwi defined by [section 21(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954635) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014; or
+  - (ii) for Ngati Toa Rangatira, means the deed of settlement for Ngati Toa Rangatira defined by [section 12(1)](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953618) of the Ngati Toa Rangatira Claims Settlement Act 2014
 
 **deferred selection property** means a property listed in part 3.6 or 3.7 of the property redress schedule of a deed of settlement (including the unlicensed land)—
 
@@ -626,19 +626,19 @@ In this Act, unless the context requires another meaning,—
 
 **Ngāti Apa ki te Rā Tō Trust** means the trust with that name established by a deed of trust dated 28 October 2010
 
-**Ngāti Kōata** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Kōata** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
 **Ngāti Kuia** has the meaning given by [section 20(1)](#DLM5214574)
 
-**Ngāti Rārua** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Rārua** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Rārua Settlement Trust** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Rārua Settlement Trust** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Tama ki Te Tau Ihu** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Tama ki Te Tau Ihu** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngāti Tama ki Te Waipounamu Trust** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Ngāti Tama ki Te Waipounamu Trust** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Ngati Toa Rangatira** has the meaning given by section 14(1) of the Ngati Toa Rangatira Claims Settlement Act 2014
+**Ngati Toa Rangatira** has the meaning given by [section 14(1)](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953774) of the Ngati Toa Rangatira Claims Settlement Act 2014
 
 **Rangitāne o Wairau** has the meaning given by [section 20(1)](#DLM5214574)
 
@@ -670,15 +670,15 @@ In this Act, unless the context requires another meaning,—
 - (b) for Ngāti Kuia, the Te Runanga o Ngāti Kuia Trust:
 - (c) for Rangitāne o Wairau, the Rangitāne o Wairau Settlement Trust
 
-**Te Ātiawa o Te Waka-a-Māui** has the meaning given by section 23(1) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Te Ātiawa o Te Waka-a-Māui** has the meaning given by [section 23(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954803) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Te Ātiawa o Te Waka-a-Māui Trust** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Te Ātiawa o Te Waka-a-Māui Trust** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
-**Te Pātaka a Ngāti Kōata** has the meaning given by section 22 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+**Te Pātaka a Ngāti Kōata** has the meaning given by [section 22](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954762) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
 
 **Te Runanga o Ngāti Kuia Trust** means the trust with that name established by a deed of trust dated 2 November 2009
 
-**Toa Rangatira Trust** has the meaning given by section 13 of the Ngati Toa Rangatira Claims Settlement Act 2014.
+**Toa Rangatira Trust** has the meaning given by [section 13](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953737) of the Ngati Toa Rangatira Claims Settlement Act 2014.
 
 <a id="DLM5214574"></a>
 
@@ -919,7 +919,7 @@ The chief executive of the Ministry of Justice must make copies of the deeds of 
 
 #### 28 Provisions of other Acts that have same effect
 
-If a provision in this Act has the same effect as a provision in 1 or both of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 and the Ngati Toa Rangatira Claims Settlement Act 2014, the provisions must be given effect to only once as if they were 1 provision.
+If a provision in this Act has the same effect as a provision in 1 or both of the [Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954600) and the [Ngati Toa Rangatira Claims Settlement Act 2014](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953602), the provisions must be given effect to only once as if they were 1 provision.
 
 <a id="DLM5214611"></a>
 
@@ -1464,7 +1464,7 @@ If the relevant trustees advise the New Zealand Conservation Authority in writin
 
 #### 65 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for 1 or more of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for 1 or more of the following purposes:
 
 - (a) to provide for the implementation of objectives included in a strategy or plan under [section 64(1)](#DLM5214695):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to an overlay site:
@@ -1473,11 +1473,29 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) for an offence referred to in paragraph (c), a fine not exceeding $5,000; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM5214697"></a>
 
 #### 66 Bylaws
 
-The Minister of Conservation may make bylaws for 1 or more of the following purposes:
+(1) The Minister of Conservation may make bylaws for 1 or more of the following purposes:
 
 - (a) to provide for the implementation of objectives included in a strategy or plan under [section 64(1)](#DLM5214695):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to an overlay site:
@@ -1485,6 +1503,24 @@ The Minister of Conservation may make bylaws for 1 or more of the following purp
 - (d) to provide for the following fines to be imposed:
   - (i) for an offence referred to in paragraph (c), a fine not exceeding $1,000; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
+
+(2) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5214698"></a>
 
@@ -1519,6 +1555,14 @@ The Minister of Conservation may make bylaws for 1 or more of the following purp
 - (b) there is a change in the statutory management regime that applies to all or part of the overlay site.
 
 (4) The Crown must take reasonable steps to ensure that the relevant trustees continue to have input into the management of the relevant area.
+
+(5) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5214700"></a>
 
@@ -1897,7 +1941,7 @@ The Minister of Conservation may, before the settlement date, grant an unregiste
   - (i) a share vests in the trustees of the Ngāti Apa ki te Rā Tō Trust; and
   - (ii) a share vests in the trustees of the Te Runanga o Ngāti Kuia Trust; and
   - (iii) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust; and
-- (b) under section 114(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014,—
+- (b) under [section 114(2)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954993) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014,—
   - (i) a share vests in the trustees of Te Pātaka a Ngāti Kōata; and
   - (ii) a share vests in the trustees of the Ngāti Rārua Settlement Trust; and
   - (iii) a share vests in the trustees of the Ngāti Tama ki Te Waipounamu Trust; and
@@ -1922,8 +1966,8 @@ The Minister of Conservation may, before the settlement date, grant an unregiste
 (2) The fee simple estate in Pukatea / Whites Bay then vests as undivided third shares in the specified groups of trustees as tenants in common, as follows:
 
 - (a) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under this paragraph; and
-- (b) a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 115(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014; and
-- (c) a share vests in the trustee of the Toa Rangatira Trust under section 76(2)(a) of the Ngati Toa Rangatira Claims Settlement Act 2014.
+- (b) a share vests in the trustees of the Ngāti Rārua Settlement Trust under [section 115(2)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954994) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014; and
+- (c) a share vests in the trustee of the Toa Rangatira Trust under [section 76(2)(a)](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953895) of the Ngati Toa Rangatira Claims Settlement Act 2014.
 
 (3) Pukatea / Whites Bay is then declared a reserve and classified as a recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977.
 
@@ -1942,8 +1986,8 @@ The Minister of Conservation may, before the settlement date, grant an unregiste
 (2) The fee simple estate in Horahora-kākahu then vests as undivided third shares in the specified groups of trustees as tenants in common, as follows:
 
 - (a) a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under this paragraph; and
-- (b) a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 116(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014; and
-- (c) a share vests in the trustee of the Toa Rangatira Trust under section 77(2)(a) of the Ngati Toa Rangatira Claims Settlement Act 2014.
+- (b) a share vests in the trustees of the Ngāti Rārua Settlement Trust under [section 116(2)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954995) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014; and
+- (c) a share vests in the trustee of the Toa Rangatira Trust under [section 77(2)(a)](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953896) of the Ngati Toa Rangatira Claims Settlement Act 2014.
 
 (3) Horahora-kākahu is then declared a reserve and classified as a historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.
 
@@ -2175,7 +2219,7 @@ Each cultural redress property vested in the relevant trustees under [subpart 4]
 
 #### 108 Subsequent transfer of jointly vested sites
 
-(1) This section applies to all, or only the part, of a jointly vested site that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the site has vested in any trustees under [subpart 4](#DLM5214703) of this Part, subpart 4 of Part 2 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, or subpart 3 of Part 2 of the Ngati Toa Rangatira Claims Settlement Act 2014 (the **reserve land**).
+(1) This section applies to all, or only the part, of a jointly vested site that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the site has vested in any trustees under [subpart 4](#DLM5214703) of this Part, [subpart 4](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954940) of Part 2 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, or [subpart 3](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953867) of Part 2 of the Ngati Toa Rangatira Claims Settlement Act 2014 (the **reserve land**).
 
 (2) The fee simple estate in the reserve land may be transferred only if—
 
@@ -2259,7 +2303,7 @@ Each cultural redress property vested in the relevant trustees under [subpart 4]
 (1) The fee simple estate in Te Tai Tapu vests jointly in—
 
 - (a) the trustees of the Ngāti Apa ki te Rā Tō Trust under this paragraph; and
-- (b) the trustees of the Ngāti Rārua Settlement Trust, the trustees of the Ngāti Tama ki Te Waipounamu Trust, and the trustees of the Te Ātiawa o Te Waka-a-Māui Trust under section 139(1)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
+- (b) the trustees of the Ngāti Rārua Settlement Trust, the trustees of the Ngāti Tama ki Te Waipounamu Trust, and the trustees of the Te Ātiawa o Te Waka-a-Māui Trust under [section 139(1)(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5955047) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
 
 (2) On the seventh day after the settlement date, the fee simple estate in Te Tai Tapu vests in the Crown as a gift back to the Crown by the trustees for the people of New Zealand.
 
@@ -3685,21 +3729,25 @@ A notice by or to an RFR landowner, or the trustees of an offer trust or recipie
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
