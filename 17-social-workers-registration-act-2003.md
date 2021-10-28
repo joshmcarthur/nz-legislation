@@ -9,17 +9,17 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2021-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 9 April 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Social Development.
 
@@ -44,10 +44,23 @@ This Act is the Social Workers Registration Act 2003.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 97 to 113, 137, 141 to 149, Schedule 1, and Schedule 3 (except for the provision relating to the Health and Disability Commissioner Act 1994) brought into force, on 1 November 2003, by the [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
 - Section 2(1): so much of the Act as not in force immediately before the close of 30 September 2004 brought into force, on 1 October 2004, by the [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -183,7 +196,7 @@ This Act binds the Crown.
 
 #### 5A Board to determine scopes of practice for social work profession
 
-(1) The Board must, by notice in the *Gazette*, describe the social work services that are performed by the social work profession in 1 or more scopes of practice.
+(1) The Board must, by notice, describe the social work services that are performed by the social work profession in 1 or more scopes of practice.
 
 (2) A scope of practice and the services described in it may be described as the Board thinks fit, including in 1 or more of the following ways:
 
@@ -192,9 +205,27 @@ This Act binds the Crown.
 - (c) by reference to tasks commonly performed:
 - (d) by reference to individual, interpersonal, or community needs to be alleviated.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The maker must also ensure that an up to date version of the notice is: |  |
+|  | • published on a website |  |
+|  | • available for inspection free of charge at the Board’s office during business hours |  |
+|  | • available for sale at a reasonable price at the Board’s office during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 28 February 2019, by [section 8](../2019/3-social-workers-registration-legislation-act-2019.md#LMS109237) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 5A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -202,7 +233,7 @@ This Act binds the Crown.
 
 #### 5B Prescribed qualifications
 
-(1) The Board must, by notice in the *Gazette*, prescribe the qualifications for each scope of practice that the Board describes under [section 5A](#LMS165940).
+(1) The Board must, by notice, prescribe the qualifications for each scope of practice that the Board describes under [section 5A](#LMS165940).
 
 (2) When prescribing qualifications, the Board must be guided by the following principles:
 
@@ -210,9 +241,27 @@ This Act binds the Crown.
 - (b) the number and types of qualifications prescribed for a scope of practice must not be so limited as to unnecessarily restrict the registration of persons as social workers:
 - (c) the qualifications (in total) prescribed for a scope of practice must not impose undue costs on persons seeking to be registered as social workers or the public.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The maker must also ensure that an up to date version of the notice is: |  |
+|  | • published on a website |  |
+|  | • available for inspection free of charge at the Board’s office during business hours |  |
+|  | • available for sale at a reasonable price at the Board’s office during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 5B: inserted, on 28 February 2019, by [section 8](../2019/3-social-workers-registration-legislation-act-2019.md#LMS109237) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 5B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -220,11 +269,11 @@ This Act binds the Crown.
 
 #### 5C Provisions relating to sections 5A and 5B
 
-(1) The Board may at any time, by notice in the *Gazette*, amend, revoke, or replace a notice under [section 5A](#LMS165940) or [5B](#LMS165941).
+(1) The Board may at any time, by notice, amend, revoke, or replace a notice under [section 5A](#LMS165940) or [5B](#LMS165941).
 
 (2) The amendment, revocation, or replacement of a notice under [section 5B](#LMS165941) does not affect the registration of a social worker who qualified to practise under the notice before it was amended, revoked, or replaced.
 
-(3) Before the Board publishes a notice under [section 5A](#LMS165940) or [5B](#LMS165941) or under this section, it must have consulted the following about its proposal for the contents of the notice:
+(3) Before the Board makes a notice under [section 5A](#LMS165940) or [5B](#LMS165941) or under this section, it must have consulted the following about its proposal for the contents of the notice:
 
 - (a) persons who the Board considers are able to represent the views of social workers or of classes of social workers; and
 - (b) persons who the Board considers are able to represent the views of employers of social workers; and
@@ -232,18 +281,31 @@ This Act binds the Crown.
   - (i) that the Board considers will be affected by the proposal; or
   - (ii) whose members the Board considers will be affected by the proposal.
 
-(4) The Board must ensure that an up-to-date version of each notice is—
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) available on an Internet site; and
-- (b) available at the Board’s office during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a photocopy of the notice for a reasonable fee.
+(5) *\[Repealed\]*
 
-(5) A notice published under [section 5A](#LMS165940) or [5B](#LMS165941) or this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The maker must also ensure that an up to date version of the notice is: |  |
+|  | • published on a website |  |
+|  | • available for inspection free of charge at the Board’s office during business hours |  |
+|  | • available for sale at a reasonable price at the Board’s office during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 5C: inserted, on 28 February 2019, by [section 8](../2019/3-social-workers-registration-legislation-act-2019.md#LMS109237) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 5C(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5C(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5C(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5C(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -562,9 +624,22 @@ If an authorisation includes a condition referred to in [section 8B(3)(a)](#LMS4
 
 (2) The conditions may include a condition relating to supervision.
 
+(3) Conditions under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 8H: inserted, on 27 February 2021, by [section 15](../2019/3-social-workers-registration-legislation-act-2019.md#LMS86814) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 8H(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1241,10 +1316,26 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (5) In this section, **appropriate standard of competence**, in relation to a social worker, means the standard of competence to be expected of a social worker practising under their individual scope of practice.
 
+(6) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless they apply only to 1 or more specified social workers:
+
+- (a) requirements under subsection (2):
+- (b) exemptions under subsection (3).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 28 February 2019, by [section 58](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396654) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 38A(5): inserted, on 27 February 2021, by [section 59](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110200) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1370,16 +1461,27 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (4) Any other competence assessment may apply to 1 or more social work services under 1 or more scopes of practice.
 
-(5) Within 20 working days after the Board sets a competence assessment, the Registrar must publish in daily newspapers circulating in Auckland, Wellington, Christchurch, and Dunedin notice of—
+(5) A competence assessment under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) its setting and application; and
-- (b) details of where copies may be obtained.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in a daily newspaper circulating in Auckland, Wellington, Christchurch, and Dunedin |  |
+|  | • make it available for inspection free of charge at the Board's offices during ordinary business hours |  |
+|  | • make it available for sale at a reasonable price at the Board's offices during ordinary business hours |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 42(1)(a): amended, on 27 February 2021, by [section 63(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS87456) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 42(1)(a): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 42(4): replaced, on 27 February 2021, by [section 63(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS87456) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 42(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1387,14 +1489,11 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 #### 43 Copies of competence assessments to be available
 
-The Board must take all practicable steps to ensure that copies of all competence assessments set or recognised by the Board under [section 42](#DLM190214) that are in force are available at its offices during ordinary business hours, both—
-
-- (a) for purchase at a reasonable price; and
-- (b) for inspection free of charge.
+*\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 43: amended, on 28 February 2019, by [section 64](../2019/3-social-workers-registration-legislation-act-2019.md#LMS71055) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 43: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3151,6 +3250,21 @@ On any appeal under this Part, the District Court may order the person or body w
 
 (3) Subsection (1)(p) does not apply to information required by this Act to be kept confidential.
 
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) standards under subsection (1)(i); and
+- (b) an instrument setting criteria under subsection (1)(oa).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 99(1)(d): amended, on 27 February 2021, by [section 113](../2019/3-social-workers-registration-legislation-act-2019.md#LMS119141) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -3163,6 +3277,7 @@ On any appeal under this Part, the District Court may order the person or body w
 - Section 99(1)(o): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)(oa): inserted, on 28 February 2019, by [section 112(5)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396701) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)(p)(ii): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3242,9 +3357,22 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (a) organisations and individuals that, in its opinion, represent social workers; and
 - (b) organisations and individuals that, in its opinion, represent employers of social workers.
 
+(3) The code of conduct under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 105(1)(a): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 105(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3285,7 +3413,7 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 
 #### 108 Board may set fees
 
-(1) The Board may from time to time, by notice in the *Gazette*, set fees payable in respect of the following matters:
+(1) The Board may from time to time, by notice, set fees payable in respect of the following matters:
 
 - (a) applications for registration:
 - (b) additions or alterations to the Register:
@@ -3301,11 +3429,25 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 
 (2) The notice may exempt people of any kind or description from liability to pay any fee, and may provide for the waiver or refund of any fee.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 108(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 108(1)(h): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 108(1)(i): amended, on 28 February 2019, by [section 117(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS71141) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 108(1)(j): amended, on 28 February 2019, by [section 117(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS71141) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 108(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3313,13 +3455,27 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 
 #### 109 Disciplinary levy
 
-(1) The Board may from time to time, by notice in the *Gazette*, impose on every social worker a levy of any amount it thinks fit for the purpose of investigations and other proceedings concerning discipline under this Act.
+(1) The Board may from time to time, by notice, impose on every social worker a levy of any amount it thinks fit for the purpose of investigations and other proceedings concerning discipline under this Act.
 
 (2) The notice may exempt people of any kind or description from liability to pay the levy, and may provide for the waiver or refund of the levy.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 109(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 109(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 109(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3327,19 +3483,33 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 
 #### 110 Further provisions relating to fees and levy
 
-(1) The Board may at any time, by notice in the *Gazette*, amend or revoke any notice published under [section 108](#DLM190600) or [section 109](#DLM190601).
+(1) The Board may at any time, by notice, amend or revoke any notice published under [section 108](#DLM190600) or [section 109](#DLM190601).
 
 (2) Every notice published under [section 108](#DLM190600), [section 109](#DLM190601), or this section comes into force on a day stated in it, being a day at least 28 days after the date of publication of the notice.
 
-(3) A notice published under [section 108](#DLM190600) or [109](#DLM190601) or this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
 (4) Every fee set under [section 108](#DLM190600) and every levy imposed under [section 109](#DLM190601) is payable to the Board, and recoverable by the Board as a debt due to the Board.
 
 (5) The Registrar may decline to do or permit to be done any act in respect of which a fee is payable to the Board under this Act, until the fee is paid.
 
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 110(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 110(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 110(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 110(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4049,11 +4219,24 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 (2) The Minister must not recommend the making of regulations without consulting the Board.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 147(1): amended, on 28 February 2019, by [section 139(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35164) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 147(1)(a): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 147(1)(aa): inserted, on 28 February 2019, by [section 139(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35164) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 147(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5441,21 +5624,25 @@ A member of the Tribunal is not personally liable for any act or omission done i
 
 *Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Social Workers Registration Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Social Workers Registration Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -5466,8 +5653,6 @@ Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../2016/74-bu
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
