@@ -9,17 +9,17 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 25 September 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -132,7 +132,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 5 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **adult member** means a person 18 years of age or over
 
@@ -148,7 +148,7 @@ In this Act, unless the context otherwise requires,—
 
 **Aotearoa Fisheries Limited** means the company established in accordance with [section 60](#DLM312325)
 
-**appointed day** means the day specified as the appointed day by the Governor-General by [Order in Council](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) made on the recommendation of the Minister at the request of the Treaty of Waitangi Fisheries Commission, being a day not later than 45 working days after the commencement of this Act
+**appointed day** means the day specified as the appointed day by the Governor-General by [Order in Council](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) made on the recommendation of the Minister at the request of the Treaty of Waitangi Fisheries Commission, being a day not later than 45 working days after the commencement of this Act (*see* subsection (2))
 
 **asset-holding company** means a company—
 
@@ -359,10 +359,24 @@ In this Act, unless the context otherwise requires,—
 
 **wānanga** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
+(2) An order under the definition of appointed day in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 5 **settlement assets**: substituted, on 8 December 2009, by [section 87(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 5 **wānanga**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 5(1) **appointed day**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(1) **settlement assets**: substituted, on 8 December 2009, by [section 87(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 5(1) **wānanga**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 5(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -388,12 +402,32 @@ This Act binds the Crown.
 - (b) in accordance with [section 8](#DLM312043), determine, for every harbour specified in [Schedule 2](#DLM313646) that is within the relevant quota management area, either—
   - (i) the quantity of harbour quota for the stock; or
   - (ii) that there is no harbour quota for the stock; and
-- (c) publish in the *Gazette*—
+- (c) publish by notice—
   - (i) the classification of the stock; and
   - (ii) whether harbour quota applies to that stock; and
   - (iii) the quantity, if any, of each harbour quota for the stock.
 
-(2) A *Gazette* notice under this section applies as if [Part 2](#DLM2258005) of Schedule 1 and [Part 2](#DLM2174135) of Schedule 2 were amended in accordance with determinations made under this section and [sections 8](#DLM312043) and [9](#DLM312046).
+(2) A notice under this section applies as if [Part 2](#DLM2258005) of Schedule 1 and [Part 2](#DLM2174135) of Schedule 2 were amended in accordance with determinations made under this section and [sections 8](#DLM312043) and [9](#DLM312046).
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM312043"></a>
 
@@ -4138,15 +4172,34 @@ A consent to an exemption granted to the Treaty of Waitangi Fisheries Commission
 
 #### 196 Classification of quota shares allocated to Treaty of Waitangi Fisheries Commission
 
-Te Ohu Kai Moana Trustee Limited must, not later than 6 months after the appointed day,—
+(1) Te Ohu Kai Moana Trustee Limited must, not later than 6 months after the appointed day,—
 
 - (a) determine the appropriate classification, in accordance with [sections 8](#DLM312043) and [9](#DLM312046), for quota shares allocated to the Treaty of Waitangi Fisheries Commission under [section 44](../1996/88-fisheries-act-1996.md#DLM395969) of the Fisheries Act 1996—
   - (i) at any time before the commencement of this Act, and not included in [Schedule 1](#DLM313623):
   - (ii) between the commencement of this Act and the appointed day; and
-- (b) publish in the *Gazette*—
+- (b) publish by notice—
   - (i) the classification of the stock; and
   - (ii) whether harbour quota applies to that stock; and
   - (iii) the quantity, if any, of each harbour quota for the stock.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 196(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 196(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Final report
 
@@ -6191,21 +6244,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (4) Every allocation and transfer referred to in subsection (3) must be treated as if each complied with the requirements of the principal Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maori Fisheries Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Fisheries Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
