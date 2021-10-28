@@ -9,17 +9,17 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 7 September 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -110,7 +110,7 @@ in farms, forests, gardens, orchards, waters, or the wild.
 - (a) in relation to any other asset it acquires in exchange or part exchange for that asset, as if that other asset has also been acquired or built up with, out of, or by virtue of spending, money paid as a levy; and
 - (b) in relation to any money it acquires in exchange or part exchange for that asset, as if that money has been paid to the organisation under a levy order as levy.
 
-(4) Levy orders and orders made under [section 13(2)](#DLM227338) are legislative instruments and disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -120,7 +120,7 @@ in farms, forests, gardens, orchards, waters, or the wild.
 - Section 2(1) **support referendum**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **supporter**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **thing**: inserted, on 15 December 1995, by [section 2](../1995/85-commodity-levies-amendment-act-1995.md#DLM371918) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 2(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 2(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -150,7 +150,40 @@ This Act binds the Crown.
 
 #### 4 Governor-General may impose levy
 
-Subject to [section 5](#DLM227327), the Governor-General may from time to time, on the recommendation of a Minister, by Order in Council impose on a commodity a levy payable to a body corporate.
+(1) Subject to [section 5](#DLM227327), the Governor-General may from time to time, on the recommendation of a Minister, by Order in Council impose on a commodity a levy payable to a body corporate.
+
+(2) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+2023-07-01
+
+[Commodity Levies (Winegrapes) Order 2022](../../../secondary-legislation/pco-drafted/2022/110-commodity-levies-winegrapes-order-2022.md#LMS668657)
+
+Must be confirmed before the close of 30th June 2023.
+
+2023-07-01
+
+[Wine (Grape Wine Levy) Order 2022](../../../secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md#LMS668543)
+
+Must be confirmed by an Act of Parliament before the close of 30th June 2023; see subpart 3 of part 5 of the Legislation Act 2019.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM227327"></a>
 
@@ -410,35 +443,11 @@ Every levy order shall provide for—
 
 <a id="DLM227337"></a>
 
-#### 12 Orders are confirmable instruments
+#### 12 Minister must indicate whether orders to continue in force
 
-(1) The explanatory note of a levy order made under [section 4](#DLM227326) must indicate that—
+(1) The Minister on whose recommendation a levy order was made must indicate the Minister's intentions with regard to the levy order continuing in force by publishing a notice in the *Gazette* at least 6 months before the deadline that applies under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019 (the **6-month date**).
 
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(2) *\[Repealed\]*
-
-(3) Unless a levy order has already been—
-
-- (a) revoked; or
-- (b) disallowed under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; or
-- (c) confirmed by an Act of Parliament,—
-
-the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the time at which the order may be revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, indicate the Minister's intentions with regard to its continuing in force.
-
-2022-01-01
-
-[Commodity Levies (Milksolids) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md)
-
-This order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
-
-2022-01-01
-
-[Commodity Levies (Feijoas) Order 2020](../../../secondary-legislation/pco-drafted/2020/300-commodity-levies-feijoas-order-2020.md#LMS426891)
-
-This order deemed revoked on close of 31 December 2021 unless confirmed prior to that date.
+(2) However, subsection (1) does not apply if the levy order has already been revoked, disallowed under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019, or confirmed by an Act before the 6-month date.
 
 2023-01-01
 
@@ -446,13 +455,15 @@ This order deemed revoked on close of 31 December 2021 unless confirmed prior to
 
 This order deemed revoked on close of 31 December 2022 unless confirmed prior to that date.
 
+2023-01-01
+
+[Commodity Levies (Meat) Order 2021](../../../secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md#LMS553250)
+
+This order deemed revoked on close of 31 December 2022 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
-- Section 12 heading: amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 12(1): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 12(2): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 12(3): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 12(3)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 12: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -470,6 +481,11 @@ This order deemed revoked on close of 31 December 2022 unless confirmed prior to
 (3) The Governor-General may make multiple Orders in Council under subsection (2) in respect of the same levy order.
 
 (4) [Section 12](#DLM227337) applies to a levy order that is extended under subsection (2) as if the extension is the making of the order.
+
+(5) An order under subsection (2)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 2020-02-24
 
@@ -703,7 +719,7 @@ If confirmed this order will be deemed to be revoked at the close of 17 August 2
 
 [Commodity Levies (Milksolids) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md)
 
-If confirmed this order will be deemed to be revoked at the close of 30 November 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+If confirmed this order will be deemed to be revoked at the close of 30 November 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \] Order confirmed on 14 December 2021 by section 8(a) of the Subordinate Legislation Confirmation Act 2021. Checked date of 1/12/2026 of being revoked and this date is correct (Doreen 10/01/2022)
 
 2026-12-08
 
@@ -715,7 +731,7 @@ If confirmed this order will be deemed to be revoked at the close of 7 December 
 
 [Commodity Levies (Feijoas) Order 2020](../../../secondary-legislation/pco-drafted/2020/300-commodity-levies-feijoas-order-2020.md#LMS426891)
 
-If confirmed this order will be deemed to be revoked on the close of 6 January 2027, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence\].
+If confirmed this order will be deemed to be revoked on the close of 6 January 2027, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence\]. Order confirmed on 14 December 2021 by section 8(b) of the Subordinate Legislation Confirmation Act 2021. Checked date of 7/01/2027 of being revoked and this date is correct (Doreen 10/01/2022)
 
 2027-11-09
 
@@ -723,9 +739,20 @@ If confirmed this order will be deemed to be revoked on the close of 6 January 2
 
 If confirmed, this order will be deemed to be revoked on the close of 8 November 2027 (6 years from the date of commencement), unless revoked earlier or further extended \[note: differs from exp note wording; interpretation of Act took precedence\].
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 17 December 2016, by [section 18](../2016/104-statutes-amendment-act-2016.md#DLM6623766) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 13(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1032,33 +1059,33 @@ This Act continues to apply, as if [Part 5](../2016/104-statutes-amendment-act-2
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Commodity Levies Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Commodity Levies Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 5](../2016/104-statutes-amendment-act-2016.md#DLM6623761)
 
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
-
 [Commodity Levies Amendment Act 2015](../2015/10-commodity-levies-amendment-act-2015.md#DLM6403602) (2015 No 10)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 211](../2012/24-search-and-surveillance-act-2012.md#DLM2136942)
 
