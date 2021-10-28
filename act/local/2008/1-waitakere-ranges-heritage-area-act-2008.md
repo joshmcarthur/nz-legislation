@@ -9,17 +9,17 @@ assent: "2008-04-08"
 
 # Waitakere Ranges Heritage Area Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 28 October 2021
 
 **Assent:** 8 April 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <a id="DLM1076037"></a>
 
@@ -161,10 +161,23 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (4) An Order in Council made under this section may not be amended (except to correct an error) or revoked, and land included in the heritage area under this section cannot be excluded from it except by an Act of Parliament.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 6(1)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 6(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 6(5): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -243,7 +256,7 @@ The objectives of establishing and maintaining the heritage area are—
 
 (1) If a conflict arises between this Act and the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Resource Management Act 1991 prevails.
 
-(2) Subsection (1) does not apply to [section 13(1)(a)(ii)](#DLM1076087)or [15(2)(b)](#DLM1076090).
+(2) Subsection (1) does not apply to [section 13(1)(a)(ii)](#DLM1076087) or [15(2)(b)](#DLM1076090).
 
 <a id="DLM1076080"></a>
 
@@ -296,7 +309,7 @@ The objectives of establishing and maintaining the heritage area are—
 - (a) treated as if it were information required under [clause 22 of Schedule 1](../../public/1991/69-resource-management-act-1991.md#DLM241518) of the Resource Management Act 1991; and
 - (b) supplied to the Council in accordance with that clause.
 
-(4) In this section, **request** means a request under section [65(4)](../../public/1991/69-resource-management-act-1991.md#DLM233606) or [73(2)](../../public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991—
+(4) In this section, **request** means a request under [section 65(4)](../../public/1991/69-resource-management-act-1991.md#DLM233613) or [73(2)](../../public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991—
 
 - (a) to change a regional or district plan; and
 - (b) that relates to the heritage area or a part of it.
@@ -313,9 +326,9 @@ The objectives of establishing and maintaining the heritage area are—
 
 #### 13 Resource consents
 
-(1) When considering an application for resource consent for a discretionary or non-complying activity in the heritage area, a consent authority––
+(1) When considering an application for resource consent for a discretionary or non-complying activity in the heritage area, a consent authority—
 
-- (a) must have particular regard to––
+- (a) must have particular regard to—
   - (i) the purpose of this Act and the relevant objectives; and
   - (ii) the relevant provisions of any national policy statement or New Zealand coastal policy statement; and
 - (b) must consider the objectives having regard to any relevant policies in the regional and district plans.
@@ -778,21 +791,25 @@ The Waitakere Ranges heritage area is all those areas identified as:
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Waitakere Ranges Heritage Area Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Waitakere Ranges Heritage Area Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
