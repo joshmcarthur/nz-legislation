@@ -9,11 +9,19 @@ assent: "2020-06-22"
 
 # Climate Change Response (Emissions Trading Reform) Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/22/en/2020-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/22/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 22 June 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -5384,7 +5392,26 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > (2) *See* sections 3A and 3B for consultation requirements that apply to the making of the regulations.
 >
-> (3) The regulations come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+> (3) The regulations come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+>
+> (4) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 180G(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 180G(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > #### 180H Methodology for pre-1990 forest land cleared in 8 years or less
 >
@@ -5998,7 +6025,26 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > (2) *See* sections 3A and 3B for consultation requirements that apply to the making of the regulations.
 >
-> (3) The regulations come into force 3 months after the date of their notification in the *Gazette* or on any later date specified in the regulations.
+> (3) The regulations come into force 3 months after the date of their publication under the Legislation Act 2019 or on any later date specified in the regulations.
+>
+> (4) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 181W(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 181W(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > ### Subpart 4 Post-1989 forest land (standard and permanent forestry)
 >
@@ -7241,7 +7287,26 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >   - (iv) any need to deem the volume of the harvest from a forest; and
 > - (b) comply with the consultation requirements in sections 3A and 3B.
 >
-> (3) Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+> (3) Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+>
+> (4) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 190F(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 190F(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > #### 190G Permanent forestry land must not be deforested
 >
@@ -7510,7 +7575,29 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > (8) *See also* sections 169 to 175 (incorporation by reference).
 >
-> (9) Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+> (9) Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+>
+> (10) Regulations under this section—
+>
+> - (a) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+> - (b) have effect in accordance with subsection (3) even if they are not yet published.
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 191I(9): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 191I(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > ### Subpart 6 P89 offsetting
 >
@@ -8103,6 +8190,27 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > (6) *See also* sections 169 to 175 (incorporation by reference).
 >
+> (7) Regulations under this section—
+>
+> - (a) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+> - (b) have effect in accordance with subsection (3) even if they are not yet published.
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 192U(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
+>
 > ### Subpart 7 Temporary adverse events
 >
 > #### 193 Interpretation for this subpart
@@ -8491,9 +8599,28 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > (5) *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under this section.
 >
-> (6) Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+> (6) Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
 >
 > (7) *See also* sections 169 to 175 (incorporation by reference).
+>
+> (8) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 193R(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 193R(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > ### Subpart 8 General
 >
@@ -8540,13 +8667,46 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 > - (b) specifying the data or information that must be contained in any input return or the input return for each type of emissions return:
 > - (c) specifying the deadline for submitting the input return for each type of emissions return, which must be a reasonable period before the deadline for submitting the emissions return:
 > - (d) providing for how, and for how long, the EPA may extend a deadline for submitting the input return for any emissions return or for each type of emissions return:
-> - (e) authorising the EPA to issue guidelines or standards by notice in the *Gazette* in relation to the matters specified under paragraphs (b) to (d).
+> - (e) authorising the EPA to issue guidelines or standards in relation to the matters specified under paragraphs (b) to (d).
 >
 > (2) *See* sections 3A and 3B for consultation requirements that apply to the making of the regulations.
 >
-> (3) Any guidelines or standards issued by the EPA under regulations made under subsection (1)(e) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (3) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> (3A) If regulations authorise the EPA to issue guidelines or standards under subsection (1)(e),—
+>
+> - (a) those guidelines or standards are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+> - (b) the regulations must contain a statement to that effect.
 >
 > (4) A person who has complied with guidelines or standards issued by the EPA under regulations made under subsection (1)(e) is, in the absence of proof to the contrary, presumed to have complied with the relevant requirements specified in regulations corresponding to those guidelines or standards.
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3A)(a)** |  |  |
+> | **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+> | **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 194B(1)(e): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 194B(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 194B(3A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > ### Notification of status of forest land
 >
@@ -8699,7 +8859,26 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > (4) *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under this section.
 >
-> (5) Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+> (5) Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+>
+> (6) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 196F(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 196F(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > ### Grant-funded forests
 >
@@ -8732,6 +8911,24 @@ Replace [Part 5](../2002/40-climate-change-response-act-2002.md#DLM1662760) with
 >
 > - (a) stem directly from the relevant activity; or
 > - (b) are associated with a product or other thing that is the subject of the relevant activity.
+>
+> (5) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 197A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 
 <a id="LMS343856"></a>
 
@@ -9901,20 +10098,22 @@ Before [Schedule 1](../1949/19-forests-act-1949.md#DLM257425), insert the Schedu
 >
 > For the purposes of any charge registered against land in accordance with section 67ZE immediately before the commencement of this clause, the charge and that section continue to apply as if the section had not been repealed.
 
-**Legislative history**
+**Notes**
 
-2019-10-24 Introduction (Bill 186–1)
+### 1 General
 
-2019-11-05 First reading and referral to Environment Committee
+This is a consolidation of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-05-04 Reported from Environment Committee (Bill 186–2)
+### 2 Legal status
 
-2020-06-02 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2020-06-03 Committee of the whole House (Bill 186–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2020-06-16 Third reading
+### 3 Editorial and format changes
 
-2020-06-22 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry for the Environment.
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
