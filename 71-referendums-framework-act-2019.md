@@ -9,11 +9,19 @@ assent: "2019-12-06"
 
 # Referendums Framework Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/71-referendums-framework-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/71-referendums-framework-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/71/en/2019-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/71-referendums-framework-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/71-referendums-framework-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/71/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 6 December 2019
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -99,6 +107,24 @@ This Act binds the Crown.
 
 - (a) the wording of the question, or each question, to be put to electors and the wording of the options for which electors may vote in response to the question:
 - (b) the proposal or issue, as it is to be put to electors in the referendum, and the wording of the options for which electors may vote in response.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS215798"></a>
 
@@ -388,7 +414,7 @@ Each returning officer must return the results of the count to the Electoral Com
 
 #### 32 Fresh referendum
 
-If the High Court declares the referendum to be void,—
+(1) If the High Court declares the referendum to be void,—
 
 - (a) the Registrar of the court must notify the Electoral Commission that the referendum is void; and
 - (b) a fresh referendum must be held; and
@@ -396,7 +422,25 @@ If the High Court declares the referendum to be void,—
 - (d) the same roll of electors must be used at the fresh referendum as was used at the referendum declared to be void; and
 - (e) a fresh referendum must be conducted in accordance with the provisions of this Act, with any necessary modifications, and to the extent that they are relevant.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2010 No 139 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS215831"></a>
 
@@ -449,7 +493,25 @@ A prosecution under this Part must be commenced—
 
 (3) However, this section does not apply to any matter described in subsection (1) if the High Court finds that the irregularity has materially affected the result of the referendum.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2010 No 139 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 35(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS215929"></a>
 
@@ -1181,13 +1243,31 @@ The time limits for commencing prosecutions specified in [section 34](#LMS215830
 
 #### 85 Regulations
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) at any time before the start of the regulated period, declaring an advertisement, a class of advertisements, an activity, or a class of activities not to be a referendum advertisement for the purposes of this Act:
 - (b) prescribing forms required for any matter in relation to a referendum:
 - (c) providing for matters that are contemplated by, necessary for the administration of, or necessary for giving full effect to this Act.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2010 No 139 [s 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](58-legislation-act-2019.md#DLM7298431), [116](58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 85(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS215932"></a>
 
@@ -1272,20 +1352,22 @@ Signature:
 | Members of applicant group |  |  |  |
 | Name | Address | Electoral district | Signature |
 
-**Legislative history**
+**Notes**
 
-2019-07-29 Introduction (Bill 161–1)
+### 1 General
 
-2019-08-06 First reading and referral to Justice Committee
+This is a consolidation of the Referendums Framework Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2019-11-11 Discharged from Justice Committee
+### 2 Legal status
 
-2019-11-19 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2019-11-21 Committee of the whole House (Bill 161–2)
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2019-12-03 Third reading
+### 3 Editorial and format changes
 
-2019-12-06 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
