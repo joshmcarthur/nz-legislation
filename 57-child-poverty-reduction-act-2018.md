@@ -9,19 +9,19 @@ assent: "2018-12-20"
 
 # Child Poverty Reduction Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/57-child-poverty-reduction-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/57/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/57-child-poverty-reduction-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/57/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 20 December 2018
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Prime Minister and Cabinet.
+This Act is administered by the Department of the Prime Minister and Cabinet.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -179,13 +179,33 @@ In this Act, unless the context otherwise requires,—
 
 **Access to, and status of, definitions**
 
-(4) Statistician’s definitions decided for the purposes of measures, targets, or reports for a financial year may be decided, amended, or replaced before, during, or after that financial year, but must after they are decided, amended, or replaced be published on, and available at all reasonable times from, an Internet site administered by or on behalf of Statistics New Zealand.
+(4) Statistician’s definitions decided for the purposes of measures, targets, or reports for a financial year may be decided, amended, or replaced before, during, or after that financial year.
 
-(5) Statistician’s definitions are neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) The following are secondary legislation (see [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a Statistician’s definition:
+- (b) an amendment to, or replacement of, a Statistician’s definition.
 
 (6) *See also* [section 31(2)](#LMS8393) (which requires a report to include a technical appendix that sets out all Statistician’s definitions for the report).
 
 Welfare Reform and Work Act 2016 s 4(2) (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, Statistics New Zealand | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 6(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS8364"></a>
 
@@ -334,7 +354,13 @@ The Minister must, promptly after setting or changing targets, present to the Ho
 
 #### 25 Targets: application of Legislation Act 2012
 
-Targets, and changes to targets, are neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 25: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS8387"></a>
 
@@ -541,7 +567,13 @@ The Minister must, promptly after identifying or changing identified indicators,
 
 #### 41 Identified indicators: application of Legislation Act 2012
 
-Identified indicators, and changes to identified indicators, are neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 41: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS91471"></a>
 
@@ -549,10 +581,10 @@ Identified indicators, and changes to identified indicators, are neither a legis
 
 (1) The Minister must ensure that each current identified indicator is reviewed before the deadline for review of the strategy.
 
-(2) The deadline for review of the strategy is, under section 7A of the Children’s Act 2014,—
+(2) The deadline for review of the strategy is, under [section 7A](../2014/40-vulnerable-children-act-2014.md#LMS150088) of the Children’s Act 2014,—
 
 - (a) within 3 years after the date of its first adoption under [section 6](../2014/40-vulnerable-children-act-2014.md#DLM5501640) of that Act; and
-- (b) thereafter within 3 years after the date of completion of the most recent review of it under section 7A of that Act.
+- (b) thereafter within 3 years after the date of completion of the most recent review of it under [section 7A](../2014/40-vulnerable-children-act-2014.md#LMS150088) of that Act.
 
 <a id="LMS91472"></a>
 
@@ -768,15 +800,27 @@ If a Statistician’s definition incorporating written material by reference is 
 
 <a id="LMS8482"></a>
 
-#### 4 Material incorporated by reference does not have to be published under Legislation Act 2012
+#### 4 Application of Legislation Act 2019 to material incorporated by reference
 
-[Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in a definition in reliance on [section 6(2)](#LMS8363).
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material incorporated by reference in a Statistician’s definition in reliance on [section 6(2)](#LMS8363).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS8483"></a>
 
 #### 5 Material incorporated by reference does not have to be presented to House of Representatives
 
-Material incorporated by reference in a definition in reliance on [section 6(2)](#LMS8363) does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS8484"></a>
 
@@ -809,20 +853,24 @@ In Schedule 1, after [Part 2](../1989/44-public-finance-act-1989.md#DLM5603350),
 >
 > (2) Despite subclause (1), the report on child poverty required by section 15EA for the main Appropriation Bill for the financial year commencing on 1 July 2019 is required to comply with section 15EA(2)(a) only if, and after, the first targets are set under the Child Poverty Reduction Act 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Child Poverty Reduction Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Child Poverty Reduction Act 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
