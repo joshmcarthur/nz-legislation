@@ -9,17 +9,17 @@ assent: "1958-09-18"
 
 # Geneva Conventions Act 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/19-geneva-conventions-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/19/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/19-geneva-conventions-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 28 October 2021
 
 **Assent:** 18 September 1958
 
 **Commencement:** 18 September 1958
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -53,9 +53,9 @@ This Act may be cited as the Geneva Conventions Act 1958.
 
 **the Fourth Convention** means the Geneva Convention relative to the Protection of Civilian Persons in Time of War, adopted at Geneva on 12 August 1949, a copy of which Convention (not including the annexes to that Convention) is set out in [Schedule 4](#DLM318914)
 
-**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft belonging to or in the service of Her Majesty in right of New Zealand, whether a civil or a military aircraft
+**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft belonging to or in the service of the Sovereign in right of New Zealand, whether a civil or a military aircraft
 
-**New Zealand ship** means a New Zealand ship or ship belonging to Her Majesty as those terms are defined in the Shipping and Seamen Act 1952; and includes an unregistered ship which is by Part 12 of that Act required to be registered in New Zealand or in some other Commonwealth country
+**New Zealand ship** means a New Zealand ship or ship belonging to the Sovereign as those terms are defined in the Shipping and Seamen Act 1952; and includes an unregistered ship which is by Part 12 of that Act required to be registered in New Zealand or in some other Commonwealth country
 
 **protected internee** means a person protected by the [Fourth Convention](#DLM318914) and interned in New Zealand
 
@@ -76,7 +76,9 @@ This Act may be cited as the Geneva Conventions Act 1958.
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **court**: repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 2(1) **New Zealand aircraft**: editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **New Zealand ship**: editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **the Protecting Power**: amended, on 23 April 2014, by [section 4(1)](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827811) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 2(1) **the Protocols**: inserted, on 10 July 1987, by section 3(1) of the Geneva Conventions Amendment Act 1987 (1987 No 144).
 - Section 2(1) **the Protocols**: amended, on 23 April 2014, by [section 4(3)](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827811) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
@@ -319,7 +321,7 @@ and if the court adjourns the trial for the purpose of enabling the requirements
 
 #### 9 Regulations
 
-The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for the assignment, remuneration, and disbursement of counsel for the purposes of [section 5](#DLM318054):
 - (b) prescribing the form of flags, emblems, signs, signals, designations, designs, wordings, uniforms, and insignia for use for the purposes of the Conventions or the Protocols or both, and regulating their use:
@@ -329,9 +331,22 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and prescribing the amounts of the fines that may be imposed in respect of such offences, which fines shall be an amount not exceeding $1,000:
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 10 July 1987, by section 6 of the Geneva Conventions Amendment Act 1987 (1987 No 144).
+- Section 9(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6460,29 +6475,33 @@ The original of this Protocol, of which the Arabic, Chinese, English, French, Ru
 
 ###### Article 2—Distinctive emblems
 
-![Image](19-geneva-conventions-act-1958/genevaannex1.jpg)
+![Red diamond with even sides. White dianmond in its centre.](19-geneva-conventions-act-1958/genevaannex1.jpg)
 
 <a id="DLM6092853"></a>
 
 ###### Article 3—Indicative use of the third Protocol emblem
 
-![Image](19-geneva-conventions-act-1958/genevaannex2v2.jpg)
+![Two red diamonds with even sides. White dianmond in the centre of each. In the second diamond, there is a black arrow pointing to its centre. Under the arrow, in black text, reads, "Incorporation in accordance with Art. 3".](19-geneva-conventions-act-1958/genevaannex2v2.jpg)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Geneva Conventions Act 1958 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Geneva Conventions Act 1958 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827800) (2012 No 96)
 
