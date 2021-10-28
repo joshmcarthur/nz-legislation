@@ -9,17 +9,17 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 14 November 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -56,7 +56,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Clerk of the House** means the Clerk of the House of Representatives
 
-**court**, in [section 6](#DLM74638), means the High Court
+**court**, in [section 6](#DLM74570), means the High Court
 
 **district** means a General electoral district or a Maori electoral district constituted under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
 
@@ -180,10 +180,28 @@ The purposes of this Act are to—
 
 #### 5 Act applies to specified indicative referenda
 
-This Act applies if the Governor-General makes an Order in Council—
+(1) This Act applies if the Governor-General makes an Order in Council—
 
 - (a) providing that a specified government initiated referendum must be conducted by postal voting; or
 - (b) providing that a specified citizens initiated referendum must be conducted by postal voting.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM74569"></a>
 
@@ -196,6 +214,24 @@ This Act applies if the Governor-General makes an Order in Council—
 (1) The wording of each proposal to be put to electors in a government initiated referendum is specified by the Governor-General by Order in Council. The Order in Council must also specify the wording of each response for which electors may vote.
 
 (2) The wording of the question to be put to electors in a citizens initiated referendum is the wording of which notice is given under [section 13](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318470) of the Citizens Initiated Referenda Act 1993.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM74571"></a>
 
@@ -498,11 +534,24 @@ Nothing in this Act prevents the making of a request for electoral information u
 
 (3) The Electoral Commission must compile the referendum roll as soon as practicable after that date.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 13 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 21(3): amended, on 1 July 2012, by [section 60(8)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 21(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -699,7 +748,7 @@ Every elector is qualified to vote at the referendum.
 
 (1) The voting period commences at the start of the 21st day before the day appointed under this section for the close of the voting period.
 
-(2) The voting period closes at 7 pm on a Friday to be appointed by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/308-referenda-postal-voting-order-2008.md).
+(2) The voting period closes at 7 pm on a Friday to be appointed by the Governor-General by Order in Council.
 
 (3) The Governor-General may, from time to time, before the commencement of the voting period, by Order in Council,—
 
@@ -713,7 +762,25 @@ Every elector is qualified to vote at the referendum.
 
 (5) This section is affected by [section 22AB](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of the Citizens Initiated Referenda Act 1993.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 13 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 30(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Dispatching voting papers
 
@@ -1662,7 +1729,25 @@ In any prosecution for an offence in relation to any voting paper or any envelop
 - (c) to validate anything irregularly done in matter of form; or
 - (d) to make such other provision for the case as the Governor-General thinks fit.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 13 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 78(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM74675"></a>
 
@@ -1685,11 +1770,24 @@ Two or more referenda may be held during the same voting period or during overla
 
 (2) Rules of court may be made in the manner prescribed by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) for the purposes of this Part.
 
+(3) Regulations under subsection (1) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1997 No 13 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 80(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 80(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1783,7 +1881,7 @@ This Part is part of the [Citizens Initiated Referenda Act 1993](../1993/101-cit
 
 <details><summary>Amendment history</summary>
 
-- Section 94: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 94: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -1795,7 +1893,7 @@ This Part is part of the [Citizens Initiated Referenda Act 1993](../1993/101-cit
 
 <details><summary>Amendment history</summary>
 
-- Section 95: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 95: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -1847,7 +1945,7 @@ This Part is part of the [Citizens Initiated Referenda Act 1993](../1993/101-cit
 
 <details><summary>Amendment history</summary>
 
-- Section 102(1): repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 102(1): repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -1994,7 +2092,7 @@ In the matter of a referendum held on \[*date*\] on \[*describe proposal or ques
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
+- Schedule 3: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -2006,21 +2104,25 @@ In the matter of a referendum held on \[*date*\] on \[*describe proposal or ques
 
 *Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318885).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Referenda (Postal Voting) Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Referenda (Postal Voting) Act 2000 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Electoral Amendment Act 2017 (2017 No 9): [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
