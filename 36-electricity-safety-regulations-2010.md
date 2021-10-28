@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2019-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 January 2019
+**Version as at:** 28 October 2021
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 1st day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -3422,7 +3422,7 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 83 Supplier declaration of conformity required before sale of declared medium risk articles
 
-(1) WorkSafe may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are medium risk fittings or appliances (in this regulation called **declared medium risk articles**).
+(1) WorkSafe may declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are medium risk fittings or appliances (in this regulation called **declared medium risk articles**).
 
 (2) A declared medium risk article may not be sold, offered for sale, supplied, or offered for supply unless—
 
@@ -3455,10 +3455,25 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) if, within 10 days after being asked by WorkSafe to provide a test report or other document that shows how the article complies with the relevant standard, the person fails to provide a copy of that report or document; or
 - (c) if, within 10 days after being asked by WorkSafe or a purchaser or potential purchaser of a declared medium risk article (to which subclause (2)(a) applies) to provide a copy of the supplier declaration, the person fails to provide a copy of the declaration.
 
+(5) A declaration made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 83(1): amended, on 28 October 2021, by [regulation 83(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526105) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 83(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 83(1): amended, on 10 November 2011, by [regulation 34(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 83(2): replaced, on 1 February 2014, by [clause 13(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806156) of Schedule 1 of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
@@ -3474,6 +3489,7 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Regulation 83(4)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 83(4)(c): amended, on 1 February 2014, by [clause 13(5)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806156) of Schedule 1 of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 83(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 83(5): inserted, on 28 October 2021, by [regulation 83(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526105) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -3505,7 +3521,7 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 84 Declared high risk articles not to be sold unless approved
 
-(1) WorkSafe may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are high risk fittings or appliances (in this regulation and [regulations 85](#DLM2763726) and [86](#DLM2763727) called **declared high risk articles**).
+(1) WorkSafe may declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are high risk fittings or appliances (in this regulation and [regulations 85](#DLM2763726) and [86](#DLM2763727) called **declared high risk articles**).
 
 (2) A declared high risk article may not be sold, offered for sale, supplied, or offered for supply unless—
 
@@ -3517,10 +3533,25 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) the article is not approved for sale under [regulation 85](#DLM2763726); or
 - (b) the article is approved for sale under [regulation 85](#DLM2763726), or deemed to be approved under [regulation 86](#DLM2763727) or [86A](#DLM5898955), but all relevant terms and conditions of the approval or deemed approval are not complied with.
 
+(4) A declaration made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1997/60 [r 101(1), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(1): amended, on 28 October 2021, by [regulation 84(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526106) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 84(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 84(1): amended, on 10 November 2011, by [regulation 35](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070470) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 84(2): amended, on 1 February 2014, by [clause 15(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806159) of Schedule 1 of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
@@ -3530,6 +3561,7 @@ SR 1997/60 [r 101(1), (9)](https://github.com/joshmcarthur/nz-legislation/blob/g
 - Regulation 84(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 84(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 84(3)(b): amended, on 1 February 2014, by [clause 15(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806159) of Schedule 1 of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 84(4): inserted, on 28 October 2021, by [regulation 84(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526106) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -3627,28 +3659,46 @@ SR 1997/60 [r 101(6)(b), (7)(b), (8), (9), (10)](https://github.com/joshmcarthur
 
 (3) A prohibition under this regulation—
 
-- (a) must be made by notice in the *Gazette*; and
-- (b) takes effect on and from the date specified for the purpose in the notice, which must be later than the date of publication of the notice in the *Gazette*; and
+- (a) *\[Revoked\]*
+- (b) takes effect on and from the date specified in it, which must be later than the date on which it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104); and
 - (c) must adequately describe the fitting or appliance, or class of fitting or appliance, being prohibited; and
 - (d) must give brief reasons for the belief that the fitting or appliance,—
   - (i) if subclause (1) applies, is or may be electrically unsafe; or
   - (ii) if subclause (2) applies, does not comply with the Conformity Cooperation Agreement.
 
-(4) If WorkSafe knows a New Zealand address of the manufacturer, importer, seller, or user concerned, WorkSafe must give notice of the prohibition to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition takes effect.
+(4) If WorkSafe knows a New Zealand address of the manufacturer, importer, seller, or user concerned, WorkSafe must give notice of the prohibition to that person before the date on which the prohibition takes effect.
 
 (5) A prohibition made under this regulation may be varied or revoked in the same way that it may be made.
 
 (6) A person commits an offence and is liable on conviction to a level 2 penalty if he or she manufactures, imports, sells (including offering to sell), or uses (including installs) any fitting or appliance contrary to a prohibition made under this regulation.
 
+(7) A prohibition made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1997/60 [r 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 87(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 87(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 87(3)(a): revoked, on 28 October 2021, by [regulation 85(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526107) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 87(3)(b): amended, on 28 October 2021, by [regulation 85(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526107) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 87(4): amended, on 28 October 2021, by [regulation 85(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526107) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 87(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 87(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 87(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 87(7): inserted, on 28 October 2021, by [regulation 85(4)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526107) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -3925,12 +3975,25 @@ Every complaint made to the Board under [section 144](../../../act/public/1992/1
 - (d) in the case of an applicant for a practising licence, the cost of carrying out the Board’s obligations under [section 149(k)](../../../act/public/1992/122-electricity-act-1992.md#DLM283199) of the Act in respect of the class of work (or category of the class of work) for which the applicant is registered does not justify charging the full fee for the application:
 - (e) a certificate of compliance is sought within 3 months before the [Electricity (Safety) Amendment Regulations 2012](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747000) come into force.
 
+(4) An instrument granting a waiver, refund, or remission is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
 SR 1997/60 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 99(2): amended, on 21 January 2019, by [regulation 4](../2018/248-electricity-safety-amendment-regulations-2018.md#LMS130240) of the Electricity (Safety) Amendment Regulations 2018 (LI 2018/248).
 - Regulation 99(3)(e): inserted, on 1 July 2013, by [regulation 13](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747112) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 99(4): inserted, on 28 October 2021, by [regulation 86](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526108) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -4182,12 +4245,23 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) in order to prevent potential serious harm to any person or significant damage to property, but only after giving the holder at least 20 working days' notice of the proposed amendment or revocation; or
 - (c) if WorkSafe is satisfied that the holder is not complying, or has not complied, with any conditions on the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, WorkSafe's notice.
 
-(5) WorkSafe must give notice of an exemption, and any amendment or revocation of an exemption,—
+(5) WorkSafe must give notice of an exemption, and any amendment or revocation of it, to the applicant.
 
-- (a) to the applicant; and
-- (b) if the exemption, amendment, or revocation will affect a wider range of people than just the applicant, by notice in the *Gazette*.
+(6) An exemption granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
 
 SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4198,7 +4272,8 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Regulation 109(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 109(4)(c): amended, on 31 December 2013, by [regulation 30(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806123) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 109(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 109(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 109(5): replaced, on 28 October 2021, by [regulation 87](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526109) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 109(6): inserted, on 28 October 2021, by [regulation 87](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526109) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -4208,10 +4283,7 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) In any case of urgency, WorkSafe may issue instructions, orders, or requirements for securing the protection of persons from injury caused, directly or indirectly, by electricity.
 
-(2) Any instruction, order, or requirement must be,—
-
-- (a) if the instruction, order, or requirement is specific to a particular person or persons, by notice in writing to that person or persons; or
-- (b) if the instruction, order, or requirement is of more general application, by notice in the *Gazette*.
+(2) *\[Revoked\]*
 
 (3) No instruction, order, or requirement issued under this regulation may remain in force for more than 6 months from its date of issue, whether or not it is amended after its issue.
 
@@ -4219,14 +4291,33 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
+(6) An instrument issuing instructions, orders, or requirements is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+(7) An instrument that is not secondary legislation must be given in writing to each person to whom it applies.
+
 SR 1997/60 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 110(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 110(2): revoked, on 28 October 2021, by [regulation 88(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526110) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 110(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 110(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 110(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 110(6): inserted, on 28 October 2021, by [regulation 88(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526110) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 110(7): inserted, on 28 October 2021, by [regulation 88(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526110) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -4236,13 +4327,14 @@ SR 1997/60 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 111 *Gazette* notices to be published on Internet site
 
-WorkSafe must ensure that a copy of every notice that is published or given in the *Gazette* under these regulations—
+WorkSafe must ensure that a copy of every notice that is published or given in the *Gazette* under these regulations and that is not secondary legislation—
 
 - (a) is published at the same time as, or as soon as practicable after, it is published in the *Gazette* on an Internet site maintained by or on behalf of WorkSafe; and
 - (b) contains a statement that identifies the Internet site on which a copy of the notice may be found.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 111: amended, on 28 October 2021, by [regulation 89](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526111) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 111: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 111(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -6452,7 +6544,7 @@ A mine operator must ensure that whenever mining electrical equipment installed 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 March 2010.
 
@@ -6513,21 +6605,25 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 27 September 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Electricity (Safety) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Electricity (Safety) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 83–89](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526105)
 
 [Electricity (Safety) Amendment Regulations 2018](../2018/248-electricity-safety-amendment-regulations-2018.md#LMS130233) (LI 2018/248)
 
