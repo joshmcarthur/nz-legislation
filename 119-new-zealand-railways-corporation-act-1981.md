@@ -9,17 +9,17 @@ assent: "1981-10-22"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 23 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -490,7 +490,19 @@ provided that this subsection shall not apply in respect of licences for road se
 
 (6) In this section the terms **master**, **officer**, and **seaman** have the same meanings as in the Shipping and Seamen Act 1952.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1949 No 40 s 13B; 1971 No 41
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -498,6 +510,7 @@ provided that this subsection shall not apply in respect of licences for road se
 - Section 17(1)(c): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(2): substituted, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(3): repealed, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -913,15 +926,43 @@ provided that where the lease is in respect of any property to which paragraph (
 
 (2) Any amount owing to the Crown by the Corporation at the commencement of this Act and specified in the Order in Council made under subsection (1) shall be deemed to have been paid to the Corporation by the Minister of Finance as part of the capital of the Corporation, and the liability of the Corporation to repay advances of that amount shall be extinguished.
 
-(3) The Corporation may from time to time, by resolution, recommend to the Minister of Finance that the capital of the Corporation be increased, and in any such case the Minister of Finance may, by notice in the *Gazette*, increase the capital of the Corporation to the amount specified in the notice. The amount of any such increase shall be paid to the Corporation by the Minister of Finance.
+(3) The Corporation may from time to time, by resolution, recommend to the Minister of Finance that the capital of the Corporation be increased, and in any such case the Minister of Finance may, by notice, increase the capital of the Corporation to the amount specified in the notice. The amount of any such increase shall be paid to the Corporation by the Minister of Finance.
 
-(4) The Corporation may from time to time, by resolution, recommend to the Minister of Finance that the capital of the Corporation be reduced, and in any such case, the Minister of Finance may, by notice in the *Gazette*, decrease the capital of the Corporation to the amount specified in the notice.
+(4) The Corporation may from time to time, by resolution, recommend to the Minister of Finance that the capital of the Corporation be reduced, and in any such case, the Minister of Finance may, by notice, decrease the capital of the Corporation to the amount specified in the notice.
+
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under subsection (1):
+- (b) a notice under subsection (3) or (4).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3) or (4)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 36(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(3): amended, on 6 August 2010, by [section 10(1)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925016) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 36(4): added, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 36(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(4): amended, on 6 August 2010, by [section 10(2)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925016) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 36(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -944,7 +985,7 @@ on and subject to such terms and conditions as the Minister of Finance thinks fi
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(b): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Finance Act 1989 (1989 No 44).
+- Section 37(2)(b): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 37(4): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -2190,12 +2231,25 @@ Notwithstanding the definition of Government service in [section 2](../1956/47-s
 - (d) every person who acts in contravention of any regulation under this section commits an offence and shall be liable on conviction to a fine not exceeding $100:
 - (e) if in the opinion of the Corporation the breach of any regulation would cause or be likely to cause danger or annoyance to the public or hindrance to the proper use or working of a railway, the Corporation may authorise any employee, whether in person or otherwise, summarily to interfere or othewise take all proper steps to prevent the occurrence of the danger, annoyance, or hindrance, or the continuance or repetition thereof; and the taking of any such steps shall not relieve any person from any penalty to which he may be liable in respect of the breach of any such regulation.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1949 No 40 s 32; 1953 No 63 s 7; 1980 No 15 s 5
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 110(1A): inserted, on 1 July 1985, by section 4 of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 - Section 110(2)(d): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 110(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2203,7 +2257,7 @@ Notwithstanding the definition of Government service in [section 2](../1956/47-s
 
 #### 111 Scales of charges
 
-(1) The Corporation may from time to time, by notice in the *Gazette*, fix scales of charges to be paid in respect of railways, or of any specified railway or any part thereof, or in respect of any road passenger service to which [section 63](#DLM57934) applies, or in respect of any other services which are lawfully carried on by the Corporation, for—
+(1) The Corporation may from time to time, by notice, fix scales of charges to be paid in respect of railways, or of any specified railway or any part thereof, or in respect of any road passenger service to which [section 63](#DLM57934) applies, or in respect of any other services which are lawfully carried on by the Corporation, for—
 
 - (a) the conveyance of passengers; or
 - (b) the use by persons of a railway or any facilities or services provided by the Corporation; or
@@ -2217,17 +2271,17 @@ Notwithstanding the definition of Government service in [section 2](../1956/47-s
 - (j) the receipt or delivery of goods from or to any vessel lying at or adjacent to any such wharf, pier, jetty, berthage, or mooring; or
 - (k) insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017).
 
-(2) Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit; and it shall not be necessary to publish these special charges in the *Gazette*.
+(2) Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit.
 
 (3) For the purpose of any scales of charges fixed under this section in the case of the demurrage of rolling stock at destination stations, consignees shall be deemed to have requested the demurrage.
 
-(4) The Corporation may, by notice in the *Gazette*, impose terms and conditions with respect to any of the matters mentioned in paragraphs (a) to (k) of subsection (1), including terms and conditions with respect to the conveyance of passengers and the terms and conditions on and subject to which goods will be received, held, carried, delivered, or otherwise dealt with:
+(4) The Corporation may, by notice, impose terms and conditions with respect to any of the matters mentioned in paragraphs (a) to (k) of subsection (1), including terms and conditions with respect to the conveyance of passengers and the terms and conditions on and subject to which goods will be received, held, carried, delivered, or otherwise dealt with:
 
 provided that while any such notice imposing terms and conditions relating to the checking of luggage is in force no liability shall be incurred by the Corporation in respect of luggage which has not been duly checked.
 
 (5) Any terms and conditions imposed under the last preceding subsection shall apply with respect to any of the matters mentioned in paragraphs (a) to (k) of subsection (1), notwithstanding that special scales of charges may be payable:
 
-provided that, with respect to any of those matters for which special scales of charges are fixed, the Corporation or any employee duly authorised by it may impose special terms and conditions in addition to or in lieu of the ordinary ones; and it shall not be necessary to publish them in the *Gazette*.
+provided that, with respect to any of those matters for which special scales of charges are fixed, the Corporation or any employee duly authorised by it may impose special terms and conditions in addition to or in lieu of the ordinary ones.
 
 (6) Without restricting the generality of subsection (5), it is hereby declared that any terms and conditions imposed under subsection (4) may include—
 
@@ -2247,11 +2301,28 @@ provided that, with respect to any of those matters for which special scales of 
 
 (9) The power to fix scales of charges conferred on the Corporation by this section shall include, and shall be deemed always to have included, the power to fix scales of charges for sorting goods brought on to the railway and sorted by the Corporation in any shed on the railway or on any other part of the railway, whether the goods are, or are intended to be, carried on the railway or not, and notwithstanding that the goods may be brought on to the railway in pursuance of any agreement or arrangement entered into or made by the Corporation with respect to the working by the Corporation of any wharf or jetty.
 
+(10) A notice under subsection (1) or (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1949 No 40 s 33; 1953 No 63 s 8; 1962 No 13 s 4; 1963 No 124 s 3
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 111(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 111(1)(k): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 111(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2271,28 +2342,61 @@ provided that, with respect to any of those matters for which special scales of 
 
 #### 113 Codes of practice to be approved by Minister
 
-(1) No code of practice, and no amendment or revocation of a code of practice, shall have any force or effect until it has been approved by the Minister.
+(1) No code of practice, and no amendment or revocation of a code of practice, shall have any force or effect until it has been approved by the Minister and published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (2) The Minister shall not approve any code of practice, or any amendment or revocation of a code of practice, unless—
 
 - (a) not less than 1 month's notice of the Corporation's intention to apply for approval has been published in the *Gazette*; and
 - (b) such persons or representatives of persons as the Minister considers will be affected thereby have had an opportunity to consider it and to comment thereon to the Minister.
 
-(3) Whenever the Minister has approved any code of practice, or any amendment or revocation of a code of practice, notification thereof shall be published in the *Gazette*. Every such code of practice, amendment, or revocation shall in addition be promulgated in such manner as the Minister directs.
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a code of practice:
+- (b) an amendment to or revocation of a code of practice.
+
+(3A) The [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) applies as if—
+
+- (a) the Minister were the maker of the code of practice, amendment, or revocation; and
+- (b) the code of practice, amendment, or revocation were made by the Minister approving it.
 
 (4) The fact that the Minister has approved any code of practice or amendment or revocation of a code of practice shall be conclusive evidence that the requirements of this section have been complied with.
 
 1949 No 40 s 31B; 1980 No 15 s 4
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 113(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 113(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 113(3A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM58263"></a>
 
 #### 114 Citation and proof of codes of practice
 
-(1) In any regulations made under this Act any code of practice or amendment of a code of practice may, without prejudice to any other mode of citation, be cited by the title or reference given to it by the Corporation, and by its date of issue; and such citation shall be deemed to include and refer to the latest code of practice or amendment in existence when the regulations were made.
+(1) In any regulations made under this Act any code of practice or amendment of a code of practice may, without prejudice to any other mode of citation, be cited by the title or reference given to it by the Corporation, and by its date of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and such citation shall be deemed to include and refer to the latest code of practice or amendment in existence when the regulations were made.
 
-(2) Without affecting any other method of proof, the production in any proceedings of a copy of any code of practice or amendment of a code of practice purporting to be issued by the Corporation shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 112](#DLM58260) and that it has been approved by the Minister under [section 113](#DLM58262).
+(2) Without affecting any other method of proof, the production in any proceedings of a copy of any code of practice or amendment of a code of practice published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 112](#DLM58260) and that it has been approved by the Minister under [section 113](#DLM58262).
 
 1949 No 40 s 31C; 1980 No 15 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 114(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM58264"></a>
 
@@ -2387,9 +2491,28 @@ that person commits an offence and shall, in respect of each offence, be liable 
 
 #### 118 Fees for preparation of documents, etc
 
-For the preparation of Proclamations, Orders in Council, deeds, leases, agreements, assignments, and for endorsing consents on mortgages, assignments, or subleases, and for preparing or consenting to any other document of a like nature, the Corporation may charge such fees as may be published from time to time in the *Gazette*.
+(1) For the preparation of Proclamations, Orders in Council, deeds, leases, agreements, assignments, and for endorsing consents on mortgages, assignments, or subleases, and for preparing or consenting to any other document of a like nature, the Corporation may charge such fees as may be set by notice.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1949 No 40 s 57
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 118(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM58270"></a>
 
@@ -2641,21 +2764,25 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the New Zealand Railways Corporation Act 1981 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
