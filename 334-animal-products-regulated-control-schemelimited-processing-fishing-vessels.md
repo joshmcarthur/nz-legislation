@@ -10,9 +10,9 @@ gazetted: "2001-11-08"
 
 # Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/334/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/334/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 28 October 2021
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 5th day of November 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the New Zealand Food Safety Authority.
 
-Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, Her Excellency the Governor-General, on the recommendation of the Minister given in accordance with [section 39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of that Act, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), Her Excellency the Governor-General, on the recommendation of the Minister given in accordance with [section 39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of that Act, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -121,7 +121,7 @@ The prime purpose of this scheme is to control, manage, and eliminate or minimis
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**accredited verifier** means a person currently accredited under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM35263) of the Act as a verifier for the purposes of this regulated control scheme
+**accredited verifier** means a person currently accredited under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715469) of the Act as a verifier for the purposes of this regulated control scheme
 
 **Act** means the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501)
 
@@ -148,7 +148,7 @@ The prime purpose of this scheme is to control, manage, and eliminate or minimis
 
 - (a) means—
   - (i) the washing, scaling, gutting, deheading, tubing, tailing, chilling, freezing, storage, packing, or transport of fish material or fish product intended for human consumption:
-  - (ii) any other form of processing designated by the Director-General as limited processing and notified in the *Gazette* under [regulation 9](#DLM91826):
+  - (ii) any other form of processing designated by the Director-General as limited processing under [regulation 9](#DLM91826):
   - (iii) any combination of such processing:
 - (b) does not include the filleting of finfish
 
@@ -198,11 +198,36 @@ The prime purpose of this scheme is to control, manage, and eliminate or minimis
 
 (2) Any term or expression that is defined in the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), or the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and that is used, but not defined, in these regulations, has the same meaning as in those Acts or in the relevant one of those Acts.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1) **limited processing** paragraph (a)(ii): amended, on 28 October 2021, by [regulation 19](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533735) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
+
 <a id="DLM91826"></a>
 
 #### 9 Limited processing
 
-The Director-General may, by notice in the *Gazette*, designate forms of processing that are to be treated as limited processing for the purposes of this scheme.
+(1) The Director-General may, by notice, designate forms of processing that are to be treated as limited processing for the purposes of this scheme.
+
+(2) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 28 October 2021, by [regulation 20(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533736) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 9(2): inserted, on 28 October 2021, by [regulation 20(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533736) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM91827"></a>
 
@@ -747,6 +772,24 @@ The ongoing performance of operators of limited processing fishing vessels must 
 
 (3) If an operator is required to furnish records under subclause (2), the operator must ensure that all records supplied can be accessed by the Director-General or an animal product officer or person authorised by the Director-General, as the case may be.
 
+(4) An instrument imposing requirements under subclause (1)(c) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(4): inserted, on 28 October 2021, by [regulation 21](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533737) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
+
 <a id="DLM91880"></a>
 
 #### 48 Fees
@@ -791,7 +834,7 @@ The ongoing performance of operators of limited processing fishing vessels must 
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 November 2001.
 
@@ -799,46 +842,21 @@ Date of notification in *Gazette*: 8 November 2001.
 
 ### 1 General
 
-This is a reprint of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 19–21](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533735)
 
 [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Amendment Regulations 2010](../2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM3033108) (SR 2010/173)
 
