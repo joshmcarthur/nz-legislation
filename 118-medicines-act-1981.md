@@ -9,17 +9,17 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2021-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 23 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -33,9 +33,22 @@ An Act to consolidate and amend the law relating to the manufacture, sale, and s
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council, and different dates may be so appointed in respect of different provisions of this Act.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): this Act (except section 21(1)(a)) brought into force, on 1 August 1984, by the [Medicines Act Commencement Order 1984](../../../secondary-legislation/pco-drafted/1984/142-medicines-act-commencement-order-1984.md#DLM95660) (SR 1984/142).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -58,7 +71,7 @@ and every reference in this Act to administering a substance or article is a ref
 
 **analyst** means—
 
-- (a) any person who is designated by the Minister by notice in the *Gazette* as the analyst in charge of an approved laboratory; or
+- (a) any person who is designated by the Minister by notice as the analyst in charge of an approved laboratory; or
 - (b) any person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an analyst for the purposes of this Act, either generally or in any particular case
 
 **animal** includes a bird, a fish, and a reptile; but does not include a human being
@@ -79,7 +92,7 @@ but does not include any preparation, substance, or product which is used primar
 
 **appropriate committee** means a committee appointed under [section 8(1)](#DLM55016)
 
-**approved laboratory** means a laboratory approved by the Minister by notice in the *Gazette* for the purposes of this Act
+**approved laboratory** means a laboratory approved by the Minister by notice for the purposes of this Act
 
 **authorised prescriber** means—
 
@@ -282,19 +295,28 @@ and **sale** has a corresponding meaning
 
 (2) Any approval by the Minister of a laboratory as an approved laboratory for the purposes of this Act may be given on such terms and conditions as the Minister thinks fit and as are specified in the notice approving that laboratory.
 
-(3) A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
-
-- (a) a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (b) a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1960 No 97 s 2(1); 1969 No 7 s 2(1); 1975 No 116 [s 31(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508); 1979 No 27 s 2(1); SR 1964/64 r 2(1); SR 1969/193 r 2(1); SR 1973/79 r 2(1); Medicines Act 1968 ss 130(9), 132(1) (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **analyst**: substituted, on 1 July 1992, by [section 2(1)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) **analyst**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **animal**: amended, on 28 May 2002, by section 5 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 2(1) **animal remedy**: substituted, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 2(1) **approved laboratory**: inserted, on 1 July 1992, by [section 2(2)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) **approved laboratory**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **authorised prescriber**: replaced, on 1 July 2014, by [section 4(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **controlled drug**: inserted, on 22 October 2003, by [section 3(1)](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217675) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -345,7 +367,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **veterinary surgeon**: repealed, on 15 October 1999, by [section 2(2)](../1999/117-medicines-amendment-act-1999.md#DLM43952) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(2): added, on 1 July 1992, by [section 2(3)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
-- Section 2(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 2(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -876,7 +898,7 @@ otherwise than pursuant to any authority to do so expressly conferred by a licen
 - (b) distribute by way of gift or loan or sample or in any other way; or
 - (c) advertise the availability of—
 
-any medicine to which this section applies before the consent or provisional consent of the Minister to the distribution of the medicine has been notified in the *Gazette*, or otherwise than in accordance with such conditions as may be imposed by the Minister on giving his consent or provisional consent and notified in the *Gazette*.
+any medicine to which this section applies before the consent or provisional consent of the Minister to the distribution of the medicine has been given by notice, or otherwise than in accordance with such conditions as may be imposed by the Minister on giving his or her consent or provisional consent and set out in the notice.
 
 (3) No consent given under this section shall be deemed to warrant the safety or efficacy of the medicine to which the consent relates.
 
@@ -893,13 +915,28 @@ any medicine to which this section applies before the consent or provisional con
 
 (7) Any consent that was given in respect of any medicine by the Minister under section 12(2) of the Food and Drug Act 1969 and in force immediately before the commencement of this Act shall be deemed for the purposes of this section and [section 35](#DLM55443) to have been given under this section.
 
+(8) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1969 No 7 s 12
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 20(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 20(4): substituted, on 19 May 1998, by [section 11](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426056) of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 - Section 20(6A): inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(6A): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 20(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -936,7 +973,7 @@ any medicine to which this section applies before the consent or provisional con
 
 (3) Notwithstanding anything in subsection (1), in the case of a medicine to which [section 20](#DLM55054) applies by virtue of subsection (1) of that section, the notice deposited with the Director-General under [section 24](#DLM55089) shall, subject to subsections (4) and (5), be a sufficient application for the consent of the Minister under the said section 20.
 
-(4) At any time before the publication of a notice in the *Gazette* signifying the consent of the Minister to the distribution of a medicine in respect of which an application under [section 20](#DLM55054) has been made, the Director-General may, by notice in writing given to the person in whose name the application was made, require that person to supply—
+(4) At any time before the publication of a notice signifying the consent of the Minister to the distribution of a medicine in respect of which an application under [section 20](#DLM55054) has been made, the Director-General may, by notice in writing given to the person in whose name the application was made, require that person to supply—
 
 - (a) such samples of the medicine; and
 - (b) such further information or particulars concerning the medicine, or the manufacture, intended sale, distribution, or advertising of the medicine,—
@@ -951,6 +988,7 @@ as the Director-General may specify in his notice.
 
 - Section 21(1)(a): repealed (without coming into force), on 8 March 1985, by section 2 of the Medicines Amendment Act 1985 (1985 No 29).
 - Section 21(1)(ca): inserted, on 8 August 1990, by section 2 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 21(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -977,7 +1015,7 @@ Medicines Act 1968 ss 20(3), 21 (UK)
 
 #### 23 Minister may give provisional consent
 
-(1) Notwithstanding [sections 20 to 22](#DLM55054), the Minister may, by notice in the *Gazette*, in accordance with this section, give provisional consent to the sale or supply or use of a new medicine if the Minister is of the opinion that it is desirable that the medicine be sold, supplied, or used.
+(1) Notwithstanding [sections 20 to 22](#DLM55054), the Minister may, by notice, in accordance with this section, give provisional consent to the sale or supply or use of a new medicine if the Minister is of the opinion that it is desirable that the medicine be sold, supplied, or used.
 
 (2) An application for the Minister's provisional consent under this section shall—
 
@@ -996,19 +1034,35 @@ as he thinks fit.
 
 (4) Subject to subsections (4A) and (5), every provisional consent given under this section shall have effect for 2 years or such shorter period as the Minister may determine, and shall then expire.
 
-(4A) The Minister may, by notice in the *Gazette*, from time to time renew any provisional consent given under this section for a period not exceeding 2 years on any one occasion.
+(4A) The Minister may, by notice, from time to time renew any provisional consent given under this section for a period not exceeding 2 years on any one occasion.
 
 (4B) Subsections (3) and (5) shall apply to any renewal of a provisional consent given under subsection (4A) as if it were a provisional consent given under subsection (1).
 
 (5) If, during the currency of a provisional consent given in respect of any medicine, the Minister grants a consent under [section 20](#DLM55054) in respect of the same medicine, the provisional consent shall be deemed to be revoked.
 
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 23(1): replaced, on 25 May 2021, by [section 4](../2021/16-medicines-amendment-act-2021.md#LMS496442) of the Medicines Amendment Act 2021 (2021 No 16).
+- Section 23(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23(2)(a): amended, on 8 August 1990, by section 3 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
 - Section 23(4): amended, on 23 February 1987, by section 2(1) of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 23(4A): inserted, on 23 February 1987, by section 2(2) of the Medicines Amendment Act 1987 (1987 No 9).
+- Section 23(4A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23(4B): inserted, on 23 February 1987, by section 2(2) of the Medicines Amendment Act 1987 (1987 No 9).
+- Section 23(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1052,16 +1106,16 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 
 - (a) in relation to confidential supporting information, relating to an innovative medicine application, received by the Minister after the commencement date, a period commencing on the date that information is received by the Minister and ending,—
   - (i) where—
-    - (A) the Minister has either notified consent, not being provisional consent, in the *Gazette* under [section 20](#DLM55054), or refused to grant such consent, in relation to the medicine that is the subject of the innovative medicine application; and
-    - (B) the date of that notification or refusal is not more than 5 years after the Minister received an application in relation to that medicine,—
+    - (A) the Minister has given notice of consent, not being provisional consent, under [section 20](#DLM55054), or refused to give consent, in relation to the medicine that is the subject of the innovative medicine application; and
+    - (B) the date of publication of the notice of consent or the date of the refusal is not more than 5 years after the Minister received an application in relation to that medicine,—
 
     on the date 5 years after the date of that notification or refusal; or
 
   - (ii) in any other case, on the date 5 years after the innovative medicine application to which that information relates is or was, as the case may be, received by the Minister:
 - (b) in relation to confidential supporting information, relating to an innovative medicine application, received by the Minister not more than 5 years before the commencement date, a period commencing on the commencement date and ending,—
   - (i) where—
-    - (A) the Minister has notified or notifies consent, not being provisional consent, in the *Gazette* under [section 20](#DLM55054), or refused or refuses to grant such consent, in relation to the medicine that was the subject of the innovative medicine application; and
-    - (B) the date of that notification or refusal is or was, as the case may be, not more than 5 years after the Minister received an application in relation to that medicine,—
+    - (A) the Minister has given or gives notice of consent, not being provisional consent, under [section 20](#DLM55054), or refused or refuses to give consent, in relation to the medicine that was the subject of the innovative medicine application; and
+    - (B) the date of publication of the notice of consent or the date of the refusal is or was, as the case may be, not more than 5 years after the Minister received an application in relation to that medicine,—
 
     on the date 5 years after the date of that notification or refusal; or
 
@@ -1073,6 +1127,10 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 
 - Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
 - Section 23A **confidential information**: replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 23A(a)(i)(A) **protected period**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A(a)(i)(B) **protected period**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A(b)(i)(A) **protected period**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A(b)(i)(B) **protected period**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1416,11 +1474,18 @@ Medicines Act 1968 ss 12, 56 (UK)
 - (a) the supply by any person to any medical practitioner, on the medical practitioner's request, of any medicine required by that medical practitioner for the treatment of a particular patient currently under that medical practitioner's care; or
 - (b) the administration by any medical practitioner of any such medicine to any such patient.
 
-(2) Every person who, for the purposes of subsection (1), sells or supplies to any practitioner any medicine that is a new medicine by virtue of paragraph (a) of the definition of the term new medicine in [section 3(3)](#DLM54687) before the consent of the Minister to the distribution of that medicine has been notified in the *Gazette* shall, as soon as practicable after the end of every month in which he has so sold or supplied any such medicine, report that sale or supply to the Director-General in writing, naming the practitioner and patient, describing the medicine, and identifying the occasion when and the place where the medicine was so sold or supplied.
+(2) Every person who, for the purposes of subsection (1), sells or supplies to any practitioner any medicine that is a new medicine by virtue of paragraph (a) of the definition of the term new medicine in [section 3(3)](#DLM54687) before the consent of the Minister to the distribution of that medicine has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) shall, as soon as practicable after the end of every month in which he has so sold or supplied any such medicine, report that sale or supply to the Director-General in writing, naming the practitioner and patient, describing the medicine, and identifying the occasion when and the place where the medicine was so sold or supplied.
 
-(3) Without limiting [section 48](#DLM55471), if any person fails to comply with subsection (2), the Minister may, in the manner prescribed in that section but without complying with subsection (2) of that section, prohibit that person from selling and supplying any new medicine to which subsection (2) applies before the consent of the Minister to the distribution of that medicine has been notified in the *Gazette*.
+(3) Without limiting [section 48](#DLM55471), if any person fails to comply with subsection (2), the Minister may, in the manner prescribed in that section but without complying with subsection (2) of that section, prohibit that person from selling and supplying any new medicine to which subsection (2) applies before the consent of the Minister to the distribution of that medicine has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 1969 No 7 s 16
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 29(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM55429"></a>
 
@@ -1584,7 +1649,7 @@ Notwithstanding [sections 17 to 24](#DLM55034) or anything in any licence, but s
 
 #### 35 Revocation and suspension of consents
 
-(1) The Minister may at any time, by notice in the *Gazette*, revoke, or suspend for such period as he may determine, any consent given under [section 20](#DLM55054) or [section 23](#DLM55061), if he is of the opinion that—
+(1) The Minister may at any time, by notice, revoke, or suspend for such period as he may determine, any consent given under [section 20](#DLM55054) or [section 23](#DLM55061), if he is of the opinion that—
 
 - (a) the medicine can no longer be regarded as a medicine that can be administered or used safely for the purposes indicated in the application for consent, or in a notice deposited under [section 24](#DLM55089); or
 - (b) the specifications and standards with respect to the manufacture of the medicine that were included in the terms of a consent can no longer be regarded as satisfactory; or
@@ -1592,7 +1657,27 @@ Notwithstanding [sections 17 to 24](#DLM55034) or anything in any licence, but s
 
 (2) Where a consent is suspended under this section, it shall be deemed for the purposes of subsections (2) and (4) of [section 20](#DLM55054) not to have been granted.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Medicines Act 1968 s 28, Schedule 2 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM55444"></a>
 
@@ -1621,13 +1706,33 @@ Medicines Act 1968 s 28, Schedule 2 (UK)
 
 #### 37 Powers of Minister to prohibit import, etc, of medicines
 
-(1) The Minister may from time to time, by notice in the *Gazette*, prohibit the import, manufacture, packing, sale, possession, supply, administration, or other use of medicines of any specified description or medical devices of any specified kind, either absolutely or subject to such conditions as he thinks fit, for any specified period not exceeding 1 year; but he shall not exercise this power more than once in respect of medicines or medical devices so specified.
+(1) The Minister may from time to time, by notice, prohibit the import, manufacture, packing, sale, possession, supply, administration, or other use of medicines of any specified description or medical devices of any specified kind, either absolutely or subject to such conditions as he thinks fit, for any specified period not exceeding 1 year; but he shall not exercise this power more than once in respect of medicines or medical devices so specified.
 
 (2) Where the Minister gives a notice under subsection (1), he shall, on the written request of any person, state his reasons for doing so.
 
 (3) Every person commits an offence against this Act who contravenes any notice given under subsection (1).
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1960 No 97 s 28; 1967 No 108 s 3
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM55446"></a>
 
@@ -2547,7 +2652,41 @@ Without limiting any power to make regulations under this Act, nothing in [secti
 - (b) shall be designed to achieve a fair and balanced indication of the potential effects of the medicine or medical device or method of treatment advertised; and
 - (c) shall not require the disclosure of information that may reasonably be regarded as confidential, or that cannot reasonably be expected to be in the possession of the person on whose behalf the advertisement is published, or the inclusion of which in the advertisement is otherwise impracticable.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) If the regulations enable the Minister to make requirements or directions under subsection (1)(c),—
+
+- (a) those requirements or directions are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
 1969 No 7 s 46(1)(r), (s), (2)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 62(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 62(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM56051"></a>
 
@@ -3349,9 +3488,22 @@ In this Part, unless the context otherwise requires,—
 
 (3) An authorisation granted by an Order in Council under this section may be granted unconditionally or subject to any conditions specified in the order.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 96D: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3468,18 +3620,28 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 (2) The Governor-General may, by Order in Council, before the date specified in subsection (1), on the recommendation of the Minister, specify a later date in substitution for that date.
 
-(3) An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 2025-10-01
 
 [Part 7A of this Act](#DLM53789)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 96J: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 96J(1): amended, on 29 September 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243).
 - Section 96J(2): amended, on 24 May 2005, by [section 3(2)](../2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md#DLM350817) of the Medicines (Specified Biotechnical Procedures) Amendment Act 2005 (2005 No 73).
-- Section 96J(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 96J(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3581,9 +3743,27 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 #### 104 Amendment of Schedule 1
 
-The Governor-General may from time to time, by Order in Council, add to or omit from [Part 1](#DLM57002) or [Part 2](#DLM57003) of Schedule 1 any disease or physiological condition or class of disease or physiological condition, or otherwise amend that schedule, and every such Order in Council shall have effect according to its terms.
+(1) The Governor-General may from time to time, by Order in Council, add to or omit from [Part 1](#DLM57002) or [Part 2](#DLM57003) of Schedule 1 any disease or physiological condition or class of disease or physiological condition, or otherwise amend that schedule, and every such Order in Council shall have effect according to its terms.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1969 No 7 s 45
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM56564"></a>
 
@@ -3647,8 +3827,8 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
 
 (5A) For the purposes of subsection (1)(qa),—
 
-- (a) **specified prescription medicines** means prescription medicines specified by the Director-General by notice in the *Gazette*; and
-- (b) **specified class or description of prescription medicines** means a class or description of prescription medicines specified by the Director-General by notice in the *Gazette*.
+- (a) **specified prescription medicines** means prescription medicines specified by the Director-General by notice; and
+- (b) **specified class or description of prescription medicines** means a class or description of prescription medicines specified by the Director-General by notice.
 
 (5B) Before issuing a notice under subsection (5A), the Director-General must consult with those organisations or bodies that appear to the Director-General to be representative of persons likely to be substantially affected by the notice.
 
@@ -3656,7 +3836,32 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
 
 (7) For the purposes of subsection (6) any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
 
+(8) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under this section:
+- (b) a notice under subsection (5A).
+
 1960 No 97 ss 4, 53; 1969 No 7 s 46; 1969 No 44 s 13; 1979 No 27 s 82
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)(a)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)(b)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3671,7 +3876,10 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
 - Section 105(1)(qb): inserted, on 15 October 1999, by [section 14](../1999/117-medicines-amendment-act-1999.md#DLM43985) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105(2)(c): amended, on 22 October 2003, by [section 5](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217683) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 105(5A): inserted, on 1 July 2014, by [section 35(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096202) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(5A)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105(5A)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105(5B): inserted, on 1 July 2014, by [section 35(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096202) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3752,11 +3960,28 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
 - (a) health services or access to those services will be improved by the making of that Order in Council; and
 - (b) the making of that Order in Council is necessary to meet the needs of the community in the particular location of the pharmacy or proposed pharmacy.
 
-(3) The Minister's reasons for making the recommendation must be included in, or appended to, the Order in Council.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it relates exclusively to an individual.
+
+(4) An order under this section that is not secondary legislation must be published on an Internet site maintained by or on behalf of the department.
+
+(5) The Minister’s reasons for recommending the making of the order must be published with the order.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette*. Subsection (5) must also be complied with | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 105C: inserted, on 18 September 2004, by [section 21](../2003/50-medicines-amendment-act-2003.md#DLM207489) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 105C(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3788,13 +4013,27 @@ Without limiting the generality of [section 105(1)(d) or (qaa)](#DLM56564), regu
 
 #### 105E Power of Director-General to specify prescription medicines for delegated prescribers
 
-(1) The Director-General may, by notice in the *Gazette*, specify the prescription medicines, or the class or description of prescription medicines, that may be prescribed under delegated prescribing orders (and different prescription medicines, or different classes or descriptions of prescription medicines, may be specified for different classes of health professional).
+(1) The Director-General may, by notice, specify the prescription medicines, or the class or description of prescription medicines, that may be prescribed under delegated prescribing orders (and different prescription medicines, or different classes or descriptions of prescription medicines, may be specified for different classes of health professional).
 
 (2) Before issuing a notice under subsection (1), the Director-General must consult with those organisations or bodies that appear to the Director-General to be representative of persons likely to be substantially affected by the notice.
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 105E: inserted, on 1 July 2014, by [section 37](../2013/141-medicines-amendment-act-2013.md#DLM4096205) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105E(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105E(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3820,11 +4059,30 @@ Without limiting the generality of [section 105(1)(d) or (qaa)](#DLM56564), regu
 
 #### 106 Minister may classify medicines by notice in the *Gazette*
 
-(1) The Minister may, by notice in the *Gazette*, declare any medicine to be a prescription medicine or a restricted medicine or a pharmacy-only medicine.
+(1) The Minister may, by notice, declare any medicine to be a prescription medicine or a restricted medicine or a pharmacy-only medicine.
 
 (2) To the extent that any such notice is inconsistent with any provisions of any regulations made under [section 105(1)(j)](#DLM56564), those provisions shall cease to have effect while the notice remains in force.
 
 (3) Every notice given under this section shall, unless sooner revoked by the Minister, remain in force for a period of 6 months commencing with the date on which it comes into force, and shall then cease to have effect.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM56583"></a>
 
@@ -4292,17 +4550,13 @@ Varicose veins
 
 <a id="DLM6194420"></a>
 
-#### 6 Application of Legislation Act 2012 to material incorporated by reference
+#### 6 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in regulations in reliance on [section 105F](#DLM6194406) or to an amendment to, or replacement of, that material.
-
-(2) Subpart 1 of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material by reference in reliance on [section 105F](#DLM6194406).
-
-(3) However, nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in regulations in reliance on [section 105F](#DLM6194406) to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations in reliance on [section 105F](#DLM6194406) of this Act merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 6: replaced, on 1 July 2014, by [section 39](../2013/141-medicines-amendment-act-2013.md#DLM5343800) of the Medicines Amendment Act 2013 (2013 No 141).
+- Schedule 3 clause 6: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4331,21 +4585,25 @@ Nothing in this schedule affects the application of [sections 29 to 32](../2015/
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Medicines Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Medicines Act 1981 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Medicines Amendment Act 2021](../2021/16-medicines-amendment-act-2021.md#LMS496434) (2021 No 16)
 
@@ -4372,8 +4630,6 @@ Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-st
 Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
 [Medicines Amendment Act 2013](../2013/141-medicines-amendment-act-2013.md#DLM4096102) (2013 No 141)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
