@@ -9,17 +9,17 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 21 January 1981
 
 **Commencement:** see section 1(2), (3)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -35,9 +35,22 @@ An Act to revise the law relating to matrimonial and domestic proceedings
 
 (3) [Sections 144 to 146](#DLM41457) and [149](#DLM41811) shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 144–146 and 149 brought into force, on 1 March 1986, by [clause 2](../../../secondary-legislation/pco-drafted/1986/9-family-proceedings-act-united-nations-convention-commencement-order-1986.md#DLM103984) of the Family Proceedings Act (United Nations Convention) Commencement Order 1986 (SR 1986/9).
+- Section 1(3): sections 144–146 and 149 brought into force, on 1 March 1986, by [clause 2](../../../secondary-legislation/pco-drafted/1986/9-family-proceedings-act-united-nations-convention-commencement-order-1986.md#DLM103984) of the Family Proceedings Act (United Nations Convention) Commencement Order 1986 (SR 1986/9).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -193,7 +206,7 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **maintenance agreement** paragraph (d)(i): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **maintenance agreement** paragraph (d)(ii): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **maintenance agreement** paragraph (e): repealed, on 1 July 1992, by section 2(1) of the Family Proceedings Amendment Act 1991 (1991 No 144).
-- Section 2 **maintenance order** paragraph (a)(i): repealed, on 1 July 1992, by [section 2(3)](../1991/142-child-support-act-1991.md#DLM253157) of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 2 **maintenance order** paragraph (a)(i): repealed, on 1 July 1992, by section 2(3) of the Family Proceedings Amendment Act 1991 (1991 No 144).
 - Section 2 **matrimonial home**: repealed, on 1 February 2002, by [section 3](../2001/7-family-proceedings-amendment-act-2001.md#DLM88148) of the Family Proceedings Amendment Act 2001 (2001 No 7).
 - Section 2 **mediation conference**: repealed, on 31 March 2014, by [section 4(i)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **parentage tests**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
@@ -2887,18 +2900,32 @@ whether or not the order has ceased to be in force.
 
 #### 135 Designation of countries
 
-(1) The Minister of the Crown who is responsible for the Ministry of Justice may from time to time, by notice in the *Gazette*, specify as a designated country for the purposes of this Act any country that is not a Commonwealth country.
+(1) The Minister of the Crown who is responsible for the Ministry of Justice may from time to time, by notice, specify as a designated country for the purposes of this Act any country that is not a Commonwealth country.
 
 (2) The Minister of the Crown who is responsible for the Ministry of Justice may, in any notice published under subsection (1) specifying any country as a designated country, provide that in their application to that country the provisions of this Act relating to Commonwealth and designated countries shall apply with such modifications as may be specified in the notice.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1968 No 62 s 71
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 135(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 135(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 135(1): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 135(2): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 135(2): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 135(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3407,12 +3434,25 @@ In this Part, a reference to a parent of a child includes a reference—
 
 (3) For the purposes of this section, the Cook Islands, Niue, and Tokelau shall be deemed to be countries outside New Zealand.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 145D: inserted, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
 - Section 145D(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 145D(1): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 145D(1)(d): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 145D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4562,7 +4602,7 @@ but no such person shall be under any obligation to consider or examine any such
 
 #### 187 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations—
+(1) The Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) *\[Repealed\]*
 - (b) prescribing the matters in respect of which fees are payable under this Act:
@@ -4575,18 +4615,31 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) prescribing the form of reports on parentage tests:
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1968 No 62 ss 16(5), 50(8), 131
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 187(a): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 187(c): replaced, on 1 July 1992, by section 27 of the Family Proceedings Amendment Act 1991 (1991 No 144).
-- Section 187(ca): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 187(cb): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 187(cc): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 187(d): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 187(e): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 187(f): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 187(1)(a): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 187(1)(c): replaced, on 1 July 1992, by section 27 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 187(1)(ca): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 187(1)(cb): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 187(1)(cc): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 187(1)(d): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 187(1)(e): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 187(1)(f): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 187(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4610,16 +4663,19 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) facilitate communications between courts in New Zealand and courts in countries outside New Zealand for the purpose of [Part 8](#DLM41415):
 - (g) provide for any other matters in respect of which rules are contemplated under this Act.
 
+(3) *See* [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016 and [section 16A](161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980, which provide that court rules are secondary legislation.
+
 1963 No 71 s 87; 1968 No 62 s 110
 
 <details><summary>Amendment history</summary>
 
 - Section 188(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 188(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
-- Section 189(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 188(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 188(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 188(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 189(2): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 188(2): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 188(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4938,21 +4994,25 @@ in respect of the enforcement of the liability of any person to pay maintenance 
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Family Proceedings Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Family Proceedings Act 1980 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
