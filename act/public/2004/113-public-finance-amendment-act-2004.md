@@ -9,15 +9,15 @@ assent: "2004-12-21"
 
 # Public Finance Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/113-public-finance-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/113/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/113-public-finance-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/113/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 28 October 2021
 
 **Assent:** 21 December 2004
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by The Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,7 +47,7 @@ The Title of the principal Act is repealed.
 
 <a id="DLM327276"></a>
 
-#### 4 New section [1A](../1989/44-public-finance-act-1989.md#DLM160817) inserted
+#### 4 New section 1A inserted
 
 The principal Act is amended by inserting, after section [1](../1989/44-public-finance-act-1989.md#DLM160814), the following section:
 
@@ -144,7 +144,7 @@ The principal Act is amended by inserting, after section [1](../1989/44-public-f
 >   - (i) is currently, or in the future becomes, recurrently entered into in the financial markets; and
 >   - (ii) is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variable, or other benchmarks against which payments or deliveries are to be made.
 
-(12) Section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the principal Act is amended by repealing the definition of **Estimates**, and substituting the following definition:
+(12) Section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the principal Acts is amended by repealing the definition of **Estimates**, and substituting the following definition:
 
 > **Estimates** means a statement in any form that—
 >
@@ -269,7 +269,7 @@ The principal Act is amended by inserting, after section [1](../1989/44-public-f
 
 <a id="DLM328137"></a>
 
-#### 6 New section [3A](../1989/44-public-finance-act-1989.md#DLM161247) substituted
+#### 6 New section 3A substituted
 
 The principal Act is amended by repealing section [3A](../1989/44-public-finance-act-1989.md#DLM161247), and substituting the following section:
 
@@ -297,11 +297,11 @@ The principal Act is amended by repealing section [3A](../1989/44-public-finance
 
 <a id="DLM328139"></a>
 
-## Part New Parts [1](../1989/44-public-finance-act-1989.md#DLM161253) and [2](../1989/44-public-finance-act-1989.md#DLM161663) substituted in principal Act
+## Part New Parts 1 and 2 substituted in principal Act
 
 <a id="DLM328140"></a>
 
-#### 7 New Parts [1](../1989/44-public-finance-act-1989.md#DLM161253) and [2](../1989/44-public-finance-act-1989.md#DLM161663) substituted
+#### 7 New Parts 1 and 2 substituted
 
 The principal Act is amended by repealing Parts [1](../1989/44-public-finance-act-1989.md#DLM161253) (appropriations) and [2](../1989/44-public-finance-act-1989.md#DLM161663) (banking and investment), and substituting the following Parts:
 
@@ -1006,11 +1006,11 @@ The principal Act is amended by repealing Parts [1](../1989/44-public-finance-ac
 
 <a id="DLM328404"></a>
 
-## Part Amendments to Part [3](../1989/44-public-finance-act-1989.md#DLM162015) (reporting by the Crown) of principal Act
+## Part Amendments to Part 3 (reporting by the Crown) of principal Act
 
 <a id="DLM328405"></a>
 
-#### 8 New heading to Part [3](../1989/44-public-finance-act-1989.md#DLM162015) substituted
+#### 8 New heading to Part 3 substituted
 
 The principal Act is amended by omitting the Part [3](../1989/44-public-finance-act-1989.md#DLM162015) heading, and substituting the following heading:
 
@@ -1018,7 +1018,7 @@ The principal Act is amended by omitting the Part [3](../1989/44-public-finance-
 
 <a id="DLM328407"></a>
 
-#### 9 New section [27](../1989/44-public-finance-act-1989.md#DLM162017) substituted
+#### 9 New section 27 substituted
 
 The principal Act is amended by repealing section [27](../1989/44-public-finance-act-1989.md#DLM162017), and substituting the following section:
 
@@ -1056,13 +1056,13 @@ The principal Act is amended by repealing section [27](../1989/44-public-finance
 
 (2) Section [29(2)(b)](../1989/44-public-finance-act-1989.md#DLM162030) of the principal Act is amended by omitting the word “Crown”, and substituting the words “Government reporting entity”.
 
-(3) Section [29(2)](../1989/44-public-finance-act-1989.md#DLM162030) of the principal Act is amended by repealing paragraph [(d)](../1989/44-public-finance-act-1989.md#DLM162030), and substituting the following paragraph:
+(3) Section [29(2)](../1989/44-public-finance-act-1989.md#DLM162030) of the principal Act is amended by repealing paragraph (d), and substituting the following paragraph:
 
 > - (d) a statement that, in the opinion of the Minister, and of any other Minister designated by the Prime Minister for the purpose of this paragraph, the financial statements fairly reflect the consolidated financial position and operations of the Government reporting entity for the reporting period.
 
 <a id="DLM328410"></a>
 
-#### 11 New section [29A](../1989/44-public-finance-act-1989.md#DLM162038) substituted
+#### 11 New section 29A substituted
 
 The principal Act is amended by repealing section [29A](../1989/44-public-finance-act-1989.md#DLM162038), and substituting the following section:
 
@@ -1092,7 +1092,7 @@ The principal Act is amended by repealing section [29A](../1989/44-public-financ
 
 <a id="DLM328413"></a>
 
-#### 13 New sections [30 to 31A](../1989/44-public-finance-act-1989.md#DLM162049) substituted
+#### 13 New sections 30 to 31A substituted
 
 The principal Act is amended by repealing sections [30 to 31A](../1989/44-public-finance-act-1989.md#DLM162049), and substituting the following sections:
 
@@ -1157,7 +1157,7 @@ The principal Act is amended by repealing sections [30 to 31A](../1989/44-public
 
 <a id="DLM328418"></a>
 
-#### 15 New section [32A](../1989/44-public-finance-act-1989.md#DLM162073) substituted
+#### 15 New section 32A substituted
 
 The principal Act is amended by repealing section [32A](../1989/44-public-finance-act-1989.md#DLM162073), and substituting the following section:
 
@@ -1185,11 +1185,11 @@ The principal Act is amended by repealing section [32A](../1989/44-public-financ
 
 <a id="DLM328420"></a>
 
-## Part New Parts [4 to 6](../1989/44-public-finance-act-1989.md#DLM162077) substituted
+## Part New Parts 4 to 6 substituted
 
 <a id="DLM328421"></a>
 
-#### 16 New Parts [4 to 6](../1989/44-public-finance-act-1989.md#DLM162077) substituted
+#### 16 New Parts 4 to 6 substituted
 
 The principal Act is amended by repealing Parts [4](../1989/44-public-finance-act-1989.md#DLM162077) (reporting by departments), [5](../1989/44-public-finance-act-1989.md#DLM162706) (reporting by Crown entities), and [6](../1989/44-public-finance-act-1989.md#DLM162727) (loans and securities), and substituting the following Parts:
 
@@ -2177,11 +2177,11 @@ The principal Act is amended by repealing Parts [4](../1989/44-public-finance-ac
 
 <a id="DLM328835"></a>
 
-## Part Amendment to Part [7](../1989/44-public-finance-act-1989.md#DLM162980) (trust money) of principal Act
+## Part Amendment to Part 7 (trust money) of principal Act
 
 <a id="DLM328836"></a>
 
-#### 17 New heading to Part [7](../1989/44-public-finance-act-1989.md#DLM162980) substituted
+#### 17 New heading to Part 7 substituted
 
 The principal Act is amended by repealing the Part [7](../1989/44-public-finance-act-1989.md#DLM162980) heading, and substituting the following heading:
 
@@ -2189,21 +2189,21 @@ The principal Act is amended by repealing the Part [7](../1989/44-public-finance
 
 <a id="DLM328838"></a>
 
-## Part Part [7A](../1989/44-public-finance-act-1989.md#DLM162988) (security and intelligence departments) of principal Act repealed
+## Part Part 7A (security and intelligence departments) of principal Act repealed
 
 <a id="DLM328839"></a>
 
-#### 18 Part [7A](../1989/44-public-finance-act-1989.md#DLM162988) repealed
+#### 18 Part 7A repealed
 
 The principal Act is amended by repealing Part [7A](../1989/44-public-finance-act-1989.md#DLM162988) (security and intelligence departments).
 
 <a id="DLM328840"></a>
 
-## Part Amendments to Part [8](../1989/44-public-finance-act-1989.md#DLM163131) (general provisions) of principal Act
+## Part Amendments to Part 8 (general provisions) of principal Act
 
 <a id="DLM328841"></a>
 
-#### 19 New heading to Part [8](../1989/44-public-finance-act-1989.md#DLM163131) substituted
+#### 19 New heading to Part 8 substituted
 
 The principal Act is amended by repealing the Part [8](../1989/44-public-finance-act-1989.md#DLM163131) heading, and substituting the following heading:
 
@@ -2211,7 +2211,7 @@ The principal Act is amended by repealing the Part [8](../1989/44-public-finance
 
 <a id="DLM328843"></a>
 
-#### 20 New section [71AA](../1989/44-public-finance-act-1989.md#DLM163133) inserted
+#### 20 New section 71AA inserted
 
 The principal Act is amended by inserting, immediately before section [71](../1989/44-public-finance-act-1989.md#DLM163135), the following section:
 
@@ -2265,7 +2265,7 @@ Section [79](../1989/44-public-finance-act-1989.md#DLM163149) of the principal A
 
 <a id="DLM328849"></a>
 
-#### 25 New sections [80](../1989/44-public-finance-act-1989.md#DLM163151) and [80A](../1989/44-public-finance-act-1989.md#DLM163153) substituted
+#### 25 New sections 80 and 80A substituted
 
 The principal Act is amended by repealing section [80](../1989/44-public-finance-act-1989.md#DLM163151), and substituting the following sections:
 
@@ -2319,12 +2319,12 @@ The principal Act is amended by repealing section [80](../1989/44-public-finance
 
 (2) Section [81(1)(a)](../1989/44-public-finance-act-1989.md#DLM163155) of the principal Act is amended by omitting the words “departments, Offices of Parliament, and Crown entities”, and substituting the words “departments and any entities referred to in section 27(3)(a) to (f)”.
 
-(3) Section [81(1)](../1989/44-public-finance-act-1989.md#DLM163155) of the principal Act is amended by inserting, after paragraph [(a)](../1989/44-public-finance-act-1989.md#DLM163155), the following paragraphs:
+(3) Section [81(1)](../1989/44-public-finance-act-1989.md#DLM163155) of the principal Act is amended by inserting, after paragraph (a), the following paragraphs:
 
 > - (ab) prescribing the processes and data standards to be used when supplying the information required under paragraph (a):
 > - (ac) prescribing minimum requirements concerning the publication of information that departments, Offices of Parliament, and organisations named or described in Schedule 4 must publish under this Act:.
 
-(4) Section [81(1)](../1989/44-public-finance-act-1989.md#DLM163155) of the principal Act is amended by repealing paragraph [(b)](../1989/44-public-finance-act-1989.md#DLM163155), and substituting the following paragraphs:
+(4) Section [81(1)](../1989/44-public-finance-act-1989.md#DLM163155) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraphs:
 
 > - (b) prescribing particular accounting policies and financial statement representations that Ministers, departments, Offices of Parliament, Crown entities, or organisations named or described in Schedule 4 must apply in their financial reporting:
 > - (ba) prescribing the non-financial reporting standards that Ministers, departments, Offices of Parliament, or organisations named or described in Schedule 4 must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
@@ -2338,7 +2338,7 @@ The principal Act is amended by repealing section [80](../1989/44-public-finance
 
 <a id="DLM328853"></a>
 
-#### 27 New section [82](../1989/44-public-finance-act-1989.md#DLM163164) substituted
+#### 27 New section 82 substituted
 
 The principal Act is amended by repealing section [82](../1989/44-public-finance-act-1989.md#DLM163164), and substituting the following section:
 
@@ -2379,13 +2379,13 @@ Section [85(2)](../1989/44-public-finance-act-1989.md#DLM163173) of the principa
 
 <a id="DLM328858"></a>
 
-#### 30 New Schedule [4](../1989/44-public-finance-act-1989.md#DLM163544) substituted
+#### 30 New Schedule 4 substituted
 
 The principal Act is amended by repealing Schedule [4](../1989/44-public-finance-act-1989.md#DLM163544), and substituting the Schedule 4 set out in Schedule [1](#DLM328868) of this Act.
 
 <a id="DLM328859"></a>
 
-#### 31 Repeal of Schedules [3](../1989/44-public-finance-act-1989.md#DLM163541), [5](../1989/44-public-finance-act-1989.md#DLM163652), [6](../1989/44-public-finance-act-1989.md#DLM163731), and [7](../1989/44-public-finance-act-1989.md#DLM163806)
+#### 31 Repeal of Schedules 3, 5, 6, and 7
 
 The principal Act is amended by repealing Schedules [3](../1989/44-public-finance-act-1989.md#DLM163541), [5](../1989/44-public-finance-act-1989.md#DLM163652), [6](../1989/44-public-finance-act-1989.md#DLM163731), and [7](../1989/44-public-finance-act-1989.md#DLM163806).
 
@@ -2408,22 +2408,40 @@ The principal Act is amended by repealing Schedules [3](../1989/44-public-financ
 
 - (a) either of the following:
   - (i) the financial year commencing on 1 July 2005; or
-  - (ii) if a later financial year is specified by the Governor-General by Order in Council made under subsection [(1)(a)(ii)](#DLM328861), the next financial year; and
+  - (ii) if a later financial year is specified by the Governor-General by Order in Council made under subsection (1)(a)(ii), the next financial year; and
 - (b) each subsequent financial year.
 
-(3) The Minister of Finance may make a recommendation under subsection [(1)(a)(ii)](#DLM328861) only if he or she is satisfied that doing so is reasonably necessary to maintain the integrity of the preparation of the Budget.
+(3) The Minister of Finance may make a recommendation under subsection (1)(a)(ii) only if he or she is satisfied that doing so is reasonably necessary to maintain the integrity of the preparation of the Budget.
 
 (4) In this section, existing provisions of the principal Act means the provisions of the principal Act that were in force immediately before the commencement of this Act.
+
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 32(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM328862"></a>
 
 #### 33 Reporting obligations in respect of financial year
 
-(1) The reporting requirements and provisions that would have applied if this Act had not been enacted continue to apply, in respect of the financial year specified in subsection [(3)](#DLM328862), to a department and an Office of Parliament, rather than the reporting requirements and provisions enacted by this Act or any other Act.
+(1) The reporting requirements and provisions that would have applied if this Act had not been enacted continue to apply, in respect of the financial year specified in subsection (3), to a department and an Office of Parliament, rather than the reporting requirements and provisions enacted by this Act or any other Act.
 
 (2) Therefore, for example, a department and an Office of Parliament must comply with the requirements relating to annual financial statements, annual reports, and audits that were in the principal Act immediately before the commencement of this Act.
 
-(3) The financial year referred to in subsection [(1)](#DLM328862) is—
+(3) The financial year referred to in subsection (1) is—
 
 - (a) the financial year ending on 30 June 2005; or
 - (b) if a later financial year is specified by the Governor-General by Order in Council made under section [32(1)(a)(ii)](#DLM328861), that financial year.
@@ -2448,11 +2466,29 @@ The principal Act is amended by repealing Schedules [3](../1989/44-public-financ
 
 (1) The Governor-General may, by Order in Council, make regulations prescribing transitional or savings provisions relating to the coming into force of this Act.
 
-(2) Any transitional or savings provisions prescribed in regulations made under subsection [(1)](#DLM328864) may be in addition to or in place of any of the provisions of sections [32 to 34](#DLM328861).
+(2) Any transitional or savings provisions prescribed in regulations made under subsection (1) may be in addition to or in place of any of the provisions of sections [32 to 34](#DLM328861).
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 35(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM328865"></a>
 
-#### 36 References in trust deeds to section [25](../1989/44-public-finance-act-1989.md#DLM161646) of principal Act
+#### 36 References in trust deeds to section 25 of principal Act
 
 Every reference to section [25](../1989/44-public-finance-act-1989.md#DLM161646) of the principal Act that is in a trust deed at the date of commencement of this section must be read as a reference to section [161](115-crown-entities-act-2004.md#DLM330566) of the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630).
 
@@ -2516,7 +2552,7 @@ Omit from clause [42](../2002/17-chartered-professional-engineers-of-new-zealand
 
 ###### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
 
-Repeal section [26F(4)](../1987/65-conservation-act-1987.md#DLM104984) and [(5)](../1987/65-conservation-act-1987.md#DLM104984).
+Repeal section [26F(4) and (5)](../1987/65-conservation-act-1987.md#DLM104984).
 
 Omit from section [26H(1)](../1987/65-conservation-act-1987.md#DLM105700) the words “shall be a Crown entity for the purposes of the Public Finance Act 1989” and substitute the words “is, for the purposes of subpart 2 of Part 5 of the Public Finance Act 1989, an organisation named or described in Schedule 4 of that Act”.
 
@@ -2524,7 +2560,7 @@ Repeal section [26I(2)](../1987/65-conservation-act-1987.md#DLM105705) and subst
 
 > (2) The Minister must present a copy of the report to the House of Representatives in accordance with section 150(3) of the Crown Entities Act 2004.
 
-Repeal section [26S(9)](../1987/65-conservation-act-1987.md#DLM105740) and [(10)](../1987/65-conservation-act-1987.md#DLM105740).
+Repeal section [26S(9) and (10)](../1987/65-conservation-act-1987.md#DLM105740).
 
 Omit from section [26W(1)](../1987/65-conservation-act-1987.md#DLM105751) the words “shall be a Crown entity for the purposes of the Public Finance Act 1989” and substitute the words “is, for the purposes of subpart 2 of Part 5 of the Public Finance Act 1989, an organisation named or described in Schedule 4 of that Act”.
 
@@ -2777,7 +2813,7 @@ Repeal section [350](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM43032
 
 ###### [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) (2000 No 17)
 
-Repeal clause [16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) and [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of Schedule 1 and substitute:
+Repeal clause [16(b) and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of Schedule 1 and substitute:
 
 > - (b) the information that is required to be provided by the Service under section 14 or section 15 of the Public Finance Act 1989:
 > - (c) the reports and information required to be prepared under the Public Finance Act 1989:
@@ -2798,7 +2834,7 @@ Omit from section 36ZI(1) the words “section 30 of the State Sector Act 1988�
 
 ###### [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (1958 No 109)
 
-Repeal section [65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) and substitute:
+Repeal section [65(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) and substitute:
 
 > (1) As soon as practicable after the end of each financial year, the Commissioner must, in accordance with section 43 of the Public Finance Act 1989, prepare a report on—
 >
@@ -2909,7 +2945,7 @@ Repeal section [159(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2
 
 Omit from section [160(a)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202076) the words “total expenditure” and substitute the words “operating expenses”.
 
-Omit from section [160(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202076) and [(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202076) the word “expenditure” in both places where it appears and substitute in each case the words “operating expenses”.
+Omit from section [160(b) and (c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202076) the word “expenditure” in both places where it appears and substitute in each case the words “operating expenses”.
 
 Insert, after section [162](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202080):
 
@@ -3028,9 +3064,9 @@ Omit from section [10R(2)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 ###### [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) (1989 No 75)
 
-Omit from clause [37](../1989/75-transit-new-zealand-act-1989.md#DLM175928) of Schedule 1A the expression “section 59” and substitute the expression “section 65ZD”.
+Omit from clause 37 of [Schedule 1A](../1989/75-transit-new-zealand-act-1989.md#DLM175928) the expression “section 59” and substitute the expression “section 65ZD”.
 
-Omit from clause [53](../1989/75-transit-new-zealand-act-1989.md#DLM175932) of Schedule 1 the expression “section 59” and substitute the expression “section 65ZD”.
+Omit from clause 53 of [Schedule 1](../1989/75-transit-new-zealand-act-1989.md#DLM175932) the expression “section 59” and substitute the expression “section 65ZD”.
 
 <a id="DLM329137"></a>
 
@@ -3070,16 +3106,18 @@ Omit from regulation [13(3)](../../../secondary-legislation/pco-drafted/2001/373
 
 Omit from regulation [32(3)](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md#DLM294464) the words “Public Finance Act 1989” and substitute the words “section 7 of the Crown Entities Act 2004”.
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Public Finance Amendment Act 2004. It incorporates all the amendments to the Public Finance Amendment Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a consolidation of the Public Finance Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
