@@ -9,11 +9,19 @@ assent: "2008-09-29"
 
 # Public Lending Right for New Zealand Authors Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/104/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/104/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the National Library.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -176,7 +184,7 @@ The purpose of the scheme is to provide for New Zealand authors to receive payme
 
 (1) Regulations may deal with the matters described in this section.
 
-(2) Regulations may add conditions to the definitions of “author”, “book”, “New Zealand author”, and “New Zealand library” in [sections 5](#DLM1600312) to 8.
+(2) Regulations may add conditions to the definitions of “author”, “book”, “New Zealand author”, and “New Zealand library” in [sections 5 to 8](#DLM1600312).
 
 (3) Regulations may specify the eligibility criteria for both books and New Zealand authors that entitle authors to payments under the scheme.
 
@@ -222,6 +230,24 @@ The purpose of the scheme is to provide for New Zealand authors to receive payme
 
 (2) The Governor-General may make the regulations only after being advised by the Minister to do so.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### Advisory group
 
 <a id="DLM1376071"></a>
@@ -245,7 +271,7 @@ The purpose of the scheme is to provide for New Zealand authors to receive payme
   - (i) at least 1 representative of organisations of authors:
   - (ii) at least 1 representative of organisations of librarians:
   - (iii) a representative of 1 or more relevant government departments; and
-- (c) may include any other person to whom paragraph (a)  applies.
+- (c) may include any other person to whom paragraph (a) applies.
 
 (2) The following provisions apply to the terms of appointment of members of the advisory group:
 
@@ -297,20 +323,22 @@ When this Act commences,—
 
 [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
 
-**Legislative history**
+**Notes**
 
-2008-06-26 Introduction (Bill 227–1)
+### 1 General
 
-2008-07-22 First reading and referral to Government Administration Committee
+This is a consolidation of the Public Lending Right for New Zealand Authors Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2008-09-05 Discharged from Government Administration Committee
+### 2 Legal status
 
-2008-09-23 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2008-09-23 Reported from committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2008-09-23 Third reading
+### 3 Editorial and format changes
 
-2008-09-29 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the National Library.
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
