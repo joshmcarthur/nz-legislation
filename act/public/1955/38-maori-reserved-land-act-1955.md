@@ -9,17 +9,17 @@ assent: "1955-10-19"
 
 # Maori Reserved Land Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/38-maori-reserved-land-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/38/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/38-maori-reserved-land-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 20 October 1955
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -109,11 +109,24 @@ An Act to consolidate and amend the law relating to the administration of the la
 
 (1) The Governor-General may, by Order in Council, declare any land which is vested in the Māori Trustee upon trust to administer the same for an undefined or indeterminate period to be a Maori reserve and may, by the same or any subsequent Order in Council, declare the trusts upon which any such Maori reserve shall be administered by the Māori Trustee.
 
+(1A) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (2) Notwithstanding the provisions of any other enactment, where any land is declared to be a Maori reserve under this section, the land shall become subject to and be administered in accordance with the provisions of this Act, and any enactment applying particularly to the land shall cease to have any application in respect of that land.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4(1A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -408,6 +421,18 @@ All reserved land shall, while it remains vested in the Māori Trustee, be deeme
 
 (10) Every memorandum of transfer from the Māori Trustee to a Maori incorporation constituted pursuant to this section shall be and be deemed to be a transfer from a trustee to the beneficiaries personally entitled in possession under the trusts administered by him, and no such transfer shall be subject to confirmation by the Maori Land Court.
 
+(11) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 10 October 1975, by [section 11](../1975/135-maori-purposes-act-1975.md#DLM437761) of the Maori Purposes Act 1975 (1975 No 135).
@@ -417,6 +442,7 @@ All reserved land shall, while it remains vested in the Māori Trustee, be deeme
 - Section 15A(5): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 15A(6): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 15A(10): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 15A(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1839,6 +1865,7 @@ Date:
 | Signature: |  |  |
 | Occupation: |  |  |
 | Address: |  |  |
+|  |  |  |
 | Signed by the abovenamed as lessee in the presence of: | ![Bracket](38-maori-reserved-land-act-1955/curlybracketsymbol1.jpg) | Lessee |
 | Signature: |  |  |
 | Occupation: |  |  |
@@ -2630,6 +2657,14 @@ Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the ri
 
 (2) An Order in Council may be made under subsection (1)(c) only on the recommendation of the Minister of Maori Affairs, after consultation by that Minister with such persons, including the lessor and lessee of the lease to which the order relates, as that Minister thinks fit.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 29(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS127409"></a>
 
 #### 30 Goods and services tax
@@ -2678,7 +2713,7 @@ In these provisions, unless the context otherwise requires,—
 
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 20 January in the following year.
 
 (2) In these provisions, unless the context otherwise requires,—
@@ -2690,6 +2725,7 @@ In these provisions, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1(1) **spouse**: paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1 clause 1(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -5464,6 +5500,7 @@ Each lease in this schedule has had a land type and location assigned to it. The
 | 149/11 | Lot 5 DP 3900 Blk VI & VII Hawera Survey District | D4/53 | Ararata | 31/12/89 | RPTD | 1/01/2004 |
 | 201841 | Lot 1 DP 10463 Pt Sub 1 Maori Res 2 Grey District | F2/271 | Omata | 31/12/1981 | RDTD | 1/01/2001 |
 | 201840 | Lot 3 DP 10463 Pt Sub 1 Maori Res 2 Grey District | C2/889 | Omata | 31/12/1981 | RDTD | 1/01/2001 |
+|  |  |  |  |  |  |  |
 | **Wellington** |  |  |  |  |  |  |
 | *Wellington Tenths Trust* |  |  |  |  |  |  |
 | 21927 | Lot 3 DP 11657 Pt Sec 973 | 504/222 | Wellington | 31/12/97 | URWD | 1/01/2004 |
@@ -5661,21 +5698,25 @@ This Act binds the Crown.
 
 (5) The Land Valuation Tribunal does not have, and is deemed never to have had, jurisdiction to deal with any application filed under section 17(4)(b) of the Maori Reserved Land Amendment Act 1997.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maori Reserved Land Act 1955 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Reserved Land Act 1955 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
