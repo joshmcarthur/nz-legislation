@@ -9,17 +9,17 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 26 September 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -850,9 +850,22 @@ This Act binds the Crown.
 
 (9) Subsection (1) does not limit the Minister’s power under subsection (3) or (5), or the Governor-General’s power under subsection (7), to allocate new licences in respect of those rights or quantities to the Board or new co-op.
 
+(10) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 15 December 2007, by [section 10](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062984) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 26(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -922,9 +935,23 @@ This Act binds the Crown.
 
 (4) Subsection (1) applies subject to [section 28](#DLM108993).
 
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 15 December 2007, by [section 12](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062988) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 28A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28A(5): amended, on 28 October 2021, by [regulation 20](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504259) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -955,7 +982,25 @@ This Act binds the Crown.
 
 (6) Subsection (1) does not limit the Governor-General’s power under subsection (4) to allocate new licences in respect of those rights to the Board or new co-op.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1999 No 97 s 17
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 29(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Quota trade completed before trade at normal tariff
 
@@ -1755,7 +1800,7 @@ The provisions of the constitution of LIC referred to in [sections 47 to 50](#DL
 
 #### 62 Regulations relating to herd testing and provision of information to core database
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) prohibiting herd testing except by persons or classes of persons, and in circumstances, specified in the regulations:
 - (b) providing for the certification of herd testers or herd testing equipment, including—
@@ -1768,10 +1813,23 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (f) requiring the manager of the core database to retain information specified in the regulations in the manner prescribed in the regulations:
 - (g) restricting the liability of the Crown for acts or omissions of persons approved to issue certifications.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 62(e): amended, on 1 June 2021, by [section 12(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243502) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 62(f): amended, on 1 June 2021, by [section 12(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243502) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 62(1)(e): amended, on 1 June 2021, by [section 12(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243502) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 62(1)(f): amended, on 1 June 2021, by [section 12(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243502) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 62(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1811,6 +1869,18 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (7) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 63(1)(a): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
@@ -1830,6 +1900,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 63(3): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 63(4): amended, on 1 June 2021, by [section 13(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 63(5): amended, on 1 June 2021, by [section 13(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243503) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1837,7 +1908,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 64 General regulations relating to herd testing and core database
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) providing for the confidentiality of—
   - (i) information supplied to the manager of the core database for entry in the core database; and
@@ -1848,10 +1919,23 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (d) prescribing penalties not exceeding $20,000 for any offences prescribed under any of those regulations:
 - (e) providing that a person is liable for damages for any loss or damage caused by that person’s contravention of any of those regulations.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 64(a)(i): amended, on 1 June 2021, by [section 14(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243504) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 64(b): amended, on 1 June 2021, by [section 14(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243504) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 64(1)(a)(i): amended, on 1 June 2021, by [section 14(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243504) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 64(1)(b): amended, on 1 June 2021, by [section 14(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243504) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 64(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1859,7 +1943,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 65 Regulations requiring disclosure of information by manager of core database
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) requiring the manager of the core database to publish, in the prescribed manner, information about the supply of data in the core database, that may include—
   - (i) the manager’s pricing methodology and other terms and conditions:
@@ -1867,13 +1951,26 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (b) prescribing the form of statutory declaration and who must provide it under [section 66(4)](#DLM109140):
 - (c) setting rules about when and for how long information must be disclosed.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 65 heading: amended, on 1 June 2021, by [section 15(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 65(a): amended, on 1 June 2021, by [section 15(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 65(a)(i): amended, on 1 June 2021, by [section 15(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 65(a)(ii): amended, on 1 June 2021, by [section 15(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 65(a)(ii): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(1)(a): amended, on 1 June 2021, by [section 15(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(1)(a)(i): amended, on 1 June 2021, by [section 15(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(1)(a)(ii): amended, on 1 June 2021, by [section 15(3)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243505) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(1)(a)(ii): amended, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1903,9 +2000,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (6) A failure to comply with subsection (3) does not affect the validity of regulations made under this section.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 65A: replaced, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1917,9 +2027,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (2) The Minister may make the recommendation only on the written request of the entity.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 65B: inserted, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1956,9 +2079,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (a) to the previous manager or intended manager as if it were the manager of the core database; and
 - (b) to the regulations as if they were made under [section 65](#DLM109139).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 65C: inserted, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65C(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1973,9 +2109,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (2) If an Order in Council is made under subsection (1)(b), the regulations remain in force until they are revoked.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 65D: inserted, on 1 June 2021, by [section 16](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243510) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 65D(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2623,6 +2772,24 @@ New co-op may reject an application by a new entrant or a shareholding farmer if
 
 (2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that new co-op pays shareholding farmers in the geographical area different amounts for milk based on the different costs of transporting that milk.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 96(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### New co-op must allow withdrawal
 
 <a id="DLM109182"></a>
@@ -2920,11 +3087,24 @@ The following provisions (the specified subpart 5 provisions) do not apply on an
 
 #### 109B Order in Council specifying date on and from which specified subpart 5 provisions do not apply
 
-The Governor-General may by Order in Council made on the recommendation of the Minister specify a date on and from which the specified subpart 5 provisions do not apply.
+(1) The Governor-General may by Order in Council made on the recommendation of the Minister specify a date on and from which the specified subpart 5 provisions do not apply.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 109B: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3022,9 +3202,22 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (3) The date specified in the order must be the later of 9 months after the order is made and the beginning of the next application period.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 109G: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109G(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3043,9 +3236,22 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (4) In this section, **specified date** means the date specified in the order made under [section 109G](#DLM4639271).
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 109H: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109H(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3283,7 +3489,7 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
   - (vii) require the chief executive to maintain a system or systems for holding the auctions or allow the chief executive to arrange for another person to maintain a system or systems for holding the auctions on the chief executive's behalf:
   - (viii) provide for the maintenance of the system or systems for holding the auctions:
   - (ix) allow the chief executive to require new co-op to reimburse the chief executive for the annual operating costs of the auctions:
-  - (x) allow some or all of the details about matters referred to in subparagraphs (i) to (ix) to be prescribed by the Minister in 1 or more notices in the *Gazette*; and
+  - (x) allow some or all of the details about matters referred to in subparagraphs (i) to (ix) to be prescribed by the Minister in 1 or more notices; and
 - (c) limit, subject to subsection (2), the amount of goods or services described in paragraph (a) or (ba) that new co-op is required to supply, including different limitations for—
   - (i) different independent processors; and
   - (ii) different geographical areas; and
@@ -3306,6 +3512,33 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (3) A regulation under this section is not invalid because it leaves a matter or thing to be decided by a person.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations allow the prescribing of matters by notice under subsection (1)(bc)(x) or empower the fixing of a discount rate under subsection (1)(e),—
+
+- (a) the notice prescribing the matters or the instrument fixing the rate is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 115 heading: amended, on 27 July 2012, by [section 8(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544202) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -3314,6 +3547,7 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - Section 115(1)(ba): inserted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)(bb): inserted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)(bc): inserted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(bc)(x): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 115(1)(c): amended, on 9 April 2010, by [section 4(2)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)(d): amended, on 9 April 2010, by [section 4(3)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)(f): replaced, on 27 July 2012, by [section 8(2)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544202) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -3321,6 +3555,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - Section 115(1)(fa): inserted, on 1 June 2021, by [section 31(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243544) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 115(1)(fb): inserted, on 1 June 2021, by [section 31(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243544) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 115(2A): inserted, on 27 July 2012, by [section 8(3)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544202) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 115(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 115(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3345,11 +3581,24 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (2) Nothing in [Part 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Financial Markets Conduct Act 2013 applies to the disclosure of information required by regulations made under subsection (1).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 116(1)(a)(ii): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 116(1)(a)(iii): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 116(2): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 116(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3396,7 +3645,25 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 #### 119 Regulations prescribing fees
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees for applications to the Commission under [section 120](#DLM109525).
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees for applications to the Commission under [section 120](#DLM109525).
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 119(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2887908"></a>
 
@@ -3629,9 +3896,22 @@ The Commission may amend a determination to clarify it if—
 
 (6) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 134: replaced, on 1 June 2021, by [section 32](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243546) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 134(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5379,12 +5659,31 @@ In this schedule,—
 
 (1) Material that amends or replaces material incorporated in regulations has legal effect as part of the regulations only if the Minister publishes a notice under subclause (2).
 
-(2) The Minister may publish a notice in the *Gazette* that—
+(2) The Minister may publish a notice that—
 
 - (a) states that material that amends or replaces material incorporated in regulations has legal effect as part of the regulations; and
 - (b) specifies the date on which the material that amends or replaces material incorporated in regulations has legal effect as part of the regulations.
 
 (3) Subclause (1) does not apply if the regulations expressly say that it does not apply.
+
+(4) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5E clause 4(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 5E clause 4(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2887925"></a>
 
@@ -5403,12 +5702,31 @@ In this schedule,—
 
 (1) Material incorporated in regulations that expires or that is revoked or that ceases to have effect ceases to have legal effect as part of the regulations only if the Minister publishes a notice under subclause (2).
 
-(2) The Minister may publish a notice in the *Gazette* that—
+(2) The Minister may publish a notice that—
 
 - (a) states that material incorporated in regulations that has expired or has been revoked or has ceased to have effect ceases to have legal effect as part of the regulations; and
 - (b) specifies the date on which the material ceases to have legal effect as part of the regulations.
 
 (3) Subclause (1) does not apply if the regulations expressly say that it does not apply.
+
+(4) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5E clause 6(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 5E clause 6(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2887927"></a>
 
@@ -5434,17 +5752,13 @@ In this schedule,—
 
 <a id="DLM2887928"></a>
 
-#### 8 Application of Legislation Act 2012
+#### 8 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated in regulations.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material incorporated in regulations to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in a specified document merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5E clause 8: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Schedule 5E clause 8: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5763,21 +6077,27 @@ In sections 20 and 21,—
 - (b) section 99:
 - (c) sections 101 to 105.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Dairy Industry Restructuring Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Dairy Industry Restructuring Act 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 20](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504259)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Dairy Industry Restructuring Amendment Act 2020 (2020 No 46): [Part 1](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243561)
 
