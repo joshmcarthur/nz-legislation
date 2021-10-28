@@ -9,17 +9,17 @@ assent: "2020-05-15"
 
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 15 May 2020
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -681,16 +681,22 @@ The breach of a term or condition of an exemption granted under this Part is a b
 
 2013 No 69 [s 559](../2013/69-financial-markets-conduct-act-2013.md#DLM4091824)
 
-### Status and publication of exemptions
+### Drafting of exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS344966"></a>
 
-#### 35 Responsible Registrar or Minister must consider whether exemption notice should be legislative instrument and drafted by PCO
+#### 35 Drafting of exemptions
 
-(1) The responsible Registrar or Minister must, before granting an exemption, consider—
+(1) Before granting an exemption, the responsible Registrar or Minister must—
 
-- (a) whether the exemption should be a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) that is drafted by the Parliamentary Counsel Office (**PCO**) under that Act; and
-- (b) whether, accordingly, a notice should be given under [section 36](#LMS344967).
+- (a) consider whether the exemption should be drafted by the PCO; and
+- (b) if they consider that it should be, notify the Chief Parliamentary Counsel of that decision.
 
 (2) In performing that duty, the responsible Registrar or Minister must have regard to—
 
@@ -699,41 +705,66 @@ The breach of a term or condition of an exemption granted under this Part is a b
 - (c) the number and nature of the persons to whom the exemption will apply; and
 - (d) the consequences of a failure to comply with a condition of the exemption; and
 - (e) the complexity of the exemption; and
-- (f) the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (f) the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
 - (g) any other relevant matters.
+
+(3) If the Chief Parliamentary Counsel is given a notice under subsection (1)(b) in relation to an exemption, for the purposes of [section 67(d)](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019, they are taken to have agreed with the administering agency that the PCO will draft the exemption.
+
+(4) In this section, **Chief Parliamentary Counsel** and **PCO** have the same meanings as in the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+<details><summary>Amendment history</summary>
+
+- Section 35: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS344967"></a>
 
 #### 36 Exemption is legislative instrument if notice is given
 
-(1) An exemption under this Part is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and must be drafted by the PCO) only if, before the exemption is issued, the responsible Registrar or Minister notifies the Chief Parliamentary Counsel in writing that the exemption will be a legislative instrument.
+<details><summary>Amendment history</summary>
 
-(2) All other exemptions under this Part are not legislative instruments.
+- Section 36: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS344968"></a>
 
 #### 37 All exemptions are disallowable instruments
 
-Every exemption under this Part—
+<details><summary>Amendment history</summary>
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- Section 37: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS344969"></a>
 
 #### 38 Publication of exemptions that are not legislative instruments
 
-(1) This section applies to exemptions granted under this Part that are not legislative instruments (*see* [section 36](#LMS344967)).
+<details><summary>Amendment history</summary>
 
-(2) The exemption must be published on an Internet site maintained by or on behalf of the relevant Registrar or the government department that administers the specified enactment to which the exemption relates.
+- Section 38: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS344970"></a>
 
 #### 39 Exemptions must contain reasons
 
-A responsible Registrar or Minister’s reasons for granting an exemption under this Part (including why the exemption is appropriate) must be published together with the exemption.
+<details><summary>Amendment history</summary>
 
-2013 No 69 [s 571(5)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091837)
+- Section 39: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 ### Variation and revocation
 
@@ -743,9 +774,15 @@ A responsible Registrar or Minister’s reasons for granting an exemption under 
 
 (1) A responsible Registrar or Minister may vary or revoke an exemption in the same way as the responsible Registrar or Minister may grant the exemption (with the provisions relating to the granting of the exemption applying with all necessary modifications).
 
-(2) However, a notice must be given under [section 36](#LMS344967) for a variation or revocation of an exemption that is a legislative instrument.
+(2) However, a notice must be given under [section 35(1)(b)](#LMS344966) for a variation or revocation of an exemption that was drafted by the PCO.
 
 2013 No 69 [s 572](../2013/69-financial-markets-conduct-act-2013.md#DLM4091842)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS344978"></a>
 
@@ -791,20 +828,24 @@ A responsible Registrar or Minister’s reasons for granting an exemption under 
 
 [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020](#LMS344838)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 (2020 No 14): [section 43(1)](#LMS344977)
