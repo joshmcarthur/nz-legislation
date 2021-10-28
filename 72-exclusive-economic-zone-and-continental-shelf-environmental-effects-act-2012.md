@@ -9,17 +9,17 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 28 October 2021
 
 **Assent:** 3 September 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -39,9 +39,22 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 (2) Any provision that has not earlier been brought into force comes into force on 1 July 2014.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act brought into force, on 28 June 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/282-exclusive-economic-zone-and-continental-shelf-environmental-effects-act.md#DLM5266205) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013 (SR 2013/282).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -243,7 +256,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **existing interest** means, in relation to New Zealand, the exclusive economic zone, or the continental shelf (as applicable), the interest a person has in—
 
-- (a) any lawfully established existing activity, whether or not authorised by or under any Act or regulations, including rights of access, navigation, and fishing:
+- (a) any lawfully established existing activity, whether or not authorised by or under any legislation, including rights of access, navigation, and fishing:
 - (b) any activity that may be undertaken under the authority of an existing marine consent granted under [section 62](#DLM3956214):
 - (c) any activity that may be undertaken under the authority of an existing resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (d) the settlement of a historical claim under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367):
@@ -419,6 +432,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **dumping**: replaced, on 1 June 2017, by [section 210(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **EEZ policy statement**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **emergency dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **existing interest** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) **harmful substance**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **incinerate at sea**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **London Convention**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -799,11 +813,30 @@ The Māori Advisory Committee may provide advice as follows:
 
 #### 19 Power of Minister of Conservation to declare threatened species
 
-(1) The Minister of Conservation may, by notice in the *Gazette*, declare a marine species to be a threatened or an at-risk species.
+(1) The Minister of Conservation may declare a marine species to be a threatened or an at-risk species.
 
 (2) The Minister must not declare a marine species to be threatened or at-risk unless the species is classified as threatened or at-risk under the New Zealand Threat Classification System.
 
 (3) In this section, **New Zealand Threat Classification System** means the system maintained by the Department of Conservation for assessing the risk of extinction of New Zealand species and classifying the species according to that risk.
+
+(4) A declaration under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4464009"></a>
 
@@ -1359,12 +1392,25 @@ To avoid doubt,—
 
 (3) However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of [sections 32 to 34](#DLM3956179) have been met.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 28 February 2014, by [section 13(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 27(1)(a): amended, on 31 October 2015, by [section 13(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 27(1)(b): replaced, on 31 October 2015, by [section 13(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 27(2)(d)(i): amended, on 31 October 2015, by [section 13(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1469,9 +1515,22 @@ To avoid doubt,—
 
 (8) [Section 29(2) and (3)](#DLM3956174) applies to the regulations made under this section.
 
+(9) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 29A(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1483,9 +1542,22 @@ To avoid doubt,—
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for emergency dumping of waste or other matter.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 29B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1555,9 +1627,22 @@ To avoid doubt,—
 
 (2) However, the Minister must not recommend the making of regulations under this section unless [section 32](#DLM3956179) has been complied with.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 29E: inserted, on 1 June 2017, by [section 223](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132764) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 29E(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1577,6 +1662,24 @@ To avoid doubt,—
 (2) However, the Minister must not recommend the making of regulations under subsection (1)(a) or (c) unless he or she is satisfied that the requirements of [section 32](#DLM3956179) have been met.
 
 (3) Nothing in subsection (2) or [section 32](#DLM3956179) requires consultation in relation to specific charges, or the specific levels of charges, so long as the charges set are reasonably within the scope of any general consultation, and a failure to comply with subsection (2) does not affect the validity of any regulations made for the purposes of this Act.
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Provisions applying to all regulations
 
@@ -1882,16 +1985,38 @@ In determining whether to issue the EEZ policy statement, the Minister must cons
 
 (4) The Governor-General may, by Order in Council, on the recommendation of the Minister, approve an EEZ policy statement.
 
-(5) The Minister must, as soon as practicable after an EEZ policy statement has been approved,—
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) issue the statement by notice in the *Gazette*; and
-- (b) publicly notify the statement; and
-- (c) send a copy of the statement to the EPA; and
-- (d) provide every person who made a submission on the proposal with a copy of the approved statement.
+- (a) an Order in Council under subsection (4):
+- (b) the EEZ policy statement approved by that order.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(b)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publicly notify it |  |
+|  | • send a copy of it to the EPA and every person who made a submission on the proposal |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 37D: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 37D(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1901,21 +2026,20 @@ In determining whether to issue the EEZ policy statement, the Minister must cons
 
 (1) The Minister may review, change, or revoke an EEZ policy statement in accordance with [sections 37B to 37D](#DLM7284730) as if the review, change, or revocation were a proposed EEZ policy statement.
 
-(2) Despite subsection (1), the Minister may amend an EEZ policy statement without regard to [sections 37B to 37D](#DLM7284730) if the amendment is of minor effect or corrects a minor error.
+(2) Despite subsection (1), the Minister may amend an EEZ policy statement without regard to [sections 37B](#DLM7284730) and [37C](#DLM7284731) if the amendment is of minor effect or corrects a minor error.
 
 (3) When an EEZ policy statement is reviewed, the Minister must give notice of the review in the *Gazette*.
 
-(4) If an EEZ policy statement has been changed, the Minister must—
+(4) *\[Repealed\]*
 
-- (a) issue the revised statement by notice in the *Gazette*; and
-- (b) send a copy of the revised statement to the EPA; and
-- (c) provide every person who made a submission on the proposal with a copy of the approved statement.
-
-(5) When an EEZ policy statement is revoked, the Minister must notify the revocation by notice in the *Gazette*.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 37E: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 37E(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37E(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37E(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1935,13 +2059,13 @@ An EEZ policy statement may incorporate material by reference under [sections 15
 
 #### 37G EEZ policy statement is disallowable instrument
 
-An EEZ policy statement is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 37G: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 37G: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7285152"></a>
 
@@ -5481,15 +5605,25 @@ Material incorporated by reference in regulations that expires or that is revoke
 
 #### 156 Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference.
+<details><summary>Amendment history</summary>
+
+- Section 156: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4464030"></a>
 
 #### 157 Application of Regulations (Disallowance) Act 1989
 
-(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is to be incorporated by reference in regulations made under this Act to be presented to the House of Representatives.
+<details><summary>Amendment history</summary>
 
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Act made by subsection (1), applies to regulations that incorporate material by reference.
+- Section 157: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 ### Protection of sensitive information
 
@@ -6724,21 +6858,25 @@ A board of inquiry may exercise a power under [clause 11](#DLM7286782) or [12](#
 - (a) remuneration by way of fees, salary, or allowances under the 1951 Act; and
 - (b) travelling allowances and travelling expenses under the 1951 Act for time spent travelling in the service of the board.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 13](../2018/27-statutes-amendment-act-2018.md#DLM7227113)
 
