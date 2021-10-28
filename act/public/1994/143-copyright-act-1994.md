@@ -9,17 +9,17 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 15 December 1994
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -285,7 +285,7 @@ and for the purpose of this definition a **scheme** includes anything in the nat
 
 **published edition** means a published edition of the whole or any part of 1 or more literary, dramatic, or musical works
 
-**regulations** includes instruments published under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 or under any corresponding former enactment
+**regulations** includes any other secondary legislation or instruments published under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 or under any corresponding former enactment
 
 **rental** means any arrangement under which a copy of a work is made available—
 
@@ -389,6 +389,7 @@ regardless of the medium on which the recording is made or the method by which t
 - Section 2(1) **performance** paragraph (b): amended, on 31 October 2008, by [section 4(6)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **print disability**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 - Section 2(1) **regulations**: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 2(1) **regulations**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **TPM** or **technological protection measure**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM circumvention device**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM work**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -940,9 +941,9 @@ Copyright in a typographical arrangement of a published edition expires at the e
 (1) No copyright exists in any of the following works, whenever those works were made:
 
 - (a) any Bill introduced into the House of Representatives:
-- (b) any Act as defined in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999:
+- (b) any Act:
 - (c) any regulations:
-- (d) any bylaw as defined in [section 2](../1910/28-by-laws-act-1910.md#DLM176987) of the Bylaws Act 1910:
+- (d) *\[Repealed\]*
 - (e) the New Zealand Parliamentary Debates:
 - (f) reports of select committees laid before the House of Representatives:
 - (g) judgments of any court or tribunal:
@@ -960,14 +961,29 @@ Copyright in a typographical arrangement of a published edition expires at the e
 
 (2) Subsection (1) shall come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different paragraphs of that subsection.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27(1): brought into force, on 1 April 2001, by the [Copyright Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md#DLM13811) (SR 2000/245).
+- Section 27(1)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(1)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 27(1)(h): amended, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1)(i): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1A): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
 - Section 27(1B): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
 - Section 27(1C): inserted, on 1 March 2016, by [section 44(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM6203033) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 27(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -994,7 +1010,25 @@ Copyright in a typographical arrangement of a published edition expires at the e
 - (a) declare that any international organisation is an international organisation to which this section applies:
 - (b) for the purposes of complying with any international obligation of New Zealand, specify a period for the purposes of paragraph (a) or paragraph (b) of subsection (2).
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 33 s 50; Copyright, Designs and Patents Act 1988 s 168 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 28(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM345942"></a>
 
@@ -1897,7 +1931,25 @@ as those provisions apply in relation to material open to public inspection or p
 
 **statutory requirement** means a requirement imposed by a provision of an enactment.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 33 s 61; Copyright, Designs and Patents Act 1988 ss 47, 49 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 61(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM346202"></a>
 
@@ -3933,13 +3985,14 @@ Copyright, Designs and Patents Act 1988 s 99 (UK)
 - (c) in the case of a challenge made under [section 122G](#DLM3976088), the date on which it is received from an account holder by an IPAP:
 - (d) in the case of a response to a challenge, the date on which the IPAP receives the response from the rights owner.
 
-(4) Despite [section 35(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999, for the purposes of this section and [sections 122B to 122U](#DLM3976082), periods of time end on the day calculated, whether or not that day is a working day.
+(4) Despite [section 55](../2019/58-legislation-act-2019.md#DLM7298318) of the Legislation Act 2019, for the purposes of this section and [sections 122B to 122U](#DLM3976082), periods of time end on the day calculated, whether or not that day is a working day.
 
 (5) Examples used in this section and [sections 122B to 122U](#DLM3976082) are illustrative only. If an example is inconsistent with any provision, the provision prevails.
 
 <details><summary>Amendment history</summary>
 
 - Section 122A: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122A(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4417,10 +4470,23 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, set a date after which applications for orders under [sections 122P](#DLM3976097) and [122Q](#DLM3976098) may be made.
 
+(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 122R: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
 - Section 122R(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 122R(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4441,10 +4507,23 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (4) The powers in subsection (3) may be exercised more than once.
 
+(5) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 122S: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
 - Section 122S(2): repealed, on 30 September 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) of the Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015 (LI 2015/208).
+- Section 122S(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8454,9 +8533,22 @@ Copyright, Designs and Patents Act 1988 s 204 (UK)
 - (b) just the State; or
 - (c) just the territory (or 1 or more of the territories) concerned.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 204: substituted, on 14 October 1999, by [section 2(1)](../1999/124-copyright-amendment-act-1999.md#DLM44999) of the Copyright Amendment Act 1999 (1999 No 124).
+- Section 204(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9198,10 +9290,23 @@ In [sections 226A to 226E](#DLM1705876), unless the context otherwise requires,�
 
 (6) In this section and in [section 226E](#DLM1706100), **encryption research** means identifying and analysing flaws and vulnerabilities of encryption technology.
 
+(7) An order under subsection (3)(d) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 226D: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 226D(2)(a): amended, on 30 December 2018, by [section 37B](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#LMS113922) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 226D(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9412,12 +9517,25 @@ Copyright, Designs and Patents Act 1988 s 298 (UK)
 
 (3) Where [sections 227](#DLM347100) and [228](#DLM347101) apply in relation to a communication work, they also apply to any service run for the person providing that service, or a person providing programmes for that service, where the service so run consists wholly or mainly in the sending by means of a telecommunications system of sounds or visual images, or both.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Copyright, Designs and Patents Act 1988 s 299 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 229(2): amended, on 31 October 2008, by [section 93(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122779) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 229(3): amended, on 31 October 2008, by [section 93(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122779) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 229(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9499,10 +9617,23 @@ until the close of 31 December 1995 or, in relation to any particular convention
 
 the authorised person must be treated as if he or she were the author of the work for the purposes of the provision.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 232: substituted, on 14 October 1999, by [section 3(1)](../1999/124-copyright-amendment-act-1999.md#DLM45503) of the Copyright Amendment Act 1999 (1999 No 124).
 - Section 232(2)(d): substituted, on 31 October 2008, by [section 95](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122781) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 232(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9527,7 +9658,25 @@ and the order may make such provision for all purposes of this Act or for such p
 
 **works** means literary, dramatic, musical, and artistic works, sound recordings, and films.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 33 s 51; Copyright Act 1968 s 185 (Aust); Copyright, Designs and Patents Act 1988 s 160 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 233(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM347113"></a>
 
@@ -10649,21 +10798,25 @@ A copy or an adaptation made or communicated by a prescribed body before the com
 
 #### Works the Importation of which is prohibited under the Copyright Act 1913 (*Gazette* Vol I 1925, p 16)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Copyright Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Copyright Act 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
