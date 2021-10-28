@@ -9,11 +9,19 @@ assent: "2021-03-24"
 
 # Secondary Legislation Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/7-secondary-legislation-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/7-secondary-legislation-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/7-secondary-legislation-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/7/en/2021-03-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/7-secondary-legislation-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/7-secondary-legislation-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/7-secondary-legislation-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/7/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 24 March 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Parliamentary Counsel Office.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,6 +47,12 @@ This Act is the Secondary Legislation Act 2021.
 (4) One or more Orders in Council may set different dates for different provisions (and, for that purpose, may commence a provision only for the purpose of giving effect to some, but not other, parts of this Act).
 
 (5) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 3 and Schedules 1 to 32 (except the items listed in the [Schedule](../../../secondary-legislation/pco-drafted/2021/250-secondary-legislation-act-commencement-order-2021.md#LMS506264) of the Secondary Legislation Act Commencement Order 2021) brought into force, on 28 October 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/250-secondary-legislation-act-commencement-order-2021.md#LMS506261) of the Secondary Legislation Act Commencement Order 2021 (LI 2021/250).
+
+</details>
 
 <a id="LMS268932"></a>
 
@@ -9080,20 +9094,22 @@ Insert in their appropriate alphanumeric order:
 > | Rules regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |  |  | Exemption applies | *See* s 115(b) |
 > | Rules regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |  |  | Exemption applies | *See* s 115(b) |
 
-**Legislative history**
+**Notes**
 
-2019-12-10 Introduction (Bill 199–1)
+### 1 General
 
-2019-12-17 First reading and referral to Regulations Review Committee
+This is a consolidation of the Secondary Legislation Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-06-10 Reported from Regulations Review Committee (Bill 199–2)
+### 2 Legal status
 
-2021-02-18 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-03-16 Committee of the whole House (Bill 199–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-03-18 Third reading
+### 3 Editorial and format changes
 
-2021-03-24 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Parliamentary Counsel Office.
+### 4 Amendments incorporated in this consolidation
+
+[Secondary Legislation Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/250-secondary-legislation-act-commencement-order-2021.md#LMS506257) (LI 2021/250)
