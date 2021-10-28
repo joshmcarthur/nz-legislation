@@ -9,17 +9,17 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 20 February 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -49,6 +49,8 @@ This Act is the National Animal Identification and Tracing Act 2012.
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC SR 2012/113 2012-07-01
 
 [National Animal Identification and Tracing Act 2012](#DLM3430202)
@@ -61,10 +63,21 @@ Sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation t
 
 Schedule 1, in relation to deer (cattle was brought into force by OIC on 1 July 2012) in that schedule, comes into force on the earlier of the following: the date to be fixed by the Governor-General by Order in Council made under section 67(1) in relation to the species: or 1 March 2013.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the National Animal Identification and Tracing Act Commencement Order 2012 (SR 2012/113).
 - Section 2: Schedule 1 brought into force for all purposes, on 1 March 2013, by [section 2(3)(b)](#DLM3752700).
+- Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -533,15 +546,38 @@ The Minister may, by notice in writing to the NAIT organisation, state the Gover
 - (a) the policy or standard needs to be issued, amended, or revoked urgently; or
 - (b) the amendment to the policy or standard is minor and will not adversely affect the substantial interests of any person.
 
-(4) If the Minister issues, amends, or revokes a policy or standard, the Minister must give notice of the issue, amendment, or revocation—
+(4) If the Minister issues, amends, or revokes a policy, the Minister must give notice of the issue, amendment, or revocation—
 
 - (a) in the *Gazette*; and
 - (b) anywhere else that the Minister considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the Ministry.
 
 (5) The notice must—
 
-- (a) give a general indication of the nature of the policy or standard; and
-- (b) specify where a copy of the policy or standard may be obtained.
+- (a) give a general indication of the nature of the policy; and
+- (b) specify where a copy of the policy may be obtained.
+
+(6) A standard under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement giving a general indication of the nature of the secondary legislation and specifying where copies of it can be obtained; and |  |
+|  | • give similar notice anywhere else the maker considers appropriate, including (but not limited to) a website maintained by or on behalf of the Ministry |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 12(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(6): insterted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3732693"></a>
 
@@ -587,10 +623,25 @@ The Minister may, by notice in writing to the NAIT organisation, state the Gover
 
 (5) Any consultation undertaken by NAIT Limited before the commencement of subsection (3)(b) in respect of a NAIT animal identification standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)(b).
 
-(6) If the NAIT organisation issues, amends, or revokes a NAIT animal identification standard, the NAIT organisation must give notice of the issue, amendment, or revocation—
+(6) A standard under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) in the *Gazette*; and
-- (b) anywhere else that the NAIT organisation considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the NAIT organisation.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • in the *Gazette*; and |  |
+|  | • anywhere else the maker considers appropriate, including (but not limited to) a website maintained by or on behalf of the maker |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 14(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3732695"></a>
 
@@ -705,10 +756,25 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 
 (5) Any consultation undertaken by NAIT Limited before the commencement of subsection (3)(a) in respect of an accreditation standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)(a).
 
-(6) If the NAIT organisation issues, amends, or revokes an accreditation standard, the NAIT organisation must give notice of the issue, amendment, or revocation—
+(6) An accreditation standard under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) in the *Gazette*; and
-- (b) anywhere else that the NAIT organisation considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the NAIT organisation.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • in the *Gazette*; and |  |
+|  | • anywhere else the maker considers appropriate, including (but not limited to) a website maintained by or on behalf of the maker |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3732700"></a>
 
@@ -730,6 +796,8 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 (4) For the purpose of assessing an application, the NAIT organisation may require the applicant to supply information additional to that contained in the application.
 
 (4A) The NAIT organisation may, if it thinks fit, waive the fee payable for an application, in whole or in part, or in any particular case or class of cases.
+
+(4B) A waiver under subsection (4A) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case.
 
 (5) The NAIT organisation must, within 20 working days of the date on which the application was submitted,—
 
@@ -766,10 +834,21 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 - (a) the accreditation standards for an entity that is an individual and the accreditation standards for an entity that is an organisation may differ:
 - (b) the conditions, restrictions, or other requirements for an accredited entity that is an individual and the conditions, restrictions, or other requirements for an accredited entity that is an organisation may differ.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 20(3)(c): amended, on 14 December 2019, by [section 10(1)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS262413) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 20(4A): inserted, on 14 December 2019, by [section 10(2)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS262413) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 20(4B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1110,7 +1189,8 @@ Every PICA must ensure that information that must be provided to the NAIT organi
 - (a) may only be given in the following circumstances:
   - (i) if a state of national or local emergency is declared under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
   - (ii) if the NAIT organisation is satisfied on reasonable grounds that non-compliance with the time limits prescribed by regulations made under this Act is justified; and
-- (b) must be published in the *Gazette* and may be given anywhere else that the NAIT organisation considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the NAIT organisation.
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (c) may be given anywhere else that the NAIT organisation considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the NAIT organisation.
 
 (3) If, before notice is given under subsection (1), a PICA has failed to comply with the time limits prescribed by regulations made under this Act, the NAIT organisation may extend the time for the PICA to comply with those time limits.
 
@@ -1119,6 +1199,23 @@ Every PICA must ensure that information that must be provided to the NAIT organi
 (5) The alternative time limits notified by the NAIT organisation under subsection (1) are enforceable by the NAIT organisation as if the time limits were prescribed by regulations made under this Act.
 
 (6) In subsection (1), **relevant agency** means the agency that makes the declaration under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(2)(c): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3430357"></a>
 
@@ -1740,9 +1837,22 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 (2) If an exemption is provided under subsection (1)(c), the reasons for it must be set out in the regulations' explanatory note.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61(1)(aa): inserted, on 14 December 2019, by [section 22](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS262503) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 61(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1786,6 +1896,27 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 (4) If an exemption is provided under subsection (2)(g), the reasons for it must be set out in the regulations' explanatory note.
 
+(5) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 62(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM3430557"></a>
 
 #### 63 NAIT organisation to account for levy
@@ -1816,17 +1947,13 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 #### 64 Levy regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 62](#DLM3331503) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 64: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 64: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3430559"></a>
 
@@ -1865,6 +1992,10 @@ The explanatory note of regulations made under [section 62](#DLM3331503) must in
 
 - (a) adding a species or sub-group of species of animal; or
 - (b) removing a species or sub-group of species of animal.
+
+(2A) An order under subsection (1) or (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(2B) An order under subsection (2) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 (3) The Minister must take the following steps to consult on the Minister's proposal to make the recommendation, before making it:
 
@@ -1926,21 +2057,34 @@ The explanatory note of regulations made under [section 62](#DLM3331503) must in
   - (i) at least 5 years have passed since the species or sub-group of species was added to the schedule; and
   - (ii) the presence of the species or sub-group of species in the schedule is no longer necessary to meet any of the purposes specified in [section 3](#DLM3732601).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM3865609"></a>
 
 #### 68 Orders are confirmable instruments
 
-The explanatory note of an Order in Council made under [section 67(2)](#DLM3430562) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 68: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 68: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3430563"></a>
 
@@ -1978,6 +2122,24 @@ The explanatory note of an Order in Council made under [section 67(2)](#DLM34305
 - (p) prescribing any additional particulars required in an infringement notice for an infringement offence:
 - (q) prescribing an infringement fee no greater than $1,000 payable for each infringement offence:
 - (r) providing for matters that are contemplated by this Act or necessary to give it full effect or necessary for its administration.
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 69(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4274906"></a>
 
@@ -2819,11 +2981,11 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 (4) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-09-16
 
 [National Animal Identification and Tracing Act 2012](#DLM3430202)
 
-Schedule 2 clause 22A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006
+Schedule 2 clause 22A is repealed: this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -3102,15 +3264,13 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 <a id="DLM4274913"></a>
 
-#### 6 Application of Legislation Act 2012 to material incorporated by reference
+#### 6 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in regulations.
-
-(2) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in regulations or standards made under this Act to be presented to the House of Representatives.
+[Subpart 1 of Part 3](../2019/58-legislation-act-2019.md#DLM7298344) and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 6: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Schedule 3 clause 6: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3164,21 +3324,25 @@ Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204): insert the fo
 
 [Section 12B(4)](../1977/111-wild-animal-control-act-1977.md#DLM17235): omit “registered under section 3 of the Animal Identification Act 1993” and substitute “approved under the National Animal Identification and Tracing Act 2012”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the National Animal Identification and Tracing Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the National Animal Identification and Tracing Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -3189,8 +3353,6 @@ COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13
 [National Animal Identification and Tracing Amendment Act 2019](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS230961) (2019 No 74)
 
 [National Animal Identification and Tracing Amendment Act 2018](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72266) (2018 No 26)
-
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
