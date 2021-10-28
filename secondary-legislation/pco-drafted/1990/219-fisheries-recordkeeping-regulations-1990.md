@@ -10,9 +10,9 @@ gazetted: "1990-08-30"
 
 # Fisheries (Recordkeeping) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 28 October 2021
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of August 1990
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -250,7 +250,7 @@ Every licensed fish receiver shall—
 
 #### 8 Manner and form of source documents
 
-(1) Except where otherwise specified by the chief executive by notice in the *Gazette* or in writing to any person concerned, for each transaction for which records are required to be kept under these regulations—
+(1) Except where otherwise specified by the chief executive by notice, for each transaction for which records are required to be kept under these regulations—
 
 - (a) a minimum of 2 source documents for that transaction shall be generated; and
 - (b) each party to the transaction shall obtain and keep 1 copy of the appropriate source document.
@@ -261,9 +261,26 @@ Every licensed fish receiver shall—
 
 (4) Where any information that is required by these regulations to be included in any source document is of such a nature that it is not applicable in any particular case, that fact shall be clearly indicated on the source document.
 
+(5) A notice given under subclause (1) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+(6) A notice that is not secondary legislation must be in writing and given to each person to whom it applies.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 28 October 2021, by [regulation 47(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509168) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 8(1): amended, on 1 October 2001, by [regulation 8](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64855) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
+- Regulation 8(5): inserted, on 28 October 2021, by [regulation 47(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509168) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 8(6): inserted, on 28 October 2021, by [regulation 47(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509168) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -832,10 +849,19 @@ the chief executive may exempt any person or class of persons from the need to c
 - (c) may apply in respect of fish generally, or any species or class or description of fish:
 - (d) may apply in respect of any particular premises or any class or description of premises.
 
-(3) Any exemption granted under this regulation, including any conditions to which the exemption is subject,—
+(3) An exemption granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
 
-- (a) shall be notified in writing to the person or persons concerned or, if it relates to or affects a class of persons, may be notified in the *Gazette* or in any New Zealand publication that relates primarily to commercial fishing:
-- (b) may be withdrawn by the chief executive at any time in the manner specified in paragraph (a).
+(4) An exemption that is not secondary legislation must be in writing and given to each person to whom it applies.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* or in any New Zealand publication that relates primarily to commercial fishing | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -843,7 +869,8 @@ the chief executive may exempt any person or class of persons from the need to c
 - Regulation 27(1): amended, on 1 October 2001, by [regulation 19(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64866) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 27(2): amended, on 1 October 2001, by [regulation 19(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64866) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 27(2)(a): amended, on 1 October 2001, by [regulation 19(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64866) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
-- Regulation 27(3)(b): amended, on 1 October 2001, by [regulation 19(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64866) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
+- Regulation 27(3): replaced, on 28 October 2021, by [regulation 48](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473428) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 27(4): inserted, on 28 October 2021, by [regulation 48](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473428) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -880,25 +907,29 @@ the chief executive may exempt any person or class of persons from the need to c
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 August 1990.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Recordkeeping) Regulations 1990 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Recordkeeping) Regulations 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 47](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509168), [48](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473428)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
