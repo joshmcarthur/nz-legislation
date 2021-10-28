@@ -9,17 +9,17 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 28 October 2021
 
 **Assent:** 12 November 1971
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Defence.
 
@@ -39,9 +39,22 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 (2) This Act shall come into force on a date to be fixed by the Governor-General by Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Armed Forces Discipline Act 1971 brought into force, on 1 December 1983, by the [Armed Forces Discipline Act Commencement Order 1983](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840) (SR 1983/232).
+- Section 1(2): Armed Forces Discipline Act 1971 brought into force, on 1 December 1983, by [clause 2](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90845) of the Armed Forces Discipline Act Commencement Order 1983 (SR 1983/232).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -110,8 +123,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - (a) means—
   - (i) an officer for the time being appointed or authorised to be a commanding officer for the purposes of this Act by a superior commander:
   - (ii) an officer who is named as a commanding officer under [section 16](#DLM402349):
-  - (iii) the officer who is in command of one of Her Majesty’s New Zealand ships in commission (other than a tender or a boat):
-  - (iv) the officer who is in command of one of Her Majesty’s New Zealand naval establishments in commission:
+  - (iii) the officer who is in command of one of His Majesty’s New Zealand ships in commission (other than a tender or a boat):
+  - (iv) the officer who is in command of one of His Majesty’s New Zealand naval establishments in commission:
   - (v) the officer who is in command of a ship declared by the Chief of Defence Force, the Chief of Navy, the Chief of Army, or the Chief of Air Force to be a service ship:
   - (vi) the officer who is in command of a battalion or regiment:
   - (vii) an officer of a force of another State that is declared to be serving together with a New Zealand force under [section 23B](../1990/28-defence-act-1990.md#DLM206014) of the Defence Act 1990, who is for the time being appointed or authorised to be a commanding officer for the purposes of this Act by a superior commander; but
@@ -161,7 +174,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **Discipline Committee** means the Armed Forces Discipline Committee established under [section 160](#DLM403684)
 
-**dismissed from Her Majesty’s Service**, in relation to a member of the Armed Forces sentenced for an offence against this Act, means that he is dismissed from the service to which he belongs; and **dismissal from Her Majesty’s Service** has a corresponding meaning
+**dismissed from His Majesty’s Service**, in relation to a member of the Armed Forces sentenced for an offence against this Act, means that he is dismissed from the service to which he belongs; and **dismissal from His Majesty’s Service** has a corresponding meaning
 
 **enemy** has the meaning assigned to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
@@ -341,6 +354,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **commanding officer**: substituted, on 1 July 2009, by [section 4(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) **commanding officer** paragraph (a)(iii): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) **commanding officer** paragraph (a)(iv): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **Commonwealth force**: repealed, on 24 October 2019, by [section 7(1)](../2019/56-statutes-amendment-act-2019.md#LMS58881) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 2(1) **competent service authority**: substituted, on 1 July 2009, by [section 4(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **competent service authority** paragraph (ab): inserted, on 7 July 2010, by [section 4](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039905) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
@@ -360,7 +375,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **Director of Military Prosecutions**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **disciplinary officer**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **Discipline Committee**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 2(1) **dismissed from Her Majesty’s Service**: amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) **dismissed from His Majesty’s Service**: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) **dismissed from His Majesty’s Service**: amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **enemy**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **is liable**: amended, on 1 July 2009, by [section 4(7)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **joint force**: inserted, on 27 May 1988, by section 2(2) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
@@ -611,10 +627,23 @@ Naval Discipline Act 1957 s 121 (UK)
 - (a) exempt all or any class of the persons specified in subsection (1) from all or any of the provisions of this Act; or
 - (b) modify any of the provisions of this Act so far as they relate to all or any class of the persons specified in subsection (1).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 9(2): added, on 1 July 2009, by [section 7](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034067) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 9(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -782,7 +811,7 @@ shall, while so employed or while accompanying the force or part of the force, a
 (1) Where a member of the Armed Forces—
 
 - (a) is sentenced to a term of imprisonment or detention by the Court Martial or to a term of detention by a disciplinary officer; and
-- (b) is by virtue of that sentence deemed to be dismissed from Her Majesty’s Service or is sentenced to dismissal from Her Majesty’s Service or is discharged from the service of the Armed Forces to which he belongs—
+- (b) is by virtue of that sentence deemed to be dismissed from His Majesty’s Service or is sentenced to dismissal from His Majesty’s Service or is discharged from the service of the Armed Forces to which he belongs—
 
 he shall remain subject to this Act until he has served the sentence of imprisonment or detention or any further sentence of imprisonment or detention imposed in accordance with subsection (1) or subsection (4) of [section 178](#DLM403853) or has been released from that imprisonment or detention in due course of law.
 
@@ -795,6 +824,7 @@ he shall remain subject to this Act until he has served the sentence of imprison
 - Section 17(1): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 17(1): amended, on 1 January 1986, by section 8 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 17(1)(a): substituted, on 1 July 2009, by [section 10(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034070) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 17(1)(b): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 17(2): amended, on 1 July 2009, by [section 10(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034070) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 17(2): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 
@@ -834,17 +864,20 @@ he shall remain subject to this Act until he has served the sentence of imprison
 
 Where, by virtue of [section 17](#DLM402355) or [section 18](#DLM402358), a person is deemed to be subject to this Act during any term of imprisonment or detention the following provisions shall apply:
 
-- (a) if, before he was sentenced to dismissal from Her Majesty’s Service, or was sentenced to imprisonment involving dismissal from Her Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Navy, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to a rating of able rank:
-- (b) if, before he was sentenced to dismissal from Her Majesty’s Service, or was sentenced to imprisonment involving dismissal from Her Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Army, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to a soldier holding the rank of private:
-- (c) if, before he was sentenced to dismissal from Her Majesty’s Service, or was sentenced to imprisonment involving dismissal from Her Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Air Force, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to an airman holding the rank of leading aircraftman:
+- (a) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Navy, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to a rating of able rank:
+- (b) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Army, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to a soldier holding the rank of private:
+- (c) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Air Force, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to an airman holding the rank of leading aircraftman:
 - (d) if, by virtue of subsection (2) of [section 17](#DLM402355), a person continues to be subject to this Act for the duration of the term of his imprisonment or detention, the provisions of this Act shall apply to him in the same manner and to the same extent as if he were a soldier holding the rank of private.
 
 Army Act 1955 s 131 (UK); Air Force Act 1955 s 131 (UK); Naval Discipline Act 1957 s 119 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 19(a): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 19(a): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 19(b): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 19(b): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 19(c): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 19(c): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 
 </details>
@@ -1097,12 +1130,13 @@ Naval Discipline Act 1957 s 93 (UK)
 
 #### 27 Seduction from duty or allegiance
 
-Every person commits an offence, and is liable to imprisonment for life, who, being on board a naval ship outside New Zealand or within a defence area outside New Zealand, seduces or endeavours to seduce a member of the Armed Forces from his duty or from his allegiance to Her Majesty the Queen.
+Every person commits an offence, and is liable to imprisonment for life, who, being on board a naval ship outside New Zealand or within a defence area outside New Zealand, seduces or endeavours to seduce a member of the Armed Forces from his duty or from his allegiance to His Majesty the King.
 
 1950 No 39 s 27(b); 1950 No 40 s 27(b); Naval Discipline Act 1957 ss 3, 6, 94 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 27: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 27: amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 27: amended, on 1 January 1986, by section 13 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 
@@ -1162,9 +1196,15 @@ Every person subject to this Act commits the offence of looting, and is liable t
 
 - (a) steals from, or with intent to steal searches, the person of anyone killed, wounded, or captured in the course of any war or warlike operations in which New Zealand is engaged, or killed, injured, or detained in the course of operations undertaken by any service of the Armed Forces for the preservation of law and order or otherwise in aid of the civil power; or
 - (b) steals any property which has been left exposed or unprotected in consequence of any such war or operations as are mentioned in paragraph (a); or
-- (c) appropriates, otherwise than on behalf of Her Majesty the Queen in right of New Zealand, any supplies of any description whatsoever captured from or abandoned by the enemy.
+- (c) appropriates, otherwise than on behalf of His Majesty the King in right of New Zealand, any supplies of any description whatsoever captured from or abandoned by the enemy.
 
 1950 No 39 s 26(2)(a), (b); 1950 No 40 s 26(2)(a), (b); Army Act 1955 s 12 (UK); Air Force Act 1955 s 12 (UK); Naval Discipline Act 1957 s 24 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(c): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Offences involving mutiny
 
@@ -1701,7 +1741,7 @@ any service property issued for his use or entrusted to his care in connection w
 
 #### 63 Improper disposal of decorations and issued property
 
-(1) Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 6 months, who, without the authority of the Minister or the Chief of Defence Force, sells, pawns, exchanges, gives away, or otherwise disposes of any military decoration awarded to him by or with the approval of Her Majesty the Queen, whether in right of New Zealand or otherwise.
+(1) Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 6 months, who, without the authority of the Minister or the Chief of Defence Force, sells, pawns, exchanges, gives away, or otherwise disposes of any military decoration awarded to him by or with the approval of His Majesty the King, whether in right of New Zealand or otherwise.
 
 (2) Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 2 years, who, without authority, sells, exchanges, pawns, gives away, or otherwise disposes of any clothing, arms, ammunition, or other equipment issued to him for his own use or for service purposes.
 
@@ -1709,6 +1749,7 @@ any service property issued for his use or entrusted to his care in connection w
 
 <details><summary>Amendment history</summary>
 
+- Section 63(1): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 63(1): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 
 </details>
@@ -2127,25 +2168,29 @@ SR 1951/255 r 92; SR 1951/256 r 92
 
 #### 82 Dismissal from service and reduction in rank
 
-(1) Subject to the provisions of this Part, every officer sentenced by the Court Martial to imprisonment shall be deemed to be dismissed from Her Majesty’s Service.
+(1) Subject to the provisions of this Part, every officer sentenced by the Court Martial to imprisonment shall be deemed to be dismissed from His Majesty’s Service.
 
-(2) Where a rating, soldier, or airman is sentenced by the Court Martial to imprisonment, he may also be sentenced to be dismissed from Her Majesty’s Service.
+(2) Where a rating, soldier, or airman is sentenced by the Court Martial to imprisonment, he may also be sentenced to be dismissed from His Majesty’s Service.
 
-(3) Where a non-commissioned officer is sentenced by the Court Martial to imprisonment or detention (whether or not such sentence includes dismissal from Her Majesty’s Service), he shall be deemed to be reduced to the lowest rank to which he can be reduced, being such rank as may be prescribed.
+(3) Where a non-commissioned officer is sentenced by the Court Martial to imprisonment or detention (whether or not such sentence includes dismissal from His Majesty’s Service), he shall be deemed to be reduced to the lowest rank to which he can be reduced, being such rank as may be prescribed.
 
 (4) *\[Repealed\]*
 
-(5) If a member of the Armed Forces is sentenced to dismissal from Her Majesty’s Service and also to imprisonment or detention, or is dismissed from Her Majesty’s Service by virtue of subsection (1), the dismissal shall not take effect until he has served the term of imprisonment or detention and any further sentence of imprisonment or detention imposed in accordance with subsection (1) or subsection (4) of [section 178](#DLM403853).
+(5) If a member of the Armed Forces is sentenced to dismissal from His Majesty’s Service and also to imprisonment or detention, or is dismissed from His Majesty’s Service by virtue of subsection (1), the dismissal shall not take effect until he has served the term of imprisonment or detention and any further sentence of imprisonment or detention imposed in accordance with subsection (1) or subsection (4) of [section 178](#DLM403853).
 
 1950 No 39 ss 64(7), (8), 141(2); 1950 No 40 ss 64(7), (8), 141(2); Army Act 1955 ss 71(7), 72(5), (6) (UK); Air Force Act 1955 ss 71(7), 72(5), (6) (UK); Naval Discipline Act 1957 ss 7, 44(1)–(4) (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 82(1): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 82(1): amended, on 1 July 2009, by [section 26(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034091) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 82(2): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 82(2): amended, on 1 July 2009, by [section 26(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034091) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 82(3): substituted, on 1 January 1986, by section 19(1) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 82(3): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 82(3): amended, on 1 July 2009, by [section 26(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034091) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 82(4): repealed, on 1 July 2009, by [section 26(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034091) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 82(5): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 82(5): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 82(5): amended, on 1 January 1986, by section 19(2) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 
@@ -5393,7 +5438,7 @@ Provision may be made by orders made by the Chief of Defence Force, or by regula
 
 #### 150 Rules of procedure
 
-The Governor-General may, by Order in Council, make rules of procedure for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make rules of procedure for all or any of the following purposes:
 
 - (a) providing for the drawing of charges:
 - (b) providing for the procedures for bringing charges before disciplinary officers:
@@ -5416,12 +5461,25 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 - (s) *\[Repealed\]*
 - (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect, in relation to the investigation, trial, and punishment of offences against this Act.
 
+(2) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 150: substituted, on 1 July 2009, by [section 43](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034254) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 150(k): substituted, on 7 July 2010, by [section 9(1)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
-- Section 150(r): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 150(s): repealed, on 7 July 2010, by [section 9(2)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(1): substituted, on 1 July 2009, by [section 43](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034254) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 150(1)(k): substituted, on 7 July 2010, by [section 9(1)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(1)(r): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 150(1)(s): repealed, on 7 July 2010, by [section 9(2)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6208,7 +6266,7 @@ provided that a service detainee who has once been transferred to a detention qu
 
 provided that if—
 
-- (a) he was enlisted in any territory administered by Her Majesty the Queen in right of New Zealand; and
+- (a) he was enlisted in any territory administered by His Majesty the King in right of New Zealand; and
 - (b) he belongs to a class of persons enlisted from any such territory; and
 - (c) the Governor-General has arranged for any person of that class sentenced to imprisonment or detention under this Act to be transferred to that territory to serve his sentence there—
 
@@ -6234,6 +6292,7 @@ provided that, if the term of his sentence exceeds 12 months, he shall be transf
 
 <details><summary>Amendment history</summary>
 
+- Section 171(1)(a): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 171(3) proviso: amended, on 1 July 2009, by [section 47](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034297) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 171(3) proviso: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 171(4)(a) proviso: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -7289,8 +7348,8 @@ The victim support officer and the Director must make all reasonable efforts to 
 
 (1) The following provisions of the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), with the modifications specified in subsection (2), apply in relation to a victim to whom this Part applies:
 
-- (a) sections 40 to 45 (relating to the appointment of a representative to receive notices on behalf of a victim):
-- (b) section 46 (specifying the ways in which notices may be given).
+- (a) [sections 40 to 45](../2002/39-victims-rights-act-2002.md#DLM158534) (relating to the appointment of a representative to receive notices on behalf of a victim):
+- (b) [section 46](../2002/39-victims-rights-act-2002.md#DLM158544) (specifying the ways in which notices may be given).
 
 (2) The modifications are—
 
@@ -8114,11 +8173,23 @@ Naval Discipline Act 1957 s 131 (UK)
 
 (1B) No regulations made under subsection (1) shall make any provision contrary to or inconsistent with [section 92](../1956/47-superannuation-act-1956.md#DLM447924) of the Government Superannuation Fund Act 1956.
 
-(2) All regulations made under this Act shall come into force on the date of their notification in the *Gazette*, or on such later date as may be specified in the regulations.
+(2) *\[Repealed\]*
 
 (3) Any such regulations may make different provision for different services, commands, branches, corps, formations, units, and ranks in the Armed Forces.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1950 No 39 s 17; 1950 No 40 s 16
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8139,6 +8210,8 @@ Naval Discipline Act 1957 s 131 (UK)
 - Section 205(1A): inserted, on 1 December 1983, by section 17 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
 - Section 205(1B): inserted, as section 205(1A), on 1 December 1983, by section 21(2) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 205(1B) subsection number: substituted, on 1 December 1983, by section 17 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+- Section 205(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 205(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8146,7 +8219,7 @@ Naval Discipline Act 1957 s 131 (UK)
 
 #### 206 Defence Force Orders
 
-(1) The Chief of Defence Force may from time to time make and issue orders, not inconsistent with this Act or the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972), for all or any of the following purposes:
+(1) The Chief of Defence Force may from time to time issue orders, not inconsistent with this Act or the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972), for all or any of the following purposes:
 
 - (a) determining the nature and content of the punishments of stay of seniority, confinement to ship or barracks, extra work and drill, stoppage of leave, and extra duty:
 - (ab) limiting the types of offences that a disciplinary officer may try summarily, or otherwise deal with, under [Part 5](#DLM403082):
@@ -8179,6 +8252,7 @@ Naval Discipline Act 1957 s 131 (UK)
 
 - Section 206 heading: amended, on 1 July 2009, by [section 75(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206 heading: amended, on 1 April 1990, pursuant to [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 206(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 206(1): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 206(1): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 206(1)(a): substituted, on 1 July 2009, by [section 75(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -8201,6 +8275,30 @@ Naval Discipline Act 1957 s 131 (UK)
 - Section 206(1)(g): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 206(1)(g): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 206(2): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+
+</details>
+
+<a id="LMS567857"></a>
+
+#### 206A Application of Legislation Act 2019 to Defence Force Orders
+
+(1) A Defence Force Order under [section 206](#DLM404227) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the order applies only to 1 or more named persons.
+
+(2) A Defence Force Order commences in accordance with [section 206(2)](#DLM404227), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 206A: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8307,10 +8405,11 @@ The other amendments do not apply in relation to a proceeding in which the Direc
 
 #### 1
 
-Persons serving outside New Zealand, or otherwise employed, in such capacities connected with the Navy, the Army, or the Air Force as are specified for the purposes of this schedule by Defence Force Orders, being persons serving or employed under Her Majesty’s Government in New Zealand.
+Persons serving outside New Zealand, or otherwise employed, in such capacities connected with the Navy, the Army, or the Air Force as are specified for the purposes of this schedule by Defence Force Orders, being persons serving or employed under His Majesty’s Government in New Zealand.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 1 clause 1: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 
 </details>
@@ -8319,7 +8418,13 @@ Persons serving outside New Zealand, or otherwise employed, in such capacities c
 
 #### 2
 
-Persons who are employed by, or in the service of, any naval, army, or air force organisation so specified to which Her Majesty’s Government in New Zealand is a party and are employed by or in the service of that organisation by reason of that Government being a party thereto.
+Persons who are employed by, or in the service of, any naval, army, or air force organisation so specified to which His Majesty’s Government in New Zealand is a party and are employed by or in the service of that organisation by reason of that Government being a party thereto.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM404248"></a>
 
@@ -8389,7 +8494,7 @@ The punishments that may be imposed on an offender convicted by the Court Martia
 
 - (a) *\[Repealed\]*
 - (b) imprisonment:
-- (c) dismissal from Her Majesty’s Service:
+- (c) dismissal from His Majesty’s Service:
 - (d) detention:
 - (e) reduction in rank:
 - (f) forfeiture of seniority:
@@ -8402,6 +8507,7 @@ The punishments that may be imposed on an offender convicted by the Court Martia
 
 - Schedule 2 clause 1: amended, on 1 July 2009, by [section 76(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034357) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Schedule 2 clause 1(a): repealed, on 26 December 1989, by [section 5(10)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193582) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
+- Schedule 2 clause 1(c): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -8729,7 +8835,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Armed Forces Discipline Amendment Act (No 2) 2007.
+This Act is the [Armed Forces Discipline Amendment Act (No 2) 2007](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034007).
 
 <a id="DLM2105543"></a>
 
@@ -8751,7 +8857,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Despite subsection (1), [section 104](../2002/9-sentencing-act-2002.md#DLM136802) of the Sentencing Act 2002 does not apply to the sentencing of an offender under the principal Act if the offender is sentenced on or after the commencement of this section for the crime of murder committed before that commencement.
+(2) Despite subsection (1), section 104 of the Sentencing Act 2002 does not apply to the sentencing of an offender under the principal Act if the offender is sentenced on or after the commencement of this section for the crime of murder committed before that commencement.
 
 ### Transitional provisions
 
@@ -8759,16 +8865,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 82 Continuation of proceedings under Part 5
 
-(1) All investigations and proceedings under [Part 5](#DLM403082) of the principal Act that have been commenced before the commencement of this section and that have not been completed before that commencement are to be continued and completed as if this Act had not been enacted.
+(1) All investigations and proceedings under Part 5 of the principal Act that have been commenced before the commencement of this section and that have not been completed before that commencement are to be continued and completed as if this Act had not been enacted.
 
 (2) However, if, in the course of proceedings continued under subsection (1) and after the commencement of this section, an accused elects to be tried by court-martial and does not withdraw that election in the prescribed manner, or is otherwise remanded for trial by court-martial,—
 
 - (a) the charge must be referred to the Director of Military Prosecutions; and
-- (b) the accused may be remanded for trial in the Court Martial (as established by the [Court Martial Act 2007](../2007/101-court-martial-act-2007.md#DLM1001889)); and
-- (c) the charge must then be dealt with in accordance with the principal Act (as amended by this Act) and the [Court Martial Act 2007](../2007/101-court-martial-act-2007.md#DLM1001889); and
-- (d) [sections 117ZF to 117ZI](#DLM2096982) of the principal Act (as substituted by this Act) apply with all necessary modifications for the purpose of giving effect to paragraphs (a) to (c).
+- (b) the accused may be remanded for trial in the Court Martial (as established by the Court Martial Act 2007); and
+- (c) the charge must then be dealt with in accordance with the principal Act (as amended by this Act) and the Court Martial Act 2007; and
+- (d) sections 117ZF to 117ZI of the principal Act (as substituted by this Act) apply with all necessary modifications for the purpose of giving effect to paragraphs (a) to (c).
 
-(3) If a person subject to the principal Act is found guilty of an offence against the principal Act by an officer exercising summary powers in proceedings continued under subsection (1), the finding and any punishment imposed on him or her may be reviewed under [section 117](#DLM403431) of the principal Act as if this Act had not been enacted.
+(3) If a person subject to the principal Act is found guilty of an offence against the principal Act by an officer exercising summary powers in proceedings continued under subsection (1), the finding and any punishment imposed on him or her may be reviewed under section 117 of the principal Act as if this Act had not been enacted.
 
 (4) Every officer exercising summary powers and every reviewing authority continues to have and may exercise all his, her, or its powers, functions, and duties under the principal Act (as in force immediately before the commencement of this section) for the purpose of giving effect to subsections (1) and (3).
 
@@ -8778,25 +8884,29 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 83 Charges in relation to conduct before commencement of this section
 
-(1) Conduct that is alleged to have occurred before the commencement of this section may be dealt with under the principal Act, as amended by this Act, if the disciplinary officer concerned is satisfied that an investigation and proceeding under [Part 5](#DLM403082) of the principal Act, as it was in force immediately before the commencement of this section, has not been commenced in relation to the conduct before that commencement.
+(1) Conduct that is alleged to have occurred before the commencement of this section may be dealt with under the principal Act, as amended by this Act, if the disciplinary officer concerned is satisfied that an investigation and proceeding under Part 5 of the principal Act, as it was in force immediately before the commencement of this section, has not been commenced in relation to the conduct before that commencement.
 
-(2) This section does not limit [section 82](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034364).
+(2) This section does not limit section 82.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Armed Forces Discipline Act 1971 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Armed Forces Discipline Act 1971 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 2](../2019/56-statutes-amendment-act-2019.md#LMS58885)
 
