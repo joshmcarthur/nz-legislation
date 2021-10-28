@@ -9,17 +9,17 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 18 September 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -279,12 +279,22 @@ This Act binds the Crown.
 
 (6) Every person commits an offence punishable on conviction by a fine not exceeding $30,000 who contravenes subsection (4).
 
-(7) An Order in Council under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 9(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 9(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 9(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -325,7 +335,7 @@ This Act binds the Crown.
 
 #### 11 Authorities must specify scopes of practice
 
-(1) Each authority appointed in respect of a profession must, by notice published in the *Gazette*, describe the contents of the profession in terms of 1 or more scopes of practice.
+(1) Each authority appointed in respect of a profession must, by notice, describe the contents of the profession in terms of 1 or more scopes of practice.
 
 (2) A scope of practice may be described in any way the authority thinks fit, including, without limitation, in any 1 or more of the following ways:
 
@@ -334,11 +344,33 @@ This Act binds the Crown.
 - (c) by reference to tasks commonly performed:
 - (d) by reference to illnesses or conditions to be diagnosed, treated, or managed.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* and ensure that an up-to-date version of it is available: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • on the Internet |  |
+|  | • for inspection free of charge at the office of the authority during business hours |  |
+|  | • for sale at a reasonable price at the office of the authority during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 11(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM203387"></a>
 
 #### 12 Qualifications must be prescribed
 
-(1) Each authority must, by notice published in the *Gazette*, prescribe the qualification or qualifications for every scope of practice that the authority describes under [section 11](#DLM203386).
+(1) Each authority must, by notice, prescribe the qualification or qualifications for every scope of practice that the authority describes under [section 11](#DLM203386).
 
 (2) In prescribing qualifications under subsection (1), an authority may designate 1 or more of the following as qualifications for any scope of practice that the authority describes under [section 11](#DLM203386):
 
@@ -356,10 +388,27 @@ This Act binds the Crown.
 
 (6) The revocation of an educational institution’s accreditation does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having a degree or diploma from that institution.
 
+(7) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* and ensure that an up-to-date version of it is available: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • on the Internet |  |
+|  | • for inspection free of charge at the office of the authority during business hours |  |
+|  | • for sale at a reasonable price at the office of the authority during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 12(5): inserted, on 12 April 2019, by [section 6](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57882) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 12(6): inserted, on 12 April 2019, by [section 6](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57882) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 12(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -377,32 +426,50 @@ In prescribing qualifications under [section 12](#DLM203387), each authority mus
 
 #### 14 Provisions relating to notices under sections 11 and 12
 
-(1) An authority may at any time, by notice in the *Gazette*, amend, revoke, or replace a notice under [section 11](#DLM203386) or [section 12](#DLM203387).
+(1) An authority may at any time, by notice, amend, revoke, or replace a notice under [section 11](#DLM203386) or [section 12](#DLM203387).
 
-(1A) The amendment, revocation, or replacement of a notice published under [section 12](#DLM203387) does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having had a prescribed qualification for that scope of practice under the notice before the notice was amended, revoked, or replaced.
+(1A) The amendment, revocation, or replacement of a notice made under [section 12](#DLM203387) does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having had a prescribed qualification for that scope of practice under the notice before the notice was amended, revoked, or replaced.
 
-(2) Before an authority publishes a notice under [section 11](#DLM203386) or [section 12](#DLM203387) or under this section, the authority must have consulted about its proposal for the contents of the notice—
+(2) Before an authority makes a notice under [section 11](#DLM203386) or [section 12](#DLM203387) or under this section, the authority must have consulted about its proposal for the contents of the notice—
 
 - (a) with persons who the authority considers are able to represent the views of health practitioners, or of classes of health practitioner, registered with the authority; and
 - (b) with organisations—
   - (i) that the authority considers will be affected by the proposal; or
   - (ii) whose members the authority considers will be affected by the proposal.
 
-(3) Each authority must ensure that an up-to-date version of each notice that the authority has published under [section 11](#DLM203386) or [section 12](#DLM203387) is—
+(3) Each authority must ensure that an up-to-date version of each notice that the authority has made under [section 11](#DLM203386) or [section 12](#DLM203387) is—
 
-- (a) available on the Internet; and
+- (a) *\[Repealed\]*
 - (b) available at the office of the authority during business hours, so that members of the public may—
   - (i) inspect the notice free of charge; or
   - (ii) obtain a photocopy of the notice for a reasonable fee.
 
-(4) A notice published under [section 11](#DLM203386) or [12](#DLM203387) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An amendment, revocation, or replacement under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) Before the commencement of [section 114(1)](#DLM204329), this section and [sections 11 to 13](#DLM203386) apply to each body that is referred to in column 1 of [Schedule 2](#DLM205228) as if it were already appointed as an authority under this Act in respect of the profession specified opposite to it in column 2 of that schedule.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* and ensure that an up-to-date version of the relevant notice made under [section 11](#DLM203386) or [12](#DLM203387) is available: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • on the Internet |  |
+|  | • for inspection free of charge at the office of the authority during business hours |  |
+|  | • for sale at a reasonable price at the office of the authority during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 14(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 14(1A): inserted, on 12 April 2019, by [section 7](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS69315) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
-- Section 14(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 14(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(3)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1310,7 +1377,7 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 - (a) comply with any requirements for the time being in force under subsection (5); and
 - (b) nominate a person who is to be responsible for the activity and who is suitable for appointment under [section 55](#DLM203853).
 
-(3) The Minister may from time to time, by written notice, declare a quality assurance activity to be protected on being satisfied that—
+(3) The Minister may from time to time, by notice issued under this section, declare a quality assurance activity to be protected on being satisfied that—
 
 - (a) the sponsor of the activity has duly completed an application under subsection (1); and
 - (b) the person nominated as the person responsible for the activity is suitable for appointment under [section 55](#DLM203853); and
@@ -1319,6 +1386,8 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 (4) Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 (4A) Subsection (4) does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+
+(4B) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
 
@@ -1524,10 +1593,28 @@ Every notice issued under subsection (3), unless sooner revoked, remains in forc
 
 Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
+2026-12-02
+
+[Health Practitioners (Protected Quality Assurance Activity—Australasian Vascular Audit) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/408-health-practitioners-protected-quality-assurance-activityaustralasian-vascular.md) [Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Physicians Training and Accreditation Management (TRACC)) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) [Health Practitioners (Protected Quality Assurance Activity—Wairarapa DHB Clinical Society Morbidity and Mortality Meeting) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/410-health-practitioners-protected-quality-assurance-activitywairarapa-dhb-clinical.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 54(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 54(4): replaced, on 17 December 2016, by [section 57](../2016/104-statutes-amendment-act-2016.md#DLM6623824) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 54(4A): inserted, on 17 December 2016, by [section 57](../2016/104-statutes-amendment-act-2016.md#DLM6623824) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 54(4B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1555,9 +1642,9 @@ Every notice issued under subsection (3), unless sooner revoked, remains in forc
 
 #### 56 Revocation of protection or revocation of appointment of person responsible
 
-(1) The Minister may at any time,—
+(1) The Minister may at any time—
 
-- (a) by written notice, revoke a notice issued under [section 54](#DLM203852); or
+- (a) revoke a notice issued under [section 54](#DLM203852); or
 - (b) by written notice, revoke the appointment of a person responsible for a protected quality assurance activity if, in the Minister's opinion, the person has neglected his or her duties or is not able to perform those duties or has ceased to be suitable for appointment under [section 55(3)](#DLM203853).
 
 (2) A notice, issued under [section 54](#DLM203852), in respect of a protected quality assurance activity or the appointment of a person responsible for a protected quality assurance activity may, without limitation to the generality of subsection (1), be revoked if—
@@ -1570,6 +1657,26 @@ Every notice issued under subsection (3), unless sooner revoked, remains in forc
 
 - (a) inform the person why the Minister believes that the notice or the appointment should be revoked; and
 - (b) give the person a reasonable opportunity to make written submissions in respect of the matter.
+
+(4) A notice under subsection (1)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM203855"></a>
 
@@ -1701,13 +1808,13 @@ A quality assurance activity ceases to be a protected quality assurance activity
 
 #### 63 Application of Legislation Act 2012 to notices under section 54
 
-A notice issued under [section 54](#DLM203852), and an amendment or revocation of a notice issued under that section, is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 63: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 63: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM203865"></a>
 
@@ -2956,11 +3063,21 @@ Except as provided in [section 113](#DLM204326), the decision of a court on an a
 
 (3) The Minister may recommend that an Order in Council be made under subsection (1) only if satisfied of the matters stated in [section 116](#DLM204331).
 
-(4) An Order in Council under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 115(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 115(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3006,11 +3123,22 @@ Before making a recommendation under [section 115(1)](#DLM204330), the Minister 
   - (ii) any other organisations that the Minister considers will be affected by the amalgamation; and
 - (b) the Minister is satisfied that it is in the public interest that the order be made.
 
-(3) An Order in Council is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 116A: inserted, on 12 April 2019, by [section 35](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12003) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 116A(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3115,7 +3243,7 @@ No member of an authority is entitled to any compensation for loss of office res
 
 #### 118 Functions of authorities
 
-The functions of each authority appointed in respect of a health profession are as follows:
+(1) The functions of each authority appointed in respect of a health profession are as follows:
 
 - (a) to prescribe the qualifications required for scopes of practice within the profession, and, for that purpose, to accredit and monitor educational institutions and degrees, courses of studies, or programmes:
 - (b) to authorise the registration of health practitioners under this Act, and to maintain registers:
@@ -3132,11 +3260,24 @@ The functions of each authority appointed in respect of a health profession are 
 - (l) to promote public awareness of the responsibilities of the authority:
 - (m) to exercise and perform any other functions, powers, and duties that are conferred or imposed on it by or under this Act or any other enactment.
 
+(2) Standards under subsection (1)(i) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 118(f): replaced, on 12 April 2019, by [section 37(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
-- Section 118(i): amended, on 12 April 2019, by [section 37(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
-- Section 118(ja): inserted, on 12 April 2019, by [section 37(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(1)(f): replaced, on 12 April 2019, by [section 37(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(1)(i): amended, on 12 April 2019, by [section 37(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(1)(ja): inserted, on 12 April 2019, by [section 37(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3438,7 +3579,7 @@ The functions of each authority appointed in respect of a health profession are 
 
 #### 130 Authorities may prescribe fees
 
-(1) Each authority may from time to time, by notice in the *Gazette*, prescribe the fees payable in respect of the following matters:
+(1) Each authority may from time to time, by notice, prescribe the fees payable in respect of the following matters:
 
 - (a) an application for registration with the authority:
 - (b) an addition or alteration to the register maintained by the authority:
@@ -3454,47 +3595,105 @@ The functions of each authority appointed in respect of a health profession are 
 
 (3) Any notice prescribing any fee under this section may exempt any class or classes of person from liability to pay any such fee, and may provide for the waiver or refund of any such fee.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1995 No 95 s 126
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* and ensure that an up-to-date version of it is available: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • on the Internet |  |
+|  | • for inspection free of charge at the office of the authority during business hours |  |
+|  | • for sale at a reasonable price at the office of the authority during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 130(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM204354"></a>
 
 #### 131 Disciplinary levy
 
-(1) Each authority may from time to time, by notice in the *Gazette*, impose on every health practitioner registered with the authority a disciplinary levy of any amount that it thinks fit for the purpose of funding the costs arising out of—
+(1) Each authority may from time to time, by notice, impose on every health practitioner registered with the authority a disciplinary levy of any amount that it thinks fit for the purpose of funding the costs arising out of—
 
 - (a) the appointment of, and any investigation by, any professional conduct committee; and
 - (b) proceedings of the Tribunal.
 
 (2) Any notice imposing any levy under this section may exempt from liability to pay that levy any class or classes of health practitioner registered with the authority, and may provide for the waiver or refund of the whole or part of that levy.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1995 No 95 s 127
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* and ensure that an up-to-date version of it is available: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • on the Internet |  |
+|  | • for inspection free of charge at the office of the authority during business hours |  |
+|  | • for sale at a reasonable price at the office of the authority during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 131(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 131(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM204355"></a>
 
 #### 132 Further provisions relating to fees and levy
 
-(1) Any notice under [section 130](#DLM204353) or [section 131](#DLM204354) may at any time, by notice in the *Gazette*, be amended or revoked by the authority that issued the notice.
+(1) Any notice under [section 130](#DLM204353) or [section 131](#DLM204354) may at any time, by notice, be amended or revoked by the authority that issued the notice.
 
-(2) Every notice under [section 130](#DLM204353) or [section 131](#DLM204354) comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+(2) Every notice under [section 130](#DLM204353) or [section 131](#DLM204354) comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
-(3) A notice under [section 130](#DLM204353) or [131](#DLM204354) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
-(4) Each authority must ensure that an up-to-date version of each notice that the authority has published under [section 130](#DLM204353) or [section 131](#DLM204354) is—
-
-- (a) available on the Internet; and
-- (b) available at the office of the authority during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a photocopy of the notice for a reasonable fee.
+(4) *\[Repealed\]*
 
 (5) Every fee set by an authority under [section 130](#DLM204353), and every levy imposed by an authority under [section 131](#DLM204354), is payable, and recoverable as a debt due, to the authority.
 
 (6) If any fee is payable to an authority under this Act, the Registrar of the authority may decline to do any act, or to permit any act to be done, or to receive any document in respect of which that fee is payable, until the fee is paid.
 
+(7) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1995 No 95 s 128
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* and ensure that an up-to-date version of the relevant notice made under [section 130](#DLM204353) or [131](#DLM204354) is available: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • on the Internet |  |
+|  | • for inspection free of charge at the office of the authority during business hours |  |
+|  | • for sale at a reasonable price at the office of the authority during business hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 132(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 132(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 132(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 132(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 132(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 132(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4091,18 +4290,13 @@ A naming policy must be consistent with—
 
 #### 157H Status of naming policies
 
-A naming policy is—
-
-- (a) not—
-  - (i) a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); or
-  - (ii) a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) not required to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
 <details><summary>Amendment history</summary>
 
-- Section 157H: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 157H: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS193223"></a>
 
@@ -4212,7 +4406,7 @@ Every reference in any enactment to a psychologist or registered psychologist mu
 
 #### 170 Regulations
 
-The Governor-General may, by Order in Council made on the advice of the Minister given after consultation by the Minister with any authority affected by that advice, make regulations for any or all of the following purposes:
+(1) The Governor-General may, by Order in Council made on the advice of the Minister given after consultation by the Minister with any authority affected by that advice, make regulations for any or all of the following purposes:
 
 - (a) regulating the procedure of—
   - (i) all or any authorities:
@@ -4225,6 +4419,24 @@ The Governor-General may, by Order in Council made on the advice of the Minister
   - (iii) for the manner in which the elections are to be conducted:
   - (iv) for the method and procedures for determining the results of the election:
 - (d) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 170(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM205004"></a>
 
@@ -6554,21 +6766,25 @@ An authority may, by an instrument in writing executed as a deed, appoint a pers
 
 #### Psychologists Amendment Act Commencement Order 1996 (SR 1996/121)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health Practitioners Competence Assurance Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Health Practitioners Competence Assurance Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -6583,8 +6799,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 256](../2012/24-search-and-surveillance-act-2012.md#DLM2136997)
 
