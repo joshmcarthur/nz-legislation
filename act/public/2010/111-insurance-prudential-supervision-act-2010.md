@@ -9,17 +9,17 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 7 September 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Reserve Bank of New Zealand.
 
@@ -45,10 +45,23 @@ This Act is the Insurance (Prudential Supervision) Act 2010.
 
 (5) Subsection (4) is subject to subsection (2).
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(3): section 244 brought into force, on 30 September 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/324-insurance-prudential-supervision-act-commencement-order-2010.md#DLM3227005) of the Insurance (Prudential Supervision) Act Commencement Order 2010 (SR 2010/324).
 - Section 2(3): sections 17–35, 37–54, 59, 73(2), (3), 74, 119, Part 3, Part 4, 201–217, 221–229, 241(2), 243, 245–248, Schedule 2, and Parts 2 and 3 of Schedule 3 brought into force, on 1 February 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md#DLM3380905) of the Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010 (SR 2010/446).
+- Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1019,7 +1032,13 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 - (a) have general or specific application:
 - (b) differ according to differences in time or circumstance.
 
-(4) This section is subject to [sections 233 to 236](#DLM3005137) (which provide for general provisions relating to standards).
+(4) This section is subject to [sections 233 to 235](#DLM3005137) (which provide for general provisions relating to standards).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2478313"></a>
 
@@ -1357,7 +1376,13 @@ The Bank must publish its policies in relation to how it acts, or proposes to ac
 - (a) relate to matters that are the same as, or similar to, those that are covered by the proposed solvency standard; and
 - (b) apply to insurers in the home jurisdictions of the overseas insurers to which the proposed solvency standard will apply.
 
-(6) This section is subject to [sections 233 to 236](#DLM3005137) (which provide for general provisions relating to standards).
+(6) This section is subject to [sections 233 to 235](#DLM3005137) (which provide for general provisions relating to standards).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2478344"></a>
 
@@ -2266,6 +2291,24 @@ The following amounts must be credited by a life insurer to a statutory fund:
 - (a) what constitutes income of a statutory fund must be determined in accordance with the regulations; and
 - (b) what constitutes outgoings of a statutory fund must be determined in accordance with the regulations; and
 - (c) what part of an amount of income or outgoings or portion of a liability that is related or referrable to the business of a statutory fund or to a category of business of a statutory fund must be determined in accordance with the regulations.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 103(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3186803"></a>
 
@@ -3463,9 +3506,22 @@ When a scheme is approved under [section 166](#DLM2478525)—
 
 (4) Subsections (1)(b) and (2) are subject to [section 139J(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 170(4): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 170(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3671,6 +3727,24 @@ The provisions of any enactment or agreement requiring any consent, licence, per
 
 (5) The statutory manager in respect of the overseas person is the statutory manager of the body corporate referred to in subsection (1)(a) as if the statutory manager had been appointed under [section 170](#DLM2478531), and the provisions of this subpart apply accordingly.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 185(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1859507"></a>
 
 #### 186 Vesting of property subject to security
@@ -3730,6 +3804,24 @@ If all or any part of any liability of a body corporate formed and registered un
 (2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, reduce the value of 1 or more of the licensed insurer’s contracts of insurance.
 
 (3) The Order in Council may provide for the reduction to be on the terms and subject to the conditions (if any) that are specified in the order.
+
+(4) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 191(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Auditor, actuary, and annual financial statements and records
 
@@ -3820,6 +3912,24 @@ A person holding office as auditor or appointed actuary of a licensed insurer at
 
 - (a) every subsidiary of the insurer, except any subsidiary specified in the order, ceases to be subject to statutory management on the same date as that specified as the date on which, and at the same time as that specified as the time at which, the insurer ceases to be subject to statutory management:
 - (b) the appointment of any person appointed as a statutory manager of every such subsidiary terminates on the date and at the time referred to in paragraph (a).
+
+(4) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 197(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2478555"></a>
 
@@ -4498,31 +4608,44 @@ A person commits an offence if the person fails to comply with an order under [s
 
 (3) The Bank may give a declaration or grant an exemption unconditionally or subject to any conditions that the Bank thinks fit (after taking into account the purposes of this Act and the principles set out in [section 4](#DLM2478124) that are relevant).
 
-(4) The Bank must make a declaration or an exemption available—
+(4) The Bank must make every exemption available—
 
 - (a) for inspection at all reasonable times, free of charge,—
   - (i) at the head office of the Bank; and
   - (ii) on the Bank's Internet site; and
 - (b) for purchase at all reasonable times and at a reasonable price.
 
-(5) The Bank's reasons for giving a declaration or granting an exemption (including why it is appropriate) must be notified with the declaration or exemption.
+(5) The Bank's reasons for giving a declaration or granting an exemption (including why it is appropriate) must be published or notified with the declaration or exemption.
 
 (6) The Bank may amend or revoke a declaration or exemption in the same way as it may be given or granted.
 
 (7) Lloyd's may apply for an exemption on behalf of Lloyd's underwriters.
 
-(8) A declaration—
+(8) A declaration is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(9) *\[Repealed\]*
 
-(9) An exemption is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on their website |  |
+|  | • make it available for inspection free of charge at the head office of the Bank |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | • comply with [section 232(5)](#DLM2478606) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 232(2)(ba): inserted, on 4 September 2013, by [section 13](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865026) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 232(8): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 232(9): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 232(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 232(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 232(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 232(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4532,17 +4655,43 @@ A person commits an offence if the person fails to comply with an order under [s
 
 #### 233 Status of standards
 
-(1) The following are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md):
+The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
 - (a) fit and proper standards:
 - (b) solvency standards.
 
-(2) Fit and proper standards and solvency standards must be presented to the House of Representatives in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in paragraph (a)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a brief description of the nature of the standard and where it is available for inspection and purchase |  |
+|  | • publish it on their website |  |
+|  | • make it available for inspection free of charge at the head office of the Bank |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in paragraph (b)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a brief description of the nature of the standard and where it is available for inspection and purchase |  |
+|  | • publish it on their website |  |
+|  | • make it available for inspection free of charge at the head office of the Bank |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 233(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 233(2): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 233: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4550,22 +4699,13 @@ A person commits an offence if the person fails to comply with an order under [s
 
 #### 234 Public notice of standards
 
-(1) The Bank must give notice of the issue of a fit and proper standard or solvency standard in the *Gazette*.
+<details><summary>Amendment history</summary>
 
-(2) The notice in the *Gazette* must state—
+- Section 234: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-- (a) the name of the standard; and
-- (b) a brief description of the nature of the standard; and
-- (c) where copies of the standard are available for inspection and purchase.
+</details>
 
-(3) The notice in the *Gazette* need not contain the text of the standard.
-
-(4) The Bank must make a fit and proper standard or solvency standard available to the public by making copies of it available—
-
-- (a) for inspection at all reasonable times, free of charge,—
-  - (i) at the head office of the Bank; and
-  - (ii) on the Bank's Internet site; and
-- (b) for purchase at all reasonable times and at a reasonable price.
+*\[Repealed\]*
 
 <a id="DLM3005139"></a>
 
@@ -4581,18 +4721,25 @@ A person commits an offence if the person fails to comply with an order under [s
 
 (3) Any action taken by or on behalf of the Bank before the commencement of this section in consulting persons or representatives of persons on proposed fit and proper standards or solvency standards must be treated as having been taken by the Bank under, and for the purposes of, this section.
 
+(4) However, the Bank is not required to comply with this section in respect of an amendment to a fit and proper standard or solvency standard if, in its opinion, the amendment corrects a minor error or is otherwise of a minor nature.
+
+<details><summary>Amendment history</summary>
+
+- Section 235(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM3005140"></a>
 
 #### 236 Bank may amend, revoke, or replace standard
 
-(1) The Bank may, by a notice signed by the Governor,—
+<details><summary>Amendment history</summary>
 
-- (a) amend or revoke a fit and proper standard or solvency standard:
-- (b) revoke and replace a fit and proper standard or solvency standard.
+- Section 236: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-(2) [Sections 233 to 235](#DLM3005137) apply, with all necessary modifications, for the purposes of subsection (1).
+</details>
 
-(3) However, the Bank is not required to comply with [section 235](#DLM3005139) in respect of an amendment to a fit and proper standard or solvency standard if, in its opinion, the amendment corrects a minor error or is otherwise of a minor nature.
+*\[Repealed\]*
 
 ### Regulations
 
@@ -4657,10 +4804,23 @@ A person commits an offence if the person fails to comply with an order under [s
 
 (7) Any fee or amount payable to the Bank is recoverable by the Bank in any court of competent jurisdiction as a debt due to the Bank.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 237(1)(j): amended, on 4 September 2013, by [section 14(1)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865027) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 237(1)(v): amended, on 4 September 2013, by [section 14(2)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865027) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4693,9 +4853,22 @@ A person commits an offence if the person fails to comply with an order under [s
 - (a) a person that was carrying on insurance business in New Zealand immediately before the commencement of this section; or
 - (b) a friendly society (within the meaning of [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 238(1)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 238(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5141,20 +5314,13 @@ Material incorporated by reference in a specified instrument that expires, is re
 
 <a id="DLM1794811"></a>
 
-#### 7 Application of Legislation Act 2012
+#### 7 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a specified instrument, or to any amendment to, or replacement of, the material.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to a specified instrument that incorporates material by reference.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material incorporated by reference in a specified instrument to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in a specified instrument merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Schedule 1 clause 7(1): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Schedule 1 clause 7(2): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Schedule 1 clause 7(3): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 7: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5510,21 +5676,25 @@ Item relating to the Life Insurance Act 1908 in [Part 2](../1957/87-summary-proc
 
 [Clause 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of Schedule 5: omit “actuarial” and substitute “appointed actuary's”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Insurance (Prudential Supervision) Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Insurance (Prudential Supervision) Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
