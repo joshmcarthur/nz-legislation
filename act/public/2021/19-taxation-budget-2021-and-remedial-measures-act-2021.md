@@ -9,11 +9,19 @@ assent: "2021-05-24"
 
 # Taxation (Budget 2021 and Remedial Measures) Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/19/en/2021-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 24 May 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -34,6 +42,24 @@ This Act is the Taxation (Budget 2021 and Remedial Measures) Act 2021.
 (3) [Section 4](#LMS496033) comes into force on 1 July 2021.
 
 (4) [Sections 8(2) and (4)](#LMS496044), and [9(2)](#LMS496047) come into force on a date appointed by the Governor–General by Order in Council or, if not earlier brought into force, on 1 April 2022.
+
+(5) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(5): inserted, on 28 October 2021, by [regulation 13](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507297) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 <a id="LMS496042"></a>
 
@@ -180,10 +206,22 @@ Sections 8(2) & (4), and 9(2) brought into force
 >
 > The amendments to section 134 made by section 8(2) and (4) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 apply to a financial support debt if the expiry of the seventh day after the due date falls on or after commencement of section 8(2) and (4) of that Act, but do not apply to a financial support debt if the expiry of the seventh day after the due date falls before commencement of those provisions.
 
-**Legislative history**
+**Notes**
 
-2021-05-20 Introduction (Bill 38–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2021-05-24 Royal assent
+This is a consolidation of the Taxation (Budget 2021 and Remedial Measures) Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Inland Revenue Department.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [Part 3](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507298)
