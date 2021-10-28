@@ -9,17 +9,17 @@ assent: "1989-09-25"
 
 # Maori Affairs Restructuring Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 25 September 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -344,15 +344,17 @@ While any land that is for the time being subject to this Part is not in the occ
 
 (1) With the consent of the Minister of Lands, granted upon such terms and conditions as that Minister thinks fit, the chief executive may declare any Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) to be subject to this Part.
 
-(2) Where pursuant to this section any Crown land has been declared to be subject to this Part, the Registrar-General of Land shall, at the request of the chief executive, issue in the name of Her Majesty a certificate of title for an estate in fee simple in the land.
+(2) Where pursuant to this section any Crown land has been declared to be subject to this Part, the Registrar-General of Land shall, at the request of the chief executive, issue in the name of the Sovereign a certificate of title for an estate in fee simple in the land.
 
-(3) Notwithstanding any Act or rule of law to the contrary, the fee simple estate in the land shall not be merged in any other interest possessed by Her Majesty, but shall enure as a separate estate available for the purposes of this Part.
+(3) Notwithstanding any Act or rule of law to the contrary, the fee simple estate in the land shall not be merged in any other interest possessed by the Sovereign, but shall enure as a separate estate available for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 20(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 20(2): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 20(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 20(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 20(3): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -805,7 +807,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 
 (4) If the money available is insufficient to pay the lessee the full amount of the compensation to which the lessee is entitled, the deficiency shall be paid as an advance out of public money appropriated by Parliament or money otherwise available for the purposes of this Part, and the land in respect of which any such advance is made shall be charged with the payment of the amount so advanced, together with interest at a rate to be fixed by the Minister of Finance. Where the land so charged is comprised in 2 or more separate titles, the court, on the application of the chief executive, shall apportion the charge between the lands comprised in the several titles or may exclude from the charge the area or areas comprised in any of those titles.
 
-(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the Registrar-General of Land or the Registrar of Deeds, as the case may be; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) in mortgages over land shall be implied in the memorial.
+(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the Registrar-General of Land or the Registrar of Deeds, as the case may be; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to the Sovereign of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) in mortgages over land shall be implied in the memorial.
 
 (6) The principal money secured under any such memorial of charge shall be due upon a date to be specified in it in that behalf. Interest at the rate fixed in accordance with subsection (4) shall be payable on the dates to be specified in the memorial.
 
@@ -820,6 +822,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 - Section 43(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 43(3): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 43(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 43(5): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 43(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(5): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 43(5): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
@@ -842,7 +845,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 
 (6) All money received by the chief executive from a lessee in respect of improvements, not exceeding in any case the value of those improvements as assessed by the special valuation made by the registered valuer, shall be paid by the chief executive to the outgoing lessee or other person entitled to it in satisfaction of the lessee's claim for compensation.
 
-(7) No person shall have any right of action against Her Majesty or any other person in respect of any delay on the part of the chief executive in disposing of the land comprised in an expired lease, or for failure or delay in collecting from an incoming tenant the value of any improvements, or for its failure to dispose of the land comprised in a lease to the best advantage of an outgoing lessee.
+(7) No person shall have any right of action against the Sovereign or any other person in respect of any delay on the part of the chief executive in disposing of the land comprised in an expired lease, or for failure or delay in collecting from an incoming tenant the value of any improvements, or for its failure to dispose of the land comprised in a lease to the best advantage of an outgoing lessee.
 
 <details><summary>Amendment history</summary>
 
@@ -853,6 +856,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 - Section 44(5): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 44(6): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 44(6): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 44(7): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 44(7): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -1059,15 +1063,18 @@ The rent received in respect of any Crown land that is subject to this Part shal
 (1) Any such charge in respect of which a charging order has been made may, on application by the chief executive, be enforced by the court either—
 
 - (a) by the appointment of a receiver in respect of the land or interest in land; or
-- (b) by the making of an order vesting in Her Majesty either the whole or such part of the land or interest in land as will, in the opinion of the court, be sufficient to satisfy the charge.
+- (b) by the making of an order vesting in the Sovereign either the whole or such part of the land or interest in land as will, in the opinion of the court, be sufficient to satisfy the charge.
 
-(2) Upon the making of an order under paragraph (b) of subsection (1), the land or interest in land affected by the order shall be deemed to be vested in Her Majesty, subject to any estate or interest having priority to the charge, and the charge shall be deemed to be extinguished.
+(2) Upon the making of an order under paragraph (b) of subsection (1), the land or interest in land affected by the order shall be deemed to be vested in the Sovereign, subject to any estate or interest having priority to the charge, and the charge shall be deemed to be extinguished.
 
-(3) Any land that is so vested in Her Majesty may be proclaimed Crown land in the same manner as if it were land acquired by the Crown pursuant to Part 21 of the Maori Affairs Act 1953 and may be administered and dealt with accordingly.
+(3) Any land that is so vested in the Sovereign may be proclaimed Crown land in the same manner as if it were land acquired by the Crown pursuant to Part 21 of the Maori Affairs Act 1953 and may be administered and dealt with accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 56(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 56(1)(b): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 56(2): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 56(3): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -1107,7 +1114,7 @@ The rent received in respect of any Crown land that is subject to this Part shal
 
 (1) In addition to the security by way of charge imposed by or pursuant to the foregoing provisions of this Part, the chief executive may require the lessee of any land that is subject to this Part to give, in respect of any money advanced to the lessee or in respect of any money expended by the chief executive (whether before or after the grant of the lease), such mortgages, assignments, orders, or other securities as the chief executive thinks fit over the lessee's interest in the land or over the stock, chattels, machinery, and implements from time to time on the land, or over the produce of the land or stock, or the money derived from farming operations or otherwise in respect of the land, or over any other real or personal property of the lessee.
 
-(2) Subject to any regulations made for the purposes of this Part, any mortgage, assignment, order, or other security given under this section may be taken in the name of Her Majesty or in the name of the chief executive, and shall be in such form and shall contain such terms and provisions as the chief executive thinks fit.
+(2) Subject to any regulations made for the purposes of this Part, any mortgage, assignment, order, or other security given under this section may be taken in the name of the Sovereign or in the name of the chief executive, and shall be in such form and shall contain such terms and provisions as the chief executive thinks fit.
 
 (3) Subject to any regulations made for the purposes of this Part, any mortgage, assignment, order, or other security under this section may, whether or not the money secured thereby has been repaid, be at any time wholly or partly discharged or cancelled by direction of the chief executive, but not otherwise.
 
@@ -1117,6 +1124,7 @@ The rent received in respect of any Crown land that is subject to this Part shal
 
 - Section 58 heading: amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 58(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 58(2): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 58(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 58(3): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 58(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
@@ -1177,7 +1185,7 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 
 (2) The chief executive may sell, lease, or otherwise dispose of any land, interest, or right acquired under this section, and may from time to time sell or otherwise dispose of any trees, timber, or other substance cut, removed, or taken pursuant to any right so acquired.
 
-(3) Where any land or interest in land has been acquired by the chief executive pursuant to this section, the estate or interest in the land so acquired shall not merge or be deemed to have merged in any other interest possessed by Her Majesty in that land, notwithstanding anything to the contrary in any other Act or in any rule of law, but shall enure as a separate estate or interest.
+(3) Where any land or interest in land has been acquired by the chief executive pursuant to this section, the estate or interest in the land so acquired shall not merge or be deemed to have merged in any other interest possessed by the Sovereign in that land, notwithstanding anything to the contrary in any other Act or in any rule of law, but shall enure as a separate estate or interest.
 
 (4) On the production of a certificate given by or on behalf of the chief executive that any land or interest in land has been acquired by the chief executive pursuant to this section, the Registrar-General of Land must record on the record of title a memorial that the land has been acquired pursuant to this Part, and may, on production of a further certificate, cancel the memorial as to the whole or any part of that land or interest.
 
@@ -1186,6 +1194,7 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 - Section 62 heading: amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 62(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 62(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 62(3): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 62(3): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 62(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 62(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
@@ -1254,7 +1263,7 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 
 (3) For the purposes of this section, the term **occupier**, in relation to land subject to this Part, means the person whose occupation of the land has been approved by the chief executive and, in relation to any other land, means the owner or lessee or other lawful occupier of the land.
 
-(4) The chief executive by his or her officers, workmen, and others by the chief executive's direction, may enter on any land for the purpose of examining or repairing any waterworks under the control of the chief executive. In exercising the powers under this subsection, the chief executive and any person acting under the direction of the chief executive shall do as little damage as possible and, whenever practicable, shall give notice to the occupier of the land before any such entry. Any loss or damage suffered by the owner or occupier of any land by reason of any such damage shall be compensated by the payment of such amount as may be agreed upon between the chief executive and the owner or occupier or, in default of agreement, as may be determined by arbitration under the Arbitration Act 1996.
+(4) The chief executive by his or her officers, workmen, and others by the chief executive's direction, may enter on any land for the purpose of examining or repairing any waterworks under the control of the chief executive. In exercising the powers under this subsection, the chief executive and any person acting under the direction of the chief executive shall do as little damage as possible and, whenever practicable, shall give notice to the occupier of the land before any such entry. Any loss or damage suffered by the owner or occupier of any land by reason of any such damage shall be compensated by the payment of such amount as may be agreed upon between the chief executive and the owner or occupier or, in default of agreement, as may be determined by arbitration under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276).
 
 (5) The chief executive may from time to time by notice in the *Gazette* declare any area to be a water area for the purposes of this section (being land on which waterworks are erected or are intended to be erected for the supply of water to that land), and the area so declared may from time to time be added to or reduced by an amending notice. The provisions of [section 22](#DLM170463) shall apply to any notice under this subsection.
 
@@ -1464,11 +1473,12 @@ Where in the opinion of the chief executive it would be advisable to use any lan
 
 #### 77 Validity of contracts made by chief executive
 
-All contracts and decisions made by the chief executive in respect of any land that is subject to this Part shall be as effective as if the land were vested in Her Majesty.
+All contracts and decisions made by the chief executive in respect of any land that is subject to this Part shall be as effective as if the land were vested in the Sovereign.
 
 <details><summary>Amendment history</summary>
 
 - Section 77 heading: amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 77: editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 77: amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -1667,7 +1677,7 @@ the chief executive may from time to time authorise the making of advances out o
 
 #### 86A Provisional registration of mortgages to Crown or State Loan Department
 
-(1) This section shall apply in any case where a memorandum of mortgage to Her Majesty or to a State Loan Department affecting any area of Maori freehold land, or a memorandum of lease or other disposition of any such land, cannot be immediately registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by reason of the fact that any order of the court constituting the title to that land has not been so registered.
+(1) This section shall apply in any case where a memorandum of mortgage to the Sovereign or to a State Loan Department affecting any area of Maori freehold land, or a memorandum of lease or other disposition of any such land, cannot be immediately registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by reason of the fact that any order of the court constituting the title to that land has not been so registered.
 
 (2) In any case to which this section applies, the Registrar of the court, on request made by or on behalf of the mortgagee, shall forward to the Registrar-General of Land a certificate under his or her hand setting forth with respect to the land the following particulars:
 
@@ -1685,8 +1695,8 @@ the chief executive may from time to time authorise the making of advances out o
 
 (6) On the registration of a certificate under this section, no instrument in respect of the land referred to in the certificate shall thereafter be registered except—
 
-- (a) a mortgage or memorial of charge in favour of Her Majesty or of a State Loan Department; or
-- (b) an order made by the court creating or evidencing a charge in favour of Her Majesty or of a State Loan Department; or
+- (a) a mortgage or memorial of charge in favour of the Sovereign or of a State Loan Department; or
+- (b) an order made by the court creating or evidencing a charge in favour of the Sovereign or of a State Loan Department; or
 - (c) an order of the court or other instrument (including a lease instrument) transferring, transmitting, or otherwise conferring title to or on any person who has executed any such mortgage or whose interest in the land is subject to any such charge; or
 - (d) an instrument evidencing the discharge of any such mortgage or charge or any dealing with it.
 
@@ -1701,11 +1711,14 @@ the chief executive may from time to time authorise the making of advances out o
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 20 June 1991, by section 4 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
+- Section 86A(1): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 86A(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(6)(a): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 86A(6)(b): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 86A(6)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(8)(a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -1765,7 +1778,25 @@ provided that no such land or premises shall be sold without the consent of the 
 
 #### 89 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 89(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM170933"></a>
 
@@ -1917,21 +1948,25 @@ This Act may be cited as the [Maori Affairs Restructuring Amendment Act 1996](..
 
 (3) Notwithstanding subsection (2), no money advanced before the commencement of this Act under section 86 of the principal Act shall, after the commencement of this Act, be readvanced under section 85(6) of the principal Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maori Affairs Restructuring Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Affairs Restructuring Act 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
