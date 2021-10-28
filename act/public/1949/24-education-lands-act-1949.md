@@ -9,17 +9,17 @@ assent: "1949-10-19"
 
 # Education Lands Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/24-education-lands-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/24-education-lands-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/24-education-lands-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/24/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/24-education-lands-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/24-education-lands-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/24-education-lands-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/24/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 28 October 2021
 
 **Assent:** 20 October 1949
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Education.
 
@@ -263,17 +263,29 @@ Subject to the terms of any trust affecting those reserves, the trustees may out
 
 (1) Subject to the terms of any trust affecting those reserves, the trustees of any high school may sell, either together or in parcels, all or any part of the high school reserves vested in them, or may exchange those reserves or any part thereof under [section 14](#DLM258266).
 
-(2) Notwithstanding anything contained in this Act or in any other Act or in any rule of law, it shall be lawful and be deemed always to have been lawful for the trustees, by private treaty or otherwise, to transfer to Her Majesty the Queen, with or without consideration or for an inadequate consideration, any high school reserve held by them freed and discharged from all trusts and reservations affecting the same. Any land transferred to Her Majesty under this subsection shall thereupon be deemed to be Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+(2) Notwithstanding anything contained in this Act or in any other Act or in any rule of law, it shall be lawful and be deemed always to have been lawful for the trustees, by private treaty or otherwise, to transfer to the Sovereign, with or without consideration or for an inadequate consideration, any high school reserve held by them freed and discharged from all trusts and reservations affecting the same. Any land transferred to the Sovereign under this subsection shall thereupon be deemed to be Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
 1928 No 33 s 17; 1948 No 61 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM258258"></a>
 
 #### 10 High school reserves to be sold by auction, tender, or application and ballot
 
-Except in the case of a sale to Her Majesty the Queen under subsection (2) of the last preceding section, every sale of a high school reserve shall be made by public auction, public tender, or public application and ballot at a price fixed by a special government valuation of the land, and at least 2 months' notice of the intended sale or ballot shall be publicly notified by advertisement in 1 or more newspapers circulating in the land district, and also in the capital town of the provincial district, wherein the reserves are situated.
+Except in the case of a sale to the Sovereign under subsection (2) of the last preceding section, every sale of a high school reserve shall be made by public auction, public tender, or public application and ballot at a price fixed by a special government valuation of the land, and at least 2 months' notice of the intended sale or ballot shall be publicly notified by advertisement in 1 or more newspapers circulating in the land district, and also in the capital town of the provincial district, wherein the reserves are situated.
 
 1928 No 33 s 10; 1948 No 61 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 10: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM258259"></a>
 
@@ -310,18 +322,26 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 #### 13 Certain high school reserves and endowments to vest in the Crown
 
-(1) Notwithstanding anything contained in any other Act or in any deed or other instrument, the several parcels of land specified in [Schedule 1](#DLM258287) shall as from the commencement of this Act be deemed to have ceased to be high school reserves, and shall vest in Her Majesty the Queen as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), freed and discharged from all trusts and reservations affecting the same, but subject to all leases, encumbrances, liens, or easements to which they are subject at the commencement of this Act.
+(1) Notwithstanding anything contained in any other Act or in any deed or other instrument, the several parcels of land specified in [Schedule 1](#DLM258287) shall as from the commencement of this Act be deemed to have ceased to be high school reserves, and shall vest in the Sovereign as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), freed and discharged from all trusts and reservations affecting the same, but subject to all leases, encumbrances, liens, or easements to which they are subject at the commencement of this Act.
 
 (2) The provisions of every other enactment in force at the commencement of this Act conferring on the trustees of any high school any powers with respect to any land, or providing for the payment to high school trustees of the income of or proceeds of the sale of any land, shall, as from the commencement of this Act, cease to apply with respect to any land specified in [Schedule 1](#DLM258287).
 
-(3) All moneys and investments of moneys derived from endowments and vested in any high school trustees at the commencement of this Act shall be deemed to be vested in Her Majesty the Queen, freed from all trusts and reservations affecting the same. The trustees shall do all such things as are necessary or as the Minister of Finance may direct to be done for the purpose of securing that all moneys to which this subsection relates shall be paid into the Public Account, and that all investments to which this subsection relates shall be transferred into the name of Her Majesty.
+(3) All moneys and investments of moneys derived from endowments and vested in any high school trustees at the commencement of this Act shall be deemed to be vested in the Sovereign, freed from all trusts and reservations affecting the same. The trustees shall do all such things as are necessary or as the Minister of Finance may direct to be done for the purpose of securing that all moneys to which this subsection relates shall be paid into the Public Account, and that all investments to which this subsection relates shall be transferred into the name of the Sovereign.
 
 (4) For the purposes of the last preceding subsection, the term **endowment** means—
 
-- (a) any land granted by or on behalf of Her Majesty and vested in the trustees of a high school as a high school reserve:
+- (a) any land granted by or on behalf of the Sovereign and vested in the trustees of a high school as a high school reserve:
 - (b) any land acquired by the trustees as a high school reserve from grants from the public revenue or from the proceeds of the sale of any land granted to or acquired by them as aforesaid:
 - (c) any land acquired by the trustees in exchange for any other land granted to or acquired by them as aforesaid:
 - (d) any land acquired by the trustees from income derived from any land granted to or acquired by them as aforesaid.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 13(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 13(4)(a): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM258265"></a>
 
@@ -333,7 +353,7 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 (1) In this section the term **trustees** means all incorporated bodies in which is vested, or which have the control of, any land set apart by way of endowment for any university, agricultural college, school of agriculture, high school, or other school, or for the purposes of primary or secondary or university education; and in the case of land vested in the Crown means the Governor-General.
 
-(2) The Governor-General may from time to time, in the name and on behalf of Her Majesty, grant to any trustees any Crown land or land vested in or acquired by the Crown in exchange for the whole or any portion of any endowment or reserve or other land vested in the trustees as such, and may give (out of moneys appropriated by Parliament for the purpose) or receive any money by way of equality of exchange.
+(2) The Governor-General may from time to time, in the name and on behalf of the Sovereign, grant to any trustees any Crown land or land vested in or acquired by the Crown in exchange for the whole or any portion of any endowment or reserve or other land vested in the trustees as such, and may give (out of moneys appropriated by Parliament for the purpose) or receive any money by way of equality of exchange.
 
 (3) Any trustees, with the sanction of the Governor-General, may exchange any endowment or reserve or other land vested in them as such for any other land held in fee simple in New Zealand; and may give (out of any money in their hands applicable for that purpose) or receive any money by way of equality of exchange.
 
@@ -355,6 +375,7 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 16 October 1957, pursuant to section 3(2)(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
+- Section 14(2): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -362,30 +383,47 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 #### 15 Vesting of land in university, etc, for educational purposes, and varying of educational trusts
 
-(1) The Governor-General may, by Order in Council, declare that any land for the time being vested in Her Majesty for an educational purpose shall be vested in any university, agricultural college, board, high school trustees, kindergarten association or union, or other incorporated body named in the order, to be held upon trust for the same educational purpose as that for which the land was vested in Her Majesty; and thereupon the land shall be deemed to have been transferred to the body concerned in trust for the purpose specified in the order.
+(1) The Governor-General may, by Order in Council, declare that any land for the time being vested in the Sovereign for an educational purpose shall be vested in any university, agricultural college, board, high school trustees, kindergarten association or union, or other incorporated body named in the order, to be held upon trust for the same educational purpose as that for which the land was vested in the Sovereign; and thereupon the land shall be deemed to have been transferred to the body concerned in trust for the purpose specified in the order.
 
 (2) The Registrar-General of Land, on registration of any Order in Council under the last preceding subsection, shall make all necessary endorsements on the record of title in respect of the land, or, if no such record has been issued, shall on the completion of such surveys (if any) as may be necessary, issue a record of title in the name of the body concerned.
 
-(3) The Minister may from time to time, by notice in the *Gazette*, grant permission on such terms and for such period as he thinks fit to any kindergarten association to use for the purposes of a kindergarten, or to any playcentre association to use for the purposes of a playcentre, any land vested in Her Majesty for the purposes of pre-school education.
+(3) The Minister may from time to time, by notice in the *Gazette*, grant permission on such terms and for such period as he thinks fit to any kindergarten association to use for the purposes of a kindergarten, or to any playcentre association to use for the purposes of a playcentre, any land vested in the Sovereign for the purposes of pre-school education.
 
-(4) The Minister may from time to time, by notice in the *Gazette*, grant permission on such terms and for such period as he thinks fit to any university, agricultural college, school of agriculture, board, high school trustees, or body of persons (whether incorporated or not) to use for educational purposes any land vested in Her Majesty for educational purposes.
+(4) The Minister may from time to time, by notice in the *Gazette*, grant permission on such terms and for such period as he thinks fit to any university, agricultural college, school of agriculture, board, high school trustees, or body of persons (whether incorporated or not) to use for educational purposes any land vested in the Sovereign for educational purposes.
 
-(5) The Governor-General may from time to time, by Order in Council published in the *Gazette*, vary the trusts on which any land is for the time being held by Her Majesty for educational purposes, and may in like manner declare any such land which is not required for the purposes for which it is held to be Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), freed and discharged from every educational trust affecting the same.
+(5) The Governor-General may from time to time, by Order in Council published in the *Gazette*, vary the trusts on which any land is for the time being held by the Sovereign for educational purposes, and may in like manner declare any such land which is not required for the purposes for which it is held to be Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), freed and discharged from every educational trust affecting the same.
 
 (6) The Registrar-General of Land, on registration of any Order in Council under the last preceding subsection shall make all necessary endorsements on any record of title in respect of the land, or, in the case of an order declaring any such land to be Crown land, shall, subject to the provisions of [section 17](#DLM258278), cancel any record of title in respect of the land.
 
+(7) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1948 No 61 s 9
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 15(1): replaced, on 13 December 1979, by section 3(1) of the Education Lands Amendment Act 1979 (1979 No 86).
+- Section 15(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 15(1): amended, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 15(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(3): replaced, on 4 July 1975, by section 5 of the Education Lands Amendment Act 1975 (1975 No 12).
+- Section 15(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 15(4): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 15(4): amended, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 15(4): amended, on 16 October 1957, pursuant to section 3(2)(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
+- Section 15(5): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 15(5): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 15(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -393,7 +431,7 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 #### 16 Provisions of Land Act 1948 as to renewals of leases to apply to leases of land transferred to or vested in the Crown
 
-(1) Where any land that is transferred to or vested in Her Majesty under this Act is subject to a lease which is current at the date of transfer or vesting, and the lessee thereunder has a perpetual right of renewal,—
+(1) Where any land that is transferred to or vested in the Sovereign under this Act is subject to a lease which is current at the date of transfer or vesting, and the lessee thereunder has a perpetual right of renewal,—
 
 - (a) the lease shall be deemed to be a lease within the meaning of subsection (1) of [section 122](../1948/64-land-act-1948.md#DLM252438) of the Land Act 1948; and
 - (b) notwithstanding anything in any other Act or in any deed or other instrument, the holder of the lease shall be entitled to a renewal lease, which shall be a renewable lease under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), and the renewal rent shall be determined in accordance with the provisions of [section 125](../1948/64-land-act-1948.md#DLM252462) and [Part 8](../1948/64-land-act-1948.md#DLM252478) of that Act, and not otherwise; and
@@ -404,6 +442,7 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 25 October 1960, by section 3(1) of the Education Lands Amendment Act 1960 (1960 No 57).
+- Section 16(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 16(2): amended, on 1 January 1970, pursuant to [section 28(3)](../1969/141-public-bodies-leases-act-1969.md#DLM395424) of the Public Bodies Leases Act 1969 (1969 No 141).
 
 </details>
@@ -412,13 +451,14 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 #### 17 Cancellation of record of title in respect of land transferred to or vested in the Crown
 
-(1) Every record of title in respect of any land transferred to or vested in Her Majesty under any of the provisions of this Act or declared to be Crown land under subsection (5) of [section 15](#DLM258268) which is not subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, shall, without further authority than this subsection, be cancelled by the Registrar-General of Land. Where any such land is subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, the Registrar-General of Land shall, without further authority than this subsection, make all necessary endorsements on any record of title in respect of the land, and the record shall enure in the name of Her Majesty until the expiration or sooner determination of the lease and shall then be cancelled by the Registrar-General of Land.
+(1) Every record of title in respect of any land transferred to or vested in the Sovereign under any of the provisions of this Act or declared to be Crown land under subsection (5) of [section 15](#DLM258268) which is not subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, shall, without further authority than this subsection, be cancelled by the Registrar-General of Land. Where any such land is subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, the Registrar-General of Land shall, without further authority than this subsection, make all necessary endorsements on any record of title in respect of the land, and the record shall enure in the name of the Sovereign until the expiration or sooner determination of the lease and shall then be cancelled by the Registrar-General of Land.
 
 (2) No cancellation of a record of title under this section shall in any way affect the rights of any person entitled to any lease, encumbrance, lien, or easement in existence at the time of the cancellation over the land comprised in the record of title.
 
 <details><summary>Amendment history</summary>
 
 - Section 17 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 17(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 17(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -428,11 +468,12 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 #### 18 Director-General of Lands may certify transfers to Crown
 
-Transfers of land to Her Majesty the Queen under any of the provisions of this Act shall be certified as correct for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by the Director-General of Lands, and any such transfer so certified may be accepted for registration under that Act.
+Transfers of land to the Sovereign under any of the provisions of this Act shall be certified as correct for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by the Director-General of Lands, and any such transfer so certified may be accepted for registration under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 18 heading: amended (with effect on 1 April 1987), on 1 July 1987, pursuant to section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 18: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 18: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18: amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 
@@ -888,21 +929,25 @@ The enactments specified in [Schedule 2](#DLM258299) are hereby amended in the m
 
 *Amendment(s) incorporated in the [Act(s)](../../local/1882/11-napier-high-school-act-1882.md#DLM15910)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Education Lands Act 1949 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Education Lands Act 1949 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
