@@ -9,11 +9,17 @@ assent: "2018-12-18"
 
 # New Plymouth District Council (Waitara Lands) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/local/2018/2/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/local/2018/2/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 18 December 2018
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <a id="DLM6961715"></a>
 
@@ -1432,7 +1438,25 @@ The Council must—
 - (b) any holder of a registered lease of the land has consented in writing to the Order in Council being made; and
 - (c) the Council has consulted Te Kōwhatu Tū Moana and the Board (and TRC, if the land was subject to the [Waitara Harbour Act 1940](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md)).
 
+(5A) An order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (6) In this section, **Minister** has the same meaning as in [section 5(1)](../../public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 63(5A): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6961846"></a>
 
@@ -2731,16 +2755,22 @@ No act or proceeding of the Board is invalid merely because—
 | --- | --- | --- |
 | Block LVIII Town of Waitara East | 1.2216 | Part TNH1/1238 |
 
-**Legislative history**
+**Notes**
 
-2016-09-14 Introduction (Bill 174–1)
+### 1 General
 
-2016-09-21 First reading and referral to Māori Affairs Committee
+This is a consolidation of the New Plymouth District Council (Waitara Lands) Act 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2017-08-02 Reported from Māori Affairs Committee (Bill 174–2)
+### 2 Legal status
 
-2017-08-09 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2018-12-12 Committee of the whole House, third reading
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2018-12-18 Royal assent
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
