@@ -9,13 +9,13 @@ assent: "1908-09-25"
 
 # Declaratory Judgments Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/220-declaratory-judgments-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/220/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/220-declaratory-judgments-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/220/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 25 September 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Justice.
 
@@ -37,14 +37,15 @@ No action or proceeding in the High Court shall be open to objection on the grou
 
 #### 3 Declaratory orders on originating summons
 
-Where any person has done or desires to do any act the validity, legality, or effect of which depends on the construction or validity of any statute, or any regulation made by the Governor-General in Council under statutory authority, or any bylaw made by a local authority, or any deed, will, or document of title, or any agreement made or evidenced by writing, or any memorandum or articles of association of any company or body corporate, or any instrument prescribing the powers of any company or body corporate; or
+Where any person has done or desires to do any act the validity, legality, or effect of which depends on the construction or validity of any legislation, or any deed, will, or document of title, or any agreement made or evidenced by writing, or any memorandum or articles of association of any company or body corporate, or any instrument prescribing the powers of any company or body corporate; or
 
-Where any person claims to have acquired any right under any such statute, regulation, bylaw, deed, will, document of title, agreement, memorandum, articles, or instrument, or to be in any other manner interested in the construction or validity thereof,—
+Where any person claims to have acquired any right under any such legislation, deed, will, document of title, agreement, memorandum, articles, or instrument, or to be in any other manner interested in the construction or validity thereof,—
 
-such person may apply to the High Court by originating summons  for a declaratory order determining any question as to the construction or validity of such statute, regulation, bylaw, deed, will, document of title, agreement, memorandum, articles, or instrument, or of any part thereof.
+such person may apply to the High Court by originating summons  for a declaratory order determining any question as to the construction or validity of such legislation, deed, will, document of title, agreement, memorandum, articles, or instrument, or of any part thereof.
 
 <details><summary>Amendment history</summary>
 
+- Section 3: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - The words “returnable in the said Court” were omitted by section 2 Declaratory Judgments Amendment Act 1966 (1966 No 57).
 
 </details>
@@ -117,7 +118,7 @@ Subject to any decision of the Supreme Court, any decision of the Court of Appea
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “Supreme Court” for the words “Privy Council”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 12 was amended, as from 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “Supreme Court” for the words “Privy Council”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 
 </details>
 
@@ -127,17 +128,19 @@ Subject to any decision of the Supreme Court, any decision of the Court of Appea
 
 The costs of any action, summons, or appeal under this Act shall be in the discretion of the Court, and the Court may in the exercise of that discretion order the whole or any part of those costs to be paid by any party, although successful in the action, summons, or appeal, and may in any case direct that costs awarded to any party shall be taxed either as between party and party or as between solicitor and party.
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Declaratory Judgments Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Declaratory Judgments Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
