@@ -10,9 +10,9 @@ gazetted: "1998-12-10"
 
 # Fisheries (Kaimoana Customary Fishing) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2019-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2019
+**Version as at:** 28 October 2021
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 7th day of December 1998
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -504,11 +504,31 @@ As soon as practicable after submissions have been made in accordance with [regu
 
 (3) Non-compliance with any time period specified in [regulation 28](#DLM268657) or in this regulation does not prevent the Minister approving a bylaw in accordance with this regulation.
 
-(4) On approving the imposition of a bylaw in a mātaitai reserve under subclause (2), the Minister must, as soon as practicable after approving such a bylaw, publish the approved bylaw in the *Gazette*.
+(4) On approving the imposition of a bylaw in a mātaitai reserve under subclause (2), the Minister must insert in it the date on which it takes effect.
 
 (5) On rejecting the imposition of a bylaw in a mātaitai reserve under subclause (2), the Minister must notify the Tangata Kaitiaki/Tiaki of his or her decision.
 
-(6) Any bylaw approved under this regulation takes effect from a date specified in the approved bylaw published in the *Gazette*.
+(6) A bylaw approved under this regulation is secondary legislation (*see*—
+
+- (a) [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements; and
+- (b) [section 186(6)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 for how the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) applies to the bylaws.)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (6)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(4): amended, on 28 October 2021, by [regulation 41(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509172) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 29(6): replaced, on 28 October 2021, by [regulation 41(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509172) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM268659"></a>
 
@@ -558,8 +578,10 @@ The Minister must provide to any Tangata Kaitiaki/Tiaki such information and ass
 
 (4) After developing a management strategy or after assessing whether existing bylaws are consistent with that strategy, the Minister may—
 
-- (a) cancel or amend, by notice in the *Gazette*, any inconsistent bylaws; and
+- (a) cancel or amend any inconsistent bylaws; and
 - (b) require the Tangata Kaitiaki/Tiaki, by notice in writing, to observe the management strategy until such time as the Minister, after consultation with the tangata whenua, is satisfied that any fisheries resources are being managed in accordance with the principles of sustainable utilisation of those fisheries resources.
+
+(4A) A cancellation or an amendment made under subclause (4)(a) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) If the Minister requires the Tangata Kaitiaki/Tiaki to observe a management strategy under subclause (3), no restriction or prohibition or bylaws may be made under [regulation 28](#DLM268657) that are inconsistent with that management strategy.
 
@@ -576,6 +598,23 @@ The Minister must provide to any Tangata Kaitiaki/Tiaki such information and ass
 - (b) the appointment of any new Tangata Kaitiaki/Tiaki under subclause (7).
 
 (9) A cancellation or appointment notified under subclause (7) takes effect from a date to be specified in the *Gazette* notice under that subclause.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulations 34(4)(a): amended, on 28 October 2021, by [regulation 42(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506814) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulations 34(4A): inserted, on 28 October 2021, by [regulation 42(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506814) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 ### Accountability mechanisms
 
@@ -900,25 +939,29 @@ Wellington
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 December 1998.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Kaimoana Customary Fishing) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Kaimoana Customary Fishing) Regulations 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 41](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509172), [42](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506814)
 
 Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019 (2019 No 19): [section 131](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16984)
 
