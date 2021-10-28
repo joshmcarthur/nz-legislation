@@ -9,17 +9,17 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 22 July 1991
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -1877,11 +1877,17 @@ Every person who exercises or carries out functions, powers, or duties, or is re
 
 #### 23 Other legal requirements not affected
 
-(1) Compliance with this Act does not remove the need to comply with all other applicable Acts, regulations, bylaws, and rules of law.
+(1) Compliance with this Act does not remove the need to comply with all other applicable legislation and other rules of law.
 
 (2) The duties and restrictions described in this Part shall only be enforceable against any person through the provisions of this Act; and no person shall be liable to any other person for a breach of any such duty or restriction except in accordance with the provisions of this Act.
 
 (3) Nothing in subsection (2) limits or affects any right of action which any person may have independently of the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM232533"></a>
 
@@ -3296,14 +3302,28 @@ the authority shall hold the hearing in public (unless permitted to do otherwise
 
 #### 39A Accreditation
 
-The Minister must—
+(1) The Minister must—
 
 - (a) approve a qualification or qualifications establishing a person's accreditation; and
-- (b) notify each qualification in the *Gazette*.
+- (b) give notice of each qualification.
+
+(2) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 39A: inserted, on 10 August 2005, by [section 21](../2005/87-resource-management-amendment-act-2005.md#DLM359953) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 39A(1)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3893,12 +3913,25 @@ In this Act, unless the context requires another meaning,—
 - (b) to any specified district or region of any local authority; or
 - (c) to any specified part of New Zealand.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 20 May 2003, by [section 18](../2003/23-resource-management-amendment-act-2003.md#DLM195956) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 43(1)(a): amended, on 10 August 2005, by [section 27](../2005/87-resource-management-amendment-act-2005.md#DLM359965) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43(2)(da): inserted, on 19 April 2017, by [section 28(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669191) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43(4): inserted, on 19 April 2017, by [section 28(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669191) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 43(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4000,7 +4033,7 @@ In this Act, unless the context requires another meaning,—
 
 (4) For the purposes of subsection (3), a rule or resource consent is more lenient than a standard if it permits or authorises an activity that the standard prohibits or restricts.
 
-(5) A land use consent or a subdivision consent granted under the district rules before the date on which a national environmental standard is notified in the *Gazette* prevails over the standard.
+(5) A land use consent or a subdivision consent granted under the district rules before the date on which a national environmental standard is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) prevails over the standard.
 
 (6) The following permits and consents prevail over a national environmental standard:
 
@@ -4009,10 +4042,10 @@ In this Act, unless the context requires another meaning,—
 
 (6A) Subsection (6) applies—
 
-- (a) if those permits or consents are granted before the date on which a relevant national environmental standard is notified in the *Gazette*:
+- (a) if those permits or consents are granted before the date on which a relevant national environmental standard is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104):
 - (b) until a review of the conditions of the permit or consent under [section 128(1)(ba)](#DLM235230) results in some or all of the standard prevailing over the permit or consent.
 
-(7) This subsection applies to a resource consent not covered by subsection (5) or (6). The consent prevails over a national environmental standard if the application giving rise to the consent was the subject of a decision on whether to notify it before the date on which the standard is notified in the *Gazette*. However, the consent does not prevail if the standard expressly provides otherwise.
+(7) This subsection applies to a resource consent not covered by subsection (5) or (6). The consent prevails over a national environmental standard if the application giving rise to the consent was the subject of a decision on whether to notify it before the date on which the standard is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104). However, the consent does not prevail if the standard expressly provides otherwise.
 
 (8) *\[Repealed\]*
 
@@ -4023,10 +4056,13 @@ In this Act, unless the context requires another meaning,—
 - Section 43B: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43B(3): replaced, on 19 April 2017, by [section 30(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669193) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43B(5): replaced, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43B(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 43B(5): amended, on 19 April 2017, by [section 30(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669193) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43B(6): replaced, on 19 April 2017, by [section 30(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669193) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43B(6A): inserted, on 19 April 2017, by [section 30(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669193) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 43B(6A)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 43B(7): replaced, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43B(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 43B(8): repealed, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4328,12 +4364,13 @@ A national environmental standard for an activity that is a discharge may descri
 
 (7) If the Minister decides, after consulting as required by subsection (3), to recommend that regulations on the same subject matter as that consulted on be made under any of [sections 360 to 360C](#DLM239372), the consultation under subsection (3) satisfies the requirement to consult the public and iwi authorities in relation to those regulations.
 
-(8) A national policy statement prepared in accordance with this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(8) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 46A: replaced, on 19 April 2017, by [section 37](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 46A(7): amended, on 1 July 2020, by [section 14](../2020/30-resource-management-amendment-act-2020.md#LMS259111) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 46A(8): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4519,16 +4556,31 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (3) The Minister must, as soon as practicable after a national policy statement has been approved,—
 
-- (a) publish in the *Gazette* the Order in Council approving the statement; and
+- (a) issue the statement by having it published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
 - (b) publicly notify the statement and the report in whatever form he or she thinks appropriate and send a copy to every local authority; and
-- (c) provide every person who made a submission on the statement with a summary of the recommendations and a summary of the Minister’s decision on the recommendations (including reasons for not adopting any recommendations); and
-- (d) present a copy of the statement to the House of Representatives.
+- (c) provide every person who made a submission on the statement with a summary of the recommendations and a summary of the Minister’s decision on the recommendations (including reasons for not adopting any recommendations).
+- (d) *\[Repealed\]*
 
-(4) Orders in Council made under this section—
+(4) A national policy statement under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (c) are not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+(5) That Act applies as if—
+
+- (a) the Minister were the maker of the national policy statement; and
+- (b) the national policy statement were made when the Order in Council under subsection (2) is made.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice of it (see [section 2AB](#DLM7471351)) |  |
+|  | • publish it in whatever form the maker thinks appropriate |  |
+|  | • publish the Order in Council made under subsection (2) in the *Gazette* |  |
+|  | • comply with subsection (3) and [section 54(1)](#DLM233371) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4539,9 +4591,11 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 - Section 52(1)(a): amended, on 19 April 2017, by [section 44(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 52(3)(a): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 52(3)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 52(3)(c): replaced, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 52(4): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 52(3)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4553,10 +4607,40 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (2) The Minister may, without using a process referred to in subsection (1), amend a national policy statement if the amendment is of minor effect or corrects a minor error.
 
+(3) A change, revocation, or amendment under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice of it (see [section 2AB](#DLM7471351)) |  |
+|  | • publish it in whatever form the maker thinks appropriate |  |
+|  | • publish the Order in Council made under [section 52(2)](#DLM233367) in the *Gazette* |  |
+|  | • comply with [sections 52(3)](#DLM233367) and [54(1)](#DLM233371) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice of it (see [section 2AB](#DLM7471351)) |  |
+|  | • publish it in whatever form the maker thinks appropriate |  |
+|  | • comply with [section 54(1)](#DLM233371) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 53(1): amended, on 10 August 2005, by [section 34](../2005/87-resource-management-amendment-act-2005.md#DLM359982) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 53(2): inserted, on 4 September 2013, by [section 11](../2013/63-resource-management-amendment-act-2013.md#DLM5463510) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4564,11 +4648,19 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 #### 54 Publication of national policy statements
 
-When a national policy statement is issued, reviewed, changed, or revoked, the Minister shall—
+(1) When a national policy statement is issued, changed, or revoked, the Minister must send a copy of the statement, change, or revocation to every local authority.
 
-- (a) publish the statement, review, change, or revocation in whatever form he or she thinks appropriate; and
-- (b) send a copy of it to every local authority; and
-- (c) give public notice of its issue, review, change, or revocation.
+(2) When a national policy statement is reviewed, the Minister must—
+
+- (a) publish the review in whatever form the Minister thinks appropriate; and
+- (b) send a copy of the review to every local authority; and
+- (c) give public notice of the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM233372"></a>
 
@@ -4641,14 +4733,21 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 #### 57 Preparation of New Zealand coastal policy statements
 
-(1) There shall at all times be at least 1 New Zealand coastal policy statement prepared and recommended by the Minister of Conservation using one of the processes referred to in [section 46A(3)](#DLM233349), as if references in [sections 46 to 52](#DLM233346) to the Minister were references to the Minister of Conservation and references to a national policy statement were references to a New Zealand coastal policy statement.
+(1) There shall at all times be at least 1 New Zealand coastal policy statement prepared, recommended, and issued by the Minister of Conservation using one of the processes referred to in [section 46A(3)](#DLM233349), as if references in [sections 46 to 52](#DLM233346) to the Minister were references to the Minister of Conservation and references to a national policy statement were references to a New Zealand coastal policy statement.
 
 (2) [Sections 53](#DLM233369), [54](#DLM233371), and [55](#DLM233372), with all necessary modifications, apply to a New Zealand coastal policy statement as if it were a national policy statement and as if references in those sections to the Minister were references to the Minister of Conservation.
 
+(3) For the status under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) of—
+
+- (a) a New Zealand coastal policy statement, *see* [section 52(4)](#DLM233367):
+- (b) a change or amendment to, or revocation of, a New Zealand coastal policy statement, *see* [section 53(3)](#DLM233369).
+
 <details><summary>Amendment history</summary>
 
+- Section 57(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 57(1): amended, on 19 April 2017, by [section 47](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132636) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 57(1): amended, on 10 August 2005, by [section 36](../2005/87-resource-management-amendment-act-2005.md#DLM359985) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 57(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4817,13 +4916,28 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 - (a) approve a national planning standard after changing the draft in the manner that the Minister thinks fit; or
 - (b) withdraw all or part of a draft national planning standard and give public notice of the withdrawal, including the reasons for the withdrawal.
 
-(3) The Minister must give notice of the approval of a national planning standard in the *Gazette*.
+(3) National planning standards under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(4) National planning standards are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give notice of its approval in the *Gazette* |  |
+|  | • give public notice of its approval (see [section 2AB](#DLM7471351)) |  |
+|  | • comply with [section 58F](#DLM7236201) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 58E: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58E(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58E(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4833,7 +4947,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 (1) The Minister must ensure that—
 
-- (a) public notice is given of the approval of a national planning standard; and
+- (a) *\[Repealed\]*
 - (b) all national planning standards are published together in an integrated format that will assist the implementation of the national planning standards; and
 - (c) copies of all national planning standards are provided to every local authority.
 
@@ -4842,6 +4956,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 <details><summary>Amendment history</summary>
 
 - Section 58F: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58F(1)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4871,18 +4986,45 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 (1) The Minister may change or replace a national planning standard, following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200).
 
-(2) If a change to a national planning standard has not more than a minor effect or corrects errors or makes similar technical alterations, the Minister may make the change without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200), other than to give notice of the change in the *Gazette* and on the Internet site referred to in [section 58F(2)](#DLM7236201).
+(2) If a change to a national planning standard has not more than a minor effect or corrects errors or makes similar technical alterations, the Minister may make the change without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200).
 
-(3) If the Minister wishes to revoke a national planning standard in whole or in part, the Minister—
-
-- (a) must give the public and iwi authorities notice, with adequate time and opportunity to comment on the proposed revocation; but
-- (b) may make the revocation and give notice of it in the manner provided for notification of a change in subsection (2).
+(3) The Minister may revoke a national planning standard in whole or in part, but must first give the public and iwi authorities notice, with adequate time and opportunity to comment on the proposed revocation.
 
 (4) The revocation of the whole or part of a national planning standard does not have the effect of revoking any provision of a plan included at the direction of, or in reliance on, a revoked provision of the national planning standard.
+
+(5) A change to or revocation of a national planning standard is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2) or (3)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • comply with [section 58F(2)](#DLM7236201) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give notice of its approval in the *Gazette* |  |
+|  | • give public notice of its approval (see [section 2AB](#DLM7471351)) |  |
+|  | • comply with [section 58F](#DLM7236201) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 58H: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58H(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58H(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58H(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4909,7 +5051,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 (3) An amendment required by subsection (2) must—
 
 - (a) be made without using any of the processes set out in [Schedule 1](#DLM240686); and
-- (b) be made within the time specified in the national planning standard or (in the absence of a specified time) within 1 year after the date of the notification in the *Gazette* of the approval of the national planning standard; and
+- (b) be made within the time specified in the national planning standard or (in the absence of a specified time) within 1 year after the date on which the national planning standard is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
 - (c) amend the document to include the provisions as directed; and
 - (d) include any consequential amendments to any document as necessary to avoid duplication or conflict with the amendments; and
 - (e) be publicly notified not later than 5 working days after the amendments are made under paragraph (d).
@@ -4933,7 +5075,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 (7) A local authority must—
 
 - (a) make all other amendments to any document that are required to give effect to any provision in a national planning standard that affects the document, using one of the processes set out in [Schedule 1](#DLM240686); and
-- (b) notify all amendments required under paragraph (a) not later than 1 year after the date of the notification in the *Gazette* of the approval of the national planning standard or at another time specified in the national planning standard.
+- (b) notify all amendments required under paragraph (a) not later than 1 year after the date on which the national planning standard is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (8) A local authority must also take any other action that is directed by a national planning standard.
 
@@ -4942,6 +5084,8 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 <details><summary>Amendment history</summary>
 
 - Section 58I: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58I(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58I(7)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12650,12 +12794,25 @@ In this Part, unless the context otherwise requires,—
 
 (4) For the purposes of subsection (3), [sections 37](#DLM233046) and [37A](#DLM233050) apply, with all necessary modifications, as if the Minister were acting as a consent authority.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 150C: inserted, on 26 March 2002, by [section 9](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131369) of the Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
 - Section 150C(1): amended, on 19 March 2004, by [section 6(1)](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238652) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
 - Section 150C(3): amended, on 19 March 2004, by [section 6(2)](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238652) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
 - Section 150C(4): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 150C(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12779,6 +12936,18 @@ unless the applicant for the coastal permit is the holder of an authorisation au
 - (a) in the case of an Order in Council made under subsection (1), it came into force:
 - (b) in the case of an Order in Council made under subsection (2), the original Order in Council amended came into force.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 152(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -12787,6 +12956,7 @@ unless the applicant for the coastal permit is the holder of an authorisation au
 - Section 152(1)(b): amended, on 7 July 1993, by [section 80](../1993/65-resource-management-amendment-act-1993.md#DLM303501) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 152(3): amended, on 1 January 2005, by [section 14(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323928) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 152(4): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 152(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12831,13 +13001,14 @@ The Minister shall as soon as practicable—
   - (i) the Minister for the Environment:
   - (ii) *\[Repealed\]*
   - (iii) every territorial authority whose district or any part of whose district is situated within the region to which the Order in Council relates:
-  - (iv) the tangata whenua of that region, through iwi authorities; and
-- (c) cause public notice to be given of the making of the Order in Council and its effect.
+  - (iv) the tangata whenua of that region, through iwi authorities.
+- (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 154(b)(ii): repealed, on 1 October 2009, by [section 101](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218724) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 154(b)(iv): amended, on 10 August 2005, by [section 84](../2005/87-resource-management-amendment-act-2005.md#DLM360171) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 154(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13371,11 +13542,24 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (8) An authorisation allocated in accordance with subsection (3)(d) is a settlement asset for the purposes of the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
 
+(9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1991 No 69 s 165O
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 165K: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165K(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -16986,10 +17170,23 @@ In conducting its inquiry, the Environment Court shall have particular regard to
 - (a) the report of the special tribunal under [section 208](#DLM236763), where the Environment Court has not conducted an inquiry; or
 - (b) where the Environment Court has conducted an inquiry, the report of the Environment Court under [section 213](#DLM236774).
 
+(3) A water conservation order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 214(2)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 214(2)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 214(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -17033,6 +17230,24 @@ If a special tribunal reports under [section 208](#DLM236763), or the Environmen
 the Minister may recommend that the order be amended, and the Governor-General may, by Order in Council made on the recommendation of the Minister, amend the order accordingly.
 
 (4) Except as provided in subsection (3), an application made under subsection (2) for the revocation or amendment of a water conservation order shall be dealt with in the same manner as an application for such an order, and [sections 201 to 215](#DLM236755) shall apply accordingly.
+
+(5) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 216(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM236782"></a>
 
@@ -17149,9 +17364,22 @@ In this Part, unless the context otherwise requires,—
 - (a) be satisfied that regulations are necessary to achieve the purpose of this Part in the specified district, region, or part of New Zealand; and
 - (b) consult the Minister of Agriculture.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 217C: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -17389,9 +17617,22 @@ A regional council must keep and maintain, in relation to each farm in its juris
 
 (3) Regulations under this section may incorporate material by reference under [Schedule 1AA](#DLM241565) (which applies as if references in that schedule to a national environmental standard, national policy statement, or New Zealand coastal policy statement were references to regulations under this section).
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 217M: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217M(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -17448,7 +17689,7 @@ If regulations made under [section 217Q](#LMS376112) are in force, a person of a
 
 #### 217Q Regulations relating to sales information on nitrogenous fertiliser
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister after consulting the Minister of Agriculture, make regulations that—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister after consulting the Minister of Agriculture, make regulations that—
 
 - (a) require persons of a specified class to collect any of the following information relating to or arising from the sale and purchase of nitrogenous fertiliser:
   - (i) the date of purchase:
@@ -17467,9 +17708,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (d) specify the manner in which, and the frequency at which, that information is to be provided; and
 - (e) allow the collection of personal information of a purchaser only if their purchase exceeds a prescribed volume of nitrogenous fertiliser.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 217Q: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217Q(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -22962,7 +23216,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (hq) provide that, despite [sections 68(2)](#DLM233635) and [76(2)](#DLM233685), a more stringent rule in a plan prevails over a regulation made under paragraph (hn):
 - (i) providing for any other such matters as are contemplated by, or necessary for giving full effect to, this Act and for its due administration.
 
-(2) Any regulations may apply generally or may apply or be applied from time to time by the Minister by notice in the *Gazette*, within any specified district or region of any local authority or within any specified part of New Zealand, or to any specified class or classes of persons.
+(2) Any regulations may apply generally or may apply or be applied from time to time by the Minister by notice, within any specified district or region of any local authority or within any specified part of New Zealand, or to any specified class or classes of persons.
 
 (2AA) *\[Repealed\]*
 
@@ -22976,7 +23230,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
   - (iii) to implement such international practices or standards relating to the protection of the marine environment as may, from time to time, be recommended by the International Maritime Organization; or
 - (b) it is not inconsistent with any such purpose to do so.
 
-(2C) The Minister may, by notice in the *Gazette*, amend any schedule of any regulations made under [section 360(1)(hb) or (hc)](#DLM239372) by omitting or inserting the names or a description of waste or other matter or harmful substance to make that schedule comply with the provisions of an international convention relating to the pollution of the marine environment.
+(2C) The Minister may amend any schedule of any regulations made under [section 360(1)(hb) or (hc)](#DLM239372) by omitting or inserting the names or a description of waste or other matter or harmful substance to make that schedule comply with the provisions of an international convention relating to the pollution of the marine environment.
 
 (2D) Regulations made under subsection (1)(hf) and (hg) may apply—
 
@@ -23000,6 +23254,32 @@ All rents, royalties, and other sums of money which the holders of resource cons
 (3) All regulations made under subsection (1)(g) that are still in force on the day that is 5 years after the date of commencement of this Act shall expire at the close of that day.
 
 (4) Regulations made under this section may incorporate material by reference. [Schedule 1AA](#DLM241565) applies as if its references to a national environmental standard, national policy statement, or New Zealand coastal policy statement were references to regulations under [section 360](#DLM239372).
+
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under subsection (1):
+- (b) a notice under subsection (2):
+- (c) an amendment under subsection (2C).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1) or (2C)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (2)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -23043,15 +23323,18 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(ho): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hp): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hq): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 360(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 360(2A): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2AA): repealed, on 24 October 2019, by [section 130](../2019/56-statutes-amendment-act-2019.md#LMS59084) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 360(2B): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2C): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 360(2C): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 360(2D): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(2E): inserted, on 4 September 2013, by [section 62(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463574) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 360(2F): inserted, on 19 April 2017, by [section 114(9)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(2G): inserted, on 19 April 2017, by [section 114(9)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(4): inserted, on 1 October 2009, by [section 147(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 360(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -23075,9 +23358,22 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (a) omitting provisions (whether other provisions are substituted or not):
 - (b) adding provisions.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 360A: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 360A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -23189,10 +23485,23 @@ As soon as practicable after regulations are made under [section 360A(1)](#DLM41
   - (ii) the complexity of the class of application to which the charges apply; and
 - (c) may specify a class or classes of additional charges that may apply.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 360F: inserted, on 19 April 2017, by [section 116](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669340) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360F(2)(d): inserted, on 18 October 2017, by [section 172](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669468) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 360F(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -28105,9 +28414,24 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 (6) If a direction includes a requirement for a hearing, the restrictions of [section 39(2)(c) and (d)](#DLM233065) (which relates to questioning and cross-examination in a hearing) do not apply.
 
+(7) A direction under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • ensure that it is published on an Internet maintained by, or on behalf of, the relevant local authority from which the public can access or download it |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 78: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 1 clause 78(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -28115,17 +28439,13 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 #### 79 Form and status of directions under Legislation Act 2012
 
-(1) A direction under [clause 78](#DLM7239713) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
-
-(2) As soon as is reasonably practicable after a direction has been made in accordance with [clause 78](#DLM7239713), the responsible Minister must notify it in the *Gazette*.
-
-(3) The relevant local authority must ensure that, as soon as is reasonably practicable after a direction has been notified in the *Gazette*, the public can access or download the direction free of charge at or from an Internet site maintained by the local authority or on its behalf.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 79: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 1 clause 79: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7239715"></a>
 
@@ -28528,16 +28848,30 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 (1) An amendment to, or replacement of, material incorporated by reference in a national environmental standard, national policy statement, or New Zealand coastal policy statement has legal effect as part of the standard or statement only if the Minister publishes a notice under subclause (2).
 
-(2) The Minister may publish a notice in the *Gazette* that—
+(2) The Minister may publish a notice that—
 
 - (a) states that subclause (1) applies to the national environmental standard, national policy statement, or New Zealand coastal policy statement; and
 - (b) specifies the date on which subclause (1) applies to the standard or statement.
 
 (3) Subclause (1) does not apply if the national environmental standard, national policy statement, or New Zealand coastal policy statement expressly says that it does not apply.
 
+(4) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 10 August 2005, by [section 130](../2005/87-resource-management-amendment-act-2005.md#DLM360637) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1AA clause 2(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1AA clause 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -28564,16 +28898,30 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 (1) Material incorporated by reference in a national environmental standard, national policy statement, or New Zealand coastal policy statement that expires or that is revoked or that ceases to have effect ceases to have legal effect as part of the standard or statement only if the Minister publishes a notice under subclause (2).
 
-(2) The Minister may publish a notice in the *Gazette* that—
+(2) The Minister may publish a notice that—
 
 - (a) states that subclause (1) applies to the national environmental standard, national policy statement, or New Zealand coastal policy statement; and
 - (b) specifies the date on which subclause (1) applies to the standard or statement.
 
 (3) Subclause (1) does not apply if the national environmental standard, national policy statement, or New Zealand coastal policy statement expressly says that it does not apply.
 
+(4) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, on 10 August 2005, by [section 130](../2005/87-resource-management-amendment-act-2005.md#DLM360637) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1AA clause 4(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1AA clause 4(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -30632,6 +30980,30 @@ An amendment made by [section 24](../2020/30-resource-management-amendment-act-2
 
 </details>
 
+<a id="LMS587812"></a>
+
+## Part 4 Provisions relating to Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 4: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS587811"></a>
+
+#### 31 Local authority recognition of national planning standards
+
+(1) [Section 58I(3)(b) and (7)(b)](#DLM7236205), as in force immediately before the main commencement date, continues to apply in relation to a national planning standard that was notified in the *Gazette* before the main commencement date.
+
+(2) In this clause, **main commencement date** means the date on which [section 10](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265622) of the Legislation (Repeals and Amendments) Act 2019 (which repeals the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 31: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -31141,23 +31513,27 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (2) The proposed policy statement or plan or change must be determined as if the amendments made by this Act had not been made.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Resource Management Act 1991 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11): [section 47](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
@@ -31168,8 +31544,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Resource Management Amendment Act 2020 (2020 No 30): [Part 1](../2020/30-resource-management-amendment-act-2020.md#LMS259272)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
-Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Statutes Amendment Act 2019 (2019 No 56): [sections 125–131](../2019/56-statutes-amendment-act-2019.md#LMS59078)
 
