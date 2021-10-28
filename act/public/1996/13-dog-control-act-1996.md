@@ -9,17 +9,17 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2021-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 2 May 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -207,7 +207,13 @@ The objects of this Act are—
 - (h) to take all reasonable steps to ensure that the dog does not damage or endanger any property belonging to any other person:
 - (i) to comply with the requirements of this Act and of all regulations and bylaws made under this Act.
 
-(2) Nothing in this Act limits the obligations of any owner of a dog to comply with the requirements of any other Act or of any regulations or bylaws regulating the control, keeping, and treatment of dogs.
+(2) Nothing in this Act limits the obligations of any owner of a dog to comply with the requirements of any other Act or of any secondary legislation regulating the control, keeping, and treatment of dogs.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Functions, duties, and powers of territorial authorities
 
@@ -1534,16 +1540,27 @@ requests, for any lawful purpose, the name and address of the registered owner o
   - (ii) the addition of under-recoveries in respect of a financial year to a levy payable in subsequent financial years; and
 - (c) may prescribe how and when the levy must be paid or collected.
 
-(4) A territorial authority must pay a levy required by regulations made under subsection (1).
+(4) A territorial authority must pay a levy required by an order made under subsection (1).
 
 (5) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
-(6) An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 35B: inserted, on 30 September 2006, by [section 23](../2003/119-dog-control-amendment-act-2003.md#DLM229376) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 35B(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 35B(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35B(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1932,7 +1949,7 @@ Every registration made under this Act shall be in force throughout New Zealand.
 (2) Without limiting the generality of subsection (1), a dog shall, for the purposes of this Act, be deemed to be not under control—
 
 - (a) if it is found at large on any land or premises other than a public place or a private way without the consent (express or implied) of the occupier or person in charge of that land or those premises; or
-- (b) if it is found at large in any public place or in any private way in contravention of any regulation or bylaw.
+- (b) if it is found at large in any public place or in any private way in contravention of any secondary legislation.
 
 (3) Where a dog is not under control in terms of subsection (2), the dog control officer or dog ranger may seize the dog and cause it to be returned to its owner or impounded.
 
@@ -1960,6 +1977,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 <details><summary>Amendment history</summary>
 
 - Section 52 heading: amended, on 1 December 2003, by [section 31(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229389) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 52(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 52(3A): inserted, on 1 December 2003, by [section 31(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229389) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 52(7): amended, on 1 December 2003, by [section 31(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229389) of the Dog Control Amendment Act 2003 (2003 No 119).
 
@@ -1996,12 +2014,13 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, being the owner of a dog, fails to keep that dog under control.
 
-(2) Notwithstanding [section 52(2)(b)](#DLM375194), an owner of a dog does not commit an offence against subsection (1) by reason only of the dog being found at large in a public place in contravention of any regulation or bylaw.
+(2) Notwithstanding [section 52(2)(b)](#DLM375194), an owner of a dog does not commit an offence against subsection (1) by reason only of the dog being found at large in a public place in contravention of any secondary legislation.
 
 <details><summary>Amendment history</summary>
 
 - Section 53(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 53(1): amended, on 1 December 2003, by [section 33](../2003/119-dog-control-amendment-act-2003.md#DLM229392) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 53(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2738,11 +2757,12 @@ No constable, dog control officer, dog ranger, territorial authority, or warrant
 
 (2) However, the person whom the dog is accompanying must comply with any reasonable conditions imposed by the occupier or person controlling the premises or place in relation to the entry or presence of the dog.
 
-(3) This section overrides any enactment or bylaw prohibiting or regulating the entry or presence of dogs in relation to the premises and places referred to in subsection (1).
+(3) This section overrides any enactment  prohibiting or regulating the entry or presence of dogs in relation to the premises and places referred to in subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 75: substituted, on 28 June 2006, by section 26 of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 75(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2810,12 +2830,25 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 - (c) to confine a dog in any quarantine facility registered under [section 39](../1993/95-biosecurity-act-1993.md#DLM315329) of the Biosecurity Act 1993:
 - (d) to hold a dog in the custody of any society established to prevent cruelty to animals.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 78(1)(ba): inserted, on 1 December 2003, by [section 45(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 78(1)(bb): inserted, on 1 December 2003, by [section 45(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 78(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 78(3): amended, on 1 December 2003, by [section 45(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2830,12 +2863,22 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 
 (2) An Order in Council made under subsection (1) may not come into force except in accordance with a commencement order made under [section 78B](#DLM375478).
 
-(3) An order made under subsection (1) is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 78A: inserted, on 1 December 2003, by [section 46](../2003/119-dog-control-amendment-act-2003.md#DLM230411) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 78A(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 78A(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2849,17 +2892,32 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 
 (3) A resolution of the House of Representatives approving the Order in Council may be made at any time after—
 
-- (a) the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*; or
-- (b) if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
+- (a) the date that is 28 days after the date on which the order is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); or
+- (b) if the order is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
 
 (4) An Order in Council made under [section 78A](#DLM375476) lapses if—
 
 - (a) a motion to approve the Order in Council is defeated; or
 - (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
 
+(5) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 78B: inserted, on 1 December 2003, by [section 46](../2003/119-dog-control-amendment-act-2003.md#DLM230411) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78B(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78B(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2898,9 +2956,22 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 
 (2) Regulations under this section may be made only on the recommendation of the Minister after the Minister has consulted the Minister for Disability Issues.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 78D: replaced, on 21 March 2019, by [section 6](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49037) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 78D(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3209,23 +3280,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (3) *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Dog Control Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Dog Control Act 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021](../../../secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md#LMS499049) (LI 2021/140)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -3238,8 +3313,6 @@ Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 1](../
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Dog Control Amendment Act 2012](../2012/100-dog-control-amendment-act-2012.md#DLM4989804) (2012 No 100)
 
