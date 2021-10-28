@@ -9,17 +9,17 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 12 March 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -258,10 +258,23 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 
 (5) The provisions of subsections (3) to (7) of [section 31](#DLM127010), [sections 37](#DLM127030), [43](#DLM127044), [44](#DLM127045), [49](#DLM127054), and [50](#DLM127055) (so far as it relates to expenses), and paragraphs (a), (b), and (e) of [section 52](#DLM127059), so far as they are applicable and with any necessary modifications, shall apply to every person appointed to administer any property under this Act.
 
+(6) An Order in Council under subsection (2)(a) or (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 11(2): substituted, on 28 July 1997, by [section 2](../1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md#DLM410710) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 - Section 11(2)(a): amended, on 1 August 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/196-protection-of-personal-and-property-rights-order-2007.md) of the Protection of Personal and Property Rights Order 2007 (SR 2007/196).
+- Section 11(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -736,11 +749,24 @@ the trustee corporation may accept the application and file a copy of it with a 
 
 (7) If, after filing a copy of an application under subsection (6), the gross value of the person's property is found to exceed $120,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this subsection at the time of such filing, the trustee corporation shall file in the court a memorandum stating that fact, and seeking the leave of the court to withdraw the application.
 
+(8) An Order in Council under subsection (1) or (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 33(1): amended, on 28 July 1997, by [section 3(1)](../1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md#DLM410711) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 - Section 33(3)(c): substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 33(7): amended, on 28 July 1997, by [section 3(2)](../1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md#DLM410711) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+- Section 33(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1583,16 +1609,16 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 - Section 76(1): substituted, on 18 May 2009, by [section 5(1)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304108) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 76(2): amended, on 18 May 2009, by [section 5(2)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304108) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
-- Section 76(3)(a): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 76(3)(b): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 76(3)(b): amended, on 31 March 2014, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 76(4): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(3)(a): amended, on 31 March 2014, by [section 6(1)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617512) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(3)(b): amended, on 31 March 2014, by [section 6(1)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617512) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(3)(b): amended, on 31 March 2014, by [section 6(2)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617512) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(4): amended, on 31 March 2014, by [section 6(1)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617512) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(5): substituted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 76(5)(b): substituted, on 3 June 1998, by [section 3](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426830) of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
 - Section 76(5A): inserted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 76(5A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 76(6): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 76(6): amended, on 31 March 2014, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(6): amended, on 31 March 2014, by [section 6(1)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617512) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(6): amended, on 31 March 2014, by [section 6(3)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617512) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 
 </details>
 
@@ -1982,6 +2008,18 @@ Public Trust shall, subject to any exceptions and modifications specified in the
 
 (4) Public Trust may pay over or deliver to an authorised officer in that country the balance of money or property received by Public Trust, after payment of all costs, charges, and expenses incurred in and about the exercise of those powers and after satisfying or providing for the debts and claims of all persons resident in New Zealand of whose debts or claims Public Trust has had notice, without seeing to its application and without incurring any liability in regard to any such payment or delivery; and shall duly account for it to such officer.
 
+(5) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 91 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -1990,6 +2028,7 @@ Public Trust shall, subject to any exceptions and modifications specified in the
 - Section 91(2)(b): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 91(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 91(4): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 91(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2012,6 +2051,24 @@ If it appears to the manager of a person subject to a property order in New Zeal
 (4) No such master, curator, administrator, guardian, committee, manager, or receiver appointed under any such order shall have or exercise any power or authority under it in New Zealand after it has been so sealed until his or her appointment has been confirmed by a court in New Zealand, which confirmation may be granted on such terms as the court thinks fit or may be refused.
 
 (5) This section shall apply to such orders and declarations, whether made before or after the commencement of this Act.
+
+(6) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 93(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM127554"></a>
 
@@ -3032,7 +3089,7 @@ Rules may be made regulating the practice and procedure of courts in proceedings
 
 #### 112 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations—
+(1) The Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 65](#DLM127087), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (b) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of the preparation of reports requested pursuant to [section 76](#DLM127504), which fees and expenses may differ according to the type of report and the time spent, and according to whether or not professional services are to be available in a specified number of proceedings during a specified period:
@@ -3044,16 +3101,29 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (be) prescribing the form for the certificate of non-revocation and non-suspension of the enduring power of attorney for the purposes of [section 103C(6)](#DLM1634907):
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 112: substituted, on 1 July 1994, by section 12 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 112(a): amended, on 31 March 2014, by [section 10](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617516) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 112(ba): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bab): inserted, on 16 March 2017, by [section 83(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623870) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 112(bb): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bc): replaced on 16 March 2017, by [section 83(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623870) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 112(bd): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(be): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(1)(a): amended, on 31 March 2014, by [section 10](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617516) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 112(1)(ba): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(1)(bab): inserted, on 16 March 2017, by [section 83(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623870) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 112(1)(bb): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(1)(bc): replaced on 16 March 2017, by [section 83(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623870) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 112(1)(bd): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(1)(be): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3310,6 +3380,28 @@ In this schedule the expression **the specified sum** means $120,000 or such oth
 
 </details>
 
+<a id="LMS592225"></a>
+
+#### 4
+
+An Order in Council under [clause 3](#DLM128121) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM128124"></a>
 
 ## Schedule 2 Further powers of Public Trust as manager
@@ -3346,6 +3438,28 @@ In this schedule the expression **the specified sum** means $120,000 or such oth
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 2: amended, on 28 July 1997, by [section 5](../1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md#DLM410713) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+
+</details>
+
+<a id="LMS592229"></a>
+
+#### 3
+
+An Order in Council under [clause 2](#DLM128127) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3454,21 +3568,25 @@ C J Hill,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 7 December 1989.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Protection of Personal and Property Rights Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Protection of Personal and Property Rights Act 1988 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
