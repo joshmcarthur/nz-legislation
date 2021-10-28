@@ -9,17 +9,17 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 13 May 2020
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -54,6 +54,12 @@ This Act comes into force on Royal assent.
 
 (3) If not repealed sooner under subsection (1), this Act is repealed on the date that is 2 years after the date of its commencement.
 
+(4) A resolution under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) The Clerk of the House of Representatives must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(6) However, subsections (1) and (2) apply even if the copy is not yet published.
+
 2022-01-01
 
 [COVID-19 Public Health Response Act 2020](#LMS344121)
@@ -65,6 +71,24 @@ See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that releva
 [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
 See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this COVID-19 Public Health Response Act 2020. Parliament agreed to extend that Act on 15/4/2021 to the period ending on 31 December 2021. (1 January 2022 is expiry of relevant period) https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 3(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS344139"></a>
 
@@ -267,13 +291,45 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 (2) An order made by the Minister may specify which breaches of an order made by the Minister or the Director-General are infringement offences for the purposes of [section 26(3)](#LMS344200).
 
+(2A) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(2B) If the order authorises any person or class of persons to grant an exemption or authorise a specified activity under [section 12(1)(d)](#LMS344178),—
+
+- (a) the exemption or authorisation is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons or specified things; and
+- (b) *\[Repealed\]*
+- (c) the order must contain a statement to that effect.
+
 (3) For the purpose of this section and [section 12](#LMS344178), **things** means any things mentioned in subsection (1)(b), including places, premises, ports, crafts, vehicles, and animals.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2A)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2B)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2A) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 11(1): amended, on 6 August 2020, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 11(1)(a)(viii): replaced, on 6 August 2020, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 11(1)(a)(x): inserted, on 6 August 2020, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 11(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 11(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 11(2B)(a): replaced, on 28 October 2021, by [regulation 69](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508195) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 11(2B)(b): repealed, on 28 October 2021, by [regulation 69](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508195) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -360,15 +416,14 @@ The Director-General may make a COVID-19 order that meets both of the following 
 - (b) state the area to which it applies; and
 - (c) state when it comes into force.
 
-(2) A COVID-19 order must, at least 48 hours before it comes into force,—
-
-- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
-- (b) be notified in the *Gazette*.
+(2) A COVID-19 order must, at least 48 hours before it comes into force, be published under [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019.
 
 (3) However, the Minister or Director-General (as the case may be) need not comply with the 48-hour time limit in subsection (2) if satisfied that—
 
-- (a) the order should come into force urgently to prevent or contain the outbreak or spread of COVID-19 (but in that case must comply with subsection (2)(a) and (b) as soon as practicable); or
+- (a) the order should come into force urgently to prevent or contain the outbreak or spread of COVID-19; or
 - (b) the effect of the order is only to remove or reduce requirements imposed by a COVID-19 order.
+
+(3A) In the case of subsection (3), the COVID-19 order comes into force even if it is not yet published.
 
 (4) A COVID-19 order made by the Director-General expires 1 month after the date on which it comes into force, unless it is sooner revoked or extended.
 
@@ -378,8 +433,10 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 - Section 14 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 14(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 14(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 14(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 14(3): replaced, on 8 December 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
+- Section 14(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(3A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 14(4): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 14(5): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
@@ -397,6 +454,34 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 (4) Requirements that apply in relation to the making of a COVID-19 order also apply, with all necessary modifications, in relation to its amendment or extension.
 
+(5) An amendment, extension, or revocation of an order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the amended or extended order authorises any person or class of persons to grant an exemption or authorise a specified activity under [section 12(1)(d)](#LMS344178),—
+
+- (a) the exemption or authorisation is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons or specified things; and
+- (b) *\[Repealed\]*
+- (c) the amended or extended order must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 15 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
@@ -404,6 +489,10 @@ The Director-General may make a COVID-19 order that meets both of the following 
 - Section 15(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 15(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 15(4): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 15(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(6)(a): replaced, on 28 October 2021, by [regulation 70](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507530) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 15(6)(b): repealed, on 28 October 2021, by [regulation 70](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507530) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -424,6 +513,12 @@ The Director-General may make a COVID-19 order that meets both of the following 
 (3) An order that is revoked under subsection (1) immediately ceases to be of any effect unless a resolution of the House provides otherwise.
 
 (4) Revocation under subsection (1) does not affect the validity of any action taken to give effect to or enforce the order.
+
+(5) A resolution under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) The Clerk of the House of Representatives must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(7) However, subsections (1) to (4) apply even if the copy is not yet published.
 
 2020-08-20
 
@@ -819,79 +914,79 @@ Order revoked pursuant to LI 2021/263 on 21/09/2021 and ED entry closed off.
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 21 November 2021 is expiry of 60 day period after order made on 21 September 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-11-21
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/264-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 21 November 2021 is expiry of 60 day period after order made on 21 September 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-11-24
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 24 November 2021 is expiry of 60 day period after order made on 24 September 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-11-28
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 28 November 2021 is expiry of 60 day period after order made on 28 September 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-03
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 3 December 2021 is expiry of 60 day period after order made on 3 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-05
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 5 December 2021 is expiry of 60 day period after order made on 5 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-07
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/310-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 7 December 2021 is expiry of 60 day period after order made on 7 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-08
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 8 December 2021 is expiry of 60 day period after order made on 8 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-14
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 14 December 2021 is expiry of 60 day period after order made on 14 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-15
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 7) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/314-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 15 December 2021 is expiry of 60 day period after order made on 15 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-15
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 15 December 2021 is expiry of 60 day period after order made on 15 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-15
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 15 December 2021 is expiry of 60 day period after order made on 15 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-19
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 8) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/317-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 19 December 2021 is expiry of 60 day period after order made on 19 October 2021.
+Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211116\_20211116\_32
 
 2021-12-22
 
@@ -977,27 +1072,57 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 12 January 2022 is expiry of 60 day period after order made on 12 November 2021.
 
+2022-01-16
+
+[COVID–19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 15) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/367-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 January 2022 is expiry of 60 day period after order made on 16 November 2021.
+
+2022-01-17
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 13) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/373-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-13-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 17 January 2022 is expiry of 60 day period after order made on 17 November 2021.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 16 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 16(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 16(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 ### Application of Legislation Act 2012
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS344188"></a>
 
 #### 17 COVID-19 orders to be disallowable instruments
 
-A COVID-19 order is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives as soon as practicable.
-
 <details><summary>Amendment history</summary>
 
-- Section 17 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 17: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 17: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS344208"></a>
 
@@ -1399,10 +1524,28 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 
 #### 33 Regulations
 
-The Governor-General may, by Order in Council, make regulations—
+(1) The Governor-General may, by Order in Council, make regulations—
 
 - (a) prescribing the form of infringement notices and reminder notices, and the information to be included in the notices:
 - (b) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS390448"></a>
 
@@ -1429,10 +1572,45 @@ The Governor-General may, by Order in Council, make regulations—
 
 (4) Any regulations made under this section may not be held invalid just because they confer a discretion on, or allow any matter to be determined by, any person whether or not there are prescribed criteria.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations authorise the relevant Minister or the chief executive of MBIE to provide an exemption, waiver, refund, or deferral under subsection (1)(c),—
+
+- (a) the instrument providing the exemption, waiver, refund, or deferral is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more particular cases; and
+- (b) the regulations must contain a statement to that effect.
+
+(7) If the regulations authorise the chief executive of MBIE to specify the manner and time of payment of a prescribed charge under subsection (1)(d),—
+
+- (a) the instrument specifying the manner and time of payment is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a) or (7)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 33A: inserted, on 6 August 2020, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 33A(1): amended, on 8 December 2020, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
+- Section 33A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1863,23 +2041,29 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - (13) Further details of your rights and obligations are set out in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the COVID-19 Public Health Response Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the COVID-19 Public Health Response Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 69](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508195), [70](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507530)
 
 COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [COVID-19 Public Health Response Amendment Act (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) (2020 No 64)
 
