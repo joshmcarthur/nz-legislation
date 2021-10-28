@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 28 October 2021
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 17th day of September 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -1157,13 +1157,27 @@ Injured or drowning marine turtles must be treated in accordance with standards 
 
 #### 48 Circulars relating to marine turtles
 
-(1) The chief executive, by notice in the *Gazette*, may issue, amend, or revoke a circular specifying the standards and specifications that commercial fishers must comply with in handling injured or drowning marine turtles that they have accidentally taken.
+(1) The chief executive may issue, amend, or revoke a circular specifying the standards and specifications that commercial fishers must comply with in handling injured or drowning marine turtles that they have accidentally taken.
 
 (2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to be substantially affected by the circular.
+
+(3) A circular issued under subclause (1) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 48: substituted, on 1 April 2008, by [regulation 5](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164932) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+- Regulation 48(1): amended, on 28 October 2021, by [regulation 28(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509161) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 48(3): inserted, on 28 October 2021, by [regulation 28(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509161) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -1277,7 +1291,7 @@ No person may sell live brown bullhead catfish.
 
 #### 52C Circulars relating to shark finning
 
-(1) The chief executive may, by notice in the *Gazette*, issue, amend, or revoke a circular that—
+(1) The chief executive may issue, amend, or revoke a circular that—
 
 - (a) specifies the species of shark for which fins may be landed separately from the body of the shark; and
 - (b) sets the fin to greenweight ratio for the landing of fins and bodies for each species of shark specified under paragraph (a); and
@@ -1285,9 +1299,23 @@ No person may sell live brown bullhead catfish.
 
 (2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to have an interest in the circular.
 
+(3) A circular issued under subclause (1) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Regulation 52C: inserted, on 1 October 2014, by [regulation 5](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241112) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+- Regulation 52C(1): amended, on 28 October 2021, by [regulation 29(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509162) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 52C(3): inserted, on 28 October 2021, by [regulation 29(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509162) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -1465,7 +1493,7 @@ SR 1986/215 r 36A
 
 #### 58A Circulars may authorise or require seabird mitigation measures
 
-(1) The chief executive may, by notice in the *Gazette*, issue, amend, or revoke a circular—
+(1) The chief executive may issue, amend, or revoke a circular—
 
 - (a) authorising or requiring a particular seabird mitigation measure to be carried, used, or adopted (as the case may require) in relation to any specified vessel or class of vessel, if that measure is reasonably necessary to avoid or mitigate the effect of fishing-related seabird mortality:
 - (b) specifying the standards and requirements (if any) applying in respect of any seabird mitigation measure authorised or required under paragraph (a).
@@ -1477,9 +1505,23 @@ SR 1986/215 r 36A
 - (a) a specified fishing practice or method:
 - (b) a specified fishery or area.
 
+(4) A circular issued under subclause (1) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Regulation 58A: substituted, on 1 October 2009, by [regulation 6](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284021) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
+- Regulation 58A(1): amended, on 28 October 2021, by [regulation 30(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509159) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 58A(4): inserted, on 28 October 2021, by [regulation 30(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509159) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -1832,14 +1874,27 @@ SR 1986/215 r 47
 
 (2) Before issuing, amending, or revoking a notice, the chief executive must consult, to the extent practicable, any persons considered by the chief executive to be representative of the classes of persons likely to be substantially affected by the notice.
 
-(3) The chief executive must publish, on an Internet site maintained by or on behalf of the Ministry,—
+(3) The following are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) notification of the issue, amendment, or revocation of a notice; and
-- (b) an up-to-date version of the notice.
+- (a) a notice issued under subclause (1):
+- (b) an amendment or a revocation of a notice.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on a website maintained by, or on behalf of, the maker |  |
+|  | • if a notice is amended, publish an up to date version of it as amended |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 71C: inserted, on 1 October 2017, by [regulation 7](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330591) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 71C(3): replaced, on 28 October 2021, by [regulation 31](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509164) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -2148,9 +2203,27 @@ SR 1986/215 r 56
 
 #### 83 Chief executive may waive or remit certain fees
 
-The chief executive may waive or remit, in whole or in part, all fees payable under these regulations, if he or she considers that the waiver or remission is in the public interest.
+(1) The chief executive may waive or remit, in whole or in part, all fees payable under these regulations, if he or she considers that the waiver or remission is in the public interest.
+
+(2) An instrument waiving or remitting fees is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
 
 SR 1986/215 r 56A
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83(2): inserted, on 28 October 2021, by [regulation 32](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473704) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 ### Offences
 
@@ -2818,25 +2891,29 @@ The space between adjacent letters that have sloping sides must not be more that
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 September 2001.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Commercial Fishing) Regulations 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 28–32](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509161)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 5](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382991)
 
