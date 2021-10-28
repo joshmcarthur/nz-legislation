@@ -9,13 +9,13 @@ assent: "1938-09-16"
 
 # Maori Housing Amendment Act 1938
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/17-native-housing-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/17-native-housing-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/17/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 16 September 1938
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -652,10 +652,13 @@ Any proceedings under the principal Act (including this Act) for the recovery of
 
 (2) No regulation made under the principal Act shall be deemed invalid on the ground that it delegates to or confers on the Governor-General or any other person or body any discretionary authority.
 
+(3) *See* [section 14(2)](../1935/34-native-housing-act-1935.md#DLM219097) of the principal Act, which provides that regulations made in reliance on this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(d) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words “(not being fees in respect of advances)”.
 - Subsection (1)(e) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words “(not being fees in respect of advances)”.
+- Section 31(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -677,17 +680,19 @@ Any proceedings under the principal Act (including this Act) for the recovery of
 
 All acts of any nature done before the passing of this Act that by virtue of this Act would have been valid and lawful if they had been done after the passing of this Act shall be deemed to have been validly and lawfully done, and, in so far as they are subsisting at the passing of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the appropriate provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Maori Housing Amendment Act 1938 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Housing Amendment Act 1938 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
