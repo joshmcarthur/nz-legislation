@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2021
+**Version as at:** 28 October 2021
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -21,9 +21,9 @@ assent: "1992-08-18"
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Housing and Urban Development and the Ministry of Social Development.
 
@@ -53,11 +53,24 @@ Title
 
 (4) [Section 41](#DLM269655) shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1 heading: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 1(1): replaced, on 1 October 2019, by [section 31](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191134) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 1(4): section 41 brought into force, on 4 June 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286191) of the Housing Restructuring Act Commencement Order 1999 (SR 1999/161).
+- Section 1(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2153,11 +2166,24 @@ The following persons must comply with the code of conduct when requiring inform
 
 (2) Subsection (1) applies despite the fact that the making of that requirement would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 88: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 88(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 88(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 88(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2478,11 +2504,24 @@ In this Part, unless the context otherwise requires,—
 
 #### 100 Social housing agency
 
-The Governor-General may, from time to time, by Order in Council made on the recommendation of the joint Ministers, appoint a department, departmental agency, or a Crown entity or any combination of 1 or more departments, departmental agencies, or Crown entities, to perform some or all of the functions and exercise some or all of the powers of the agency under this Act.
+(1) The Governor-General may, from time to time, by Order in Council made on the recommendation of the joint Ministers, appoint a department, departmental agency, or a Crown entity or any combination of 1 or more departments, departmental agencies, or Crown entities, to perform some or all of the functions and exercise some or all of the powers of the agency under this Act.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 100: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 100(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2552,9 +2591,19 @@ The functions of the agency include the following:
 
 (8) If there is any inconsistency between the provisions of this Act and the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) relating to ministerial directions, the provisions of the Crown Entities Act 2004 prevail.
 
-(9) As soon as practicable after giving a direction under this section, a Minister must publish it in the *Gazette* and present a copy of it to the House of Representatives.
+(9) A direction under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 2004 No 115 [ss 103](../2004/115-crown-entities-act-2004.md#DLM330351), [115](../2004/115-crown-entities-act-2004.md#DLM330364)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2569,6 +2618,7 @@ The functions of the agency include the following:
 - Section 102(1C): inserted, on 28 May 2015, by [section 8(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(4): amended, on 28 May 2015, by [section 8(3)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(6): replaced, on 28 May 2015, by [section 8(4)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2805,16 +2855,30 @@ The assessable income of an applicable person is the agency's estimate of the pe
 
 #### 111 Assessable assets
 
-(1) Assessable assets generate imputed income at a rate of interest for the time being stated by the joint Ministers by notice in the *Gazette*; and, for the purposes of [section 108](#DLM6090031),—
+(1) Assessable assets generate imputed income at a rate of interest for the time being stated by the joint Ministers by notice; and, for the purposes of [section 108](#DLM6090031),—
 
 - (a) the gross income from any person's assessable assets is the greater of the actual income from those assets and the imputed income they generate; and
 - (b) the person's weekly income must be estimated accordingly.
 
 (2) In subsection (1), **assessable assets** has the meaning prescribed in regulations made under [section 114](#DLM6090043).
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 111: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 111(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2895,10 +2959,23 @@ For the purposes of [section 108](#DLM6090031), a person's weekly income is the 
 
 (5) Nothing in this section affects the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 114: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 114(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 114(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3471,11 +3548,24 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 - (a) provide for the function of the Benefits Review Committees in relation to appeals under this Act; and
 - (b) require that an appeal to the Social Security Appeal Authority may not be heard until the matter has been confirmed or varied by the Benefits Review Committee.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 136: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 136(1)(a)(ii): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 136(1)(a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 136(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3613,10 +3703,23 @@ The following persons must comply with the code of conduct when requiring inform
 
 (2) Subsection (1) applies despite the fact that the making of that requirement under that section would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 140: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 140(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 140(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4088,9 +4191,22 @@ In this Part, unless the context otherwise requires,—
 
 (2) If the authority is a Crown entity, then the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the authority except to the extent that this Act expressly provides otherwise.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 159: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 159(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4739,10 +4855,23 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 - (a) remuneration by way of fees, salary, or allowances for the member's services as a member of it:
 - (b) payment of travelling allowances and expenses in respect of time spent travelling in its service.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 187: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 187(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 187(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4853,11 +4982,24 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 
 (2) Any fee prescribed under subsection (1)(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 190: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 190(1)(b)(i): replaced, on 28 May 2015, by [section 14(1)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481238) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 190(1)(i): amended, on 28 May 2015, by [section 14(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481238) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 190(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5525,6 +5667,27 @@ may be commenced (after completion of the review process referred to in [clause 
 
 (5) For the purposes of subclauses (1) and (2), the [Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md) are deemed to be made under new [Part 5](#DLM269658).
 
+(6) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under subclause (4):
+- (b) the regulations continued by subclause (5).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (6)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 13(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM5772998"></a>
 
 #### 14 Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000 modified and continued
@@ -5704,21 +5867,25 @@ Marie Shroff,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 24 June 1993.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Public and Community Housing Management Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Public and Community Housing Management Act 1992 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
 
