@@ -9,17 +9,17 @@ assent: "1968-11-24"
 
 # Diplomatic Privileges and Immunities Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/36/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/36/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 28 October 2021
 
 **Assent:** 25 November 1968
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -116,12 +116,25 @@ provided that nothing in this subsection shall apply with respect to persons to 
 - (a) the term **mission** includes an office of the representatives of the governing authority of any country, province of a country, or component of a federal state; and
 - (b) the term **State** includes any country, province of a country, or component of a federal state.
 
+(8) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1957 No 21 ss 3–5, 7, 9(1)(b), (c), (g)–(i), (2)–(5)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 5(6)(i): repealed, on 1 March 1970, by section 2(5) of the Foreign Affairs Amendment Act 1969 (1969 No 78).
 - Section 5(7): added, on 14 September 1994, by section 2 of the Diplomatic Privileges and Immunities Amendment Act 1994 (1994 No 83).
+- Section 5(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -141,11 +154,24 @@ The members of the administrative and technical staff, and members of the servic
 
 (2) Any Order in Council under subsection (1) shall be disregarded for the purposes of paragraph (a) of subsection (2) of section 6 of the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) (which relates to the citizenship of the children of certain persons possessing diplomatic immunities).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1957 No 21 s 8
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 7(2): amended, on 1 January 1978, by [section 30(2)](../1977/61-citizenship-act-1977.md#DLM444037) of the Citizenship Act 1977 (1977 No 61).
+- Section 7(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -191,9 +217,21 @@ The members of the administrative and technical staff, and members of the servic
 
 and [Schedule 5](#DLM388216) shall have effect for the purpose of extending to the staffs of such representatives and members as are mentioned in paragraph (b)(i) and to the members of the families forming part of the household of officers of the organisation mentioned in paragraph (b)(ii) any privileges and immunities conferred on the representatives, members, or officers under those subparagraphs, except in so far as some or all of the operation of the said Schedule 5 is excluded by the order conferring the privileges and immunities:
 
-provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of Her Majesty in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
+provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of the Sovereign in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1957 No 21 s 11
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -202,6 +240,8 @@ provided that no Order in Council under this subsection shall confer any privile
 - Section 9(2): amended, on 2 March 2004, by [section 4(3)(b)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
 - Section 9(2): amended, on 2 March 2004, by [section 4(3)(c)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
 - Section 9(2): amended, on 2 March 2004, by [section 4(3)(d)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9(2) proviso: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 9(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -223,9 +263,21 @@ provided that no Order in Council under this subsection shall confer any privile
 
 and [Schedule 5](#DLM388216) shall have effect for the purpose of extending to the staffs of such representatives and members as are mentioned in paragraph (b)(i) and to the members of the families forming part of the household of officers of the Commonwealth Secretariat mentioned in paragraph (b)(ii) any privileges and immunities conferred on the representatives, members, or officers under those subparagraphs, except in so far as some or all of the operation of the said Schedule 5 is excluded by the order conferring the privileges and immunities:
 
-provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of Her Majesty in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
+provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of the Sovereign in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
 
 (2) [Schedules 2](#DLM388195), [4](#DLM388210), and [5](#DLM388216) shall apply with respect to the Commonwealth Secretariat and to associated persons as if every reference in those schedules to an organisation included a reference to the Secretariat.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -235,7 +287,9 @@ provided that no Order in Council under this subsection shall confer any privile
 - Section 9A(1): amended, on 2 March 2004, by [section 4(4)(c)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
 - Section 9A(1): amended, on 2 March 2004, by [section 4(4)(d)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
 - Section 9A(1): amended, on 2 March 2004, by [section 4(4)(e)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9A(1) proviso: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 9A(2): amended, on 2 March 2004, by [section 4(4)(f)](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237567) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -278,14 +332,28 @@ provided that no Order in Council under this subsection shall confer any privile
 
 (4) No Order under this section may confer any privilege or immunity upon any person—
 
-- (a) as the representative of Her Majesty in right of New Zealand or of the Government of New Zealand; or
+- (a) as the representative of the Sovereign in right of New Zealand or of the Government of New Zealand; or
 - (b) as a member of the staff of such a representative.
 
 (5) An Order made under [section 9(2)(a)](#DLM388030) in respect of the European Commission may, in accordance with this section, also confer privileges and immunities on members, or on private servants of members, of EC delegations, and nothing in this section limits the application of section 9(2)(b) and (c) to persons associated with the European Commission.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 9AB: inserted, on 2 March 2004, by [section 3](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237564) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9AB(4)(a): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 9AB(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -293,24 +361,55 @@ provided that no Order in Council under this subsection shall confer any privile
 
 #### 10 Privileges and immunities of Judges of, and suitors to, the International Court of Justice
 
-The Governor-General may from time to time, by Order in Council, confer on the Judges and Registrars of the International Court of Justice established by the Charter of the United Nations, and on suitors to that court and their agents, counsel, and advocates, such privileges, immunities, and facilities as may be required to give effect to any resolution of, or convention approved by, the General Assembly of the United Nations.
+(1) The Governor-General may from time to time, by Order in Council, confer on the Judges and Registrars of the International Court of Justice established by the Charter of the United Nations, and on suitors to that court and their agents, counsel, and advocates, such privileges, immunities, and facilities as may be required to give effect to any resolution of, or convention approved by, the General Assembly of the United Nations.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1957 No 21 s 12
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM388052"></a>
 
 #### 10A Facilitation of international inspectors under disarmament treaties
 
-The Governor-General may from time to time, by Order in Council,—
+(1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) confer upon any persons who are appointed as inspectors pursuant to any international agreement on disarmament or arms control to which New Zealand is a party all or any of the privileges and immunities specified in [Schedule 3](#DLM388204); and
 - (aa) confer upon any persons to whom Part II, Section B of the Verification Annex to the Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction applies (which Convention is set out in the Schedule of the [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863)) such additional privileges and immunities as are required by that Convention; and
 - (b) make provision (subject to and consistent with any other international obligations and commitments binding upon New Zealand) for any such persons so appointed to have access to all such information and to all such places in New Zealand as may be relevant to enable those persons to carry out their official duties.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 10A: inserted, on 8 June 1987, by [section 26](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115174) of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987 (1987 No 86).
-- Section 10A(aa): inserted, on 29 April 1997, by [section 31](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388316) of the Chemical Weapons (Prohibition) Act 1996 (1996 No 37).
+- Section 10A(1)(aa): inserted, on 29 April 1997, by [section 31](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388316) of the Chemical Weapons (Prohibition) Act 1996 (1996 No 37).
+- Section 10A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -326,9 +425,22 @@ The Governor-General may from time to time, by Order in Council,—
 
 (2) The Governor-General may from time to time by Order in Council confer on the Judges, Prosecutor, and staff of a tribunal such privileges and immunities as may be required by the Statute of the Tribunal as defined in [section 2](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365021) of the International War Crimes Tribunals Act 1995.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 10B: inserted, on 9 June 1995, by [section 62](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365950) of the International War Crimes Tribunals Act 1995 (1995 No 27).
+- Section 10B: inserted, on 9 June 1995, by [section 62](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM3190404) of the International War Crimes Tribunals Act 1995 (1995 No 27).
+- Section 10B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -344,9 +456,22 @@ The Governor-General may from time to time, by Order in Council,—
 
 (2) The Governor-General may from time to time, by Order in Council, confer on the members of the tribunal such privileges and immunities as may be required by Article 10 of Annex VI of the Convention.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 10C: inserted, on 1 August 1996, by section 2 of the Diplomatic Privileges and Immunities Amendment Act 1996 (1996 No 73).
+- Section 10C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -354,7 +479,7 @@ The Governor-General may from time to time, by Order in Council,—
 
 #### 10D Privileges and immunities of International Criminal Court and its Judges, Prosecutor, Deputy Prosecutors, and staff
 
-(1) In this section and [section 10E](#DLM388051),—
+(1) In this section and [section 10E](#DLM388075),—
 
 **Agreement** means the Agreement on the Privileges and Immunities of the International Criminal Court adopted by the Assembly of States Parties on 9 September 2002
 
@@ -387,9 +512,22 @@ The Governor-General may from time to time, by Order in Council,—
 - (c) refer to how the privileges and immunities may be waived (as set out in Article 48(5) of the Rome Statute and Articles 25 and 26 of the Agreement); and
 - (d) extend the privileges and immunities conferred on the persons referred to in subsection (2)(b) and (c) to members of their families forming part of their households (as contemplated by Article 48(2) of the Rome Statute and to the extent provided in Articles 15 and 16 of the Agreement).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 10D: substituted, on 2 March 2004, by [section 5](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237568) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 10D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -405,9 +543,22 @@ The Governor-General may from time to time, by Order in Council,—
 
 (2) An Order in Council made under subsection (1) may refer to the purpose of conferring the privileges and immunities and how the privileges and immunities may be waived (as set out in Article 25 of the Agreement).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 10E: inserted, on 2 March 2004, by [section 5](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237568) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 10E(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -415,14 +566,33 @@ The Governor-General may from time to time, by Order in Council,—
 
 #### 11 Privileges and immunities of representatives attending international conferences
 
-Where—
+(1) Where—
 
 - (a) a conference is held in New Zealand and is attended by representatives of the Government of New Zealand and the Government or Governments of 1 or more States or of any of the territories for whose international relations any of those Governments is responsible; and
 - (b) it appears to the Minister that doubts may arise as to the extent to which the representatives of those Governments (other than the Government of New Zealand) and members of their official staffs are entitled to privileges and immunities,—
 
-the Minister may, by notice in the *Gazette*, direct that every representative of any such Government (other than the Government of New Zealand) shall be accorded such of the privileges and immunities conferred by or by virtue of [Part 1](#DLM388013) on a diplomatic agent as the Minister specifies, and that such of the members of his official staff as the Minister may direct shall be accorded such of the privileges and immunities conferred by or by virtue of Part 1 on members of the diplomatic staff or the administrative and technical staff of a diplomatic mission as the Minister specifies.
+the Minister may, by notice, direct that every representative of any such Government (other than the Government of New Zealand) shall be accorded such of the privileges and immunities conferred by or by virtue of [Part 1](#DLM388013) on a diplomatic agent as the Minister specifies, and that such of the members of his official staff as the Minister may direct shall be accorded such of the privileges and immunities conferred by or by virtue of Part 1 on members of the diplomatic staff or the administrative and technical staff of a diplomatic mission as the Minister specifies.
+
+(2) A direction under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1957 No 21 s 14
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 11(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM388078"></a>
 
@@ -525,18 +695,32 @@ Nothing in the foregoing provisions of this Part shall be construed as precludin
 (1) Notwithstanding anything to the contrary in any Act, the Minister, with the concurrence of the Minister of Finance, may from time to time wholly or partly exempt from any public or local tax, duty, rate, levy, or fee any of the following Governments or persons:
 
 - (a) the Government of any State or the Government of any territory for whose international relations the Government of any such State is responsible:
-- (b) a representative or officer of the Government of any country other than New Zealand, or of any provisional Government, national committee, or other authority recognised by Her Majesty in right of New Zealand, if he is temporarily resident in New Zealand in accordance with any arrangement made with the Government of New Zealand:
+- (b) a representative or officer of the Government of any country other than New Zealand, or of any provisional Government, national committee, or other authority recognised by the Sovereign in right of New Zealand, if he is temporarily resident in New Zealand in accordance with any arrangement made with the Government of New Zealand:
 - (c) a member of the official or domestic staff, or of the family, of any person to whom paragraph (b) applies.
 
 (2) Where a person who is a member of the official or domestic staff of a person to whom paragraph (b) of subsection (1) applies is a New Zealand citizen and not a citizen of the country concerned, or is not resident in New Zealand solely for the purpose of performing his duties as such a member, that person shall not, and a member of the family of that person shall not by reason only of his being a member of that family, be entitled to any exemption granted under subsection (1).
 
 (3) In this section the term **member of the family**, in relation to any person, means the spouse or any dependent child of that person.
 
+(4) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1957 No 21 ss 9(1)(a), (f)–(i), 10
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 19(1)(a): amended, on 8 March 1985, by section 2(2) of the Diplomatic Privileges and Immunities Amendment Act 1985 (1985 No 12).
+- Section 19(1)(b): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 19(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -576,7 +760,7 @@ Nothing in the foregoing provisions of this Part shall be construed as precludin
 
 #### 21 Refunds or payments in case of exemptions from taxation
 
-(1) The Minister of Finance may direct that such refunds or payments be made from any public fund or account or from the money of any local authority, public body, or person as may in the opinion of that Minister be necessary to give effect to any fiscal privilege accorded pursuant to [section 5](#DLM388017) or to any exemption granted under [section 9](#DLM388030), [section 9A](#DLM388051), [section 9AB](#DLM388048), [section 10](#DLM388051), [section 10D](#DLM388064), [section 10E](#DLM388075), [section 11](#DLM388077), or [section 19](#DLM388093).
+(1) The Minister of Finance may direct that such refunds or payments be made from any public fund or account or from the money of any local authority, public body, or person as may in the opinion of that Minister be necessary to give effect to any fiscal privilege accorded pursuant to [section 5](#DLM388017) or to any exemption granted under [section 9](#DLM388030), [section 9A](#DLM388036), [section 9AB](#DLM388048), [section 10](#DLM388051), [section 10D](#DLM388064), [section 10E](#DLM388075), [section 11](#DLM388077), or [section 19](#DLM388093).
 
 (2) Where any loss is suffered by any public fund or account other than a Crown Bank Account by reason of the conferring of any such privilege or the granting of any such exemption or by the making of any refund or payment directed under this section, the Minister of Finance may direct that such payments be made from a Crown Bank Account to that other fund or account as may be necessary in the opinion of that Minister to reimburse that loss.
 
@@ -623,9 +807,27 @@ This Act shall not affect any legal proceedings begun before the commencement of
 
 #### 24 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to this Act and for the due administration thereof.
+(1) The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to this Act and for the due administration thereof.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1957 No 21 s 19
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM388115"></a>
 
@@ -1289,46 +1491,21 @@ Where a person is accorded any such privileges and immunities as are mentioned i
 
 ### 1 General
 
-This is a reprint of the Diplomatic Privileges and Immunities Act 1968. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Diplomatic Privileges and Immunities Act 1968 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Diplomatic Privileges and Immunities Amendment Act 2004](../2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md#DLM237558) (2004 No 1)
 
