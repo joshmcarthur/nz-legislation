@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 28 October 2021
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 9th day of December 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -1329,8 +1329,8 @@ SR 1986/221 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) for the purposes of a hui or tangi; and
 - (b) in accordance with—
-  - (i) an authorisation issued under regulation 51 by a person or organisation specified in subclause (2) (an **authorised representative**); and
-  - (ii) any conditions notified in the *Gazette* that are considered by the chief executive to be necessary for the overall conservation and management of the fishery concerned.
+  - (i) an authorisation issued under [regulation 51](#DLM5789961) by a person or organisation specified in subclause (2) (an **authorised representative**); and
+  - (ii) any conditions, specified by notice, that the chief executive considers to be necessary for the overall conservation and management of the fishery concerned.
 
 (2) The persons and organisations are—
 
@@ -1339,7 +1339,26 @@ SR 1986/221 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) a runanga, whether incorporated or not:
 - (d) a Maori Trust Board within the meaning of the [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289314).
 
+(3) A notice made under subclause (1)(b)(ii) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1986/221 [r 27A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1)(b)(ii): amended, on 28 October 2021, by [regulation 23(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509158) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 50(3): inserted, on 28 October 2021, by [regulation 23(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509158) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM5789961"></a>
 
@@ -1435,7 +1454,7 @@ SR 1986/221 [r 26A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The information—
 
-- (a) to be provided is the information specified for the purposes of this regulation by the chief executive by notice in the *Gazette*; and
+- (a) to be provided is the information specified for the purposes of this regulation by the chief executive by notice; and
 - (b) must be provided in the form and at the times specified by the chief executive in the notice given under paragraph (a).
 
 (3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
@@ -1448,7 +1467,26 @@ SR 1986/221 [r 26A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) Before issuing, amending, or revoking a notice given under subclause (2)(a), the chief executive must consult any organisations that the chief executive considers to be representative of the persons likely to be substantially affected by the notice.
 
+(6) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1986/221 [r 26B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(2)(a): amended, on 28 October 2021, by [regulation 24(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473706) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 54(6): inserted, on 28 October 2021, by [regulation 24(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473706) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM5789965"></a>
 
@@ -6697,25 +6735,29 @@ The type of infringement offence that you are alleged to have committed appears 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 December 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Amateur Fishing) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Amateur Fishing) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 23](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509158), [24](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473706)
 
 Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [Part 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503563)
 
