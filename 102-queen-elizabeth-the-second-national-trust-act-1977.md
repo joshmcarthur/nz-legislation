@@ -9,17 +9,17 @@ assent: "1977-12-21"
 
 # Queen Elizabeth the Second National Trust Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 21 December 1977
 
 **Commencement:** 21 December 1977
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -59,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to any private land, includes any person having any interest in that land
 
-**private land** means any land that is for the time being held in fee simple by any person other than Her Majesty the Queen; and also means Maori land
+**private land** means any land that is for the time being held in fee simple by any person other than the Sovereign; and also means Maori land
 
 **reserve** means a public reserve as defined in [section 2(1)](66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
@@ -77,6 +77,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **deputy chairman**: repealed, on 12 June 1991, by [section 2(3)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229582) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
 - Section 2 **Maori land**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2 **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2 **private land**: editorial change made by the PCO, on 1 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **reserve**: amended, on 1 April 1978, pursuant to [section 125(1)](66-reserves-act-1977.md#DLM445092) of the Reserves Act 1977 (1977 No 66).
 
 </details>
@@ -402,16 +403,27 @@ remuneration by way of fees and salary in accordance with the [Fees and Travelli
 
 (4) Notice in writing of every proposed resolution to make bylaws under this section or for the amendment or revocation of any bylaw so made (including a copy of the proposed bylaws, amendment, or revocation) shall be given to every director for the time being in New Zealand, not less than 21 days before the meeting at which the proposal is to be moved, but an inadvertent failure to comply with this subsection shall not invalidate the making, amendment, or revocation of any bylaw at that meeting.
 
-(5) No bylaws made under this section shall come into effect unless—
+(5) The board may not make bylaws under this section unless the Minister has approved the proposed bylaws.
 
-- (a) they have been approved by the Minister; and
-- (b) the bylaws, as approved by the Minister, have been published by the board in the *Gazette*.
+(6) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(6) All bylaws made under this section shall, after they have been approved by the Minister, be notified by an advertisement as to their nature in at least 2 newspapers circulating in every locality in which any Trust land to which they relate is situated.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • notify by an advertisement as to their nature in at least 2 newspapers circulating in every locality in which any Trust land to which they relate is situated |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 17(1)(f): amended, on 12 June 1991, by [section 10](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229590) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 17(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -796,21 +808,25 @@ without the consent of the owner of that land, commits an offence against this A
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Queen Elizabeth the Second National Trust Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Queen Elizabeth the Second National Trust Act 1977 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
