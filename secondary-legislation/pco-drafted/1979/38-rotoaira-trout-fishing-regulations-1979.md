@@ -2,17 +2,17 @@
 title: "Rotoaira Trout Fishing Regulations 1979"
 work: "secondary-legislation/pco-drafted/1979/38"
 number: "SR 1979/38"
-made: "1979-03-05"
-gazetted: "1979-03-08"
+made: "1979-03-04"
+gazetted: "1979-03-07"
 ---
 
 <a id="DLM65417"></a>
 
 # Rotoaira Trout Fishing Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 Keith Holyoake, Governor-General
 
@@ -22,13 +22,13 @@ At the Government Buildings at Wellington this 5th day of March 1979
 
 Present:<br>The Right Hon B E Talboys presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by Te Puni Kōkiri.
 
-Pursuant to [Part 1](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM323851) of the Maori Purposes Act 1959 (as amended by [sections 9](../../../act/public/1977/103-maori-purposes-act-1977.md#DLM9061) and [10](../../../act/public/1977/103-maori-purposes-act-1977.md#DLM9066) of the Maori Purposes Act 1977), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [Part 1](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM323851) of the [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM323845) (as amended by [sections 9](../../../act/public/1977/103-maori-purposes-act-1977.md#DLM9061) and [10](../../../act/public/1977/103-maori-purposes-act-1977.md#DLM9066) of the [Maori Purposes Act 1977](../../../act/public/1977/103-maori-purposes-act-1977.md#DLM9043)), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -139,7 +139,13 @@ The following persons shall be permit officers for the purposes of these regulat
 
 #### 8 Fees for entry permits
 
-The fees for entry permits fixed by the Trustees under [section 5](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM323865) of the Act shall be notified by the Trustees in the *Gazette*, and shall remain unaltered until notification of any alteration is given in the *Gazette*.
+<details><summary>Amendment history</summary>
+
+- Regulation 8: revoked, on 28 October 2021, by [regulation 140](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509180) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM65467"></a>
 
@@ -301,9 +307,32 @@ No person shall fish for trout by the method of trolling in any part of the Lake
 
 #### 26 Bag limit
 
-No person shall on any one day take more than 10 trout, exclusive of trout dealt with pursuant to [regulation 27(2)](#DLM65491), and no person shall continue to fish for trout on any day on which he has already taken 10 trout, exclusive of trout dealt with under regulation 27(2), whether such trout are killed or not:
+(1) No person shall on any one day take more than 10 trout, exclusive of trout dealt with pursuant to [regulation 27(2)](#DLM65491), and no person shall continue to fish for trout on any day on which he has already taken 10 trout, exclusive of trout dealt with under regulation 27(2), whether such trout are killed or not:
 
-provided that the Trustees may from time to time, by notice in the *Gazette*, alter the daily limits prescribed by this regulation and any such alteration shall take effect on the day following the date of the publication of the notice, or on such later date as is specified in the notice. No such alteration may fix a daily limit in excess of the limit for the time being fixed in respect of the Taupo Trout Fishing District by the Taupo Trout Fishing Regulations 1971 (SR 1971/66).
+provided that the Trustees may from time to time, by notice, alter the daily limits prescribed by this regulation. No such alteration may fix a daily limit in excess of the limit for the time being fixed in respect of the Taupo Trout Fishing District by the Taupo Trout Fishing Regulations 1971 (SR 1971/66).
+
+(2) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) The notice takes effect on the day after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) or any later date specified in it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, on 28 October 2021, by [regulation 141(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 26(1): amended, on 28 October 2021, by [regulation 141(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 26(2): inserted, on 28 October 2021, by [regulation 141(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 26(3): inserted, on 28 October 2021, by [regulation 141(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM65491"></a>
 
@@ -311,9 +340,32 @@ provided that the Trustees may from time to time, by notice in the *Gazette*, al
 
 (1) No person shall take or kill in any manner whatever any trout that does not exceed 35 cm in length from nose to tip of tail, or be in possession of any trout that does not exceed that length:
 
-provided that the Trustees may from time to time, by notice in the *Gazette*, fix a size limit that differs from that fixed by this subclause, but the limit so fixed shall be the same as that for the time being fixed in respect of the Taupo Trout Fishing District by the Taupo Trout Fishing Regulations 1971 (SR 1971/66). Every such notice shall take effect on the day following the date of its publication in the *Gazette*, or on such later date as is specified in the notice.
+provided that the Trustees may from time to time by notice fix a size limit that differs from that fixed by this subclause, but the limit so fixed shall be the same as that for the time being fixed in respect of the Taupo Trout Fishing District by the Taupo Trout Fishing Regulations 1971 (SR 1971/66).
+
+(1A) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(1B) The notice takes effect on the day after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) or any later date specified in it.
 
 (2) Every person taking a trout which does not exceed 35 cm in length from nose to tip of tail shall, unless it appears to be affected by disease, immediately return it alive into the water from which it was taken, and if it appears to be affected by disease, or is dead when taken, shall dispose of it by burial to a depth of not less than 15 cm below the level of the surrounding ground.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): amended, on 28 October 2021, by [regulation 142(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 27(1): amended, on 28 October 2021, by [regulation 142(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 27(1A): inserted, on 28 October 2021, by [regulation 142(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 27(1B): inserted, on 28 October 2021, by [regulation 142(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM65493"></a>
 
@@ -333,13 +385,36 @@ No person shall knowingly fish for, take, kill, or disturb trout within 100 m of
 
 #### 30 Trustees may prohibit fishing in certain waters
 
-(1) The Trustees may from time to time, by notice in the *Gazette*, prohibit the fishing for trout in the Lake or in any specified portion or portions thereof for any specified period or periods, and that prohibition shall take effect on the day following the date of publication of the notice or on such later date as is specified in the notice.
+(1) The Trustees may from time to time, by notice, prohibit the fishing for trout in the Lake or in any specified portion or portions thereof for any specified period or periods.
 
 (2) Any such prohibition may be an absolute prohibition against fishing or may be a prohibition against fishing in any particular manner.
 
 (3) Any such prohibition may in like manner be cancelled by the Trustees.
 
 (4) In the case of an absolute prohibition against fishing in the whole of the Lake, the Trustees shall, on application in writing by the holder of a current entry permit, refund to him a proportionate part of the entry fee already paid, having regard to the proportion of the open season during which the prohibition is in force.
+
+(5) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) The notice takes effect on the day after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) or any later date specified in it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1): amended, on 28 October 2021, by [regulation 143(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS528020) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 30(1): amended, on 28 October 2021, by [regulation 143(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS528020) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 30(5): inserted, on 28 October 2021, by [regulation 143(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS528020) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 30(6): inserted, on 28 October 2021, by [regulation 143(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS528020) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM65497"></a>
 
@@ -580,7 +655,7 @@ Permit to enter Lake Rotoaira and to fish and take fish from Lake Rotoaira and a
 
 The holder of this entry permit \[*full name*\] of \[*full address, occupation*\] is hereby authorised to enter in and upon Lake Rotoaira and to fish and take fish from Lake Rotoaira from \[*date*\] to \[*date*\] (both days inclusive) *or* on \[*date*\] (*delete whichever does not apply*).
 
-The holder of this permit is not entitled to enter upon the Lake for the purpose of fishing in any period during which the Trustees have, by notice in the *Gazette*, prohibited fishing.
+The holder of this permit is not entitled to enter upon the Lake for the purpose of fishing in any period during which the Trustees have, by notice, prohibited fishing.
 
 ###### *General information*
 
@@ -599,6 +674,12 @@ Dated at: \[*place, date*\]
 Signature of permit holder:
 
 Signature of issuing officer:
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: amended, on 28 October 2021, by [regulation 144](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS528026) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM65731"></a>
 
@@ -642,7 +723,7 @@ Signature of issuing officer:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 March 1979.
 
@@ -650,45 +731,20 @@ Date of notification in *Gazette*: 8 March 1979.
 
 ### 1 General
 
-This is a reprint of the Rotoaira Trout Fishing Regulations 1979. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Rotoaira Trout Fishing Regulations 1979 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [Part 11](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473465)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
