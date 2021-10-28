@@ -9,17 +9,17 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 8 November 1974
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -7253,12 +7253,25 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 (2) This Part shall not apply in the Chatham Islands, or to specified engine fuel sold, or agreed to be sold, or disposed of, for delivery within the Chatham Islands or used there by any wholesale distributor.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1970 No 134 s 3
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 182(1): replaced, on 1 October 2008, by [section 6(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583115) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 182(2): amended, on 1 October 2008, by [section 6(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583115) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 182(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7656,11 +7669,24 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 
 (3) Subsection (2) overrides subsection (1).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 199A: inserted, on 1 October 2008, by [section 17](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583126) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 199A(1)(a): replaced, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 199A(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 199A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7668,19 +7694,32 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 
 #### 200 Regulations in respect of local authorities fuel tax
 
-Without limiting the power to make regulations conferred by [section 723](#DLM425404), regulations may be made under that section for all or any of the following purposes:
+(1) Without limiting the power to make regulations conferred by [section 723](#DLM425404), regulations may be made under that section for all or any of the following purposes:
 
 - (a) prescribing such forms, returns, and notices as may be necessary for any purpose under this Part:
 - (b) prescribing matters to be included in any returns to be made or accounts or records to be kept by wholesale distributors or other persons for any purpose under this Part:
 - (c) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
 
+(2) Regulations made for the purpose of this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1970 No 134 s 34
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 200: inserted, on 1 April 1978, by [section 2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 200 heading: amended, on 1 October 2008, by [section 18](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583128) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 200: amended, on 1 April 1980, by [section 8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 200(1): amended, on 1 April 1980, by [section 8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 200(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11157,7 +11196,7 @@ provided that no such shelter may be erected so as to unreasonably prevent acces
 
 (4) Every permit granted under section 132 of the Public Works Act 1928 and in force at the commencement of this Part shall continue in force after the commencement of this Part as if it had been granted under this section.
 
-1928 No 12 s 132; 1948 No 39 s 28; 1953 No 91 s 52(1); 1954 No 76 s 178B; 1955 No 59 s 7; 1956 No 64 s 198F; 1961 No 131 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md); 1964 No 119 s 13; 1972 No 96 s 3(1); 1972 No 132 s 8(1)
+1928 No 21 s 132; 1948 No 39 s 28; 1953 No 91 s 52(1); 1954 No 76 s 178B; 1955 No 59 s 7; 1956 No 64 s 198F; 1961 No 131 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md); 1964 No 119 s 13; 1972 No 96 s 3(1); 1972 No 132 s 8(1)
 
 <details><summary>Amendment history</summary>
 
@@ -12061,19 +12100,32 @@ provided that before granting any such lease for any term exceeding 3 years the 
 
 #### 359 Regulations for maintenance and use of privately constructed bridges and ferries
 
-Without limiting the general power to make regulations conferred by [section 723](#DLM425404), regulations may be made under that section applying generally to bridges or ferries constructed or established under [section 358](#DLM420728) or to any such specified bridges or ferries,—
+(1) Without limiting the general power to make regulations conferred by [section 723](#DLM425404), regulations may be made under that section applying generally to bridges or ferries constructed or established under [section 358](#DLM420728) or to any such specified bridges or ferries,—
 
 - (a) for the management of those bridges or ferries and the approaches thereto, and for the maintenance of those bridges or ferries in good repair:
 - (b) fixing the tolls (if any) to be levied on those bridges, and the fares to be chargeable for the conveyance of passengers, animals, or goods by those ferries:
 - (c) declaring what exemptions shall be allowed from the payment of any such tolls or fares:
 - (d) regulating the collection of any such tolls or fares, and preventing the evasion thereof.
 
+(2) Regulations made for the purpose of this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1956 No 64 s 221
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 359: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 359: amended, on 1 April 1980, by [section 8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 359(1): amended, on 1 April 1980, by [section 8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 359(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -23627,21 +23679,25 @@ This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-tran
 
 Any provision in a navigation bylaw that was made under Part 43 of the Local Government Act 1974 and that was in force at the time of the repeal of that Part by section 85 of this Act ceases to have effect to the extent that it is inconsistent with the Maritime Transport Act 1994, or regulations or rules made under that Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Act 1974 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Local Government Act 1974 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 97](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297)
 
