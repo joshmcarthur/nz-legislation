@@ -9,9 +9,13 @@ assent: "1898-09-13"
 
 # Stratford Electric Lighting Act 1898
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1898/1-stratford-electric-lighting-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1898/1-stratford-electric-lighting-act-1898.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1898/1-stratford-electric-lighting-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/private/1898/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1898/1-stratford-electric-lighting-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1898/1-stratford-electric-lighting-act-1898.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1898/1-stratford-electric-lighting-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/private/1898/1/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 13 September 1898
+
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to authorise the Stratford Electrical Supply Company (Limited) to break up and cross over Streets and Roads, to place Mains, Service-lines, and Distributing-mains either above or below Ground, and to lay down and place Pipes, Conduits, and Service-pipes, and to erect Pillars, Arches, or Poles, and to make, construct, and do other Works and Things for supplying Electrical Energy for Public and Private Purposes within the Borough of Stratford and its Suburbs.
 
@@ -63,9 +67,32 @@ Nothing herein contained shall be deemed in any way to pledge or bind any local 
 
 #### 5 Company, with consent of local authority, may make by-laws with proviso as to general Acts
 
-The company may from time to time, with the consent of the local authority, testified by resolution of such authority, make, and from time to time with the like consent vary, annual, or revoke, by-laws for the proper management and protection of the company's electric works, property, plant, concerns, and business, and for the carrying-out to the best advantage of the electrical projects and objects of the company, and by such by-laws may impose a penalty not exceeding ten dollars (to be recovered in a summary way) for any breach thereof: Provided that such by-laws shall not be repugnant to this Act, The Electric Lines Act 1884, The Municipal Corporations Act 1886, The Electrical Motive-power Act 1896, or any County Act of the General Assembly, or any amendment thereof respectively, or to any by-law or regulation which may now or hereafter be made under any such Acts or amendments as aforesaid:
+(1) The company may make, vary, annul, or revoke by-laws for the proper management and protection of the company's electric works, property, plant, concerns, and business, and for the carrying-out to the best advantage of the electrical projects and objects of the company, and by such by-laws may impose a penalty not exceeding ten dollars (to be recovered in a summary way) for any breach thereof:
 
-Provided, further, that no by-law made under this section shall come into operation unless and until it has been approved by the Governor in Council.
+(2) The company may not make, vary, annul, or revoke bylaws under this section unless the proposed bylaws have been approved by—
+
+- (a) the local authority by resolution; and
+- (b) the Governor-General in Council.
+
+(3) Bylaws under this section are secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../../public/2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(3): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM92080"></a>
 
@@ -123,7 +150,7 @@ The expression **unit** shall mean the energy contained in a current of one thou
 
 <details><summary>Amendment history</summary>
 
-- The expressions “two dollars”, and “ten cents” were substituted, as from 10 July 1967, for the expressions “one pound”, and “one shilling” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expressions “two dollars”, and “ten cents” were substituted, as from 10 July 1967, for the expressions “one pound”, and “one shilling” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -134,3 +161,17 @@ When the company charge any consumer by the actual amount of energy supplied to 
 ###### Section 2.
 
 When the company charge the consumer by the electrical quantity contained in the supply given to him, they shall be entitled to charge him according to the rates set forth in Section [1](#DLM92069) of this Schedule, the amount of energy supplied to him being taken to be the product of such electrical quantity and the declared pressure at the consumer's terminals—that is to say, such a constant pressure at those terminals as may be declared by the company under any by-laws made under this Act.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Stratford Electric Lighting Act 1898 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
