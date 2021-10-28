@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 28 October 2021
 
 **Former title:** Takeovers Code Approval Order 2000
 
@@ -24,9 +24,9 @@ At Wellington this 16th day of October 2000
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -149,11 +149,12 @@ In this Part, unless the context otherwise requires,—
 
 #### 6 Costs payable to Panel
 
-The Panel may require payment to it of the costs incurred by it in the publication in the *Gazette* of a notice under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of an exemption notice under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act.
+The Panel may require payment to it of the costs incurred by it in the publication under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) of an exemption notice under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Regulation 6: amended, on 28 October 2021, by [regulation 65](../2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504282) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -1377,8 +1378,8 @@ The directors of a target company must obtain a report from an independent advis
 <details><summary>Amendment history</summary>
 
 - Schedule rule 24A: inserted, on 1 July 2007, by [regulation 12](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436628) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 24A(1): amended, on 1 June 2013, by [regulation 13(1)](#DLM10335) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 24A(3): amended, on 1 June 2013, by [regulation 13(2)](#DLM10335) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 24A(1): amended, on 1 June 2013, by [regulation 13(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148469) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 24A(3): amended, on 1 June 2013, by [regulation 13(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148469) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 24A(4): amended, on 29 October 2018, by [regulation 20](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86933) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
@@ -1562,9 +1563,9 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 - (c) unless subclause (2) applies, the further report must accompany the variation notice sent under [rule 28(1)](#DLM10383); and
 - (d) the variation notice must contain a statement as to how the consideration and terms of the offer, as varied, have been calculated so as to be fair and reasonable as between the classes of financial products.
 
-(2) If the variation notice will be sent under [rule 28](#DLM10383) before the target company statement is sent under [rule 46(a)(ii)](#DLM10540), the offeror must send the further report to the target company and the Panel at the same time that the offeror sends the variation notice under rule 28.
+(2) If the variation notice will be sent under [rule 28](#DLM10383) before the target company statement is sent under [rule 46(1)(a)(ii)](#DLM10540), the offeror must send the further report to the target company and the Panel at the same time that the offeror sends the variation notice under rule 28.
 
-(3) If subclause (2) applies, the further report must accompany the target company statement that the target company sends under [rule 46(a)(ii)](#DLM10540).
+(3) If subclause (2) applies, the further report must accompany the target company statement that the target company sends under [rule 46(1)(a)(ii)](#DLM10540).
 
 (4) The further report must not be sent to offerees before the target company statement has been sent to offerees.
 
@@ -2002,7 +2003,7 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
   - (i) the information specified in [Schedule 1](#DLM10702) stated as at the date of the offer; and
   - (ii) any document required to accompany the takeover notice sent under [rule 41(2)](#DLM10510) that is required by the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or any other applicable law to be given in relation to, or to accompany, an offer of financial products; and
   - (iii) any additional information contained in, or that accompanied, the takeover notice under [rule 41(4)](#DLM10510); and
-  - (iv) a copy of the target company statement (if the target company statement has been given to the offeror under [rule 46(a)(i)](#DLM10540)); and
+  - (iv) a copy of the target company statement (if the target company statement has been given to the offeror under [rule 46(1)(a)(i)](#DLM10540)); and
 - (e) contain a term that the offeror may not allow the offer to lapse—
   - (i) in unreasonable reliance on a condition of the offer; or
   - (ii) in reliance on a condition of the offer that restricts the target company's activities in the ordinary course of the target company's business during the period that begins with the sending of the takeover notice and ends on the specified date referred to in [rule 25(2)](#DLM10372) (or on the latest specified date referred to in rule 25(3A), whichever is later).
@@ -2236,7 +2237,7 @@ The offeror must send to the target company, as soon as practicable before it se
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 49C: inserted, on 1 June 2013, by [regulation 25](#DLM10372) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 49C: inserted, on 1 June 2013, by [regulation 25](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148482) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 49C heading: amended, on 29 October 2018, by [regulation 40(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86966) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 49C(1): amended, on 29 October 2018, by [regulation 40(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86966) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 49C(1A): inserted, on 29 October 2018, by [regulation 40(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86966) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
@@ -3752,7 +3753,7 @@ The particulars of the voting securities for the purposes of [rule 16(b)(i)](#DL
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 5: inserted, on 1 June 2013, by [regulation 34](#DLM10398) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule Schedule 5: inserted, on 1 June 2013, by [regulation 34](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148498) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -3774,25 +3775,29 @@ The particulars of voting securities for the purposes of [rule 16(b)(ii)](#DLM10
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 19 October 2000.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Takeovers Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Takeovers Regulations 2000 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 65](../2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504282)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743)
 
