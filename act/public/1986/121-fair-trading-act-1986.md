@@ -9,17 +9,17 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2021-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 17 December 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -871,9 +871,22 @@ Trade Practices Act 1974 s 58 (Aust)
 
 (3) A failure to comply with subsection (2) does not affect the validity of any regulations made under this section.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 21D: inserted, on 17 June 2014, by [section 13](../2013/143-fair-trading-amendment-act-2013.md#DLM3672963) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 21D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1028,11 +1041,24 @@ No provision of this Part limits or affects any other provision of this Part.
 
 (5) No Order in Council may be made under this section in respect of any medicine or related product, within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), except in relation to the price of the medicine or related product.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27: substituted, on 28 July 1997, by [section 3](../1997/43-fair-trading-amendment-act-1997.md#DLM410342) of the Fair Trading Amendment Act 1997 (1997 No 43).
 - Section 27(1): replaced, on 18 December 2013, by [section 15](../2013/143-fair-trading-amendment-act-2013.md#DLM3672972) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 27(1A): inserted, on 18 December 2013, by [section 15](../2013/143-fair-trading-amendment-act-2013.md#DLM3672972) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 27(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1116,9 +1142,22 @@ and it must be presumed for the purposes of this section, unless the contrary is
 - (b) canvassing for subscriptions for a charitable purpose; and
 - (c) requests, by suppliers of goods or services, for donations that are included as part of the price of goods or services.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 30 June 2012, by [section 4](../2012/48-fair-trading-soliciting-on-behalf-of-charities-amendment-act-2012.md#DLM3606902) of the Fair Trading (Soliciting on Behalf of Charities) Amendment Act 2012 (2012 No 48).
+- Section 28A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1169,9 +1208,22 @@ and it must be presumed for the purposes of this section, unless the contrary is
 
 (4) A failure to comply with subsection (3) does not affect the validity of any Order in Council made under this section.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 29: substituted, on 28 July 1997, by [section 4](../1997/43-fair-trading-amendment-act-1997.md#DLM410343) of the Fair Trading Amendment Act 1997 (1997 No 43).
+- Section 29(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1262,9 +1314,9 @@ and it must be presumed for the purposes of this section, unless the contrary is
 
 #### 31 Unsafe goods
 
-(1) Where it appears to the Minister that goods of any description or any class or classes of goods will or may cause injury to any person, the Minister may, by notice in the *Gazette*, declare the goods to be unsafe goods.
+(1) Where it appears to the Minister that goods of any description or any class or classes of goods will or may cause injury to any person, the Minister may, by notice, declare the goods to be unsafe goods.
 
-(1A) The Minister may also, by notice in the *Gazette*, declare goods of any description or any class or classes of goods to be unsafe goods if it appears to the Minister that a reasonably foreseeable use (including misuse) of the goods will, or may, cause injury to any person.
+(1A) The Minister may also, by notice, declare goods of any description or any class or classes of goods to be unsafe goods if it appears to the Minister that a reasonably foreseeable use (including misuse) of the goods will, or may, cause injury to any person.
 
 (1B) In deciding whether to make a declaration under subsection (1A), the Minister must have regard to all the circumstances, including—
 
@@ -1274,14 +1326,14 @@ and it must be presumed for the purposes of this section, unless the contrary is
 - (d) any steps that the supplier or manufacturer of the goods has taken to mitigate the risk of injury:
 - (e) whether, taking into account the ordinary and intended use of the goods, the public interest favours making a declaration.
 
-(2) A notice made pursuant to subsection (1) shall, unless previously revoked by the Minister by notice in the *Gazette*, remain in force for 18 months after the date of publication of the notice in the *Gazette*.
+(2) A notice made pursuant to subsection (1) shall, unless previously revoked by the Minister by notice, remain in force for 18 months after the date of publication of the notice.
 
 (3) Where—
 
-- (a) a period of 18 months has elapsed after the date of publication of a notice in the *Gazette* pursuant to subsection (1) or (1A) declaring goods to be unsafe goods; and
+- (a) a period of 18 months has elapsed after the date of publication of a notice pursuant to subsection (1) or (1A) declaring goods to be unsafe goods; and
 - (b) a product safety standard has not been prescribed pursuant to [section 29](#DLM96964) in respect of the goods,—
 
-the Minister may, by notice in the *Gazette*, prohibit the supply of the goods indefinitely or for such period as may be specified in the notice.
+the Minister may, by notice, prohibit the supply of the goods indefinitely or for such period as may be specified in the notice.
 
 (3A) The Minister must not issue a notice under subsection (3) unless—
 
@@ -1290,22 +1342,42 @@ the Minister may, by notice in the *Gazette*, prohibit the supply of the goods i
 
 (3B) A failure to comply with subsection (3A) does not affect the validity of any notice given under this section, except where there has been a complete failure to consult.
 
-(4) A notice made pursuant to subsection (3) may be amended or revoked at any time by the Minister by notice in the *Gazette*.
+(4) A notice made pursuant to subsection (3) may be amended or revoked at any time by the Minister by notice.
 
 (5) No person shall supply, or offer to supply, or advertise to supply, goods—
 
 - (a) in respect of which there is in force a notice declaring the goods to be unsafe goods; or
 - (b) in respect of which there is in force a notice under subsection (3).
 
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Trade Practices Act 1974 s 62(1)(b), (2D), (2E) (Aust)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 31(1A): inserted, on 18 December 2013, by [section 19(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672978) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 31(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 31(1B): inserted, on 18 December 2013, by [section 19(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672978) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 31(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 31(3)(a): amended, on 18 December 2013, by [section 19(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672978) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 31(3A): inserted, on 18 December 2013, by [section 19(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672978) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 31(3B): inserted, on 18 December 2013, by [section 19(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672978) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 31(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1573,9 +1645,22 @@ Trade Practices Act 1974 s 74(3) (Aust)
 
 (4) A failure to comply with subsection (3) does not affect the validity of any Order in Council made under this section.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 35: substituted, on 28 July 1997, by [section 5](../1997/43-fair-trading-amendment-act-1997.md#DLM410344) of the Fair Trading Amendment Act 1997 (1997 No 43).
+- Section 35(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2124,9 +2209,22 @@ On cancellation of an uninvited direct sale agreement in accordance with [sectio
 
 (4) In this section, **agreement for the issue or sale of a financial product** means an agreement, resulting from an offer described in [section 34(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702174) of the Financial Markets Conduct Act 2013, for the issue or sale of a financial product (within the meaning of that section).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 36S: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36S(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2254,9 +2352,22 @@ In this subpart,—
 
 (3) A failure to comply with subsection (2) does not affect the validity of any regulations made under this section.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 36W: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36W(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2724,15 +2835,28 @@ If an infringement notice is issued, a criminal record must not be created in re
 
 #### 40H Regulations relating to infringement offences
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
 
 - (a) prescribing the form of infringement notices and reminder notices:
 - (b) prescribing any matters that must be included in those notices:
 - (c) prescribing the amount of the infringement fee.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 40H: inserted, on 17 June 2014, by [section 29](../2013/143-fair-trading-amendment-act-2013.md#DLM3673060) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 40H(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4260,23 +4384,27 @@ This Act is the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70
 - (b) commencing or completing proceedings for an offence or a contravention to which this section applies:
 - (c) imposing a penalty or other remedy, or making an order, in relation to an offence or a contravention to which this section applies.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fair Trading Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Fair Trading Act 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Fair Trading Amendment Act 2021 (2021 No 32): [sections 10](../2021/32-fair-trading-amendment-act-2021.md#LMS297924), [11](../2021/32-fair-trading-amendment-act-2021.md#LMS297925), [13](../2021/32-fair-trading-amendment-act-2021.md#LMS297929), [14](../2021/32-fair-trading-amendment-act-2021.md#LMS297930), [20](../2021/32-fair-trading-amendment-act-2021.md#LMS297937)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
