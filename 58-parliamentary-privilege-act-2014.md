@@ -9,17 +9,17 @@ assent: "2014-08-07"
 
 # Parliamentary Privilege Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/58/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 7 August 2014
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Office of the Clerk of the House of Representatives.
 
@@ -68,7 +68,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (b) promotes the principle of comity that requires the separate and independent legislative and judicial branches of government each to recognise, with the mutual respect and restraint that is essential to their important constitutional relationship, the other’s proper sphere of influence and privileges; and
 - (c) ensures privileges, immunities, and powers of the House of Representatives, its committees, and its members are exercisable for the purpose stated in [section 7](#DLM6052083).
 
-(2) Subsection (1) does not affect the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to this Act.
+(2) Subsection (1) does not affect the application of [Part 2](../2019/58-legislation-act-2019.md#DLM7298188) of the Legislation Act 2019 to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6052009"></a>
 
@@ -631,6 +637,32 @@ All courts and all persons acting judicially must take judicial notice of the Sp
 
 1908 No 101 [s 268](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md)
 
+<a id="LMS706975"></a>
+
+### Subpart 6 Evidence of parliamentary journals
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6: inserted, on 28 October 2021, by [section 16](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265644) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
+
+<a id="LMS706974"></a>
+
+#### 31A Copies of parliamentary journals to be evidence
+
+(1) This section applies to copies of the Journals of the Legislative Council or the House of Representatives of New Zealand that purport to be printed by the Government Printer or published under the House’s authority.
+
+(2) All courts and all persons acting judicially must admit those copies as evidence of the matters stated in them, without further proof that they were so printed or published.
+
+2012 No 119 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 28 October 2021, by [section 16](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265644) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
+
 <a id="DLM6052108"></a>
 
 ## Part 5 Savings provision, related amendments, and repeals
@@ -738,20 +770,26 @@ Parliamentary Privileges Act 1987 s 16(7) (Aust)
 
 [Legislature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md) [Legislature Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/106-legislature-amendment-act-1992.md)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Parliamentary Privilege Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Parliamentary Privilege Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 16](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265644)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
