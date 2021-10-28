@@ -9,17 +9,17 @@ assent: "1991-10-03"
 
 # Harbour Boards Dry Land Endowment Revesting Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/104/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/104/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 28 October 2021
 
 **Assent:** 3 October 1991
 
 **Commencement:** 3 October 1991
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -104,12 +104,25 @@ All persons exercising functions and powers under this Act shall have regard to 
 
 (8) No Order in Council shall be made under subsection (1) in respect of any specified land unless the land has been identified for the purposes of this section on a plan that is lodged in the office of the Chief Surveyor and is certified as correct for the purposes of this section by the Chief Surveyor.
 
+(9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4(1)(b): repealed, on 12 March 1993, by [section 12(3)(a)](../1993/1-reserves-and-other-lands-disposal-act-1993.md#DLM289877) of the Reserves and Other Lands Disposal Act 1993 (1993 No 1).
 - Section 4(4): repealed, on 12 March 1993, by [section 12(3)(a)](../1993/1-reserves-and-other-lands-disposal-act-1993.md#DLM289877) of the Reserves and Other Lands Disposal Act 1993 (1993 No 1).
 - Section 4(7)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 4(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -176,7 +189,7 @@ that is, immediately before the commencement of that order, in effect in respect
 
 (1) Every existing record of title in respect of any land revested in the Crown by an Order in Council made under [section 4](#DLM249300) that is not subject to any current registered lease or registered licence shall, on the request in writing of the Minister and without further authority than this subsection, be cancelled by the Registrar-General of Land.
 
-(2) Where the record of title for any such land is subject to such a lease or licence, the Registrar-General of Land shall, on the request in writing of the Minister and without further authority than this subsection, make any necessary endorsements on the record of title, and the record of title shall thereafter enure the name of Her Majesty the Queen in right of New Zealand for the purposes of this Act until the expiration or sooner determination of the lease or licence, and shall then be cancelled by the Registrar-General of Land.
+(2) Where the record of title for any such land is subject to such a lease or licence, the Registrar-General of Land shall, on the request in writing of the Minister and without further authority than this subsection, make any necessary endorsements on the record of title, and the record of title shall thereafter enure the name of the Sovereign in right of New Zealand for the purposes of this Act until the expiration or sooner determination of the lease or licence, and shall then be cancelled by the Registrar-General of Land.
 
 (3) *\[Repealed\]*
 
@@ -184,6 +197,7 @@ that is, immediately before the commencement of that order, in effect in respect
 
 - Section 8 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8(2): editorial change made by the PCO, on 30 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 8(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -195,7 +209,7 @@ that is, immediately before the commencement of that order, in effect in respect
 
 (1) The Minister may cause a plan of survey of any land revested in the Crown by an Order in Council made under [section 4](#DLM249300) to be made by a licensed cadastral surveyor and approved by the Chief Surveyor, and lodge it with the Registrar-General of Land.
 
-(2) On or after the deposit of a plan of survey approved by the Chief Surveyor, the Registrar-General of Land shall, notwithstanding anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), issue to Her Majesty the Queen in right of New Zealand for the purposes of this Act a record of title under that Act in respect of the area to which the plan relates.
+(2) On or after the deposit of a plan of survey approved by the Chief Surveyor, the Registrar-General of Land shall, notwithstanding anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), issue to the Sovereign in right of New Zealand for the purposes of this Act a record of title under that Act in respect of the area to which the plan relates.
 
 (3) Where a new record of title is issued for the purposes of this Act, the Registrar-General of Land shall cancel any other record of title in respect of the land concerned or partially cancel that other record of title, as the case may require.
 
@@ -208,6 +222,7 @@ that is, immediately before the commencement of that order, in effect in respect
 - Section 9 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1): amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 9(2): editorial change made by the PCO, on 31 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 9(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -444,21 +459,25 @@ Every person who commits an offence against this Act is liable,—
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Harbour Boards Dry Land Endowment Revesting Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Harbour Boards Dry Land Endowment Revesting Act 1991 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
