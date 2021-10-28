@@ -9,13 +9,13 @@ assent: "1908-08-04"
 
 # Land Drainage Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 28 October 2021
 
 **Assent:** 4 August 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -101,9 +101,22 @@ Nothing in this Act shall derogate from the [Resource Management Act 1991](../19
 
 (3) Every district shall be constituted by such name as the Governor-General in Council specifies.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3(1) proviso: repealed, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 3(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1464,17 +1477,19 @@ Section [1(2)](#DLM160981)
 
 1904, No 13—The Land Drainage Act 1904.
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Land Drainage Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Land Drainage Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
