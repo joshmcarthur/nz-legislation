@@ -9,17 +9,17 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2021-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 14 October 1999
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -68,7 +68,7 @@ An Act—
   - (iv) an amphibian; or
   - (v) a fish (bony or cartilaginous); or
   - (vi) any octopus, squid, crab, lobster, or crayfish (including freshwater crayfish); or
-  - (vii) any other member of the animal kingdom which is declared from time to time by the Governor-General, by Order in Council, to be an animal for the purposes of this Act; and
+  - (vii) any other member of the animal kingdom which is declared from time to time by the Governor-General, by Order in Council (*see* subsection (4)), to be an animal for the purposes of this Act; and
 - (b) includes any mammalian foetus, or any avian or reptilian pre-hatched young, that is in the last half of its period of gestation or development; and
 - (c) includes any marsupial pouch young; but
 - (d) does not include—
@@ -117,7 +117,7 @@ An Act—
 
 **crops**, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright
 
-**device** means any explosive (not being a firearm as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a device for the purposes of this Act
+**device** means any explosive (not being a firearm as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council (*see* subsection (4)), made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a device for the purposes of this Act
 
 **Director-General** means the chief executive of the Ministry
 
@@ -183,7 +183,7 @@ and **hunting or killing** has a corresponding meaning
 
 **pest** means—
 
-- (a) any animal in a wild state that, subject to subsection (2), the Minister of Conservation declares, by notice in the *Gazette*, to be a pest for the purposes of this Act:
+- (a) any animal in a wild state that, subject to subsection (2), the Minister of Conservation declares, by notice (*see* subsection (4)), to be a pest for the purposes of this Act:
 - (b) any member of the family Mustelidae (except where held under a licence under regulations made under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)):
 - (c) any feral cat:
 - (d) any feral dog:
@@ -225,7 +225,7 @@ and **hunting or killing** has a corresponding meaning
 **trap**—
 
 - (a) means a net, cage, snare, pen, pitfall, or mechanical or adhesive thing used for the purpose of killing, entrapping, capturing, entangling, restraining, or immobilising an animal; and
-- (b) includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a trap for the purposes of this Act; but
+- (b) includes any contraption, process, or thing that is declared by the Governor-General by Order in Council (*see* subsection (4)), made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a trap for the purposes of this Act; but
 - (c) does not include—
   - (i) any fenced area of land or other effective enclosure used for handling, herding, or mustering an animal; or
   - (ii) any animal housing system used routinely or commonly in farm or other animal production systems; or
@@ -252,25 +252,48 @@ and **hunting or killing** has a corresponding meaning
 
 requires the declaration to be made.
 
-(3) Any notice under this section declaring an animal to be a pest for the purposes of this Act may be at any time amended or revoked by the Minister of Conservation by a subsequent notice published in the *Gazette*.
+(3) Any notice under this section declaring an animal to be a pest for the purposes of this Act may be at any time amended or revoked by the Minister of Conservation by a subsequent notice.
+
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under paragraph (a)(vii) of the definition of animal in subsection (1):
+- (b) an order under the definition of device in subsection (1):
+- (c) a notice under paragraph (a) of the definition of pest in subsection (1) (and a subsequent notice under subsection (3)):
+- (d) an order under paragraph (b) of the definition of trap in subsection (1).
 
 1960 No 30 ss 2, 3(2)(ii); 1971 No 48 s 2; 1983 No 141 s 2; 1987 No 20 s 2
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **animal** paragraph (a)(vii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **controlled surgical procedure**: repealed, on 9 May 2021, by [section 5(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **cosmetic**: inserted, on 10 May 2015, by [section 5(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) **device**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **device**: amended, on 10 May 2015, by [section 5(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **device**: amended, on 19 December 2002, by [section 3(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167414) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) **infringement offence**: replaced, on 9 May 2020, by [section 5(5)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **inspector**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **pest** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **restricted surgical procedure**: repealed, on 9 May 2021, by [section 5(6)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **significant surgical procedure**: repealed, on 9 May 2021, by [section 5(6)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **substance**: inserted, on 10 May 2015, by [section 5(7)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **trap**: substituted, on 19 December 2002, by [section 3(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167414) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 2(1) **trap** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **veterinarian**: substituted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -317,7 +340,7 @@ and **manipulating** has a corresponding meaning.
 - (d) to reduce the geographical distribution of the unwanted organism:
 - (e) to eradicate the unwanted organism.
 
-(3) The Minister may from time to time, after consultation with the National Animal Welfare Advisory Committee and the National Animal Ethics Advisory Committee, declare any procedure, by notice in the *Gazette*, not to be a manipulation for the purposes of this Act.
+(3) The Minister may from time to time, after consultation with the National Animal Welfare Advisory Committee and the National Animal Ethics Advisory Committee, declare any procedure, by notice, not to be a manipulation for the purposes of this Act.
 
 (4) The Minister must, in deciding whether to publish a notice under subsection (3) in relation to a procedure, have regard to the following matters:
 
@@ -329,7 +352,19 @@ and **manipulating** has a corresponding meaning.
 - (f) the consultation conducted under subsection (3); and
 - (g) any other matter considered relevant by the Minister.
 
+(5) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1960 No 30 s 2; 1983 No 141 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -340,6 +375,8 @@ and **manipulating** has a corresponding meaning.
 - Section 3(2A): inserted, on 1 January 2018, by [section 6(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 3(2B): inserted, on 1 January 2018, by [section 6(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 3(2C): inserted, on 1 January 2018, by [section 6(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1110,13 +1147,23 @@ A person commits an offence who—
 
 (7) The consultation required by [section 184(1)](#DLM51946) is in addition to the consultation required by subsections (1) and (6) of this section.
 
-(8) An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(8) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 32(5): substituted, on 19 December 2002, by [section 7](../2002/53-animal-welfare-amendment-act-2002.md#DLM167420) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 32(5A): inserted, on 19 December 2002, by [section 7](../2002/53-animal-welfare-amendment-act-2002.md#DLM167420) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 32(8): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 32(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1407,7 +1454,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 #### 48 Exemptions
 
-(1) The Director-General may from time to time, by notice in the *Gazette*,—
+(1) The Director-General may from time to time, by notice,—
 
 - (a) exempt certain species or types of animals from the requirements of [section 40(1)](#DLM50451); or
 - (b) specify the circumstances in which any animals are to be exempted from the requirements of [section 40(1)](#DLM50451); or
@@ -1426,7 +1473,27 @@ if he or she is satisfied that the risk to the welfare of the animals is minimal
 - (b) the susceptibility of the species or type of animals to harm or distress:
 - (c) any other matter that is relevant to the welfare of animals.
 
-(4) Any notice under subsection (1) may be at any time amended or revoked by the Director-General by a subsequent notice published in the *Gazette*.
+(4) Any notice under subsection (1) may be at any time amended or revoked by the Director-General by a subsequent notice.
+
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM50460"></a>
 
@@ -1846,7 +1913,7 @@ A code of welfare may relate to 1 or more of the following:
 
 (1) The Minister may, after considering the recommendation made to the Minister by the National Animal Welfare Advisory Committee under [section 74](#DLM50490) and after having had regard to the matters specified in [section 73](#DLM50488), decide—
 
-- (a) to issue the code of welfare by a notice in the *Gazette* after making such changes (if any) to the draft code as the Minister considers appropriate; or
+- (a) to issue the code of welfare after making such changes (if any) to the draft code as the Minister considers appropriate; or
 - (b) to refer the code of welfare back to the National Animal Welfare Advisory Committee with a request that the Committee reconsider 1 or more of the aspects of the code of welfare; or
 - (c) to decline to issue the code of welfare.
 
@@ -1859,22 +1926,60 @@ A code of welfare may relate to 1 or more of the following:
 
 (4) Where the Minister decides, under subsection (1)(c) to decline to issue the code of welfare, the Minister must give to the National Animal Welfare Advisory Committee and to the person who prepared the code of welfare, the Minister's reasons for declining to issue the code of welfare.
 
-(5) A code of welfare comes into force on the day after the date of the publication under subsection (1)(a) of a notice approving the issue of the code or on such later date as may be specified in that notice.
+(5) A code of welfare under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with a statement of the places at which it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM50492"></a>
 
 #### 76 Amendment or revocation of code of welfare
 
-(1) The Minister may from time to time, by notice in the *Gazette*,—
+(1) The Minister may from time to time, by notice,—
 
 - (a) revoke a code of welfare or any part of a code of welfare; or
 - (b) make amendments of a minor nature to a code of welfare (being minor amendments that would not materially affect the purposes of the code).
 
-(2) The Minister must, before publishing a notice under subsection (1), consult with the National Animal Welfare Advisory Committee about the proposed revocation or amendments.
+(1A) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(2) The Minister must, before publishing a notice under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), consult with the National Animal Welfare Advisory Committee about the proposed revocation or amendments.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with a statement of the places at which it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 76(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 76(1)(a): amended, on 10 May 2015, by [section 33](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174859) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 76(1A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1882,12 +1987,13 @@ A code of welfare may relate to 1 or more of the following:
 
 #### 77 Availability of codes of welfare
 
-(1) Where a code of welfare is issued under [section 75](#DLM50491), the Minister must ensure that, so long as that code of welfare remains in force, copies of that code of welfare, and of all amendments to that code, are available—
+<details><summary>Amendment history</summary>
 
-- (a) for inspection by members of the public free of charge; and
-- (b) for purchase by members of the public at a reasonable price.
+- Section 77: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-(2) The notice by which the code of welfare or the amendment is issued must show, in relation to the code of welfare, or the amendment to which the notice relates, a place at which copies of the code, or, as the case requires, the amendment, are available for inspection free of charge and for purchase.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM50494"></a>
 
@@ -1928,13 +2034,13 @@ A code of welfare may relate to 1 or more of the following:
 
 #### 79 Codes of welfare treated as legislative instruments for purposes of disallowance
 
-Codes of welfare issued under section 75 and notices amending or revoking codes of welfare are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 79: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 79: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM50499"></a>
 
@@ -3601,15 +3707,31 @@ Except where the court making the order appealed from otherwise directs,—
 
 #### 156 Rules of court
 
-In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
+(1) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
 - (a) regulating the practice and procedure of the District Court in proceedings under this Act that relate to enforcement orders:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act that relate to enforcement orders.
 
+(2) Rules under subsection (1)(b) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) As to rules referred to in subsection (1)(a), *see* [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, which provides that court rules are secondary legislation.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 156: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 156(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 156(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4331,7 +4453,7 @@ Nothing in this Act makes it unlawful for any person belonging to, or acting on 
 
 #### 180 Power to amend Schedule 3 by Order in Council
 
-The Governor-General may from time to time, by Order in Council,—
+(1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) amend [Schedule 3](#DLM52505) by including in that schedule or adding to that schedule—
   - (i) the name of any government department:
@@ -4341,6 +4463,24 @@ The Governor-General may from time to time, by Order in Council,—
   - (i) to recognise the abolition or dissolution of any agency or body or any alteration in the name of any agency or body; or
   - (ii) to correct any error or omission in any previous exercise of the powers conferred by this subsection:
 - (c) amend [Schedule 3](#DLM52505) by omitting from that schedule the name of any agency or body.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 180(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Exception in relation to agricultural compounds and hazardous substances
 
@@ -4423,13 +4563,26 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 (2) In subsection (1)(c), the term **code holder** includes any person carrying out research, testing, or teaching in accordance with [section 84](#DLM51205) or [section 85](#DLM51206) or [section 118(1)](#DLM51245) or [section 192(4)](#DLM51962) or section 192(5).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1960 No 30 ss 19A, 19B, 20; 1971 No 48 s 5; 1983 No 141 ss 6, 7; 1987 No 20 s 3(2); 1993 No 19 s 3(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 183(1)(c)(iiia): inserted, on 10 May 2015, by [section 66(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174901) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 183(1)(da): inserted, on 10 May 2015, by [section 66(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174901) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 183(1)(h): inserted, on 10 May 2015, by [section 66(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174901) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4478,9 +4631,22 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 (11) If a person does or omits to do anything in reliance on regulations made under subsection (2) that would otherwise be a contravention of, or failure to comply with, any provision of [Part 1](#DLM50295) or [2](#DLM50426), the person has a defence to a prosecution for an offence under this Act in respect of the act or omission if the court is satisfied that the act or omission was authorised by the regulations.
 
+(12) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 183A: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183A(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4519,9 +4685,22 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 (4) In the absence of evidence to the contrary, a particular procedure is presumed to be a surgical procedure or a painful procedure if regulations are made in respect of the procedure under this section.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 183B: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4548,9 +4727,22 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 - (b) authorise him or her to impose conditions on any exportation:
 - (c) set out criteria applying to the granting of approval and describe the types of conditions that may be imposed.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 183C: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4843,11 +5035,24 @@ The enactments specified in [Schedule 6](#DLM52516) are repealed.
   - (ii) the interests of persons involved in the commercial use of any affected animals; and
   - (iii) any other relevant factor.
 
+(6) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 200(1): amended, on 19 December 2002, by [section 16(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167432) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 200(4): added, on 19 December 2002, by [section 16(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167432) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 200(5): added, on 19 December 2002, by [section 16(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167432) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5363,21 +5568,25 @@ In this schedule, **amendment Act** means the [Animal Welfare Amendment Act (No 
 
 #### Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 (SR 1976/10)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Animal Welfare Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Animal Welfare Act 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -5394,8 +5603,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-cou
 [Animal Welfare Amendment Act 2015](../2015/6-animal-welfare-amendment-act-2015.md#DLM5940100) (2015 No 6)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 195–198](../2012/24-search-and-surveillance-act-2012.md#DLM2136917)
 
