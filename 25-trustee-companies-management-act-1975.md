@@ -9,17 +9,17 @@ assent: "1975-08-15"
 
 # Trustee Companies Management Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 15 August 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -83,10 +83,23 @@ An Act to make special provision for the protection of persons who have benefici
 
 (3) Where it is desirable for the protection of any beneficiary under any trust administered by any trustee company or by any company that is associated with a trustee company to which this Act applies or is being applied, or for the protection of any depositors, or creditors (whether secured or unsecured) of any such trustee company or associated company, or it is otherwise in the public interest, that the provisions of this Act should apply to the trustee company or associated company and the said beneficiaries, depositors, or creditors, or the public interest cannot be adequately protected under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or under any other enactment or law, the Governor-General, on the advice of the Minister, may by Order in Council declare that from the date specified therein the provisions of this Act shall apply to that trustee company or associated company, whether it is incorporated in New Zealand or elsewhere; and in this subsection the terms **trustee company** and **company** include, as the case requires, any trustee company or company that has been dissolved or struck off the register.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 1 April 1988, pursuant to [section 4(1)](../../private/1988/1-amp-perpetual-trustee-company-act-1988.md#DLM113252) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
 - Section 3(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 3(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -268,7 +281,25 @@ All costs, charges, and expenses properly incurred by a board appointed under [s
 
 #### 16 Determination of management
 
-Every trustee company and associated company to which this Act applies shall remain subject to this Act from the time when this Act first applies thereto until the Governor-General, by Order in Council, declares that this Act shall cease to apply thereto, whether or not there is for the time being a board in office in respect thereof.
+(1) Every trustee company and associated company to which this Act applies shall remain subject to this Act from the time when this Act first applies thereto until the Governor-General, by Order in Council, declares that this Act shall cease to apply thereto, whether or not there is for the time being a board in office in respect thereof.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM431793"></a>
 
@@ -330,7 +361,7 @@ Every trustee company and associated company to which this Act applies shall rem
 - Section 18(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 18(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 18(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 18(5A): inserted, on 5 October 1978, by section 11 of the Trustee Companies Management Amendment Act 1978 (1978 No 39).
+- Section 18(5A): inserted, on 5 October 1978, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) of the Trustee Companies Management Amendment Act 1978 (1978 No 39).
 - Section 18(7): replaced, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
 - Section 18(7A): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
 - Section 18(7B): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
@@ -482,6 +513,24 @@ If it appears to the board of any trustee company or associated company to which
 
 (2) Regulations made under paragraph (a) of subsection (1) may be so made as to apply generally to the boards of all trustee companies and associated companies to which this Act applies or to 1 or more of them.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM432114"></a>
 
 ## Schedule Provisions of Companies Act 1955 which do not apply to companies to which this Act applies
@@ -494,21 +543,25 @@ If it appears to the board of any trustee company or associated company to which
 
 *\[Repealed\]*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Trustee Companies Management Act 1975 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Trustee Companies Management Act 1975 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
@@ -536,7 +589,7 @@ Trustee Companies Management Amendment Act 1987 (1987 No 157)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
-Trustee Companies Management Amendment Act 1978 (1978 No 39)
+[Trustee Companies Management Amendment Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) (1978 No 39)
 
 Public Finance Act 1977 (1977 No 65): section 160(1)
 
