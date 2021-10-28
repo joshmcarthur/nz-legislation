@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 28 October 2021
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -19,9 +19,9 @@ assent: "1990-08-28"
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -144,7 +144,7 @@ Title
 
 **internal area**, in relation to any premises or vehicle,—
 
-- (a) means the area determined as an internal area in accordance with regulations made under [section 81(3)](#LMS428791); but
+- (a) means the area determined as an internal area in accordance with regulations made under [section 81(1)(3)](#LMS428791); but
 - (b) if those regulations are not in force, means an area within or on the premises or vehicle that, when all its doors, windows, and other closeable openings are closed, is completely or substantially enclosed by—
   - (i) a ceiling, roof, or similar overhead surface; and
   - (ii) walls, sides, screens, or other similar surfaces; and
@@ -433,6 +433,7 @@ Title
 - Section 2(1) **hospital**: repealed, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **hospital care institution**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **internal area**: replaced, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 2(1) **internal area** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **Internet sale**: inserted, on 23 July 2012, by [section 7(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) **Internet sale**: amended, on 11 November 2020, by [section 5(5)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **large retailer**: inserted, on 14 March 2018, by [section 4](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821016) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
@@ -1298,8 +1299,8 @@ Nothing in this Part, and no steps taken in compliance or purported compliance w
 - (f) a public health message issued by the Director-General for the purposes of this Act or any of its Parts that is published by a public service or an individual or organisation that is funded (whether wholly or partly and whether directly or indirectly) by a public service:
 - (g) the following activities:
   - (i) the display, in accordance with any regulations, of vaping products within any retail premises or on any Internet site of a retailer; and
-  - (ii) if regulations made under [section 81(5)(ii)](#LMS428791) are in force and apply to the retailer, a retailer providing within their retail premises or on their Internet site information (in any medium) relating to vaping products in accordance with regulations; and
-  - (iii) until regulations made under [section 81(5)(ii)](#LMS428791) are in force, a retailer providing within their retail premises or on their Internet site information about vaping being a less harmful alternative to smoking:
+  - (ii) if regulations made under [section 81(1)(5)(ii)](#LMS428791) are in force and apply to the retailer, a retailer providing within their retail premises or on their Internet site information (in any medium) relating to vaping products in accordance with regulations; and
+  - (iii) until regulations made under [section 81(1)(5)(ii)](#LMS428791) are in force, a retailer providing within their retail premises or on their Internet site information about vaping being a less harmful alternative to smoking:
 - (h) any advice or message given by a suitably qualified health worker to an individual or to groups for the purpose of supporting them to switch from smoking to vaping:
 - (i) the following activities:
   - (i) the publication and dissemination of research about vaping products, smokeless tobacco products, and their use:
@@ -1313,6 +1314,8 @@ Nothing in this Part, and no steps taken in compliance or purported compliance w
 <details><summary>Amendment history</summary>
 
 - Section 24: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 24(g)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(g)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1730,15 +1733,17 @@ even though that person would be, but for this Act, entitled to use that trade m
 - (a) the product or package is visible only to the extent that is necessary for it to be delivered—
   - (i) to the person at the place; or
   - (ii) to its purchaser at or from the place; and
-- (b) the form of its delivery complies with any regulations made under [section 81(13)](#LMS428791) that are in force.
+- (b) the form of its delivery complies with any regulations made under [section 81(1)(13)](#LMS428791) that are in force.
 
-(3) Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under [section 81(14)](#LMS428791).
+(3) Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under [section 81(1)(14)](#LMS428791).
 
 (4) A person who, without reasonable excuse, contravenes subsection (1) commits an offence and is liable to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 37: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 37(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1756,7 +1761,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 #### 38 Point-of-sale health information or warning signs
 
-(1) This section applies if regulations made under [section 81(15)](#LMS428791) requiring point-of-sale health information or warnings are in force.
+(1) This section applies if regulations made under [section 81(1)(15)](#LMS428791) requiring point-of-sale health information or warnings are in force.
 
 (2) A person to whom those regulations apply who offers a regulated product for sale (by retail or wholesale) must—
 
@@ -1770,6 +1775,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 38: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 38(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1777,7 +1783,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 #### 39 Internet-sales health information or warnings
 
-(1) This section applies if regulations made under [section 81(16)](#LMS428791) are in force requiring sales health information or warnings to be visible on a person’s Internet site when people access it.
+(1) This section applies if regulations made under [section 81(1)(16)](#LMS428791) are in force requiring sales health information or warnings to be visible on a person’s Internet site when people access it.
 
 (2) A person to whom those regulations apply who offers a regulated product for Internet sale (by retail or wholesale) must comply with those regulations.
 
@@ -1786,6 +1792,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 39: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 39(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1902,7 +1909,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 #### 43 Point-of-sale purchase age information
 
-(1) This section applies if regulations made under [section 81(17)](#LMS428791) requiring point-of-sale purchase age information or warnings are in force.
+(1) This section applies if regulations made under [section 81(1)(17)](#LMS428791) requiring point-of-sale purchase age information or warnings are in force.
 
 (2) A person to whom those regulations apply who offers a regulated product for sale by retail must display clearly at each point of sale at the outside of or inside the person's place of business a notice for the public that—
 
@@ -1914,6 +1921,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 43: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 43(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1921,7 +1929,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 #### 44 Internet-sales purchase age information or warnings
 
-(1) This section applies if regulations made under [section 81(18)](#LMS428791) are in force requiring purchase age information or warnings to be visible on a person’s Internet site when people access it.
+(1) This section applies if regulations made under [section 81(1)(18)](#LMS428791) are in force requiring purchase age information or warnings to be visible on a person’s Internet site when people access it.
 
 (2) A person to whom those regulations apply who offers regulated products for sale must comply with those regulations.
 
@@ -1935,6 +1943,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 44: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 44(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1994,15 +2003,17 @@ even though that person would be, but for this Act, entitled to use that trade m
 (2) However, subsection (1) does not apply to a regulated product or package that is being delivered if—
 
 - (a) the product or package is visible only to the extent that is necessary for it to be delivered to or from the machine; and
-- (b) the form of its delivery complies with regulations made under [section 81(13)](#LMS428791) that are in force.
+- (b) the form of its delivery complies with regulations made under [section 81(1)(13)](#LMS428791) that are in force.
 
 (3) A person who, without reasonable excuse, contravenes subsection (1) commits an offence and is liable to a fine not exceeding $10,000.
 
-(4) Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under [section 81(14)](#LMS428791).
+(4) Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under [section 81(1)(14)](#LMS428791).
 
 <details><summary>Amendment history</summary>
 
 - Section 46: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 46(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3562,11 +3573,22 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 
 (2) The Director-General may declare a maximum limit for a substance contained in a notifiable product if satisfied, on reasonable grounds, that exceeding the limit causes the product to become unsafe.
 
-(3) A declaration must be in writing and published on an Internet site maintained by or on behalf of the Ministry of Health.
+(3) A declaration under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on an Internet site maintained by, or on behalf of, the Ministry of Health | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 69: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 69(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3576,11 +3598,22 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 
 (1) The Director-General may declare a substance to be a prohibited substance if satisfied that the substance is unsafe for use in a notifiable product.
 
-(2) A declaration must be in writing and published on an Internet site maintained by or on behalf of the Ministry of Health.
+(2) A declaration under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on an Internet site maintained by, or on behalf of, the Ministry of Health | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 70: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 70(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3845,7 +3878,7 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 
 #### 81 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 **Forms, registers, and other documents**
 
@@ -3940,9 +3973,22 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - (27) providing for any other related matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 81: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 81(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3950,29 +3996,29 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 82 Regulations under section 81
 
-(1) Regulations made under [section 81(8), (9), (15), (16), (17), or (18)](#LMS428791) must come into force no earlier than the day that is 6 months after the date on which they are made.
+(1) Regulations made under [section 81(1)(8), (9), (15), (16), (17), or (18)](#LMS428791) must come into force no earlier than the day that is 6 months after the date on which they are made.
 
-(2) Regulations made under [section 81(5), (6), or (7)](#LMS428791) may (without limitation) prescribe different requirements for different classes of retailers.
+(2) Regulations made under [section 81(1)(5), (6), or (7)](#LMS428791) may (without limitation) prescribe different requirements for different classes of retailers.
 
-(3) Regulations under all or any of paragraphs (8), (9), (10), (15), (16), (17), and (18) of [section 81](#LMS428791) may (without limitation) prescribe different requirements for all or any of the following:
+(3) Regulations under all or any of paragraphs (8), (9), (10), (15), (16), (17), and (18) of [section 81(1)](#LMS428791) may (without limitation) prescribe different requirements for all or any of the following:
 
 - (a) different classes of people who offer regulated products for sale:
 - (b) different classes of place of business:
 - (c) different classes of points of sale:
 - (d) different circumstances of the sales for which requirements are prescribed.
 
-(4) Regulations under [section 81(13)](#LMS428791) may (without limitation)—
+(4) Regulations under [section 81(1)(13)](#LMS428791) may (without limitation)—
 
 - (a) apply to specified classes of regulated products or packages or all regulated products or packages:
 - (b) prescribe for different classes of people who offer regulated products for sale different acceptable forms of visible delivery of all or any regulated products and packages:
 - (c) prescribe conditions with which 1 or more classes of people of that kind must comply before, or while, using a prescribed acceptable form of visible delivery.
 
-(5) Regulations under [section 81(14)](#LMS428791) may (without limitation) do either or both of the following:
+(5) Regulations under [section 81(1)(14)](#LMS428791) may (without limitation) do either or both of the following:
 
 - (a) prescribe for different classes of people who offer regulated products for sale different ways of allowing a regulated product or package to be visible:
 - (b) prescribe conditions with which 1 or more classes of people of that kind must comply before, or while, allowing a regulated product or package to be visible in a way prescribed.
 
-(6) Regulations under [section 81(15)](#LMS428791) may (without limitation) prescribe requirements relating to all or any of the following matters relating to signs under [section 38](#LMS428463):
+(6) Regulations under [section 81(1)(15)](#LMS428791) may (without limitation) prescribe requirements relating to all or any of the following matters relating to signs under [section 38](#LMS428463):
 
 - (a) the health information or warnings to be communicated by them:
 - (b) the shape and lengths of their sides:
@@ -3981,7 +4027,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (e) the minimum area that they must have for printing across:
 - (f) any official attribution (which may, without limitation, be or include “Ministry of Health Warning”) that they are to contain, and the way in which that attribution is to be communicated by them.
 
-(7) Regulations under [section 81(16)](#LMS428791) may (without limitation) prescribe requirements relating to all or any of the following matters relating to the health information or warnings to be made visible under [section 39](#LMS428464):
+(7) Regulations under [section 81(1)(16)](#LMS428791) may (without limitation) prescribe requirements relating to all or any of the following matters relating to the health information or warnings to be made visible under [section 39](#LMS428464):
 
 - (a) the shape, and lengths, of the sides of that information or those warnings:
 - (b) the width, and other aspects, of the borders around the edges of that information or those warnings:
@@ -3991,7 +4037,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 **Information that must be contained in annual returns**
 
-(8) Regulations made under [section 81(22)](#LMS428791) may (without limitation)—
+(8) Regulations made under [section 81(1)(22)](#LMS428791) may (without limitation)—
 
 - (a) require the return to—
   - (i) show the quantity of each brand, and of each variant of a brand, of regulated product sold during the previous year; and
@@ -4002,6 +4048,14 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 82: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 82(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 82(8): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4041,14 +4095,27 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (i) different classes of regulated product:
   - (ii) the packages for different classes of regulated product.
 
+(4A) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (5) In this section, **appearance** includes—
 
 - (a) anything that may affect a person's senses; and
 - (b) any aspect of design, such as shape, size, colour, texture, or material.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 83: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 83(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4064,7 +4131,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 84 Regulations relating to notifiable products
 
-The Governor-General may, by Order in Council, make regulations—
+(1) The Governor-General may, by Order in Council, make regulations—
 
 - (a) prescribing safety requirements for regulated products that are notifiable products:
 - (b) specifying changes to the parts or components of a notifiable product for the purpose of the definition of significant change in [section 67(2)](#LMS428694):
@@ -4073,9 +4140,22 @@ The Governor-General may, by Order in Council, make regulations—
 - (e) specifying requirements that apply to retailers in relation to notifiable products that contain a flavour:
 - (f) specifying how a notifier must describe a product and its parts when notifying it.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 84: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 84(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4095,9 +4175,38 @@ The Governor-General may, by Order in Council, make regulations—
 
 (3) Any fee prescribed under this section is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations authorise the Director-General to refund or waive, under subsection (2), payment of a fee, charge, or cost payable,—
+
+- (a) the instrument effecting the refund or waiver is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named notifiers or retailers; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4A)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4A) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 85: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 85(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 85(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4131,9 +4240,22 @@ The Governor-General may, by Order in Council, make regulations—
 
 (6) Any levy prescribed under this section is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 86: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 86(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4763,21 +4885,25 @@ Mint
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Smokefree Environments and Regulated Products Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [Part 1](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314080)
 
