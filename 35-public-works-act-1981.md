@@ -9,17 +9,17 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 3 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries (Part 19) and Land Information New Zealand.
 
@@ -174,7 +174,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Registrar-General of Land**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
-- Section 2 **State highway**: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment act 2013 (2013 No 35).
+- Section 2 **State highway**: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 **urban area**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1570,7 +1570,28 @@ Except as provided in [section 55](#DLM46325), a Proclamation or declaration iss
 
 #### 55 Amending or revoking documents
 
-If any Proclamation, Order in Council, notice, declaration, or other document executed under this Act is found to contain any error in form or substance, or if any error in form or substance exists in or in relation to its making or gazetting, the Governor-General, Governor-General in Council, Minister, or other authorised person, as the case may require, may in a subsequent document of the same type amend or revoke the first-mentioned document to correct the error, and the subsequent document shall be deemed to have taken effect on the same date that the first-mentioned document took effect.
+(1) If any Proclamation, Order in Council, notice, declaration, or other document executed under this Act is found to contain any error in form or substance, or if any error in form or substance exists in or in relation to its making or gazetting, the Governor-General, Governor-General in Council, Minister, or other authorised person, as the case may require, may in a subsequent document of the same type amend or revoke the first-mentioned document to correct the error, and the subsequent document shall be deemed to have taken effect on the same date that the first-mentioned document took effect.
+
+(2) If the first-mentioned document is secondary legislation, the subsequent document—
+
+- (a) is also secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) has effect in accordance with subsection (1) despite not being first published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It must be published in the same way as the first-mentioned document | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives if the first-mentioned document was required to be presented | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is disallowable if the first-mentioned document was disallowable | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM46326"></a>
 
@@ -2196,9 +2217,22 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 - (a) until after the expiry of 5 years from the date of commencement of [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503) of the Resource Legislation Amendment Act 2017; or
 - (b) more frequently than once every 5 years.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 72E: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72E(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2962,7 +2996,6 @@ the notifying authority (unless the lessee or licensee is to be granted an estat
 
 - Section 107A: inserted, on 16 December 1983, by section 5 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107A(1)(a): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
--
 - Section 107A(5)(a): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 107A(6): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
@@ -4572,7 +4605,7 @@ In this Part, unless the context otherwise requires, **Minister** means any Mini
 - (b) prohibiting, or permitting, regulating, and prescribing terms and conditions for, the discharge into or placing in the lake of any solid or liquid matter likely to settle in the lake, or cause an obstruction in it, or interfere with any authority or person lawfully using the lake, or its waters, or any part of it or its waters:
 - (c) prescribing fines, not exceeding $500 in any case, for the breach of any regulations made under this section.
 
-(4) Any regulations made under subsection (3)(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any Act, regulation, or bylaw.
+(4) Any regulations made under subsection (3)(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any legislation.
 
 (5) Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any 1 or more of such lakes.
 
@@ -4587,11 +4620,25 @@ where a work designed for the control of the level of the waters of the lake is 
 
 (8) The provisions of Part 2 of the Fisheries Act 1908 shall apply to any artificial lake as if its waters were not private waters.
 
+(9) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1948 No 39 s 36
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 190(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 190(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 190(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4946,11 +4993,24 @@ and the Governor-General may, by Order in Council amend accordingly the Order in
 
 (3) No recommendation shall be made to the Governor-General under subsection (2) without the consent of the same percentage of the occupiers of the land to be excluded or included as was specified in the notice given under [section 202(1)(a)(xiii)](#DLM48166) as the minimum percentage required to be in favour of the proposed irrigation scheme as a prerequisite to its construction.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1975 No 138 s 12
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 208(2): amended, on 1 April 1988, by section 58 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 208(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4974,10 +5034,23 @@ and the Governor-General may, by Order in Council amend accordingly the Order in
 
 (5) Every claim for such reimbursement shall be made, determined, and paid in accordance with [Part 5](#DLM46329) as if it were a claim for compensation; and the provisions of that Part, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 208A: inserted, on 16 December 1983, by section 10 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 208A(1): amended, on 1 April 1988, by section 59 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 208A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4985,11 +5058,24 @@ and the Governor-General may, by Order in Council amend accordingly the Order in
 
 #### 209 Basic charge
 
-Notwithstanding that a basic charge may have been notified under [section 202](#DLM48166) or adjusted under [section 210](#DLM48188) (before its repeal), the Governor-General may from time to time, by Order in Council, determine the basic charge for each hectare of irrigable land in any irrigation district.
+(1) Notwithstanding that a basic charge may have been notified under [section 202](#DLM48166) or adjusted under [section 210](#DLM48188) (before its repeal), the Governor-General may from time to time, by Order in Council, determine the basic charge for each hectare of irrigable land in any irrigation district.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 209: substituted, on 3 July 1990, by [section 20(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211856) of the Irrigation Schemes Act 1990 (1990 No 52).
+- Section 209(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5009,11 +5095,24 @@ Notwithstanding that a basic charge may have been notified under [section 202](#
 
 #### 211 Water availability charge
 
-Notwithstanding that a water availability charge may have been notified under [section 202](#DLM48166) or adjusted under [section 212](#DLM48192) (before its repeal), the Governor-General may from time to time, by Order in Council, determine the annual water availability charge for each unit quantity or unit rate of supply of water in any irrigation district.
+(1) Notwithstanding that a water availability charge may have been notified under [section 202](#DLM48166) or adjusted under [section 212](#DLM48192) (before its repeal), the Governor-General may from time to time, by Order in Council, determine the annual water availability charge for each unit quantity or unit rate of supply of water in any irrigation district.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 211: substituted, on 3 July 1990, by [section 21(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211858) of the Irrigation Schemes Act 1990 (1990 No 52).
+- Section 211(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5043,11 +5142,27 @@ Notwithstanding that a water availability charge may have been notified under [s
 
 (5) In setting a charge in substitution for the charges payable under [sections 214](#DLM48301) and [216](#DLM48305), the Minister may have regard to any of the matters specified in those sections.
 
+(6) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a charge set under this section:
+- (b) a variation of a charge set under this section.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must comply with subsection (2) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 212A: inserted, on 30 March 1987, by section 2(1) of the Public Works Amendment Act 1987 (1987 No 62).
 - Section 212A(1): amended, on 1 April 1988, by section 62(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 212A(5): amended, on 1 April 1988, by section 62(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 212A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5287,11 +5402,24 @@ the Minister may decide that, in substitution for any existing provisions or arr
 
 (3) Notwithstanding the repeal of the enactments set out in [Schedule 8](#DLM48645), the provisions of Part 11 of the Public Works Act 1928 (including Part 1 of the Public Works Amendment Act 1960) and of section 29 of the Finance Act (No 2) 1936 shall continue in full force and effect as if such repeal had not been made to the extent necessary to enable any water supply works still being constructed, and those works already constructed, under any of those provisions, to be operated, maintained, repaired, and renewed, and to enable all agreements entered into by the Minister in respect of those works to be fully implemented, protected, and enforced.
 
+(4) A decision under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1975 No 138 s 27
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 222(1): amended, on 1 April 1988, by section 69 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 222(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5740,7 +5868,19 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (2) Regulations made under this Act may be made so as to apply generally throughout New Zealand or within any specified part or parts of New Zealand, or within the whole of New Zealand except such part or parts as may be specified in the regulations, and may be made so as to apply to all motorways or to any class or classes of motorways or to any motorway or part of it, and may provide for the exemption of any class or classes of motorways or of any motorway or part of it.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1947 No 46 s 12
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5750,6 +5890,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 - Section 243(1)(e)(ii): substituted, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 243(1)(e)(iii): repealed, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 243(1)(f): amended, on 16 December 1983, by section 15(2) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 243(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5847,7 +5988,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 <details><summary>Amendment history</summary>
 
-- Section 249: repealed, on 19 April 2017, by [section 197](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669538) of the  Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 249: repealed, on 19 April 2017, by [section 197](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669538) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -6572,21 +6713,25 @@ Principal Administrative Officer:
 
 *Amendment(s) incorporated in the [Act(s)](../1951/81-statutes-amendment-act-1951.md#DLM265590).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Public Works Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Public Works Act 1981 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260) [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
