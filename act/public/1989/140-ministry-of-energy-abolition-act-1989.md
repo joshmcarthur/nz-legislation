@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -19,9 +19,9 @@ assent: "1989-12-19"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -136,9 +136,22 @@ In this Part, unless the context otherwise requires,—
 
 (4) This section shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3(4): this section brought into force, on 31 December 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md#DLM143443) of the Ministry of Energy (Abolition) Act Commencement Order 1990 (SR 1990/355).
+- Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -173,6 +186,24 @@ The enactments specified in [Schedule 2](#DLM195086) are hereby repealed.
 (2) The amendment by this section of the regulations specified in [Schedule 3](#DLM195087) shall be without prejudice to any power of amending or revoking those regulations.
 
 (3) The Governor-General may from time to time, by Order in Council, consequentially revoke [Schedule 3](#DLM195087) or any part of that schedule.
+
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM194770"></a>
 
@@ -403,13 +434,28 @@ provided that any person or body who or which has sold from such generation less
 
 (3) The levy payable on all such electricity that has been sold during the said periods of 3 months shall be 2 cents for each complete 100 kilowatt hours of such electricity or such lesser amount for each complete 100 kilowatt hours as may be prescribed.
 
-(4) All electricity measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made in such manner and by the use of such methods as may be approved by the Secretary.
+(4) All electricity measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made in such manner and by the use of such methods as may be approved by the Secretary by notice.
+
+(5) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1977 No 33 s 15J; 1987 No 97 s 3(1); 1988 No 134 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 22(1): amended, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Section 22(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -429,13 +475,28 @@ provided that any person or body who or which has sold from such generation less
 - (a) piped gas of a prescribed type; or
 - (b) piped gas that is to be used for a prescribed purpose.
 
-(4) All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section must be made by the use of methods approved by the Secretary.
+(4) All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section must be made by the use of methods approved by the Secretary by notice.
 
 (5) In this section, unless the context otherwise requires, expressions defined in the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) have the meanings so defined.
+
+(6) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 23: replaced, on 1 July 2017, by [section 13](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005040) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 23(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -618,7 +679,22 @@ under this section as witnesses have in courts of law.
 
 (3) Before recommending that regulations be made under this section, the Minister must consult persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
 
+(4) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 (4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -626,6 +702,7 @@ under this section as witnesses have in courts of law.
 - Section 33(1)(b): amended, on 1 July 2017, by [section 14(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005041) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 33(1A): inserted, on 1 July 2017, by [section 14(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005041) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 33(2): amended, on 1 July 2017, by [section 14(3)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005041) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 33(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
@@ -634,17 +711,13 @@ under this section as witnesses have in courts of law.
 
 #### 33A Levy regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 33(1)](#DLM195049) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 33A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 33A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM195050"></a>
 
@@ -1050,7 +1123,21 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 
 (5) Any material incorporated by reference has no effect until it is made available for inspection in accordance with subsection (4).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in the regulations merely because it is incorporated.
+
 1977 No 33 s 28
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1078,6 +1165,8 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 - Section 35(3): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(4): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(5): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
+- Section 35(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1855,21 +1944,25 @@ Notwithstanding the repeal of the Ministry of Energy Act 1977 effected by this A
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Energy (Fuels, Levies, and References) Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Energy (Fuels, Levies, and References) Act 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
