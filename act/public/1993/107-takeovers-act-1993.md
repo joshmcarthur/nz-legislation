@@ -9,17 +9,17 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -719,10 +719,23 @@ The provisions set out in [Schedule 1](#DLM326773) apply in respect of the Panel
 
 (2) The Minister must formulate and make his or her recommendations in accordance with this Part.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 1 December 2002, by [section 16](../2002/45-takeovers-amendment-act-2002.md#DLM162688) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 19(1): amended, on 7 July 2010, by [section 8](../2010/88-takeovers-amendment-act-2010.md#DLM3044613) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 19(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2865,44 +2878,66 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 (2) An exemption may be granted in respect of past acts or omissions only under subsection (1)(a).
 
-(3) An exemption under this section is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
-(4) An exemption under subsection (1)(a) or (b) must, as soon as practicable after being granted, be—
+(4) *\[Repealed\]*
 
-- (a) published on an Internet site maintained by or on behalf of the Panel; and
-- (b) notified (without incorporating the exemption) in the *Gazette*; and
-- (c) made available in printed form for purchase on request by members of the public.
+(5) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(5) An exemption under subsection (1)(c) is of general application and must be published under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(6) The Panel’s reasons for granting an exemption under this section must be published together with the exemption, and the reasons must include—
+(6) The Panel’s reasons for granting an exemption under this section must be published, and presented to the House of Representatives, together with the exemption, and the reasons must include—
 
 - (a) why it is appropriate that the exemption is granted; and
 - (b) how the exemption is consistent with the objectives of the takeovers code.
 
-(7) Subsections (4) and (6) are subject to [section 45A](#DLM5539106).
+(7) Subsections (4) to (6) are subject to [section 45A](#DLM5539106).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)(a) or (b)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on a website maintained by, or on behalf of, the Panel |  |
+|  | • make it available in printed form for purchase on request by members of the public |  |
+|  | • Subsection (6) must also be complied with |  |
+|  | However, the compliance with requirement to publish may be deferred if the maker is satisfied on reasonable grounds that it is proper defer publication on the ground of commercial confidentiality |  |
+| **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)(c)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette*. Subsection (6) must also be complied with | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 45: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 45(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM5539106"></a>
 
-#### 45A Deferral of obligations, and variation or revocation of exemptions
+#### 45A Variation and revocation of exemptions
 
-(1) The Panel may defer complying with [section 45(4)](#DLM326754) if the Panel is satisfied on reasonable grounds that it is proper to do so on the ground of commercial confidentiality.
+(1) The Panel may vary or revoke an exemption granted under [section 45](#DLM326754).
 
-(2) The Panel may defer publishing, and need not publish, under [section 45](#DLM326754) the reasons for granting an exemption if the Panel is satisfied on reasonable grounds that it is proper to do so on the ground of commercial confidentiality.
-
-(3) The Panel may vary or revoke an exemption granted under [section 45](#DLM326754).
-
-(4) [Section 45(1) to (5)](#DLM326754) and this section apply, with necessary modifications, in all respects to a variation or revocation under this section.
+(2) [Section 45(1) to (5)](#DLM326754) applies, with necessary modifications, in all respects to a variation or revocation under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 45A: inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 45A: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2910,7 +2945,7 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 #### 46 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) *\[Repealed\]*
 - (b) prescribing an annual fee in respect of the funding of the Panel that is payable in accordance with [section 17](#DLM325846):
@@ -2921,12 +2956,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (cb) authorising the Panel to require payment of any costs incurred by the Panel:
 - (d) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 46(a): repealed, on 1 June 2001, by [section 11(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(c): replaced, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(ca): inserted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(cb): inserted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)(a): repealed, on 1 June 2001, by [section 11(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)(c): replaced, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)(ca): inserted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)(cb): inserted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3369,21 +3417,25 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 (2) In this section, **existing offence or contravention** means an offence under, or contravention of, the principal Act or the code that was committed or done before the commencement of this Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Takeovers Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Takeovers Act 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
