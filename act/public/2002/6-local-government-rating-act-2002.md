@@ -9,17 +9,17 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 30 March 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -750,9 +750,22 @@ A local authority must state, in the resolution setting a rate,—
 
 (4) In this section and [section 26](#DLM132247) (except paragraph (c)(i)), **Minister** means the Minister responsible for the administration of this Act.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 25(2): substituted, on 22 October 2003, by [section 3](../2003/83-local-government-rating-amendment-act-2003.md#DLM217665) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
+- Section 25(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3138,13 +3151,26 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 - (a) the provisions of the policy on the remission and postponement of rates on Māori freehold land adopted by the local authority under [section 102(1)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002; and
 - (b) the objectives set out in [Schedule 11](84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1988 No 97 s 182
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 116(3)(a): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 116(3)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 116(3)(b): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 116(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3870,14 +3896,32 @@ The local authority may cancel the requirement to pay a deficit assessed under t
 
 #### 133 In certain cases Governor-General in Council may extend time or validate proceedings
 
-The Governor-General may, by Order in Council, do 1 or more of the following:
+(1) The Governor-General may, by Order in Council, do 1 or more of the following:
 
 - (a) extend the time for completing an action, step, or procedure that is required by or under this Act and that is not done or cannot be done by the time required:
 - (b) validate an action, step, or procedure that is required by or under this Act and that is done after the time required:
 - (c) validate an irregularity of form in an action, step, or procedure that is required by or under this Act:
 - (d) make a provision for a situation for which sufficient provision is not made by or under this Act.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1988 No 97 s 205
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM133195"></a>
 
@@ -5616,21 +5660,25 @@ Any amendments made by this Act that have the effect of requiring an amendment t
 - (a) do not apply to a long-term council community plan to which [section 280](84-local-government-act-2002.md#DLM174208) of the Local Government Act 2002 applies, whether it is adopted before or after the commencement of this Act; but
 - (b) do apply to any amendment made to a long-term council community plan to which [section 280](84-local-government-act-2002.md#DLM174208) of the Local Government Act 2002 applies adopted after the commencement of this Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government (Rating) Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Local Government (Rating) Act 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [Part 1](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290595)
 
