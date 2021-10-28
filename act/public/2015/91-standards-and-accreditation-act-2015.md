@@ -9,17 +9,17 @@ assent: "2015-10-20"
 
 # Standards and Accreditation Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/91-standards-and-accreditation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/91/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/91-standards-and-accreditation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/91/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 28 October 2021
 
 **Assent:** 20 October 2015
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -44,9 +44,22 @@ This Act is the Standards and Accreditation Act 2015.
 
 (3) Any provision of this Act that is not already in force on the day that is 6 months after the date on which this Act receives the Royal assent comes into force on that date.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): the remainder of this Act brought into force, on 1 March 2016, by [clause 2](../../../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md#DLM6667214) of the Standards and Accreditation Act Commencement Order 2015 (LI 2015/312).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -236,9 +249,16 @@ The chief executive must appoint a suitable employee of the Ministry to be the N
 
 #### 10 NZ Standards Executive must advise responsible Ministers before review of standards cited in legislation
 
-(1) If any New Zealand Standard is cited or incorporated by reference in any Act or regulations, the NZ Standards Executive must advise the responsible Minister of every proposal to amend, revise, revoke, or replace the standard before the proposal is referred to the Board for consideration.
+(1) If any New Zealand Standard is cited or incorporated by reference in any legislation, the NZ Standards Executive must advise the responsible Minister of every proposal to amend, revise, revoke, or replace the standard before the proposal is referred to the Board for consideration.
 
-(2) In subsection (1), **responsible Minister**, in relation to an Act or regulations, means the Minister of the Crown for the time being responsible for the administration of that enactment.
+(2) In subsection (1), **responsible Minister**, in relation to legislation, means the Minister of the Crown for the time being responsible for the administration of that legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### New Zealand Standards Approval Board
 
@@ -540,35 +560,63 @@ In setting the amount of fees or charges under [sections 26](#DLM6203025) and [2
 
 - (e) the method determined by the NZ Standards Executive for recovering costs for New Zealand Standards development, approval, maintenance, and access should be adaptable to changes and variations in the market for New Zealand Standards and be consistent with the overarching objectives for New Zealand Standards.
 
-### New Zealand Standards and other Acts, regulations, and bylaws
+### New Zealand Standards and other legislation
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5946960"></a>
 
 #### 29 Citation of New Zealand Standards
 
-(1) A New Zealand Standard may be cited in any Act, regulations, or bylaw by the title and number given to it by the NZ Standards Executive.
+(1) A New Zealand Standard may be cited in any legislation by the title and number given to it by the NZ Standards Executive.
 
-(2) If a New Zealand Standard is cited in an enactment by the title and number given to it by the NZ Standards Executive, that citation must, unless the context otherwise requires, be deemed to include and refer to the latest New Zealand Standard with that citation, together with any modifications to it, promulgated before the enactment in which it is cited was passed or made.
+(2) If a New Zealand Standard is cited in legislation by the title and number given to it by the NZ Standards Executive, that citation must, unless the context otherwise requires, be deemed to include and refer to the latest New Zealand Standard with that citation, together with any modifications to it, promulgated before the legislation in which it is cited was passed or made.
 
 1988 No 5 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 29(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM6203027"></a>
 
-#### 30 Regulations or bylaws may be made by referring to or incorporating New Zealand Standards
+#### 30 Secondary legislation may be made by referring to or incorporating New Zealand Standards
 
-(1) Regulations and bylaws made under any Act may be made by referring (with or without modification) to any New Zealand Standard relating to goods, services, processes, or practices of any kind.
+(1) Secondary legislation may be made by referring (with or without modification) to any New Zealand Standard relating to goods, services, processes, or practices of any kind.
 
-(2) Regulations and bylaws made under any Act may, subject to any copyright, be made by incorporating in whole or in part (and with or without modification) any New Zealand Standard relating to goods, services, processes, or practices of any kind.
+(2) Secondary legislation may, subject to any copyright, be made by incorporating in whole or in part (and with or without modification) any New Zealand Standard relating to goods, services, processes, or practices of any kind.
 
 1965 No 59 ss 26, 27; 1988 No 5 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 30 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM5946961"></a>
 
-#### 31 References to New Zealand Standards in other enactments
+#### 31 References to New Zealand Standards in other legislation
 
-A reference in any other Act, regulations, or bylaw to a standard, standard specification, or New Zealand Standard made under this Act, the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md), or the Standards Act 1965 is deemed to be a reference to a New Zealand Standard within the meaning of this Act.
+A reference in any legislation (other than this Act) to a standard, standard specification, or New Zealand Standard made under this Act, the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md), or the Standards Act 1965 is deemed to be a reference to a New Zealand Standard within the meaning of this Act.
 
 1988 No 5 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Proof of New Zealand Standards
 
@@ -719,10 +767,28 @@ The Accreditation Council is exempt from payment of income tax.
 
 #### 41 Regulations
 
-The Governor-General may, by Order in Council, make regulations providing for any matter that is contemplated by this Act as necessary—
+(1) The Governor-General may, by Order in Council, make regulations providing for any matter that is contemplated by this Act as necessary—
 
 - (a) for giving it full effect; or
 - (b) for its administration.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5946966"></a>
 
@@ -1688,21 +1754,25 @@ In [regulation 16](../../../secondary-legislation/pco-drafted/1999/373-weights-a
 
 > - (c) the Accreditation Council:
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Standards and Accreditation Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Standards and Accreditation Act 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 40](../2019/56-statutes-amendment-act-2019.md#LMS59109)
 
