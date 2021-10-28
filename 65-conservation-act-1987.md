@@ -9,17 +9,17 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 31 March 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -49,7 +49,7 @@ An Act to promote the conservation of New Zealand's natural and historic resourc
 
 **amend**, in relation to any conservation management strategy, conservation management plan, freshwater fisheries management plan, or sports fish and game management plan, means any change that does not affect the objectives of the strategy or plan
 
-**Anglers Notice** means a notice published in the *Gazette* by a Fish and Game Council under [section 26R](#DLM105734)
+**Anglers Notice** means a notice made under [section 26R](#DLM105734)
 
 **animal** means any member of the animal kingdom other than a human being
 
@@ -104,7 +104,7 @@ under [Part 3B](#DLM104633)
 
 **contaminant** has the same meaning as it has in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**controlled dog area** means any area declared, by notice published in the *Gazette* under [section 26ZS](#DLM106043), to be a controlled dog area
+**controlled dog area** means any area declared, by notice published under [section 26ZS](#DLM106043), to be a controlled dog area
 
 **Crown land** has the same meaning as in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
@@ -212,7 +212,7 @@ and **lessee** has a corresponding meaning
 
 and **licensee** has a corresponding meaning
 
-**livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council
+**livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council (*see* subsection (4))
 
 **manawhenua** means customary authority exercised by an iwi or hapu or individual in an identified area
 
@@ -244,7 +244,7 @@ and includes any interest in a natural resource
 
 **Nga Whenua Rahui kawenata** means an agreement entered into under [section 27A](#DLM106607)
 
-**open dog area** means any area declared, by notice published in the *Gazette* under [section 26ZS](#DLM106043), to be an open dog area
+**open dog area** means any area declared, by notice published under [section 26ZS](#DLM106043), to be an open dog area
 
 **operational work plan** means an annual operational work plan having effect under [section 26Q(3)](#DLM105726)
 
@@ -305,7 +305,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 **ship** means a ship, boat, hovercraft, raft, or vessel of any other description used, or designed to be used, in navigation
 
-**sports fish** means every species of freshwater fish that the Governor-General may declare, by Order in Council, to be sports fish for the purposes of this Act; and any such Order in Council may be expressed to apply to freshwater fish in any specified freshwater or other waters
+**sports fish** means every species of freshwater fish that the Governor-General may declare, by Order in Council, to be sports fish for the purposes of this Act; and any such Order in Council may be expressed to apply to freshwater fish in any specified freshwater or other waters (*see* subsections (3) and (4))
 
 **sports fish and game management plan** means a sports fish and game management plan approved under [section 17M](#DLM104626)
 
@@ -331,7 +331,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 **Taupo Fishery** means the fishery to which [section 14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
 
-**Treaty settlement legislation** means an Act that settles the historical claims of iwi or other Māori groups under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and includes any regulations, bylaws, or other legislative instruments made under that Act
+**Treaty settlement legislation** means an Act that settles the historical claims of iwi or other Māori groups under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and includes any secondary legislation made under that Act
 
 **vehicle** has the same meaning as in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); but includes any vehicle from which any wheels have been removed
 
@@ -358,12 +358,28 @@ but does not include any person who has seized or taken custody of the dog under
 
 (3) For the purposes of this Act, the Governor-General may from time to time, by Order in Council, declare any species to be included in or excluded from the definitions of the terms aquatic life, freshwater fish, or sports fish in subsection (1); and any such declaration may be expressed to apply to any species in any specified areas or waters, or generally throughout New Zealand.
 
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under the definition of livestock in subsection (1); and
+- (b) an order under subsection (3).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **activity**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **amend**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Anglers Notice**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **Anglers Notice**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **aquatic life**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **bed**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **certified aerodrome**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -377,6 +393,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **contaminant**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **controlled dog area**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) **controlled dog area**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **day**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **declared spawning area**: inserted, on 22 October 2019, by [section 4(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
@@ -405,6 +422,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **lake**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **lease**: substituted, on 1 July 1996, by [section 2(2)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **licence**: substituted, on 1 July 1996, by [section 2(2)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **livestock**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **livestock**: amended, on 25 November 1994, by [section 2(3)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **management plan**: repealed, on 27 September 2001, by [section 3(b)](../2001/59-conservation-amendment-act-2001.md#DLM112103) of the Conservation Amendment Act 2001 (2001 No 59).
 - Section 2(1) **manawhenua**: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
@@ -417,6 +435,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **New Zealand Fish and Game Council**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Nga Whenua Rahui kawenata**: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
 - Section 2(1) **open dog area**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) **open dog area**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **operational work plan**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **owner**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
@@ -432,11 +451,13 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **sale**: amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) **ship**: substituted (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2(1) **sports fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **sports fish**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **sports fish and game management plan**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **sports fishing guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **taking**: substituted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Taupo Fishery**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Treaty settlement legislation**: inserted, on 22 October 2019, by [section 4(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73122) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 2(1) **Treaty settlement legislation**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **walkway**: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) **warranted officer**: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
@@ -445,6 +466,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **working day** paragraph (c): amended, on 18 October 2017, by [section 200](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132724) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(2): amended, on 24 May 2013, by [section 4(2)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by [section 3(2)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1227,7 +1249,7 @@ The Boards shall be serviced by the Department in such manner as the Minister ma
 
 #### 13 Conservation areas may be closed
 
-(1) The Minister may—
+(1) The Minister may, by notice,—
 
 - (a) if requested to do so under [section 24H(7)](#DLM104939) or if any conservation management strategy or conservation management plan relating to any conservation area provides for its closure in whole or in part for conservation purposes, to public entry, close the area or any part of it to public entry in accordance with the strategy or plan; and
 - (b) to the extent only that the conservation of any natural or historic resource of a conservation area for which there is no conservation management strategy or conservation management plan requires the closure of the area to public entry, close the area to public entry; and
@@ -1237,10 +1259,27 @@ and during the closure no person not authorised to do so by the Director-General
 
 (2) For so long as a conservation area is closed under subsection (1), the Director-General shall take all reasonable steps to ensure that members of the public are made aware of the closure and the reasons for it.
 
+(3) A notice under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) comes into force when it is made, even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 13(1)(a): substituted, on 10 April 1990, by [section 7(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208320) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 13(1)(b): amended, on 10 April 1990, by [section 7(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208320) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 13(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2598,9 +2637,22 @@ Without limiting any other provision in this Part, upon application by an applic
 
 (6) Before making a recommendation under subsection (5), the Minister must give public notice of the intention to recommend the making of the order, and [section 49](#DLM106907) applies with the necessary modifications.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 18AA: inserted, on 24 May 2013, by [section 6](../2013/15-conservation-amendment-act-2013.md#DLM5137317) of the Conservation Amendment Act 2013 (2013 No 15).
+- Section 18AA(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2616,9 +2668,22 @@ Without limiting any other provision in this Part, upon application by an applic
 
 (2) Before making a recommendation under subsection (1), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa for review under [subpart 3](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065506) of Part 2 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 18AB: inserted, on 24 May 2013, by [section 6](../2013/15-conservation-amendment-act-2013.md#DLM5137317) of the Conservation Amendment Act 2013 (2013 No 15).
+- Section 18AB(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2672,6 +2737,24 @@ Without limiting any other provision in this Part, upon application by an applic
 
 - (a) all conservation parks, parks of any class or description, or to any specified conservation park or parks:
 - (b) all committees constituted by or under regulations made under subsection (3), or to any such committee or committees.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM104684"></a>
 
@@ -3383,7 +3466,10 @@ unless satisfied that its retention and continued management as a stewardship ar
 
 - (a) to develop, in consultation with Fish and Game Councils, national policies for the carrying out of its functions for sports fish and game, and the effective implementation of relevant general policies established under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) and this Act:
 - (b) to advise the Minister on issues relating to sports fish and game:
-- (ba) to co-ordinate the preparation and recommendation, for the Minister's approval, of Anglers Notices and notices for game seasons; to advise the Minister in relation to such matters; and to publish in the *Gazette* Anglers Notices and notices for game seasons:.
+- (ba) in relation to Anglers Notices and notices for game seasons (under [section 15](../1953/31-wildlife-act-1953.md#DLM277289) of the Wildlife Act 1953),—
+  - (i) to co-ordinate their preparation and recommendation to the Minister for approval:
+  - (ii) to advise the Minister:
+  - (iii) to arrange for their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104):
 - (c) to participate, with the Director-General and other interested parties, in the development of a research programme promoting the management of sports fish and game:
 - (d) to oversee the electoral system by which members of Fish and Game Councils are elected:
 - (e) to recommend to the Minister an appropriate fee for fishing and hunting licences, after having regard to the views and recommendations of Fish and Game Councils:
@@ -3405,7 +3491,7 @@ unless satisfied that its retention and continued management as a stewardship ar
 <details><summary>Amendment history</summary>
 
 - Section 26C: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26C(1)(ba): inserted, on 13 March 1996, by [section 16(1)](../1996/1-conservation-amendment-act-1996.md#DLM373304) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26C(1)(ba): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26C(1)(ea): inserted, on 13 March 1996, by [section 16(2)](../1996/1-conservation-amendment-act-1996.md#DLM373304) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26C(1)(ja): inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 26C(1)(jb): inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
@@ -3827,7 +3913,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 - (a) Fish and Game Councils shall prepare such notices:
 - (b) Fish and Game Councils shall, through the New Zealand Fish and Game Council, recommend such notices for approval by the Minister:
 - (c) the New Zealand Fish and Game Council shall, if satisfied as to the form of the notice, submit it for the Minister's approval:
-- (d) as soon as practicable after a notice is approved by the Minister, the New Zealand Fish and Game Council shall publish the notice in the *Gazette*:
+- (d) as soon as practicable after a notice is approved by the Minister, the New Zealand Fish and Game Council must arrange for it to be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104):
 - (e) Fish and Game Councils shall make copies of notices available for sale to the public.
 
 (4) An Anglers Notice shall set out the conditions under which a current licence holder may fish for sports fish in the area to which the notice relates, being conditions relating to—
@@ -3842,7 +3928,25 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 (6) Every person commits an offence and is liable to a fine not exceeding $5,000 who takes any sports fish from any waters at any time or place, or with any device or in any manner, if such taking is not permitted by any Anglers Notice in force in respect of those waters.
 
+(7) An Anglers Notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(8) The [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) applies as if—
+
+- (a) the Minister were the maker of the notice; and
+- (b) the notice were made by the Minister approving it.
+
 1983 No 14 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | Subsection (3)(d) must also be complied with |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3850,9 +3954,12 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 - Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 26R(2A): inserted, on 21 December 2018, by [section 7](../2018/61-conservation-infringement-system-act-2018.md#LMS68872) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26R(3): substituted, on 13 March 1996, by [section 18(1)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(3)(d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26R(4): amended, on 13 March 1996, by [section 18(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(5): amended, on 13 March 1996, by [section 18(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(6): amended, on 13 March 1996, by [section 18(2)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26R(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4270,9 +4377,9 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 <a id="LMS270959"></a>
 
-#### 26ZHD Director-General may authorise taking of indigenous fish by *Gazette* notice
+#### 26ZHD Director-General may authorise taking of indigenous fish by notice
 
-(1) The Director-General may, by notice in the *Gazette*, give authorisation for the taking of indigenous freshwater fish from an area other than a national park.
+(1) The Director-General may, by notice, give authorisation for the taking of indigenous freshwater fish from an area other than a national park.
 
 (2) The notice must specify—
 
@@ -4282,11 +4389,24 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 (3) An authorisation may be subject to any conditions or restrictions specified by the Director-General.
 
-(4) A notice under this section is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZHD: inserted, on 22 October 2019, by [section 7](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73128) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZHD heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZHD(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZHD(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4358,7 +4478,7 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 #### 26ZJA Director-General may declare spawning area
 
-(1) The Director-General may, by notice in the *Gazette*, declare an area to be a spawning area if the Director-General has reasonable grounds to believe that the area—
+(1) The Director-General may, by notice, declare an area to be a spawning area if the Director-General has reasonable grounds to believe that the area—
 
 - (a) is being used for the spawning of freshwater fish; or
 - (b) is suitable for the spawning of freshwater fish.
@@ -4370,7 +4490,7 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 - (a) the Director-General has given authorisation under subsection (4) or (5) for the activity to be carried out; and
 - (b) the person complies with any conditions or restrictions specified in the authorisation.
 
-(4) The Director-General may, by notice in the *Gazette*, give authorisation for a specified activity to be carried out in a declared spawning area that disturbs or is reasonably likely to disturb the area, if the Director-General is satisfied that—
+(4) The Director-General may, by notice, give authorisation for a specified activity to be carried out in a declared spawning area that disturbs or is reasonably likely to disturb the area, if the Director-General is satisfied that—
 
 - (a) the activity would have no more than a minor effect on the suitability of the area for the spawning of freshwater fish; or
 - (b) the activity is necessary for the restoration of the area; or
@@ -4388,11 +4508,34 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 - (a) disturbs the spawning of freshwater fish in the area; or
 - (b) makes the area less suitable for the spawning of freshwater fish in the area.
 
-(8) A notice under subsection (4) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(8) A notice under subsection (1) or (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZJA: inserted, on 22 October 2019, by [section 9](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS226284) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZJA(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZJA(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZJA(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4422,7 +4565,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 #### 26ZL Restrictions on fishing
 
-(1) The Director-General, by a notice published on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned, for such period as may be specified in the notice, may, notwithstanding that it is otherwise lawful under this Act,—
+(1) The Director-General, may, by notice, for such period as may be specified in the notice and notwithstanding that it is otherwise lawful under this Act,—
 
 - (a) *\[Repealed\]*
 - (b) prohibit or impose restrictions and conditions on entry into any waters within a specified distance of any device erected in those waters for the purpose of preventing or controlling the movement of fish upstream or downstream or on entry to any land within a specified distance of any such device:
@@ -4435,16 +4578,35 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 (3) Notwithstanding subsection (1), the Director-General shall not impose any prohibition, restriction, or other condition that relates to the taking of sports fish from any waters in any area within the jurisdiction of a Fish and Game Council without prior consultation with that Council, nor restrict entry to any area without prior consultation with the appropriate regional council or any government agency that has statutory control over the land involved.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) A notice does not take effect until—
+
+- (a) the notice has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
+- (b) 2 consecutive Saturdays (including the day it is published if that is a Saturday) have passed since the notice was first published.
+
 1983 No 14 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZL: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZL(1): amended, on 3 June 1998, by [section 3(1)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZL(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26ZL(1)(a): repealed, on 22 October 2019, by [section 10](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73135) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZL(2): amended, on 15 November 2000, by [section 3](../2000/56-conservation-amendment-act-2000.md#DLM75778) of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 26ZL(2A): inserted, on 3 June 1998, by [section 3(2)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(3): amended, on 13 March 1996, by [section 25](../1996/1-conservation-amendment-act-1996.md#DLM373315) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZL(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZL(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4555,7 +4717,9 @@ No competition involving the taking of sports fish shall be held unless it confo
 (2) A notice—
 
 - (a) must state the purpose of the closed season, the species of fish and the area to which the closed season applies, and the duration of the closed season; and
-- (b) does not take effect until the Director-General has published the notice for at least 2 consecutive Saturdays in 1 or more of the daily newspapers circulating in the area concerned.
+- (b) does not take effect until—
+  - (i) the notice has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
+  - (ii) 2 consecutive Saturdays (including the day it is published if that is a Saturday) have passed since the notice was first published.
 
 (3) A person commits an offence who, without authorisation under this section, takes, possesses, or in any way injures or disturbs a fish to which a closed season applies.
 
@@ -4570,17 +4734,31 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 (7) An authorisation may be subject to any conditions or restrictions specified by the Director-General or in regulations.
 
+(8) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1983 No 14 [s 85(2)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZP: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZP(1): replaced, on 22 October 2019, by [section 12(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZP(2): replaced, on 22 October 2019, by [section 12(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(2)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26ZP(3): replaced, on 22 October 2019, by [section 12(1)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZP(5): amended, on 22 October 2019, by [section 12(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZP(6): inserted, on 22 October 2019, by [section 12(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZP(7): inserted, on 22 October 2019, by [section 12(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73137) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZP(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4678,7 +4856,7 @@ provided that nothing in this subsection applies to sports fish taken legally pu
 
 #### 26ZS Controlled dog areas and open dog areas
 
-(1) Subject to [sections 26ZT to 26ZZF](#DLM106047), the Minister may from time to time, by notice in the *Gazette*, declare any part or parts of the land managed and administered by the Minister or Department under any of the following Acts, namely,—
+(1) Subject to [sections 26ZT to 26ZZF](#DLM106047), the Minister may from time to time, by notice, declare any part or parts of the land managed and administered by the Minister or Department under any of the following Acts, namely,—
 
 - (a) the Foreshore and Seabed Endowment Revesting Act 1991 so far as it is saved by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004:
 - (ab) the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
@@ -4691,14 +4869,29 @@ provided that nothing in this subsection applies to sports fish taken legally pu
 
 to be either a controlled dog area or an open dog area.
 
-(2) The Minister may from time to time, by notice in the *Gazette*, amend or revoke any notice under this section or, subject to [section 26ZX](#DLM106055), amend or revoke any conditions imposed under [section 26ZU(c)](#DLM106049).
+(2) The Minister may from time to time, by notice, amend or revoke any notice under this section or, subject to [section 26ZX](#DLM106055), amend or revoke any conditions imposed under [section 26ZU(c)](#DLM106049).
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZS: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZS(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26ZS(1)(a): amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 26ZS(1)(ab): substituted, on 1 April 2011, by[section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 26ZS(1)(e): repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 26ZS(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZS(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4932,11 +5125,12 @@ Where the Director-General recommends the publication of a notice under [section
 - (b) if he or she has taken into account the matters specified in [section 26ZU](#DLM106049); and
 - (c) if he or she in fixing any conditions has had regard to the matters specified in [section 26ZV](#DLM106051),—
 
-may approve the recommendation, with or without changes, and may publish in the *Gazette* a notice under [section 26ZS](#DLM106043).
+may approve the recommendation, with or without changes, and may publish a notice under [section 26ZS](#DLM106043).
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZZF: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZF: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5934,6 +6128,33 @@ A court may sentence any individual who is convicted of an offence against this 
 
 (4) For the purposes of this section, the term **conservation organisation** includes the New Zealand Conservation Authority, any Conservation Board, the New Zealand Fish and Game Council, and any Fish and Game Council.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If regulations authorise the Minister or the Director-General to grant refunds or waivers referred to in subsection (2)(d),—
+
+- (a) an instrument granting a refund or waiver is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 48: substituted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -5943,6 +6164,8 @@ A court may sentence any individual who is convicted of an offence against this 
 - Section 48(1)(n): amended, on 25 October 2013, by [section 8](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425518) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by [section 22](../1994/108-conservation-amendment-act-1994.md#DLM341456) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48(3): amended, on 22 October 2019, by [section 14(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73139) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(6): inserted, on 28 October 2021, by [regulation 4](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506280) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -5961,9 +6184,22 @@ A court may sentence any individual who is convicted of an offence against this 
 
 (2) In this section, **prescribed time limit** means a time limit prescribed by regulations made under this section.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 48AA: inserted, on 31 August 2012, by [section 5](../2012/61-conservation-amendment-act-2012.md#DLM4444012) of the Conservation Amendment Act 2012 (2012 No 61).
+- Section 48AA(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5981,7 +6217,7 @@ A court may sentence any individual who is convicted of an offence against this 
 - (f) regulating or prohibiting—
   - (i) the taking of any specified freshwater fish, including any method of taking that fish; and
   - (ii) the use, possession, or sale of any specified freshwater fish:
-- (g) providing for the issue, refusal, renewal, suspension, revocation, modification, and imposition by the regulations or the Director-General of conditions on licences for persons who wish to acquire or be in possession in prescribed circumstances of fish taken for the purposes of sale:
+- (g) providing for the issue, refusal, renewal, suspension, revocation, modification, and imposition by the regulations or the Director-General (by notice) of conditions on licences for persons who wish to acquire or be in possession in prescribed circumstances of fish taken for the purposes of sale:
 - (h) providing for the recognition of licences granted under any other Act as licences for the purposes of this Act:
 - (i) providing for the variation, renewal, and revocation of licences to fish for freshwater fish or sports fish and licences to operate as a sports fishing guide and for the refusal of the issue of licences in certain cases:
 - (j) providing for the payment to a Fish and Game Council of any fines or licence fees for the purposes of the distribution, rearing, cultivation, or protection of sports fish in the area under the jurisdiction of that Council, or, with the approval of the Minister given upon or subject to such conditions as the Minister thinks fit, for the purpose of applying the same or any part thereof either alone or jointly with any other Council for any such purpose in the area of any Council, or for any related purpose approved by the Minister:
@@ -5999,7 +6235,7 @@ A court may sentence any individual who is convicted of an offence against this 
 - (na) prohibiting, restricting, or regulating any structure or alteration to a water body that could impede or affect the passage of freshwater fish or specified freshwater fish (*see* [clause 6](#LMS271146) of Schedule 1AA):
 - (o) authorising the establishment of fish hatcheries by Fish and Game Councils, or the Department, and regulating the management and operation of such establishments:
 - (p) to prohibit or impose conditions and restrictions on the possession, or the retention in captivity, or the transfer to or release into any waters, of any live aquatic life:
-- (q) prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to prescribe such conditions and rentals in respect of waters under their respective jurisdictions:
+- (q) prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to, by notice, prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to, by notice, prescribe such conditions and rentals in respect of waters under their respective jurisdictions:
 - (r) in relation to indigenous freshwater fish,—
   - (i) specifying activities that are reasonably likely to injure or kill specified indigenous freshwater fish; and
   - (ii) regulating, restricting, or imposing conditions on those specified activities that are reasonably necessary to prevent the killing or injuring of those fish; and
@@ -6016,14 +6252,14 @@ A court may sentence any individual who is convicted of an offence against this 
 - (a) may apply generally throughout New Zealand or New Zealand freshwaters or be made to apply only within such area or areas as may be defined in that behalf:
 - (b) may apply special conditions or confer special rights in relation to fishing by specified communities.
 
-(2A) Notwithstanding anything in [section 48(1)(k)](#DLM106689) or [section 48A(1)(c) or (e)](#DLM106694), the Minister may by notice in the *Gazette*,—
+(2A) Notwithstanding anything in [section 48(1)(k)](#DLM106689) or [section 48A(1)(c) or (e)](#DLM106694), the Minister may by notice,—
 
 - (a) fix the forms and classes of licences to fish for sports fish:
 - (b) fix the scope and effect of licences or any specified class of licences to fish for sports fish:
 - (c) provide for the licences issued in respect of any region for sports fish to be available in any other region or regions or in all regions:
 - (d) fix the fees payable for any licence to fish for sports fish.
 
-(2B) A notice in the *Gazette* made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2B) *\[Repealed\]*
 
 (3) Subject to subsection (4), for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)(j), any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
 
@@ -6036,6 +6272,46 @@ A court may sentence any individual who is convicted of an offence against this 
 
 (6) If this subsection applies, a provision described in subsection (5)(b) prevails over a provision described in subsection (5)(a).
 
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under subsection (1):
+- (b) a notice under subsection (2A).
+
+(8) If regulations under subsection (1)(g) provide for the Director-General to impose conditions on licences,—
+
+- (a) the notice imposing the conditions is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+(8A) If regulations authorise a person to grant exemptions referred to in subsection (1)(l)(i),—
+
+- (a) an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+(9) If regulations under subsection (1)(q) authorise the Director-General or Fish and Game Councils to prescribe conditions or rentals payable,—
+
+- (a) the notice prescribing the conditions or rentals payable is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)(a), (8A)(a), or (9)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (7) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 48A: inserted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -6044,10 +6320,12 @@ A court may sentence any individual who is convicted of an offence against this 
 - Section 48A(1)(d): amended, on 13 March 1996, by [section 36(1)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(e): amended, on 13 March 1996, by [section 36(1)(c)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(f): replaced, on 22 October 2019, by [section 15(2)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)(g): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48A(1)(i): amended, on 13 March 1996, by [section 36(1)(e)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(l): substituted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 48A(1)(l)(iv): substituted, on 25 November 1994, by [section 23](../1994/108-conservation-amendment-act-1994.md#DLM341457) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48A(1)(q): substituted, on 13 March 1996, by [section 36(2)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(q): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48A(1)(na): inserted, on 22 October 2019, by [section 15(3)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)(r): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)(s): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
@@ -6056,9 +6334,14 @@ A court may sentence any individual who is convicted of an offence against this 
 - Section 48A(1)(v): inserted, on 22 October 2019, by [section 15(4)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1A): inserted, on 22 October 2019, by [section 15(5)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
-- Section 48A(2B): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 48A(2A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48A(2B): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48A(5): inserted, on 22 October 2019, by [section 15(6)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(6): inserted, on 22 October 2019, by [section 15(6)](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73140) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48A(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48A(8A): inserted, on 28 October 2021, by [regulation 5](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516126) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 48A(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6081,9 +6364,22 @@ A court may sentence any individual who is convicted of an offence against this 
 - (g) provide for such matters as may be necessary or desirable to achieve compliance with the regulations:
 - (h) prescribe offences for the breach of the regulations and for the imposition of fines not exceeding $10,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 48B: inserted, on 22 October 1998, by [section 305(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430218) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 48B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6108,9 +6404,22 @@ A court may sentence any individual who is convicted of an offence against this 
 
 (4) In the circumstances described in subsection (2), the infringement offence does not prevent the prosecution of, and conviction for, the offence referred to in subsection (2)(a).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 48C: inserted, on 21 December 2018, by [section 12](../2018/61-conservation-infringement-system-act-2018.md#DLM7116142) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 48C(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6161,13 +6470,33 @@ A court may sentence any individual who is convicted of an offence against this 
 
 #### 50A Errors of description in notices may be corrected
 
-(1) Where in any notice published in the *Gazette* under this Act there has been made any error of description (whether with respect to the boundaries of an area of land or otherwise), the Minister may revoke the notice and issue in its place a fresh notice with amended particulars and descriptions, or may by a further notice amend the original notice to correct any such errors.
+(1AAA) This section applies to a notice that is secondary legislation or that is required to be published in the *Gazette*.
+
+(1AAB) The publication requirements that apply to an amending notice under this section are the same as those that applied to the original notice.
+
+(1) Where in any notice there has been made any error of description (whether with respect to the boundaries of an area of land or otherwise), the Minister may revoke the notice and issue in its place a fresh notice with amended particulars and descriptions, or may by a further notice amend the original notice to correct any such errors.
 
 (2) Every fresh notice or amending notice under this section shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be specified in that behalf in the fresh or amending notice.
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements) if the notice amends or replaces secondary legislation.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The secondary legislation must be published in the same way as the secondary legislation it amends or replaces | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives if the Minister was required to present the notice it amends or replaces | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 50A: inserted, on 10 April 1990, by [section 28](../1990/31-conservation-law-reform-act-1990.md#DLM208738) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 50A(1AAA): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50A(1AAB): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7462,6 +7791,18 @@ it shall continue in force as if so granted, issued, or given, and may be amende
 
 provided that any change in requirements as to any consent, renewal, amendment, or any other such matter relating thereto and either provided for by this Act or occurring on or after 1 April 1987 shall be deemed to apply to such licences, permits, approvals, or consents under the Marine Farming Act 1971 as appropriate.
 
+(15) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 65(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
@@ -7469,6 +7810,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 - Section 65(7)(b): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 65(12): substituted, on 10 April 1990, by[section 35(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208747) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 65(14): added (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 65(15): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8293,21 +8635,27 @@ This Act amends the Conservation Act 1987.
 
 (2) The principal Act, as amended by this Act, applies to the process, and any application for a concession to which the process relates, which is made or proposed to be made on or after the commencement of this Act, must be dealt with accordingly.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Conservation Act 1987 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Conservation Act 1987 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 4](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506280), [5](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516126)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
