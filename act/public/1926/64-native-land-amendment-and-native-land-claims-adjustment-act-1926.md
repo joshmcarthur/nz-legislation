@@ -9,15 +9,15 @@ assent: "1926-09-11"
 
 # Maori Land Amendment and Maori Land Claims Adjustment Act 1926
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/64/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/64/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 11 September 1926
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-This Act is administered in Te Puni Kōkiri.
+This Act is administered by Te Puni Kōkiri.
 
 An Act to further amend the laws relating to Maori lands, and to determine certain claims and disputes in relation to Maori lands, and to confer jurisdiction upon the Maori Land Court and the Maori Appellate Court and for other purposes
 
@@ -233,13 +233,27 @@ provided that no fence or building shall be erected upon any place let or laid o
 
 (10) With the exception of the provisions of subsection (9), none of the provisions of this section shall affect the rights of any owner of General land within the said district at the date of the passing of this Act, but any person hereafter acquiring any Maori land within the said district shall be deemed to acquire it subject to the rights reserved to the Crown by this section, and it shall be so subject.
 
-(11) Notwithstanding anything in this section, the Minister of Conservation may with the concurrence of the Tuwharetoa Maori Trust Board, by notice in the *Gazette*,—
+(11) Notwithstanding anything in this section, the Minister of Conservation may with the concurrence of the Tuwharetoa Maori Trust Board, by notice,—
 
 - (a) fix the forms and classes of fishing licences:
 - (b) fix the scope and effect of fishing licences or any specified class of fishing licences:
 - (c) fix the fees payable for any fishing licence.
 
-(12) A notice made under subsection (11) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(12) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) orders under subsection (8):
+- (b) regulations under subsection (9)(d):
+- (c) notices under subsection (11).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -254,12 +268,13 @@ provided that no fence or building shall be erected upon any place let or laid o
 - Section 14(4)(f): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).
 - Section 14(4A): inserted, on 8 November 1974, by [section 11(2)](../1974/144-maori-purposes-act-1974.md#DLM430442) of the Maori Purposes Act 1974 (1974 No 144).
 - Section 14(6): amended, on 8 November 1974, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 14(9)(c): amended, on 10 April 2003, by [section 3](../2003/15-maori-land-amendment-and-maori-land-claims-adjustment-amendment-act-2003.md#DLM189261) of the Maori Land Adjustment and Maori Land Claims Adjustment Amendment Act 2003 (2003 No 15).
+- Section 14(9)(c): amended, on 10 April 2003, by [section 3](../2003/15-maori-land-amendment-and-maori-land-claims-adjustment-amendment-act-2003.md#DLM189261) of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 2003 (2003 No 15).
 - Section 14(9)(d): amended, on 1 September 1978, by section 86 of the Human Rights Commission Act 1977 (1977 No 49).
 - Section 14(9)(d): amended, on 15 October 1950, pursuant to section 269(1) of the Harbours Act 1950 (1950 No 34).
 - Section 14(10): amended, on 1 September 1978, pursuant to [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772) of the Maori Purposes Act 1975 (1975 No 135).
 - Section 14(11): inserted, on 2 September 1996, by section 2 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 1996 (1996 No 152).
-- Section 14(12): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 14(11): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(12): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -539,18 +554,18 @@ provided that no fence or building shall be erected upon any place let or laid o
 
 *\[Repealed\]*
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
