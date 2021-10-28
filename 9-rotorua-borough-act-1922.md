@@ -9,19 +9,41 @@ assent: "1922-09-28"
 
 # Rotorua Borough Act 1922
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/9-rotorua-borough-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/9-rotorua-borough-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/9/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 28 September 1922
 
-An Act to constitute the Borough of Rotorua, to define the Powers of the Rotorua Borough Council, and to make other Provisions relative thereto.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+This Act is administered by the Department of Internal Affairs.
+
+An Act to constitute the Borough of Rotorua, to define the Powers of the Rotorua Borough Council, and to make other Provisions relative thereto.
 
 <a id="DLM195362"></a>
 
 #### 1 Short Title and commencement
 
-This Act may be cited as the Rotorua Borough Act 1922, and shall come into force on a date to be appointed in that behalf by the Governor-General in Council.
+(1) This Act may be cited as the Rotorua Borough Act 1922, and shall come into force on a date to be appointed in that behalf by the Governor-General in Council.
+
+(2) An instrument under this section appointing a date is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM195363"></a>
 
@@ -43,7 +65,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 3: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -55,8 +77,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was substituted, as from 1 December 1950, by section 31(1) Statutes Amendment Act 1950 (1950 No 91).
-- Section 4 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 4: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -68,7 +89,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 5: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -80,9 +101,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was amended, as from 5 December 1927, by section 7(1) Finance Act 1927 (No 2) (1927 No 74) by omitting from the proviso the words “within the period of five years immediately succeeding the commencement of this Act”. Section 7(2) of that Act provided that no payment shall be made to the Rotorua Borough Council in respect of any period after 31 December 1932.
-- The expression “two thousand six hundred dollars” was substituted, as from 10 July 1967, for the expression “one thousand three hundred pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- Section 6 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 6: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -94,7 +113,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 7: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -112,7 +131,7 @@ In this Act, unless a contrary intention appears,—
 
 (4) In the event of any conflict between the by-laws of the Council and any rules or by-laws made by the Department the latter shall prevail.
 
-(5) For the purposes of the Rating Act 1908, and of section three hundred and eighty-four of the Municipal Corporations Act 1920, the works which by this section remain vested in the Department shall be deemed to be property vested in His Majesty.
+(5) For the purposes of the Rating Act 1908, and of section 384 of the Municipal Corporations Act 1920, the works which by this section remain vested in the Department shall be deemed to be property vested in His Majesty.
 
 <a id="DLM195386"></a>
 
@@ -126,14 +145,14 @@ The Governor-General may at any time, by Order in Council, vest in the Corporati
 
 (1) With respect to the vesting of any works in the Corporation of the borough pursuant to the last preceding section, and whether before or after the issue of an Order in Council under that section, the Governor-General in Council shall appoint a Commission, consisting of a Stipendiary Magistrate and four other persons (two of whom shall be elected members of the Council nominated by the Council), to inquire and report—
 
-- (a) As to the amount to be paid to the Crown by the Council in respect of the vesting in the Corporation of any such work or works, and as to the mode and terms of such payment; and
-- (b) As to the charges to be made by the Council in respect of supplies of water or of electric light or power derived from any such works as aforesaid and supplied to the Crown for the purposes of the Government sanatorium and bathhouses, and the grounds appurtenant thereto, and of any Government offices or buildings in or in the vicinity of the borough.
+- (a) as to the amount to be paid to the Crown by the Council in respect of the vesting in the Corporation of any such work or works, and as to the mode and terms of such payment; and
+- (b) as to the charges to be made by the Council in respect of supplies of water or of electric light or power derived from any such works as aforesaid and supplied to the Crown for the purposes of the Government sanatorium and bathhouses, and the grounds appurtenant thereto, and of any Government offices or buildings in or in the vicinity of the borough.
 
 (2) A Commission under this section shall have all the powers of a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
 
 (3) All moneys paid by the Council to the Crown in respect of any works vested in the Corporation under this section shall be paid into the Public Account, and shall form part of the Consolidated Fund.
 
-(4) The Council may, without taking the steps described by sections eight to twelve of the Local Bodies' Loans Act 1913, borrow, as for a public work within the meaning of that Act, any amount payable to the Crown under this section.
+(4) The Council may, without taking the steps described by sections 8 to 12 of the Local Bodies' Loans Act 1913, borrow, as for a public work within the meaning of that Act, any amount payable to the Crown under this section.
 
 <a id="DLM195388"></a>
 
@@ -141,7 +160,7 @@ The Governor-General may at any time, by Order in Council, vest in the Corporati
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was repealed, as from 27 November 1947, by section [15(5)](../1947/59-maori-purposes-act-1947.md#DLM245866) Maori Purposes Act 1947 (1947 No 59).
+- Section 11: repealed, on 27 November 1947, by [section 15(5)](../1947/59-maori-purposes-act-1947.md#DLM245866) of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -153,7 +172,7 @@ The Governor-General may at any time, by Order in Council, vest in the Corporati
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 12: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -165,7 +184,7 @@ The Governor-General may at any time, by Order in Council, vest in the Corporati
 
 <details><summary>Amendment history</summary>
 
-- Section 13 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 13: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -177,7 +196,7 @@ The Governor-General may at any time, by Order in Council, vest in the Corporati
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 14: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -195,8 +214,8 @@ All rents of Crown lands within the borough, and all rents received by the Crown
 
 It shall not be lawful for the Council, or for any other person, without the consent of the Governor-General in Council,—
 
-- (a) To do any thing or undertake any work that might directly or indirectly damage, or be likely to cause damage to, any thermal spring; or
-- (b) To interfere with the supply of water to any bath or spring the property of, or under the control of, the Crown, notwithstanding that any such water may not be supplied to such bath or spring through any pipe or other conduit or through any defined natural channel.
+- (a) to do any thing or undertake any work that might directly or indirectly damage, or be likely to cause damage to, any thermal spring; or
+- (b) to interfere with the supply of water to any bath or spring the property of, or under the control of, the Crown, notwithstanding that any such water may not be supplied to such bath or spring through any pipe or other conduit or through any defined natural channel.
 
 <a id="DLM195398"></a>
 
@@ -204,8 +223,7 @@ It shall not be lawful for the Council, or for any other person, without the con
 
 <details><summary>Amendment history</summary>
 
-- Subsection 2 was amended, as from 27 November 1947, by section [58](../1947/60-statutes-amendment-act-1947.md#DLM246628) Statutes Amendment Act 1947 (1947 No 60) by inserting the words “and of meeting the cost of the reception and entertainment of distinguished visitors from overseas”.
-- Section 17 was repealed, as from 22 September 1972, by section 8(1) Rotorua City Empowering (Information Centre and Public Relations Office) Act 1972 (1972 No 5(L)).
+- Section 17: repealed, on 27 November 1947, by section 8(1) of the Rotorua City Empowering (Information Centre and Public Relations Office) Act 1972 (1972 No 5 (L)).
 
 </details>
 
@@ -215,10 +233,42 @@ It shall not be lawful for the Council, or for any other person, without the con
 
 #### 18 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations prescribing the conditions upon which the Council may enter upon any land the property or under the control of the Crown or of the Department for the purpose of doing any act or thing in connection with any work vested in the Corporation by or in pursuance of this Act and generally for the effectual carrying-out of the objects and purposes of this Act.
+(1) The Governor-General may from time to time, by Order in Council, make regulations prescribing the conditions upon which the Council may enter upon any land the property or under the control of the Crown or of the Department for the purpose of doing any act or thing in connection with any work vested in the Corporation by or in pursuance of this Act and generally for the effectual carrying-out of the objects and purposes of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM195702"></a>
 
 ## Schedule
 
-ALL that area in the Auckland Land District, containing by admeasurement 3,275 acres, more or less, situated in Horohoro and Tarawera Survey Districts: bounded towards the north-east generally by Lake Rotorua, from the mouth of the Utuhina Stream to the mouth of the Puarenga Stream; thence by the said Puarenga Stream to and across the Rotorua-Maketu Road; thence westward by the southern side of the said road to its intersection with Alum Creek; thence towards the east generally by Alum Creek and Section 26A; thence by part Section 5 (as described in schedule to a Proclamation setting apart certain land for State forest purposes, dated 15th February, 1911, and published in the *Gazette* of the 23rd February, 1911, on page 701), across a public road; thence northwards along the western side of that road to the northern boundary of Suburban Section 80; thence towards the south and east by the said land to Sala Street; thence by the northern side of that street across the aforementioned public road; thence towards the east generally by Section 5A to the Puarenga Stream; thence by the said Puarenga Stream and Section 6 (State forest reserve) to the northern boundary of Moerangi No 4 Block; thence towards the south generally by Crown land (the said Moerangi No 4 Block) to the Rotorua-Taupo Road; thence across that road and by Tihiotonga Block to the westernmost corner of Section 54, Suburbs of Rotorua; thence towards the west generally by the western boundary-lines of Sections 54, 53, 52, Suburbs of Rotorua, to the Utuhina Stream; thence by the said Utuhina Stream to the point of commencement.
+All that area in the Auckland Land District, containing by admeasurement 3,275 acres, more or less, situated in Horohoro and Tarawera Survey Districts: bounded towards the north-east generally by Lake Rotorua, from the mouth of the Utuhina Stream to the mouth of the Puarenga Stream; thence by the said Puarenga Stream to and across the Rotorua-Maketu Road; thence westward by the southern side of the said road to its intersection with Alum Creek; thence towards the east generally by Alum Creek and Section 26A; thence by part Section 5 (as described in schedule to a Proclamation setting apart certain land for State forest purposes, dated 15 February 1911, and published in the *Gazette* of the 23 February 1911, on page 701), across a public road; thence northwards along the western side of that road to the northern boundary of Suburban Section 80; thence towards the south and east by the said land to Sala Street; thence by the northern side of that street across the aforementioned public road; thence towards the east generally by Section 5A to the Puarenga Stream; thence by the said Puarenga Stream and Section 6 (State forest reserve) to the northern boundary of Moerangi No 4 Block; thence towards the south generally by Crown land (the said Moerangi No 4 Block) to the Rotorua-Taupo Road; thence across that road and by Tihiotonga Block to the westernmost corner of Section 54, Suburbs of Rotorua; thence towards the west generally by the western boundary-lines of Sections 54, 53, 52, Suburbs of Rotorua, to the Utuhina Stream; thence by the said Utuhina Stream to the point of commencement.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Rotorua Borough Act 1922 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
