@@ -9,13 +9,13 @@ assent: "1909-12-23"
 
 # Inferior Courts Procedure Act 1909
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 24 December 1909
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Justice.
 
@@ -69,7 +69,13 @@ No judgment, order, conviction, warrant, or other document or instrument made or
 
 #### 5 Exemptions need not be negatived
 
-It shall not be necessary in any judgment, order, conviction, or warrant given, made, or issued by an inferior Court to negative (either specially or by general words) any exemption, exception, proviso, or condition expressed in the statutes, regulations, bylaws, or other authorities in pursuance of which the judgment, order, conviction, or warrant is given, made, or issued.
+It shall not be necessary in any judgment, order, conviction, or warrant given, made, or issued by an inferior Court to negative (either specially or by general words) any exemption, exception, proviso, or condition expressed in the legislation or other authorities in pursuance of which the judgment, order, conviction, or warrant is given, made, or issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM176900"></a>
 
@@ -185,7 +191,7 @@ Nothing in this Act shall be so construed as to restrict or exclude the operatio
 
 #### Judicature Act 1908 (1908 No 89)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM4504202"></a>
 
@@ -199,18 +205,30 @@ Nothing in this Act shall be so construed as to restrict or exclude the operatio
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Inferior Courts Procedure Act 1909 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Inferior Courts Procedure Act 1909 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Disputes Tribunal Act 1988 (1988 No 110): [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
