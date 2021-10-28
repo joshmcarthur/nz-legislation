@@ -9,9 +9,13 @@ assent: "1920-11-05"
 
 # Incorporated Societies Amendment Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/50/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 5 November 1920
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered in the Department of Justice.
 
@@ -46,7 +50,7 @@ This Act may be cited as the Incorporated Societies Amendment Act 1920, and shal
 
 (1) An application for incorporation of a branch or group of branches of a society registered under the principal Act may be made by sending to the Registrar—
 
-- (a) a copy of the rules of the branch or group on which is written an application for incorporation that is signed, in accordance with subsections [(2)](#DLM192030) and [(3)](#DLM192030),—
+- (a) a copy of the rules of the branch or group on which is written an application for incorporation that is signed, in accordance with subsections (2) and (3),—
   - (i) by not less than 2 of the executive officers of the society; and
   - (ii) in the case of a local branch, by not less than 15 members of that branch, or, in the case of a group of branches, by not less than 2 members of each of the branches in the group; and
 - (b) a certificate by an officer of the society or a solicitor certifying that—
@@ -54,7 +58,7 @@ This Act may be cited as the Incorporated Societies Amendment Act 1920, and shal
   - (ii) the rules that are endorsed with the application are the rules of the branch or the group; and
 - (c) the prescribed fee.
 
-(2) The signature of a person signing for the purposes of subsection [(1)(a)](#DLM192030) must be—
+(2) The signature of a person signing for the purposes of subsection (1)(a) must be—
 
 - (a) witnessed by a person who has not signed the rules; and
 - (b) accompanied by the address of the person signing.
@@ -63,7 +67,7 @@ This Act may be cited as the Incorporated Societies Amendment Act 1920, and shal
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was substituted, as from 15 December 2005, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 3 was substituted, as from 15 December 2005, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
 
 </details>
 
@@ -71,7 +75,7 @@ This Act may be cited as the Incorporated Societies Amendment Act 1920, and shal
 
 #### 4 Steps that Registrar must take if satisfied that requirements met
 
-(1) The Registrar must take the steps set out in subsection [(2)](#DLM192032) if the Registrar is satisfied that—
+(1) The Registrar must take the steps set out in subsection (2) if the Registrar is satisfied that—
 
 - (a) the requirements of this Act have been met; and
 - (b) the rules of the branch or group of branches are not inconsistent with the provisions of the principal Act or with the rules of the society.
@@ -84,7 +88,7 @@ This Act may be cited as the Incorporated Societies Amendment Act 1920, and shal
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was substituted, as from 15 December 2005, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 4 was substituted, as from 15 December 2005, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
 
 </details>
 
@@ -110,8 +114,40 @@ For the purposes of this Act membership of a branch of a society shall be determ
 
 #### 8 Governor-General in Council may make regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations—
+(1) The Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) Prescribing the fees to be paid by or on behalf of a society or branch in respect of the incorporation of a branch or group of branches under this Act;
 - (b) Prescribing forms of application for the registration of a branch of a society or group of branches under this Act; and
 - (c) Prescribing such other matters and things as may in his opinion be necessary for the purpose of giving effect to the provisions of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Incorporated Societies Amendment Act 1920 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
