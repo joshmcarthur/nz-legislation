@@ -9,17 +9,17 @@ assent: "2017-02-21"
 
 # Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 21 February 2017
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -1565,17 +1565,35 @@ Despite any other provision of this subpart, the court may determine an applicat
 
 #### 96 Designation of bodies for purposes of definition of health professional
 
-(1) The Minister may, by notice signed by the Minister, designate a body corporate for the purposes of paragraph (d) of the definition of health professional in [section 4](#DLM6609066) if the Minister is satisfied that the body—
+(1) The Minister may, by notice, designate a body corporate for the purposes of paragraph (d) of the definition of health professional in [section 4](#DLM6609066) if the Minister is satisfied that the body—
 
 - (a) sets appropriate standards for classes of practitioners who treat, or assist in the treatment of, persons who suffer from severe substance addiction; and
 - (b) has reliable systems for identifying practitioners who meet the standards.
 
-(2) The Minister may, by notice signed by the Minister, designate a body corporate for the purposes of paragraph (e) of the definition of health professional in [section 4](#DLM6609066) if the Minister is satisfied that the body—
+(2) The Minister may, by notice, designate a body corporate for the purposes of paragraph (e) of the definition of health professional in [section 4](#DLM6609066) if the Minister is satisfied that the body—
 
 - (a) sets appropriate standards for social workers; and
 - (b) has reliable systems for identifying social workers who meet the standards.
 
-(3) A notice under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 96(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Assistance to members of public
 
@@ -1896,7 +1914,13 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 (2) The Director-General of Health must ensure that guidelines are issued, under subsection (1), relating to the prescribing of medication for patients.
 
-(3) Guidelines or standards issued under subsection (1) are not disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 116(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6609281"></a>
 
@@ -1915,6 +1939,24 @@ Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM4
 - (c) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) Any regulations made under this section may apply generally, or may apply in respect of any particular treatment centre or other place or any particular class of patient.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 118(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -2188,21 +2230,25 @@ In [regulation 4](../../../secondary-legislation/pco-drafted/1996/343-health-ret
 
 In [regulation 5(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md), replace “institutions certified under the Alcoholism and Drug Addiction Act 1966” with “treatment centres under the Substance Addiction (Compulsory Assessment and Treatment) Act 2017”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
