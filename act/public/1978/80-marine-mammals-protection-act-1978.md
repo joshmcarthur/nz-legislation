@@ -9,17 +9,17 @@ assent: "1978-10-19"
 
 # Marine Mammals Protection Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 20 October 1978
 
 **Commencement:** 20 October 1978
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -59,7 +59,7 @@ An Act to make provision for the protection, conservation, and management of mar
 
 **conservation management strategy** means a conservation management strategy approved under [section 17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987
 
-**Crown-owned land** means unoccupied land vested in Her Majesty and administered by a Minister of the Crown for the time being charged with the administration of the department of State that has control of the land
+**Crown-owned land** means unoccupied land vested in the Sovereign and administered by a Minister of the Crown for the time being charged with the administration of the department of State that has control of the land
 
 **Director-General** means the Director-General of Conservation
 
@@ -121,7 +121,19 @@ An Act to make provision for the protection, conservation, and management of mar
 
 (2) For the purposes of this Act, a marine mammal shall be in the possession of any person when that person has, alone or jointly with any other person, possession of or control over the marine mammal, or possession of or control over any vessel, vehicle, aircraft, hovercraft, container, package, receptacle, or place in or on which the marine mammal is kept.
 
-(3) The Minister, after having regard to any relevant international standards and any relevant standards within New Zealand, may from time to time, by notice in the *Gazette*, declare any species of marine mammal to be a threatened species for the purposes of this Act.
+(3) The Minister, after having regard to any relevant international standards and any relevant standards within New Zealand, may from time to time declare any species of marine mammal to be a threatened species for the purposes of this Act.
+
+(4) A declaration under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -131,6 +143,7 @@ An Act to make provision for the protection, conservation, and management of mar
 - Section 2(1) **Conservation Authority**: inserted, on 10 April 1990, by [section 106](../1990/31-conservation-law-reform-act-1990.md#DLM209173) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **conservation management plan**: inserted, on 10 April 1990, by [section 106](../1990/31-conservation-law-reform-act-1990.md#DLM209173) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 106](../1990/31-conservation-law-reform-act-1990.md#DLM209173) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **Crown-owned land**: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **Director-General**: substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **fishing**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **fishing-related mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -147,6 +160,8 @@ An Act to make provision for the protection, conservation, and management of mar
 - Section 2(1) **threatened species**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **warranted officer**: added, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(3): added, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -355,7 +370,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 without first obtaining a permit to do so from the Minister or from any person or persons authorised in that behalf by the Minister.
 
-(1A) The Minister may from time to time, by notice in the *Gazette*, prescribe criteria and standards in respect of any kind of permit referred to in subsection (1); and the prescribed criteria and standards shall be deemed to form part of permits of that kind and shall be complied with accordingly.
+(1A) The Minister may from time to time, by notice, prescribe criteria and standards in respect of any kind of permit referred to in subsection (1); and the prescribed criteria and standards shall be deemed to form part of permits of that kind and shall be complied with accordingly.
 
 (2) Subject to [section 5(3)](#DLM25326) and to any regulations made under [section 28](#DLM25382), no person shall import into New Zealand or export from New Zealand any marine mammal or marine mammal product except pursuant to a permit issued under this Act.
 
@@ -369,15 +384,29 @@ without first obtaining a permit to do so from the Minister or from any person o
 - (b) by any person who finds any dead marine mammal or part of one and, if authorised to do so by an officer and acting pursuant to his directions, sends the mammal or part to the Department of Conservation or to any approved research establishment, laboratory, or public museum:
 - (c) by any person taking from or bringing into New Zealand any marine mammal product, being an ornament or an item for personal use or adornment made wholly or principally from any part or parts of a marine mammal, if the marine mammal product accompanies that person from or into New Zealand or comprises part of that person's belongings and was in existence in a similar form as at the commencement of this Act.
 
+(6) A notice under subsection (1A) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4 heading: substituted, on 25 November 1994, by section 3 of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
 - Section 4(1): substituted, on 25 May 1995, by section 3(1) of the Marine Mammals Protection Amendment Act 1994 (1994 No 111).
 - Section 4(1A): inserted, on 25 November 1994, by section 3(1) of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
+- Section 4(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(4): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 4(5)(a): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 4(5)(b): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 4(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -501,7 +530,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 (5) Any person appointed under subsection (2) shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment.
 
-(6) No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(6) No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (7) Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that a warranted officer has in relation to supervising, administering, and enforcing the provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
@@ -515,6 +544,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 - Section 11(1): amended, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 - Section 11(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 11(6): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 11(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 11(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 11(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -636,11 +666,36 @@ No action or proceedings shall be brought against the Crown, or any officer, or 
 - (a) that person has in the net an escape panel or aperture from which any dolphin or porpoise can readily escape; and
 - (b) that person follows a fishing practice acceptable to the Director-General.
 
-(2) Subject to subsection (3), the Director-General may, from time to time by notice in the *Gazette*, grant, in respect of any person or class of persons, or any vessel, vehicle, aircraft, or hovercraft, or any fish, or any waters, exemption from the requirements of subsection (1), either wholly or partially and either with or without conditions; and may in like manner amend or revoke any such notice.
+(2) Subject to subsection (3), the Director-General may, from time to time by notice, grant, in respect of any person or class of persons, or any vessel, vehicle, aircraft, or hovercraft, or any fish, or any waters, exemption from the requirements of subsection (1), either wholly or partially and either with or without conditions; and may in like manner amend or revoke any such notice.
 
 (3) No exemption from the requirements of subsection (1) shall be given in respect of a purse seine net used in fishing for yellowfin tuna.
 
 (4) Every person commits an offence against this Act who contravenes subsection (1) or, where any exemption has been granted by notice under subsection (2), contravenes or fails to comply with any conditions imposed by such notice.
+
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under this section, unless it applies only to 1 or more named persons; and
+- (b) an amendment or a revocation of a notice under this section that is secondary legislation.
+
+(6) If a notice under this section applies only to 1 or more named persons, the Director-General must notify the making of the notice in the *Gazette*.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM25362"></a>
 
@@ -727,7 +782,15 @@ Nothing in this Act shall derogate from the provisions of—
 
 #### 22 Marine mammal sanctuaries
 
-(1) Subject to this section, the Minister may, by notice in the *Gazette*, define any place and declare it to be a marine mammal sanctuary, and may in like manner, after considering any submissions in writing he may have received within 28 days after the date of publication of a notice in the *Gazette* indicating his intention, vary, redefine, or abolish the sanctuary.
+(1) Subject to this section, the Minister may, by notice (*see* subsection (6)),—
+
+- (a) define any place and declare it to be a marine mammal sanctuary; and
+- (b) vary, redefine, or abolish a marine mammal sanctuary.
+
+(1A) Before making a notice under subsection (1)(b), the Minister must—
+
+- (a) publish a notice in the *Gazette* indicating the Minister's intention to vary, redefine, or abolish the sanctuary; and
+- (b) consider any written submissions received within 28 days after the notice under paragraph (a) is published.
 
 (2) Where any other Minister of the Crown has the control of any Crown-owned land, foreshore, seabed, or waters of the sea which is declared to be a marine mammal sanctuary or which forms part of one, the consent of that Minister to the declaration shall be notified concurrently with the notice given under subsection (1).
 
@@ -736,6 +799,26 @@ Nothing in this Act shall derogate from the provisions of—
 (4) No marine mammal sanctuary shall be declared in any Maritime or National Park, in any reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), or in any marine reserve declared under the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837).
 
 (5) Every constable, and every ranger appointed under [section 38](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953, section 27 of the National Parks Act 1952, or under [section 8](../1977/66-reserves-act-1977.md#DLM444464) of the Reserves Act 1977 shall have the authority to exercise any of the powers conferred on a ranger under [section 39](../1953/31-wildlife-act-1953.md#DLM277812) of the Wildlife Act 1953 in any marine mammal sanctuary.
+
+(6) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(1A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM25373"></a>
 
@@ -1044,11 +1127,40 @@ A person who commits an infringement offence is liable on conviction to—
 
 (4) Any regulations under this section may confer on the Minister or on the Director-General power to issue, in such manner as may be prescribed, instructions, orders, requirements, permits, authorities, or notices for the purpose of ensuring the protection, management, or conservation of any marine mammal and, where the regulations so provide, any such instruction, order, requirement, permit, authority, or notice shall have effect according to its tenor and shall be complied with by all persons affected by it.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations empower the issuing of instruments under subsection (4),—
+
+- (a) an instrument made under the regulations is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 28(1)(ia): inserted, on 21 December 2018, by [section 19](../2018/61-conservation-infringement-system-act-2018.md#DLM7116206) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 28(1)(ib): inserted, on 21 December 2018, by [section 19](../2018/61-conservation-infringement-system-act-2018.md#DLM7116206) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 28(1)(ic): inserted, on 21 December 2018, by [section 19](../2018/61-conservation-infringement-system-act-2018.md#DLM7116206) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 28(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1163,17 +1275,21 @@ shall cease to have effect as part of the law of New Zealand.
 
 ### 1 General
 
-This is a reprint of the Marine Mammals Protection Act 1978 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Marine Mammals Protection Act 1978 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
