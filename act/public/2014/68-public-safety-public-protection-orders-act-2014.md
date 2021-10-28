@@ -9,17 +9,17 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 11 December 2014
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Corrections.
 
@@ -935,7 +935,25 @@ In this section and in [sections 51 to 61](#DLM4751173), unless the context othe
   - (ii) is acting for a purpose specified in the order; or
 - (f) a call between a resident and a person (other than a resident) for the time being exempted from monitoring under this Act by the chief executive.
 
+(3) An order under subsection (2)(e)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2004 No 50 [s 114](../2004/50-corrections-act-2004.md#DLM296085)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4751176"></a>
 
@@ -1964,7 +1982,7 @@ A person who is subject to a protective supervision order and who breaches, with
 
 #### 103C Rules about testing and monitoring of persons with drug or alcohol requirements
 
-The chief executive may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+(1) The chief executive may make rules for all or any of the following purposes:
 
 - (a) prescribing, for the purposes of [section 95B(2)(a) and (c)](#DLM7253948), 1 or more types of testing procedure that a person to whom section 95B applies may be directed to undergo:
 - (b) specifying how often each of the prescribed testing procedures may be carried out:
@@ -1978,9 +1996,27 @@ The chief executive may, by notice in the *Gazette*, make rules for all or any o
   - (ii) psychoactive substances:
   - (iii) alcohol.
 
+(2) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publish it on an Internet site that is maintained by or on behalf of the department and that is, so far as practicable, publicly available free of charge |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 103C: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 103C(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103C(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2014,19 +2050,13 @@ The chief executive may, by notice in the *Gazette*, make rules for all or any o
 
 #### 103E Availability of rules made under section 103C and status under Legislation Act 2012
 
-(1) The chief executive must ensure that any rules made under [section 103C](#DLM7253992) are, while in force, made available—
-
-- (a) on an Internet site that is maintained by or on behalf of the department and that is, so far as practicable, publicly available free of charge; and
-- (b) for public inspection free of charge; and
-- (c) for purchase at a reasonable price.
-
-(2) Rules made under [section 103C](#DLM7253992) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 103E: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 103E: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4751232"></a>
 
@@ -2267,11 +2297,27 @@ For the purposes of any review under [section 15](#DLM4751108) or [87](#DLM47512
 
 (5) Any rules made under subsection (1) must not be inconsistent with this Act or any regulations made under this Act.
 
-(6) Rules made under subsection (1) are not disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) Rules made under subsection (1) may regulate the exercise of coercive powers conferred by this Act, but may not confer any additional coercive powers.
 
 2004 No 50 [s 33](../2004/50-corrections-act-2004.md#DLM295437)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 119(6): replaced on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4751252"></a>
 
@@ -2287,15 +2333,31 @@ For the purposes of any review under [section 15](#DLM4751108) or [87](#DLM47512
 
 (2) The chief executive must ensure that guidelines are provided, under subsection (1), relating to the exercise of coercive powers.
 
-(3) All guidelines and instructions provided under subsection (1) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) Guidelines and instructions under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(4) The chief executive must—
-
-- (a) publish all instructions provided under subsection (1) on the Internet site maintained by the department; and
-- (b) make sufficient copies of any instructions provided under subsection (1) available for public inspection, free of charge, at the head office of the department during normal office hours; and
-- (c) make sufficient copies of those instructions available either for distribution free of charge or for purchase at a reasonable price during normal office hours at the head office of the department.
+(4) *\[Repealed\]*
 
 2003 No 116 [s 148](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM226203)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on a website maintained by the department |  |
+|  | • make it available for inspection free of charge at the head office of the department during normal office hours |  |
+|  | • make it available free of charge, or for sale at a reasonable price, at the head office of the department during normal office hours |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 120(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 120(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4751253"></a>
 
@@ -2599,6 +2661,24 @@ Without limiting [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS35699
 
 (2) Regulations under subsection (1) may regulate the exercise of coercive powers conferred by this Act, but may not confer any additional coercive powers.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 137(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM4751275"></a>
 
 #### 138 Sentence of preventive detention not affected by this Act
@@ -2739,21 +2819,25 @@ After [section 48(1)(d)(iii)](../1992/46-mental-health-compulsory-assessment-and
 
 > - (iv) in the case of a person subject to a public protection order under the Public Safety (Public Protection Orders) Act 2014, the date on which that order is cancelled.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Public Safety (Public Protection Orders) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Public Safety (Public Protection Orders) Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
