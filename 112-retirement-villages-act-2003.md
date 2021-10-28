@@ -9,17 +9,17 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 30 October 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Housing and Urban Development.
 
@@ -41,10 +41,23 @@ This Act is the Retirement Villages Act 2003.
 
 (2) The rest of this Act comes into force on 1 February 2004.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2: Part 4 brought into force, on 1 October 2006, by the [Retirement Villages Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md#DLM397489) (SR 2006/197).
-- Section 2: Part 2, sections 38–47, 94–100, 107–110, and Schedules 1–4 brought into force, on 1 May 2007, by the [Retirement Villages Act Commencement Order (No 2) 2006](../../../secondary-legislation/pco-drafted/2006/296-retirement-villages-act-commencement-order-no-2-2006.md#DLM409851) (SR 2006/296).
+- Section 2(1): Part 4 brought into force, on 1 October 2006, by the [Retirement Villages Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md#DLM397489) (SR 2006/197).
+- Section 2(1): Part 2, sections 38–47, 94–100, 107–110, and Schedules 1–4 brought into force, on 1 May 2007, by the [Retirement Villages Act Commencement Order (No 2) 2006](../../../secondary-legislation/pco-drafted/2006/296-retirement-villages-act-commencement-order-no-2-2006.md#DLM409851) (SR 2006/296).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1923,7 +1936,7 @@ In any application for an order against a person under [section 82](#DLM220944),
 
 (3) The Minister is not obliged to approve a draft code of practice submitted under subsection (1) that the Minister considers is incomplete or inappropriate or that fails to comply with the requirements of subsection (5) or [Schedule 5](#DLM221425).
 
-(4) If no draft code of practice acceptable to the Minister has been submitted under subsection (1) before 1 January 2005, the Minister must prepare, approve, and publish a code of practice after considering any recommendations of—
+(4) If no draft code of practice acceptable to the Minister has been submitted under subsection (1) before 1 January 2005, the Minister must prepare and approve a code of practice after considering any recommendations of—
 
 - (a) the Retirement Commissioner; and
 - (b) any groups of persons or bodies that, in the opinion of the Minister, represent the interests of operators of retirement villages, residents or intending residents, statutory supervisors, or other persons.
@@ -1933,10 +1946,31 @@ In any application for an order against a person under [section 82](#DLM220944),
 - (a) specify rules of practice in relation to every matter that the code is required by [Schedule 5](#DLM221425) to address:
 - (b) be consistent with the rights referred to in the code of residents' rights.
 
-(6) The Minister must publish in the *Gazette* notice of—
+(6) A code of practice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) the approval of any code of practice approved by the Minister under subsection (1) or subsection (4) and any variation under [section 90(4)](#DLM220957); and
-- (b) the place or places at which copies of the code and any variation can be obtained.
+(7) That Act applies as if—
+
+- (a) the Minister were the maker of the code; and
+- (b) the code were made by the Minister approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | The maker must publish in the *Gazette* notice that the secondary legislation has been approved with a statement of the places at which copies of it can be obtained | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 89(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM220957"></a>
 
@@ -1946,7 +1980,7 @@ In any application for an order against a person under [section 82](#DLM220944),
 
 - (a) comes into force,—
   - (i) in the case of the first code of practice, 1 year after it is approved under [section 89(1) or (4)](#DLM220956):
-  - (ii) in the case of any subsequent code of practice approved under [section 89(1)](#DLM220956), on the date stated by the Minister in the document approving the code; and
+  - (ii) in the case of any subsequent code of practice approved under [section 89(1)](#DLM220956), in accordance with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
 - (b) continues in force until a subsequent code of practice approved under [section 89(1)](#DLM220956) comes into force.
 
 (2) An operator of a retirement village may elect to be bound by a code of practice that is not yet in force, by giving notice of that election to—
@@ -1965,7 +1999,25 @@ In any application for an order against a person under [section 82](#DLM220944),
 - (a) the Retirement Commissioner; and
 - (b) any groups of persons or bodies that, in the opinion of the Minister, represent the interests of operators of retirement villages, residents or intending residents, statutory supervisors, or other persons.
 
-(5) Any variation by the Minister comes into force on the date stated by the Minister in the document making the variation.
+(5) An instrument that varies a code of practice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish in the *Gazette* notice that the secondary legislation has been approved with a statement of the places at which copies of it can be obtained | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1)(a)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM220958"></a>
 
@@ -1984,7 +2036,7 @@ In any application for an order against a person under [section 82](#DLM220944),
 
 #### 92 Status of code of practice
 
-(1) A code of practice is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(1) *\[Repealed\]*
 
 (2) While a code of practice is in force, it—
 
@@ -2002,7 +2054,7 @@ In any application for an order against a person under [section 82](#DLM220944),
 
 <details><summary>Amendment history</summary>
 
-- Section 92(1): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 92(1): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2198,6 +2250,24 @@ If a deed of participation relating to the supervision of a retirement village t
 - (b) prohibiting or restricting the use in advertisements or disclosure statements of prescribed words, information, statements, sounds, and images, graphics, or other matters, either generally or in respect of any specified class of advertisement or disclosure statement; or
 - (c) prescribing requirements as to the layout or method of presentation of any advertisement, or disclosure statement and the size of type used in those advertisements or disclosure statements, either generally or in respect of any specified class of advertisement or disclosure statement.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM220973"></a>
 
 #### 102 Fees and charges
@@ -2229,6 +2299,24 @@ If a deed of participation relating to the supervision of a retirement village t
 
   whose status is in doubt are or are not a retirement village.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 103(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM220975"></a>
 
 #### 104 Regulations prescribing criteria for exemptions under section 41
@@ -2237,6 +2325,24 @@ If a deed of participation relating to the supervision of a retirement village t
 
 (2) The Minister must not recommend the making of any Order in Council under subsection (1) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to appoint a statutory supervisor only in circumstances where the appointment of a statutory supervisor is unnecessary for the protection of residents' interests or undesirable.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 104(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM220976"></a>
 
 #### 105 Regulations prescribing criteria for exemptions under section 93
@@ -2244,6 +2350,24 @@ If a deed of participation relating to the supervision of a retirement village t
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing criteria for the grant of exemptions under [section 93](#DLM220960) (which relates to the grant of exemptions from the requirement to comply with a provision or provisions of the code of practice).
 
 (2) The Minister must not recommend the making of an Order in Council under subsection (1) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to comply with a provision or provisions of the code of practice only in circumstances where compliance with the provision or provisions that are the subject of the exemption is unnecessary for the protection of residents' interests or undesirable.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 105(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS451174"></a>
 
@@ -2254,11 +2378,24 @@ If a deed of participation relating to the supervision of a retirement village t
 (2) Regulations may only be made under this section on the recommendation of the Minister, and the Minister may make a recommendation only if satisfied that—
 
 - (a) the application of the provision or provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) would, in the circumstances, be unnecessary in respect of the trust or class of trust, or would require the trustee, statutory supervisor, operator, or other person or class of person to comply with requirements that were unduly onerous or burdensome; and
-- (b) having regard to the purpose and principles of the Trusts Act 2019 and the purpose of this Act, the extent to which the application of the provisions of the Trusts Act 2019 is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+- (b) having regard to the purpose and principles of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) and the purpose of this Act, the extent to which the application of the provisions of the Trusts Act 2019 is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 105A: inserted, on 30 January 2021, by [section 184](../2019/38-trusts-act-2019.md#LMS106690) of the Trusts Act 2019 (2019 No 38).
+- Section 105A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2940,21 +3077,25 @@ This Act makes amendments to other enactments in connection with the Financial R
 
 (4) This section is subject to section 56 of the Financial Reporting Act 2013 (which provides transitional rules for FMC reporting entities).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Retirement Villages Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Retirement Villages Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -2977,8 +3118,6 @@ Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-fin
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 113–116](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
