@@ -9,17 +9,17 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 26 August 1993
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -35,9 +35,22 @@ An Act to consolidate and amend the law relating to the censoring of films, vide
 
 (3) Except as provided by subsection (2), this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and for different purposes.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(3): the rest of the Act brought into force, on 1 October 1994, by the [Films, Videos, and Publications Classification Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/188-films-videos-and-publications-classification-act-commencement-order-1994.md#DLM194125) (SR 1994/188).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1362,7 +1375,25 @@ may exempt that class of persons or that person from the provisions of this Act 
 
 (6) An exemption under this section may be granted absolutely, or subject to such conditions as may be specified in any regulations made under this Act or as may be imposed by the Classification Office.
 
+(7) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
 1963 No 22 s 31(1); 1987 No 85 s 64(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published. However, the maker must comply with [section 45](#DLM313492) | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 44(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM313492"></a>
 
@@ -3861,18 +3892,32 @@ the submission of that film to the Classification Office shall be deemed to have
 - (a) any book bearing the name of the publisher, if the name and address of the publisher have been notified by the wholesale distributor to the chief executive of the responsible department as those of a publisher of books imported by the distributor:
 - (b) any magazine, newspaper, or periodical the title of which has been notified by the wholesale distributor to the chief executive of the responsible department as the title of a magazine, newspaper, or periodical imported by the distributor.
 
-(4) The Minister of Justice may from time to time, by notice in the *Gazette*, grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the notice, and may from time to time in like manner amend or revoke any such notice.
+(4) The Minister of Justice may from time to time grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the exemption, and may from time to time in like manner amend or revoke any such exemption.
 
 (5) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
 
+(6) An exemption under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1963 No 22 s 27
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 147(3)(a): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 27 April 1995, by [section 4(4)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 147(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 147(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 147(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3895,7 +3940,7 @@ Any fee charged under [section 15(6)](#DLM313441) or [section 38(3)](#DLM313479)
 
 #### 149 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the forms of applications, warrants, and other documents required under this Act:
 - (b) prescribing the matters in respect of which fees are payable under this Act; prescribing the amounts of the fees or the method by which they are to be assessed; and prescribing the persons to whom the fees are to be paid:
@@ -3937,27 +3982,56 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (o) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $2,000, that may, on conviction, be imposed in respect of any such offences:
 - (p) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for their due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) If regulations authorise a person to grant exemptions referred to in subsection (1)(c),—
+
+- (a) an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
 1983 No 130 s 75; 1987 No 85 s 69; 1990 No 58 s 11; 1990 No 59 s 11
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 149(f)(iii): inserted, on 10 August 2020, by [section 22(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(ha): inserted, on 22 February 2005, by [section 35](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333734) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 149(i)(i): amended, on 1 October 2012, by [section 23(1)(a)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(i)(i): amended, on 1 October 2012, by [section 23(1)(b)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(i)(iii): amended, on 1 October 2012, by [section 23(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(i)(iv): inserted, on 10 August 2020, by [section 22(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(i)(v): inserted, on 10 August 2020, by [section 22(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(ja): inserted, on 24 March 1999, by [section 3(1)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
-- Section 149(ka): inserted, on 10 August 2020, by [section 22(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(kb): inserted, on 10 August 2020, by [section 22(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(l): replaced, on 1 October 2012, by [section 23(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(m): repealed, on 1 October 2012, by [section 23(4)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(na): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
-- Section 149(nb): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
-- Section 149(nc): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
-- Section 149(nd): inserted, on 24 March 1999, by [section 3(2)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
-- Section 149(o): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 149(1)(f)(iii): inserted, on 10 August 2020, by [section 22(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(1)(ha): inserted, on 22 February 2005, by [section 35](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333734) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 149(1)(i)(i): amended, on 1 October 2012, by [section 23(1)(a)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(1)(i)(i): amended, on 1 October 2012, by [section 23(1)(b)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(1)(i)(iii): amended, on 1 October 2012, by [section 23(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(1)(i)(iv): inserted, on 10 August 2020, by [section 22(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(1)(i)(v): inserted, on 10 August 2020, by [section 22(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(1)(ja): inserted, on 24 March 1999, by [section 3(1)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(1)(ka): inserted, on 10 August 2020, by [section 22(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(1)(kb): inserted, on 10 August 2020, by [section 22(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(1)(l): replaced, on 1 October 2012, by [section 23(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(1)(m): repealed, on 1 October 2012, by [section 23(4)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(1)(na): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
+- Section 149(1)(nb): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
+- Section 149(1)(nc): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
+- Section 149(1)(nd): inserted, on 24 March 1999, by [section 3(2)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(1)(o): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 149(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 149(3): inserted, on 28 October 2021, by [regulation 11](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS525844) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -4019,11 +4093,22 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (a) the Secretary has taken reasonable steps to consult each specified CVoD provider in relation to the proposed levy; and
 - (b) if the levy is set on a differential basis, the levy required from different providers is fair having regard to the risk of harm to viewers from commercial video on-demand content made available by different providers (for example, having regard to the market presence of different providers and the nature of the content made available by different providers).
 
-(6) An order made under subsection (1) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 149B: inserted, on 10 August 2020, by [section 23](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS361256) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149B(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4121,11 +4206,22 @@ Outstanding amounts of fees or levy payable to the Classification Office under t
 
 (5) An order under subsection (1)(a) must not come into force earlier than 3 months after the date on which it is published.
 
-(6) An order made under subsection (1) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 10 August 2020, by [section 8](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294283) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 150A(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5105,21 +5201,27 @@ see section 2
 
 (3) The amendments in this section and section 19 apply only in respect of a decision of the Classification Office made on or after the commencement of this section.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Films, Videos, and Publications Classification Act 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 11](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS525844)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294239) (2020 No 49)
 
