@@ -9,17 +9,17 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 18 November 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -37,12 +37,25 @@ This Act is the Climate Change Response Act 2002.
 
 #### 2 Commencement
 
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 2: section 1, Part 1, subpart 3 of Part 2, and Part 3 (other than section 50(1)(a) and (c)–(h) and section 51) brought into force, on 1 August 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md#DLM195211) of the Climate Change Response Act Commencement Order 2003 (SR 2003/151).
-- Section 2: subparts 1 and 2 of Part 2 and sections 50(1)(a) and (c)–(h) and 51 brought into force, on 19 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981500) of the Climate Change Response Act Commencement Order 2007 (SR 2007/336).
+- Section 2(1): section 1, Part 1, subpart 3 of Part 2, and Part 3 (other than section 50(1)(a) and (c)–(h) and section 51) brought into force, on 1 August 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md#DLM195211) of the Climate Change Response Act Commencement Order 2003 (SR 2003/151).
+- Section 2(1): subparts 1 and 2 of Part 2 and sections 50(1)(a) and (c)–(h) and 51 brought into force, on 19 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981500) of the Climate Change Response Act Commencement Order 2007 (SR 2007/336).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -113,6 +126,8 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (14) [Subpart 2](#DLM1662870) of Part 2 of Schedule 4 applies on and after a date to be appointed by the Governor-General by Order in Council.
 
+(14A) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (15) *\[Repealed\]*
 
 (16) *\[Repealed\]*
@@ -130,6 +145,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 2012-12-31
 
 [This section, sch 3 and 4](#DLM1661309)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -158,6 +183,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - Section 2A(11): repealed, on 8 December 2009, by [section 4(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(12): repealed, on 8 December 2009, by [section 4(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(13): repealed, on 8 December 2009, by [section 4(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(14A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2A(15): repealed, on 8 December 2009, by [section 4(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(16): repealed, on 8 December 2009, by [section 4(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(17): repealed, on 8 December 2009, by [section 4(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -305,7 +331,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (ac) with respect to [section 5H](#LMS282000) (which relates to appointments of members of the Commission), the Minister must, before recommending the appointment of a member to the Commission, have regard to the need for the Commission to have members who have technical and professional skills, experience, and expertise, and innovative approaches, relevant to the Treaty of Waitangi (Te Tiriti o Waitangi):
 - (ad) with respect to [sections 5ZG](#LMS282043) and [5ZI](#LMS282045) (which require the Minister to prepare and publish an emissions reduction plan), the Minister must include in a emissions reduction plan a strategy to recognise and mitigate the impacts on iwi and Māori of reducing emissions and must ensure that iwi and Māori have been adequately consulted on the plan:
 - (ae) with respect to [section 5ZS](#LMS282061) (which requires the Minister to prepare a national adaptation plan), the Minister must, in preparing a plan, take into account the economic, social, health, environmental, ecological, and cultural effects of climate change on iwi and Māori:
-- (b) with respect to the following provisions (which relate to powers to make regulations or Orders in Council or to give notice in the *Gazette*), before recommending the making of regulations or an order, or giving notice in the *Gazette*, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulations, order, or notice:
+- (b) with respect to the following provisions (which relate to powers to make secondary legislation), before recommending the making of secondary legislation, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the secondary legislation:
   - (i) [section 2A(5B) or (5D)](#DLM1661309) ([Part 5](#DLM1662853) of Schedule 3):
   - (ii) [section 30G(1)(b)(i), (c), (j), or (k)](#DLM1661794) (dealings with units under [Part 2](#DLM159521)):
   - (iii) [section 30GA](#DLM4970251) (auctions to sell New Zealand units):
@@ -349,6 +375,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(ad): inserted, on 14 November 2019, by [section 5](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183743) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(ae): inserted, on 14 November 2019, by [section 5](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183743) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(b): replaced, on 23 June 2020, by [section 7(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS341205) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3A(b)(via): inserted, on 1 January 2021, by [section 209](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325852) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(c): repealed, on 23 June 2020, by [section 7(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS341205) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(d)(i): amended, on 1 January 2013, by [section 6](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676526) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -365,7 +392,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 #### 3B Consultation about certain regulations, orders, and notices
 
-(1) The Minister must comply with this section before recommending the making of regulations or an Order in Council, or giving notice in the *Gazette*, under any of the following:
+(1) The Minister must comply with this section before making, or recommending the making of, secondary legislation under any of the following:
 
 - (a) [section 30G(1)(b)(i), (c), (j), or (k)](#DLM1661794) (dealings with units under [Part 2](#DLM159521)):
 - (b) [section 30GA](#DLM4970251) (auctions to sell New Zealand units):
@@ -418,6 +445,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 23 June 2020, by [section 8](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325664) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3B(1)(ea): inserted, on 1 January 2021, by [section 210(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325853) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(s): repealed, on 1 January 2021, by [section 210(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325853) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
@@ -581,7 +609,10 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **emissions trading scheme** means (except in [section 3](#DLM158590)) the greenhouse gas emissions trading scheme established under this Act
 
-**entity**, in relation to a group, means a reporting entity or a reporting entity's subsidiary, within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+**entity**, in relation to a group, means—
+
+- (a) a reporting entity within the meaning of paragraph (a) of the definition of that term in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013; or
+- (b) a subsidiary (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013) of a reporting entity referred to in paragraph (a)
 
 **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
@@ -998,7 +1029,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **emissions reduction plan**: inserted, on 14 November 2019, by [section 6(1)](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183769) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) **emissions return**: replaced, on 23 June 2020, by [section 9(1), (2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **emissions trading scheme**: inserted, on 23 June 2020, by [section 9(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) **entity**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(1) **entity**: replaced, on 28 October 2021, by [section 55(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4(1) **Environmental Protection Authority** or **EPA**: inserted, on 5 December 2011, by [section 4(2)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718908) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) **ETS participant provisions**: inserted, on 23 June 2020, by [section 9(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **executive board**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -1145,9 +1176,22 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 (2) The Minister must not recommend the making of an order unless the Minister is satisfied that New Zealand has international climate change obligations in relation to the additional gas or gases.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4AA: inserted, on 23 June 2020, by [section 10](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS143391) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4AA(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1848,11 +1892,12 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 - (b) presented by the Minister to the House of Representatives; and
 - (c) made publicly available at the direction of the Minister.
 
-(3) A *Gazette* notice published under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 5ZD: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZD(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2494,9 +2539,22 @@ The Minister must, no later than 6 months after the date on which the Minister r
 
 (3) Before recommending the making of the regulations, the Minister must consult the Commission and the reporting organisations that the Minister considers may be affected by the proposed regulations.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 5ZX: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZX(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3648,6 +3706,18 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 
 (4) Any regulations made under subsection (1) must be consistent with international climate change obligations.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 30G: inserted, on 26 September 2008, by [section 34](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131098) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -3668,6 +3738,7 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 - Section 30G(3): replaced, on 30 November 2020, by [section 203](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325797) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(3A): inserted, on 5 December 2011, by [section 9](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718933) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 30G(4): amended, on 23 June 2020, by [section 49(12)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257101) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30G(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3715,10 +3786,23 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 - (d) prescribing those infringement fees as different amounts for a first, second, or subsequent infringement offence:
 - (e) providing for any other matters for the conduct of an auction that the Minister considers relevant to the effective conduct of the auction.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 30GA: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GA(2A): inserted, on 15 March 2021, by [section 4](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438640) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GA(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3781,6 +3865,8 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 
 **New Zealand units available by other means** means the number of New Zealand units that are allocated for eligible activities, or provided to participants under negotiated greenhouse agreements, in a calendar year.
 
+(9) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Example**
 
 **Example**
@@ -3791,10 +3877,21 @@ Regulations are first made under this section in December 2020. They must prescr
 - may be amended to prescribe new individual limits, overall limits, and price control settings for 2024 and 2025; and
 - may be amended to prescribe new price control settings for 2022 or 2023.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 30GB: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GB(2)(e)(iii): replaced, on 15 March 2021, by [section 5](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438641) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GB(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3876,9 +3973,22 @@ Regulations are first made under this section in December 2020. They must prescr
 
 **auction participant** means a potential buyer who participates in an auction.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 30GD: inserted, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30GD(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3962,12 +4072,13 @@ An auction monitor who knowingly acts in contravention of [section 30GF](#LMS364
 
 (3) The regulations come into force—
 
-- (a) 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations; but
+- (a) 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations; but
 - (b) if the Minister considers it is in the national interest that they be made urgently, on any earlier date specified in the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 30H: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30H(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4103,9 +4214,22 @@ In this subpart,—
 
 (3) A person may be prosecuted for, and convicted of, an offence against any provision referred to in subsection (1)(a)(i) even if their conduct is or may be an infringement offence.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 30M: inserted, on 23 June 2020, by [section 54](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257123) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30M(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4117,11 +4241,12 @@ In this subpart,—
 
 (2) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of the regulations.
 
-(3) The regulations come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(3) The regulations come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 30N: inserted, on 23 June 2020, by [section 54](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257123) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30N(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4287,11 +4412,25 @@ A reminder notice must be in the form prescribed in regulations, and must includ
 
 (3) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of regulations under subsection (1)(a).
 
-(4) Regulations made under subsection (1)(a) come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(4) Regulations made under subsection (1)(a) come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 30W: inserted, on 1 January 2021, by [section 212](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325860) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30W(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30W(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4729,6 +4868,21 @@ For the purpose of reporting to the Secretariat in accordance with international
 
 (8) The Governor-General may, by Order in Council, amend or replace [Schedule 1](#DLM160014), [2](#DLM160087), or [2A](#LMS371433) so that the schedule sets out an up-to-date form of the relevant document (the Convention, the Protocol, or the Paris Agreement).
 
+(9) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations made under this section:
+- (b) an Order in Council made under subsection (8).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 50(1)(a): repealed, on 26 September 2008, by [section 47(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131119) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -4752,6 +4906,8 @@ For the purpose of reporting to the Secretariat in accordance with international
 - Section 50(7)(b): replaced, on 23 June 2020, by [section 61(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257147) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(7)(c): repealed, on 23 June 2020, by [section 61(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257147) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(8): replaced, on 23 June 2020, by [section 61(7)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257147) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 50(9): replaced, on 28 October 2021, by [regulation 39](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508191) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 50(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5148,9 +5304,21 @@ For the purpose of reporting to the Secretariat in accordance with international
 - (b) the order relates to an activity of the person that is covered by the negotiated greenhouse agreement; and
 - (c) the order is in force for a period not exceeding the term of the negotiated greenhouse agreement, including any extension of the term made in accordance with the agreement.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (7) *\[Repealed\]*
 
 (8) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5167,6 +5335,7 @@ For the purpose of reporting to the Secretariat in accordance with international
 - Section 60(4): amended, on 23 June 2020, by [section 72(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257161) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(5): replaced, on 23 June 2020, by [section 72(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257161) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(6): amended, on 23 June 2020, by [section 72(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257161) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 60(7): repealed, on 23 June 2020, by [section 72(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257161) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(8): repealed, on 23 June 2020, by [section 72(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257161) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
@@ -5203,9 +5372,22 @@ For the purpose of reporting to the Secretariat in accordance with international
 
 (5) See [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making or revocation of an order under this section.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 60A: inserted, on 23 June 2020, by [section 73](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257162) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5606,11 +5788,22 @@ Affects 4 sections: 63A, 64A, 84A, 235.
 
 (3) The allocation plan came into force on the day after the date it was presented to the House of Representatives.
 
-(4) The allocation plan is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) The allocation plan is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 70: replaced, on 23 June 2020, by [section 82](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257176) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 70(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5950,9 +6143,22 @@ where—
   - (i) 0.01 for a year in the period beginning on 1 January 2031 and ending on 31 December 2040; or
   - (ii) 0.02 for a year in the period beginning on 1 January 2041 and ending on 31 December 2050.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 84A: inserted, on 23 June 2020, by [section 85](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325701) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 84A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5993,9 +6199,22 @@ where—
 
 (6) In this section, **increased phase-out rate** means any rate that is more than, or the same as, the rate in [sections 81(2)(a)](#DLM1662643) and [83(2A)(a)](#DLM1662645), even if it is less than a rate previously set by regulations under this section.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 84B: inserted, on 23 June 2020, by [section 85](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325701) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 84B(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6104,6 +6323,18 @@ where—
 
 (4) This section is repealed on the day after the closure date specified in the Order in Council made under subsection (2)(a)(ii) that specifies the end of all suspensions under this section.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 1 January 2013, by [section 36](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677220) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -6115,6 +6346,7 @@ where—
 - Section 85A(2)(b): amended, on 23 June 2020, by [section 87(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 85A(2A): inserted, on 23 June 2020, by [section 87(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 85A(3): replaced, on 23 June 2020, by [section 87(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 85A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8422,6 +8654,18 @@ The amount of a penalty imposed under [sections 134 to 134D](#DLM1662703), toget
   - (ii) the effect of which could not have been avoided by compliance with accepted standards of business organisation and professional conduct; or
 - (b) a person’s financial position.
 
+(8) An order under subsection (2)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 137: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -8435,6 +8679,7 @@ The amount of a penalty imposed under [sections 134 to 134D](#DLM1662703), toget
 - Section 137(5): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 137(6): replaced, on 1 January 2021, by [section 221(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325900) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(7)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 137(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9421,10 +9666,22 @@ where—
 
 (4) Despite anything in this section or [section 161C](#DLM2643551), a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
 
-(5) The following regulations made under subsection (1) come into force on the day 5 years after the date of their notification in the *Gazette* or any later date that may be set by the regulations:
+(5) The following regulations made under subsection (1) come into force on the day 5 years after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) or any later date that may be set by the regulations:
 
 - (a) a regulation that revokes a regulation prescribing an activity as an eligible industrial activity:
 - (b) a regulation that amends a regulation providing that an eligible industrial activity is highly emissions-intensive to provide that the eligible industrial activity is moderately emissions-intensive.
+
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9432,6 +9689,8 @@ where—
 - Section 161A(1)(d): replaced, on 23 June 2020, by [section 135(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257360) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161A(3): replaced, on 23 June 2020, by [section 135(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257360) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161A(4): amended, on 23 June 2020, by [section 135(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257360) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161A(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9495,7 +9754,7 @@ where—
 
 #### 161D Power to require information for purposes of allocation to industry
 
-(1) The Minister may, for any of the purposes in subsection (3), by notice in the *Gazette*—
+(1) The Minister may, for any of the purposes in subsection (3), by notice—
 
 - (a) specify a description of an activity, including the matters listed in [section 161A(1)(b)(i)](#DLM2643549) in respect of the activity:
 - (b) specify in respect of the activity each product that may be used, if the activity is prescribed in regulations as an eligible industrial activity, as the basis for an allocation of New Zealand units in respect of the activity (a **specified product**):
@@ -9529,7 +9788,7 @@ where—
 - (c) any other matter listed in [section 161A(1)](#DLM2643549) in respect of an activity:
 - (d) whether any matter should be considered by a review under [section 160](#DLM1662737).
 
-(4) A *Gazette* notice under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) Following the provision of information by any person in accordance with subsection (1)(e), the Minister may give notice to the person—
 
@@ -9543,11 +9802,22 @@ where—
 - (a) any person who carried out the activity at the date of the notice and who without reasonable excuse failed to supply the data and information required by the date specified in a notice given under subsection (6); and
 - (b) any associated person of a person referred to in paragraph (a).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 161D: inserted, on 8 December 2009, by [section 56](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381769) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161D(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161D(3)(a): amended, on 23 June 2020, by [section 138](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257363) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161D(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 161D(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9676,6 +9946,18 @@ where—
 
 (6) In conducting a review under subsection (5)(b), the Minister must comply with subsections (3) and (4).
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 161G: inserted, on 8 December 2009, by [section 56](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381769) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -9683,6 +9965,7 @@ where—
 - Section 161G(4): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161G(5): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161G(6): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161G(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9690,7 +9973,7 @@ where—
 
 #### 161H Power to request information showing output from eligible agricultural activities
 
-(1) The Minister may, after 1 January 2011, by notice in the *Gazette*,—
+(1) The Minister may, after 1 January 2011, by notice,—
 
 - (a) specify an eligible agricultural activity in respect of which information must be provided under paragraph (d):
 - (b) specify, in respect of the eligible agricultural activity specified under paragraph (a), the product or products of the eligible agricultural activity in respect of which the information must be provided under paragraph (d):
@@ -9707,12 +9990,23 @@ where—
   - (ii) failed, without reasonable excuse, to supply the data and information required by the date specified in the notice given under subsection (2); and
 - (b) any associated person of a person referred to in paragraph (a).
 
-(4) A *Gazette* notice under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 161H: inserted, on 8 December 2009, by [section 56](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381769) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 161H(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 161H(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161H(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9731,6 +10025,21 @@ where—
 - (a) 1 January of the next year, if made on or before 30 June in any year; or
 - (b) 1 July of the next year, if made on or after 1 July in any year.
 
+(5) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 162: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -9738,6 +10047,7 @@ where—
 - Section 162(2): replaced, on 23 June 2020, by [section 142(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325841) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 162(3): repealed, on 23 June 2020, by [section 142(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325841) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 162(4): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 162(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9745,17 +10055,13 @@ where—
 
 #### 162A Orders are confirmable instruments
 
-The explanatory note of an Order in Council made under [section 162(1)](#DLM1662739) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 162A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 162A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662740"></a>
 
@@ -9767,7 +10073,7 @@ The explanatory note of an Order in Council made under [section 162(1)](#DLM1662
 - (ab) authorising, in respect of a forestry activity, the EPA to specify the location where, and the device by which, the data or other information prescribed in accordance with paragraph (a) must be collected; and
 - (b) prescribing a methodology or methodologies for calculating emissions or removals from an activity for the purposes of [section 62(b)](#DLM1662492); and
 - (c) prescribing the data or other information, or the calculations of emissions or removals, that must be verified by a person or organisation recognised by the EPA under [section 92](#DLM1662657); and
-- (d) authorising the EPA to issue guidelines or standards by notice in the *Gazette* in relation to—
+- (d) authorising the EPA to issue guidelines or standards by notice in relation to—
   - (i) the matters prescribed under paragraph (a); and
   - (ii) the method and format for determining the spatial extent of an area of forest land; and
 - (e) prescribing, for the purposes of [section 92](#DLM1662657),—
@@ -9799,9 +10105,39 @@ The explanatory note of an Order in Council made under [section 162(1)](#DLM1662
 
 (5) In recommending the making of regulations under subsection (1)(a) or (b), the Minister must have regard to international climate change obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
 
-(6) Any guidelines or standards issued by the chief executive under regulations made under subsection (1)(d) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) *\[Repealed\]*
 
 (7) A person who has complied with guidelines or standards issued by the EPA in regulations made under subsection (1)(d) is, in the absence of proof to the contrary, presumed to have complied with the relevant requirements specified in regulations corresponding to those guidelines or standards.
+
+(8) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) have effect in accordance with subsection (3) even if they are not yet published.
+
+(9) If regulations authorise the EPA to issue guidelines or standards under subsection (1)(d),—
+
+- (a) those guidelines or standards are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (9)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (8) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9811,13 +10147,16 @@ The explanatory note of an Order in Council made under [section 162(1)](#DLM1662
 - Section 163(1)(ab): amended, on 5 December 2011, by [section 18(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718945) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)(c): amended, on 5 December 2011, by [section 18(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718945) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)(d): replaced, on 1 January 2013, by [section 66(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677258) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 163(1)(d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 163(1)(e)(v): amended, on 5 December 2011, by [section 18(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718945) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)(e)(vii): amended, on 5 December 2011, by [section 18(2)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718945) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(4)(b): amended, on 5 December 2011, by [section 18(3)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718945) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(5): amended, on 23 June 2020, by [section 143(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257442) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 163(5): amended, on 23 June 2020, by [section 143(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257442) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 163(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 163(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 163(7): inserted, on 1 January 2013, by [section 66(4)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677258) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 163(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9825,7 +10164,7 @@ The explanatory note of an Order in Council made under [section 162(1)](#DLM1662
 
 #### 164 Regulations relating to unique emissions factors
 
-If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+(1) If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
 - (a) providing for a process by which a participant may apply to the EPA for approval to use a unique emissions factor:
 - (b) prescribing the information that must be collected to support an application for use of a unique emissions factor:
@@ -9836,10 +10175,23 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
   - (iv) any criteria by which the default emissions factor has been set, that reflect the matters in [section 163(4)](#DLM1662740):
   - (v) a requirement that the unique emissions factor be verified by a recognised verifier.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 164: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 164(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 164(1)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 164(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9866,11 +10218,12 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 
 (2) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of the regulations.
 
-(3) The regulations come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(3) The regulations come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 166: replaced, on 23 June 2020, by [section 144](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325715) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 166(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9916,6 +10269,33 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 
 (5) Subsection (2) is subject to [sections 173(2)](#DLM1662751) and [174(1)](#DLM1662754) (which relate to material incorporated by reference).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) If regulations authorise the EPA to grant exemptions, waivers, or refunds referred to in subsection (4)(j),—
+
+- (a) an instrument granting an exemption or a waiver or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (6) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 167: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -9932,6 +10312,8 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 - Section 167(4)(i): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 167(4)(j): added, on 8 December 2009, by [section 58(3)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381776) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 167(4)(j): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 167(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 167(7): inserted, on 28 October 2021, by [regulation 40](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504269) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -9967,6 +10349,18 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 
 (3) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of regulations under subsection (1)(nb).
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 168: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -9985,6 +10379,7 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 - Section 168(1)(nb): inserted, on 23 June 2020, by [section 146(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257445) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 168(1)(o): amended, on 23 June 2020, by [section 146(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257445) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 168(3): inserted, on 23 June 2020, by [section 146(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257445) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 168(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10144,16 +10539,13 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 
 <a id="DLM1662756"></a>
 
-#### 175 Application of Legislation Act 2012 to material incorporated by reference
+#### 175 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in regulations or to an amendment to, or a replacement of, that material.
-
-(2) Material incorporated by reference in regulations does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Section 175: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 175(1): amended, on 23 June 2020, by [section 152](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257374) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 175: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10904,13 +11296,27 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
 (2) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of the regulations.
 
-(3) The regulations come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(3) The regulations come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 186F: inserted, on 1 January 2013, by [section 81](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677279) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 186F(2): inserted, on 23 June 2020, by [section 162](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325716) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 186F(3): inserted, on 23 June 2020, by [section 162](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325716) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 186F(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186F(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11819,17 +12225,45 @@ where—
 - (b) specifying the data or information that must be contained in any input return or the input return for each type of emissions return:
 - (c) specifying the deadline for submitting the input return for each type of emissions return, which must be a reasonable period before the deadline for submitting the emissions return:
 - (d) providing for how, and for how long, the EPA may extend a deadline for submitting the input return for any emissions return or for each type of emissions return:
-- (e) authorising the EPA to issue guidelines or standards by notice in the *Gazette* in relation to the matters specified under paragraphs (b) to (d).
+- (e) authorising the EPA to issue guidelines or standards  in relation to the matters specified under paragraphs (b) to (d).
 
 (2) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of the regulations.
 
-(3) Any guidelines or standards issued by the EPA under regulations made under subsection (1)(e) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3A) If regulations authorise the EPA to issue guidelines or standards under subsection (1)(e),—
+
+- (a) those guidelines or standards are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
 
 (4) A person who has complied with guidelines or standards issued by the EPA under regulations made under subsection (1)(e) is, in the absence of proof to the contrary, presumed to have complied with the relevant requirements specified in regulations corresponding to those guidelines or standards.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3A)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 194C: inserted, on 23 June 2020, by [section 173](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257870) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 194C(1)(e): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 194C(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 194C(3A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12042,11 +12476,25 @@ The EPA may give 1 or more forestry classifications to an area of land in accord
 
 (4) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of regulations under this section.
 
-(5) Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(5) Regulations made under this section come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
+
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 196F: inserted, on 23 June 2020, by [section 174](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257885) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 196F(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 196F(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12098,9 +12546,22 @@ A participant in an activity of standard forestry or permanent forestry in a car
 - (a) stem directly from the activity; or
 - (b) are associated with a product or other thing that is the subject of the activity.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 197A: inserted, on 23 June 2020, by [section 174](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257885) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 197A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12234,12 +12695,28 @@ A participant in respect of an activity listed in [Part 2](#DLM1662844) of Sched
 - (a) 1 January of the next year, if made on or before 30 June in any year; or
 - (b) 1 July of the next year, if made on or after 1 July in any year.
 
+(4) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 202: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 202(2): amended, on 23 June 2020, by [section 176(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257389) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 202(2)(b)(ii): amended, on 23 June 2020, by [section 176(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257389) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 202(3): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 202(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12247,17 +12724,13 @@ A participant in respect of an activity listed in [Part 2](#DLM1662844) of Sched
 
 #### 202A Orders are confirmable instruments
 
-The explanatory note of an Order in Council made under [section 202(1)](#DLM1662808) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 202A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 202A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662809"></a>
 
@@ -12610,9 +13083,22 @@ A participant who carries out the activity listed in [subpart 1](#DLM1662854) of
 
 (3) *See* [section 3B](#LMS362413) for consultation requirements that apply to the making of the regulations.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 216: inserted, on 23 June 2020, by [section 179](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325847) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 216(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12727,9 +13213,22 @@ A participant who carries out the activity listed in [subpart 1](#DLM1662854) of
 
 (5) In recommending the making of an order appointing an earlier end date, the Minister must not recommend a date that is before 1 July 2022.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 219: replaced, on 23 June 2020, by [section 182](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325728) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 219(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13374,10 +13873,23 @@ The EPA and the agencies must pay the amount of all levies received under this P
 
 (6) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making or revocation of an order under this section.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 244: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 244(6): replaced, on 23 June 2020, by [section 188](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325734) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 244(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13402,12 +13914,26 @@ The EPA and the agencies must pay the amount of all levies received under this P
 
 (3) Regulations made under subsection (1)(b) may specify different rates for different classes of leviable goods.
 
-(4) Regulations made under subsection (1) come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(4) Regulations made under subsection (1) come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 245: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 245(4): replaced, on 23 June 2020, by [section 189](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325849) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 245(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 245(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13442,7 +13968,19 @@ The EPA and the agencies must pay the amount of all levies received under this P
 
 (3) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of regulations under subsection (1)(a) to (e).
 
-(4) Regulations made under subsection (1)(a) to (e) come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+(4) Regulations made under subsection (1)(a) to (e) come into force 3 months after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), or on any later date specified in the regulations.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -13450,6 +13988,8 @@ The EPA and the agencies must pay the amount of all levies received under this P
 - Section 246(2): replaced, on 23 June 2020, by [section 190](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325735) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 246(3): replaced, on 23 June 2020, by [section 190](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325735) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 246(4): inserted, on 23 June 2020, by [section 190](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325735) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 246(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 246(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13707,11 +14247,24 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 
 (4) *See* [sections 3A](#DLM2636665) and [3B](#LMS362413) for consultation requirements that apply to the making of regulations under this section.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 258: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 258(3): replaced, on 23 June 2020, by [section 195](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325737) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 258(4): inserted, on 23 June 2020, by [section 195](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325737) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 258(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14165,11 +14718,12 @@ In this Part,—
 
 #### 6 New regulations may commence on or after commencement of clause
 
-Any regulations made under this Act before the commencement of this clause may come into force on, or at any time after, that commencement, despite anything in this Act that prevents them from coming into force within a certain period after the date of their notification in the *Gazette*.
+Any regulations made under this Act before the commencement of this clause may come into force on, or at any time after, that commencement, despite anything in this Act that prevents them from coming into force within a certain period after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 6: inserted, on 23 June 2020, by [section 198](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325756) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 6: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -16295,21 +16849,29 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 (7) All farms have a written plan in place to measure and manage their greenhouse gas emissions by 1 January 2025.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change Response Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Climate Change Response Act 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [Part 5](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504276)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4): [Part 1](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438642)
 
