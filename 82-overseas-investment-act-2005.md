@@ -9,17 +9,17 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 21 June 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -37,9 +37,22 @@ This Act is the Overseas Investment Act 2005.
 
 (2) One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2: Overseas Investment Act 2005 brought into force, on 25 August 2005, by [clause 2](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341362) of the Overseas Investment Act Commencement Order 2005 (SR 2005/219).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1310,10 +1323,30 @@ The criteria for an overseas investment in significant business assets are both 
 
 #### 20 Exemptions from farm land offer criterion
 
-[Section 16(1)(f)](#DLM358027) does not apply to an overseas investment if—
+(1) [Section 16(1)(f)](#DLM358027) does not apply to an overseas investment if—
 
 - (a) the relevant Ministers consider that the overseas investment need not meet this criterion by reason of the circumstances relating to the particular overseas investment, interest in land, or rights or interests in securities; or
-- (b) the overseas person making the overseas investment belongs to a class of overseas persons, or the overseas investment transaction belongs to a class of transactions, that is exempted from this criterion by the relevant Ministers by notice in the *Gazette*.
+- (b) the overseas person making the overseas investment belongs to a class of overseas persons, or the overseas investment transaction belongs to a class of transactions, that is exempted from this criterion by the relevant Ministers.
+
+(2) An exemption under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Transactions of national interest
 
@@ -1470,7 +1503,7 @@ An acquisition by a company of which a New South Wales Government pension fund o
 (3) A notice under subsection (2) must—
 
 - (a) be in writing; and
-- (b) contain any other information specified by the Minister by notice in the *Gazette*.
+- (b) contain any other information specified by the Minister by notice.
 
 **Notice to regulator of investment or prospective investment**
 
@@ -1479,7 +1512,7 @@ An acquisition by a company of which a New South Wales Government pension fund o
 (5) A notice under subsection (4) must—
 
 - (a) be in writing; and
-- (b) contain any information specified by the Minister by notice in the *Gazette*; and
+- (b) contain any information specified by the Minister by notice; and
 - (c) be accompanied by a copy of the notice given under subsection (2).
 
 **Contravention is not offence**
@@ -1488,9 +1521,24 @@ An acquisition by a company of which a New South Wales Government pension fund o
 
 (7) In this section, an **investor** is a person who, under a call-in transaction or a transaction of national interest, acquires sensitive assets that relate to a critical direct supplier.
 
+(8) A notice under subsection (3)(b) or (5)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 20E: inserted, on 16 June 2020, by [section 17](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342421) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 20E(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20E(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20E(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1926,10 +1974,24 @@ The regulator's functions are to—
 - (d) *\[Repealed\]*
 - (e) any general or specific matter relating to the regulator's functions, powers, or duties.
 
+(4) A Ministerial directive letter is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 34(3)(ba): replaced, on 16 June 2020, by [section 23](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342428) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 34(3)(d): repealed, on 5 July 2021, by [section 20(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342720) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 34(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1937,7 +1999,13 @@ The regulator's functions are to—
 
 #### 35 Ministerial directive letter must be published, etc
 
-Each Ministerial directive letter must be published in the *Gazette* and presented to the House of Representatives within 6 sitting days after it was sent to the regulator.
+<details><summary>Amendment history</summary>
+
+- Section 35: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358049"></a>
 
@@ -1979,17 +2047,29 @@ Each Ministerial directive letter must be published in the *Gazette* and present
 
 (1) *\[Repealed\]*
 
-(2) The regulator must—
-
-- (a) compile and keep a list of land and reserves for which the adjoining land is sensitive under rows 10 and 11 of table 2 in [Part 1](#LMS111984) of Schedule 1; and
-- (b) publish that list on an Internet site maintained by or for the regulator.
+(2) The regulator must compile and keep a list of land and reserves for which the adjoining land is sensitive under rows 10 and 11 of table 2 in [Part 1](#LMS111984) of Schedule 1.
 
 (3) The regulator may amend that list.
+
+(4) The list is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the regulator | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 16 June 2020, by [section 25](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342432) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 37A(1): repealed, on 5 July 2021, by [section 21](../2021/17-overseas-investment-amendment-act-2021.md#LMS351133) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 37A(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2006,9 +2086,22 @@ Each Ministerial directive letter must be published in the *Gazette* and present
 
 (3) In particular, no form of monetary compensation or relief, or injunctive relief, is available as a remedy if the time frames are not met.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 37B: inserted, on 16 June 2020, by [section 25](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342432) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 37B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2063,6 +2156,8 @@ Each Ministerial directive letter must be published in the *Gazette* and present
 
 (3) The Commissioner may treat information obtained under this section as information obtained for the purposes of administering the Inland Revenue Acts.
 
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Example**
 
 |  |  |  |
@@ -2076,6 +2171,7 @@ Each Ministerial directive letter must be published in the *Gazette* and present
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 5 July 2021, by [section 22](../2021/17-overseas-investment-amendment-act-2021.md#LMS342722) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 38A(4): inserted, on 28 October 2021, by [regulation 111](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508199) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -2958,16 +3054,27 @@ The regulator may defer or dispense with publication of a matter under this subp
 - (c) allowing the statement to be included in another document (for example, in an agreement for sale and purchase):
 - (d) authorising the statement to be made and provided on A’s behalf (including the manner for doing so).
 
-(2) The regulator must—
+(2) The notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) notify the making of the notice in the *Gazette*; and
-- (b) publish the notice on an Internet site maintained by, or on behalf of, the regulator.
+(3) *\[Repealed\]*
 
-(3) The notice is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the regulator |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 51B: inserted, on 22 October 2018, by [section 43](../2018/25-overseas-investment-amendment-act-2018.md#LMS33478) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 51B(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 51B(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3275,6 +3382,33 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 
 (4) The Minister must, at least once in every period of 4 financial years, commence a review of fees and charges set under subsection (1)(e).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If regulations authorise a person to grant exemptions, waivers, refunds, or discounts referred to in subsection (1)(h),—
+
+- (a) an instrument granting an exemption or a waiver, refund, or discount is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61(1)(aaa): inserted, on 22 October 2018, by [section 46(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -3300,6 +3434,8 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - Section 61(2): replaced, on 22 October 2018, by [section 46(6)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(3): inserted, on 16 June 2020, by [section 48(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342471) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 61(4): inserted, on 5 July 2021, by [section 25(7)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 61(6): inserted, on 28 October 2021, by [regulation 112](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504333) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -3326,9 +3462,22 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 
 (5) Regulations made under subsection (1) may be made only to implement obligations in an international agreement that has entered into force for New Zealand.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 30 December 2018, by [section 69](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838340) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 61A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3371,9 +3520,22 @@ The purpose of [sections 61C](#LMS112018) and [61D](#LMS112019) is to—
 
 (2) *See* [sections 61E](#LMS112020) (criteria for all exemptions) and [61F](#LMS112021) (other provisions applying to all exemptions).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61C: inserted, on 22 October 2018, by [section 47](../2018/25-overseas-investment-amendment-act-2018.md#LMS35265) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3925,12 +4087,9 @@ The Minister may determine which 1 or more of the following persons is the **rel
 - (b) approving or prescribing 1 or more forms for the notification or 1 or more methods for making the notification (or both):
 - (c) authorising the notification to be given on behalf of the overseas person or associate referred to in [section 85(2)](#LMS358555) or [86(2)](#LMS358557) (including the manner for doing so).
 
-(2) The regulator must—
+(2) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) notify the making of the notice in the *Gazette*; and
-- (b) publish the notice on an Internet site maintained by, or on behalf of, the regulator.
-
-(3) The notice is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
 (4) The regulator may, by notice in writing, require 1 or more persons giving a notification under [section 85](#LMS358555) or [86](#LMS358557) to provide a statutory declaration verifying that the information contained in the notification is true and correct.
 
@@ -3938,11 +4097,25 @@ The Minister may determine which 1 or more of the following persons is the **rel
 
 (6) A notification under [section 85](#LMS358555) or [86](#LMS358557) must be accompanied by the relevant fee (if any), unless this has already been paid.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the regulator |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 87: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(1): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(1)(c): amended, on 7 June 2021, by [section 53(10)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 87(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 87(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(4): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(5): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(6): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -4021,8 +4194,8 @@ The Minister may determine which 1 or more of the following persons is the **rel
 The Minister may revoke a direction order if the Minister is satisfied that—
 
 - (a) 1 or more of the following events or matters have occurred in connection with the direction order or the call-in transaction that the order relates to:
-  - (i) a notice under [section 85](#LMS358555) or [86](#LMS358557) or any information provided under [section 87(2)](#LMS358580) contained a statement that was false or misleading in any material particular or any material omission:
-  - (ii) a notice under [section 85](#LMS358555) or [86](#LMS358557) or any information provided under [section 87(2)](#LMS358580) provided the Minister with a document that was false or misleading in any material particular:
+  - (i) a notice under [section 85](#LMS358555) or [86](#LMS358557) or any information provided under [section 87(5)](#LMS358580) contained a statement that was false or misleading in any material particular or any material omission:
+  - (ii) a notice under [section 85](#LMS358555) or [86](#LMS358557) or any information provided under [section 87(5)](#LMS358580) provided the Minister with a document that was false or misleading in any material particular:
   - (iii) a person has breached a condition of a direction order:
   - (iv) a person has contravened an enforceable undertaking (*see* [sections 46A to 46F](#LMS357767)); and
 - (b) the event or matter gives rise, or is likely to give rise, to a risk referred to in [section 81](#LMS358415).
@@ -4954,11 +5127,24 @@ Nothing in this subpart limits [section 27](../1950/54-crown-proceedings-act-195
 
 (9) Subsection (1) does not limit a disclosing agency from using any other lawful means to disclose information (whether personal information or other information).
 
+(10) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 126: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 126(3): replaced, on 5 July 2021, by [section 30(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS438126) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 126(9): inserted, on 5 July 2021, by [section 30(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS438126) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 126(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4988,9 +5174,22 @@ Nothing in this subpart limits [section 27](../1950/54-crown-proceedings-act-195
 - (b) the geographic area in which the business is located or provides services:
 - (c) any other circumstances in which the business must operate.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 127: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 127(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7052,23 +7251,29 @@ The relevant Ministers may revoke or vary a standing consent (including by varyi
 
 This schedule does not limit other provisions of this Act (for example, [subpart 2](#DLM358032) of Part 2).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Overseas Investment Act 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [Part 15](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504334)
 
 [Overseas Investment Amendment Act 2021](../2021/17-overseas-investment-amendment-act-2021.md#LMS342654) (2021 No 17)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
