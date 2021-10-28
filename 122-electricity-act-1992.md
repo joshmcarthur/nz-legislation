@@ -9,17 +9,17 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 17 December 1992
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1836,11 +1836,24 @@ All works, electrical installations, and electrical appliances shall be of such 
 - (a) increasing the rated electricity generating capacity that applies under subsection (2)(a):
 - (b) increasing the capacity that applies under subsection (2)(b).
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 1 April 2010, by [section 12](../2006/70-electricity-amendment-act-2006.md#DLM394694) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 61A(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 61A(1A): inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 61A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2294,7 +2307,7 @@ All works, electrical installations, and electrical appliances shall be of such 
 
 #### 75 Board may exempt person or class of persons from section 74
 
-(1) The Board may, if it thinks fit, by notice in the *Gazette*, exempt any person or class of persons from compliance with [section 74](#DLM282867) generally or in relation to a particular type of prescribed electrical work.
+(1) The Board may, if it thinks fit, exempt any person or class of persons from compliance with [section 74](#DLM282867) generally or in relation to a particular type of prescribed electrical work.
 
 (2) The Board may grant the exemption subject to any terms and conditions that it thinks fit.
 
@@ -2305,12 +2318,23 @@ All works, electrical installations, and electrical appliances shall be of such 
 - (c) the work is done in accordance with the terms and conditions of the exemption; and
 - (d) the work is carried out in a competent and safe manner.
 
-(4) A notice published under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 75: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 75(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 75(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2545,7 +2569,7 @@ A person (the **supervised person**) may do any prescribed electrical work, or a
 
 #### 84 Classes of registration may be designated by Board
 
-(1) The Board may, by notice in the *Gazette*,—
+(1) The Board may, by notice,—
 
 - (a) designate classes of registration for the purposes of registration under this subpart; and
 - (b) specify for each of those classes the prescribed electrical work that a person is authorised to do, or assist in doing, by virtue of being a registered person of a particular class and holding a current practising licence.
@@ -2558,9 +2582,29 @@ A person (the **supervised person**) may do any prescribed electrical work, or a
 
 (3) In specifying the work that may be carried out by registered persons who hold current practising licences, the Board may impose limitations on the circumstances in which a registered person may do, or assist in doing, that work.
 
+(4) The Board may not make a notice under this section unless the Minister approves the proposed notice under [section 89](#DLM2859609).
+
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • make it available at all reasonable times on a website maintained by or on behalf of the Board |  |
+|  | • make it available at the office of the Board during business hours, for inspection free of charge and purchase for a reasonable fee |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 84: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 84(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 84(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 84(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2568,7 +2612,7 @@ A person (the **supervised person**) may do any prescribed electrical work, or a
 
 #### 85 Board may prescribe other registration and licensing matters
 
-(1) The Board may, by notice in the *Gazette*,—
+(1) The Board may, by notice,—
 
 - (a) prescribe for each class of registration the minimum standards for registration (including standards relating to required competence, qualifications, and experience) that persons must meet in order to be registered as registered persons and to be issued with practising licences; and
 - (b) prescribe for each class of registration the terms and conditions subject to which persons are registered as registered persons; and
@@ -2590,9 +2634,29 @@ A person (the **supervised person**) may do any prescribed electrical work, or a
 
 (3) The Board may make arrangements with the appropriate authorities controlling the registration, licensing, or recognition of electrical workers outside New Zealand for the reciprocal recognition of registration, licences, certificates, or other evidence of proficiency in electrical work.
 
+(4) The Board may not make a notice under this section unless the Minister approves the proposed notice under [section 89](#DLM2859609).
+
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • make it available at all reasonable times on a website maintained by or on behalf of the Board |  |
+|  | • make it available at the office of the Board during business hours, for inspection free of charge and purchase for a reasonable fee |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 85: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 85(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 85(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 85(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2639,28 +2703,31 @@ In prescribing matters under [section 84](#DLM2859603) or [85](#DLM2859604), the
 
 <a id="DLM2859607"></a>
 
-#### 88 Board must consult before publishing notices
+#### 88 Board must consult before making notices
 
-(1) Before the Board publishes a notice under [section 84](#DLM2859603) or [85(1)(a) to (e)](#DLM2859604), the Board must have consulted about its proposal for the contents of the notice—
+(1) Before the Board makes a notice under [section 84](#DLM2859603) or [85(1)(a) to (e)](#DLM2859604), the Board must have consulted about its proposal for the contents of the notice—
 
 - (a) with persons who the Board considers are able to represent the views of electrical workers, or of classes of electrical workers, registered under this Act; and
 - (b) with organisations—
   - (i) that the Board considers will be substantially affected by the proposal; or
   - (ii) whose members the Board considers will be substantially affected by the proposal.
 
-(2) A failure to comply with subsection (1) does not affect the validity of any notice published under [section 84](#DLM2859603) or [85(1)(a) to (e)](#DLM2859604).
+(2) A failure to comply with subsection (1) does not affect the validity of any notice made under [section 84](#DLM2859603) or [85(1)(a) to (e)](#DLM2859604).
 
 <details><summary>Amendment history</summary>
 
 - Section 88: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 88 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM2859609"></a>
 
-#### 89 Notices published under sections 84 and 85 must be approved by Minister
+#### 89 Notices made under sections 84 and 85 must be approved by Minister
 
-(1) The Board must, before publishing a notice under [section 84](#DLM2859603) or [85](#DLM2859604), submit the proposed notice for the approval of the Minister.
+(1) The Board must, before making a notice under [section 84](#DLM2859603) or [85](#DLM2859604), submit the proposed notice for the approval of the Minister.
 
 (2) The Minister must, as soon as practicable after receiving a proposed notice under subsection (1), by written notice to the Board,—
 
@@ -2673,11 +2740,14 @@ In prescribing matters under [section 84](#DLM2859603) or [85](#DLM2859604), the
 - (b) the Minister may direct the Board to prepare and submit a revised proposed notice; and
 - (c) the Board must, as soon as practicable after receiving a direction under paragraph (b), submit a revised proposed notice under subsection (1).
 
-(4) A proposed notice may be published under [section 84](#DLM2859603) or [85](#DLM2859604) after it is approved by the Minister.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 89 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2685,21 +2755,13 @@ In prescribing matters under [section 84](#DLM2859603) or [85](#DLM2859604), the
 
 #### 90 Other provisions relating to notices under sections 84 and 85
 
-(1) The Board must ensure that an up-to-date version of each notice that the Board has published under section 84 or 85 is—
-
-- (a) available at all reasonable times on an Internet website maintained by or on behalf of the Board; and
-- (b) available at the office of the Board during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a copy of the notice for a reasonable fee.
-
-(2) Each notice published under [section 84](#DLM2859603) or [85](#DLM2859604) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 90: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 90(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 90: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### How to become registered
 
@@ -3085,18 +3147,29 @@ A registered person is entitled to be issued with a practising licence under thi
 - (a) by written notice to a person, exempt the person from compliance with—
   - (i) the minimum standards for registration that the person must meet in order to be registered as a registered person or issued with a practising licence or to obtain a renewal of a practising licence; and
   - (ii) any terms and conditions imposed by notices published under [section 85](#DLM2859604) that must be complied with by the person; and
-- (b) by notice in the *Gazette*, exempt any class of persons from compliance with—
+- (b) by notice, exempt any class of persons from compliance with—
   - (i) the minimum standards for registration that those persons must meet in order to be registered as registered persons or issued with practising licences or to obtain renewals of practising licences; and
   - (ii) the terms and conditions imposed by notices published under [section 85](#DLM2859604) that must be complied with by those persons.
 
 (2) The Board may grant an exemption subject to any terms and conditions that it thinks fit.
 
-(3) Each notice published in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 107: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 107(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 107(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 107(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4989,11 +5062,12 @@ In carrying out their functions and duties under this Act, the Board and every i
 - (a) amend or revoke those terms or conditions:
 - (b) revoke those terms or conditions and replace them with other terms or conditions.
 
-(3) This section does not limit [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+(3) This section does not limit [section 48](../2019/58-legislation-act-2019.md#DLM7298307) of the Legislation Act 2019.
 
 <details><summary>Amendment history</summary>
 
 - Section 156A: inserted, on 1 April 2010, by [section 19](../2006/70-electricity-amendment-act-2006.md#DLM396245) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 156A(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5570,7 +5644,12 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
   - (a) authorising, controlling, and prescribing conditions in respect of the design, construction, installation, maintenance, use, management, inspection, and testing of works, electrical installations, or associated equipment:
   - (b) authorising, controlling, and prescribing conditions in respect of the design, installation, manufacture, maintenance, use, inspection, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and testing of fittings and electrical appliances used or intended to be used in the application of electricity (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
   - (c) prohibiting, or providing for the prohibition of, the manufacture, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
-  - (d) requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by WorkSafe by public notice to be subject to the regulations, to be approved by WorkSafe before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by WorkSafe for the purposes of the regulations:
+  - (d) requiring such types or categories of fittings and electrical appliances as are—
+    - (i) specified in the regulations; or
+    - (ii) from time to time declared by WorkSafe to be subject to the regulations (*see* subsection (8))—
+
+    to be approved by WorkSafe before being offered for sale in New Zealand, and providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval, and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by WorkSafe for the purposes of the regulations:
+
   - (e) authorising, controlling, and prescribing conditions in respect of the design, manufacture, maintenance, use, inspection, and testing of electric fishing devices, including (without limitation)—
     - (i) providing for the issue of certificates of competency to persons who wish to operate electric fishing devices; prescribing the persons or class or classes of persons who may issue such certificates or providing for the designation of such certifying authorities; providing for the specifying of conditions subject to which such certificates may be issued, and for the revocation, variation, and addition of any such condition; and providing for the suspension or cancellation of any such certificate:
     - (ii) providing for the approval of electric fishing devices; prescribing the persons or class or classes of persons who may approve such devices or providing for the designation of such approving authorities; and providing for the specifying of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, and addition of any condition of any such approval:
@@ -5679,16 +5758,54 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 
 (2C) In subsections (2), (2A), and (2B), **official standard** may be treated as including, for the purposes of subsections (1)(2)(b) and (c), (7A), and (8)(aa) and (c), the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement.
 
-(3) Without limiting the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), no regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
+(3) No regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
 
 - (a) to give any consent or approval on or subject to conditions to be imposed or approved by WorkSafe, the Secretary, or any other person; or
 - (b) to set any standard.
 
-(4) Notwithstanding [section 1(3)](#DLM281863), and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before 1 April 1993.
+(4) Notwithstanding [section 1(3)](#DLM281863), and without limiting [section 43](../2019/58-legislation-act-2019.md#DLM7298301) of the Legislation Act 2019, no regulations made under this section may be expressed to come into force before 1 April 1993.
 
 (5) In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations under subsections (2) to (2B) merely because it is incorporated.
+
+(8) Subsection (9) applies if regulations made under this section authorise any of the following:
+
+- (a) a person to prohibit a matter referred to in subsection (1)(2)(c):
+- (b) WorkSafe to make a declaration referred to in subsection (1)(2)(d)(B):
+- (c) WorkSafe to issue instructions, orders, or requirements referred to in subsection (1)(8)(a) or (aa):
+- (d) WorkSafe or the chief executive to grant exemptions referred to in subsection (1)(9):
+- (e) a person to grant exemptions referred to in subsection (1)(29):
+- (f) the Board, WorkSafe, or the Secretary to waive, refund, or remit fees referred to in subsection (1)(30).
+
+(9) If this subsection applies,—
+
+- (a) an instrument exercising that authority is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
 1968 No 125 s 55; 1983 No 123 s 8; 1987 No 111 s 13
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (9)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (6) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5696,7 +5813,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 - Section 169(1)(2)(b): amended, on 29 July 2008, by [section 7(1)(b)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(2)(c): amended, on 29 July 2008, by [section 7(2)(a)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(2)(c): amended, on 29 July 2008, by [section 7(2)(b)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(1)(2)(d): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(1)(2)(d): replaced, on 28 October 2021, by [regulation 47(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526021) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 169(1)(3A): inserted, on 5 December 2006, by [section 26(1)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(5): amended, on 1 April 2010, by [section 26(2)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(6) proviso: repealed, on 1 April 2010, by [section 26(3)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -5740,9 +5857,14 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 - Section 169(2A): inserted, on 27 September 2001, by [section 4(3)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2B): inserted, on 27 September 2001, by [section 4(3)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by [section 7(6)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 169(3)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 169(5): added, on 29 July 2008, by [section 7(7)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 169(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 169(8): replaced, on 28 October 2021 (immediately after being inserted by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021), by [regulation 47(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526021) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 169(9): inserted, on 28 October 2021, by [regulation 47(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526021) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -8164,21 +8286,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Electricity Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Electricity Act 1992 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 47](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526021)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
@@ -8203,8 +8331,6 @@ Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
