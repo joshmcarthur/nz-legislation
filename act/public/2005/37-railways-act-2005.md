@@ -9,17 +9,17 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -1521,25 +1521,67 @@ Unless the Director otherwise directs, the functions and duties of safety assess
 
 #### 49 Minister's power to make ordinary rules
 
-In addition to the matters specified in [section 152(a) to (g)](../1998/110-land-transport-act-1998.md#DLM435179) of the Land Transport Act 1998, the Minister may make ordinary rules for the purposes of, or concerning,—
+(1) In addition to the matters specified in [section 152(a) to (g)](../1998/110-land-transport-act-1998.md#DLM435179) of the Land Transport Act 1998, the Minister may make ordinary rules for the purposes of, or concerning,—
 
 - (a) safety and licensing, including, without limitation, the authorisation of rail participants and rail personnel, and technical requirements and standards for, or in relation to, all or any rail vehicles, railway premises, or railway infrastructure:
 - (b) the prevention of interference with all or any railways or railway premises:
 - (c) any other matter contemplated by a provision of this Act.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [s 152](../1998/110-land-transport-act-1998.md#DLM435179)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM342629"></a>
 
 #### 50 Rules concerning behaviour on railways or railway premises
 
-Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
+(1) Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
 
 - (a) set out standards and requirements relating to the behaviour of individuals on railways or railway premises, including, without limitation, standards and requirements concerning the conduct of rail personnel, passengers, or other individuals working on or using railways or railway premises:
 - (b) regulate all traffic and all classes of traffic, and prohibit traffic or a class of traffic, either absolutely or conditionally, on railways:
 - (c) set out standards and requirements concerning the use of safety equipment by rail personnel, passengers, or other individuals working on or using railways or railway premises.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [s 153](../1998/110-land-transport-act-1998.md#DLM435182)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM342630"></a>
 
@@ -1553,7 +1595,7 @@ The rules made under the [Land Transport Act 1998](../1998/110-land-transport-ac
 
 #### 52 Rules concerning rail vehicles, railway premises, and railway infrastructure
 
-Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
+(1) Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
 
 - (a) regulate the use of railway lines, and empower access providers to control, restrict, and prohibit the use of a railway line, and to close railway lines in specified circumstances or on specified occasions:
 - (b) set out standards, specifications, or codes of practice for the safety performance, design, construction, inspection, alteration, maintenance, or use of railway infrastructure or railway premises:
@@ -1565,7 +1607,29 @@ Without limiting the power to make ordinary rules under [section 49](#DLM342628)
 - (h) set out procedures to verify compliance with standards and requirements of the rules:
 - (i) provide for the recording of, and making available of, information about rail vehicles (including, without limitation, their systems, components, devices, fittings, and equipment).
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [ss 155](../1998/110-land-transport-act-1998.md#DLM435184), [157](../1998/110-land-transport-act-1998.md#DLM435187)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 52(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM342632"></a>
 
@@ -1616,7 +1680,22 @@ Without limiting the power to make ordinary rules under [section 49](#DLM342628)
 
 (4) Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Director for a period, and subject to the conditions, that the Director considers appropriate in each particular case.
 
+(5) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [ss 158](../1998/110-land-transport-act-1998.md#DLM435188), [159](../1998/110-land-transport-act-1998.md#DLM435192)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1624,6 +1703,7 @@ Without limiting the power to make ordinary rules under [section 49](#DLM342628)
 - Section 53(1)(f)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 53(3)(b): amended, on 1 April 2021, by [section 163(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286871) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 53(4): amended, on 1 April 2021, by [section 163(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286871) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 53(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1635,7 +1715,7 @@ Without limiting the power to make ordinary rules under [section 49](#DLM342628)
 
 (2) An ordinary rule may apply generally throughout New Zealand or within a specified part or parts of New Zealand.
 
-(3) The commencement of an ordinary rule may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
+(3) The commencement of an ordinary rule may be wholly suspended until it is applied by the Minister by notice (*see* subsection (8)).
 
 (4) An ordinary rule may—
 
@@ -1646,19 +1726,33 @@ Without limiting the power to make ordinary rules under [section 49](#DLM342628)
 - (e) prescribe, or provide for the approval of, forms, documents, and records for the purposes of the rules:
 - (f) make transitional and savings provisions for the purposes of implementing any rule.
 
-(5) An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) *\[Repealed\]*
 
 (6) If a bylaw of a local authority is inconsistent with any ordinary rules in force in the same locality, the rules override the bylaws.
 
 (7) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate his or her power to make ordinary rules under this Act.
 
+(8) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [s 160](../1998/110-land-transport-act-1998.md#DLM435194)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 54(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 54(4)(a): amended, on 1 April 2021, by [section 164](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286872) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 54(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 54(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 54(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 54(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1676,18 +1770,48 @@ The procedure for making ordinary rules in [section 161](../1998/110-land-transp
 
 (2) The Agency may not make emergency rules unless it is impractical in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
-(3) The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
+(3) The Minister may revoke any emergency rule made under subsection (1).
 
-(4) An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) emergency rules under subsection (1):
+- (b) a revocation under subsection (3).
+
+(5) If, for reasons of safety, it is impracticable or inappropriate to publish immediately an emergency rule or revocation under that Act, the Agency must serve a copy of it on the persons (if any) whom the Agency considers appropriate.
+
+(6) An emergency rule or revocation to which subsection (5) applies—
+
+- (a) has effect only in relation to a person on whom it is served under subsection (5); and
+- (b) comes into force in relation to that person immediately after it is served on the person (even if it is not yet published).
+
+(7) Service under subsection (5) may be effected in any way the Agency considers appropriate.
 
 1998 No 110 [s 162](../1998/110-land-transport-act-1998.md#DLM435197)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for purchase by members of the public at a reasonable price |  |
+|  | However, that requirement does not apply if, for reasons of safety, it is impracticable or inappropriate to comply with that requirement. In that case, subsections (5) to (7) apply |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 56 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 56(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 56(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 56(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 56(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1781,12 +1905,25 @@ Without limiting any other method of proof, the production in proceedings of a c
 
 (2) Regulations made under this section may incorporate material by reference and, for that purpose, [section 165](../1998/110-land-transport-act-1998.md#DLM435403) of the Land Transport Act 1998 applies as if regulations were rules.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [s 167(1)](../1998/110-land-transport-act-1998.md#DLM435407)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 59(1)(ha): inserted, on 1 April 2021, by [section 51(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290396) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 59(2): inserted, on 1 April 2021, by [section 51(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290396) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 59(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2773,11 +2910,29 @@ For the purposes of [sections 98 to 101](#DLM342695), the Director may, by warra
 
 (2) Subsection (1) comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different paragraphs of that subsection into force on different dates.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1992 No 111 s 28
 
 OIC
 
 [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 104(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM343103"></a>
 
@@ -2923,11 +3078,29 @@ A proceeding commenced under a provision of the [Transport Services Licensing Ac
 
 (3) This section expires on a date specified by Order in Council.
 
+(4) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC
 
 [Railways Act 2005](#DLM341567)
 
 Expiry — section 111
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 111(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS475134"></a>
 
@@ -2964,13 +3137,12 @@ In this Part,—
 - (a) on and from the transfer date; and
 - (b) by operation of the amendment Act
 
-**secondary legislation** means regulations within the meaning of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
-
 **transfer date** means the date determined under [section 2(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350520) of the amendment Act.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 1 April 2021, by [section 174](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350007) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1AA clause 1 **secondary legislation**: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3171,23 +3343,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Railways Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Railways Act 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290398)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 3](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286882)
 
@@ -3200,8 +3376,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-a
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
