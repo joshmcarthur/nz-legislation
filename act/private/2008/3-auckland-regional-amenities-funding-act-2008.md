@@ -9,17 +9,17 @@ assent: "2008-08-29"
 
 # Auckland Regional Amenities Funding Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 29 August 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <a id="DLM1140003"></a>
 
@@ -387,17 +387,30 @@ The Funding Board and the Auckland Council each has an absolute discretion in de
 
 #### 18 Auckland Council decides whether organisation to be specified amenity
 
-The Auckland Council must—
+(1) The Auckland Council must—
 
 - (a) receive the Funding Board’s assessment and recommendation under [section 17](#DLM1140069); and
 - (b) apply the assessment criteria; and
 - (c) decide whether an applicant is to be a specified amenity; and
 - (d) if an applicant is to be a specified amenity, give a notice as described in [section 20](#DLM1140072).
 
+(2) A notice under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115,](../../public/2019/58-legislation-act-2019.md#DLM7298431) [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 18 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 18: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -431,6 +444,18 @@ The Auckland Council must—
 
 (7) If the Auckland Council decides that a specified amenity not listed in [Schedule 1](#DLM1140121) should cease to be a specified amenity, it must give notice as described in [section 20](#DLM1140072) that the amenity is no longer a specified amenity.
 
+(8) A notice or order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 19 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -440,6 +465,7 @@ The Auckland Council must—
 - Section 19(6)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 19(6)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 19(7): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(8): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -447,33 +473,26 @@ The Auckland Council must—
 
 #### 20 Notices
 
-(1) The Auckland Council gives a notice under [section 18](#DLM1140070) or [19](#DLM1140071) by publishing it in the *Gazette*.
+(1) The Auckland Council gives a notice under [section 18](#DLM1140070) or [19](#DLM1140071) by publishing it under the [Legislation Act 2019](../../public/2019/58-legislation-act-2019.md#DLM7298104).
 
-(2) The Auckland Council must—
-
-- (a) notify the notice; and
-- (b) send a copy of the notice to  the Amenities Board; and
-- (c) make copies of the notice available for inspection by members of the public free of charge.
+(2) The Auckland Council must send a copy of the notice to the Amenities Board.
 
 (3) A notice given under [section 18](#DLM1140070) or [19](#DLM1140071) comes into force—
 
-- (a) 28 days after the date of the notice’s publication in the *Gazette*; or
+- (a) 28 days after the date of the notice’s publication under the [Legislation Act 2019](../../public/2019/58-legislation-act-2019.md#DLM7298104); or
 - (b) on a later date specified in the notice.
 
 (4) A notice given under [section 18](#DLM1140070) that an organisation is a specified amenity lasts until a notice is given under [section 19](#DLM1140071) that the specified amenity is no longer a specified amenity.
 
-(5) A notice given under [section 18](#DLM1140070) or [19](#DLM1140071)—
-
-- (a) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (c) is a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 20(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 20(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 20(2)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 20(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 20(2): replaced, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7)
+- Section 20(3)(a): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(5): repealed, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1435,27 +1454,29 @@ The Funding Board may liaise, consult, and, if it considers necessary, enter int
 - (a) has and may do all the Auditor-General’s functions and duties under the Public Audit Act 2001; and
 - (b) has and may exercise all the Auditor-General’s powers under the Public Audit Act 2001.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Auckland Regional Amenities Funding Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Auckland Regional Amenities Funding Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Auckland Regional Amenities Funding Amendment Act 2020](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255266) (2020 No 1 (P))
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../../public/2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
