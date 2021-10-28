@@ -9,27 +9,27 @@ assent: "2008-09-29"
 
 # Central North Island Forests Land Collective Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/99/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/99/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM1378407"></a>
 
 ## Preamble
 
-(1) The historical CNI forests land claims made by the Central North Island iwi to the Central North Island (**CNI**) forests land are based on historical breaches of the Treaty of Waitangi by the Crown and the desire of those iwi to secure the return of that land and to achieve an enduring settlement of those claims:
+(1) The historical CNI forests land claims made by the Central North Island iwi to the Central North Island (**CNI**) forests land are based on historical breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) by the Crown and the desire of those iwi to secure the return of that land and to achieve an enduring settlement of those claims:
 
-(2) The Crown and the CNI Iwi Collective have agreed to negotiate in good faith in accordance with the framework and principles of the Crown Forests Agreement that was entered into on 20 July 1989 between representatives of Māori and the Crown and the Crown Forest Assets Act 1989, in order to reach a fair and durable settlement of those historical claims:
+(2) The Crown and the CNI Iwi Collective have agreed to negotiate in good faith in accordance with the framework and principles of the Crown Forests Agreement that was entered into on 20 July 1989 between representatives of Māori and the Crown and the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768), in order to reach a fair and durable settlement of those historical claims:
 
 (3) The Crown and the CNI Iwi Collective have made significant progress towards reaching a collective settlement, and the Crown has therefore agreed to facilitate the completion of that settlement by vesting the CNI forests land in a company, to be known as CNI Iwi Holdings Limited. The company will act as trustee of the CNI Iwi Holdings Trust and will hold and administer the CNI forests land for the CNI Iwi Collective and the Crown in accordance with this Act, the deed of settlement between the CNI Iwi Collective and the Crown, and a deed of trust:
 
@@ -56,9 +56,22 @@ This Act is the Central North Island Forests Land Collective Settlement Act 2008
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): subpart 2 of Part 3 (except sections 34 and 35) and Schedule 4 brought into force, on 31 December 2008, by the [clause 2](../../../secondary-legislation/pco-drafted/2008/424-central-north-island-forests-land-collective-settlement-act-commencement-order.md#DLM1706205) of the Central North Island Forests Land Collective Settlement Act Commencement Order 2008 (SR 2008/424).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -143,7 +156,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the settlement date) that—
   - (i) any Māori had at, or at any time before, the settlement date, or may have at any time after the settlement date; and
-  - (ii) is, or is founded on, a right arising from the Treaty of Waitangi or its principles, legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
+  - (ii) is, or is founded on, a right arising from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles, legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
   - (iii) arises from or relates to acts or omissions before 21 September 1992—
     - (A) by or on behalf of the Crown; or
     - (B) by or under legislation; but
@@ -153,7 +166,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means every claim or part of a claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the settlement date) that—
   - (i) the CNI Iwi Collective or a member of the Collective (or any representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, to the CNI forests land; and
-  - (ii) is, or is founded on, a right arising from the Treaty of Waitangi or its principles, legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
+  - (ii) is, or is founded on, a right arising from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles, legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
   - (iii) arises from or relates to acts or omissions before 21 September 1992—
     - (A) by or on behalf of the Crown; or
     - (B) by or under legislation; but
@@ -188,7 +201,7 @@ In this Act, unless the context otherwise requires,—
 
 **Trust** means the CNI Iwi Holdings Trust
 
-**Waitangi Tribunal** means the Waitangi Tribunal established under the Treaty of Waitangi Act 1975.
+**Waitangi Tribunal** means the Waitangi Tribunal established under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
 
 <details><summary>Amendment history</summary>
 
@@ -516,9 +529,9 @@ The iwi of the CNI Iwi Collective may, in accordance with the resolution process
 
 (1) If a dispute is referred to the Waitangi Tribunal by the Crown or the CNI Iwi Collective under [section 21(2)](#DLM1378518), the Tribunal may, if the Crown, the CNI Iwi Collective, and the other CNI claimant agree, mediate between those parties to try and resolve the dispute.
 
-(2) If those parties cannot agree on mediation or if they cannot, within a reasonable time, resolve the dispute at mediation, the Waitangi Tribunal may exercise its jurisdiction to make findings and recommendations in relation to the historical claim of the other CNI claimant to the CNI forests land in accordance with sections 8HB to 8HD of the Treaty of Waitangi Act 1975.
+(2) If those parties cannot agree on mediation or if they cannot, within a reasonable time, resolve the dispute at mediation, the Waitangi Tribunal may exercise its jurisdiction to make findings and recommendations in relation to the historical claim of the other CNI claimant to the CNI forests land in accordance with [sections 8HB to 8HD](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975.
 
-(3) For the purposes of subsection (2), [sections 8HA](../1975/114-treaty-of-waitangi-act-1975.md#DLM435590) to 8HD of the Treaty of Waitangi Act 1975 apply subject to the modifications set out in [section 24](#DLM1378521).
+(3) For the purposes of subsection (2), [sections 8HA to 8HD](../1975/114-treaty-of-waitangi-act-1975.md#DLM435590) of the Treaty of Waitangi Act 1975 apply subject to the modifications set out in [section 24](#DLM1378521).
 
 <a id="DLM1378520"></a>
 
@@ -604,9 +617,9 @@ To give effect to clauses 8.1 to 8.18 of the deed of settlement, the Crown (acti
 
 (6) The authorised person may grant a covenant to arrange for the later creation of 1 or more computer freehold registers for the property that is to be transferred to the DSP entity in accordance with [section 27](#DLM1378531).
 
-(7) Despite the Land Transfer Act 1952,—
+(7) Despite the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
 
-- (a) the authorised person may request the Registrar-General to register a covenant referred to in subsection (6) under the Land Transfer Act 1952 by creating a computer interest register; and
+- (a) the authorised person may request the Registrar-General to register a covenant referred to in subsection (6) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by creating a computer interest register; and
 - (b) the Registrar-General must register the covenant in accordance with paragraph (a).
 
 <a id="DLM1378533"></a>
@@ -1041,21 +1054,25 @@ SR 2008/424 2008-12-31
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Central North Island Forests Land Collective Settlement Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Central North Island Forests Land Collective Settlement Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
