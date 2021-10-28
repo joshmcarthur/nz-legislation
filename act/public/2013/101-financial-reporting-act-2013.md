@@ -9,17 +9,17 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 3 December 2013
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -41,9 +41,22 @@ This Act is the Financial Reporting Act 2013.
 
 (3) To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 April 2017.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act (other than section 59) brought into force, on 1 April 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927505) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -58,12 +71,20 @@ This Act is the Financial Reporting Act 2013.
 The purpose of this Act is to—
 
 - (a) continue the External Reporting Board and define its functions and powers; and
-- (b) provide for the issue of financial reporting standards and auditing and assurance standards; and
-- (c) provide for auditor qualifications and other standard provisions relating to financial reporting duties under other enactments.
+- (b) provide for the issue of financial reporting standards, climate standards, and auditing and assurance standards; and
+- (c) provide for auditor qualifications and other standard provisions relating to financial reporting duties under other enactments; and
+- (d) provide for standard provisions relating to climate-related disclosure duties under the [Financial Markets Conduct Act 2013](69-financial-markets-conduct-act-2013.md#DLM4090503).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): amended, on 28 October 2021, by [section 33(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479759) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 3(d): inserted, on 28 October 2021, by [section 33(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479759) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM4632836"></a>
 
-#### 4 Overview of financial reporting duties
+#### 4 Overview of financial reporting and other duties
 
 (1) This Act provides for various matters relating to financial reporting duties under other enactments, including—
 
@@ -78,7 +99,20 @@ The purpose of this Act is to—
 - (c) have those statements audited; and
 - (d) register or lodge those statements or otherwise distribute those statements to interested persons (for example, shareholders or members).
 
-(3) This section is only a guide to the general scheme and effect of this Act and other enactments in relation to financial reporting duties.
+(2A) This Act also provides for various matters relating to climate-related disclosure duties under the [Financial Markets Conduct Act 2013](69-financial-markets-conduct-act-2013.md#DLM4090503), including—
+
+- (a) defining key concepts (for example, climate-related disclosure framework, climate statements, and group climate statements); and
+- (b) providing for the Board to prepare and issue climate standards.
+
+(3) This section is only a guide to the general scheme and effect of this Act and other enactments in relation to financial reporting duties, and of this Act in relation to climate-related disclosure duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 heading: amended, on 28 October 2021, by [section 34(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479760) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 4(2A): inserted, on 28 October 2021, by [section 34(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479760) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 4(3): amended, on 28 October 2021, by [section 34(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479760) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM4632837"></a>
 
@@ -93,7 +127,9 @@ The purpose of this Act is to—
 
 **accredited body** means a person that is granted accreditation, or is treated as having been granted accreditation, under [subpart 5](../2011/21-auditor-regulation-act-2011.md#DLM3231483) of Part 2 of the Auditor Regulation Act 2011
 
-**applicable auditing and assurance standard**, in relation to an audit, means an auditing and assurance standard that applies to the audit in accordance with the standard
+**applicable auditing and assurance standard**, in relation to an audit or an assurance engagement, means an auditing and assurance standard that applies to the audit or the assurance engagement in accordance with the standard
+
+**applicable climate standard**, in relation to a reporting entity and to an accounting period or an interim accounting period of a reporting entity, means a climate standard that applies to the reporting entity and to the accounting period or the interim accounting period in accordance with the climate standard
 
 **applicable financial reporting standard**, in relation to a reporting entity and to an accounting period or an interim accounting period of a reporting entity, means a financial reporting standard that applies to the reporting entity and to the accounting period or the interim accounting period in accordance with the financial reporting standard
 
@@ -110,6 +146,14 @@ The purpose of this Act is to—
 - (c) includes, in the case of an entity that is formed or incorporated under, or is affected by, an Act that specifies, refers to, or defines a financial year for the entity, the last day of the financial year
 
 **Board** means the External Reporting Board continued under [section 11](#DLM4632899)
+
+**climate-related disclosure framework** has the meaning set out in [section 9AA](#LMS592158)
+
+**climate reporting entity** has the same meaning as in section 461O of the Financial Markets Conduct Act 2013
+
+**climate standard** means a climate standard issued by the Board under [section 12](#DLM4632900); and includes an amendment to a climate standard that is issued by the Board
+
+**climate statements**, in relation to a reporting entity and a balance date, means the climate-related disclosures for the entity as at the balance date, or in relation to the accounting period ending at the balance date, that are required to be prepared in respect of the entity by an applicable climate standard
 
 **Commissioner of Inland Revenue** means the Commissioner of Inland Revenue appointed or deemed to have been appointed under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
@@ -146,6 +190,8 @@ The purpose of this Act is to—
 
 **group** means a group comprising a reporting entity and its subsidiaries
 
+**group climate statements**, in relation to a group and a balance date, means the climate-related disclosures for the group as at the balance date, or in relation to the accounting period ending at the balance date, that are required to be prepared in respect of the group by an applicable climate standard
+
 **group financial statements** has the meaning given to it by [section 7](#DLM4632892)
 
 **Institute** means the New Zealand Institute of Chartered Accountants constituted under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)
@@ -172,13 +218,17 @@ The purpose of this Act is to—
 
 **Registrar** means the Registrar of Companies appointed in accordance with [section 357(1)](../1993/105-companies-act-1993.md#DLM323200) of the Companies Act 1993
 
-**reporting entity** means an entity whose financial statements, group financial statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with generally accepted accounting practice or non-GAAP standards
+**reporting entity**—
+
+- (a) means an entity whose financial statements, group financial statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with generally accepted accounting practice or non-GAAP standards; or
+- (b) means an entity whose climate statements, group climate statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with the climate-related disclosure framework
 
 **specified not-for-profit entity** has the meaning given to it by [section 46](#DLM4632962)
 
 **standard** means—
 
 - (a) a financial reporting standard; or
+- (aa) a climate standard; or
 - (b) an auditing and assurance standard
 
 **subsidiary** means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and includes any entity that is classified as a subsidiary in any applicable financial reporting standard.
@@ -190,11 +240,20 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **accredited body**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) **applicable auditing and assurance standard**: replaced, on 28 October 2021, by [section 35(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) **applicable climate standard**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) **approved association**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) **climate-related disclosure framework**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) **climate reporting entity**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) **climate standard**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) **climate statements**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) **entity** paragraph (f): amended, on 1 April 2019, by [section 57(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223529) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(1) **group climate statements**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) **Institute**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) **Registrar**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) **reporting entity**: replaced, on 28 October 2021, by [section 35(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) **standard** paragraph (aa): inserted, on 28 October 2021, by [section 35(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -235,6 +294,21 @@ In this Act, financial statements, group financial statements, a report, or othe
 - (b) another Act that applies to A provides that the financial statements of A must comply, or be prepared in accordance with, either generally accepted accounting practice or a non-GAAP standard.
 
 (2) The financial statements of A must comply, or be prepared in accordance with, generally accepted accounting practice.
+
+<a id="LMS592158"></a>
+
+#### 9AA Meaning of climate-related disclosure framework
+
+In this Act, climate statements, group climate statements, a report, or other information complies with the **climate-related disclosure framework** only if the statements, report, or other information complies with—
+
+- (a) applicable climate standards; and
+- (b) in relation to matters for which no provision is made in applicable climate standards, an authoritative notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 9AA: inserted, on 28 October 2021, by [section 36](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS522661) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM6521265"></a>
 
@@ -285,16 +359,26 @@ The Board has the following functions:
 - (a) to prepare and, if it thinks fit, issue financial reporting standards for the purposes of any enactment that requires—
   - (i) financial statements or group financial statements to comply, or be prepared in accordance, with generally accepted accounting practice or non-GAAP standards; or
   - (ii) a statement, report, or other information to comply, or be prepared in accordance, with financial reporting standards:
+- (aa) to prepare and, if it thinks fit, issue climate standards for the purposes of any enactment that requires climate statements or group climate statements, or a statement, report, or other information to comply, or be prepared in accordance, with the climate-related disclosure framework:
 - (b) to prepare and, if it thinks fit, issue auditing and assurance standards for—
   - (i) the purposes of the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) or any other enactment that requires a person to comply with those standards; or
   - (ii) the purposes of any rules or codes of ethics of an association of accountants where those rules or codes require the association's members to comply with those standards; or
   - (iii) any other purpose approved by the Minister by notice in writing to the Board:
-- (c) to prepare and, if it thinks fit, issue authoritative notices for the purposes of the definition of generally accepted accounting practice:
+- (c) to prepare and, if it thinks fit, issue authoritative notices for the purposes of—
+  - (i) the definition of generally accepted accounting practice; or
+  - (ii) the definition of climate-related disclosure framework:
 - (d) to develop and implement strategies for the issue of standards in order to provide a framework for the Board's overall direction in the setting of standards (including implementing a strategy for tiers of financial reporting in accordance with [sections 29 to 33](#DLM4632934)):
 - (e) to liaise with international or national organisations that perform functions that correspond with, or are similar to, those conferred on the Board:
 - (f) to perform and exercise the functions, duties, and powers conferred or imposed on it by or under this Act and any other enactments.
 
 1993 No 106 [s 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(aa): inserted, on 28 October 2021, by [section 37(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479781) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 12(c): replaced, on 28 October 2021, by [section 37(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479781) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM4632901"></a>
 
@@ -313,7 +397,7 @@ Except as expressly provided otherwise in this or another Act, the Board must ac
 
 (1) The Board consists of no fewer than 4 and no more than 9 members.
 
-(2) The Minister must not recommend a person for appointment as a member of the Board unless, in the opinion of the Minister, that person is qualified for appointment by reason of his or her knowledge of, or experience in, business, accounting, auditing, finance, economics, or law.
+(2) The Minister must not recommend a person for appointment as a member of the Board unless, in the opinion of the Minister, that person is qualified for appointment by reason of his or her knowledge of, or experience in, business, accounting, auditing, finance, economics, law, or sustainable development.
 
 (3) Subsection (2) does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
 
@@ -321,9 +405,21 @@ Except as expressly provided otherwise in this or another Act, the Board must ac
 
 1993 No 106 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 28 October 2021, by [section 38](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479782) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 <a id="DLM4632903"></a>
 
-### Subpart 2 Financial reporting standards and auditing and assurance standards
+### Subpart 2 Standards
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: replaced, on 28 October 2021, by [section 39](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479784) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 ### Financial reporting standards
 
@@ -376,6 +472,24 @@ Except as expressly provided otherwise in this or another Act, the Board must ac
 
 (4) This section does not limit [section 15](#DLM4632905).
 
+(5) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 17(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM4632908"></a>
 
 #### 18 Non-GAAP standards
@@ -397,6 +511,73 @@ Except as expressly provided otherwise in this or another Act, the Board must ac
 (2) A financial reporting standard may classify an entity as a subsidiary of another entity regardless of whether it is a subsidiary under, or taken to be controlled for the purposes of, [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
 
 1993 No 106 [s 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<a id="LMS592168"></a>
+
+#### 19A Guidance for purposes of non-financial reporting
+
+(1) The Board may issue non-binding guidance that relates to non-financial reporting on 1 or more of the matters in [section 17(2)(a)(i) to (iv)](#DLM4632907).
+
+(2) The purpose of the guidance is to facilitate best practice reporting on those matters.
+
+(3) The guidance—
+
+- (a) must not be inconsistent with any financial reporting standard or authoritative notice; and
+- (b) must state that it is non-binding.
+
+(4) Subsection (1)—
+
+- (a) applies regardless of whether an Order in Council is made under [section 17(2)](#DLM4632907):
+- (b) does not limit the general powers of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 28 October 2021, by [section 40](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479790) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+### Climate standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 October 2021, by [section 40](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479790) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592170"></a>
+
+#### 19B Purpose of climate standards and climate-related disclosures
+
+The purpose of climate standards is to provide for, or promote, climate-related disclosures, in order to—
+
+- (a) encourage entities to routinely consider the short-, medium-, and long-term risks and opportunities that climate change presents for the activities of the entity or the entity’s group; and
+- (b) enable entities to show how they are considering those risks and opportunities; and
+- (c) enable investors and other stakeholders to assess the merits of how entities are considering those risks and opportunities.
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: inserted, on 28 October 2021, by [section 40](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479790) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592174"></a>
+
+#### 19C Climate standards
+
+(1) Climate standards may—
+
+- (a) have general or specific application:
+- (b) differ according to differences in time or circumstance.
+
+(2) A climate standard may be expressed to apply to all reporting entities or groups or to specified classes of reporting entities or groups.
+
+(3) A climate standard may specify the accounting periods or interim accounting periods in relation to which the standard applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 19C: inserted, on 28 October 2021, by [section 40](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479790) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 ### Auditing and assurance standards
 
@@ -487,44 +668,43 @@ In [sections 22 to 26](#DLM4632924),—
 
 #### 24 Public notice
 
-(1) The Board must give notice of—
+<details><summary>Amendment history</summary>
 
-- (a) the issue of a standard; and
-- (b) the issue of an authoritative notice; and
-- (c) the issue of an amendment or of a revocation.
+- Section 24: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-(2) A notice under this section—
+</details>
 
-- (a) must be given in the *Gazette*; and
-- (b) may be given in any other publications that the Board considers appropriate for that purpose.
-
-(3) A notice under this section must—
-
-- (a) identify the standard, authoritative notice, or amendment (as the case may be) but need not incorporate it in the notice:
-- (b) identify the standard revoked, authoritative notice revoked, or amendment revoked (as the case may be) but need not incorporate it in the notice.
-
-(4) The Board must—
-
-- (a) publish standards and authoritative notices that are in effect on an Internet site maintained by or on behalf of the Board; and
-- (b) ensure that copies of standards and authoritative notices are available for purchase by members of the public.
-
-1993 No 106 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+*\[Repealed\]*
 
 <a id="DLM4632927"></a>
 
-#### 25 Disallowance of instruments by House of Representatives
+#### 25 Status of standards and authoritative notices
 
-(1) The following instruments are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md):
+The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) any standard:
-- (b) any authoritative notice:
-- (c) any amendment or any revocation.
+- (a) a standard:
+- (b) an authoritative notice:
+- (c) an amendment or revocation of a standard or authoritative notice.
 
-(2) The instruments referred to in subsection (1) must be presented to the House of Representatives in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+**Example**
 
-(3) The instruments referred to in subsection (1) are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on a website maintained by, or on behalf of, the Board |  |
+|  | • make it available for sale |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
-1993 No 106 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+<details><summary>Amendment history</summary>
+
+- Section 25: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM4632928"></a>
 
@@ -546,11 +726,11 @@ A certificate purporting to be signed by any member of the Board as to any of th
 
 #### 27 When standards and authoritative notices take effect
 
-(1) A standard, an authoritative notice, an amendment, or a revocation takes effect on the 28th day after the date of the notification of the standard, notice, amendment, or revocation in the *Gazette*.
+(1) A standard, an authoritative notice, an amendment, or a revocation takes effect on the 28th day after the date of the publication of the standard, notice, amendment, or revocation under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
-(2) However, a standard, an authoritative notice, or an amendment must, in respect of a particular reporting entity, be treated as taking effect on the notification of the standard, notice, or amendment in the *Gazette* if—
+(2) However, a standard, an authoritative notice, or an amendment must, in respect of a particular reporting entity, be treated as taking effect on the publication of the standard, notice, or amendment under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) if—
 
-- (a) the Board is satisfied that it is desirable to allow this subsection to apply, because bringing the standard, notice, or amendment into effect earlier than is provided for in subsection (1) is necessary or desirable in order for 1 or more entities, or relevant persons in respect of those entities, to comply with the financial reporting, accounting, auditing, or assurance standards issued or adopted by an international organisation (for example, the International Accounting Standards Board); and
+- (a) the Board is satisfied that it is desirable to allow this subsection to apply, because bringing the standard, notice, or amendment into effect earlier than is provided for in subsection (1) is necessary or desirable in order for 1 or more entities, or relevant persons in respect of those entities, to comply with the financial reporting, climate-related, auditing, or assurance standards issued or adopted by an international organisation (for example, the International Accounting Standards Board); and
 - (b) the notice under [section 24](#DLM4632926) states that this subsection applies; and
 - (c) the relevant persons elect in writing that this subsection should apply in respect of the standard, notice, or amendment.
 
@@ -562,6 +742,14 @@ A certificate purporting to be signed by any member of the Board as to any of th
 - (d) in the case of a Crown entity, the chairperson and the chief executive or, if no chairperson exists, the chief executive.
 
 1993 No 106 [ss 28(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(2)(a): amended, on 28 October 2021, by [section 41](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479791) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM4632932"></a>
 
@@ -725,7 +913,7 @@ A person is a **qualified auditor** in respect of a specified entity if the pers
 
 (5) This section is subject to [section 37](#DLM4632947).
 
-(6) A notice in the *Gazette* referred to in this section or [section 36D](#DLM6521286) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -741,7 +929,7 @@ A person is a **qualified auditor** in respect of a specified entity if the pers
 - Section 36(2)(a): amended, on 1 July 2015, by [section 7(7)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188179) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 36(4): amended, on 1 July 2015, by [section 7(8)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188179) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 36(4)(d): replaced, on 1 July 2015, by [section 7(9)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188179) of the Financial Reporting Amendment Act 2014 (2014 No 64).
-- Section 36(6): inserted, on 1 July 2015, by [section 7(10)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188179) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 36(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1395,8 +1583,14 @@ If a body corporate (**A**) that is recognised for the purposes of [section 36(1
 
 The purpose of this subpart is to—
 
-- (a) define the terms large and specified not-for-profit entity for the purposes of various enactments that refer to [section 45](#DLM5206501) or [46](#DLM4632962); and
-- (b) provide for certain monetary amounts to be amended, from time to time, to take into account inflation.
+- (a) define the terms large and specified not-for-profit entity for the purposes of various enactments that refer to [section 45](#DLM5206501) or [46](#DLM4632962).
+- (b) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 44(b): repealed, on 28 October 2021, by [section 42](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479792) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM5206501"></a>
 
@@ -1461,6 +1655,16 @@ For the purposes of an enactment that refers to this section, an entity is a **s
 
 A financial reporting standard (or a part of a standard) that is expressed as applying for the purposes of [section 45(1)(a) or (b) or (2)(a) or (b)](#DLM5206501) or [46](#DLM4632962) must be applied in determining whether that provision applies (for example, the standard may define operating payments for the purposes of section 46).
 
+<a id="LMS592200"></a>
+
+### Subpart 6 Monetary amounts adjusted for inflation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: inserted, on 28 October 2021, by [section 43](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479794) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 <a id="DLM4632965"></a>
 
 #### 48 Minister must regularly review amounts to take into account inflation
@@ -1472,7 +1676,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 (2) The first review under this section must be completed on or before the date that is 8 years after the date on which this section comes into force.
 
-(3) Subsequent reviews under this section must be completed on or before the date that is 8 years after the previous review was completed.
+(3) Subsequent reviews under this section must be completed on or before the date that is 6 years after the previous review was completed.
 
 (4) The Minister may, in making a recommendation, make any rounding adjustments that he or she thinks fit.
 
@@ -1481,6 +1685,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 <details><summary>Amendment history</summary>
 
 - Section 48(1)(a): amended, on 1 July 2015, by [section 11](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188326) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 48(3): amended, on 28 October 2021, by [section 44(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -1488,7 +1693,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 #### 49 Order may amend amounts
 
-The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) amending the amount specified in [section 45(1)(a)](#DLM5206501):
 - (b) amending the amount specified in [section 45(1)(b)](#DLM5206501):
@@ -1500,9 +1705,22 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 - (g) amending the amounts specified in [section 204(3)](../1993/105-companies-act-1993.md#DLM320899) of the Companies Act 1993:
 - (h) amending the amount in [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 49(ca): inserted, on 1 July 2015, by [section 12](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188327) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 49(1)(ca): inserted, on 1 July 2015, by [section 12](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188327) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 49(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1560,6 +1778,33 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 
 (4) Different requirements, dates, methods, or other matters may be prescribed under the regulations in respect of different classes of persons or different circumstances.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If regulations under subsection (3)(a) authorise the Registrar to refund or waive payment of a fee,—
+
+- (a) the instrument by which the waiver or refund is granted is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 50(1)(ab): inserted, on 1 July 2015, by [section 13(1)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188328) of the Financial Reporting Amendment Act 2014 (2014 No 64).
@@ -1573,6 +1818,8 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 - Section 50(2): replaced, on 1 July 2015, by [section 13(2)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188328) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 50(3): inserted, on 1 July 2015, by [section 13(2)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188328) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 50(4): inserted, on 1 July 2015, by [section 13(2)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188328) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 50(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1592,6 +1839,7 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 - (d) every person who applies for a licence or registration under the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554); and
 - (e) the Auditor-General; and
 - (f) FMC reporting entities and other entities whose financial statements or group financial statements are required to be registered or lodged under any enactment; and
+- (fa) climate reporting entities; and
 - (g) every person who is a member, a fellow, or an associate of an association of accountants that is specified in the regulations and that is in the business of offering accounting or auditing services to the public in New Zealand, or who applies to become such a member, fellow, or associate; and
 - (h) public entities (within the meaning of [section 5(1)](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001); and
 - (i) every other person that is registered or incorporated, or who makes an application for registration or incorporation of a person, under any of the following Acts:
@@ -1607,6 +1855,7 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 <details><summary>Amendment history</summary>
 
 - Section 51(3)(a): replaced, on 1 July 2015, by [section 14](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188329) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 51(3)(fa): inserted, on 28 October 2021, by [section 46](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479797) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -1638,7 +1887,41 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 
 (5) The levies for a financial year that starts after the Board begins to carry out any additional function under this Act may cover the costs of performing that additional function, irrespective of the fact that the regulations may be made and come into effect after the start of the financial year.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) If regulations authorise a person to grant exemptions or waivers referred to in subsection (4)(j),—
+
+- (a) an instrument granting an exemption or a waiver is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+- (b) the regulations must contain a statement to that effect.
+
 1993 No 106 [s 42C(3)–(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (6) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 52(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52(7): inserted, on 28 October 2021, by [regulation 54](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507302) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 <a id="DLM4632974"></a>
 
@@ -1808,6 +2091,22 @@ An approval in effect, immediately before the commencement of this section, unde
 
 ### Provisions relating to Financial Reporting Amendment Act 2014
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 28 October 2021, by [section 47(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592210"></a>
+
+## Part 1 Provisions relating to Financial Reporting Amendment Act 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 heading: inserted, on 28 October 2021, by [section 47(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 <a id="DLM6523398"></a>
 
 #### 1 Interpretation
@@ -1854,21 +2153,107 @@ In [clauses 2](#DLM6523342) and [3](#DLM6523344),—
 
 (6) [Section 61](#DLM4632985) is subject to this clause.
 
-**Reprints notes**
+<a id="LMS592216"></a>
+
+## Part 2 Provisions relating to Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: inserted, on 28 October 2021, by [section 47(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592283"></a>
+
+#### 4 Interpretation
+
+In this Part, **2021 Amendment Act** means the [Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479618).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 4: inserted, on 28 October 2021, by [section 47(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592284"></a>
+
+#### 5 Guidance may apply to accounting periods that commence before section 19A commences
+
+Guidance issued by the Board in accordance with [section 19A](#LMS592168) (as inserted by [section 40](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479790) of the 2021 Amendment Act) may apply in relation to—
+
+- (a) accounting periods that commence before, but end on or after, the commencement of [section 19A](#LMS592168):
+- (b) accounting periods that commence on or after the commencement of [section 19A](#LMS592168).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5: inserted, on 28 October 2021, by [section 47(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592285"></a>
+
+#### 6 Climate standards and authoritative notices may apply to accounting periods that commence before clause commences
+
+(1) Climate standards issued by the Board may apply in relation to—
+
+- (a) accounting periods that commence before, but end on or after, the commencement of this clause:
+- (b) accounting periods that commence on or after the commencement of this clause.
+
+(2) Authoritative notices issued by the Board for the purposes in [section 12(c)(ii)](#DLM4632900) may apply in relation to—
+
+- (a) accounting periods that commence before, but end on or after, the commencement of this clause:
+- (b) accounting periods that commence on or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6: inserted, on 28 October 2021, by [section 47(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS592334"></a>
+
+#### 7 Transitional provisions relating to review of monetary amounts in sections 461Q and 461S of Financial Markets Conduct Act 2013
+
+(1) Subclause (2) applies if [section 44(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the 2021 Amendment Act (which amends [section 48(1)(a)](#DLM4632965) of this Act) comes into force before 1 April 2022.
+
+(2) The monetary amounts in sections 461Q and 461S of the Financial Markets Conduct Act 2013 do not need to form part of the first review under [section 48(2)](#DLM4632965) of this Act.
+
+(3) Subclause (4) applies—
+
+- (a) if the monetary amounts in sections 461Q and 461S of the Financial Markets Conduct Act 2013 do not form part of the first review under [section 48(2)](#DLM4632965) of this Act:
+- (b) despite the date on which [section 45](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479796) of the 2021 Amendment Act (which amends [section 49](#DLM4632967) of this Act) comes into force.
+
+(4) The Minister’s recommendation (if any) under [section 48(1)(b)](#DLM4632965), after conducting the first review, must not include a recommendation for the purposes of [section 49(i) or (j)](#DLM4632967).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7: inserted, on 28 October 2021, by [section 47(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Financial Reporting Act 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [Part 3](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479800)
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 54](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507302)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -1878,7 +2263,7 @@ Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 201
 
 District Court Act (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-[Financial Reporting Amendment Act 2014](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188102) (LI 2014 No 64)
+[Financial Reporting Amendment Act 2014](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188102) (2014 No 64)
 
 [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52)
 
