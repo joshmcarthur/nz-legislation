@@ -9,17 +9,17 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 22 July 1991
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -680,10 +680,11 @@ The chief executive has the following functions under this Act:
 
 #### 9 Other legal requirements not affected
 
-Compliance with this Act or the regulations does not remove the need to comply with all other applicable Acts, regulations, bylaws, and rules of law.
+Compliance with this Act or the regulations does not remove the need to comply with all other applicable legislation and other rules of law.
 
 <details><summary>Amendment history</summary>
 
+- Section 9: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 9: amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -884,18 +885,32 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 
 (2) Before recommending the making of an order, the Minister must satisfy those requirements of [sections 15 to 18](#DLM246317) relevant to the order.
 
-(3) A minerals programme—
+(3) An order under this section—
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 20](#DLM246322) of this Act); and
-- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) despite [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act, is not to be drafted by the PCO.
 
-(4) A minerals programme or a change to a minerals programme takes effect on and from the date specified in the order approving it, which must not be earlier than the date on which the order is made.
+(4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette*, and in 1 or more daily newspapers circulating in the main metropolitan areas, with details of where it is publicly available |  |
+|  | • publish it on a website maintained by, or on behalf of, the chief executive |  |
+|  | • make it available for inspection |  |
+|  | • comply with [section 20](#DLM246322) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 19(3): replaced, on 19 February 2019, by [section 5](../2019/2-crown-minerals-amendment-act-2019.md#LMS30912) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 19(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -903,16 +918,21 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 
 #### 20 Notification of minerals programmes
 
-The Minister must—
+The Minister must notify every person who made a submission on the draft programme under section 18 that the minerals programme has been issued and where it is available.
 
-- (a) make each minerals programme issued in accordance with [section 19](#DLM246321) available on an Internet site maintained by or on behalf of the chief executive; and
-- (b) notify every person who made a submission on the draft programme under [section 18](#DLM246320) of the issuing of the minerals programme and where it may be inspected; and
-- (c) give public notice, and notice in the *Gazette*, that the programme has been issued and of the places where it is available for inspection; and
-- (d) make the programme available for public inspection at those places.
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 20: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -927,12 +947,13 @@ The Minister must—
 
 (2) The Minister may defer his or her consideration of the application until—
 
-- (a) the date on which the proposed change takes effect (as specified in the relevant Order in Council made under [section 19(1)](#DLM246321)); or
+- (a) the date on which the proposed change takes effect (in accordance with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)); or
 - (b) if the Minister decides not to proceed with the change, the date on which the Minister publicly notifies his or her decision under [section 16(5)](#DLM246318).
 
 <details><summary>Amendment history</summary>
 
 - Section 21: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 21(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1162,7 +1183,7 @@ the Minister shall not grant a prospecting permit in respect of the mineral and 
 (1A) For the purposes of subsection (1),—
 
 - (a) the declaration may be made only if the Minister believes that the declaration is necessary to better meet the purpose of this Act:
-- (b) the declaration must be made by notice in the *Gazette*.
+- (b) the declaration must be made by notice published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (2) A notice under subsection (1A)(b)—
 
@@ -1171,26 +1192,43 @@ the Minister shall not grant a prospecting permit in respect of the mineral and 
 - (c) may apply to different minerals, to minerals that occur in a particular state, place, phase, or stratum, or to minerals that are to be explored for or mined by a particular method:
 - (d) has effect until the close of the earlier of the following periods:
   - (i) the period specified in the notice:
-  - (ii) 3 years from the date on which the notice is published in the *Gazette*.
+  - (ii) 3 years from the date on which the notice is published.
 
 (3) The Minister must not accept a permit application that is contrary to a notice under subsection (1A)(b) while the notice has effect, unless the application relates to a subsequent permit referred to in subsection (4)(c).
 
 (4) A notice under subsection (1A)(b) does not affect any—
 
-- (a) application received by the Minister before the notice is published in the *Gazette*; or
-- (b) permit granted before the notice is published in the *Gazette*; or
+- (a) application received by the Minister before the notice is published; or
+- (b) permit granted before the notice is published; or
 - (ba) power to extend the duration of a permit; or
 - (c) right under [section 32](#DLM246341) of the holder of a permit described in paragraph (b) to be granted a subsequent permit.
+
+(5) A notice under subsection (1A)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 24 May 2013, by [section 23](../2013/14-crown-minerals-amendment-act-2013.md#DLM5137910) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 28A(1): replaced, on 19 February 2019, by [section 6(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 28A(1A): inserted, on 19 February 2019, by [section 6(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(1A)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(2): amended, on 19 February 2019, by [section 6(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(2)(d)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(3): amended, on 19 February 2019, by [section 6(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 28A(4): amended, on 19 February 2019, by [section 6(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28A(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(4)(ba): inserted, on 19 February 2019, by [section 6(3)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2800,6 +2838,18 @@ all situated in the Mercury Islands.
 - (a) any provision of any other enactment that has the effect of excluding land from [clauses 1 to 8](#DLM5239514) of Schedule 4 ; or
 - (b) any action taken under a provision of any other enactment that has the effect of excluding land from [clauses 1 to 8](#DLM5239514) of Schedule 4.
 
+(11) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 61 heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -2831,6 +2881,7 @@ all situated in the Mercury Islands.
 - Section 61(8): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(9): inserted, on 24 May 2013, by [section 41(13)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(10): inserted, on 24 May 2013, by [section 41(13)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2919,9 +2970,22 @@ all situated in the Mercury Islands.
 - (a) any access arrangement entered into before the date of the Order in Council or any rights granted under such an arrangement; or
 - (b) the rights of the holder of an existing privilege under [Schedule 1](#DLM247367).
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 62(4)(b): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 62(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2999,6 +3063,18 @@ the Governor-General, within 3 months after the expiry of that period, may by Or
 
 (6) A consent given or declaration made under this section shall entitle an arbitrator to proceed to determine an access arrangement between the applicant under this section and the owner and occupier of the land concerned; and any such arrangement shall be effective in respect of the land to which it relates.
 
+(7) An order under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 66(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -3006,6 +3082,7 @@ the Governor-General, within 3 months after the expiry of that period, may by Or
 - Section 66(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 66(3): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 66(5): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 66(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4273,7 +4350,9 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 
 (5) A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $10,000.
 
-(6) For the purposes of subsection (2), the chief executive may specify a non-interference zone by notice published in a fortnightly edition of the *New Zealand Notices to Mariners* (under Part 25 of the Maritime Rules).
+(6) For the purposes of subsection (2), the chief executive may specify a non-interference zone by notice.
+
+(6A) In addition to complying with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the chief executive must publish the notice in a fortnightly edition of *New Zealand Notices to Mariners* (under Part 25 of the Maritime Rules).
 
 (7) A notice must specify—
 
@@ -4286,11 +4365,26 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 
 (9) No proceedings for an offence against this section may be brought in a New Zealand court in respect of a contravention of this section on board, or by a person leaving, a foreign ship without the consent of the Attorney-General.
 
+(10) A notice under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must comply with subsection (6A) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 101B: inserted, on 24 May 2013, by [section 55](../2013/14-crown-minerals-amendment-act-2013.md#DLM5137916) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101B(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 101B(5): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 101B(6): replaced, on 28 October 2021, by [regulation 45](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504278) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 101B(6A): inserted, on 28 October 2021, by [regulation 45](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504278) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 101B(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4422,6 +4516,18 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 
 (3) Any regulations made under this section may apply generally throughout New Zealand or within any specified part or parts thereof. All regulations made under this section shall, unless otherwise specified in the regulations, apply generally throughout New Zealand and the continental shelf.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 105(1)(a): replaced, on 24 May 2013, by [section 57(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -4434,6 +4540,7 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 - Section 105(1)(gb): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(p): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(r): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4461,9 +4568,22 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 
 (4) Despite subsection (3), the period in relation to which the royalty calculations are made must be that specified in the current regulations.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 105A: inserted, on 24 May 2013, by [section 58](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756300) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4531,23 +4651,20 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 
 (10) A failure to comply with subsection (9) does not invalidate regulations that incorporate any material incorporated by reference in regulations made under [section 105](#DLM247303) or [105A](#DLM5237833).
 
-(11) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to—
+(11) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
 
-- (a) standards or terms incorporated by reference in regulations made under this section; or
-- (b) an amendment to or replacement of those standards or terms.
+(12) *\[Repealed\]*
 
-(12) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations made under this section that incorporate standards or terms by reference.
-
-(13) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in regulations made under this section to be presented to the House of Representatives.
+(13) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 105C: inserted, on 24 May 2013, by [section 58](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756300) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105C(1)(a): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 105C(4): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 105C(11): replaced, on 5 August 2013, by [section 63(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081569) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105C(12): replaced, on 5 August 2013, by [section 63(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081569) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105C(13): replaced, on 5 August 2013, by [section 63(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081569) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105C(11): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(12): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(13): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5709,21 +5826,27 @@ In this schedule,—
 
 **platinum group metals** means iridium, osmium, palladium, platinum, rhodium, and ruthenium.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crown Minerals Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Crown Minerals Act 1991 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 45](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504278)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
