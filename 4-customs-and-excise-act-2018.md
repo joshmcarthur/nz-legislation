@@ -9,17 +9,17 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 29 March 2018
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the New Zealand Customs Service.
 
@@ -65,11 +65,24 @@ This Act is the Customs and Excise Act 2018.
 - (a) the date that immediately follows the 12-month period that starts with the date of Royal assent; or
 - (b) an earlier date specified by the Governor-General by Order in Council.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 113(3)(a), 114(6)(a), 115(5)(a), 116(6)(a), 117(3)(a), 138(6)(a), and 139(6)(a) brought into force, on 1 October 2018, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md#LMS65220) of the Customs and Excise Act 2018 Commencement Order 2018 (LI 2018/148).
 - Section 2(3): subpart 3 of Part 5 brought into force, on 1 October 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md#LMS65220) of the Customs and Excise Act 2018 Commencement Order 2018 (LI 2018/148).
 - Section 2(4): the rest of this Act brought into force, on 1 October 2018, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md#LMS65220) of the Customs and Excise Act 2018 Commencement Order 2018 (LI 2018/148).
+- Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2424,11 +2437,10 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 (9) An Order in Council that prohibits the exportation of goods extends and applies to the shipment of the goods for use as stores by a craft, except as otherwise specified in the order.
 
-(10) The explanatory note of an Order in Council under this section must indicate that—
+(10) An order under this section—
 
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 (11) In this section,—
 
@@ -2477,11 +2489,27 @@ This order is a confirmable instrument and will be revoked at the close of 31 De
 
 This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 96(10): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM7039316"></a>
 
-#### 97 Prohibition on exports by *Gazette* notice: nuclear, biological, and chemical weapons, etc
+#### 97 Prohibition on exports by notice: nuclear, biological, and chemical weapons, etc
 
-(1) The Secretary may, by notice in the *Gazette* after consultation with the Minister, prohibit the exportation of goods described by any use to which they may be put, if the Secretary considers that the prohibition is necessary in the public interest.
+(1) The Secretary may, by notice after consultation with the Minister, prohibit the exportation of goods described by any use to which they may be put, if the Secretary considers that the prohibition is necessary in the public interest.
 
 (2) A notice under subsection (1) must describe goods by reference only to uses that relate (directly or indirectly) to 1 or more of the following purposes:
 
@@ -2520,7 +2548,7 @@ This order is a confirmable instrument and will be revoked at the close of 31 De
     - (B) notify the exporter that the Secretary is not going to make a determination; and
 - (c) the exportation of the goods is prohibited until the exporter receives the Secretary’s notification under paragraph (b)(ii).
 
-(9) A notice under subsection (1) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(9) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (10) In this section,—
 
@@ -2544,6 +2572,24 @@ This order is a confirmable instrument and will be revoked at the close of 31 De
 - (b) are not goods for the purposes of [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985.
 
 1996 No 27 [s 56(1)(c), (2)(c), (2A)–(2F), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 97 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7039332"></a>
 
@@ -5898,7 +5944,7 @@ A Customs officer may require the licensee of a Customs-controlled area to produ
 
 (1) A Customs officer may seize and detain any goods that are presented or located in the course of exercising any power of inspection, search, or examination under this Act, if he or she has cause to suspect on reasonable grounds that the goods are evidence of the commission of an offence under any of the following enactments:
 
-- (a) [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM2028208), [7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239), [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407), or [22](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975:
+- (a) [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), [7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239), [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407), or [22](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975:
 - (b) [section 123](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314143), [124](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148), [131](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163), or [131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of the Films, Videos, and Publications Classification Act 1993.
 
 (2) A Customs officer who detains goods under this section may, if the appropriate person specified in subsection (4) agrees, do any of the following:
@@ -7515,16 +7561,30 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 **serious default**, in relation to a person, means that—
 
 - (a) the person owes—
-  - (i) an amount of $1,000 (or any other amount not exceeding $5,000 that may be fixed by the Governor-General by Order in Council) or more in relation to 1 or more unpaid fines (other than an amount of reparation); or
+  - (i) an amount of $1,000 (or any other amount not exceeding $5,000 that may be fixed by the Governor-General by Order in Council (*see* subsection (7))) or more in relation to 1 or more unpaid fines (other than an amount of reparation); or
   - (ii) any amount of reparation; and
 - (b) a warrant to arrest the person has been issued in respect of the non-payment of the whole, or of any part, of any amount referred to in paragraph (a); and
 - (c) the warrant has not been withdrawn or executed.
 
+(7) An order under paragraph (a)(i) of the definition of serious default in subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1996 No 27 [ss 280C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 310(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 310(6) **serious default** paragraph (a)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 310(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9581,7 +9641,25 @@ The chief executive must pay all infringement fees that are received into a Crow
 
 (9) This Act does not authorise the making of regulations prescribing fees and charges to recover the costs of processing travellers to which the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502) applies.
 
+(10) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1996 No 27 [ss 286](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [287(1)(a), (2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 403(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7039885"></a>
 
@@ -9718,9 +9796,15 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 - (a) in whole or in part; and
 - (b) with modifications, additions, or variations specified in the regulations.
 
-(3) [Sections 49(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and [51 to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 apply in relation to the incorporation in regulations of provisions under this section.
+(3) [Section 64(3)](../2019/58-legislation-act-2019.md#DLM7298339) and [Schedule 2](../2019/58-legislation-act-2019.md#DLM7298598) of the Legislation Act 2019 apply in relation to the incorporation in regulations of provisions under this section.
 
 1996 No 27 [ss 287A–287E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 412(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Border processing levy orders
 
@@ -9746,7 +9830,25 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 (5) A levy order must not be made in respect of the costs that are otherwise recovered, or otherwise to be recovered, under this Act or the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502).
 
+(6) A levy order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1993 No 95 [s 140AA](../1993/95-biosecurity-act-1993.md#DLM6490902); 1996 No 27 [s 288B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 413(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7039897"></a>
 
@@ -9944,35 +10046,52 @@ If an order is made under [section 413](#DLM7039895),—
 
 (3) Rules made under subsection (1) may make different provision for different cases on any differential basis.
 
-(4) Every rule made under subsection (1)—
+(4) Rules under this section—
 
-- (a) must be signed by the chief executive:
-- (b) must be notified in the *Gazette*:
-- (c) comes into force on the 28th day after the date of its notification in the *Gazette* or on a later date specified in the rule:
-- (d) is, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), a disallowable instrument:
-- (e) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) come into force on a date specified in them, being not less than 28 days after the rules are published under that Act.
 
-(5) Every notice under subsection (4)(b) must state the place or places at which a copy of the rule is available—
+(5) *\[Repealed\]*
 
-- (a) for inspection free of charge; and
-- (b) for purchase.
-
-(6) The chief executive must make copies of rules available—
-
-- (a) for inspection by members of the public free of charge; and
-- (b) for purchase by members of the public at a reasonable price.
+(6) *\[Repealed\]*
 
 (7) The chief executive’s power to make rules under subsection (1) cannot be delegated to another person.
 
 1996 No 27 [s 288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 421(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 421(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 421(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM7039912"></a>
 
 #### 422 Interaction with subpart 1 of Part 3 of Legislation Act 2012
 
-(1) Except as otherwise expressly provided, an instrument made by Customs under this Act is not a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+<details><summary>Amendment history</summary>
 
-(2) In this section, **Customs** includes the chief executive and any Customs officer.
+- Section 422: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7039914"></a>
 
@@ -10156,12 +10275,13 @@ In any proceeding under this Act, other than a prosecution for an offence under 
 
 #### 431 Proof of rules made by chief executive
 
-In any court or proceedings, the production of—
+<details><summary>Amendment history</summary>
 
-- (a) a copy of any rule purporting to have been made by the chief executive under [section 421(1)](#DLM7039911) is, in the absence of proof to the contrary, sufficient evidence of the rule and the fact that it has been made in accordance with the relevant provisions of this Act; and
-- (b) a copy of the *Gazette* notice in which the rule was notified is, in the absence of proof to the contrary, sufficient evidence of the existence, notification, and date of coming into force of the rule.
+- Section 431: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-1994 No 104 [s 417](../1994/104-maritime-transport-act-1994.md#DLM338375); 1996 No 27 [s 241](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+</details>
+
+*\[Repealed\]*
 
 ### Limitation
 
@@ -10254,7 +10374,25 @@ Subject to any limitation imposed by regulations, the chief executive may, witho
 
 (8) The Governor-General may, by Order in Council, declare a country that is a party to AANZFTA to be a specified AANZFTA party for the purposes of this section.
 
+(9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1996 No 27 [ss 64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [64B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [64C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 435(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7039945"></a>
 
@@ -11099,6 +11237,24 @@ If an instrument specified in [Part 4](#DLM7040424) of Schedule 9 is amended or 
 
 (5) An order made under this clause is revoked at the close of that 36-month period.
 
+(6) An order under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 37(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS136048"></a>
 
 ## Part 2 Provisions relating to Tribunals Powers and Procedures Legislation Act 2018
@@ -11565,13 +11721,14 @@ Excise-equivalent duty is levied in respect of any goods specified in Part B of 
 
 (1) The chief executive must—
 
-- (a) ensure that copies of the documents referred to in subclause (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
+- (a) *\[Repealed\]*
 - (b) ensure that copies of the documents referred to in subclause (2) are available for purchase at a reasonable price at the places specified in a notice given under subsection (5).
 
 (2) The documents are as follows:
 
 - (a) the Excise and Excise-equivalent Duties Order as originally made:
-- (b) any other Order in Council made under this Part of this schedule:
+- (b) an order under [clause 20](#DLM7040039), [21](#DLM7040040), [23](#DLM7040047), or [25(1)](#DLM7040053):
+- (ba) a notice under [clause 25(2)](#DLM7040053):
 - (c) the Excise and Excise-equivalent Duties Table as in force from time to time.
 
 (3) Every version of the Excise and Excise-equivalent Duties Table that is published or made available under subclause (1) in accordance with subclause (2)(c) must—
@@ -11587,7 +11744,10 @@ Excise-equivalent duty is levied in respect of any goods specified in Part B of 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 17(1)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 3 clause 17(1)(b): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Schedule 3 clause 17(2)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 17(2)(ba): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 3 clause 17(5): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 
 </details>
@@ -11624,12 +11784,20 @@ The following provisions apply for the purposes of the Excise and Excise-equival
 
 #### 20 Power to suspend and modify rates of duty
 
-The Governor-General—
+(1) The Governor-General—
 
 - (a) may, by Order in Council, suspend the rates of duty specified in the Excise and Excise-equivalent Duties Table in whole or in part; and
 - (b) may, by the same or a subsequent Order in Council, provide for a rate of duty that is lower than a suspended rate of duty to apply instead of the suspended rate until the suspension ends.
 
+(2) An order under this clause must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 1996 No 27 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 20(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7040040"></a>
 
@@ -11655,6 +11823,8 @@ where—
 
 (5) *\[Repealed\]*
 
+(5A) An order under this clause must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 (6) In this clause,—
 
 **alcoholic product** means any goods specified in—
@@ -11672,6 +11842,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 [clause 33(1)](#DLM7039977).
+- Schedule 3 clause 21(5A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11695,9 +11866,13 @@ where—
 
 (2) A change in a rate of duty that applies to a motor spirit may come into force only in the second or third financial year that follows the financial year in which the current rate came into force.
 
+(2A) An order under this clause that increases a rate of duty must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+(2B) A determination under the definition of financial year in subclause (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) In this clause,—
 
-**financial year** means a period of 12 months ending with 30 June or any other date determined for the purposes of this clause by the Minister of Finance and notified in the *Gazette*
+**financial year** means a period of 12 months ending with 30 June or any other date determined for the purposes of this clause by the Minister of Finance
 
 **motor spirits** means any fuels that are—
 
@@ -11708,27 +11883,44 @@ where—
 
 1996 No 27 [s 79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representative because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 23(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 23(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 23(3) **financial year**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM7040052"></a>
 
-#### 24 Orders in Council under clauses 20, 21, and 23 are confirmable instruments, etc
+#### 24 Effect of disallowance or resolution to amend or replace Order in Council under clause 20, 21, or 23
 
-(1) This clause applies to the following Orders in Council:
+(1) This clause applies if—
 
-- (a) an order made under [clause 20](#DLM7040039) or [21](#DLM7040040):
-- (b) an order made under [clause 23](#DLM7040047) that increases a rate of duty.
+- (a) an Order in Council is made under [clause 20](#DLM7040039) or [21](#DLM7040040), or is made under [clause 23](#DLM7040047) and increases a rate of duty; and
+- (b) the House of Representatives resolves to—
+  - (i) disallow the order under [section 116](../2019/58-legislation-act-2019.md#DLM7298432) of the Legislation Act 2019; or
+  - (ii) amend or replace the order under [section 119](../2019/58-legislation-act-2019.md#DLM7298436) of that Act.
 
-(2) The explanatory note of the order must indicate that—
+(2) Any duty collected under the order in excess of the duty otherwise payable must, so far as that resolution provides, be refunded.
 
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+1996 No 27 [s 80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-(3) If the House of Representatives resolves that the order should be revoked or varied,—
+<details><summary>Amendment history</summary>
 
-- (a) the order must be treated as having been revoked or varied in accordance with the terms of the resolution; and
-- (b) any duty collected under the order in excess of the duty otherwise payable must, so far as that resolution provides, be refunded.
+- Schedule 3 clause 24: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-1996 No 27 [ss 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+</details>
 
 <a id="DLM7040053"></a>
 
@@ -11740,34 +11932,68 @@ where—
 - (b) revoking, suspending, or amending a provision of the notes forming part of the Excise and Excise-equivalent Duties Table, or by inserting a new provision in the notes, for the purpose of ensuring the proper operation of the Excise and Excise-equivalent Duties Table; or
 - (c) revoking, suspending, inserting, or amending a statistical unit in the Excise and Excise-equivalent Duties Table.
 
-(2) The chief executive may also, by notice in the *Gazette*, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
+(2) The chief executive may also, by notice, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
 
 (3) No amendment made under this clause may alter the duties or exemptions from duty under this Act applicable to goods classified under an item or heading so amended.
 
 1996 No 27 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-### Legislation Act 2012, etc
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 25(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+### Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7040055"></a>
 
-#### 26 Application of Legislation Act 2012, etc
+#### 26 Application of Legislation Act 2019 to Excise and Excise-equivalent Duties Order and related instruments
 
-(1) Subclauses (2) and (3) apply to any Order in Council made under this Part of this schedule.
+(1) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-(2) The order—
+- (a) the Excise and Excise-equivalent Duties Order:
+- (b) an order under [clause 20](#DLM7040039), [21](#DLM7040040), [23](#DLM7040047), or [25(1)](#DLM7040053):
+- (c) a notice under [clause 25(2)](#DLM7040053).
 
-- (a) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) is a disallowable instrument for the purposes of that Act; and
-- (c) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (d) is not to be drafted by the Parliamentary Counsel Office under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) However, in relation to that legislation,—
 
-(3) All courts and persons acting judicially must take judicial notice of the order.
+- (a) [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019 does not apply; and
+- (b) [section 26](../2019/58-legislation-act-2019.md#DLM7298273) of that Act is subject to [clauses 21(2) and (3)](#DLM7040040) and [23(2)](#DLM7040047).
 
-(4) Subclause (5) applies to a notice given in the *Gazette* under this Part of this schedule.
+**Example**
 
-(5) The notice is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (1)(a) or (b)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on a website that is, so far as practicable, publicly available free of charge |  |
+|  | • comply with [clause 17(1)(b) and (5)](#DLM7040029) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
-1996 No 27 [ss 76D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [76E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (1)(c)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 26: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7040056"></a>
 
@@ -11786,7 +12012,25 @@ where—
 
 (2) The chief executive may impose conditions in respect of goods or a class of goods to which an order made under this clause relates.
 
+(3) An order under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1996 No 27 [s 81(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 27(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7040058"></a>
 
@@ -12935,7 +13179,7 @@ A person who is dissatisfied with a decision of the chief executive on an applic
 **drugs smuggling evidence** means any of the following:
 
 - (a) a controlled drug or precursor substance:
-- (b) any equipment or material that is capable of being used in, or for, the commission of an offence under [section 6(1)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM2028208) of the Misuse of Drugs Act 1975:
+- (b) any equipment or material that is capable of being used in, or for, the commission of an offence under [section 6(1)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975:
 - (c) anything else that is evidence of 1 or more of the following:
   - (i) that a drugs smuggling offence has been, is being, or is likely to be committed:
   - (ii) that a ship is involved in drugs smuggling:
@@ -12943,12 +13187,12 @@ A person who is dissatisfied with a decision of the chief executive on an applic
 
 **drugs smuggling offence** means an offence—
 
-- (a) under [section 6(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM2028208) or (2A) of the Misuse of Drugs Act 1975 in relation to a contravention of, or a conspiracy to contravene, section 6(1)(a) of that Act; or
+- (a) under [section 6(2) or (2A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a contravention of, or a conspiracy to contravene, section 6(1)(a) of that Act; or
 - (b) under [section 12AB(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) of the Misuse of Drugs Act 1975; or
 - (c) under [section 12C](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the Misuse of Drugs Act 1975 in relation to an act or omission that would be an offence—
-  - (i) under [section 6(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM2028208) or (2A) of the Misuse of Drugs Act 1975 in relation to a contravention of, or a conspiracy to contravene, section 6(1)(a) of that Act; or
+  - (i) under [section 6(2) or (2A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a contravention of, or a conspiracy to contravene, section 6(1)(a) of that Act; or
   - (ii) under [section 12AB(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) of the Misuse of Drugs Act 1975; or
-- (d) under section 12E or 12F of the Misuse of Drugs Act 1975
+- (d) under [section 12E](../1975/116-misuse-of-drugs-act-1975.md#LMS102524) or [12F](../1975/116-misuse-of-drugs-act-1975.md#LMS102532) of the Misuse of Drugs Act 1975
 
 **electronic device** has the meaning given to that term in [section 228(5)](#DLM7039503) of this Act
 
@@ -13124,7 +13368,7 @@ This schedule does not affect any other powers that are exercisable by any perso
 (1) A Customs officer may treat as forfeited to the Crown any of the following goods that are seized in the exercise of a search power under this schedule:
 
 - (a) a controlled drug or precursor substance:
-- (b) any equipment or material that is capable of being used in, or for, the commission of an offence under [section 6(1)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM2028208) of the Misuse of Drugs Act 1975.
+- (b) any equipment or material that is capable of being used in, or for, the commission of an offence under [section 6(1)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975.
 
 (2) If goods are treated as forfeited under subclause (1),—
 
@@ -16140,23 +16384,27 @@ Replace [regulation 3D](../../../secondary-legislation/pco-drafted/2014/148-unit
 >
 > (2) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the arms (instead of disposing of the arms under section 189(2) of the Customs and Excise Act 2018).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Customs and Excise Act 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
