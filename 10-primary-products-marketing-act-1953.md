@@ -9,17 +9,17 @@ assent: "1953-04-30"
 
 # Primary Products Marketing Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 30 April 1953
 
 **Commencement:** 30 April 1953
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Primary Industries.
 
@@ -100,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 (5) Any regulations made under this Act may apply generally throughout New Zealand or within any specified district or districts or part or parts thereof.
 
-(6) All regulations made under this Act shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
+(6) *\[Repealed\]*
 
 (7) Where regulations made under this Act provide for the payment of a levy to a Marketing Authority, they may also—
 
@@ -131,6 +131,22 @@ any creditor of the person required to keep the account.
 - (a) would otherwise cease to be required by those regulations to keep a trust account; but
 - (b) is required by those regulations to continue to maintain it until all money required to be paid to the Marketing Authority concerned has been paid to it.
 
+(12) Regulations under subsection (1)—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be presented to the House of Representatives not later than the 16th sitting day after the day on which they are made; and
+- (c) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 3(2)(a): replaced, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
@@ -143,12 +159,13 @@ any creditor of the person required to keep the account.
 - Section 3(2)(l): amended, on 1 January 1981, by section 26(2)(c) of the Poultry Board Act 1980 (1980 No 50).
 - Section 3(2)(na): inserted, on 22 October 1981, by section 2 of the Primary Products Marketing Amendment Act 1981 (1981 No 88).
 - Section 3(4): repealed, on 29 September 1993, by section 2 of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
-- Section 3(6): replaced, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
+- Section 3(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(7): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(8): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(9): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(10): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(11): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
+- Section 3(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -156,17 +173,13 @@ any creditor of the person required to keep the account.
 
 #### 4 Regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 3(1)](#DLM276340) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 4: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 4: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM276352"></a>
 
@@ -374,25 +387,27 @@ Except as otherwise expressly provided in regulations under this Act, no action,
 
 In the exercise of its functions and powers, a Marketing Authority shall comply with the general trade policy of the Government of New Zealand, and shall comply with any general or special directions given by the Minister to the Marketing Authority pursuant to the policy of the Government in relation thereto.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Primary Products Marketing Act 1953 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Primary Products Marketing Act 1953 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
-
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
