@@ -9,9 +9,21 @@ assent: "2005-03-24"
 
 # Interpretation Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/13-interpretation-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/13-interpretation-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/13-interpretation-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/13/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/13-interpretation-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/13-interpretation-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/13-interpretation-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/13/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 24 March 2005
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Interpretation Amendment Act 2005: repealed, on 28 October 2021, pursuant to [section 6](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265608) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,19 +45,17 @@ This Act comes into force on 26 April 2005.
 
 #### 3 Definitions
 
-Section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the principal Act is amended by inserting, after the definition of **consular officer**, the following definition:
+[Section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the principal Act is amended by inserting, after the definition of **consular officer**, the following definition:
 
 > **de facto partner** means a person who is a party to a de facto relationship (as defined in section 29A)
 
-.
-
-1976 No 166 s [2C](../1976/166-matrimonial-property-act-1976.md#DLM441110)
+1976 No 166 [s 2C](../1976/166-matrimonial-property-act-1976.md#DLM441110)
 
 <a id="DLM335990"></a>
 
-#### 4 New sections [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and [29B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) inserted
+#### 4 New sections 29A and 29B inserted
 
-The principal Act is amended by inserting, after section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), the following sections:
+The principal Act is amended by inserting, after [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), the following sections:
 
 > #### 29A Meaning of de facto relationship
 >
@@ -71,8 +81,16 @@ The principal Act is amended by inserting, after section [29](https://github.com
 >
 > For the purposes of an enactment, the relationship of step-parent, stepson, stepdaughter, or any other relationship described by a word containing the prefix “step”, may be established by civil union or by de facto relationship as well as by marriage.
 
-**Legislative history**
+**Consolidation notes**
 
-10 March 2005 Divided from Relationships (Statutory References) Bill (Bill 151-2) as Bill 151-3J
+### 1 General
 
-15 March 2005 Third reading
+This is a consolidation of the Interpretation Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 6](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265608)
