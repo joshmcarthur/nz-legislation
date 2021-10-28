@@ -9,17 +9,17 @@ assent: "1961-08-16"
 
 # International Finance Agreements Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2016-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2016
+**Version as at:** 28 October 2021
 
 **Assent:** 16 August 1961
 
 **Commencement:** 16 August 1961
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -194,7 +194,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 7 Issue of securities
 
-(1) The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Fund in conformity with section 4 of Article III of the Fund Agreement, and to the Bank in conformity with [section 12](#DLM326977) of Article V of the Bank Agreement.
+(1) The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Fund in conformity with section 4 of Article III of the Fund Agreement, and to the Bank in conformity with [section 12](#DLM4357347) of Article V of the Bank Agreement.
 
 (2) The Minister is authorised by this subsection to create, and to issue to the Agency, non-negotiable, non-interest-bearing promissory notes or similar obligations, in conformity with Article 7 of the Convention.
 
@@ -212,7 +212,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) The first sentence of section 2(b) of Article VIII of the Fund Agreement (which relates to contracts that involve the currency of any member and are contrary to the exchange control regulations of that member) shall have the force of law in New Zealand.
 
-(2) Sections 2 to 9 of Article IX of the Fund Agreement, [sections 2 to 9](#DLM326979) of Article VII of the Bank Agreement, [sections 2 to 9](#DLM327304) and [11](#DLM327304) of Article VI of the Corporation Agreement, and Articles 45 to 52 of the Infrastructure Bank Agreement (which relate to status, immunities, and privileges) shall have the force of law in New Zealand.
+(2) Sections 2 to 9 of Article IX of the Fund Agreement, [sections 2 to 9](#DLM4357358) of Article VII of the Bank Agreement, [sections 2 to 9](#DLM4357414) and [11](#DLM4357423) of Article VI of the Corporation Agreement, and Articles 45 to 52 of the Infrastructure Bank Agreement (which relate to status, immunities, and privileges) shall have the force of law in New Zealand.
 
 (2A) Paragraph (b) of Article XXI of the Fund Agreement (which relates to the exemption from taxation of special drawing rights and of operations and transactions in special drawing rights) shall have the force of law in New Zealand.
 
@@ -268,12 +268,25 @@ In this Act, unless the context otherwise requires,—
 - (e) [Schedule 1](../1966/25-international-finance-agreements-amendment-act-1966.md#DLM374533) of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Agreement Establishing the Asian Development Bank):
 - (f) [Schedule 2](../1966/25-international-finance-agreements-amendment-act-1966.md#DLM374730) of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Articles of Agreement of the International Development Association).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 10: inserted, on 27 February 2013, by [section 4](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068708) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Section 10(2)(da): inserted, on 11 December 2015, by [section 10(1)](../2015/110-international-finance-agreements-amendment-act-2015.md#DLM6580529) of the International Finance Agreements Amendment Act 2015 (2015 No 110).
+- Section 10(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(3): repealed, on 11 December 2015, by [section 10(2)](../2015/110-international-finance-agreements-amendment-act-2015.md#DLM6580529) of the International Finance Agreements Amendment Act 2015 (2015 No 110).
 
 </details>
@@ -1388,7 +1401,7 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 - Schedule 1 Article XXVI section 2(b): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 - Schedule 1 Article XXVI section 2(c): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 - Schedule 1 Article XXVI section 2(d): inserted, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
-- Schedule 1 Article XXIX paragraph (a): amended, on 11 March 2016, by [section 6](../../../secondary-legislation/pco-drafted/2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000427) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XXIX paragraph (a): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 </details>
 
@@ -4724,21 +4737,25 @@ The Board of Governors shall prescribe rules for the conduct of each election of
 - (9.) Assignment of Votes. Any Governor who does not participate in voting for the election or whose votes do not contribute to the election of a Director may assign the votes to which he is entitled to an elected Director, provided that such Governor shall first have obtained the agreement of all those Governors who have elected that Director to such assignment.
 - (10.) Founding Member Privileges. The nomination and voting by Governors for Directors and the appointment of Alternate Directors by Directors shall respect the principle that each Founding Member shall have the privilege to designate the Director or an Alternate Director in its constituency permanently or on a rotating basis.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the International Finance Agreements Act 1961 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the International Finance Agreements Act 1961 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [International Finance Agreements Amendment Act 2015](../2015/110-international-finance-agreements-amendment-act-2015.md#DLM6580501) (2015 No 110)
 
