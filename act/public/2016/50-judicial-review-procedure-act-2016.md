@@ -9,11 +9,19 @@ assent: "2016-10-17"
 
 # Judicial Review Procedure Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/50-judicial-review-procedure-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/50/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/50-judicial-review-procedure-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 17 October 2016
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -94,13 +102,19 @@ In this Act, unless the context otherwise requires,—
 
 (2) The things referred to in subsection (1) are—
 
-- (a) to make any regulation, rule, bylaw, or order, or to give any notice or direction that has effect as subordinate legislation; or
+- (a) to make any secondary legislation; or
 - (b) to exercise a statutory power of decision; or
 - (c) to require any person to do or refrain from doing anything that, but for such requirement, the person would not be required by law to do or refrain from doing; or
 - (d) to do anything that would, but for such power or right, be a breach of the legal rights of any person; or
 - (e) to make any investigation or inquiry into the rights, powers, privileges, immunities, duties, or liabilities of any person.
 
 1972 No 130 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6942135"></a>
 
@@ -667,12 +681,22 @@ In the [Schedule](../../../secondary-legislation/pco-drafted/2013/226-high-court
 
 In [rule 16(4)(b)](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500331), replace “Part 1 of the Judicature Amendment Act 1972” with “the Judicial Review Procedure Act 2016”.
 
-**Legislative history**
+**Notes**
 
-2016-09-14 Divided from Judicature Modernisation Bill (Bill 178–2) as Bill 178–3C
+### 1 General
 
-2016-10-11 Third reading
+This is a consolidation of the Judicial Review Procedure Act 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2016-10-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
