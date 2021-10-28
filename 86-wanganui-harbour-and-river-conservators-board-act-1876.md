@@ -2,22 +2,20 @@
 title: "Wanganui Harbour and River Conservators Board Act 1876"
 work: "act/public/1876/86"
 number: "1876 No 86"
-assent: "1876-10-30"
+assent: "1876-10-29"
 ---
 
 <a id="DLM131540"></a>
 
 # Wanganui Harbour and River Conservators Board Act 1876
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/86/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/86/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 30 October 1876
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to constitute a Harbour and River Conservators Board for the Port and River of Wanganui.
 
@@ -722,12 +720,25 @@ There shall be excepted out of Lot E of the said lands hereby authorized to be g
 
 The Governor in Council may from time to time make alter and repeal by-laws regulating the use of the said piece of land and the conduct of persons using the same, and may appoint by such by-laws penalties not exceeding in any case $10 for the breach of such by-laws or any of them, and all such penalties shall be recoverable in accordance with [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
+Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 There shall be excepted out of Lot H of the said lands hereby authorized to be granted, such portions of the said lot as are marked on the plan as reserves for a flagstaff battery and for a signal station respectively, each of which said reserves shall contain an area of ten acres.
 
 There shall be excepted out of Lot J of the said lands, such portion of the said lot as is marked on the plan as a reserve for a land-guard battery, containing an area of twenty acres.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 53: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 53: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - The expression “ten dollars” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
@@ -813,18 +824,18 @@ There shall be excepted out of Lot J of the said lands, such portion of the said
 - Lot K—67 acres.
 - Lot L—8 acres.
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Wanganui Harbour and River Conservators Board Act 1876. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a consolidation of the Wanganui Harbour and River Conservators Board Act 1876 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this consolidation
 
-### 2 About this eprint
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this consolidation
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
