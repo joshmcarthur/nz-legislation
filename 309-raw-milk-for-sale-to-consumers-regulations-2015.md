@@ -10,7 +10,9 @@ gazetted: "2015-12-10"
 
 # Raw Milk for Sale to Consumers Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/309/en/2015-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/309/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,10 +22,16 @@ At Wellington this 7th day of December 2015
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [sections 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305) and [166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999 and [sections 383(3)(d), (f), and (g)](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [390](../../../act/public/2014/32-food-act-2014.md#DLM2996531), [391](../../../act/public/2014/32-food-act-2014.md#DLM2996532), and [439](../../../act/public/2014/32-food-act-2014.md#DLM2996606) of the Food Act 2014, Her Excellency the Administrator of the Government makes the following regulations, acting—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+Pursuant to [sections 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305) and [166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) and [sections 383(3)(d), (f), and (g)](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [390](../../../act/public/2014/32-food-act-2014.md#DLM2996531), [391](../../../act/public/2014/32-food-act-2014.md#DLM2996532), and [439](../../../act/public/2014/32-food-act-2014.md#DLM2996606) of the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802), Her Excellency the Administrator of the Government makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister for Food Safety made after complying with the requirements in [sections 9(2) to (4)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305) and [39(3) and (4)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the Animal Products Act 1999 and [sections 383(6) and (7)](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [390(3)](../../../act/public/2014/32-food-act-2014.md#DLM2996531), [391(3)](../../../act/public/2014/32-food-act-2014.md#DLM2996532), and [441](../../../act/public/2014/32-food-act-2014.md#DLM2996609) of the Food Act 2014.
+- (b) on the recommendation of the Minister for Food Safety made after complying with the requirements in [sections 9(2) to (4)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305) and [39(3) and (4)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) and [sections 383(6) and (7)](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [390(3)](../../../act/public/2014/32-food-act-2014.md#DLM2996531), [391(3)](../../../act/public/2014/32-food-act-2014.md#DLM2996532), and [441](../../../act/public/2014/32-food-act-2014.md#DLM2996609) of the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802).
 
 **Regulations**
 
@@ -762,10 +770,28 @@ A registered farm dairy operator must ensure that the use of agricultural compou
 
 #### 43 Requirements for use of maintenance compounds
 
-A registered farm dairy operator, a registered depot operator, and a transport operator must ensure that, for the activities for which the operator is responsible,—
+(1) A registered farm dairy operator, a registered depot operator, and a transport operator must ensure that, for the activities for which the operator is responsible,—
 
 - (a) only those maintenance compounds approved by the Director-General are used for the purpose of cleaning, sanitising, or maintaining areas and equipment related to the production or processing of RCS raw milk; and
 - (b) maintenance compounds are stored, handled, and used in a manner that minimises the risk of them contaminating the RCS raw milk.
+
+(2) An approval given under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(2): inserted, on 28 October 2021, by [regulation 63](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533741) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 ### Measuring equipment
 
@@ -1834,45 +1860,26 @@ Infringement fees may be paid to the Ministry for Primary Industries by any of t
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6671560"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 March 2016,—
-
-- impose a regulated control scheme under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) in relation to the production and processing of raw milk intended for sale or delivery to a final consumer (**RCS raw milk**); and
-- impose restrictions under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802) on the sale and advertising of raw milk for human consumption.
-
-The regulated control scheme is defined in *[regulation 5](#DLM6671398)* and imposed by *[regulation 7](#DLM6671403)*. The regulated control scheme is imposed in relation to RCS raw milk. It applies to all activities involved in producing and processing RCS raw milk and to farm dairy operators, depot operators, transport operators, and other specified persons involved in those activities.
-
-The regulated control scheme requires registration of farm dairy operators who produce and process RCS raw milk at a farm dairy and of depot operators who store RCS raw milk in a depot. (A person who is only a transport operator may transport raw milk without being registered.) *[Part 3](#DLM6671408)* provides for matters related to registration.
-
-The aim of the regulated control scheme is to manage the risks associated with the production and processing of RCS raw milk. To that end,—
-
-- *[Part 4](#DLM6671433)* contains requirements relating to production and processing of RCS raw milk:
-- *[Subpart 1](#DLM6671484) of Part 5* contains requirements for raw milk to be permanently excluded from stocks intended for sale to a final consumer in certain circumstances:
-- *[Subpart 4](#DLM6671495) of Part 5* contains requirements relating to delivery of RCS raw milk:
-- *[Part 6](#DLM6671500)* contains requirements for assessments, tests, and audits of RCS raw milk, farm dairy operators, and depot operators.
-
-*[Subparts 2](#DLM6671489) and [3](#DLM6671492) of Part 5* are made under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802) and contain requirements relating to the sale, labelling, and advertising of RCS raw milk. Only a registered farm dairy operator may sell RCS raw milk, and the sale must be to a final consumer. The RCS raw milk must be provided to the final consumer at the farm dairy address on which the milk is produced or must be delivered to the final consumer’s residential address.
-
-*[Part 7](#DLM6671524)* contains requirements relating to record keeping and returns. *[Part 8](#DLM6671534)* provides for offences (under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) and the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802)).
-
-*[Schedule 1](#DLM6671543)* contains transitional provisions.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 11 June 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 December 2015.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Raw Milk for Sale to Consumers Regulations 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this reprint
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 63](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533741)
