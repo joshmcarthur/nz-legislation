@@ -2,22 +2,20 @@
 title: "Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915"
 work: "act/public/1915/68"
 number: "1915 No 68"
-assent: "1915-10-12"
+assent: "1915-10-11"
 ---
 
 <a id="DLM186136"></a>
 
 # Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/68/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/68/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 12 October 1915
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to provide for the Exchange, Sale, Reservation, and other Disposition of certain Reserves, Crown Lands, Endowments, and other Lands, to validate certain Transactions, to confer Powers on certain Public Bodies, and to make Provision for certain other Matters.
 
@@ -387,8 +385,8 @@ The Whakatane County Council and the Opotiki County Council, or either of them, 
 
 <details><summary>Amendment history</summary>
 
-- Section 31 was amended, as from 6 November 1924, by [section 81(a)](../1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md#DLM198767) Reserves and Other Lands Disposal and Public Bodies Empowering Act 1924 (1924 No 55) by omitting from the preamble the words “under the Land Act”.
-- Subsection (1) was amended, as from 6 November 1924, by [section 81(b)](../1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md#DLM198767) Reserves and Other Lands Disposal Act and Public Bodies Empowering Act 1924 (1924 No 55) by inserting after the words “the Land Act 1908” the words “or under the Discharged Soldiers Settlement Act 1915”.
+- Section 31 was amended, as from 6 November 1924, by [section 81(a)](../1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md#DLM198767) Reserves and other Lands Disposal and Public Bodies Empowering Act 1924 (1924 No 55) by omitting from the preamble the words “under the Land Act”.
+- Subsection (1) was amended, as from 6 November 1924, by [section 81(b)](../1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md#DLM198767) Reserves and other Lands Disposal and Public Bodies Empowering Act 1924 (1924 No 55) by inserting after the words “the Land Act 1908” the words “or under the Discharged Soldiers Settlement Act 1915”.
 - Section 31 was repealed, as from 1 October 1946, by section 18(1) Wairoa Harbour Act 1946 (1946 No 11(L)). *See* also section 18(2) of that Act which made provision, notwithstanding the repeal of section 31, for the continuation of payment of revenues, after deduction of expenses, from the land described by [section 31(2)](#DLM186179) to the Wairoa Harbour Account until the liquidation of the Board's indebtedness.
 
 </details>
@@ -509,7 +507,7 @@ The portion of the block numbered 16 on the Government plan of the Waipukurau Di
 
 <details><summary>Amendment history</summary>
 
-- Section 39 was repealed, as from 1 October 1925, by [section 30(2)](../1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md#DLM201003) Reserves and Other Lands Disposal and Public Bodies Empowering Act 1925 (1925 No 46).
+- Section 39 was repealed, as from 1 October 1925, by [section 30(2)](../1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md#DLM201003) Reserves and other Lands Disposal and Public Bodies Empowering Act 1925 (1925 No 46).
 
 </details>
 
@@ -1148,7 +1146,7 @@ Whereas the Oamaru Borough Council on 29 April 1914, caused a poll of the ratepa
 
 <details><summary>Amendment history</summary>
 
-- The expressions “sixty thousand dollars”, “one dollar”, “three and three-quarters cents in the dollar”, “three and twenty-three twenty-fourths cents in the dollar”, and “two hundred dollars” were substituted, as from 10 July 1967, for the expressions “thirty thousand pounds”, “one pound”, “nine pence in the pound”, “nine and half pence in the pound”, and “one hundred pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) and [(2)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expressions “sixty thousand dollars”, “one dollar”, “three and three-quarters cents in the dollar”, “three and twenty-three twenty-fourths cents in the dollar”, and “two hundred dollars” were substituted, as from 10 July 1967, for the expressions “thirty thousand pounds”, “one pound”, “nine pence in the pound”, “nine and half pence in the pound”, and “one hundred pounds” pursuant to [section 7(1) and (2)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1465,7 +1463,7 @@ Provided that such special rate shall not be made and levied in respect of any l
 <details><summary>Amendment history</summary>
 
 - The expression “two thousand dollars” was substituted, as from 10 July 1967, for the expression “one thousand pounds” pursuant to [section (1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- The reference to “District Court Judge” was substituted, as from 1 April 1980, for the reference to “Stipendiary Magistrate” pursuant to [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The reference to “District Court Judge” was substituted, as from 1 April 1980, for the reference to “Stipendiary Magistrate” pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1608,12 +1606,25 @@ Whereas by a certain memorandum of agreement, dated 4 July 1911, and made pursua
 
 #### 126 Extending rating-powers of Waikiwi River Board
 
-In addition to the powers of rating conferred upon River Boards by [section 87](../1908/165-river-boards-act-1908.md#DLM173725) of the River Boards Act 1908, the Waikiwi River Board (being a River Board duly constituted under the provisions of the said Act) is hereby authorized and empowered to make and levy rates, both general and special, on an acreage basis, on a graduated scale, according to the classification of the lands within its district, but the amount of general and special rates for all purposes shall not exceed 80 cents per acre in any year. The said Act is hereby modified in so far as it is inconsistent with this section.
+(1) In addition to the powers of rating conferred upon River Boards by [section 87](../1908/165-river-boards-act-1908.md#DLM173725) of the River Boards Act 1908, the Waikiwi River Board (being a River Board duly constituted under the provisions of the said Act) is hereby authorized and empowered to make and levy rates, both general and special, on an acreage basis, on a graduated scale, according to the classification of the lands within its district, but the amount of general and special rates for all purposes shall not exceed 80 cents per acre in any year. The said Act is hereby modified in so far as it is inconsistent with this section.
+
+(2) An instrument that makes and levies rates under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 126 was amended, as from 7 August 1916, by [section 98](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM189199) Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916 (1916 No 14) by substituting the words “eight shillings” for the words “four shillings”.
+- Section 126(1) was amended, as from 7 August 1916, by [section 98](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM189199) Reserves and other Lands Disposal and Public Bodies Empowering Act 1916 (1916 No 14) by substituting the words “eight shillings” for the words “four shillings”.
 - The expression “eighty cents” was substituted, as from 10 July 1967, for the expression “eight shillings” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 126(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1846,18 +1857,18 @@ Whereas by section 137 of the Municipal Corporations Act 1908, it is provided th
 
 </details>
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a consolidation of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this consolidation
 
-### 2 About this eprint
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this consolidation
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
