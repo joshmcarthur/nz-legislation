@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/43/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/43/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -900,13 +908,36 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 >
 > - (a) the regulations must require that the Minister be satisfied of the matters set out in section 63ZZC before recommending that rules be made; and
 > - (b) for the purpose of paragraph (a), section 63ZZC must be read as if the references in that section to regulations were references to the rules; and
-> - (c) if the rules relate to cost recovery, sections 63ZT to 63ZW apply with all necessary modifications; and
-> - (d) the rules are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
-> - (e) the regulations must contain a statement about the status of the rules that is consistent with paragraph (d).
+> - (c) if the rules relate to cost recovery, sections 63ZT to 63ZW apply with all necessary modifications.
+> - (d) *\[Repealed\]*
+> - (e) *\[Repealed\]*
+>
+> (3) If the regulations authorise a person to make rules,—
+>
+> - (a) the rules are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+> - (b) the regulations must contain a statement to that effect.
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
+> | **Publication** | See the relevant publication, presentation, and disallowance table in the regulations under which it is made | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+> | **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZD(2)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 63ZZD(2)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 63ZZD(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > #### 63ZZE Regulations: registration
 >
-> The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
+> (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
 >
 > **Who must be registered**
 >
@@ -935,6 +966,24 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 > - (n) set the registration period that will apply to log traders, forestry advisers, or both (*see* section 63R):
 > - (o) specify information that must be kept on a forestry register (*see* sections 63ZN(3)(d) and 63ZO(3)(e)).
 >
+> (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZE(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
+>
 > #### 63ZZF Regulations: complaints
 >
 > (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a resolution process for complaints that a registered person (including one whose registration is suspended or revoked) has engaged in unsatisfactory conduct or misconduct (as defined by section 63ZI).
@@ -949,9 +998,45 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 >   - (i) notify the Forestry Authority of that finding; and
 >   - (ii) recommend that the Forestry Authority consider whether to take 1 or more of the actions specified in section 63V.
 >
+> (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZF(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
+>
 > #### 63ZZG Regulations: disputes
 >
-> The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a process for disputes about a commercial matter between any persons described by section 63ZJ(1) to be resolved by agreement.
+> (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a process for disputes about a commercial matter between any persons described by section 63ZJ(1) to be resolved by agreement.
+>
+> (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZG(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > #### 63ZZH Regulations: fees and charges
 >
@@ -968,6 +1053,41 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 > - (b) include more than 1 level of fee or charge for the same service provided in different ways, or provided in, or in respect of, different places:
 > - (c) differ for otherwise similar services provided in different ways:
 > - (d) differ depending on the amount of service required or the components of the service required for the particular person.
+>
+> (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> (4) If regulations under subsection (1)(d) authorise the Secretary or another person to grant an exemption, waiver, or refund,—
+>
+> - (a) an instrument granting an exemption, waiver, or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+> - (b) the regulations must contain a statement to that effect.
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+> | **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+> | **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZH(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 63ZZH(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 63ZZH(4): amended, on 28 October 2021, by [regulation 28](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504273) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+>
+> </details>
 >
 > #### 63ZZI Regulations: levies
 >
@@ -995,13 +1115,52 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 > - (c) the payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part, or not paid at all:
 > - (d) the holding of funds from which payments of levy are to be made, on trust in separate accounts.
 >
+> (4) Regulations under this section—
+>
+> - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+> - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+>
+> (5) If regulations under subsection (1)(c) authorise the Secretary to grant an exemption, waiver, or refund,—
+>
+> - (a) an instrument granting an exemption, waiver, or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+> - (b) the regulations must contain a statement to that effect.
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+> | **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+> | **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZI(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+> - Section 63ZZI(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
+>
 > #### 63ZZJ Levies regulations are confirmable instruments
 >
-> The explanatory note of regulations made under section 63ZZI must indicate that—
+> <details><summary>Amendment history</summary>
 >
-> - (a) they are a confirmable instrument under section 47B of the Legislation Act 2012; and
-> - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-> - (c) the stated time is the applicable deadline under section 47C(1)(a) or (b) of that Act.
+> - Section 63ZZJ: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
+>
+> *\[Repealed\]*
 >
 > ### Subpart 4 Rules and exemptions
 >
@@ -1031,7 +1190,23 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 >
 > (3) However, the rules must not impose any condition or requirement that is properly a matter for commercial agreement between parties.
 >
-> (4) Rules under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZL(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > #### 63ZZM Rules: code of ethics
 >
@@ -1044,7 +1219,23 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 > - (c) professional work standards by registered forestry advisers in employment; and
 > - (d) maintaining professional competency.
 >
-> (3) Rules under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (3) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZM(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 >
 > #### 63ZZN Exemptions from registration requirements
 >
@@ -1067,7 +1258,23 @@ After [Part 2](../1949/19-forests-act-1949.md#DLM256255), insert:
 >
 > (4) A notice under this section must include a statement of the Authority’s reasons for granting the exemption.
 >
-> (5) A notice under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+>
+> **Example**
+>
+> |  |  |  |
+> | --- | --- | --- |
+> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+> | *This note is not part of the Act.* |  |  |
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 63ZZN(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+>
+> </details>
 
 <a id="LMS324374"></a>
 
@@ -1161,16 +1368,24 @@ Insert the Schedule 1AA set out in the [Schedule](#LMS324383) of this Act as the
 > - (b) section 63L(1) (which prohibits a person from providing a forestry adviser service unless registered or exempt):
 > - (c) section 63ZK(1)(a) to (f) (which creates offences under Part 2A).
 
-**Legislative history**
+**Notes**
 
-2020-05-14 Introduction (Bill 250–1), first reading and referral to Environment Committee
+### 1 General
 
-2020-06-15 Reported from Environment Committee (Bill 250–2)
+This is a consolidation of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-06-30 Second reading
+### 2 Legal status
 
-2020-07-22 Committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2020-08-06 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Ministry for Primary Industries.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 28](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504273)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
