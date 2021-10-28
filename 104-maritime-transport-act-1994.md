@@ -9,17 +9,17 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 17 November 1994
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -55,6 +55,18 @@ An Act—
 
 (3) This section and [sections 2](#DLM334667), [214](#DLM336936), and [221](#DLM336954) shall come into force on the day on which this Act receives the Royal assent.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): Parts 1–16, section 222, Part 23, sections 329–332, Parts 27–30, sections 468, 471(1), 475(1), 479, 482–484, 485(1), (3), (5), and (6) brought into force, on 1 February 1995, by the [Maritime Transport Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197260) (SR 1994/272).
@@ -62,6 +74,7 @@ An Act—
 - Section 1(2): Part 22 brought into force, on 19 December 1997, by the [Maritime Transport Act Commencement Order 1997](../../../secondary-legislation/pco-drafted/1997/300-maritime-transport-act-commencement-order-1997.md#DLM242257) (SR 1997/300).
 - Section 1(2): sections 223, 224, Parts 19–21, sections 333–341, Part 25, sections 469, 470, 471(2), 472–474, 475(2), 476–478, 480, 481, 485(2), (4), and Schedule 7 brought into force, on 20 August 1998, by the [Maritime Transport Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/206-maritime-transport-act-commencement-order-1998.md#DLM253718) (SR 1998/206).
 - Section 1(2): sections 215–220 and Schedule 6 brought into force, on 16 October 2003, by the [Maritime Transport Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/259-maritime-transport-act-commencement-order-2003.md#DLM212593) (SR 2003/259).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -339,7 +352,19 @@ and includes a consular officer of New Zealand in any other country
 - (a) that any specified international convention relating to maritime transport, to which New Zealand is a party, shall be a convention for the purposes of this Part and [Parts 2 to 15](#DLM335625), or such of them (or their provisions) as may be specified in the order:
 - (b) that any specified amendment to any such convention shall form part of that convention for any such purposes.
 
+(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1952 No 49 s 2; 1987 No 184 s 2(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -366,6 +391,7 @@ and includes a consular officer of New Zealand in any other country
 - Section 2(1) **significant hazard**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **territorial sea of New Zealand** or **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **transport instrument**: inserted, on 1 April 2021, by [section 31](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290363) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1118,7 +1144,7 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
 
 #### 33F Harbourmasters' general powers
 
-(1) For the purposes of ensuring maritime safety, or enforcing navigation bylaws or regulations and rules made under this Act relating to maritime safety, a harbourmaster may, in relation to the areas for which he or she has been appointed as a harbourmaster by the regional council,—
+(1) For the purposes of ensuring maritime safety, or enforcing secondary legislation (including bylaws) made under this Act relating to maritime safety, a harbourmaster may, in relation to the areas for which he or she has been appointed as a harbourmaster by the regional council,—
 
 - (a) enter and remain on any ship in waters within the region:
 - (b) enter and remain on any maritime facility, or on any land or property of a port company or a port operator, within the region:
@@ -1133,8 +1159,8 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
 - (e) cause a ship to be moored, unmoored, anchored, secured, unsecured, placed, or removed, or to weigh anchor:
 - (f) cause any floating, submerged, or stranded object that the harbourmaster considers to be a hazard to navigation to be moored, unmoored, anchored, secured, unsecured, placed, or removed:
 - (g) require any person appearing to be in charge of any ship or seaplane to stop, and to give his or her name and address:
-- (h) require any person found committing an offence against this Act (or any regulations, rules, or navigation bylaws made under this Act) to give his or her name and address:
-- (i) on informing the owner of a ship or seaplane of an alleged offence against this Act (or any regulations, rules, or navigation bylaws made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
+- (h) require any person found committing an offence against this Act (or any secondary legislation (including bylaws) made under this Act) to give his or her name and address:
+- (i) on informing the owner of a ship or seaplane of an alleged offence against this Act (or any secondary legislation (including bylaws) made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
 - (j) regulate and control traffic and navigation on the occasion of unusual or extraordinary maritime traffic.
 
 (2) A harbourmaster may exercise the powers under subsection (1) with the assistance of any persons and equipment the harbourmaster reasonably considers necessary in the circumstances.
@@ -1172,6 +1198,9 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
 <details><summary>Amendment history</summary>
 
 - Section 33F: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33F(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33F(1)(h): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33F(1)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33F(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1188,7 +1217,7 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
 
 #### 33G Enforcement officers, Police, and authorised regional council officials
 
-For the purpose of ensuring maritime safety or enforcing navigation bylaws, and regulations and rules made under this Act relating to maritime safety,—
+For the purpose of ensuring maritime safety or enforcing secondary legislation (including bylaws) made under this Act relating to maritime safety,—
 
 - (a) the regional council may appoint enforcement officers and honorary enforcement officers:
 - (b) enforcement officers, and constables, may exercise the powers of a harbourmaster set out in [section 33F(1)(a), (b), (g), (h), and (i)](#DLM5689793):
@@ -1201,6 +1230,7 @@ For the purpose of ensuring maritime safety or enforcing navigation bylaws, and 
 <details><summary>Amendment history</summary>
 
 - Section 33G: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33G: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1443,11 +1473,24 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 
 (4) Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document for an offence against subsection (1) may be filed within 12 months of the time when the matter to which the charging document relates arose.
 
+(5) Regulations under subsection (2) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 66 [ss 683](../1974/66-local-government-act-1974.md#DLM423801), [698](../1974/66-local-government-act-1974.md#DLM424270), [699](../1974/66-local-government-act-1974.md#DLM424273)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 33N: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33N(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1466,11 +1509,24 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 - (a) proceeded against for the offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
 - (b) served with an infringement notice.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 66 [ss 699A](../1974/66-local-government-act-1974.md#DLM424275), [699B](../1974/66-local-government-act-1974.md#DLM424281)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 33O: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33O(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1720,11 +1776,43 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - (b) launching ramps; and
 - (c) other launching facilities.
 
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) bylaws under subsection (4):
+- (b) regulations under subsection (5).
+
+(8) However, [section 161A(4)](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 applies if the bylaws are made by the Minister of Local Government and the Minister is the territorial authority for the part of New Zealand to which the bylaws apply.
+
 1974 No 66 [s 650I](../1974/66-local-government-act-1974.md#DLM423547)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4) unless [section 161A](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 applies** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on their website |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 33W: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33W(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33W(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33W(8): amended, on 28 October 2021, by [regulation 47](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526021) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -1899,7 +1987,23 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - (c) water craft solely powered by sail:
 - (d) the operators, crew, and passengers of river rafts, other manually powered water craft, and water craft solely powered by sail.
 
+(3) Maritime rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1943,6 +2047,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - Section 36(1)(za): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(zb): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(2): replaced, on 23 October 2013, by [section 9(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1952,24 +2057,37 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 (1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make maritime rules for any purpose for which the Minister may make maritime rules under this Part.
 
-(2) Any maritime rule or any amendment to a maritime rule made by Order in Council must (despite [section 448(2)](#DLM338867)) be notified and made available in accordance with sections 448(2) and [449](#DLM338868) as if the Minister had made the rule or the amendment to the rule.
+(2) An order under this section—
 
-(2A) An Order in Council—
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) is not to be drafted by the PCO under [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (2) and [sections 448(2)](#DLM338867) and [449](#DLM338868) of this Act); and
-- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+(2A) *\[Repealed\]*
 
 (3) To avoid doubt,—
 
 - (a) the Governor-General may amend or revoke any maritime rule made by the Minister (as if the Governor-General had made the rule):
 - (b) the Minister may amend or revoke any maritime rule made by the Governor-General (as if the Minister had made the rule).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 23 October 2013, by [section 10](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698723) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 36A(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 36A(2A): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 36A(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36A(2A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1982,9 +2100,47 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - (a) such rules are necessary to alleviate or minimise any risk of the death of or a serious injury to any person, or of damage to any property; and
 - (b) it is not practicable in the circumstances of the particular case for the Minister to make maritime rules to effectively alleviate or minimise the risk concerned.
 
-(2) The Minister may revoke any emergency maritime rule and the revocation shall be notified as if it were an emergency rule.
+(2) The Minister may revoke any emergency maritime rule.
+
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) emergency maritime rules under subsection (1):
+- (b) a revocation under subsection (2).
+
+(4) If the Director is of the opinion that, because of reasons of safety or because of the imminence of the threat to the marine environment, it is impracticable to publish immediately an emergency maritime rule or revocation under that Act, the Director must give a copy of it to the persons (if any) whom the Director considers appropriate.
+
+(5) An emergency maritime rule or revocation to which subsection (4) applies—
+
+- (a) has effect only in relation to a person to whom it has been given under subsection (4); and
+- (b) comes into force in relation to that person immediately after it is given to the person (even if it is not yet published).
+
+(6) For the purposes of subsection (4), a rule or revocation may be given in any way the Director considers appropriate.
 
 1990 No 98 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM335697"></a>
 
@@ -2659,7 +2815,7 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 - (a) must be treated as such a certificate or certified copy; and
 - (b) is conclusive evidence of the sufficiency of the authority of the person who signed the document.
 
-(5) After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice in the *Gazette*, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
+(5) After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
 
 (6) Without limiting subsection (5), the notice given under subsection (5) must—
 
@@ -2668,11 +2824,25 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 - (c) specify the maximum period permitted between the date on which a certificate of compliance is issued and the date by which a test result must be obtained, and must require a certificate of compliance to specify the date on which the certificate of compliance was issued:
 - (d) require a certificate of compliance to include a statement to the effect that the device is being maintained in accordance with the manufacturer's specifications.
 
+(7) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1998 No 110 [s 75A](../1998/110-land-transport-act-1998.md#DLM434846)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 40P: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40P(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40P(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4411,9 +4581,22 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 (2) The limits notified in accordance with subsection (1), may, in the absence of proof to the contrary, be taken in any proceedings to be the current limits.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 23 October 2013, by [section 28](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698839) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6054,7 +6237,19 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 
 (4) Nothing in this section limits the provisions of [section 201](#DLM336915) or [section 204](#DLM336921).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1952 No 49 s 375; 1990 No 121 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6068,6 +6263,7 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 - Section 191(3)(c): amended, on 23 October 2013, by [section 35(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(d): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3A): inserted, on 23 October 2013, by [section 35(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6223,9 +6419,22 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 (3) [Sections 191(3) to 197](#DLM336772) apply with all necessary modifications to regulations made under this section.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 197A: inserted, on 8 September 2017, by [section 86(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 197A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6514,7 +6723,19 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 
 (2) Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, or maritime products, or with respect to the same class of person, ship, or maritime product in different circumstances.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6525,6 +6746,7 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 - Section 201(1)(d): amended, on 19 December 1998, by [section 3](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18078) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 - Section 201(1)(d)(i): amended, on 16 December 2017, by [section 35(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 201(1)(d)(ii): amended, on 16 December 2017, by [section 35(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 201(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6704,7 +6926,25 @@ then, in any proceedings, the certificate shall, in the absence of proof to the 
 
 #### 214 Commencement
 
-[Sections 215 to 220](#DLM336937) and [Schedule 6](#DLM339937) shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(1) [Sections 215 to 220](#DLM336937) and [Schedule 6](#DLM339937) shall come into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 214(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM336937"></a>
 
@@ -6798,7 +7038,25 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 #### 221 Commencement of provisions relating to marine pollution
 
-[Sections 222](#DLM336955) and [224](#DLM337263), [Parts 19 to 27](#DLM337264), and [sections 469](#DLM339202), [470](#DLM339203), [471(2)](#DLM339204), [472](#DLM339205), [473](#DLM339206), [474](#DLM339207), [475(2)](#DLM339208), [476 to 481](#DLM339209), [484](#DLM339226), [485(2)](#DLM339227), and 485(4), and [Schedule 7](#DLM339994) shall come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be so appointed by 1 or more Orders in Council for different provisions and different purposes.
+(1) [Sections 222](#DLM336955) and [224](#DLM337263), [Parts 19 to 27](#DLM337264), and [sections 469](#DLM339202), [470](#DLM339203), [471(2)](#DLM339204), [472](#DLM339205), [473](#DLM339206), [474](#DLM339207), [475(2)](#DLM339208), [476 to 481](#DLM339209), [484](#DLM339226), [485(2)](#DLM339227), and 485(4), and [Schedule 7](#DLM339994) shall come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be so appointed by 1 or more Orders in Council for different provisions and different purposes.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 221(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM336955"></a>
 
@@ -6948,7 +7206,19 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - (a) that any specified international convention, protocol, or agreement relating to the protection of the marine environment from pollution, to which New Zealand is a party, shall be a marine protection convention for the purposes of this Part and [Parts 19 to 27](#DLM337264), or such of them (or their provisions) as may be specified in the order:
 - (b) that any specified amendment to, or revision of, any such instrument shall form part of that instrument for any such purposes.
 
+(5) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 14 s 2; 1980 No 53 s 2; 1990 No 34 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6964,6 +7234,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - Section 222(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **regional council** or **council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9417,12 +9688,25 @@ In this Part, unless the context otherwise requires,—
 - (b) the recipient must make all reasonable efforts to recover those costs from that person:
 - (c) payments may be made on an interim or periodic basis; and each time it recovers money from the person who caused the oil spill, the recipient must pay the Fund a proportionate amount.
 
+(3) An order under subsection (1)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 331(1)(c): substituted, on 9 June 1999, by [section 33(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30586) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(1)(ca): inserted, on 9 June 1999, by [section 33(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30586) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(1)(e): substituted, on 9 June 1999, by [section 33(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30586) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(2): added, on 9 June 1999, by [section 33(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30586) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 331(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9475,7 +9759,25 @@ In this Part, unless the context otherwise requires,—
 - (a) require returns to be made by the persons by whom any levy is payable; and
 - (b) prescribe requirements and conditions relating to the making of such returns.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 14 s 29B; 1977 No 130 s 3; 1990 No 98 [ss 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [42D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 333(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM337854"></a>
 
@@ -9670,7 +9972,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 **regulated New Zealand ship** means a regulated oil tanker or a regulated ship that is a New Zealand ship
 
-**regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council
+**regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council (*see* subsection (3))
 
 **regulated ship** means a New Zealand or foreign ship of 400 gross tonnage or more other than a regulated oil tanker
 
@@ -9680,6 +9982,18 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 - (b) where the tonnage cannot be ascertained under paragraph (a), means the gross tonnage calculated in accordance with the tonnage measurement regulations contained in Annex I of the International Convention on Tonnage Measurement of Ships, 1969.
 
 (2) In the Civil Liability Convention, **ship** means any sea-going vessel and seaborne craft of any type whatsoever constructed or adapted for the carriage of oil in bulk as cargo, provided that a ship capable of carrying oil and other cargoes shall be regarded as a ship only when it is actually carrying oil in bulk as cargo and during any voyage following such carriage unless it is proved that it has no residues of such carriage of oil in bulk aboard.
+
+(3) An order made for the purpose of the definition of regulated oil tanker in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9694,9 +10008,11 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 - Section 342(1) **pollution damage**: substituted, on 25 June 1999, by [section 3(4)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342(1) **pollution damage**: amended, on 23 October 2013, by [section 54(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342(1) **regulated offshore installation**: repealed, on 23 October 2013, by [section 54(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **regulated oil tanker**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 342(1) **regulated ship**: replaced, on 23 October 2013, by [section 54(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342(1) **tonnage** paragraph (b): substituted, on 25 June 1999, by [section 3(5)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342(2): inserted, on 15 June 2018, by [section 10(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028271) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 342(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9791,7 +10107,19 @@ the maximum amount for which the owner is liable under [section 345](#DLM338112)
 
 (6) The liability limits for pollution damage, other than oil pollution damage from CLC ships, are specified in [Part 7](#DLM335788).
 
+(7) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 14 ss 31(3), (4), 32(3), (4)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9804,6 +10132,7 @@ the maximum amount for which the owner is liable under [section 345](#DLM338112)
 - Section 347(5): substituted, on 25 June 1999, by [section 4(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426682) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 347(5): amended, on 23 October 2013, by [section 55(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(6): replaced, on 23 October 2013, by [section 55(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 347(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10317,7 +10646,19 @@ The International Oil Pollution Fund and the Supplementary Fund are legal entiti
 
 (2) A maximum amount of liability fixed by this section applies to the total liability incurred on each distinct occasion, and applies in respect of each distinct occasion without regard to any liability incurred on another occasion.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 14 s 49(6)–(8)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -10330,6 +10671,7 @@ The International Oil Pollution Fund and the Supplementary Fund are legal entiti
 - Section 373(2): amended, on 15 June 2018, by [section 16(4)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 373(2): amended, on 15 June 2018, by [section 16(4)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 373(2): amended, on 15 June 2018, by [section 16(4)(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 373(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10584,12 +10926,25 @@ Where any person has received compensation from the International Oil Pollution 
 - (a) crude oil, namely, any liquid hydrocarbon mixture occurring naturally in the earth, whether or not treated to render it suitable for transportation; and includes crude oils from which certain distillate fractions have been removed (topped crudes) or to which certain distillate fractions have been added (spiked or reconstituted crudes):
 - (b) fuel oil, namely, heavy distillates or residues from crude oil, or blends of such materials, intended for use as a fuel for the production of heat or power of a quality equivalent to or heavier than the American Society for Testing and Materials’ Specification for Number Four Fuel Oil (Designation D396-69).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 385(1): amended, on 15 June 2018, by [section 26(1)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 385(1): amended, on 15 June 2018, by [section 26(1)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 385(1A): inserted, on 15 June 2018, by [section 26(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 385(2): amended, on 15 June 2018, by [section 26(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10876,7 +11231,29 @@ The owner and person in charge of a regulated offshore installation each commits
 
 (2) Nothing in subsection (1) limits any other provision of this Act that empowers the making of marine protection rules.
 
+(3) Marine protection rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 386(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM338335"></a>
 
@@ -10914,7 +11291,23 @@ The owner and person in charge of a regulated offshore installation each commits
 
 (6) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
+(7) Marine protection rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -10923,6 +11316,7 @@ The owner and person in charge of a regulated offshore installation each commits
 - Section 387(4): amended, on 1 October 2014, by [section 98](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644526) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 387(4A): inserted, on 1 January 2020, by [section 6(2)](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212431) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
 - Section 387(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 387(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10930,7 +11324,7 @@ The owner and person in charge of a regulated offshore installation each commits
 
 #### 388 Marine protection rules in relation to harmful and other substances
 
-The Minister may from time to time make marine protection rules for all or any of the following purposes:
+(1) The Minister may from time to time make marine protection rules for all or any of the following purposes:
 
 - (a) the substances that are harmful substances for the purposes of [section 225](#DLM337265):
 - (b) the substances that are noxious liquid substances for the purposes of [section 225](#DLM337265):
@@ -10957,25 +11351,28 @@ The Minister may from time to time make marine protection rules for all or any o
 - (m) the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
 - (n) prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
 
+(2) Marine protection rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
-- Section 388(a): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(b): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(c): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(ca): inserted, on 23 October 2013, by [section 64](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698940) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 388(ca): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(d): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(e): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(f): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(g): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(h): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(i): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 388(j): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(k): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(l): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(l): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 388(m): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 388(n): inserted, on 8 September 2017, by [section 86(10)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 388(1)(a): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(b): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(c): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(ca): inserted, on 23 October 2013, by [section 64](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698940) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 388(1)(ca): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(d): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(e): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(f): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(g): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(h): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(i): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(1)(j): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(k): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(l): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(l): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(1)(m): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(1)(n): inserted, on 8 September 2017, by [section 86(10)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 388(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11002,6 +11399,22 @@ The Minister may from time to time make marine protection rules for all or any o
 
 (2) The Minister shall, before making any marine protection rules under subsection (1), consult with such other Ministers as he or she considers appropriate having regard to the particular subject matter of the proposed rules.
 
+(3) Marine protection rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 389(1)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -11011,6 +11424,7 @@ The Minister may from time to time make marine protection rules for all or any o
 - Section 389(1)(g): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 389(1)(ga): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 389(1)(gb): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11031,10 +11445,27 @@ The Minister may from time to time make marine protection rules for all or any o
 
 (2) The Minister may from time to time make marine protection rules to provide for such other matters as are contemplated by or necessary for giving full effect to the provisions of [Parts 18 to 26A](#DLM336953) and for the due administration thereof.
 
+(3) Marine protection rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 390(1)(c): amended, on 1 October 2014, by [section 99](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644527) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 390(2): amended, on 23 October 2013, by [section 65(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698941) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11044,24 +11475,37 @@ The Minister may from time to time make marine protection rules for all or any o
 
 (1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make marine protection rules for any purpose for which the Minister may make marine protection rules under this Part.
 
-(2) Any marine protection rule or any amendment to a marine protection rule made by Order in Council must (despite [section 448(2)](#DLM338867)) be notified and made available in accordance with sections 448(2) and [449](#DLM338868) as if the Minister had made the rule or the amendment to the rule.
+(2) An order under this section—
 
-(2A) An Order in Council—
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) is not to be drafted by the PCO under section 67(d)(i) of that Act.
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (2) and [sections 448(2)](#DLM338867) and [449](#DLM338868) of this Act); and
-- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+(2A) *\[Repealed\]*
 
 (3) To avoid doubt,—
 
 - (a) the Governor-General may amend or revoke any marine protection rule made by the Minister (as if the Governor-General had made the rule):
 - (b) the Minister may amend or revoke any marine protection rule made by the Governor-General (as if the Minister had made the rule).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 390A: inserted, on 23 October 2013, by [section 66](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698942) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 390A(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 390A(2A): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 390A(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 390A(2A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11074,9 +11518,47 @@ The Minister may from time to time make marine protection rules for all or any o
 - (a) such rules are necessary to alleviate or minimise any damage to the marine environment or threat of imminent damage to the marine environment; and
 - (b) it is not practicable in the circumstances of the particular case for the Minister to make rules to effectively eliminate or alleviate the damage or threat of damage to the marine environment.
 
-(2) The Minister may revoke any emergency marine protection rule and the revocation shall be notified as if it were an emergency rule.
+(2) The Minister may revoke any emergency marine protection rule.
+
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) emergency marine protection rules under subsection (1):
+- (b) a revocation under subsection (2).
+
+(4) If the Director is of the opinion that, because of reasons of safety or because of the imminence of the threat to the marine environment, it is impracticable to publish immediately an emergency maritime protection rule or revocation under that Act, the Director must give a copy of it to the persons (if any) whom the Director considers appropriate.
+
+(5) An emergency marine protection rule or revocation to which subsection (4) applies—
+
+- (a) has effect only in relation to a person to whom it has been given under subsection (4); and
+- (b) comes into force in relation to that person immediately after it is given to the person (even if it is not yet published).
+
+(6) For the purposes of subsection (4), a rule or revocation may be given in any way the Director considers appropriate.
 
 1990 No 98 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 391(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 391(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 391(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 391(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 391(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM338340"></a>
 
@@ -11141,12 +11623,25 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 
 (3) Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, offshore installations, pipelines, marine protection products, or other property or with respect to the same class of person, ship, offshore installation, pipeline, marine protection product, or other property in different circumstances.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 394(1)(f)(i): amended, on 1 April 2021, by [section 39(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)(f)(ii): amended, on 1 April 2021, by [section 39(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)(h)(i): amended, on 1 April 2021, by [section 39(3)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)(h)(ii): amended, on 1 April 2021, by [section 39(4)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12328,7 +12823,19 @@ whether the direction has been given or the appointment has been made before the
 - (f) provide for, or allow the fixing of, a discount for early payment of any fee or charge as a penalty for late payment, or both:
 - (g) prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -12338,6 +12845,7 @@ whether the direction has been given or the appointment has been made before the
 - Section 445(3)(e): amended, on 23 October 2013, by [section 76(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)(f): amended, on 23 October 2013, by [section 76(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)(g): amended, on 23 October 2013, by [section 76(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12345,7 +12853,7 @@ whether the direction has been given or the appointment has been made before the
 
 #### 445A Text of certain marine protection conventions
 
-The Governor-General may by Order in Council—
+(1) The Governor-General may by Order in Council—
 
 - (a) set out the English texts of the following agreements as adopted by New Zealand:
   - (i) International Convention on Civil Liability for Bunker Oil Pollution Damage done at London on 23 March 2001 (**Bunker Oil Convention**):
@@ -12354,9 +12862,22 @@ The Governor-General may by Order in Council—
   - (iv) Protocol Relating to Intervention on the High Seas in Cases of Pollution by Substances other than Oil done at London on 2 November 1973 (**Intervention Protocol**):
 - (b) keep the texts of those agreements up to date.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 445A: inserted, on 23 October 2013, by [section 77](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698951) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12411,27 +12932,23 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - (b) contain a statement specifying the objective of the rule and the extent of any consultation under this Act; and
 - (c) set out fully the requirements of the rule, except where by reason of size or length certain information is incorporated in the rule by reference under [section 452](#DLM338874).
 
-(2) If a rule is made under this Act (except for a rule made by an Order in Council under [section 36A(1)](#DLM5689900) or [390A(1)](#DLM5693057)),—
-
-- (a) notice of the making of the rule must be given by the Authority in the *Gazette*; and
-- (b) the rule must be made available by the Authority for purchase by members of the public at a reasonable price; and
-- (c) the notice must specify a place where the rule is available for inspection free of charge and for purchase.
+(2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
-(4) Every rule made under [section 37](#DLM335696) or [section 391](#DLM338339) by the Director shall come into force on the date of its notification in the *Gazette*.
+(4) *\[Repealed\]*
 
-(5) Subsections (2) and (4) are subject to [section 449](#DLM338868).
+(5) *\[Repealed\]*
 
 1990 No 98 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 448(1)(a): replaced, on 23 October 2013, by [section 80(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698960) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 448(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 448(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 448(3): repealed, on 23 October 2013, by [section 80(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698960) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 448(4): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 448(5): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 448(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 448(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12439,11 +12956,13 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 #### 449 Notification of emergency rules in certain circumstances
 
-(1) Where for reasons of safety, or because of the imminence of the threat to the marine environment, as the case may be, it is in the opinion of the Director impracticable to give notice in the *Gazette* under [section 448(2)](#DLM338867) of a rule made under [section 37](#DLM335696) or [section 391](#DLM338339) by the Director, the Director may notify such persons as he or she considers appropriate of the making of the rule and such rule shall immediately upon such notification come into force in respect of any person or persons notified and in respect of that person or those persons only.
+<details><summary>Amendment history</summary>
 
-(2) Notification may be given by the Director under subsection (1) by telephone, facsimile, or such other manner as the Director considers appropriate.
+- Section 449: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-1990 No 98 [s 35(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM338869"></a>
 
@@ -12469,7 +12988,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (2A) Except as otherwise expressly provided, where a rule applies to ships, it applies to New Zealand ships wherever they may be.
 
-(3) The commencement of any rule may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
+(3) The commencement of any rule may be wholly suspended until it is applied by the Minister by notice (*see* subsection (9)).
 
 (4) A rule made under this Act may—
 
@@ -12480,28 +12999,39 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (5A) *\[Repealed\]*
 
-(6) A rule made under this Act (except for a rule made by an Order in Council under [section 36A(1)](#DLM5689900) or [390A(1)](#DLM5693057))—
-
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [sections 448(2)](#DLM338867) and [449](#DLM338868) of this Act).
+(6) *\[Repealed\]*
 
 (7) So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
 (8) Notwithstanding [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister shall not delegate his or her power to make rules under this Act.
 
+(9) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 28(2)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 451(1): amended, on 23 October 2013, by [section 81(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(2): replaced, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(2A): inserted, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 451(4): replaced, on 23 October 2013, by [section 81(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(4)(b): amended, on 1 April 2021, by [section 44](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290378) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 451(5): amended, on 9 June 1999, by [section 36(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5A): repealed, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 451(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 451(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 451(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 451(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12543,9 +13073,9 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - (e) the place where, or the person from whom, the material can be purchased; and
 - (f) if copies of the material are available in other ways, the details of where or how the material can be accessed or obtained.
 
-(7) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+(7) [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-(8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+(8) Nothing in [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 (9) Subsections (1) to (8) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
 
@@ -12556,6 +13086,8 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - Section 452: replaced, on 23 October 2013, by [section 82](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698962) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 452(1)(c)(iii): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 452(5): amended, on 16 December 2017, by [section 38](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028330) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 452(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 452(8): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 452(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
@@ -16025,23 +16557,29 @@ Any provision in a navigation bylaw that was made under Part 43 of the Local Gov
 
 The Marine Safety Charges Regulations 2000 are to be treated as having been made under section 191 of the principal Act as amended by this Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maritime Transport Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maritime Transport Act 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 97](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507304)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 3](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290387)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
