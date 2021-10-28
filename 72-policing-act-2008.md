@@ -9,17 +9,17 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 16 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the New Zealand Police.
 
@@ -376,11 +376,11 @@ SR 1992/14 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 “*English form*
 
-“I, \[*name*\], swear that I will faithfully and diligently serve Her (*or* His) Majesty \[*specify the name of the reigning Sovereign*\], Queen (*or* King) of New Zealand, her (*or* his) heirs and successors, without favour or affection, malice or ill-will. While a constable I will, to the best of my power, keep the peace and prevent offences against the peace, and will, to the best of my skill and knowledge, perform all the duties of the office of constable according to law. So help me God.
+“I, \[*name*\], swear that I will faithfully and diligently serve His (*or* Her) Majesty \[*specify the name of the reigning Sovereign*\], King (*or* Queen) of New Zealand, his (*or* her) heirs and successors, without favour or affection, malice or ill-will. While a constable I will, to the best of my power, keep the peace and prevent offences against the peace, and will, to the best of my skill and knowledge, perform all the duties of the office of constable according to law. So help me God.
 
 *“Māori form*
 
-“Tēnei au, a \[*ingoa*\], e kī taurangi nei, ka rato pirihonga, urupū hoki ahau i Te Arikinui, a \[*tohua te ingoa o te Arikinui kei runga i te torona*\], Kuini (Kīngi *rānei*) o Niu Tīreni, me ōna uri whakaheke, i roto i te kore tautoko, kore aroha rānei, kore mahi kino, kore whakaaro kino rānei. I ahau e pirihimana ana ka pōkaikaha ahau ki te hohou i te rongo me te kaupare atu i ngā mahi kotikoti i te rongo, ā, i roto i ōku tino pūkenga me ōku mōhio, ka whakatutuki i ngā mahi kua whakaritea hei mahi mā te pirihimana e ai ki te ture. Nō reira, āwhina mai i ahau e te Atua.”
+“Tēnei au, a \[*ingoa*\], e kī taurangi nei, ka rato pirihonga, urupū hoki ahau i Te Arikinui, a \[*tohua te ingoa o te Arikinui kei runga i te torona*\], Kīngi (Kuini *rānei*) o Niu Tīreni, me ōna uri whakaheke, i roto i te kore tautoko, kore aroha rānei, kore mahi kino, kore whakaaro kino rānei. I ahau e pirihimana ana ka pōkaikaha ahau ki te hohou i te rongo me te kaupare atu i ngā mahi kotikoti i te rongo, ā, i roto i ōku tino pūkenga me ōku mōhio, ka whakatutuki i ngā mahi kua whakaritea hei mahi mā te pirihimana e ai ki te ture. Nō reira, āwhina mai i ahau e te Atua.”
 
 (2) Before administering the constable's oath under this section, the Commissioner or person authorised by the Commissioner to administer the oath must be satisfied that the Police employee is—
 
@@ -388,6 +388,12 @@ SR 1992/14 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (b) capable of exercising the powers of a constable.
 
 1958 No 109 [s 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): editorial changes made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM1102206"></a>
 
@@ -451,15 +457,28 @@ If an authorised officer is, under [section 24(1)(a)](#DLM1102208) or under [sec
 - (b) add a new policing role and specify powers in relation to it:
 - (c) omit a specified policing role.
 
-(2) An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 (3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 27(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 27(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 27(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 27(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
@@ -469,17 +488,13 @@ If an authorised officer is, under [section 24(1)(a)](#DLM1102208) or under [sec
 
 #### 27A Orders are confirmable instruments
 
-The explanatory note of an Order in Council made under [section 27(1)](#DLM1102211) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 27A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 27A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1102212"></a>
 
@@ -1595,11 +1610,27 @@ The Minister may recommend a regulation under [section 102A(a)](#DLM7027809) onl
 
 (2) Regulations made under this Act may authorise the Commissioner, as he or she thinks fit in the circumstances specified in those regulations, to exempt, waive, or refund the whole or any part of a fee or charge prescribed by regulations made under this Act.
 
+(3) If regulations authorise the Commissioner to grant exemptions, waivers, or refunds referred to in subsection (2),—
+
+- (a) an instrument granting an exemption or a waiver or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
 2009 No 51 [s 395](../2009/51-immigration-act-2009.md#DLM1441226)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the regulations under which it is made | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 79G: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+- Section 79G(3): inserted, on 28 October 2021, by [regulation 101](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506223) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -2121,7 +2152,7 @@ The annual report of the Police required under [section 43](../1989/44-public-fi
 
 #### 102 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing crests, badges, emblems, designs, logograms, or other distinguishing articles used, worn, or carried by any Police employee while on duty:
 - (b) prescribing the information and things relating to a Police employee that the evidence of identity and authority provided to him or her under [section 96(1)](#DLM1102334) must state or bear:
@@ -2132,20 +2163,67 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (e) providing for matters relating to the governance and conduct of Police employees outside New Zealand, whether as part of an overseas operation within the meaning of [section 86](#DLM1102314) or as an employee within the meaning of [section 91](#DLM1102322):
 - (f) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 102(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM7027809"></a>
 
 #### 102A Regulations relating to cost recovery
 
-The Governor-General may, by Order in Council,—
+(1) The Governor-General may, by Order in Council,—
 
 - (a) on the recommendation of the Minister made after due consultation in accordance with [section 79D](#DLM7027805), make regulations prescribing fees or charges for specified demand services in accordance with the provisions of [Part 4A](#DLM7027800):
 - (b) make regulations prescribing the time when a fee or charge prescribed under this Act becomes payable:
 - (c) make regulations providing for exemptions from, or waivers or refunds of, any fee or charge prescribed under this Act, in whole or in part, in any class of case:
 - (d) make regulations authorising the Commissioner, as he or she thinks fit in the circumstances specified in those regulations, to exempt, waive, or refund the whole or any part of a fee or charge prescribed by regulations made under this Act.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) If the regulations authorise the granting of an exemption, a waiver, or a refund under subsection (1)(d),—
+
+- (a) the instrument by which the exemption, waiver, or refund is granted is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 102A: inserted, on 8 November 2016, by [section 5](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117727) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+- Section 102A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 102A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3560,21 +3638,27 @@ Definition of **police officer** in [regulation 2](../../../secondary-legislatio
 
 #### Police (United Nations) Regulations 1964 (SR 1964/124)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Policing Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Policing Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 101](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506223)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -3599,8 +3683,6 @@ Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-201
 [Policing (Constable’s Oaths Validation) Amendment Act 2013](../2013/90-policing-constables-oaths-validation-amendment-act-2013.md#DLM5641901) (2013 No 90)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 336](../2012/24-search-and-surveillance-act-2012.md#DLM2137147)
 
