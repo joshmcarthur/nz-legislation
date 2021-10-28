@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Geospatial Position Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/155/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/155/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2019
+**Version as at:** 28 October 2021
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 10th day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -110,16 +110,26 @@ SR 1993/354 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent practicable, any persons considered by the chief executive to be representative of the classes of persons likely to be substantially affected by the circular.
 
-(4) The chief executive must publish, on an Internet site maintained by or on behalf of the Ministry,—
-
-- (a) notice of the issue, amendment, or revocation of a circular; and
-- (b) an up-to-date version of the circular.
+(4) A circular issued under subclause (1) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 SR 1993/354 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on a website maintained by, or on behalf of, the maker |  |
+|  | • if a circular is amended, publish an up to date version of it as amended |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1)(d): amended, on 10 January 2019, by [regulation 4](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140676) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+- Regulation 6(4): replaced, on 28 October 2021 by [regulation 39](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509167) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -361,84 +371,28 @@ In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7330560"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 October 2017, revoke and replace the [Fisheries (Satellite Vessel Monitoring) Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) (the **former regulations**).
-
-These regulations update terminology used in the former regulations and replace some requirements. In particular, these regulations replace a requirement to use automated location communicators with a requirement to use geospatial position reporting devices. The new requirement applies to New Zealand fishing vessels, foreign licensed fishing vessels, registered fish carriers, other vessels used in commercial fishing, and land-based fishing operations.
-
-Under the former regulations, only some fishing vessels were required to provide the Ministry for Primary Industries (the **Ministry**) with detailed position reporting. For example, vessels over 28 m long or vessels used in the orange roughy or scampi fisheries had to carry and use automated location communicators, but the requirement did not apply to many smaller vessels and did not apply at all to land-based commercial fisheries. The position of events will be recorded automatically and securely transmitted to an agreed standard. This information will provide verification of fishing activity location for all commercial fishers. These regulations also include provision for situations where equipment malfunctions.
-
-*[Regulation 1](#DLM7330506)* relates to the Title.
-
-*[Regulation 2](#DLM7330508)* provides that the regulations come into force on 1 October 2017. However, provisions in *[Schedule 1](#DLM7329757)* enable vessels to comply with the applicable requirements in either the former regulations or these regulations during the period between 1 October 2017 and 31 March 2018, except vessels that have an overall length that exceeds 28 m and are being used in fishing with a trawl net. The latter vessels must comply with these regulations on and from 1 October 2017.
-
-*[Regulation 3](#DLM7330510)* defines certain terms used in the regulations.
-
-*[Regulation 4](#DLM7329786)* provides that the transitional, savings, and related provisions set out in *[Schedule 1](#DLM7329757)* have effect according to their terms.
-
-*[Regulation 5](#DLM7329766)* replaces [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations and specifies the vessels and persons required to carry and operate a geospatial position reporting device. A device must be carried and operated by—
-
-- New Zealand fishing vessels (without the exceptions in the former regulations):
-- foreign licensed fishing vessels:
-- registered fish carriers:
-- other vessels used for commercial fishing:
-- commercial fishers who fish without a vessel (for example, fishing inshore without a vessel for eel, rock lobster, or paua).
-
-*[Regulation 6](#DLM7329753)* replaces [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations with a similar provision. This regulation empowers the chief executive of the Ministry to issue circulars specifying the standards and requirements that apply to geospatial position reporting devices. Before issuing a circular, the chief executive must consult any persons considered by him or her to be representative of the classes of persons likely to be substantially affected by the circular.
-
-*[Regulation 7](#DLM7329761)* replaces [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations with a similar provision. This regulation provides for the registration of geospatial position reporting devices on application made to the chief executive, but does not carry over the former requirement that the chief executive assess whether the device complies with the relevant technical standards.
-
-*[Regulation 8](#DLM7329777)* replaces [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations with a similar provision. This regulation makes the operator and master of a vessel or fish carrier referred to in *[regulation 5(1)](#DLM7329766)* and every commercial fisher referred to in *regulation 5(2)* responsible for ensuring compliance with the requirements of these regulations.
-
-*[Regulation 9](#DLM7329780)* replaces [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations with a similar provision. This regulation prescribes offences and penalties for specified breaches of the regulations. A person who commits an offence against these regulations is liable on conviction to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for each day during which the offence is continued.
-
-*[Regulation 10](#DLM7239428)* replaces [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations with a similar provision. This regulation provides that a person has a defence to prosecution for an offence against these regulations if the person can prove that the offence occurred as a result of an accident, or a mechanical or technical failure (other than a mechanical or technical failure of a nature that could have been avoided with adequate maintenance), so long as the person acted reasonably in the circumstances.
-
-*[Regulation 11](#DLM7330523)* replaces [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations with a similar provision. This regulation empowers the chief executive to grant an exemption from the obligation to comply with a requirement of these regulations in any case if satisfied that it is unreasonable or impracticable for any person or vessel to comply with the requirement.
-
-*[Regulation 12](#DLM7330525)* revokes the former regulations.
-
-*[Regulation 13](#DLM7329793) and [Schedule 2](#DLM7329746)* consequentially amend 3 fisheries legislative instruments to align them with new terminology and relevant cross-references in these regulations.
-
-*[Schedule 1](#DLM7329757)* contains transitional and savings provisions. That schedule provides that—
-
-- automatic location communicators registered under [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the former regulations must be treated as if they were registered under these regulations:
-- vessels referred to in [regulation 5(1)](#DLM7329766), except vessels that have an overall length that exceeds 28 m and that are being used in fishing with a trawl net, can comply with the applicable requirements in either the former regulations or these regulations during the period 1 October 2017 to 31 March 2018:
-- a fishing vessel or fish carrier that is at sea when these regulations come into force can operate as if the former regulations were still in force, so that there is no need to comply with any new requirements in these regulations until the vessel or carrier returns to port:
-- a commercial fisher who is fishing when these regulations come into force need not comply with these regulations until the end of the fishing trip.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 30 May 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 13 July 2017.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Geospatial Position Reporting) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Geospatial Position Reporting) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 39](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509167)
 
 [Fisheries (Geospatial Position Reporting) Amendment Regulations 2018](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140669) (LI 2018/260)
