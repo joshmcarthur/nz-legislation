@@ -9,17 +9,17 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 18 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -74,8 +74,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) For the purposes of this Act,—
 
-- (a) the Minister of the Crown and department of State responsible for the administration of an enactment that is or forms part of subordinate legislation are the Minister of the Crown and department of State responsible for the administration of the enactment under whose authority the legislation was made; and
+- (a) the Minister of the Crown and department of State responsible for the administration of an enactment that is or forms part of secondary legislation are the Minister of the Crown and department of State responsible for the administration of the enactment under whose authority the legislation was made; and
 - (b) the New Zealand Police is a department of State and the Commissioner of Police is its chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS350034"></a>
 
@@ -95,7 +101,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 #### 5 Prime Minister may enable use of special powers
 
-(1) With the agreement of the Minister of Health, the Prime Minister may, by notice in the *Gazette*, declare that he or she is satisfied that the effects of an outbreak of a stated quarantinable disease (within the meaning of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839)) are likely to disrupt or continue to disrupt essential governmental and business activity in New Zealand (or stated parts of New Zealand) significantly.
+(1) With the agreement of the Minister of Health, the Prime Minister may, by notice, declare that he or she is satisfied that the effects of an outbreak of a stated quarantinable disease (within the meaning of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839)) are likely to disrupt or continue to disrupt essential governmental and business activity in New Zealand (or stated parts of New Zealand) significantly.
 
 (2) Subsection (1) applies whether the outbreak is occurring within New Zealand or overseas.
 
@@ -103,11 +109,11 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 - (a) the day 3 months after its commencement:
 - (b) a day stated in the notice:
-- (c) a day stated for the purpose by the Prime Minister by further notice in the *Gazette*.
+- (c) a day stated for the purpose by the Prime Minister by further notice.
 
 (4) The Prime Minister must not give the notice except on, and after considering, the written recommendation of the Director-General of Health.
 
-(5) As soon as is possible after giving the notice, the Prime Minister must present a copy to the House of Representatives.
+(5) *\[Repealed\]*
 
 (6) While the notice is in force, further notices may be given modifying its effect—
 
@@ -117,6 +123,33 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
   - (ii) by extending its application to the whole of New Zealand.
 
 (7) After the notice expires, a new notice can be given in respect of the same disease.
+
+(8) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(9) If a notice is made under this section,—
+
+- (a) the Prime Minister is the relevant Minister for the purposes of [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019; and
+- (b) the notice must be presented under that section as soon as possible after it is made.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Prime Minister must present it to the House of Representatives as soon as possible after it is made (*see* subsection (9)) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(3)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(5): repealed, on 28 October 2021, by [regulation 72(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508197) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 5(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(9): inserted, on 28 October 2021, by [regulation 72(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508197) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 <a id="DLM404484"></a>
 
@@ -148,7 +181,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 #### 7 Renewal and modification of epidemic notices
 
-(1) With the agreement of the Minister of Health, the Prime Minister may, by notice in the *Gazette* given before an epidemic notice expires, renew that notice.
+(1) With the agreement of the Minister of Health, the Prime Minister may, by notice given before an epidemic notice expires, renew that notice.
 
 (2) The Prime Minister must not give a notice under subsection (1)—
 
@@ -159,15 +192,39 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 - (a) the day 3 months after the commencement of the most recent notice renewing it:
 - (b) a day stated in the most recent notice renewing it:
-- (c) a day stated for the purpose by the Prime Minister by further notice in the *Gazette*.
+- (c) a day stated for the purpose by the Prime Minister by further notice.
 
-(4) As soon as is possible after the giving of a notice under subsection (1), the Prime Minister must present a copy to the House of Representatives.
+(4) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If a notice is made under this section,—
+
+- (a) the Prime Minister is the relevant Minister for the purposes of [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019; and
+- (b) the notice must be presented under that section as soon as possible after it is made.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Prime Minister must present it to the House of Representatives as soon as possible after it is made (*see* subsection (5)) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 28 October 2021, by [regulation 73(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504815) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 7(3)(c): amended, on 28 October 2021, by [regulation 73(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504815) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 7(4): replaced, on 28 October 2021, by [regulation 73(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504815) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 7(5): inserted, on 28 October 2021, by [regulation 73(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504815) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 <a id="DLM404486"></a>
 
 #### 8 Activating other measures while epidemic notice in force
 
-(1) While an epidemic notice is in force (or in the *Gazette* in which an epidemic notice is given), the Prime Minister may, with the agreement of the Minister responsible for the administration of the enactment concerned, by notice in the *Gazette* (stating the name of the quarantinable disease stated in the epidemic notice), state—
+(1) While an epidemic notice is in force (or when making an epidemic notice), the Prime Minister may, with the agreement of the Minister responsible for the administration of the enactment concerned, by notice (stating the name of the quarantinable disease stated in the epidemic notice), state—
 
 - (a) any matter that must be stated in order for action, or a particular action, to be taken under some other enactment referring to an epidemic management notice:
 - (b) any matter that must be stated in order for the application of some other enactment referring to an epidemic management notice, or a provision of such an enactment, to be modified (or modified with a particular effect) by virtue of the giving of the notice:
@@ -180,6 +237,25 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 (2) The Prime Minister must not give a notice under subsection (1) unless satisfied that the effects of the outbreak concerned make it, or are likely to make it, reasonably necessary to do so.
 
 (3) A notice under subsection (1) expires when the epidemic notice concerned expires or is revoked.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 8(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM404487"></a>
 
@@ -195,7 +271,26 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 (1) The chief executive of the department of State responsible for the administration of an enactment affected by an epidemic management notice must keep under review, and keep the Prime Minister and the Minister responsible for the administration of the enactment informed of, the operation of the enactment.
 
-(2) If no longer satisfied that it is necessary to state in the epidemic management notice a matter of a kind described in [section 8(1)](#DLM404486) relating to the enactment, the Prime Minister must, by notice in the *Gazette*, revoke the part of the notice stating the matter (or, as the case requires, the notice).
+(2) If no longer satisfied that it is necessary to state in the epidemic management notice a matter of a kind described in [section 8(1)](#DLM404486) relating to the enactment, the Prime Minister must, by notice, revoke the part of the notice stating the matter (or, as the case requires, the notice).
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Prospective modification of statutory requirements and restrictions
 
@@ -215,6 +310,24 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
   - (ii) by substituting a discretionary power for the requirement or restriction.
 
 (4) Subsection (3) does not limit subsection (1).
+
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 11(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM404491"></a>
 
@@ -250,10 +363,23 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 (6) Subsection (5) does not limit subsection (1).
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 12(3)(c): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 12(3)(c): amended, on 8 August 2014, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 12(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -291,6 +417,24 @@ A modification made by a prospective modification order—
 
 (4) Subsection (3) does not limit subsection (1).
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 14(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM404495"></a>
 
 #### 15 Immediate modification of statutory requirements and restrictions to enable compliance during epidemic
@@ -325,10 +469,23 @@ A modification made by a prospective modification order—
 
 (6) Subsection (5) does not limit subsection (1).
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 15(3)(c): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 15(3)(c): amended, on 8 August 2014, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -356,11 +513,27 @@ Every immediate modification order must be presented to the House of Representat
 
 #### 18 When immediate modification orders disallowed
 
-An immediate modification order is disallowed if, within 6 sitting days after the day on which it was made, the House of Representatives resolves to disallow it.
+(1) An immediate modification order is disallowed if, within 6 sitting days after the day on which it was made, the House of Representatives resolves to disallow it.
+
+(2) A resolution to disallow an immediate modification order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) The Clerk of the House of Representatives must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 7 July 2010, by [section 4](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042005) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+- Section 18(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -392,33 +565,34 @@ An immediate modification order that is disallowed under [section 18](#DLM404499
 
 #### 21 Notice of resolution to disallow immediate modification order
 
-(1) If the House of Representatives resolves to disallow an immediate modification order, the Clerk of the House of Representatives must promptly give written notice of the disallowance to the Prime Minister and the Chief Parliamentary Counsel.
+(1) If the House of Representatives resolves to disallow an immediate modification order, the Clerk of the House of Representatives must promptly give written notice of the disallowance to the Prime Minister.
 
 (2) The notice must show the date on which the resolution was agreed to and be accompanied by the text of the resolution.
 
 (3) The notice is conclusive evidence of the day on which the resolution was agreed to.
 
-(4) The Chief Parliamentary Counsel must arrange for the notice to be printed and published under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) as if it were a regulation.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 21(1): amended, on 7 July 2010, by [section 7](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042009) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
-- Section 21(4): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 21(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM404603"></a>
 
-#### 22 Application of Part 3 of Legislation Act 2012
+#### 22 Application of Part 5 of Legislation Act 2019
 
-An immediate modification order cannot be disallowed under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 if a notice of motion under [section 17](#DLM404498) of this Act to disallow it—
+An immediate modification order cannot be disallowed under [Part 5](../2019/58-legislation-act-2019.md#DLM7298426) of the Legislation Act 2019 if a notice of motion under this Act to disallow it—
 
 - (a) has lapsed; or
 - (b) has not been agreed to.
 
 <details><summary>Amendment history</summary>
 
-- Section 22: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 22: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -495,15 +669,28 @@ While a person’s rights, available remedies or courses of action, or legal sit
 - (a) the effects of COVID-19 have diminished to such an extent that it is no longer necessary to rely on the changes made to the law by this section; or
 - (b) for any other reason arising since the commencement of this section, it is no longer necessary for this section to remain in force.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2021-10-31
 
 [Epidemic Preparedness Act 2006](#DLM404458)
 
 This section and Schedule 2. May be repealed earlier by OIC. (see s 27(2)).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 27(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -565,21 +752,27 @@ This section and Schedule 2. May be repealed earlier by OIC. (see s 27(2)).
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Epidemic Preparedness Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Epidemic Preparedness Act 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 72](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508197), [73](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504815)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
@@ -588,7 +781,5 @@ COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Epidemic Preparedness Amendment Act 2010](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042000) (2010 No 64)
