@@ -9,17 +9,17 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 21 November 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -189,6 +189,24 @@ In this Act, unless the context otherwise requires,—
 - (e) advice as to whether, in its expert opinion, the Minister should recommend that the procedure or treatment be declared an established procedure.
 
 (3) Promptly after providing the Minister with a report under subsection (2), the chairperson of the advisory committee must ensure that the report is published on the Internet.
+
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 6(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM319307"></a>
 
@@ -687,6 +705,24 @@ If the ethics committee cancels an approval, the person who, immediately before 
 
 (3) After the imposition of a moratorium under subsection (1) on a form of assisted reproductive procedure or human reproductive research, the advisory committee must, by a date agreed with the Minister, provide the Minister with information, advice, and, if the committee thinks fit, recommendations on that form of procedure or research.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 24(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM319333"></a>
 
 #### 25 Committee must not consider applications for approvals subject to moratorium
@@ -883,10 +919,29 @@ The Minister must establish a committee to be known as the Advisory Committee on
 
 (3) For the purpose of assisting the advisory committee in the performance of its functions, the Director-General of Health must provide the committee with administrative support.
 
+(4) Guidelines under subsection (1)(aa) or (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on the Internet and in any other publications (if any) that the maker thinks appropriate |  |
+|  | • give public notice of the issue of it by publishing in any publication that the maker considers appropriate for the purpose a notice that states the date and subject matter of it; and the Internet website on which it is published |  |
+|  | • comply with [section 36(2)](#DLM319350) |  |
+|  | Also, the Director-General of Health must ensure that there are: |  |
+|  | • sufficient copies of it available for public inspection, free of charge, at the Head Office of the Ministry of Health during normal office hours |  |
+|  | • sufficient copies of it available, either for distribution free of charge or for purchase at a reasonable price during normal office hours, at places designated by the Director-General of Health |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 35(1)(aa): inserted, on 16 October 2010, by [section 9(1)](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398915) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
 - Section 35(1)(a): amended, on 16 October 2010, by [section 9(2)](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398915) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -901,20 +956,19 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (a) on the basis of a discussion paper or an outline of the proposed guidelines, given interested parties and members of the public a reasonable opportunity to make submissions; and
 - (b) taken any such submissions into account.
 
-(2) When the advisory committee issues guidelines, it must—
+(2) When the advisory committee issues guidelines, it must give copies of them to the Minister, Director-General of Health, ethics committee, and providers.
 
-- (a) give copies of the guidelines to the Minister, the Director-General of Health, to the ethics committee, and to providers; and
-- (b) publish the guidelines on the Internet and in any other publications (if any) that the committee thinks appropriate; and
-- (c) give public notice of the issue of the guidelines by publishing in any publication that it considers appropriate for the purpose a notice that states—
-  - (i) the date and subject matter of the guidelines; and
-  - (ii) the Internet website on which they are published.
+(3) *\[Repealed\]*
 
-(3) As soon as practicable after receiving a copy of guidelines under subsection (2)(a), the Minister must present a copy of those guidelines to the House of Representatives.
+(4) *\[Repealed\]*
 
-(4) The Director-General of Health must ensure that there are—
+<details><summary>Amendment history</summary>
 
-- (a) sufficient copies of guidelines published under this section available for public inspection, free of charge, at the Head Office of the Ministry of Health during normal office hours; and
-- (b) sufficient copies of those guidelines available, either for distribution free of charge or for purchase at a reasonable price during normal office hours, at places designated by the Director-General of Health.
+- Section 36(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM319351"></a>
 
@@ -1690,10 +1744,23 @@ No authorised person, or a person requested to assist an authorised person, or a
 
 (2) Regulations under subsection (1)(a) may be made only on the recommendation of the Minister after the Minister has consulted and received advice from the advisory committee and consulted any other person the Minister thinks fit to consult.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 76(1A): inserted, on 1 November 2008, by [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309) of the Human Tissue Act 2008 (2008 No 28).
 - Section 76(1B): inserted, on 1 November 2008, by [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309) of the Human Tissue Act 2008 (2008 No 28).
+- Section 76(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1916,21 +1983,25 @@ Implant into a human being gametes derived from a foetus, or an embryo that has 
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Human Assisted Reproductive Technology Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Human Assisted Reproductive Technology Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
