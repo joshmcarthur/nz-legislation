@@ -9,17 +9,17 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 19 May 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -41,17 +41,30 @@ This Act is the Auditor Regulation Act 2011.
 
 (3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 July 2012.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2012-07-01
 
 [Auditor Regulation Act 2011](#DLM3230554)
 
 If not brought into force by a previous order, sections 8 to 10 of Part 1, subpart 1 of Part 2 and subpart 2 of Part 2 come into force on 1 July 2012
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): subpart 3 of Part 2 and section 92 brought into force, on 1 February 2012, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md#DLM4115723) of the Auditor Regulation Act Commencement Order 2011 (SR 2011/380).
 - Section 2(2): subpart 5 of Part 2 (except sections 51, 52, and 55), subpart 8 of Part 2, section 91, and sections 93–96 brought into force, on 1 April 2012, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md#DLM4115723) of the Auditor Regulation Act Commencement Order 2011 (SR 2011/380).
 - Section 2(2): subpart 4 of Part 2 and sections 85–88 brought into force, on 1 May 2012, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md#DLM4115723) of the Auditor Regulation Act Commencement Order 2011 (SR 2011/380).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -875,7 +888,7 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 
 #### 32 FMA may prescribe licensing, registration, and other matters
 
-(1) The FMA may, by notice in the *Gazette*,—
+(1) The FMA may, by notice,—
 
 - (a) prescribe the minimum standards for licensing (including standards relating to required competence, qualifications, and experience) that a person must meet in order to be issued with a licence by an accredited body or the FMA; and
 - (b) prescribe the kinds of conditions to which licences—
@@ -891,6 +904,29 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 
 - (a) have general or specific application:
 - (b) differ according to differences in time or circumstance.
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • ensure that an up to date copy of it is published on a website maintained by, or on behalf of, the FMA |  |
+|  | • ensure that an up to date copy of it is made available at the FMA's head office for inspection free of charge and purchase for a reasonable fee |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 32(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3231467"></a>
 
@@ -952,9 +988,9 @@ In prescribing matters under this subpart, the FMA must be guided by the followi
 
 <a id="DLM3231469"></a>
 
-#### 36 FMA must consult before publishing notices
+#### 36 FMA must consult before making notices
 
-(1) Before the FMA publishes a notice in the *Gazette* under [section 32](#DLM3231466), the FMA must consult the following about its proposal for the contents of the notice:
+(1) Before the FMA makes a notice under [section 32](#DLM3231466), the FMA must consult the following about its proposal for the contents of the notice:
 
 - (a) persons who the FMA considers are able to represent the views of auditors who carry out FMC audits (including the Institute); and
 - (b) organisations—
@@ -965,6 +1001,8 @@ In prescribing matters under this subpart, the FMA must be guided by the followi
 
 <details><summary>Amendment history</summary>
 
+- Section 36 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(1)(a): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -973,23 +1011,13 @@ In prescribing matters under this subpart, the FMA must be guided by the followi
 
 #### 37 Other provisions relating to notices under section 32
 
-(1) The FMA must ensure that an up-to-date version of each notice under [section 32](#DLM3231466) is—
-
-- (a) available at all reasonable times on an Internet site maintained by or on behalf of the FMA; and
-- (b) available at the head office of the FMA during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a copy of the notice for a reasonable fee.
-
-(2) Each notice under [section 32](#DLM3231466)—
-
-- (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 37(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 37: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3231471"></a>
 
@@ -1977,10 +2005,39 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 
 (4) Any fee, charge, cost, or other amount payable to the Registrar or the FMA by or under this Act is recoverable by the Registrar or the FMA in any court of competent jurisdiction as a debt due to the Registrar or the FMA.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations authorise the Registrar or the FMA to refund or waive payment of a fee, charge, or cost in relation to any class of persons under subsection (3)(b),—
+
+- (a) the instrument effecting the refund or waiver is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 84(1)(ca): inserted, on 1 July 2015, by [section 23(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765353) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 84(1A): inserted, on 1 July 2015, by [section 23(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765353) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 84(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 84(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2126,7 +2183,13 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 - (a) amend or revoke it:
 - (b) revoke it and replace it with another.
 
-(2) This section does not limit [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+(2) This section does not limit [section 48](../2019/58-legislation-act-2019.md#DLM7298307) of the Legislation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 92(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3701502"></a>
 
@@ -2425,21 +2488,25 @@ Definition of **auditor** in [section 2(1)](https://github.com/joshmcarthur/nz-l
 > - (a) a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
 > - (b) a licensed auditor (within the meaning of section 6 of the Auditor Regulation Act 2011)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Auditor Regulation Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Auditor Regulation Act 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -2450,8 +2517,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665), [128](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Auditor Regulation Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md#DLM4115718) (SR 2011/380)
 
