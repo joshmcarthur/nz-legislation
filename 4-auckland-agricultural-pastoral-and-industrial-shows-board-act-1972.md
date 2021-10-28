@@ -9,17 +9,17 @@ assent: "1972-10-19"
 
 # Auckland Agricultural Pastoral and Industrial Shows Board Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/private/1972/4/en/2016-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/private/1972/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2016
+**Version as at:** 28 October 2021
 
 **Assent:** 20 October 1972
 
 **Commencement:** 20 October 1972
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <a id="DLM107090"></a>
 
@@ -112,7 +112,7 @@ The provisions of the [Agricultural and Pastoral Societies Act 1908](../../publi
 
 #### 7 Constitution of Board
 
-Subject to [section 9](#DLM107511), the Board shall have the constitution set out in [Part 1](#DLM107567) of Schedule 2.
+Subject to [section 9](#DLM107511), the Board shall have the constitution set out in Part 1 of [Schedule 2](#DLM107524).
 
 <a id="DLM107510"></a>
 
@@ -146,7 +146,26 @@ The objects of the Board shall be as follows:
 
 (2) Any alterations or additions so made to the provisions of [Schedule 2](#DLM107524) shall be subject in like manner to alteration.
 
-(3) No such alteration or addition shall come into force until it has been approved by the Minister of Agriculture and Fisheries and notified in the *Gazette*.
+(3) No such alteration or addition shall come into force until it has been approved by the Minister of Agriculture and Fisheries and notified.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9(4): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM107512"></a>
 
@@ -170,13 +189,31 @@ It shall not be necessary for the purchaser or any person to or with whom any sa
 
 #### 13 Bylaws
 
-The Board may from time to time by resolution make bylaws for all or any of the following purposes, that is to say:
+(1) The Board may from time to time by resolution make bylaws for all or any of the following purposes, that is to say:
 
 - (a) for the controlling of admission of persons, animals, or vehicles to any land, building or enclosure comprised in the Board's property:
 - (b) for preventing disorderly or unseemly conduct or behaviour of persons, whether participants, players, or spectators, sideshow men, exhibitors, or patrons in or about the land and buildings comprised in the Board's property:
 - (c) for preventing persons gaining or attempting to gain admission to any land, building, or enclosure comprised in the Board's property without payment of the proper charge payable for admission to such land, building, or enclosure:
 - (d) for the regular and efficient government and management of all buildings and land comprised in the Board's property and for providing for the comfort and convenience of players, participants, spectators, sideshow men, exhibitors, or patrons attending or making use of the said land and buildings:
 - (e) for the safety and preservation of and to prevent injury to the buildings, fences, turf, and all other property vested in the Board.
+
+(2) A bylaw under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM107516"></a>
 
@@ -424,21 +461,25 @@ All those the assets of whatsoever kind of the joint venture between the 2 const
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Auckland Agricultural Pastoral and Industrial Shows Board Act 1972 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Auckland Agricultural Pastoral and Industrial Shows Board Act 1972 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Amendment to the Second Schedule to the Auckland Agricultural Pastoral and Industrial Shows Board Act 1972 (Notice No. MPI 673) (*Gazette* 2016-go6283)
 
