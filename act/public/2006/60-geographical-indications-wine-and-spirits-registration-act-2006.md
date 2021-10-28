@@ -9,17 +9,17 @@ assent: "2006-11-21"
 
 # Geographical Indications (Wine and Spirits) Registration Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 21 November 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -39,17 +39,30 @@ This Act is the Geographical Indications (Wine and Spirits) Registration Act 200
 
 (3) Any provision of this Act that is not already in force on 1 July 2018 comes into force on that date.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC LI 2017/145 2017-07-27
 
 [Geographical Indications (Wine and Spirits) Registration Act 2006](#DLM390755)
 
 Commences the remaining provisions of this Act that have not earlier been brought into force.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(3): the remainder of this Act brought into force, on 27 July 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291053) of the Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017 (LI 2017/145).
 - Section 2(1): section 62 brought into force, on 14 April 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md#DLM1169136) of the Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64).
 - Section 2(3): inserted, on 26 November 2016, by [section 4](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641920) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1334,13 +1347,26 @@ The decision to which an appeal under this Act relates remains in full force pen
 - (a) recover some or all of the costs incurred by the Registrar in performing his or her functions under this Act:
 - (b) recover those costs at a level that provides an incentive to allow registrations of geographical indications to expire if persons interested in the registration no longer find registration beneficial.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2013 No 68 [s 243(2)(b)](../2013/68-patents-act-2013.md#DLM1419619)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 57(1)(ea): inserted, on 26 November 2016, by [section 34(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 57(1)(eb): inserted, on 26 November 2016, by [section 34(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 57(2): inserted, on 26 November 2016, by [section 34(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 57(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 57 compare note: inserted, on 26 November 2016, by [section 34(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 
 </details>
@@ -1600,21 +1626,25 @@ After [section 98](../2002/49-trade-marks-act-2002.md#DLM164694), insert:
 >
 > A registered trade mark is not infringed by the lawful use of a registered geographical indication registered under the Geographical Indications (Wine and Spirits) Registration Act 2006.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Geographical Indications (Wine and Spirits) Registration Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Geographical Indications (Wine and Spirits) Registration Act 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
