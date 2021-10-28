@@ -9,17 +9,17 @@ assent: "2012-04-05"
 
 # Ngāti Manawa Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
@@ -1157,15 +1157,22 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
   - (i) offences for breaches of the regulations or prohibitions; and
   - (ii) fines for committing the offences of up to $1,000 for each offence.
 
-(2) Bylaws made under this section—
+(2) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 28(1): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
-- Section 28(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 28(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1202,6 +1209,8 @@ The purpose of the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM61
 
 (5) Before the Crown carries out an action under subsection (4), it must take reasonable steps to provide for the trustees of Te Rūnanga o Ngāti Manawa to continue to have input into the management of the relevant part of Tāwhiuau by discussing the matter with the trustees of Te Rūnanga o Ngāti Manawa and the new owner, Minister, or department and ensuring that the trustees of Te Rūnanga o Ngāti Manawa's views are taken into account in the discussion.
 
+(6) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
 <details><summary>Amendment history</summary>
 
 - Section 30(2)(b): replaced, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
@@ -1210,6 +1219,7 @@ The purpose of the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM61
 - Section 30(4)(a): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
 - Section 30(4)(b): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
 - Section 30(5): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 30(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1923,7 +1933,7 @@ An undivided half share of the fee simple estate in the Hināmoki Pā site vests
 
 (4) In relation to [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), [sections 18(1)(c) and (d)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548), [19(1)(a)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290549), [20](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290551), [24](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290557), [26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564), [194](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291832), and [342](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292898) apply to the jointly vested sites as if the land were Māori freehold land.
 
-(5) [Section 51](../1991/70-crown-minerals-act-1991.md#DLM5227106) of the Crown Minerals Act 1991 is amended by adding the following subsections:
+(5) [Section 51](../1991/70-crown-minerals-act-1991.md#DLM246398) of the Crown Minerals Act 1991 is amended by adding the following subsections:
 
 > (7) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in section 10 of the Ngāti Whare Claims Settlement Act 2012 and section 10 of the Ngāti Manawa Claims Settlement Act 2012), if the land is registered in the names of Wharepakau and Tangiharuru as tenants in common.
 >
@@ -2789,21 +2799,25 @@ To give effect to Part 7 of the deed of settlement, the Crown (acting by and thr
 | Kani Rangi Park site | *South Auckland Land District - Whakatane District*<br>7.7570 hectares, more or less, being Lots 1, 2, 3, and 4 DP 408130. Part computer freehold register SA39C/765. | Subject to the protective covenant certificate B239929.2 (affects Lot 2 DP 408130).<br>Subject to the right of way in gross over Lots 1 and 2 DP 408130 and shown A and B on DP 408130 in favour of KT1 CO, KT2 CO and NZSF Timber Investments (NO4) Limited to be created.<br>Together with the right of way created by easement instrument 8212199.1 and held in computer interest register 482467 (affects Lot 2 DP 408130).<br>Together with the right of way easement created by easement instrument 8241609.1. |
 | Hināmoki Pā | *South Auckland Land District - Whakatane District*<br>1.0882 hectares, more or less, being Section 1 SO 428393. Part *Gazette* 1984 page 643. |  |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāti Manawa Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāti Manawa Claims Settlement Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
@@ -2814,5 +2828,3 @@ Te Urewera Act 2014 (2014 No 51): [section 129(2)](../2014/51-te-urewera-act-201
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
