@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 28 October 2021
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 29th day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) and [54A](../../../act/public/1992/124-gas-act-1992.md#DLM286538) of the Gas Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy after consultation with the Environmental Risk Management Authority in accordance with section 54(6) of the Gas Act 1992, makes the following regulations.
+Pursuant to [sections 54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) and [54A](../../../act/public/1992/124-gas-act-1992.md#DLM286538) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy after consultation with the Environmental Risk Management Authority in accordance with section 54(6) of the Gas Act 1992, makes the following regulations.
 
 **Regulations**
 
@@ -1973,7 +1973,7 @@ A body specified in [clause 1](#DLM6228818) of Schedule 2A commits an offence an
 
 #### 60 Declared articles not to be offered for sale unless approved
 
-(1) WorkSafe may, by notice in the *Gazette*, declare that particular types or categories of gas appliances or fittings are declared fittings or appliances (in this regulation and [regulations 61](#DLM2695404) and [62](#DLM2695405), **declared articles**).
+(1) WorkSafe may declare that particular types or categories of gas appliances or fittings are declared fittings or appliances (in this regulation and [regulations 61](#DLM2695404) and [62](#DLM2695405), **declared articles**).
 
 (2) A declared article may not be offered for sale in New Zealand unless—
 
@@ -1985,15 +1985,31 @@ A body specified in [clause 1](#DLM6228818) of Schedule 2A commits an offence an
 - (a) the article is not approved under [regulation 61](#DLM2695404) or deemed to be approved under [regulation 62](#DLM2695405); or
 - (b) the article is approved under [regulation 61](#DLM2695404), or deemed to be approved under [regulation 62](#DLM2695405), but all conditions of the approval or deemed approval are not complied with.
 
+(4) A declaration made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 60(1): amended, on 28 October 2021, by [regulation 93(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526116) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 60(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 60(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 60(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 60(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 60(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 60(4): inserted, on 28 October 2021, by [regulation 93(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526116) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -2070,28 +2086,45 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) A prohibition or control under this regulation—
 
-- (a) must be made by notice in the *Gazette* given by WorkSafe; and
-- (b) takes effect on and from the date specified for the purpose in the notice, which date must be later than the date of publication of the notice in the *Gazette*; and
+- (a) *\[Revoked\]*
+- (b) takes effect on and from the date specified in it, which must be later than the date on which it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104); and
 - (c) must adequately describe the gas appliance or fittings being prohibited or controlled; and
 - (d) may, in the case of a control, be subject to any conditions in respect of the installation of the gas appliance or fittings that are specified in the control notice; and
 - (e) must give brief reasons for the belief that the gas appliance or fittings are or may be unsafe.
 
-(4) Where WorkSafe knows the New Zealand address of the manufacturer, importer, seller, or user concerned, WorkSafe must give notice of the prohibition or control to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition or control takes effect.
+(4) Where WorkSafe knows the New Zealand address of the manufacturer, importer, seller, or user concerned, WorkSafe must give notice of the prohibition or control to that person before the date on which the prohibition or control takes effect.
 
 (5) A notice under this regulation may be varied or revoked in the same manner as it was made.
 
 (6) A person commits an offence and is liable on conviction to a level 2 penalty if the person manufactures, imports, sells, installs, or uses any gas appliance or fittings contrary to a prohibition or control under this regulation.
 
+(7) A prohibition or control made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 63(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 63(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 63(3)(a): revoked, on 28 October 2021, by [regulation 94(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526117) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 63(3)(b): amended, on 28 October 2021, by [regulation 94(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526117) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 63(4): amended, on 28 October 2021, by [regulation 94(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526117) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 63(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 63(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 63(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 63(7): inserted, on 28 October 2021, by [regulation 94(4)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526117) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -2101,24 +2134,34 @@ SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 64 Specified fittings
 
-(1) WorkSafe may, by notice in the *Gazette*, specify fittings that must not be offered for sale, or that must not be installed as part of a gas installation, before those specified fittings have been certified under [regulation 54](#DLM2816539) or endorsed by an approved practitioner under [regulation 57](#DLM2659021).
+(1) WorkSafe may, by notice, specify fittings that must not be offered for sale, or that must not be installed as part of a gas installation, before those specified fittings have been certified under [regulation 54](#DLM2816539) or endorsed by an approved practitioner under [regulation 57](#DLM2659021).
 
 (2) The notice—
 
 - (a) must specify whether the specified fittings may be endorsed under [regulation 57](#DLM2659021) instead of certified under [regulation 54](#DLM2816539); and
 - (b) may specify a time, as an alternative to the time referred to in [regulation 55(1)(c)](#DLM2659020), at which a certification must be valid.
 
-(3) Decisions by WorkSafe under subclause (1)—
+(3) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) must be made by notice in the *Gazette*; and
-- (b) may be amended or revoked, at any time, by notice in the *Gazette*.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 64(1): amended, on 28 October 2021, by [regulation 95(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526118) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 64(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 64(1): amended, on 10 November 2011, by [regulation 17(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981434) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 64(2): substituted, on 10 November 2011, by [regulation 17(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981434) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
-- Regulation 64(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 64(3): replaced, on 28 October 2021, by [regulation 95(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526118) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -2763,14 +2806,25 @@ SR 1993/76 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) in order to prevent any danger or potential danger to any person or property, but only after giving the exemption holder at least 20 working days' notice of the proposed amendment or revocation; or
 - (c) if WorkSafe is satisfied that the holder is not complying, or has not complied, with any conditions of the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, the Secretary's notice.
 
-(7) WorkSafe must give notice of an exemption, and any amendment or revocation of an exemption,—
+(7) WorkSafe must give notice of an exemption, and any amendment or revocation of it, to the applicant.
 
-- (a) to the applicant; and
-- (b) if the exemption, amendment, or revocation will materially affect a wider range of persons than the applicant, by notice in the *Gazette*.
+(8) An exemption granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
 
 (8) *\[Revoked\]*
 
 SR 1993/76 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2781,7 +2835,8 @@ SR 1993/76 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 85(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 85(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 85(6)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 85(7): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(7): replaced, on 28 October 2021, by [regulation 96](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526119) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 85(8): inserted, on 28 October 2021, by [regulation 96](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526119) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 85(8): revoked, on 10 November 2011, by [regulation 25](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981443) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
 </details>
@@ -2903,10 +2958,7 @@ WorkSafe must ensure that there is included on an Internet site, maintained by o
 
 (1) In any case of urgency, WorkSafe may issue instructions, orders, or requirements for securing the protection of persons from injuries likely to be caused, directly or indirectly, by the presence, escape, or use of gas.
 
-(2) Any instruction, order, or requirement issued by WorkSafe must be,—
-
-- (a) if the instruction, order, or requirement is specific to a particular person or persons, by notice in writing to that person or those persons; or
-- (b) if the instruction, order, or requirement is of more general application, by notice in the *Gazette*.
+(2) *\[Revoked\]*
 
 (3) No instruction, order, or requirement issued under this regulation, whether or not subsequently amended, remains in force later than 6 months after its date of issue.
 
@@ -2914,15 +2966,33 @@ WorkSafe must ensure that there is included on an Internet site, maintained by o
 
 (5) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with any instruction, order, or requirement issued under this regulation.
 
+(6) An instrument issuing instructions, orders, or requirements is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+(7) An instrument that is not secondary legislation must be given in writing to each person to whom it applies.
+
 SR 1993/76 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with the address of the website where it is published |  |
+|  | • publish it on a website maintained by, or on behalf of, WorkSafe |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 86(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 86(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(2): revoked, on 28 October 2021, by [regulation 97(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526120) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 86(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 86(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 86(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 86(6): inserted, on 28 October 2021, by [regulation 97(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526120) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 86(7): inserted, on 28 October 2021, by [regulation 97(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526120) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -3001,13 +3071,14 @@ SR 1993/76 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 91 *Gazette* notices to be published on Internet site
 
-WorkSafe must ensure that a copy of every notice that is published in the *Gazette* under these regulations—
+WorkSafe must ensure that a copy of every notice that is published in the *Gazette* under these regulations and that is not secondary legislation—
 
 - (a) is published at the same time as, or as soon as practicable after, it is published in the *Gazette* on the Internet site; and
 - (b) contains a statement that identifies the Internet site on which a copy of the notice may be found.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 91: amended, on 28 October 2021, by [regulation 98](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526121) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 91: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -3016,11 +3087,11 @@ WorkSafe must ensure that a copy of every notice that is published in the *Gazet
 
 #### 92 Revocation
 
-The Gas Regulations 1993 (SR 1993/76) are revoked.
+The [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (SR 1993/76) are revoked.
 
 2010-05-04
 
-Gas Regulations 1993
+[Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 ### Transitional provisions
 
@@ -3135,7 +3206,7 @@ A person may, without contravening these regulations, repair and use a gas appli
 
 #### 98 Transitional provision about CNG station certificates of compliance
 
-The revocation of the Gas Regulations 1993 does not affect the validity of any CNG station certificate of compliance issued under [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) of those regulations.
+The revocation of the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) does not affect the validity of any CNG station certificate of compliance issued under [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) of those regulations.
 
 <a id="DLM2791500"></a>
 
@@ -3204,15 +3275,15 @@ An exemption given by the Secretary under [regulation 30](https://github.com/jos
 
 #### 101 Gas Regulations 1993 continue in force for purpose of transitional arrangements in these regulations
 
-(1) The Gas Regulations 1993 continue in effect as if they had not been revoked by these regulations for the purpose of any transitional provision in these regulations that provides for compliance with any provision of those regulations instead of compliance with these regulations.
+(1) The [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) continue in effect as if they had not been revoked by these regulations for the purpose of any transitional provision in these regulations that provides for compliance with any provision of those regulations instead of compliance with these regulations.
 
-(2) Without limiting subclause (1), any prosecution or other enforcement action may be taken under the Gas Regulations 1993 in respect of a failure to comply with a provision continued under these regulations.
+(2) Without limiting subclause (1), any prosecution or other enforcement action may be taken under the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) in respect of a failure to comply with a provision continued under these regulations.
 
 <a id="DLM2797817"></a>
 
 #### 102 Certificates of compliance
 
-The revocation of the Gas Regulations 1993 does not affect the validity of any certificate of compliance issued under those regulations.
+The revocation of the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) does not affect the validity of any certificate of compliance issued under those regulations.
 
 <a id="DLM2359682"></a>
 
@@ -3876,19 +3947,27 @@ Pursuant to section 54 of the Gas Act 1992, His Excellency the Governor-General,
 
 **Regulations**
 
+<a id="LMS80118"></a>
+
 #### 1 Title
 
 These regulations are the [Gas (Safety and Measurement) Amendment Regulations 2012](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751329).
 
+<a id="LMS80119"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 1 July 2013.
+
+<a id="LMS80121"></a>
 
 #### 3 Principal regulations
 
 These regulations amend the Gas (Safety and Measurement) Regulations 2010 (the **principal regulations**).
 
 ### Transitional provisions
+
+<a id="LMS80125"></a>
 
 #### 15 Application of amendments made by these regulations
 
@@ -3912,21 +3991,25 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 27 September 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Gas (Safety and Measurement) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Gas (Safety and Measurement) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [sections 93–98](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526116)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
