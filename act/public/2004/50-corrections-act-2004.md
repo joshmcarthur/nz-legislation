@@ -9,17 +9,17 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 3 June 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Corrections.
 
@@ -43,12 +43,25 @@ This Act is the Corrections Act 2004.
 
 (2) [Sections 200 to 203](#DLM297121) come into force on the day after the date on which this Act receives the Royal assent.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act (except sections 182A–182E and 200–203) brought into force, on 1 June 2005, by [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) of the Corrections Act Commencement Order 2005 (SR 2005/52).
 - Section 2(1A): sections 182A–182E brought into force, on 7 July 2004, pursuant to [section 2](67-parole-extended-supervision-amendment-act-2004.md#DLM304065) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 2(1): amended, on 7 July 2004, by [section 14(1)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 2(1A): inserted, on 7 July 2004, by [section 14(2)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1103,7 +1116,25 @@ The chief executive must appoint as many suitable employees of the department as
 
 (3) Any rules made under subsection (1) must not be inconsistent with this Act, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), or any regulations made under any of those Acts.
 
+(4) Rules under subsection (1) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1985 No 120 [s 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM295435"></a>
 
@@ -1166,13 +1197,26 @@ The chief executive must appoint as many suitable employees of the department as
 
 (6) No rules may be made under this section that relate to matters for which rules must or may be made under [section 45A](#DLM5265634).
 
+(7) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1954 No 51 s 7(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 33(1): amended, on 4 June 2013, by [section 9(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035942) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 33(2): amended, on 4 June 2013, by [section 9(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035942) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 33(6): inserted, on 4 June 2013, by [section 9(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035942) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 33(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1536,25 +1580,41 @@ SR 2000/81 r 120
 (1) The chief executive—
 
 - (a) must, in respect of all corrections prisons, make rules declaring the items of property that prisoners may be issued with or allowed to keep; and
-- (b) may make rules imposing conditions that attach to an item of property so declared; and
-- (c) must publish the rules on an Internet site; and
-- (d) must make the rules available for public inspection free of charge and for purchase at a reasonable price; and
-- (e) must give notice in the *Gazette* whenever rules are made or amended under this section, stating—
-  - (i) the Internet site on which the rules are published; and
-  - (ii) the place where the rules can be inspected; and
-  - (iii) the place where the rules can be purchased.
+- (b) may make rules imposing conditions that attach to an item of property so declared.
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 
 (2) The Commissioner of Police—
 
 - (a) must, in respect of all Police jails, make rules declaring the items of property that prisoners may be issued with or allowed to keep; and
-- (b) may make rules specifying conditions that attach to an item of property so declared; and
-- (c) must arrange for the rules to be made available and published in accordance with subsection (1)(c) to (e).
+- (b) may make rules specifying conditions that attach to an item of property so declared.
+- (c) *\[Repealed\]*
 
-(3) Rules made under subsection (1) or (2) are deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(3) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of the Internet site on which it is published, the place where it can be inspected, and the place where it can be purchased |  |
+|  | • publish it on a website |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 45A: inserted, on 4 June 2013, by [section 13](../2013/5-corrections-amendment-act-2013.md#DLM4035946) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 45A(1)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(1)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(1)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3816,11 +3876,24 @@ In this section and in [sections 112 to 122](#DLM296083), unless the context oth
   - (ii) is acting for a purpose specified in the order; or
 - (f) a call between a prisoner and a person (other than a prisoner) for the time being exempted from monitoring under this Act by the chief executive.
 
+(3) An order under subsection (2)(e)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1994 No 51 s 21P
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 114(2)(c)(vi): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 114(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4430,11 +4503,11 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 
 (5) This section is repealed on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-10-20
 
 [Corrections Act 2004](#DLM294848)
 
-Section 139A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+Section 139A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -6696,11 +6769,24 @@ Without limiting [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS35699
 - (b) generally in respect of all community work centres or in respect of any specified work centre or in respect of community work centres of any specified class or classes:
 - (c) generally in respect of all persons (whether persons under control or supervision, staff members at any prison, employees of the department supervising offenders undergoing community work, probation officers, security officers, contractors, security contractors, independent contractors, visitors, or any other person) or in respect of persons or office holders of any specified class or classes.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1954 No 51 s 45
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 200(1)(b)(v): inserted, on 15 December 2005, by [section 6](../2005/97-corrections-amendment-act-2005.md#DLM361181) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 200(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7720,21 +7806,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) Despite subsection (1), the contractor and the chief executive, in the name and on behalf of the Crown, may make any arrangements that they consider necessary or desirable to determine the respective liabilities of the Crown and the contractor in relation to any matter referred to in subsection (1).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Corrections Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
