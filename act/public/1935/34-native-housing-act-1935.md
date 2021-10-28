@@ -9,9 +9,9 @@ assent: "1935-10-26"
 
 # Maori Housing Act 1935
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/34-native-housing-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/34-native-housing-act-1935.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1935/34-native-housing-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/34/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/34-native-housing-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/34-native-housing-act-1935.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1935/34-native-housing-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/34/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 28 October 2021
 
 **Former title:** Native Housing Act 1935
 
@@ -19,9 +19,9 @@ assent: "1935-10-26"
 
 **Commencement:** 26 October 1935
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -146,12 +146,13 @@ For the purpose of providing dwellings and improved housing conditions for Maori
 
 (2) Notwithstanding any rule of law or regulation or anything in this or any other Act to the contrary, any company, body corporate, or person upon whom notice of any such order or assignment has been served shall be bound to accept and to act upon any such order or assignment and to pay to the person nominated in that behalf in the order or assignment all moneys from time to time payable thereunder.
 
-(3) Every such order or assignment shall be taken in the name of Her Majesty the Queen.
+(3) Every such order or assignment shall be taken in the name of the Sovereign.
 
 <details><summary>Amendment history</summary>
 
 - Section 5 heading: amended, on 1 January 1992, pursuant to [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 5(1): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 5(3): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -207,7 +208,7 @@ provided that where the said land or such other lands are owned by other persons
 
 (2) The chief executive may also require the person to whom or on whose behalf it is proposed to make any such advance to give such securities over his stock, chattels, machinery, implements, or other assets as it may deem expedient.
 
-(3) All such mortgages, chattels, and other securities shall be taken in the name of Her Majesty the Queen.
+(3) All such mortgages, chattels, and other securities shall be taken in the name of the Sovereign.
 
 <details><summary>Amendment history</summary>
 
@@ -216,6 +217,7 @@ provided that where the said land or such other lands are owned by other persons
 - Section 9(1): amended, on 30 July 1985, by section 2(3) of the Maori Housing Amendment Act 1985 (1985 No 115).
 - Section 9(2): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 9(2): amended, on 30 July 1985, by section 2(3) of the Maori Housing Amendment Act 1985 (1985 No 115).
+- Section 9(3): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -227,7 +229,7 @@ The rate of interest to be charged on advances made under this Act shall be such
 
 <details><summary>Amendment history</summary>
 
-- Section 10: replaced, on 18 August 1992, by [section 39](../1992/76-housing-restructuring-act-1992.md#DLM269649) of the Housing Amendment Act 1992 (1992 No 76).
+- Section 10: replaced, on 18 August 1992, by [section 39](../1992/76-housing-restructuring-act-1992.md#DLM269649) of the Housing Restructuring Act 1992 (1992 No 76).
 - Section 10: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -314,7 +316,7 @@ provided that the rate of interest shall not exceed the rate for the time being 
 
 #### 14 Regulations
 
-For the purposes of this Act the Governor-General may from time to time make regulations, not inconsistent with this Act, for any of the following purposes, namely:
+(1) For the purposes of this Act the Governor-General may from time to time make regulations, not inconsistent with this Act, for any of the following purposes, namely:
 
 - (a) prescribing the conditions upon which advances under the foregoing provisions of this Act may be granted:
 - (b) prescribing rules for the direction, supervision, and control of the erection or alteration of dwellings and buildings in respect of which advances are made under this Act:
@@ -324,11 +326,24 @@ For the purposes of this Act the Governor-General may from time to time make reg
 - (f) prescribing the terms of repayment of moneys advanced under this Act, including tables for the payment of principal and interest:
 - (g) prescribing any other matters that may be deemed necessary for the purpose of giving effect to this Act.
 
+(2) Regulations under this section (including those made in reliance on [section 31](../1938/17-native-housing-amendment-act-1938.md#DLM224991) of the Maori Housing Amendment Act 1938) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 14(c): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 14(d): replaced, on 30 July 1985, by section 3(1) of the Maori Housing Amendment Act 1985 (1985 No 115).
-- Section 14(d: amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 14(1)(c): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 14(1)(d): replaced, on 30 July 1985, by section 3(1) of the Maori Housing Amendment Act 1985 (1985 No 115).
+- Section 14(1)(d): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 14(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -406,13 +421,14 @@ This Act may be cited as the [Maori Housing Amendment Act 1938](../1938/17-nativ
 - (a) set apart for the purposes of the principal Act, any land which is Crown land under the Land Act 1948 or is State housing land within the meaning of the Housing Act 1955 and which is not subject to any lease or licence:
 - (b) vary or revoke any Proclamation issued under this section before 1 January 1971 or any notice issued under this section.
 
-(2) When any land has, whether before or after the commencement of this Act, been set apart pursuant to this section or is under section 3 deemed to be set apart for the purposes of the principal Act, the District Land Registrar, at the request of the chief executive, shall endorse on the existing certificate of title to the land a memorial that the land is subject to the Maori Housing Act 1935, or if no certificate of title already exists for the land, the District Land Registrar shall issue a certificate in the name of Her Majesty the Queen and shall endorse such a memorial thereon; and shall, at the like request, cancel the memorial as to the whole or any part of the land.
+(2) When any land has, whether before or after the commencement of this Act, been set apart pursuant to this section or is under section 3 deemed to be set apart for the purposes of the principal Act, the District Land Registrar, at the request of the chief executive, shall endorse on the existing certificate of title to the land a memorial that the land is subject to the Maori Housing Act 1935, or if no certificate of title already exists for the land, the District Land Registrar shall issue a certificate in the name of the Sovereign and shall endorse such a memorial thereon; and shall, at the like request, cancel the memorial as to the whole or any part of the land.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 1 January 1971, by [section 11(1)](../1970/120-maori-purposes-act-1970.md#DLM396102) of the Maori Purposes Act 1970 (1970 No 120).
 - Section 2(1): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 2(1): amended, on 1 April 1975, by section 11(1) of the Maori Affairs Amendment Act 1974 (1974 No 73).
+- Section 2(2): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(2): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 2(2): amended, on 1 April 1975, by section 11(1) of the Maori Affairs Amendment Act 1974 (1974 No 73).
 
@@ -452,7 +468,7 @@ This Act may be cited as the [Maori Housing Amendment Act 1938](../1938/17-nativ
 
 (2) The chief executive may cause dwellings to be erected on any land set apart as aforesaid, and may from time to time alter, enlarge, repair, rebuild, or otherwise improve any dwelling or any other building or erection.
 
-(3) The chief executive, with the consent of the Commissioner of Crown Lands, given either generally or in respect of any particular area of land, may exercise any powers conferred on him or her by this section in respect of any land vested in Her Majesty the Queen and subject to the Land Act 1948, notwithstanding that the land has not been set apart for the purposes of the principal Act.
+(3) The chief executive, with the consent of the Commissioner of Crown Lands, given either generally or in respect of any particular area of land, may exercise any powers conferred on him or her by this section in respect of any land vested in the Sovereign and subject to the Land Act 1948, notwithstanding that the land has not been set apart for the purposes of the principal Act.
 
 (4) Where any expenditure has been incurred by the chief executive under subsection (3) in respect of any land, the land shall not, without the consent of the chief executive, be disposed of under the Land Act 1948 to any person other than a person nominated in that behalf by the chief executive.
 
@@ -462,6 +478,7 @@ This Act may be cited as the [Maori Housing Amendment Act 1938](../1938/17-nativ
 - Section 4(1): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4(2): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4(3): inserted, on 1 December 1961, by [section 14(2)](../1961/129-maori-purposes-act-1961.md#DLM338474) of the Maori Purposes Act 1961 (1961 No 129).
+- Section 4(3): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 4(3): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4(3): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 4(4): inserted, on 1 December 1961, by [section 14(2)](../1961/129-maori-purposes-act-1961.md#DLM338474) of the Maori Purposes Act 1961 (1961 No 129).
@@ -477,7 +494,7 @@ This Act may be cited as the [Maori Housing Amendment Act 1938](../1938/17-nativ
 
 (2) Every young Maori who desires to receive any such employment and training shall execute an agreement with the chief executive setting out the conditions and terms under which the training shall be given, and any such agreement shall be binding upon the parties notwithstanding that any party to the agreement may be under the age of 20 years.
 
-(3) Nothing in the Industry Training Act 1992 or in the State Sector Act 1988 or in the New Zealand Railways Corporation Act 1981 or in the Post Office Act 1959 shall apply to any such agreement.
+(3) Nothing in the Industry Training Act 1992 or in the Public Service Act 2020 or in the New Zealand Railways Corporation Act 1981 or in the Post Office Act 1959 shall apply to any such agreement.
 
 <details><summary>Amendment history</summary>
 
@@ -485,8 +502,8 @@ This Act may be cited as the [Maori Housing Amendment Act 1938](../1938/17-nativ
 - Section 4A(1): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4A(2): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4A(2): amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
+- Section 4A(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4A(3) amended, on 1 July 1992, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992 (1992 No 55).
-- Section 4A(3): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 4A(3): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Section 4A(3): amended, on 24 November 1967, by [section 7](../1967/145-maori-purposes-act-1967.md#DLM385504) of the Maori Purposes Act 1967 (1967 No 145).
 
@@ -537,13 +554,13 @@ Any dwelling disposed of by way of sale under this Act shall be sold at a price 
 
 (1) Subject to the provisions of this Act, every dwelling disposed of by way of sale under this Act shall be disposed of pursuant to an agreement containing such terms and conditions as the chief executive thinks fit.
 
-(2) Where the purchase money is payable by instalments the purchaser shall pay interest on the amount of the purchase money from time to time outstanding at a rate to be determined by the chief executive, not exceeding in any case the current rate fixed under [section 10](#DLM219077) of the principal Act in respect of advances under that Act.
+(2) Where the purchase money is payable by instalments the purchaser shall pay interest on the amount of the purchase money from time to time outstanding at a rate to be determined by the chief executive, not exceeding in any case the current rate fixed under section 10 of the principal Act in respect of advances under that Act.
 
 (3) The chief executive may from time to time, in the chief executive's discretion, and either unconditionally or upon or subject to such conditions as he or she thinks fit, extend the time allowed by any agreement under this section for the payment of the whole or any part of the purchase money, interest, or other moneys payable thereunder.
 
 (4) For the purpose of securing the payment of any purchase money, interest, or other moneys payable pursuant to any agreement under this section the chief executive may require the purchaser to give such orders or assignments as the chief executive thinks fit over any moneys payable or to become payable to him, whether as the proceeds of the alienation of any land, or as the proceeds of the sale of the produce of any land or stock, or otherwise howsoever.
 
-(5) The provisions of section 18 of the Housing Act 1955 shall apply to agreements under this section in all respects as if references in the said section 18 to the Corporation were references to the chief executive or to the Crown, as the case may require, the reference in subsection (5) of that section to regulations were a reference to regulations under this Act, and the reference in that subsection to section 37 of the Housing Act 1955 were a reference to section 11 of this Act.
+(5) The provisions of section 18 of the Housing Act 1955 shall apply to agreements under this section in all respects as if references in the said section 18 to Kāinga Ora–Homes and Communities were references to the chief executive or to the Crown, as the case may require, the reference in subsection (5) of that section to regulations were a reference to regulations under this Act, and the reference in that subsection to section 37 of the Housing Act 1955 were a reference to section 11 of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -551,6 +568,7 @@ Any dwelling disposed of by way of sale under this Act shall be sold at a price 
 - Section 8(2): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 8(3): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 8(4): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 8(5): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 8(5): inserted, on 1 December 1961, by [section 14(3)](../1961/129-maori-purposes-act-1961.md#DLM338474) of the Maori Purposes Act 1961 (1961 No 129).
 - Section 8(5): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
@@ -812,7 +830,7 @@ provided that no such collateral charge shall be created without the prior conse
 
 (7) A memorial of charge amended under this section or any variation or discharge of any such memorial may be registered against the title to the land affected under the Land Transfer Act 1952 or the Deeds Registration Act 1908. Where any orders of court which constitute the title of or confer title on the person whose interest is charged are not so registered, the memorial of charge may be deposited with the Registrar of the Maori Land Court for filing with the orders of the court. If the said orders or subsequent orders which affect the interest charged are subsequently registered it shall be the duty of the Registrar of the Maori Land Court to send the memorial of charge with the orders for registration and to notify the chief executive that he has done so.
 
-(8) When so registered or deposited a memorial of charge under this section shall have the same force and effect as if it were a valid mortgage to Her Majesty the Queen of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers implied in mortgages over land by the Property Law Act 2007 shall be implied in the memorial of charge. The production of any certificate of title shall not be necessary for the purpose of registering a memorial of charge under this section against the land in that title.
+(8) When so registered or deposited a memorial of charge under this section shall have the same force and effect as if it were a valid mortgage to the Sovereign of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers implied in mortgages over land by the Property Law Act 2007 shall be implied in the memorial of charge. The production of any certificate of title shall not be necessary for the purpose of registering a memorial of charge under this section against the land in that title.
 
 (9) Any encumbrance registered before the registration of a memorial of charge under this section shall have priority over the memorial of charge:
 
@@ -838,6 +856,7 @@ provided that in so far as any registered prior mortgage secures any money that 
 - Section 21(7): inserted, on 22 October 1959, by [section 33(1)(a)](../1959/90-maori-purposes-act-1959.md#DLM324003) of the Maori Purposes Act 1959 (1959 No 90).
 - Section 21(7): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 21(8): inserted, on 22 October 1959, by [section 33(1)(a)](../1959/90-maori-purposes-act-1959.md#DLM324003) of the Maori Purposes Act 1959 (1959 No 90).
+- Section 21(8): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 21(8): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 21(9): inserted, on 22 October 1959, by [section 33(1)(a)](../1959/90-maori-purposes-act-1959.md#DLM324003) of the Maori Purposes Act 1959 (1959 No 90).
 - Section 21(10): inserted, on 22 October 1959, by [section 33(1)(a)](../1959/90-maori-purposes-act-1959.md#DLM324003) of the Maori Purposes Act 1959 (1959 No 90).
@@ -868,13 +887,13 @@ provided that in so far as any registered prior mortgage secures any money that 
 (2) In addition, any charge under section 21, whether registered or not, may from time to time, on the application of the chief executive, be enforced by the court either—
 
 - (a) by the appointment of a receiver in respect of the land or interest in land; or
-- (b) by the making of an order vesting in Her Majesty the Queen either the whole of the land or interest in land or such part thereof or interest therein as will, in the opinion of the court, be sufficient to satisfy the charge.
+- (b) by the making of an order vesting in the Sovereign either the whole of the land or interest in land or such part thereof or interest therein as will, in the opinion of the court, be sufficient to satisfy the charge.
 
-(3) Upon the making of an order under paragraph (b) of the last preceding subsection, the land or interest in land affected by the order shall be deemed to be vested in Her Majesty, subject, however, to any estate or interest having priority to the charge, and the charge shall be deemed to be extinguished.
+(3) Upon the making of an order under paragraph (b) of the last preceding subsection, the land or interest in land affected by the order shall be deemed to be vested in the Sovereign, subject, however, to any estate or interest having priority to the charge, and the charge shall be deemed to be extinguished.
 
-(4) Subject to the next succeeding subsection, all land that becomes vested in Her Majesty under this section shall be deemed to have been set apart for the purposes of the principal Act.
+(4) Subject to the next succeeding subsection, all land that becomes vested in the Sovereign under this section shall be deemed to have been set apart for the purposes of the principal Act.
 
-(5) Without limiting the powers conferred on the chief executive by this or any other Act, the whole or any part of any land that becomes vested in Her Majesty under this section may be proclaimed Crown land under section 265 of the Maori Affairs Act 1953 in the same manner as if it were land purchased by the Crown, and shall thereupon be subject to the Land Act 1948 and be administered and dealt with accordingly. In every such case a sum equivalent to the value of the land as determined by the Commissioner of Crown Lands shall be transferred from the Consolidated Account to such other account as the Minister of Finance shall determine.
+(5) Without limiting the powers conferred on the chief executive by this or any other Act, the whole or any part of any land that becomes vested in the Sovereign under this section may be proclaimed Crown land under section 265 of the Maori Affairs Act 1953 in the same manner as if it were land purchased by the Crown, and shall thereupon be subject to the Land Act 1948 and be administered and dealt with accordingly. In every such case a sum equivalent to the value of the land as determined by the Commissioner of Crown Lands shall be transferred from the Consolidated Account to such other account as the Minister of Finance shall determine.
 
 1936 No 53 s 21
 
@@ -882,6 +901,10 @@ provided that in so far as any registered prior mortgage secures any money that 
 
 - Section 23(1): repealed, on 22 October 1959, by [section 33(1)(b)](../1959/90-maori-purposes-act-1959.md#DLM324003) of the Maori Purposes Act 1959 (1959 No 90).
 - Section 23(2): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 23(2)(b): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 23(3): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 23(4): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 23(5): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 23(5): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 23(5): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 23(5): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).
@@ -918,10 +941,11 @@ A charge may be constituted or a mortgage may be executed over any land or inter
 
 #### 26 Confirmation of mortgages not required
 
-No mortgage of Maori land or of any interest therein executed in favour of Her Majesty the Queen pursuant to the principal Act shall require confirmation under Part 19 of the Maori Affairs Act 1953.
+No mortgage of Maori land or of any interest therein executed in favour of the Sovereign pursuant to the principal Act shall require confirmation under Part 19 of the Maori Affairs Act 1953.
 
 <details><summary>Amendment history</summary>
 
+- Section 26: editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 26: amended, on 1 April 1954, pursuant to section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
 - Section 26: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
 
@@ -994,10 +1018,13 @@ Any proceedings under the principal Act (including this Act) for the recovery of
 
 (2) No regulation made under the principal Act shall be deemed invalid on the ground that it delegates to or confers on the Governor-General or any other person or body any discretionary authority.
 
+(3) *See* section 14(2) of the principal Act, which provides that regulations made in reliance on this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
 - Section 31(1)(d): amended, on 30 July 1985, by section 3(2) of the Maori Housing Amendment Act 1985 (1985 No 115).
 - Section 31(1)(e): amended, on 30 July 1985, by section 3(3) of the Maori Housing Amendment Act 1985 (1985 No 115).
+- Section 31(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1023,46 +1050,21 @@ All acts of any nature done before the passing of this Act that by virtue of thi
 
 ### 1 General
 
-This is a reprint of the Maori Housing Act 1935. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Maori Housing Act 1935 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
