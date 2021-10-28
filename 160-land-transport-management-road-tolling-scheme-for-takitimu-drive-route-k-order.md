@@ -10,7 +10,9 @@ gazetted: "2015-07-02"
 
 # Land Transport Management (Road Tolling Scheme for Takitimu Drive (Route K)) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/160/en/2015-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/160/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 29th day of June 2015
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to section 48A of the Land Transport Management Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Transport, makes the following order.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Transport.
+
+Pursuant to [section 48A](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM6551800) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Transport, makes the following order.
 
 **Order**
 
@@ -108,7 +116,9 @@ For the purpose of [section 46(2)(b)(i)](../../../act/public/2003/118-land-trans
 - (a) for a motor vehicle with a gross vehicle mass of more than 3 500 kilograms, $5.00 including goods and services tax; and
 - (b) for any other motor vehicle, $2.00 including goods and services tax.
 
-(3) At least 28 days before a toll takes effect, the Agency must publish the details of the toll on an Internet site maintained by or on behalf of the Agency.
+(3) An instrument made under this clause setting tolls is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3A) The instrument takes effect on the date specified in it, which must be at least 28 days after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 (4) In this clause,—
 
@@ -118,6 +128,23 @@ For the purpose of [section 46(2)(b)(i)](../../../act/public/2003/118-land-trans
 
 - (a) the CPI for the June 2014 quarter; and
 - (b) the most recent CPI.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the Agency | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(3): replaced, on 28 October 2021, by [regulation 131](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509255) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 7(3A): inserted, on 28 October 2021, by [regulation 131](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509255) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM6510426"></a>
 
@@ -134,10 +161,35 @@ For the purpose of [section 46(2)(b)(i)](../../../act/public/2003/118-land-trans
   - (iii) in a specified direction; or
   - (iv) in any combination of the circumstances referred to in subparagraphs (i) to (iii).
 
-(3) The Agency must publish the details of an exemption, and its purpose, on an Internet site maintained by or on behalf of the Agency—
+(3) An exemption granted under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) at least 28 days before the exemption takes effect; or
-- (b) if it is impracticable for the Agency to comply with paragraph (a), as soon as practicable after granting the exemption.
+(4) The purpose of an exemption must be published with it.
+
+(5) An exemption takes effect on the date specified in it, which must be at least 28 days after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+(6) However, if it is impracticable to publish the exemption at least 28 days before the specified date, the exemption—
+
+- (a) must be published as soon as practicable after it is made; and
+- (b) takes effect on the date specified in it even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the Agency | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(3): replaced, on 28 October 2021, by [regulation 132](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473444) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 8(4): inserted, on 28 October 2021, by [regulation 132](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473444) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 8(5): inserted, on 28 October 2021, by [regulation 132](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473444) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 8(6): inserted, on 28 October 2021, by [regulation 132](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473444) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM6510427"></a>
 
@@ -193,29 +245,26 @@ As soon as practicable after providing information to the Minister under [clause
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6510434"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order establishes a road tolling scheme to replace the road tolling scheme for Route K established by the [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) (the **local Act**). Route K is the section of Takitimu Drive that runs between the junction of State Highway 29 and State Highway 36 and the junction of State Highway 2 and State Highway 2A. It is referred to in this order as the Takitumu Drive toll road.
-
-The local Act will be repealed on 1 August 2015 when [section 71(2)](../../../act/public/2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013 (the **2013 amendment Act**) is brought into force by the [Land Transport Management Amendment Act 2013 Commencement Order 2015](159-land-transport-management-amendment-act-2013-commencement-order-2015.md#DLM6509800). That order will also bring [section 42](../../../act/public/2013/35-land-transport-management-amendment-act-2013.md#DLM4663301) of the 2013 amendment Act into force on 1 August 2015. Section 42 inserts new sections 48A and 48B into the Land Transport Management Act 2003 (the **principal Act**). The new sections authorise the establishment of a replacement road tolling scheme for Route K.
-
-New section 48B provides that the power to begin collecting tolls under an order made under new section 48A is exercisable from the date on which the order commences. In practice, this means tolls may be collected on and from the day after the date on which the order commences (*see* [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999). In order to provide for a seamless transition between the old tolling regime for Route K and the replacement tolling regime for Takitimu Drive, this order comes into force on 31 July 2015, which is 1 day earlier than the empowering provision under which it is made. Commencing the order before its empowering provision is done in reliance on [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999. The tolling scheme established by this order does not have effect until 1 August 2015 (*see [clause 5](#DLM6510417)*).
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement on 17 June 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.transport.govt.nz/about/regulatory-impact-statementsbusiness-compliance-cost-statements-risbccs/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 July 2015.
 
-This order is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport Management (Road Tolling Scheme for Takitimu Drive (Route K)) Order 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [clauses 131](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509255), [132](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473444)
