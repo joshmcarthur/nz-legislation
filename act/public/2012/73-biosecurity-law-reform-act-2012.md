@@ -9,17 +9,17 @@ assent: "2012-09-17"
 
 # Biosecurity Law Reform Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/73/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/73/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 17 September 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -39,9 +39,22 @@ This Act is the Biosecurity Law Reform Act 2012.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+(3) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2(1): section 19 and Part 2 brought into force, on 8 September 2017, by the [Biosecurity Law Reform Act 2012 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md#DLM7359609) (LI 2017/173).
+- Section 2(1): section 19 and Part 2 brought into force, on 8 September 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md#DLM7359614) of the Biosecurity Law Reform Act 2012 Commencement Order 2017 (LI 2017/173).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4089,7 +4102,7 @@ The following section is inserted after [section 117](../1993/95-biosecurity-act
 
 #### 58 Power of auditors to require production of statements and records
 
-The following subsection is added to [section 141D](../1993/95-biosecurity-act-1993.md#DLM316381):
+The following subsection is added to [section 141D](../1993/95-biosecurity-act-1993.md#DLM316389):
 
 > (5) A person who is the subject of a requirement of an auditor under subsection (1) must comply with the requirement.
 
@@ -6048,26 +6061,39 @@ Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsm
 
 #### 92 Transitional provision on wallabies and possums
 
-(1) The organism wallaby (family Macropodidae) is deemed to be an unwanted organism within the meaning in the Biosecurity Act 1993 for 2 years from the day on which this section commences.
+(1) The organism wallaby (family Macropodidae) is deemed to be an unwanted organism within the meaning in the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) for 2 years from the day on which this section commences.
 
 (2) The Governor-General may, by Order in Council, extend the period referred to in subsection (1).
 
-(3) The order—
-
-- (a) is a regulation for the purposes of the Regulations (Disallowance) Act 1989; and
-- (b) is a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+(3) The order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (4) Subsections (5) to (7) apply to a permit, licence, or other authority (**permission**) that—
 
-- (a) was issued under the Wild Animal Control Act 1977; and
+- (a) was issued under the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622); and
 - (b) relates to a wallaby (family Macropodidae) or possum (family Phalangeridae); and
 - (c) exists on the day on which this section commences.
 
 (5) A permission continues in force according to its tenor.
 
-(6) A reference in a permission to the Director-General of Conservation or to any other office or officer of the Department of Conservation or to the Minister of Conservation is deemed to be a reference to the Director-General as defined in the Biosecurity Act 1993.
+(6) A reference in a permission to the Director-General of Conservation or to any other office or officer of the Department of Conservation or to the Minister of Conservation is deemed to be a reference to the Director-General as defined in the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
 
-(7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
+(7) The Director-General, as defined in the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), may exercise any or all of the powers under the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) to amend, suspend, revoke, or renew a permission.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 92(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3388552"></a>
 
@@ -6091,23 +6117,23 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM3388555"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
 [Section 161(5)(f)](../1999/93-animal-products-act-1999.md#DLM36101): omit “strategies” and substitute “plans or pathway management plans”.
 
 <a id="DLM3388556"></a>
 
-#### [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) (2002 No 40)
+#### Climate Change Response Act 2002 (2002 No 40)
 
 [Section 184(9)(a)](../2002/40-climate-change-response-act-2002.md#DLM1662775): omit “strategy” and substitute “plan”.
 
-[Section 187(4)(b)](../2002/40-climate-change-response-act-2002.md#DLM1662775): omit “strategy” and substitute “plan”.
+[Section 187(4)(b)](../2002/40-climate-change-response-act-2002.md#DLM1662780): omit “strategy” and substitute “plan”.
 
 [Section 188(1)(c)(ii)](../2002/40-climate-change-response-act-2002.md#DLM1662781): omit “strategy” and substitute “plan”.
 
 <a id="DLM4486543"></a>
 
-#### [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (2011 No 81)
+#### Criminal Procedure Act 2011 (2011 No 81)
 
 [Schedule 3](../2011/81-criminal-procedure-act-2011.md#DLM3360935), Part 1: omit the item relating to [section 158(1)](../1993/95-biosecurity-act-1993.md#DLM316727) of the Biosecurity Act 1993.
 
@@ -6142,19 +6168,19 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM3388557"></a>
 
-#### [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) (1996 No 13)
+#### Dog Control Act 1996 (1996 No 13)
 
 [Section 2](../1996/13-dog-control-act-1996.md#DLM374415): definition of **working dog**: omit “strategy” from paragraph (b)(iv) and substitute “plan”.
 
 <a id="DLM3388559"></a>
 
-#### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 [Section 46(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383593): omit “strategy has been approved under section 68” and substitute “plan has been approved under section 66”.
 
 <a id="DLM3388560"></a>
 
-#### [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) (2008 No 101)
+#### Walking Access Act 2008 (2008 No 101)
 
 [Section 54(4)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384068): omit “strategy” and substitute “plan”.
 
@@ -6164,13 +6190,13 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM4486535"></a>
 
-#### [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982847) (SR 2011/327)
+#### Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011 (SR 2011/327)
 
 [Regulation 7(g)](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982210): omit “strategy” and substitute “plan”.
 
 <a id="DLM3388562"></a>
 
-#### [Biosecurity (American Foulbrood—Apiary and Beekeeper Levy) Order 2003](../../../secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md#DLM219291) (SR 2003/283)
+#### Biosecurity (American Foulbrood—Apiary and Beekeeper Levy) Order 2003 (SR 2003/283)
 
 [Clause 3](../../../secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md#DLM219297): definition of **National American Foulbrood Pest Management Strategy**: omit “**Strategy** means the strategy” and substitute “**Plan** means the plan”.
 
@@ -6180,7 +6206,7 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM3388566"></a>
 
-#### [Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) (SR 1998/457)
+#### Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998 (SR 1998/457)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md): omit “Strategy” and substitute “Plan”.
 
@@ -6190,7 +6216,7 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM3388567"></a>
 
-#### [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) (SR 1998/442)
+#### Biosecurity (Bovine Tuberculosis—Otago Land Levy) Order 1998 (SR 1998/442)
 
 [Clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md): omit “Strategy” in all the definitions in which it appears and substitute “Plan” in each case.
 
@@ -6200,13 +6226,13 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM4486536"></a>
 
-#### [Biosecurity (Deer and Other Testing Costs) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md#DLM271442) (SR 1998/458)
+#### Biosecurity (Deer and Other Testing Costs) Regulations 1998 (SR 1998/458)
 
 [Regulation 3(1)(a)](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md#DLM271457): omit “section 121(1)” and substitute “section 121(1) to (1B)”.
 
 <a id="DLM3388568"></a>
 
-#### [Biosecurity (Forms) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) (SR 1995/129)
+#### Biosecurity (Forms) Regulations 1995 (SR 1995/129)
 
 [Regulation 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md): omit.
 
@@ -6214,7 +6240,7 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM3388569"></a>
 
-#### [Biosecurity (Infringement Offences) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md#DLM2806500) (SR 2010/67)
+#### Biosecurity (Infringement Offences) Regulations 2010 (SR 2010/67)
 
 [Schedule 1](../../../secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md#DLM2806510): revoke and substitute:
 
@@ -6230,7 +6256,7 @@ The enactments in the [Schedule](#DLM3388553) are amended or revoked as indicate
 
 <a id="DLM3388572"></a>
 
-#### [Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998](../../../secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258620) (SR 1998/260)
+#### Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998 (SR 1998/260)
 
 [Clause 1(1)](../../../secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258624): omit “Strategy” and substitute “Plan”.
 
@@ -6304,7 +6330,7 @@ Omit cross heading “*Strategy*” and substitute “*Plan*”.
 
 <a id="DLM3388574"></a>
 
-#### [Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)
+#### Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998 (SR 1998/179)
 
 [Clause 1(1)](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251987): omit “Strategy” and substitute “Plan”.
 
@@ -6400,13 +6426,13 @@ Omit cross heading “*Strategy*” and substitute “*Plan*”.
 
 <a id="DLM3388580"></a>
 
-#### [Biosecurity (Small Scale Organism Management) Order 1993](../../../secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md#DLM182205) (SR 1993/324)
+#### Biosecurity (Small Scale Organism Management) Order 1993 (SR 1993/324)
 
 [Clause 2](../../../secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md#DLM182210): omit “section 100(1)(c)” and substitute “section 100V(2)(e)”.
 
 <a id="DLM3388581"></a>
 
-#### [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) (SR 2008/355)
+#### Climate Change (Forestry Sector) Regulations 2008 (SR 2008/355)
 
 [Regulation 26(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md): omit “strategy” and substitute “plan”.
 
@@ -6418,30 +6444,34 @@ Omit cross heading “*Strategy*” and substitute “*Plan*”.
 
 <a id="DLM3388583"></a>
 
-#### [Biosecurity (National (South Island) Varroa Pest Management Strategy) Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/17-biosecurity-national-south-island-varroa-pest-management-strategy-order-2005.md) (SR 2005/17)
+#### Biosecurity (National (South Island) Varroa Pest Management Strategy) Order 2005 (SR 2005/17)
 
 Revoke.
 
 <a id="DLM3388584"></a>
 
-#### [Biosecurity (Varroa (South Island) Beekeeper Levy) Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/49-biosecurity-varroa-south-island-beekeeper-levy-order-2005.md) (SR 2005/49)
+#### Biosecurity (Varroa (South Island) Beekeeper Levy) Order 2005 (SR 2005/49)
 
 Revoke.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity Law Reform Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Biosecurity Law Reform Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Biosecurity Law Reform Act 2012 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md#DLM7359609) (LI 2017/173)
