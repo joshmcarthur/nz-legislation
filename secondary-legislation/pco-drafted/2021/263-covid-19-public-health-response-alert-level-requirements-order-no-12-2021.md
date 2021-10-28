@@ -10,13 +10,13 @@ gazetted: "2021-09-21"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/263/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2021
+**Version as at:** 28 October 2021
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Health.
 
@@ -597,7 +597,8 @@ LI 2021/237 [cl 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) starting new employment; or
 - (b) purchasing or renting a new principal home or place of residence; or
-- (c) attending a tertiary education entity or completing a course of study at a tertiary education entity.
+- (c) attending a tertiary education entity or completing a course of study at a tertiary education entity; or
+- (d) returning to a school hostel and intending to stay at that school hostel until the end of the 2021 school year.
 
 (4) In this clause, **home or place of residence** does not include a home or place of residence described in paragraph (c) of the definition of that term in [clause 4(1)](#LMS549815).
 
@@ -605,6 +606,7 @@ LI 2021/237 [cl 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Clause 16A: inserted, at 11.59 pm on 15 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/314-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 7) 2021 (LI 2021/314).
 - Clause 16A(3)(c): replaced, at 11.59 pm on 22 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021 (LI 2021/326).
+- Clause 16A(3)(d): inserted, at 11.59 pm on 28 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 
 </details>
 
@@ -781,7 +783,7 @@ LI 2021/237 [cl 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) However, subclause (1) does not apply to—
 
 - (a) a person under the age of 12 years; or
-- (b) a person who is travelling into, through, and out of the alert level 3 area.
+- (b) a person who is travelling into, through, and out of the Auckland part of the alert level 3 area.
 
 (3) The person must carry, as facilitated by their employer (if any) under [clause 19B](#LMS549851),—
 
@@ -821,6 +823,7 @@ LI 2021/237 [cl 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Clause 19A(1): replaced, at 11.59 pm on 24 September 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
 - Clause 19A(1): amended, at 11.59 pm on 3 October 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021 (LI 2021/297).
 - Clause 19A(2): replaced, at 11.59 pm on 24 September 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
+- Clause 19A(2)(b): amended, at 11.59 pm on 28 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Clause 19A(4): revoked, at 11.59 pm on 24 September 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
 - Clause 19A(5)(b): revoked, at 11.59 pm on 24 September 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
 - Clause 19A(6): amended, at 11.59 pm on 24 September 2021, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
@@ -838,7 +841,7 @@ LI 2021/237 [cl 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) In this clause, **relevant business or service** means a business or service listed in item 1 of [Schedule 5](#LMS549944) or any other business or service whose workers may need to travel into or out of the Auckland part of the alert level 3 area in order to undertake work under [clause 25(2)](#LMS549868).
 
-(3) This clause does not apply to workers who are travelling into, through, and out of the alert level 3 area.
+(3) This clause does not apply to workers who are travelling into, through, and out of the Auckland part of the alert level 3 area.
 
 LI 2021/237 [cl 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
 
@@ -848,6 +851,7 @@ LI 2021/237 [cl 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Clause 19B(1)(a): amended, at 11.59 pm on 3 October 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021 (LI 2021/297).
 - Clause 19B(2): amended, at 11.59 pm on 3 October 2021, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021 (LI 2021/297).
 - Clause 19B(3): inserted, at 11.59 pm on 3 October 2021, by [clause 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021 (LI 2021/297).
+- Clause 19B(3): amended, at 11.59 pm on 28 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 
 </details>
 
@@ -873,7 +877,7 @@ LI 2021/237 [cl 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) a person under the age of 12 years; or
 - (b) a person who has travelled into the Auckland part of the alert level 3 area under item 7 or 8 of [Schedule 5](#LMS549944) and is then travelling out of the Auckland part of the alert level 3 area to return to their home or place of residence; or
-- (c) a person who is travelling into, through, and out of the alert level 3 area.
+- (c) a person who is travelling into, through, and out of the Auckland part of the alert level 3 area.
 
 (3A) A person aged 12 years or older who relies on a permission under [clause 18(2B) or (2C)](#LMS549841) to travel out of the Auckland part of the alert level 3 area to go to a school hostel must comply with subclauses (5) and (6).
 
@@ -907,6 +911,7 @@ LI 2021/237 [cl 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Clause 19C(1)(b): amended, at 11.59 pm on 3 October 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021 (LI 2021/297).
 - Clause 19C(2): replaced, at 11.59 pm on 22 October 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021 (LI 2021/326).
 - Clause 19C(3)(b): amended, at 11.59 pm on 3 October 2021, by [clause 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/297-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 3) 2021 (LI 2021/297).
+- Clause 19C(3)(c): amended, at 11.59 pm on 28 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Clause 19C(3A): inserted, at 11.59 pm on 15 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/314-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 7) 2021 (LI 2021/314).
 - Clause 19C(3A): amended, at 11.59 pm on 22 October 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021 (LI 2021/326).
 
@@ -961,14 +966,15 @@ A person is permitted to leave their home or place of residence to do any of the
 
 - (6) to undertake exercise or other recreation if—
   - (a) it is done in an outdoor place appropriate for that kind of exercise or recreation; and
-  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gathering in outdoor places (*see* [clause 31](#LMS549884)); and
-  - (c) it does not involve travel to either Waiheke Island or Great Barrier Island (Aotea Island) by a person whose home or place of residence is not on that island:
+  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gatherings (*see* [clause 31](#LMS549884)); and
+  - (c) it does not involve travel to either Waiheke Island or Great Barrier Island (Aotea Island) by a person whose home or place of residence is not on that island; and
+  - (d) it does not involve being away from the person’s home or place of residence overnight:
 
 **Limited customary purposes**
 
 - (7) to exercise Māori customary rights to fishing and food gathering if—
   - (a) it is done in an outdoor place; and
-  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gathering in outdoor places (*see* [clause 31](#LMS549884)); and
+  - (b) it is done in compliance with the requirements that relate to physical distancing (*see* [clause 22](#LMS549861)) and the prohibition against gatherings (*see* [clause 31](#LMS549884)); and
   - (c) it does not involve travel to either Waiheke Island or Great Barrier Island (Aotea Island) by a person whose home or place of residence is not on that island:
 
 **Extended bubble arrangements and shared caregiver arrangements**
@@ -1006,11 +1012,15 @@ A person is permitted to leave their home or place of residence to do any of the
     A direction of the New Zealand Parole Board or a probation officer.
 
 - (15) to leave or change a home or a place of residence after a period of requirement, detention, or determination described in paragraph (14):
-- (16) to collect a person referred to in paragraph 14 or 15 for the purpose of accompanying them to their home or place of residence (or intended principal home or place of residence) in New Zealand:
+- (16) *\[Revoked\]*
 
 **Leaving or relocating home from hospital, etc**
 
 - (17) to leave or change a home or a place of residence that is a hospital, another residential health service, or residential care:
+
+**Collecting others**
+
+- (17A) to collect a person referred to in paragraph (14), (15), or (17) for the purpose of accompanying them to their home or place of residence (or intended principal home or place of residence) in New Zealand:
 
 **Leaving New Zealand**
 
@@ -1040,7 +1050,9 @@ A person is permitted to leave their home or place of residence to do any of the
 
 **Limited outdoor gatherings**
 
-- (24A) to attend a limited outdoor gathering:
+- (24A) to attend a limited outdoor gathering if—
+  - (a) it does not involve travel to either Waiheke Island or Great Barrier Island (Aotea Island) by a person whose home or place of residence is not on that island; and
+  - (b) it does not involve being away from the person’s home or place of residence overnight:
 
 **Accompanying tūpāpaku or deceased persons**
 
@@ -1080,11 +1092,17 @@ LI 2021/227 [cl 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 21: amended, at 11.59 pm on 8 October 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
 - Clause 21(6) heading: replaced, at 11.59 pm on 5 October 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
 - Clause 21(6): replaced, at 11.59 pm on 5 October 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
+- Clause 21(6)(b): amended, at 11.59 pm on 28 October 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 21(6)(d): inserted, on 28 October 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/314-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 7) 2021 (LI 2021/314).
 - Clause 21(7) heading: replaced, at 11.59 pm on 5 October 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
 - Clause 21(7): replaced, at 11.59 pm on 5 October 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
+- Clause 21(7)(b): amended, at 11.59 pm on 28 October 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Clause 21(9A): inserted, at 11.59 pm on 28 September 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
+- Clause 21(16): revoked, at 11.59 pm on 28 October 2021, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 21(17A) heading: inserted, at 11.59 pm on 28 October 2021, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 21(17A): inserted, at 11.59 pm on 28 October 2021, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Clause 21(24A) heading: inserted, at 11.59 pm on 5 October 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
-- Clause 21(24A): inserted, at 11.59 pm on 5 October 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
+- Clause 21(24A): replaced, on 28 October 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/314-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 7) 2021 (LI 2021/314).
 - Clause 21(30A) heading: replaced, at 11.59 pm on 8 October 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
 - Clause 21(30A): replaced, at 11.59 pm on 8 October 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021 (LI 2021/311).
 
@@ -1171,7 +1189,8 @@ LI 2021/227 [cl 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (m) banks:
 - (n) public areas of premises operated by New Zealand Post Limited, including customer service counters (but *see* item 17 of [Schedule 2](#LMS549935) for the limited purposes for which New Zealand Post Limited may allow access):
 - (o) veterinary services and animal health and welfare services:
-- (p) public areas of premises operated by the New Zealand Police.
+- (p) public areas of premises operated by the New Zealand Police:
+- (q) car parking buildings.
 
 (2) Every person must wear a face covering at arrival and departure points for public transport services in the alert level 3 area (for example, bus stops, train stations, and airports).
 
@@ -1198,6 +1217,7 @@ LI 2021/227 [cl 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Clause 23(1)(o): inserted, at 11.59 pm on 24 September 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/268-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order 2021 (LI 2021/268).
 - Clause 23(1)(p): inserted, at 11.59 pm on 7 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/310-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 5) 2021 (LI 2021/310).
+- Clause 23(1)(q): inserted, at 11.59 pm on 28 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 
 </details>
 
@@ -1356,31 +1376,45 @@ LI 2021/227 [cl 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 </details>
 
-### Prohibition on gatherings in outdoor places in alert level 3 area
+### Prohibition on gatherings in alert level 3 area
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, at 11.59 pm on 28 October 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+
+</details>
 
 <a id="LMS549884"></a>
 
-#### 31 Prohibition on gatherings in outdoor places in alert level 3 area
+#### 31 Prohibition on gatherings in alert level 3 area
 
-(1) A person must not attend a gathering in any outdoor place in the alert level 3 area.
+(1) A person must not attend a gathering in the alert level 3 area.
 
-(2) A person must not organise a gathering in any outdoor place in the alert level 3 area.
+(2) A person must not organise a gathering in the alert level 3 area.
+
+(2A) A person in control of premises must ensure that a gathering does not take place at the premises.
 
 (3) This clause does not apply to—
 
 - (a) a gathering of fellow residents; or
-- (b) a gathering organised by a venue business operating in compliance with the alert level 3 requirements; or
+- (b) an activity undertaken at a business or service that is operating in compliance with the alert level 3 requirements; or
 - (c) a controlled gathering (*see* [clause 32](#LMS549888)); or
 - (ca) a limited outdoor gathering (*see* [clause 32A](#LMS563987)); or
 - (d) any premises referred to in [section 12(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
-(4) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) *\[Revoked\]*
 
 LI 2021/227 [cl 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/227-covid-19-public-health-response-alert-level-requirements-order-no-10-2021.md)
 
 <details><summary>Amendment history</summary>
 
+- Clause 31 heading: amended, at 11.59 pm on 28 October 2021, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 31(1): amended, at 11.59 pm on 28 October 2021, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 31(2): amended, at 11.59 pm on 28 October 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 31(2A): inserted, at 11.59 pm on 28 October 2021, by [clause 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+- Clause 31(3)(b): replaced, at 11.59 pm on 28 October 2021, by [clause 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Clause 31(3)(ca): inserted, at 11.59 pm on 5 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
+- Clause 31(4): revoked, at 11.59 pm on 28 October 2021, by [clause 11(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 
 </details>
 
@@ -1648,13 +1682,19 @@ LI 2021/237 [cl 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (8) A worker in the alert level 2 area must wear a face covering when working with customers and clients on the premises of a cafe, restaurant, bar, club, soup kitchen, or other food and drink business to which [clause 38](#LMS549899) applies.
 
-(9) A worker must wear a face covering when working with customers and clients on the premises of a close-proximity business or service (other than professional or semi-professional sport) in the alert level 2 area.
+(9) A worker must, so far as is reasonably practicable, wear a face covering when working with customers or clients on the premises of, or in the course of carrying out the activities of, a close-proximity business or service (other than professional or semi-professional sport) in the alert level 2 area.
 
 (10) However, subclauses (2) to (9) do not apply in the circumstances set out in [clause 40](#LMS549902).
 
 (11) A breach of any of subclauses (2) to (9) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/237 [cl 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 39(9): replaced, at 11.59 pm on 28 October 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
+
+</details>
 
 <a id="LMS549902"></a>
 
@@ -2027,11 +2067,11 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 | 15 | Shopping malls | ✓ |  |  | Must have systems and processes in place that allow access only for the purpose of 1 or both of the following:<br>- enabling goods to be collected through a method that minimises physical contact:<br>- enabling access to other businesses or services to which persons may have access under this schedule<br>Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
 | 16 | Accommodation services | ✓ |  |  |  |
 | 17 | New Zealand Post Limited | ✓ |  |  | Must have systems and processes in place that allow customers to have access only to 1 or both of the following:<br>- PO Boxes (including in-person collection services at a PO Box lobby):<br>- in-person collection services at a Card to Call counter<br>Must have systems and processes in place to prevent food and drink from being served for consumption on premises |
+| 17A | Car parking buildings | ✓ |  |  | Must have systems and processes in place to prevent food or drink from being served for consumption on premises |
 |  | **Education entities** |  |  |  |  |
 | 18 | Education entities (except early childhood services and registered schools described in items 18A and 18B) | ✓ | ✓ |  | Must have systems and processes in place to—<br>- keep children, students, and teachers, so far as is reasonably practicable, in groups that are appropriately sized and stable; and<br>- for registered schools, limit students’ physical attendance to students in years 1 to 10 and, for other students, as otherwise permitted by any direction given by the chief executive of the Ministry of Education under [Schedule 25](../../../act/public/2020/38-education-and-training-act-2020.md#LMS339282) of the Education and Training Act 2020 |
 | 18A | Early childhood services | ✓ | Exempt—*see* [clauses 22A](#LMS563970) and [30(2)](#LMS549881) |  | Must have systems and processes in place to keep children, students, and teachers, so far as is reasonably practicable, in groups that are appropriately sized and stable |
 | 18B | Registered schools that students in years 9 to 13 are permitted to attend under a direction given by the chief executive of the Ministry of Education under [Schedule 25](../../../act/public/2020/38-education-and-training-act-2020.md#LMS339282) of the Education and Training Act 2020 | ✓ | Exempt—*see* [clauses 22A](#LMS563970) and [30(2)](#LMS549881) |  | Must have systems and processes in place to permit physical attendance by any direction given by the chief executive of the Ministry of Education under [Schedule 25](../../../act/public/2020/38-education-and-training-act-2020.md#LMS339282) of the Education and Training Act 2020 |
-|  |  |  |  |  |  |
 |  | **Transport** |  |  |  |  |
 | 19 | Transport stations and public transport services (other than those provided by means of air transport, small passenger service vehicles, ferries, or boats, or any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses)) | ✓ | ✓ |  | Must have systems and processes in place to ensure that passengers remain seated in a vehicle when it is in motion and in use in the alert level 3 area or on a specified route |
 | 19A | Public transport services provided by ferries and boats, and any public transport service where the service supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses) | ✓ | ✓ |  |  |
@@ -2040,8 +2080,6 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 | 21 | Health services (other than pharmacies) | Exempt—*see* [clause 53](#LMS549920) | Exempt—*see* [clause 53](#LMS549920) | *See* [clause 28(3)(c)](#LMS550193) |  |
 |  | **Drug and alcohol testing services** |  |  |  |  |
 | 21A | Drug and alcohol testing services necessary for work purposes | ✓ |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
 |  | **In-home services** |  |  |  |  |
 | 21B | The following services provided to a person (<br>A<br>) at A’s home or place of residence:<br>- building, construction, and maintenance services:<br>- housing services provided by landlords and property managers:<br>- real estate or property relocation services:<br>- home-help services (including cleaning services) for persons who require assistance because of sickness or disability:<br>- utility services relating to —<br>- gas:<br>- electricity:<br>- water:<br>- waste:<br>- waste water:<br>- liquid or solid fuel:<br>- telecommunications services (as defined in [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001):<br>- information technology maintenance and repair services:<br>- security services (including locksmiths):<br>- veterinary services and animal health and welfare services:<br>- pest management services:<br>- delivery, installation, and maintenance of consumer goods:<br>- Government services:<br>- building and resource consenting services (for example, building inspections and geotechnical inspections):<br>- gardening and landscaping services:<br>- services for deceased persons and tūpāpaku:<br>- legal services to execute documents | ✓ |  | *See* [clause 29](#LMS549879) | Service may be provided only if—<br>- no person other than a fellow resident of A (or a worker providing the service) is present when the business or service is provided:<br>- in the case of real estate or property relocation services, no person is present when the service is provided other than—<br>- a resident of the home or place of residence; and<br>- residents of 1 other home or place of residence who are inspecting the property for the purposes of relocation, or who are relocating to the property; and<br>- the minimum number of workers required to provide the service:<br>- in the case of legal services to execute documents,—<br>- it is not reasonably practicable for the service to be provided through electronic means, such as under a relevant immediate modification order made under the [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458); and<br>- the execution of the document is urgently required; and<br>- no person is present when the service is provided other than a fellow resident, a worker, or up to 2 other people if those other people are necessary to enable the execution of the document |
 |  | **Venues** |  |  |  |  |
@@ -2052,6 +2090,7 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item 17A: inserted, at 11.59 pm on 28 October 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Schedule 2 item 18 heading: replaced, at 11.59 pm on 5 October 2021, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/298-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 4) 2021 (LI 2021/298).
 - Schedule 2 item 18: replaced, at 11.59 pm on 22 October 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021 (LI 2021/326).
 - Schedule 2 item 18A: replaced, at 11.59 pm on 22 October 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021 (LI 2021/326).
@@ -2249,7 +2288,7 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 |  | *Leaving or relocating home on court order, etc* |
 | 11 | Leave or change their home or place of residence as required by—<br>- a court order (except an order relating to parenting or guardianship); or<br>- anyone exercising a power under any enactment to—<br>- order the person to be detained; or<br>- order the person to change their place of detention; or<br>- determine the person’s place of residence:<br>**Example of power**<br>A direction of the New Zealand Parole Board or a probation officer |
 | 12 | Leave or change a home or a place of residence after a period of requirement, detention, or determination described in item 11 |
-| 13 | Collect a person referred to in item 11 or 12 for the purpose of accompanying them to their home or place of residence (or intended home or place of residence) in New Zealand |
+| 13 | Collect a person referred to in item 9, 11, or 12 for the purpose of accompanying them to their home or place of residence (or intended home or place of residence) in New Zealand |
 |  | *Leaving New Zealand* |
 | 14 | If leaving New Zealand for another jurisdiction, go to—<br>- (a) an airport or a port from which the person will leave New Zealand; or<br>- (b) any managed isolation or quarantine facility immediately before leaving New Zealand |
 |  | *Emergencies* |
@@ -2260,7 +2299,7 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 |  | *Caring for pets or other animals* |
 | 18 | Without limiting item 2, to provide care, or enable care to be provided, for pets or other animals, but only if—<br>- (a) a breach of the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663) could result if the care were not provided; and<br>- (b) the travel between alert level areas is necessary to provide the care or enable it to be provided |
 |  | *Going home* |
-| 18A | Go to the person’s principal home or place of residence (not being a school student who has relied on the permission in [clause 18(2B)](#LMS549841) to travel to a school hostel in an alert level 2 area) |
+| 18A | Go to the person’s principal home or place of residence (not being a school student who has relied on the permission in [clause 18(2B)](#LMS549841) to travel to a school hostel) |
 |  | *Relocating home or place of residence* |
 | 18B | Relocate their home or place of residence on a permanent or long-term basis as a result of—<br>- (a) starting new employment:<br>- (b) *\[Revoked\]*<br>- (c) purchasing or renting a new principal home or place of residence |
 | 18BA | Relocate their home or place of residence as a result of attending a tertiary education entity or completing a course of study at a tertiary education entity |
@@ -2280,8 +2319,10 @@ LI 2021/237 Schedule 1, [cl 3](https://github.com/joshmcarthur/nz-legislation/bl
 - Schedule 5 item 4: replaced, at 11.59 pm on 28 September 2021, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
 - Schedule 5 item 5: replaced, at 11.59 pm on 28 September 2021, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
 - Schedule 5 item 6A: inserted, at 11.59 pm on 22 October 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021 (LI 2021/326).
+- Schedule 5 item 13: amended, at 11.59 pm on 28 October 2021, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Schedule 5 item 18A heading: inserted, at 11.59 pm on 28 September 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
 - Schedule 5 item 18A: inserted, at 11.59 pm on 28 September 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
+- Schedule 5 item 18A: amended, at 11.59 pm on 28 October 2021, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021 (SL 2021/340).
 - Schedule 5 item 18A: amended, at 11.59 pm on 15 October 2021, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/314-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 7) 2021 (LI 2021/314).
 - Schedule 5 item 18B heading: inserted, at 11.59 pm on 28 September 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
 - Schedule 5 item 18B: inserted, at 11.59 pm on 28 September 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/269-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 2) 2021 (LI 2021/269).
@@ -2338,25 +2379,29 @@ Dated at Wellington this 21st day of September 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 September 2021.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) (SL 2021/340)
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) (LI 2021/332)
 
