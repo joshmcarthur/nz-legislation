@@ -9,15 +9,15 @@ assent: "1946-08-30"
 
 # Rural Intermediate Credit Amendment Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/5/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 30 August 1946
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-This Act is administered in the National Bank of New Zealand Ltd.
+This Act is administered by The Treasury.
 
 An Act to abolish the Rural Intermediate Credit Board and transfer its functions to the State Advances Corporation of New Zealand and to amend the Rural Intermediate Credit Act 1927
 
@@ -104,7 +104,7 @@ For the purposes of this Act and the principal Act, unless the context otherwise
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2)-(4) were repealed, as from 19 October 1965, by section [45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) State Advances Corporation Act 1965 (1965 No 47).
+- Subsections (2)-(4) were repealed, as from 19 October 1965, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) State Advances Corporation Act 1965 (1965 No 47).
 
 </details>
 
@@ -136,10 +136,23 @@ For the purposes of this Act and the principal Act, unless the context otherwise
 
 Provided that all regulations made pursuant to the said section [77](../1927/45-rural-intermediate-credit-act-1927.md#DLM203499) and in force on the commencement of this Act, shall, in so far as they are not inconsistent with the provisions of this Act, continue in force as if they had been made under this section.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 10(2)(c): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Subsection (3) was repealed, as from 10 August 1978, by section [4](../1978/14-rural-intermediate-credit-amendment-act-1978.md#DLM21204) Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
+- Subsection (3) was repealed, as from 10 August 1978, by [section 4](../1978/14-rural-intermediate-credit-amendment-act-1978.md#DLM21204) Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
+- Section 10(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -149,16 +162,18 @@ Provided that all regulations made pursuant to the said section [77](../1927/45-
 
 The enactments mentioned in the Schedule hereto are hereby amended in the manner indicated in that Schedule.
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Rural Intermediate Credit Amendment Act 1946 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Rural Intermediate Credit Amendment Act 1946 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
