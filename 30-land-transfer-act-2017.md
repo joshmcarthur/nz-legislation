@@ -9,17 +9,17 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 10 July 2017
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Land Information New Zealand.
 
@@ -41,9 +41,22 @@ This Act is the Land Transfer Act 2017.
 
 (3) Any provision that has not earlier been brought into force comes into force on the day that is 18 months after the date on which this Act receives the Royal assent.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act brought into force, on 12 November 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/192-land-transfer-act-2017-commencement-order-2018.md#LMS89270) of the Land Transfer Act 2017 Commencement Order 2018 (LI 2018/192).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -586,7 +599,7 @@ An instrument may be lodged for registration or notation only if the instrument 
 
 (1) If a person, in giving a certificate for an electronic instrument, certifies that he or she has evidence relied on in support of matters stated in the certificate, the person must retain that evidence for the prescribed period.
 
-(2) The Registrar may specify standards that, if met, provide sufficient evidence to satisfy the requirement in subsection (1).
+(2) The Registrar may specify standards (*see* [section 236](#DLM6731456)) that, if met, provide sufficient evidence to satisfy the requirement in subsection (1).
 
 (3) The Registrar may, by notice, require a person who has given a certificate for an electronic instrument to provide to the Registrar—
 
@@ -598,6 +611,12 @@ An instrument may be lodged for registration or notation only if the instrument 
 (4) A requirement under subsection (3) must be complied with within 10 working days of receipt of the notice.
 
 1952 No 52 [s 164C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6731147"></a>
 
@@ -4271,9 +4290,18 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 - (a) may take the form of an electronic instrument; but
 - (b) must not be registered under this Act.
 
-(7) [Section 236(2) and (3)](#DLM6731456) applies to the specification of a form as if the form were a standard set under that section.
+(7) [Section 236(2)](#DLM6731456) applies to the specification of a form as if the form were a standard set under that section.
+
+(8) The Registrar must publish a form specified under this section on an Internet site maintained by or on behalf of the department.
 
 1952 No 52 [s 167A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 225(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 225(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6731443"></a>
 
@@ -4347,10 +4375,23 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
 - (a) commence a review of regulations made under subsection (1)(26); and
 - (b) consider as part of that review whether any matter contained in the regulations should be enacted in this Act.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 227(1)(3): amended, on 30 March 2021, by [section 202(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352752) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 227(1)(27A): inserted, on 30 March 2021, by [section 202(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352752) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 227(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4369,11 +4410,29 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
 
 (4) This section is repealed on the expiry of 3 years after the date on which it comes into force.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC LI 2018/192 2021-11-12
 
 [Land Transfer Act 2017](#DLM6731002)
 
 This section is repealed on the expiry of 3 years after the date on which section 228 comes into force. section 228(4). Section 228 is repealed 3 years after it comes into force
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 228(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Fees and charges
 
@@ -4425,6 +4484,24 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 - (e) abolish all districts.
 
 (2) Unless the Registrar considers it appropriate to do so, an Order in Council under subsection (1) does not require the Registrar to alter or amalgamate parts of the register, including a record of title, a qualified record of title, or a limited record of title.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 230(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Registrar-General of Land
 
@@ -4563,9 +4640,29 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 - (b) gives the organisation an opportunity to comment on the proposed standard or directive; and
 - (c) considers any comments made by the organisation.
 
-(3) The Registrar must publish standards and directives on an Internet site maintained by the department.
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-(4) A standard or directive is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) standards under this section:
+- (b) directives under this section.
+
+(4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the department | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 236(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 236(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6731457"></a>
 
@@ -5021,9 +5118,16 @@ Any charge that was, immediately before the commencement of this clause, registe
 
 <a id="DLM7049105"></a>
 
-#### 13 Application of Interpretation Act 1999
+#### 13 Application of Part 2 of Legislation Act 2019
 
-Except as provided in [clauses 1 to 12](#DLM6731495) or in regulations made under [section 228](#DLM6962708), nothing in this schedule limits the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+Except as provided in [clauses 1 to 12](#DLM6731495) or in regulations made under [section 228](#DLM6962708), nothing in this schedule limits [Part 2](../2019/58-legislation-act-2019.md#DLM7298188) of the Legislation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 13: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS302005"></a>
 
@@ -9752,23 +9856,27 @@ The Registrar shall have power, and from the passing of the special Act shall be
 
 Where pursuant to section 15 of the special Act any person is required to execute an instrument in replacement of a destroyed instrument, it shall not be necessary to obtain in respect of the new instrument any consent, approval, or confirmation that may have been required in respect of the destroyed instrument, but unless and until the contrary is proved, every such consent, approval, or confirmation shall be deemed to have been duly given in respect of the destroyed instrument on or before its registration.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transfer Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Land Transfer Act 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 196–203](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352747)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
