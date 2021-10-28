@@ -10,13 +10,13 @@ gazetted: "2008-09-25"
 
 # Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/328/en/2020-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/328/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2020
+**Version as at:** 28 October 2021
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Department of Conservation.
 
@@ -189,7 +189,7 @@ A person must not carry out seabed mining in the sanctuary created by [clause 4(
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7: inserted, on 26 December 2013, by [regulation 4](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732817) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013 (SR 2013/474).
+- Clause 7: inserted, on 26 December 2013, by [regulation 4](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732817) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013 (SR 2013/474).
 
 </details>
 
@@ -197,13 +197,13 @@ A person must not carry out seabed mining in the sanctuary created by [clause 4(
 
 #### 8 Status of notice under Legislation Act 2012
 
-This notice is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: inserted, on 26 December 2013, by [regulation 4](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732817) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013 (SR 2013/474).
+- Clause 8: revoked, on 28 October 2021, by [regulation 7](../2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504249) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1612364"></a>
 
@@ -291,25 +291,29 @@ Jim Anderton,<br>Minister of Fisheries.
 
 Annette King,<br>Minister of Transport.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 September 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+This is a consolidation of the Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 7](../2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504249)
 
 [Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411762) (LI 2020/268)
 
