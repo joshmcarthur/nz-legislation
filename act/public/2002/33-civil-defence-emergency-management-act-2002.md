@@ -9,17 +9,17 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 17 October 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the National Emergency Management Agency.
 
@@ -698,7 +698,7 @@ Each member of a Civil Defence Emergency Management Group—
 
 (1) An administering authority established under [section 23](#DLM150714) and, as appropriate, the chief executive of that authority are responsible for the provision of administrative and related services that may from time to time be required by the relevant Civil Defence Emergency Management Group.
 
-(2) The administrative and related services referred to in subsection (1) include services required for the purposes of the [Local Government Act 2002](84-local-government-act-2002.md#DLM170872), this Act, or any other Act, regulation, or bylaw that applies to the conduct of a joint standing committee under [clause 30(1)(b)](84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002.
+(2) The administrative and related services referred to in subsection (1) include services required for the purposes of the [Local Government Act 2002](84-local-government-act-2002.md#DLM170872), this Act, or any other legislation that applies to the conduct of a joint standing committee under [clause 30(1)(b)](84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002.
 
 (3) The cost of the administrative and related services must be agreed from time to time by each Group.
 
@@ -706,6 +706,7 @@ Each member of a Civil Defence Emergency Management Group—
 
 <details><summary>Amendment history</summary>
 
+- Section 24(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(2): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -886,6 +887,24 @@ Each member of a Civil Defence Emergency Management Group—
 - (b) the objectives to be pursued to achieve those goals:
 - (c) the measurable targets to be met to achieve those objectives.
 
+(3) A national civil defence emergency management strategy is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 31(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM150730"></a>
 
 #### 32 Procedure for completing national civil defence emergency management strategy
@@ -901,8 +920,14 @@ Each member of a Civil Defence Emergency Management Group—
 
 (2) The Minister may sign the completed national civil defence emergency management strategy and, as soon as possible after signing the strategy, must,—
 
-- (a) by notice in the *Gazette*, state that the strategy has been made and specify the place or places where the strategy is available to members of the public for inspection free of charge and for purchase at a reasonable price; and
+- (a) *\[Repealed\]*
 - (b) present a copy of the strategy to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM150731"></a>
 
@@ -916,10 +941,16 @@ The Minister must complete the first national civil defence emergency management
 
 (1) The national civil defence emergency management strategy—
 
-- (a) takes effect on the 28th day after the date of its notification in the *Gazette* or on any later date specified in the strategy; and
+- (a) takes effect on the 28th day after the date of its publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) or on any later date specified in the strategy; and
 - (b) subject to [section 36](#DLM150734), remains current for 10 years or any lesser period specified in the strategy.
 
 (2) The Minister must ensure that, at all times after the completion of the first national civil defence emergency management strategy, there is a current national civil defence emergency management strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM150733"></a>
 
@@ -978,12 +1009,22 @@ All persons exercising functions in relation to the development of civil defence
 
 (3) The national civil defence emergency management plan may authorise a person to exercise the power in [section 88](#DLM151401).
 
-(4) A national civil defence emergency management plan made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 39(2)(d): amended, at 9.59 pm on 29 November 2016, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 39(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 39(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -991,20 +1032,16 @@ All persons exercising functions in relation to the development of civil defence
 
 #### 40 Incorporation by reference
 
-(1) This section applies if [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 is relied on to incorporate material by reference in a national civil defence emergency plan.
+(1) This section applies if [section 64](../2019/58-legislation-act-2019.md#DLM7298339) of the Legislation Act 2019 is relied on to incorporate material by reference in a national civil defence emergency management plan.
 
-(2) When this section applies, [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies with the following modifications:
+(2) When this section applies, [sections 63 to 66](../2019/58-legislation-act-2019.md#DLM7298334) and [Schedule 2](../2019/58-legislation-act-2019.md#DLM7298598) of the Legislation Act 2019 apply with the following modifications:
 
-- (a) [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) does not apply:
-- (b) [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) must be read as if—
-  - (i) references to the chief executive were references to the Director; and
-  - (ii) references to the inspection sites were references to the office of the Director:
-- (c) [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) must be read as if references to the chief executive were references to the Director:
-- (d) [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) does not apply.
+- (a) [clause 1](../2019/58-legislation-act-2019.md#DLM7298599) of that schedule does not apply:
+- (b) the rest of that schedule applies as if references to the chief executive were references to the Director.
 
 <details><summary>Amendment history</summary>
 
-- Section 40: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 40: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1058,13 +1095,37 @@ The Minister must not recommend to the Governor-General the making of a national
 
 #### 43 Copy of order to be presented to House of Representatives
 
-As soon as is practicable after an order has been made under [section 39](#DLM150739), the Minister must present a copy of the order to the House of Representatives.
+<details><summary>Amendment history</summary>
+
+- Section 43: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM150744"></a>
 
 #### 44 First national civil defence emergency management plan
 
-The Minister must, no later than 3 years after the date of the commencement of this Act, recommend that the Governor-General make an Order in Council under this section making the first national civil defence emergency management plan.
+(1) The Minister must, no later than 3 years after the date of the commencement of this Act, recommend that the Governor-General make an Order in Council under this section making the first national civil defence emergency management plan.
+
+(2) The order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 44(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM150745"></a>
 
@@ -1072,8 +1133,14 @@ The Minister must, no later than 3 years after the date of the commencement of t
 
 A national civil defence emergency management plan—
 
-- (a) takes effect on the date specified in the Order in Council making the plan under [section 39](#DLM150739), which date must be no earlier than the 28th day after the date of the notification of the order in the *Gazette*; and
+- (a) takes effect on the date specified in the Order in Council making the plan under [section 39](#DLM150739), which date must be no earlier than the 28th day after the date of the publication of the order under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
 - (b) remains operative for the period specified in the Order in Council, but if the plan is not replaced before the close of that period it continues in force until replaced.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Review and amendment of national civil defence emergency management plan
 
@@ -1087,7 +1154,13 @@ A national civil defence emergency management plan—
 
 (3) Following a review, the Minister may recommend that the plan be amended or revoked and replaced or may decide not to recommend that the plan be changed.
 
-(4) A review under this section is commenced by a proposal notified in accordance with [section 41](#DLM150741), and [sections 39](#DLM150739), [40](#DLM150740), [43](#DLM150743) and [45](#DLM150745) apply to that review with any necessary modifications.
+(4) A review under this section is commenced by a proposal notified in accordance with [section 41](#DLM150741), and [sections 39](#DLM150739), [40](#DLM150740), and [45](#DLM150745) apply to that review with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM150748"></a>
 
@@ -1096,6 +1169,24 @@ A national civil defence emergency management plan—
 (1) Subject to subsection (2), a national civil defence emergency management plan may be amended by the Governor-General, by Order in Council made on the recommendation of the Minister, without a review of the plan under [section 46](#DLM150747).
 
 (2) A plan may be amended under this section only if the Minister is satisfied that the amendment will have no effect or no likely effect on the rights of any person and no effect or no more than a minor effect on the obligations of any person.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Civil defence emergency management group plans
 
@@ -1290,6 +1381,24 @@ Every lifeline utility must—
 (2) The Minister must not recommend the addition of the name of an entity or description of an entity to [Part A](#DLM151444) of Schedule 1 unless the Minister is satisfied that the entity operates a service or system the reduced availability, or non-availability, of which would constitute a hazard.
 
 (3) The Minister must not recommend the addition of a description of a class of business to [Part B](#DLM151452) of Schedule 1 unless the Minister is satisfied that the business provides a service or system the reduced availability, or non-availability, of which would constitute a hazard.
+
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 61(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM150767"></a>
 
@@ -2930,7 +3039,7 @@ Subject to any agreement entered into between them, if a Civil Defence Emergency
 
 #### 115 Regulations
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the form of distinguishing warrants, badges, or other insignia for civil defence emergency management personnel, and regulating the use and wearing of those warrants, badges, or other insignia:
 - (b) prescribing the form of identification passes for civil defence emergency management purposes, and regulating their use:
@@ -2944,7 +3053,25 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (j) prescribing fines not exceeding $500 for the breach of any regulation made under this section:
 - (k) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1983 No 46 s 80
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 115(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7054273"></a>
 
@@ -3394,21 +3521,25 @@ An entity that provides a rail network or service.
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Defence Emergency Management Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Civil Defence Emergency Management Act 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
